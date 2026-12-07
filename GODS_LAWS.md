@@ -71,6 +71,7 @@ Cite estas leis como GW-NN e as do GODS_LAWS global como L-NN. Leia como a GW-NN
 | [GW-36](#gw-36) | decidir se lore ainda não escrita atrasa uma fatia de engenharia, ou sentir a tentação de esperar completar canon antes de codar |
 | [GW-37](#gw-37) | editar, revisar ou propor mudança em fala, aparte, revide, cena ou traço de caracterização já aprovado que define o Gus original |
 | [GW-38](#gw-38) | desenhar, revisar ou implementar qualquer enigma, puzzle ou câmara de lógica do jogo |
+| [GW-39](#gw-39) | escrever texto que chega ao jogador, ou formatar número, data ou unidade para ele |
 
 ---
 
@@ -293,3 +294,9 @@ Não edite, reescreva, corte, comprima nem acrescente fala, aparte, revide, cena
 **Data:** decisão do líder, 12/09/2026, verbatim: "o jogador resolve, nao é pra ser automatico".
 
 Faça todo enigma do jogo, em toda dungeon, câmara ou área secreta, ceder só ao jogador que segura o controle, nunca a ferramenta do jogo: não deixe personagem anunciar o padrão em fala ou aparte, marcação de interface (HUD, scan, contorno de destaque, prompt) apontar a resposta, nem passagem ceder por insistência ou tentativa exaustiva confortável. Aplique a regra a todo enigma do jogo, escrito antes ou depois desta lei, sem exceção por antiguidade, e repita no texto de cada documento de puzzle a frase-guarda: qualquer solução em que o jogo aponte a resposta contradiz esta decisão. Faça o jogo conferir só o acerto, nunca o vocabulário técnico por trás dele. Permita a ferramenta que mostra estado observável do mundo, e proíba a que faz o raciocínio no lugar do jogador.
+
+## GW-39
+
+**Data:** ordem do líder, 07/12/2026. **Verbatim:** *"deixe já a lei de que o jogo deve ter o codigo preparado para i18n"*. A redação é do agente; o texto do líder é só o da citação.
+
+Prepare o código do jogo para internacionalização desde a primeira linha. Não ponha texto que chega ao jogador como literal no código: refira-se a ele por chave estável, resolvida no catálogo do idioma ativo. Resolva plural, gênero e ordem dos argumentos no catálogo, nunca por concatenação de pedaços no código. Formate número, data e unidade pelo idioma ativo. Fica fora desta lei o texto que não chega ao jogador (registro de diagnóstico, identificador, mensagem de teste). O conteúdo completo em português e em inglês no lançamento é o corte C-09 da GW-29; esta lei prepara o código para ele.
