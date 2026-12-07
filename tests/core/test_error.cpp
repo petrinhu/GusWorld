@@ -33,3 +33,18 @@ GUSWORLD_TEST(error_where_is_the_construction_line) {
     const error e{error_code::invalid_id};
     GUSWORLD_CHECK(e.where.line() == static_cast<std::uint_least32_t>(__LINE__ - 1));
 }
+
+// Two different codes must not compare equal: an equality that always answered
+// "equal" would still pass the equality case above.
+GUSWORLD_TEST(error_with_different_code_is_not_equal) {
+    const error known{error_code::invalid_id};
+    const error other{static_cast<error_code>(2)};
+    GUSWORLD_CHECK(!(known == other));
+    GUSWORLD_CHECK(known != other);
+}
+
+// The stored code is the one given, even a value outside the named list.
+GUSWORLD_TEST(error_keeps_an_unnamed_code) {
+    const error e{static_cast<error_code>(2)};
+    GUSWORLD_CHECK(e.code == static_cast<error_code>(2));
+}
