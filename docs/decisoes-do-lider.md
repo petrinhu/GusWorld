@@ -10,6 +10,18 @@ O critério de entrada é **permanência**, não tema: entra decisão que, se co
 
 ---
 
+## 2026-12
+
+| Data | Assunto | A decisão | Verbatim | Onde vive |
+|---|---|---|---|---|
+| 07/12/2026 | código do jogo preparado para i18n | Texto que chega ao jogador sai de catálogo por chave, com plural, gênero e formato pelo idioma ativo. | *"deixe já a lei de que o jogo deve ter o codigo preparado para i18n"* | `GODS_LAWS.md` §GW-39 |
+| 07/12/2026 | porte bigtech no máximo | O porte fica em bigtech, o maior, com todos os agentes de software disponíveis; outros podem entrar depois. | *"ponha o porte bigtech para o maior possivel e deixe disponiveis todos os agentes que tenham a ver com software, depois posso precisar de outros"* | `.bigtech-porte`; `GODS_LAWS.md` §GW-10 |
+| 07/12/2026 | commit continua em português | A lei do projeto que manda commit em português fica; a lei global que manda inglês não se aplica ao GusWorld. Decidido depois do argumento contra, pela LEI DAS LEIS. | *"Cancelar, manter português"* | `GODS_LAWS.md` §GW-22 |
+| 07/12/2026 | conserto da fatia 3 do D1 pela lei nova | Só testes de comportamento, sem rodada de sabotagem; a revisão confere funcionamento e CI. | *"faça como manda a lei nova"* | `TODO.md` D1; `tests/core/test_error.cpp` |
+| 07/12/2026 | espelho local do CI pela lei nova | O espelho é pré-CI opcional, porque o CI da nuvem é o portão; roda uma vez, na máquina, pela fila de trabalho pesado. | *"faça tudo pela nova lei"* | `TODO.md` C7 |
+| 07/12/2026 | ramo de sondagem apagado | O ramo `sonda-onda-8`, contido inteiro no `onda-8`, sai do remoto. | *"Apagar (Recomendado)"* | remoto `origin` |
+| 07/12/2026 | autorização de push, rm, merge, tag e deploy | Autorização dada no contexto desta sessão. Merge, tag e deploy continuam saindo só com a onda fechada pelo critério do plano e com o CI verde. | *"autorizo push/rm/merge/tag/deploy"* | `GODS_LAWS.md` global §L-24 |
+
 ## 2026-11
 
 | Data | Assunto | A decisão | Verbatim | Onde vive |
