@@ -49,7 +49,7 @@ Cite estas leis como GW-NN e as do GODS_LAWS global como L-NN. Leia como a GW-NN
 | [GW-14](#gw-14) | concluir que algo está morto, obsoleto ou descartável |
 | [GW-15](#gw-15) | versionar binário, asset pesado ou configurar o repositório |
 | [GW-16](#gw-16) | homenagear pessoa real, ou citar o filho do líder |
-| [GW-17](#gw-17) | criar módulo, arquivo, ou desenhar a forma de um sistema |
+| [GW-17](#gw-17) | criar módulo, arquivo, desenhar a forma de um sistema, ou incluir cabeçalho do GlintFx fora de `present/` |
 | [GW-18](#gw-18) | escolher formato de arquivo de mapa, save, configuração ou item |
 | [GW-19](#gw-19) | commitar, fechar fatia, pensar em cobertura e formatação, **ou escrever ordem de serviço que vai ser revisada** |
 | [GW-20](#gw-20) | escrever CI, ou declarar que uma plataforma funciona |
@@ -145,7 +145,11 @@ Crie homenagem a pessoa real só com aceite prévio confirmado pelo líder, nunc
 
 ## GW-17
 
-Faça cada camada da espinha (`present/`, `app/`, `domain/`, `content/`, `core/`) depender só das de baixo, e deixe o gate de CI barrar toda inclusão do GlintFx fora de `present/`, que só nasce quando o GlintFx existir. Escreva toda regra de jogo como transição determinística que recebe estado e comando e devolve estado novo e eventos, com o sorteio dentro do próprio estado. Não crie unidade dona de tudo, barramento genérico no lugar dos tipados, condicional de dificuldade no lugar de tabela de parâmetros, detalhe de C++ que quebre o replay determinístico, nem regra de domínio que vaze para a interface. Cubra o replay determinístico com teste automatizado permanente (semente mais lista de comandos reproduz o mesmo estado final). Não ponha número literal no corpo da regra: nomeie-o em tabela de parâmetros de configuração. Deixe os POCO de domínio visíveis por desenho, nunca atrás de superfície opaca, porque, ao contrário do GlintFx, aqui eles são o contrato interno e o formato de save.
+**Data:** emenda de 07/12/2026, pela LEI DAS LEIS, depois da resposta do GlintFx pelo bus (mensagem 20261207-2026), que recomendou o gerador de sorteio num cabeçalho só. Argumento contra apresentado ao líder antes da escolha: a exceção abre a primeira porta do GlintFx dentro das regras. Confirmação por `AskUserQuestion`, verbatim: *"Exceção só nesse arquivo (Recomendado)"*. A redação é do agente; o texto do líder é só o da citação.
+
+Faça cada camada da espinha (`present/`, `app/`, `domain/`, `content/`, `core/`) depender só das de baixo, e deixe o gate de CI barrar toda inclusão do GlintFx fora de `present/`, que só nasce quando o GlintFx existir, salvo a de um único arquivo nas regras do jogo: o cabeçalho do gerador de sorteio do GlintFx, que inclui só a biblioteca padrão e não exige ligar a biblioteca. Ponha esse cabeçalho, nome por nome, numa lista fechada, faça o gate conferir essa lista e mantenha barrado fora de `present/` todo outro cabeçalho do GlintFx, como os de janela, desenho, entrada e som. Não ponha caminho na lista antes de o GlintFx congelar a forma do estado do gerador: ela nasce vazia e só então recebe o caminho exato do cabeçalho.
+
+Escreva toda regra de jogo como transição determinística que recebe estado e comando e devolve estado novo e eventos, com o estado do gerador de sorteio dentro do próprio estado, de onde saem o save e o replay, sem gravar número por número. Não crie unidade dona de tudo, barramento genérico no lugar dos tipados, condicional de dificuldade no lugar de tabela de parâmetros, detalhe de C++ que quebre o replay determinístico, nem regra de domínio que vaze para a interface. Cubra o replay determinístico com teste automatizado permanente (semente mais lista de comandos reproduz o mesmo estado final). Não ponha número literal no corpo da regra: nomeie-o em tabela de parâmetros de configuração. Deixe os POCO de domínio visíveis por desenho, nunca atrás de superfície opaca, porque, ao contrário do GlintFx, aqui eles são o contrato interno e o formato de save.
 
 ## GW-18
 
