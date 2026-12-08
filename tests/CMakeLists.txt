@@ -73,7 +73,8 @@ add_executable(gusworld_core_tests
   harness/main.cpp
   core/test_error_code.cpp
   core/test_error.cpp
-  core/test_result.cpp)
+  core/test_result.cpp
+  core/test_strong_id.cpp)
 target_link_libraries(gusworld_core_tests PRIVATE gusworld_test_harness gusworld_core)
 gusworld_apply_compile_options(gusworld_core_tests)
 
