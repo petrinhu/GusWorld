@@ -1,94 +1,94 @@
-> **LEI ZERO, ACIMA DE TUDO:** raciocine sobre o GusWorld como jogo que assenta **só no GlintFx e no sistema operacional**, nunca como se pudesse ter janela própria, contexto gráfico próprio, laço de quadro próprio ou workaround por cima do framework. Deixe janela, laço principal, entrada, áudio e desenho com o **GlintFx** e escreva **só a lógica do jogo**. Se uma função ainda não existe no GlintFx, mande o pedido ao bus e espere parado, sem contornar a fronteira. Corpo na LEI ZERO e na GW-05 do `GODS_LAWS.md`.
+> **LAW ZERO, ABOVE ALL:** reason about GusWorld as a game that rests **only on GlintFx and the operating system**, never as if it could have its own window, its own graphics context, its own frame loop or a workaround on top of the framework. Leave window, main loop, input, audio and drawing to **GlintFx** and write **only the game logic**. If a function does not exist in GlintFx yet, send the request to the bus and wait where you are, without working around the boundary. Body in LAW ZERO and in GW-05 of `GODS_LAWS.md`.
 
 # CLAUDE.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Leis: leia `GODS_LAWS.md` antes de agir
+## Laws: read `GODS_LAWS.md` before acting
 
-Siga as ordens expressas do líder em [`GODS_LAWS.md`](GODS_LAWS.md), que vencem este arquivo, os manuais e qualquer preferência sua. Antes do primeiro comando de cada tarefa, varra o índice de gatilhos de lá e leia inteira a lei cujo gatilho casa, antes de agir. O protocolo de uso (subagent, relato, lei nova) também mora lá. Não copie o índice para cá, porque índice duplicado envelhece em silêncio.
+Follow the leader's express orders in [`GODS_LAWS.md`](GODS_LAWS.md), which override this file, the manuals and any preference of yours. Before the first command of each task, scan the trigger index there and read in full the law whose trigger matches, before acting. The usage protocol (subagent, report, new law) also lives there. Do not copy the index here, because a duplicated index goes stale silently.
 
-## O que é o GusWorld
+## What GusWorld is
 
-Jogo **2D pixel-art**, single-player e offline, em **C++23**: executável final, não biblioteca, assentado sobre o framework [GlintFx](../GlintFx) (LEI ZERO).
+A **2D pixel-art** game, single-player and offline, in **C++23**: a final executable, not a library, built on the [GlintFx](../GlintFx) framework (LAW ZERO).
 
-Antes de desenhar mapa, conectividade entre áreas ou escopo de conteúdo, leia [`docs/claude/estado-e-comandos.md`](docs/claude/estado-e-comandos.md), seção "O que é o GusWorld: o detalhe".
+Before designing a map, connectivity between areas or content scope, read [`docs/claude/estado-e-comandos.md`](docs/claude/estado-e-comandos.md), section "O que é o GusWorld: o detalhe".
 
-## Estado atual do repositório
+## Current state of the repository
 
-Antes de afirmar quantos commits, arquivos, testes, workflows ou ADRs existem, ou o que há em `docs/` e em `tools/`, leia o inventário medido por comando em [`docs/claude/estado-e-comandos.md`](docs/claude/estado-e-comandos.md), seção "Estado atual do repositório".
+Before stating how many commits, files, tests, workflows or ADRs exist, or what is in `docs/` and in `tools/`, read the inventory measured by command in [`docs/claude/estado-e-comandos.md`](docs/claude/estado-e-comandos.md), section "Estado atual do repositório".
 
-## Decisões fechadas pelo líder
+## Decisions closed by the leader
 
-Estas decisões são do líder e têm o corpo no `GODS_LAWS.md`; leve a ele toda mudança nelas:
+These decisions are the leader's and have their body in `GODS_LAWS.md`; take any change to them to the leader:
 
-- perspectiva 3/4 top-down fixa, grade quadrada, sprite em quatro direções cardeais desenhadas à mão e locomoção em diagonal exibindo o cardeal mais próximo (GW-26);
-- sem mundo aberto e sem mundo persistente (`C-02`), com a geografia no grafo de 13 áreas com dobradiças do `mundo-topologia.md`;
-- progressão de cartas por progresso narrativo e por crafting;
-- campanha longa por desenho, da ordem de meses de jogo, sem número de horas fixado (`C-15`, levantada pelo Gus Dragon na issue 11 do barramento); a cerca completa do que o jogo **não** é (14 cortes, `C-01` a `C-16`, sem reaproveitar `C-03` e `C-13`) está na GW-29;
-- cinco plataformas no CI desde o primeiro commit (GW-09, GW-20), espinha de cinco camadas `core/ → content/ → domain/ → app/ → present/` com gate de CI (GW-17), dados em envelope binário selado e nunca em texto (GW-18, GW-25), e núcleo de regra em TDD antes da camada `present/` (GW-06);
-- código sob AGPL-3.0-or-later; assets e lore com todos os direitos reservados a Petrus Alves da Silva Costa, com carve-out de marca e conteúdo de fã não comercial (GW-08);
-- porte bigtech **COMPLETO**: pipeline de 12 fases e toda a constelação C-level ativos, sem fase dormente por presunção de agente (GW-10).
+- a fixed 3/4 top-down perspective, a square grid, sprites in four hand-drawn cardinal directions, and diagonal locomotion showing the nearest cardinal (GW-26);
+- no open world and no persistent world (`C-02`), with the geography in the 13-area graph with hinges of `mundo-topologia.md`;
+- card progression through narrative progress and through crafting;
+- a long campaign by design, on the order of months of play, with no fixed number of hours (`C-15`, raised by Gus Dragon in issue 11 of the bus); the complete fence of what the game is **not** (14 cuts, `C-01` to `C-16`, without reusing `C-03` and `C-13`) is in GW-29;
+- five platforms in CI from the first commit (GW-09, GW-20), a five-layer spine `core/ → content/ → domain/ → app/ → present/` with a CI gate (GW-17), data in a sealed binary envelope and never in text (GW-18, GW-25), and the rule core in TDD before the `present/` layer (GW-06);
+- code under AGPL-3.0-or-later; assets and lore with all rights reserved to Petrus Alves da Silva Costa, with a carve-out for trademark and non-commercial fan content (GW-08);
+- **FULL** bigtech size tier: the 12-phase pipeline and the whole C-level constellation active, with no phase dormant on an agent's presumption (GW-10).
 
-## Autoridade documental
+## Document authority
 
-Leia o manual relevante ANTES de decidir. Os manuais da raiz vencem qualquer preferência sua e perdem para o `GODS_LAWS.md`. `Standards.md` indexa os manuais de processo; a tabela estende o índice aos de licença e de canon.
+Read the relevant manual BEFORE deciding. The root manuals override any preference of yours and lose to `GODS_LAWS.md`. `Standards.md` indexes the process manuals; the table extends the index to the license and canon ones.
 
-| Manual | Leia antes de... |
+| Manual | Read before... |
 |---|---|
-| `CONTRACT.md` | escrever, modificar ou revisar código (SOLID, Clean Code, regras C++); onde a GW-22 diverge dele, siga a GW-22 |
-| `TESTES.md` | planejar ou executar teste, análise estática, fuzzing, sanitizer ou auditoria de suíte, no TDD estrito e nos cinco portões da GW-19 |
-| `AUDITORIAS.md` | conduzir auditoria técnica, ancorada nos cinco portões da GW-19 e na proteção de dado da GW-25 |
-| `AGILE.md` | planejar cadência, ondas, priorização e backlog |
-| `DEPLOY_CHECKLIST.md` | qualquer operação irreversível: tag, release pública, quebra de compatibilidade de save (GW-23) |
-| `TOOLING.md` | improvisar em shell: qual ferramenta FOSS canônica usar por domínio |
-| `ORG.md`, `pipeline_release_1.0.md`, `lideranca_pipeline_release.md` | decidir quem lidera o quê na constelação bigtech, qual C-level ativar e em qual das 12 fases (GW-10) |
-| `ASSETS-LICENSE.md` | versionar, licenciar ou redistribuir asset (arte, música, som, sprite, texto de sabor, prosa in-game), na fronteira entre código e asset (GW-08, GW-25) |
-| `CHARS.md` | criar, editar ou citar personagem do jogo: inventário canônico, imutável sem aprovação do líder |
-| `PLACES.md` | criar, editar ou citar lugar do jogo: inventário canônico, imutável sem aprovação do líder |
-| `sinopse.md` | trabalho de lore, narrativa ou worldbuilding que precise do panorama canônico do mundo |
-| `AI-DISCLOSURE.md` | escrever ou revisar nota pública sobre uso de IA no projeto |
-| `OFFLINE-NOTICE.md` | escrever texto público sobre a licença e o caráter offline do jogo |
-| `THIRD-PARTY-LICENSES.md` | adicionar, remover ou documentar dependência de terceiro |
-| `TEXTREVIEW.md` | revisar ou editar o texto dos dois livros-companheiros |
-| `Standards.md` | começar: é o índice dos manuais de processo |
+| `CONTRACT.md` | writing, modifying or reviewing code (SOLID, Clean Code, C++ rules); where GW-22 diverges from it, follow GW-22 |
+| `TESTES.md` | planning or running a test, static analysis, fuzzing, sanitizer or suite audit, in strict TDD and in the five gates of GW-19 |
+| `AUDITORIAS.md` | conducting a technical audit, anchored in the five gates of GW-19 and in the data protection of GW-25 |
+| `AGILE.md` | planning cadence, waves, prioritization and backlog |
+| `DEPLOY_CHECKLIST.md` | any irreversible operation: tag, public release, save-compatibility break (GW-23) |
+| `TOOLING.md` | improvising in the shell: which canonical FOSS tool to use per domain |
+| `ORG.md`, `pipeline_release_1.0.md`, `lideranca_pipeline_release.md` | deciding who leads what in the bigtech constellation, which C-level to activate and in which of the 12 phases (GW-10) |
+| `ASSETS-LICENSE.md` | versioning, licensing or redistributing an asset (art, music, sound, sprite, flavor text, in-game prose), at the boundary between code and asset (GW-08, GW-25) |
+| `CHARS.md` | creating, editing or citing a game character: canonical inventory, immutable without the leader's approval |
+| `PLACES.md` | creating, editing or citing a game place: canonical inventory, immutable without the leader's approval |
+| `sinopse.md` | lore, narrative or worldbuilding work that needs the canonical overview of the world |
+| `AI-DISCLOSURE.md` | writing or reviewing a public note on the use of AI in the project |
+| `OFFLINE-NOTICE.md` | writing public text about the license and the offline nature of the game |
+| `THIRD-PARTY-LICENSES.md` | adding, removing or documenting a third-party dependency |
+| `TEXTREVIEW.md` | reviewing or editing the text of the two companion books |
+| `Standards.md` | starting: it is the index of the process manuals |
 
-Ao despachar subagent, inclua no prompt da task o caminho absoluto do manual, porque subagent não herda este contexto.
+When dispatching a subagent, include the absolute path of the manual in the task prompt, because a subagent does not inherit this context.
 
-## Comandos
+## Commands
 
-Siga a GW-35: rode no host o build e a suíte sem janela, com os limites da L-11 global e o trabalho pesado pelo `pesado`, e rode isolado, em contêiner ou compositor aninhado, todo teste que abre janela ou mexe no foco, no teclado ou no mouse, nunca na sessão viva do líder. Sem isolamento, relate "não executado, falta isolamento" e não rode.
+Follow GW-35: run the build and the windowless suite on the host, with the limits of the global L-11 and heavy work through `pesado`, and run in isolation, in a container or a nested compositor, every test that opens a window or touches focus, keyboard or mouse, never in the leader's live session. Without isolation, report "não executado, falta isolamento" and do not run it.
 
-- **Configure e compile:** `cmake -S . -B <dir> -G Ninja -DGUSWORLD_WERROR=ON`, depois `cmake --build <dir>`. O `-Werror` fica atrás de opção porque é o gancho do portão 1 da GW-19, e só o CI o liga.
-- **Suíte:** `ctest --test-dir <dir> --output-on-failure`. Teste o VALOR em todo passo que conta teste, nunca só o código de saída, porque `ctest -N` num build sem teste diz `Total Tests: 0` e sai com código zero.
-- **Arquivos no container:** passe-os por `tar` na entrada padrão e leia o resultado na saída padrão, porque o SELinux desta máquina está `Enforcing` e bloqueia volume do host em `container_t`, e a L-58 global manda não mexer na política.
-- **Verificar uma fatia:** extraia do blob com `git archive`, como manda a L-27 global, sem cópia de trabalho em subpasta, porque o filtro de descriptografia do `git-crypt` não resolve no worktree novo e o checkout aborta nos arquivos de `docs/_secret/`.
-- **Toolchain no container:** instale-a em segundo plano, porque a instalação estoura o limite de primeiro plano.
+- **Configure and build:** `cmake -S . -B <dir> -G Ninja -DGUSWORLD_WERROR=ON`, then `cmake --build <dir>`. The `-Werror` sits behind an option because it is the hook of gate 1 of GW-19, and only CI turns it on.
+- **Suite:** `ctest --test-dir <dir> --output-on-failure`. Test the VALUE at every step that counts tests, never only the exit code, because `ctest -N` in a build with no tests says `Total Tests: 0` and exits with code zero.
+- **Files in the container:** pass them through `tar` on standard input and read the result on standard output, because SELinux on this machine is `Enforcing` and blocks host volumes in `container_t`, and the global L-58 says not to touch the policy.
+- **Verify a slice:** extract it from the blob with `git archive`, as the global L-27 orders, with no working copy in a subfolder, because the `git-crypt` decryption filter does not resolve in the new worktree and the checkout aborts on the files of `docs/_secret/`.
+- **Toolchain in the container:** install it in the background, because the installation exceeds the foreground limit.
 
-Guard de TDD, que roda a suíte em contêiner (`C8`; desenho, números e limites no `ADR-026`):
+TDD guard, which runs the suite in a container (`C8`; design, numbers and limits in `ADR-026`):
 
-- O `.claude/tdd-guard.json` chama `bash tools/tdd/run_suite.sh`, com `timeout_sec` de 144 s, e o script roda a suíte no contêiner `gusworld-tdd-<hash16>`, nunca na sessão do líder (GW-35). Ele sai com 0 (verde), 1 (vermelho) ou 126 (não rodou); o 126 é fail-open, e a edição passa com o aviso do plugin e o do `tools/tdd/notice.py`.
-- Aqueça o contêiner com `bash tools/tdd/prepare.sh`, em segundo plano, porque com o contêiner frio o guard recebe 126.
-- Siga o protocolo de rajada combinado com a sessão `manutencao`: antes de editar C++, avise "abrindo rajada do guard" e só edite se houver vaga; no fim, avise "fechando rajada" com o pico medido. Peça o preparo frio à parte.
-- Como subagente, cite no relatório, verbatim, o aviso do guard que receber, porque o aviso de tela (`systemMessage`) não chega ao líder quando quem edita é subagente.
+- `.claude/tdd-guard.json` calls `bash tools/tdd/run_suite.sh`, with a `timeout_sec` of 144 s, and the script runs the suite in the container `gusworld-tdd-<hash16>`, never in the leader's session (GW-35). It exits with 0 (green), 1 (red) or 126 (did not run); 126 is fail-open, and the edit goes through with the plugin's warning and the one from `tools/tdd/notice.py`.
+- Warm up the container with `bash tools/tdd/prepare.sh`, in the background, because with a cold container the guard gets 126.
+- Follow the burst protocol agreed with the `manutencao` session: before editing C++, announce "abrindo rajada do guard" and only edit if there is a free slot; at the end, announce "fechando rajada" with the measured peak. Ask for the cold preparation separately.
+- As a subagent, quote in the report, verbatim, the guard warning you receive, because the on-screen warning (`systemMessage`) does not reach the leader when the editor is a subagent.
 
-Portões locais de texto, que não dependem de build: `tools/git-hooks/install.py` instala `tools/security/commit_gate.py` como gancho `commit-msg` e `tools/security/lei_zero_guard.py` como `pre-commit`; `python3 tools/security/test_commit_gate.py` e `python3 tools/security/test_lei_zero_guard.py` rodam os autotestes dos dois.
+Local text gates, which do not depend on a build: `tools/git-hooks/install.py` installs `tools/security/commit_gate.py` as the `commit-msg` hook and `tools/security/lei_zero_guard.py` as `pre-commit`; `python3 tools/security/test_commit_gate.py` and `python3 tools/security/test_lei_zero_guard.py` run the self-tests of both.
 
-Os portões de CI em `tools/ci/<portão>/` são scripts de uma responsabilidade cada: o workflow só orquestra, e cada veredicto sai de um script.
+The CI gates in `tools/ci/<portão>/` are scripts with one responsibility each: the workflow only orchestrates, and each verdict comes from a script.
 
-Antes de ler o resultado de uma execução do guard, rodar os testes de `tools/tdd/`, conferir tag contra a versão, afirmar o que um workflow de CI prova ou citar prova medida de execução, leia [`docs/claude/estado-e-comandos.md`](docs/claude/estado-e-comandos.md), seção "Comandos: o detalhe".
+Before reading the result of a guard run, running the tests of `tools/tdd/`, checking a tag against the version, stating what a CI workflow proves or citing measured proof of execution, read [`docs/claude/estado-e-comandos.md`](docs/claude/estado-e-comandos.md), section "Comandos: o detalhe".
 
-## Restrições desta máquina
+## Constraints of this machine
 
-- Compile build pesado em `/var/tmp`, com `export TMPDIR=/var/tmp`, porque `/tmp` aqui é tmpfs (sai da RAM) e o link de C++ grande falha com "no space on device".
-- Meça espaço em disco com `btrfs filesystem usage /` (sem `sudo`), lendo `Device unallocated` e o `min` de `Free (estimated)`, porque o `df` mente em btrfs.
-- Antes de rodar teste com janela, entrada ou tela, leia o detalhe do `XDG_RUNTIME_DIR` e do compositor aninhado em [`docs/claude/estado-e-comandos.md`](docs/claude/estado-e-comandos.md), seção "Teste com janela ou entrada (GW-35): o detalhe".
-- Deixe a verificação de entregável visual ao `qa-engineer`, independente de quem implementou, com o orquestrador reconferindo o relatório do QA, quando houver interface ou tela.
+- Compile a heavy build in `/var/tmp`, with `export TMPDIR=/var/tmp`, because `/tmp` here is tmpfs (it comes out of RAM) and a large C++ link fails with "no space on device".
+- Measure disk space with `btrfs filesystem usage /` (without `sudo`), reading `Device unallocated` and the `min` of `Free (estimated)`, because `df` lies on btrfs.
+- Before running a test with a window, input or screen, read the detail of `XDG_RUNTIME_DIR` and of the nested compositor in [`docs/claude/estado-e-comandos.md`](docs/claude/estado-e-comandos.md), section "Teste com janela ou entrada (GW-35): o detalhe".
+- Leave the verification of a visual deliverable to the `qa-engineer`, independent of who implemented it, with the orchestrator rechecking the QA report, when there is an interface or screen.
 
-## Pendências
+## Pending items
 
-Antes de ler, contar ou editar a tabela de pendências (`TODO.md` na raiz), leia o schema dela e os comandos que contam itens e ondas em [`docs/claude/estado-e-comandos.md`](docs/claude/estado-e-comandos.md), seção "Pendências".
+Before reading, counting or editing the pending-items table (`TODO.md` at the root), read its schema and the commands that count items and waves in [`docs/claude/estado-e-comandos.md`](docs/claude/estado-e-comandos.md), section "Pendências".
 
-## Bus entre projetos: `gusworld_ia_autocomm`
+## Bus between projects: `gusworld_ia_autocomm`
 
-Antes de ler ou escrever no bus, leia o clone, o protocolo, os slugs, o fluxo e o aviso proativo ao Gus Dragon em [`docs/claude/estado-e-comandos.md`](docs/claude/estado-e-comandos.md), seção "Bus entre projetos".
+Before reading or writing on the bus, read the clone, the protocol, the slugs, the flow and the proactive notice to Gus Dragon in [`docs/claude/estado-e-comandos.md`](docs/claude/estado-e-comandos.md), section "Bus entre projetos".

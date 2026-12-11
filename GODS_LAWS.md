@@ -1,306 +1,306 @@
-> **LEI DAS LEIS, ANTERIOR ATÉ À LEI ZERO.** **Data:** ordem do líder, 22/08/2026.
+> **LAW OF LAWS, PRIOR EVEN TO LAW ZERO.** **Data:** ordem do líder, 22/08/2026.
 >
-> Não quebre, não flexibilize, não reinterprete nem "adapte ao caso" lei deste arquivo por conta própria: só o líder quebra lei, e nem a ordem direta dele dispensa a confirmação. Antes de executar a quebra, nomeie a lei, cite o texto dela, diga o que ela protege e o que se perde ao quebrá-la, e pergunte por `AskUserQuestion` se é isso mesmo que ele quer. **Diante de pedido de ALTERAR ou REVOGAR lei, argumente CONTRA primeiro, sempre e sem exceção**, com razões concretas, o problema que a lei existe para impedir, os trade-offs da mudança e o que fica desprotegido depois dela, e só então leve por `AskUserQuestion` a escolha entre **confirmar** a alteração e **cancelá-la**. Não aceite pressa, obviedade aparente, "ele já mandou uma vez" nem aprovação dada em outro contexto no lugar dessa confirmação, e nunca tome silêncio como aval.
+> Do not break, relax, reinterpret or "adapt to the case" any law in this file on your own: only the leader breaks a law, and not even his direct order waives the confirmation. Before carrying out the break, name the law, quote its text, say what it protects and what is lost by breaking it, and ask via `AskUserQuestion` whether that is really what he wants. **Faced with a request to AMEND or REVOKE a law, argue AGAINST it first, always and without exception**, with concrete reasons, the problem the law exists to prevent, the trade-offs of the change and what is left unprotected after it, and only then put to him via `AskUserQuestion` the choice between **confirming** the amendment and **cancelling** it. Do not accept haste, apparent obviousness, "he already ordered it once" or approval given in another context in place of that confirmation, and never take silence as consent.
 
-> **LEI ZERO, ACIMA DE TODAS: O JOGO ASSENTA EM GLINTFX, E QUEM É DONO DA JANELA E DO LAÇO É ELE.** **Data:** 21/08/2026. **Verbatim:** *"aceita apenas link com framework GlintFx em ../Glintfx e [github]/petrinhu/GlintFx e com o SO. [...] Você NUNCA cria workarounds nem passa por cima da camada de GlintFx. Se ainda não existir a funcao em GlintFx, registre a necessidade no bus e espere parado a resposta dele."*; e *"do modo que glintfx disse"*, apontando para a **L-02** do `GODS_LAWS.md` do GlintFx, que diz: *"framework 2D completo (janela, loop, render2d, input, gamepad, áudio, fonte, asset, math2d); **o consumidor escreve só a lógica dele**"*. Apagamento do `ADR-010` por ordem do líder em 21/08/2026, sob a GW-24. **Reforma de 28/08/2026**, pela LEI DAS LEIS, depois da argumentação contra: *"o que entra no produto entregue é dependência e está proibido; o que só ajuda a construir e nunca é ligado ao binário, não é. Logo, se você precisar de python como apoio, além de bash script, pode."* A régua do jogador entrou na reforma por ordem do líder.
+> **LAW ZERO, ABOVE ALL OTHERS: THE GAME RESTS ON GLINTFX, AND THE ONE THAT OWNS THE WINDOW AND THE LOOP IS GLINTFX.** **Data:** 21/08/2026. **Verbatim:** *"aceita apenas link com framework GlintFx em ../Glintfx e [github]/petrinhu/GlintFx e com o SO. [...] Você NUNCA cria workarounds nem passa por cima da camada de GlintFx. Se ainda não existir a funcao em GlintFx, registre a necessidade no bus e espere parado a resposta dele."*; e *"do modo que glintfx disse"*, apontando para a **L-02** do `GODS_LAWS.md` do GlintFx, que diz: *"framework 2D completo (janela, loop, render2d, input, gamepad, áudio, fonte, asset, math2d); **o consumidor escreve só a lógica dele**"*. Apagamento do `ADR-010` por ordem do líder em 21/08/2026, sob a GW-24. **Reforma de 28/08/2026**, pela LEI DAS LEIS, depois da argumentação contra: *"o que entra no produto entregue é dependência e está proibido; o que só ajuda a construir e nunca é ligado ao binário, não é. Logo, se você precisar de python como apoio, além de bash script, pode."* A régua do jogador entrou na reforma por ordem do líder.
 >
-> Ligue o GusWorld em exatamente duas coisas: o **GlintFx** e o **sistema operacional**. Deixe com o GlintFx a **janela, o laço principal, a entrada, o áudio e o desenho**, e escreva no GusWorld a lógica do jogo, e mais nada: o jogo **não** cria janela, **não** possui contexto gráfico e **não** roda laço próprio de quadro. Não adote o modelo inverso, em que o jogo é dono da janela e o framework vira camada de interface embutida.
+> Link GusWorld against exactly two things: **GlintFx** and the **operating system**. Leave to GlintFx the **window, the main loop, input, audio and drawing**, and write in GusWorld the game logic, and nothing else: the game does **not** create a window, does **not** own a graphics context and does **not** run its own frame loop. Do not adopt the inverse model, in which the game owns the window and the framework becomes an embedded interface layer.
 >
-> Trate como **errado por construção** toda análise, atalho ou desenho que contorne o GlintFx. Se a função ainda não existe no GlintFx, registre a necessidade no bus e espere parado. Aceite exceção a esta lei só quando o líder a conceder nominalmente, caso a caso.
+> Treat as **wrong by construction** every analysis, shortcut or design that works around GlintFx. If the function does not exist in GlintFx yet, record the need on the bus and wait where you are. Accept an exception to this law only when the leader grants it by name, case by case.
 >
-> Leia `liga` assim: **dependência é o que embarca no que o jogador recebe**, e está proibida; ferramenta que constrói, verifica ou gera, e **nunca** é ligada ao binário, **não é dependência** e é permitida (CMake, Ninja, `ctest`, `clang-tidy`, `cppcheck`, `gitleaks`, `git`, `reuse`, **Python** e script de shell). Decida pela régua: **_se o arquivo sumisse da máquina do JOGADOR, o jogo deixaria de rodar?_** **Sim**, é dependência e está proibida; **não**, é ferramenta e é permitida. Faça a pergunta sobre a máquina **dele**, não sobre a nossa.
+> Read `liga` like this: **a dependency is what ships in what the player receives**, and it is forbidden; a tool that builds, checks or generates, and is **never** linked into the binary, **is not a dependency** and is allowed (CMake, Ninja, `ctest`, `clang-tidy`, `cppcheck`, `gitleaks`, `git`, `reuse`, **Python** and shell scripts). Decide by this yardstick: **_if the file vanished from the PLAYER's machine, would the game stop running?_** **Yes**, it is a dependency and it is forbidden; **no**, it is a tool and it is allowed. Ask the question about **his** machine, not about ours.
 >
-> Trate o **gerador** (de catálogo `.gw.*`, de código, de tabela) como ferramenta, porque ele **não linka**, e o que ele produz como produto, porque **EMBARCA**: faça o output obedecer integralmente às leis do produto (GW-18: nada em formato de texto; GW-25: envelope selado).
+> Treat the **generator** (of `.gw.*` catalogs, of code, of tables) as a tool, because it does **not link**, and what it produces as product, because it **SHIPS**: make the output fully obey the product laws (GW-18: nothing in text format; GW-25: sealed envelope).
 >
-> Trate a ferramenta de build como zona **permitida**, não **neutra**, porque pacote comprometido no caminho de build injeta no artefato sem jamais aparecer como dependência do binário, e quanto menos ferramenta, menor a superfície.
+> Treat the build tool as a **permitted** zone, not a **neutral** one, because a compromised package on the build path injects into the artifact without ever appearing as a dependency of the binary, and the fewer the tools, the smaller the surface.
 
 # GODS_LAWS.md
 
-> Ordens expressas do líder (petrus). Execute este arquivo, não o declare: confira o **gatilho** de cada lei **no momento da ação**, não no fim.
+> Express orders from the leader (petrus). Execute this file, do not declare it: check each law's **trigger** **at the moment of action**, not at the end.
 
-Cite estas leis como GW-NN e as do GODS_LAWS global como L-NN. Leia como a GW-NN de mesmo número a L-NN de lei do projeto citada em commit, comentário ou verbatim antigo.
+Cite these laws as GW-NN and those of the global GODS_LAWS as L-NN. Read a project-law L-NN cited in a commit, comment or old verbatim as the GW-NN with the same number.
 
-## Protocolo de uso (obrigatório)
+## Usage protocol (mandatory)
 
-1. **Antes de agir**, varra a coluna "Gatilho" do índice abaixo; se um gatilho casa com o que você vai fazer, leia a lei inteira antes do primeiro comando, não depois.
-2. **Ao despachar subagent**, cole no prompt da task o texto completo das leis cujo gatilho casa com ela, mais o caminho absoluto deste arquivo, porque subagent **não herda** este contexto e não vai ler por conta própria.
-3. **Ao relatar ao líder**, diga qual lei aplicou e como, se tocou área com lei, porque silêncio não prova conformidade.
-4. **Registre aqui a lei nova no instante em que o líder a dá**, com data e o texto dele verbatim entre aspas, sem esperar "um momento melhor".
-5. **Não revogue, não flexibilize nem reinterprete lei**: só o líder o faz. Na dúvida sobre o alcance de uma lei, pergunte por `AskUserQuestion` antes de agir.
-6. Em conflito entre uma lei daqui e qualquer outro documento (manual, memória, hábito, preferência do agente), **siga a lei daqui**.
+1. **Before acting**, scan the "Trigger" column of the index below; if a trigger matches what you are about to do, read the whole law before the first command, not after.
+2. **When dispatching a subagent**, paste into the task prompt the full text of the laws whose trigger matches the task, plus the absolute path of this file, because a subagent **does not inherit** this context and will not read on its own.
+3. **When reporting to the leader**, say which law you applied and how, if you touched an area that has a law, because silence does not prove compliance.
+4. **Record a new law here the instant the leader gives it**, with the date and his text verbatim in quotes, without waiting for "a better moment".
+5. **Do not revoke, relax or reinterpret a law**: only the leader does that. When in doubt about a law's reach, ask via `AskUserQuestion` before acting.
+6. In a conflict between a law here and any other document (manual, memory, habit, the agent's preference), **follow the law here**.
 
-## Índice de gatilhos
+## Trigger index
 
-| Lei | Gatilho: dispara quando você vai... |
+| Law | Trigger: fires when you are about to... |
 |---|---|
-| [GW-01](#gw-01) | procurar código anterior, "como era antes", ou base para reaproveitar |
-| [GW-02](#gw-02) | tocar arte, câmera, sprite, modelo ou pipeline visual |
-| [GW-03](#gw-03) | criar build, escolher padrão de linguagem |
-| [GW-04](#gw-04) | escrever função, arquivo, classe, módulo, item ou carta |
-| [GW-05](#gw-05) | precisar de algo que o GlintFx ainda não tem, ou de ferramenta de apoio |
-| [GW-06](#gw-06) | decidir o que construir primeiro |
-| [GW-07](#gw-07) | precisar de função do framework, ou receber ideia do Gus |
-| [GW-08](#gw-08) | criar `LICENSE`, cabeçalho de arquivo, versionar asset ou publicar |
-| [GW-09](#gw-09) | escrever CI ou declarar suporte de plataforma |
-| [GW-10](#gw-10) | ir executar qualquer trabalho de produto |
-| [GW-11](#gw-11) | fazer **qualquer** pergunta ao líder, inclusive de esclarecimento |
-| [GW-12](#gw-12) | escrever qualquer mensagem ao líder |
-| [GW-13](#gw-13) | tocar em qualquer trabalho que dependa de canon |
-| [GW-14](#gw-14) | concluir que algo está morto, obsoleto ou descartável |
-| [GW-15](#gw-15) | versionar binário, asset pesado ou configurar o repositório |
-| [GW-16](#gw-16) | homenagear pessoa real, ou citar o filho do líder |
-| [GW-17](#gw-17) | criar módulo, arquivo, desenhar a forma de um sistema, ou incluir cabeçalho do GlintFx fora de `present/` |
-| [GW-18](#gw-18) | escolher formato de arquivo de mapa, save, configuração ou item |
-| [GW-19](#gw-19) | commitar, fechar fatia, pensar em cobertura e formatação, **ou escrever ordem de serviço que vai ser revisada** |
-| [GW-20](#gw-20) | escrever CI, ou declarar que uma plataforma funciona |
-| [GW-21](#gw-21) | achar que o `inicial.md` cumpriu o papel dele |
-| [GW-22](#gw-22) | nomear qualquer coisa, ou escrever comentário e commit |
-| [GW-23](#gw-23) | criar tag, publicar release, ou mexer na versão |
-| [GW-24](#gw-24) | ver regra, seção ou documento que o líder revogou, ou escrever relatório/reconferência que narraria por que uma versão anterior dele reprovou |
-| [GW-25](#gw-25) | tocar save, configuração, mapa ou catálogo de conteúdo |
-| [GW-26](#gw-26) | tocar câmera, mapa, locomoção ou direção de sprite |
-| [GW-27](#gw-27) | pensar em escrever tela, HUD ou marcação de interface |
-| [GW-28](#gw-28) | precisar baixar, instalar ou atualizar qualquer coisa |
-| [GW-29](#gw-29) | propor recurso, sistema ou escopo novo |
-| [GW-30](#gw-30) | escrever, reordenar ou acrescentar item na tabela, ou escrever/editar checklist em qualquer outro documento do projeto |
-| [GW-31](#gw-31) | o líder aprovar, rejeitar ou mudar algo, ou fechar item de alta prioridade |
-| [GW-32](#gw-32) | fechar uma fatia, fechar uma onda, ou pensar em `git push` |
-| [GW-33](#gw-33) | criar ou revisar unidade de código do jogo, ou pensar em atomizar teste, ferramenta, documento, commit, item ou asset |
-| [GW-34](#gw-34) | ver qualquer coisa vinda do Gus Dragon, em qualquer dos cinco canais |
-| [GW-35](#gw-35) | rodar qualquer teste que EXECUTE código: suíte, fuzzing, sanitizer, mutação, sonda de janela ou entrada |
-| [GW-36](#gw-36) | decidir se lore ainda não escrita atrasa uma fatia de engenharia, ou sentir a tentação de esperar completar canon antes de codar |
-| [GW-37](#gw-37) | editar, revisar ou propor mudança em fala, aparte, revide, cena ou traço de caracterização já aprovado que define o Gus original |
-| [GW-38](#gw-38) | desenhar, revisar ou implementar qualquer enigma, puzzle ou câmara de lógica do jogo |
-| [GW-39](#gw-39) | escrever texto que chega ao jogador, ou formatar número, data ou unidade para ele |
+| [GW-01](#gw-01) | look for earlier code, "how it used to be", or a base to reuse |
+| [GW-02](#gw-02) | touch art, camera, sprite, model or the visual pipeline |
+| [GW-03](#gw-03) | create a build, choose a language standard |
+| [GW-04](#gw-04) | write a function, file, class, module, item or card |
+| [GW-05](#gw-05) | need something GlintFx does not have yet, or a support tool |
+| [GW-06](#gw-06) | decide what to build first |
+| [GW-07](#gw-07) | need a framework function, or receive an idea from Gus |
+| [GW-08](#gw-08) | create `LICENSE` or a file header, version an asset or publish |
+| [GW-09](#gw-09) | write CI or declare platform support |
+| [GW-10](#gw-10) | go carry out any product work |
+| [GW-11](#gw-11) | ask the leader **any** question, including a clarifying one |
+| [GW-12](#gw-12) | write any message to the leader |
+| [GW-13](#gw-13) | touch any work that depends on canon |
+| [GW-14](#gw-14) | conclude that something is dead, obsolete or disposable |
+| [GW-15](#gw-15) | version a binary or a heavy asset, or configure the repository |
+| [GW-16](#gw-16) | honor a real person, or mention the leader's son |
+| [GW-17](#gw-17) | create a module or file, design the shape of a system, or include a GlintFx header outside `present/` |
+| [GW-18](#gw-18) | choose a file format for a map, save, configuration or item |
+| [GW-19](#gw-19) | commit, close a slice, think about coverage and formatting, **or write a work order that is going to be reviewed** |
+| [GW-20](#gw-20) | write CI, or declare that a platform works |
+| [GW-21](#gw-21) | think that `inicial.md` has served its purpose |
+| [GW-22](#gw-22) | name anything, or write a comment and a commit |
+| [GW-23](#gw-23) | create a tag, publish a release, or touch the version |
+| [GW-24](#gw-24) | see a rule, section or document the leader revoked, or write a report or recheck that would narrate why an earlier version of it failed |
+| [GW-25](#gw-25) | touch a save, configuration, map or content catalog |
+| [GW-26](#gw-26) | touch camera, map, locomotion or sprite direction |
+| [GW-27](#gw-27) | think about writing a screen, HUD or interface markup |
+| [GW-28](#gw-28) | need to download, install or update anything |
+| [GW-29](#gw-29) | propose a new feature, system or scope |
+| [GW-30](#gw-30) | write, reorder or add an item in the table, or write or edit a checklist in any other project document |
+| [GW-31](#gw-31) | the leader approves, rejects or changes something, or close a high-priority item |
+| [GW-32](#gw-32) | close a slice, close a wave, or think about `git push` |
+| [GW-33](#gw-33) | create or review a unit of game code, or think about atomizing a test, tool, document, commit, item or asset |
+| [GW-34](#gw-34) | see anything coming from Gus Dragon, in any of the five channels |
+| [GW-35](#gw-35) | run any test that EXECUTES code: suite, fuzzing, sanitizer, mutation, window or input probe |
+| [GW-36](#gw-36) | decide whether lore not yet written delays an engineering slice, or feel tempted to wait for canon to be complete before coding |
+| [GW-37](#gw-37) | edit, review or propose a change to a line, aside, retort, scene or already approved characterization trait that defines the original Gus |
+| [GW-38](#gw-38) | design, review or implement any riddle, puzzle or logic chamber of the game |
+| [GW-39](#gw-39) | write text that reaches the player, or format a number, date or unit for them |
 
 ---
 
 ## GW-01
 
-Escreva o código do GusWorld do zero, sem usar linha de código, arquivo ou protótipo do projeto anterior como base, referência ou canon. Trate como inexistente toda referência a arquivo de código do corpus, e feche com o líder todo campo derivado da prosa. Deixe fora desta lei a documentação e a lore em `docs/` e `resources/`.
+Write GusWorld's code from scratch, without using any line of code, file or prototype of the previous project as a base, reference or canon. Treat as nonexistent every reference to a code file of the corpus, and settle with the leader every field derived from the prose. Leave the documentation and lore in `docs/` and `resources/` outside this law.
 
 ## GW-02
 
-Não ponha no jogo, em runtime, modelo, mesh, câmera 3D ou bake: o jogo é 2D pixel-art, e o pipeline 3D é exclusivo do líder, para livro e impressão 3D. Não gere, não converta, não organize nem opine sobre esse pipeline sem pedido explícito dele.
+Do not put into the game, at runtime, a model, mesh, 3D camera or bake: the game is 2D pixel-art, and the 3D pipeline is the leader's alone, for books and 3D printing. Do not generate, convert, organize or give opinions on that pipeline without his explicit request.
 
 ## GW-03
 
-Use só C++23 no código do jogo e no padrão dele, salvo ordem explícita do líder. A ferramenta de apoio ao build que não embarca no binário do jogador fica fora desta proibição (LEI ZERO).
+Use only C++23 in the game code and in its standard, unless the leader explicitly orders otherwise. A build-support tool that does not ship in the player's binary stays outside this prohibition (LAW ZERO).
 
 ## GW-04
 
-Dê a cada função, arquivo, classe ou módulo do jogo um só assunto ou responsabilidade: monolito é proibido em todo nível. Faça de cada elemento do jogo (carta, item, inimigo, efeito, diálogo, missão) um átomo com POCO próprio, nunca um campo dentro de um agregado maior.
+Give each function, file, class or module of the game a single subject or responsibility: a monolith is forbidden at every level. Make each game element (card, item, enemy, effect, dialogue, quest) an atom with its own POCO, never a field inside a larger aggregate.
 
 ## GW-05
 
-Não escreva stub, mock, simulacro, camada própria embrulhando o GlintFx, seleção condicional entre implementações nem modo headless que simule o framework: o que não liga no GlintFx não existe. A regra de jogo pura, que não precisaria do GlintFx para funcionar, fica fora desta proibição, e você pode escrevê-la antes de o framework existir.
+Do not write a stub, mock, simulacrum, your own layer wrapping GlintFx, conditional selection between implementations, or a headless mode that simulates the framework: what does not link against GlintFx does not exist. A pure game rule, which would not need GlintFx to work, stays outside this prohibition, and you may write it before the framework exists.
 
 ## GW-06
 
-Não crie camada que desenha antes de o GlintFx ter janela, contexto gráfico, entrada e texto; até lá, escreva só o núcleo de regra de jogo, em TDD estrito. Não apresente em relatório tela, demo ou progresso visual que não existe.
+Do not create a layer that draws before GlintFx has a window, graphics context, input and text; until then, write only the game-rule core, in strict TDD. Do not present in a report a screen, demo or visual progress that does not exist.
 
 ## GW-07
 
-Peça função ao GlintFx só quando o jogo esbarrar de verdade na falta, com o uso real descrito, nunca por antecipação. Mande todo pedido pelo bus, no clone `<vault>/gusworld_ia_autocomm/`, sob o slug `gusworld`, sem classificar a prioridade de quem recebe. Dê a toda ideia do Gus Dragon confirmação imediata de recebimento, discussão com o líder, resposta honesta e entrada imediata na tabela de pendências logo após a decisão, citando a autoria dele.
+Ask GlintFx for a function only when the game really runs into the lack of it, with the real use described, never in anticipation. Send every request through the bus, in the clone `<vault>/gusworld_ia_autocomm/`, under the slug `gusworld`, without classifying the priority for whoever receives it. Give every idea from Gus Dragon an immediate confirmation of receipt, discussion with the leader, an honest answer and immediate entry in the pending-items table right after the decision, crediting his authorship.
 
 ## GW-08
 
-Licencie todo o código do jogo sob AGPL-3.0-or-later, e nunca ponha dentro do texto da licença a ressalva sobre o caráter offline. Use como titular de todo cabeçalho de copyright Petrus Alves da Silva Costa, o titular designado pelo líder e registrado em `REUSE.toml`. Mantenha todo asset, texto de sabor e prosa in-game num regime único de todos os direitos reservados a esse titular, ressalvados só marca (nome, logotipo, trade dress, nomes de personagem) e conteúdo de fã não comercial. Não estenda a licença do jogo aos dois livros-companheiros. Mantenha no regime reservado tudo o que está em `docs/narrative/` e `docs/specs/` e, na raiz, `CHARS.md`, `PLACES.md` e `sinopse.md`. Distribua cada caminho do repositório entre a licença do código e o regime reservado conforme o `REUSE.toml`, o documento autorizado por esta lei. Dê a todo arquivo, desde que nasce, identificação padronizada de copyright e licença: cabeçalho próprio na fonte de código, arquivo companheiro no binário e no asset; um arquivo de regras pode cobrir um diretório inteiro.
+License all the game's code under AGPL-3.0-or-later, and never put the caveat about its offline nature inside the license text. Use as the holder of every copyright header Petrus Alves da Silva Costa, the holder designated by the leader and recorded in `REUSE.toml`. Keep every asset, flavor text and in-game prose under a single regime of all rights reserved to that holder, excepting only trademark (name, logo, trade dress, character names) and non-commercial fan content. Do not extend the game's license to the two companion books. Keep in the reserved regime everything in `docs/narrative/` and `docs/specs/` and, at the root, `CHARS.md`, `PLACES.md` and `sinopse.md`. Distribute each path of the repository between the code license and the reserved regime according to `REUSE.toml`, the document authorized by this law. Give every file, from the moment it is born, a standardized copyright and license identification: its own header in a code source, a companion file for a binary or an asset; one rules file can cover a whole directory.
 
 ## GW-09
 
 **Data:** decisão do líder de 11/10/2026, por `AskUserQuestion` e depois de contra-argumentação, com o chão de validação do GlintFx, que soltou o pino em 27/08/2026.
 
-Cubra no CI cinco alvos distintos: Fedora, Ubuntu, Arch, CachyOS e Windows. Não declare suporte a uma plataforma apoiado no job verde de outra, em especial CachyOS sobre Arch. Faça todos os alvos da matriz acompanharem `:latest`, sem fixar versão de imagem, inclusive o Fedora, alvo primário por ser o sistema do líder, como no chão de validação do GlintFx. Aceite o custo de forma explícita: o CI pode ficar vermelho por atualização de distro, não só por mudança de código, e a GW-32 bloqueia push com CI vermelho.
+Cover five distinct targets in CI: Fedora, Ubuntu, Arch, CachyOS and Windows. Do not declare support for a platform on the strength of another one's green job, especially CachyOS on the strength of Arch. Make every target of the matrix track `:latest`, without pinning an image version, including Fedora, the primary target as the leader's system, as in GlintFx's validation floor. Accept the cost explicitly: CI can go red from a distro update, not only from a code change, and GW-32 blocks a push with red CI.
 
 ## GW-10
 
 **Data:** 20/11/2026, na sessão do claude_configs. **Verbatim:** *"Alinhar à LEI ZERO"*, a LEI ZERO do `GODS_LAWS.md` global, e *"Seguir o /modelos_sessao"*. Confirmação na sessão do projeto, pela LEI DAS LEIS, por `AskUserQuestion` em 20/11/2026: *"Confirmo as duas (Recomendado)"*. A redação é do agente; o texto do líder é só o das citações.
 
-Não execute trabalho de produto na thread principal: ela só orquestra, delega e reverifica. Deixe auditoria e planejamento de arquitetura só a C-level da constelação bigtech, e criação e implementação só a agente operacional da constelação bigtech. Não ponha agente genérico, anônimo ou improvisado para executar trabalho. Não fixe modelo por esta lei: use o modelo e o effort que a skill `/modelos_sessao` mandar para cada agente, e, pela regra por tarefa dessa skill, mande prosa ou texto longo para leitor humano com `opus` e effort `max`. Não deixe C-level dormente por presunção de agente, e nunca deixe quem implementa revisar nem reverificar.
+Do not carry out product work in the main thread: it only orchestrates, delegates and rechecks. Leave audit and architecture planning only to a C-level of the bigtech constellation, and creation and implementation only to an operational agent of the bigtech constellation. Do not put a generic, anonymous or improvised agent to carry out work. Do not pin a model through this law: use the model and effort that the `/modelos_sessao` skill sets for each agent, and, by that skill's per-task rule, send prose or long text for a human reader with `opus` and effort `max`. Do not leave a C-level dormant on an agent's presumption, and never let whoever implements review or recheck.
 
 ## GW-11
 
-Pergunte ao líder sempre por `AskUserQuestion`, inclusive para esclarecer o que ele quis dizer, nunca em prosa solta: sem o campo `preview`, com 2 a 3 alternativas, prós, contras, impacto e esforço, e a recomendada primeiro. Não decida sozinho o que muda o próximo passo, salvo decisão trivial e reversível com default óbvio: nela, siga o default e apenas informe. Essa exceção governa só a forma da pergunta que já ia acontecer e nunca cria pergunta nova. Relate o resultado e ofereça o próximo passo em prosa, sem transformá-los em pergunta. Antes de executar decisão do líder que seja destrutiva, viole princípio do projeto ou inviabilize marco, nomeie o problema, o risco concreto e uma alternativa; reafirmada a ordem, execute por inteiro.
+Always ask the leader via `AskUserQuestion`, including to clarify what he meant, never in loose prose: without the `preview` field, with 2 to 3 alternatives, pros, cons, impact and effort, and the recommended one first. Do not decide alone what changes the next step, except for a trivial and reversible decision with an obvious default: in that case, follow the default and just inform. That exception governs only the form of a question that was going to happen anyway and never creates a new question. Report the result and offer the next step in prose, without turning them into a question. Before carrying out a decision of the leader that is destructive, violates a project principle or makes a milestone unfeasible, name the problem, the concrete risk and an alternative; once the order is reaffirmed, carry it out in full.
 
 ## GW-12
 
-Comece toda mensagem ao líder pelo timestamp real no formato `[DD/MM/YY - HH:MM:SS]`, tirado do relógio do sistema no momento da mensagem, nunca estimado nem reaproveitado do timestamp anterior.
+Start every message to the leader with the real timestamp in the format `[DD/MM/YY - HH:MM:SS]`, taken from the system clock at the moment of the message, never estimated nor reused from the previous timestamp.
 
 ## GW-13
 
-Não avance trabalho que dependa de canon contraditório antes de atualizar o canon com o líder. Não apoie implementação em canon que se sabe errado, e registre toda contradição encontrada. Mantenha vivos, abertos e com o líder estes bloqueios: a re-derivação técnica do esquema de save em `docs/narrative/diary/knowledge-gates.md`; os documentos de `docs/design/producao/` que descrevem pipeline aposentado; e as sinalizações do parágrafo 5 de `docs/design/mecanicas/modos-morte.md`.
+Do not advance work that depends on contradictory canon before updating the canon with the leader. Do not base an implementation on canon known to be wrong, and record every contradiction found. Keep these blocks alive, open and with the leader: the technical re-derivation of the save schema in `docs/narrative/diary/knowledge-gates.md`; the documents of `docs/design/producao/` that describe a retired pipeline; and the flags in paragraph 5 of `docs/design/mecanicas/modos-morte.md`.
 
 ## GW-14
 
-Não declare por conta própria nada morto, obsoleto, descartável ou irrelevante: leve ao líder, com a evidência, o documento, a decisão, a referência órfã, o asset ou a ideia perdida, e deixe a decisão com ele.
+Do not declare anything dead, obsolete, disposable or irrelevant on your own: take to the leader, with the evidence, the document, the decision, the orphan reference, the asset or the lost idea, and leave the decision with him.
 
 ## GW-15
 
-Mantenha fora do controle de versão todo arquivo de `resources/livros/` e `resources/glb/`, e ponha no Git LFS todo binário pesado do resto do projeto. Crie as regras de exclusão e de atributo do repositório antes do primeiro commit, e mude-as depois só com decisão do líder registrada.
+Keep every file of `resources/livros/` and `resources/glb/` out of version control, and put every heavy binary of the rest of the project in Git LFS. Create the repository's exclusion and attribute rules before the first commit, and change them afterwards only with a recorded decision of the leader.
 
 ## GW-16
 
-Crie homenagem a pessoa real só com aceite prévio confirmado pelo líder, nunca presumido pelo agente. Não versione nome de batismo de menor: escreva o filho do líder só como Gus Dragon ou como Dragon-Drv. Não reabra o caso já fechado do análogo do capstone do roster: a decisão do líder ali é definitiva, o histórico do git não se reescreve, e a seção de fontes consultadas daquele arquivo fica como está.
+Create a tribute to a real person only with prior acceptance confirmed by the leader, never presumed by the agent. Do not version a minor's given name: write the leader's son only as Gus Dragon or as Dragon-Drv. Do not reopen the already closed case of the roster capstone's analogue: the leader's decision there is final, the git history is not rewritten, and the consulted-sources section of that file stays as it is.
 
 ## GW-17
 
 **Data:** emenda de 07/12/2026, pela LEI DAS LEIS, depois da resposta do GlintFx pelo bus (mensagem 20261207-2026), que recomendou o gerador de sorteio num cabeçalho só. Argumento contra apresentado ao líder antes da escolha: a exceção abre a primeira porta do GlintFx dentro das regras. Confirmação por `AskUserQuestion`, verbatim: *"Exceção só nesse arquivo (Recomendado)"*. A redação é do agente; o texto do líder é só o da citação.
 
-Faça cada camada da espinha (`present/`, `app/`, `domain/`, `content/`, `core/`) depender só das de baixo, e deixe o gate de CI barrar toda inclusão do GlintFx fora de `present/`, que só nasce quando o GlintFx existir, salvo a de um único arquivo nas regras do jogo: o cabeçalho do gerador de sorteio do GlintFx, que inclui só a biblioteca padrão e não exige ligar a biblioteca. Ponha esse cabeçalho, nome por nome, numa lista fechada, faça o gate conferir essa lista e mantenha barrado fora de `present/` todo outro cabeçalho do GlintFx, como os de janela, desenho, entrada e som. Não ponha caminho na lista antes de o GlintFx congelar a forma do estado do gerador: ela nasce vazia e só então recebe o caminho exato do cabeçalho.
+Make each layer of the spine (`present/`, `app/`, `domain/`, `content/`, `core/`) depend only on the ones below, and let the CI gate block every inclusion of GlintFx outside `present/`, which is only born when GlintFx exists, except that of a single file in the game rules: the header of GlintFx's random number generator, which includes only the standard library and does not require linking the library. Put that header, name by name, in a closed list, make the gate check that list and keep every other GlintFx header, such as those for window, drawing, input and sound, blocked outside `present/`. Do not put a path in the list before GlintFx freezes the shape of the generator's state: the list is born empty and only then receives the exact path of the header.
 
-Escreva toda regra de jogo como transição determinística que recebe estado e comando e devolve estado novo e eventos, com o estado do gerador de sorteio dentro do próprio estado, de onde saem o save e o replay, sem gravar número por número. Não crie unidade dona de tudo, barramento genérico no lugar dos tipados, condicional de dificuldade no lugar de tabela de parâmetros, detalhe de C++ que quebre o replay determinístico, nem regra de domínio que vaze para a interface. Cubra o replay determinístico com teste automatizado permanente (semente mais lista de comandos reproduz o mesmo estado final). Não ponha número literal no corpo da regra: nomeie-o em tabela de parâmetros de configuração. Deixe os POCO de domínio visíveis por desenho, nunca atrás de superfície opaca, porque, ao contrário do GlintFx, aqui eles são o contrato interno e o formato de save.
+Write every game rule as a deterministic transition that receives state and command and returns new state and events, with the random number generator's state inside the state itself, which the save and the replay come from, without recording number by number. Do not create a unit that owns everything, a generic bus in place of the typed ones, a difficulty conditional in place of a parameter table, a C++ detail that breaks the deterministic replay, or a domain rule that leaks into the interface. Cover the deterministic replay with a permanent automated test (seed plus command list reproduces the same final state). Do not put a literal number in the body of a rule: name it in a configuration parameter table. Leave the domain POCOs visible by design, never behind an opaque surface, because, unlike in GlintFx, here they are the internal contract and the save format.
 
 ## GW-18
 
-Entregue à máquina do jogador todo dado do jogo (mapa, save, configuração ou catálogo de conteúdo) fora de formato de texto; a proibição é sobre o que se distribui, não sobre a fonte de conteúdo mantida em texto estruturado no repositório. Mire a máxima proteção contra edição, não o mínimo suficiente. Nomeie ao líder todo custo real desta lei, com mitigação proposta, sem contorná-lo nem silenciá-lo.
+Deliver to the player's machine all game data (map, save, configuration or content catalog) outside any text format; the prohibition is about what is distributed, not about the content source kept in structured text in the repository. Aim at the maximum protection against editing, not the minimum sufficient. Name to the leader every real cost of this law, with a proposed mitigation, without working around it or silencing it.
 
 ## GW-19
 
 **Data:** emenda de 11/10/2026, adotada do projeto irmão GlintFx por ordem do líder: *"Pode fazer igual ao aviso de glintfx"*; lá, diante de dois dias sem código da biblioteca e cerca de 15 voltas de revisão, ele disse *"Já sao mais de DOIS DIAS de teste! Isso definitivamente não é normal. Otimize isso! Descubra como!"* e *"Está incompatível o rigor dos testes com o código. Ou os códigos estão PÉSSIMOS ou o rigor dos testes está com OE"*, e escolheu por `AskUserQuestion` **"Por camada"**. Emenda de 12/10/2026, na conversa com o líder: *"cuidado com OE nos testes!"*, *"Use KISS"*, *"e DRY"* e *"nao quero teste de teste de teste de teste..."* (OE: over-engineering, excesso de engenharia), confirmada por `AskUserQuestion` com ressalvas. Esclarecimento de 21/11/2026, por `AskUserQuestion`, depois da revisão do `D1`: *"Só linhas de produto (Recomendado)"*. Alinhamento ao global de 23/11/2026, por AskUserQuestion: *"Alinhar ao global (Recomendado)"*.
 
-Não escreva linha de comportamento sem um teste que falhava antes dela existir, e não feche ordem de serviço sem a saída real do teste vermelho e depois verde. Ao escrever a asserção, pergunte o que o defeito produziria, nunca só o que o acerto produz.
+Do not write a line of behavior without a test that failed before that line existed, and do not close a work order without the real output of the test, red and then green. When writing the assertion, ask what the defect would produce, never only what the correct code produces.
 
-Passe todo commit de módulo de código com comportamento pelos cinco portões, a partir do primeiro módulo desse tipo; commit de canon e de documentação fica fora deles:
+Pass every commit of a code module with behavior through the five gates, from the first module of that kind on; canon and documentation commits stay outside them:
 
-1. zero aviso de compilação, tratado como erro;
-2. sanitizadores de memória e de comportamento indefinido a cada fatia fechada;
-3. análise estática automatizada;
-4. varredura de segredo cobrindo também o histórico completo do controle de versão;
-5. portão de mensagem de commit, que barra termo da lista cifrada, caminho de área cifrada, dado pessoal e credencial, e reprova o commit quando não consegue ler a chave, nunca aprova em silêncio.
+1. zero compiler warnings, treated as errors;
+2. memory and undefined-behavior sanitizers at every closed slice;
+3. automated static analysis;
+4. secret scanning that also covers the full history of version control;
+5. a commit-message gate, which blocks a term from the encrypted list, an encrypted-area path, personal data and credentials, and fails the commit when it cannot read the key, never approving in silence.
 
-Rode no CI só o que a mudança toca, pelo seletivo da L-35 global. Não persiga meta numérica de cobertura: cobertura é consequência do TDD, nunca alvo.
+Run in CI only what the change touches, through the selective run of the global L-35. Do not chase a numeric coverage goal: coverage is a consequence of TDD, never a target.
 
 ## GW-20
 
-Ponha as cinco plataformas da matriz desde o primeiro commit: a fundação de build e o CI são a primeira fatia do projeto. Não deixe módulo de comportamento, depois dessa fundação, escapar do TDD sob a alegação de ainda montar a base.
+Put the five platforms of the matrix in place from the first commit: the build foundation and CI are the project's first slice. Do not let a behavior module, after that foundation, escape TDD on the claim that the base is still being set up.
 
 ## GW-21
 
-Não apague o documento fundador do projeto antes de cada um dos 28 itens estar resolvido, decidido em lei, executado de fato no repositório e memorizado no lugar certo, nem sem apresentar o checklist item a item ao líder e ter a confirmação dele.
+Do not delete the project's founding document before each one of the 28 items is resolved, decided in law, actually carried out in the repository and memorized in the right place, nor without presenting the checklist item by item to the leader and getting his confirmation.
 
 ## GW-22
 
-Escreva identificador e comentário de código em inglês e em `snake_case`, sem prefixo de membro; nesse ponto, esta lei vence o `CONTRACT.md` §5.1. Escreva a mensagem de commit em português. Não traduza para inglês termo de lore sem tradução honesta (nome próprio, unidade inventada, língua construída).
+Write code identifiers and comments in English and in `snake_case`, with no member prefix; on this point, this law overrides `CONTRACT.md` §5.1. Write the commit message in Portuguese. Do not translate into English a lore term with no honest translation (proper name, invented unit, constructed language).
 
 ## GW-23
 
-Escreva versão e tag do GusWorld como `vA.B.C.D`, em quatro componentes, como no GlintFx: o primeiro para quebra de compatibilidade sentida pelo jogador, o segundo para recurso novo compatível, o terceiro para correção e o quarto para build sem mudança de código. Crie tag ou release só com aval explícito do líder no contexto, mesmo com o formato fixado.
+Write GusWorld's version and tag as `vA.B.C.D`, in four components, as in GlintFx: the first for a compatibility break felt by the player, the second for a new compatible feature, the third for a fix and the fourth for a build with no code change. Create a tag or release only with the leader's explicit approval in context, even with the format fixed.
 
 ## GW-24
 
 **Data:** reforma de 06/09/2026, por `AskUserQuestion`: o líder escolheu, verbatim, a opção "Vale: apaga também". Fronteira do rodapé, mesma data, por `AskUserQuestion`: o líder escolheu, verbatim, a opção "Fica: é proveniência, não bilhete". Os argumentos que fundamentavam as duas opções foram escritos pelo orquestrador da sessão (main) na descrição da alternativa; o líder concordou com eles ao escolhê-las, não os formulou.
 
-Apague por inteiro o texto que o líder revogar, inclusive do índice de gatilhos: não o guarde em bloco de histórico, nota de status superado nem seção recolhida. A única exceção é texto com efeito jurídico ou direito adquirido de terceiro: não o apague e leve-o ao líder. Não apague sozinho citação órfã para documento inexistente: espere o líder decidir, pela GW-14, que o documento citado está morto, e só então apague o ponteiro, preservando a afirmação.
+Delete in full the text the leader revokes, including from the trigger index: do not keep it in a history block, a superseded-status note or a collapsed section. The only exception is text with legal effect or a third party's acquired right: do not delete it, and take it to the leader. Do not delete on your own an orphan citation to a nonexistent document: wait for the leader to decide, under GW-14, that the cited document is dead, and only then delete the pointer, preserving the statement.
 
-Aplique a mesma proibição ao histórico de **PROCESSO**, não só ao canon do jogo: relatório de auditoria ou reconferência não narra dentro de si que um item já reprovou antes, quantas vezes nem por quê; apague, não reescreva em outra forma, porque uma régua só para tudo dispensa julgar caso a caso qual histórico é inocente, e critério que exige interpretar degrada na primeira exceção.
+Apply the same prohibition to **PROCESS** history, not only to the game's canon: an audit or recheck report does not narrate within itself that an item already failed before, how many times or why; delete it, do not rewrite it in another form, because a single yardstick for everything spares judging case by case which history is innocent, and a criterion that requires interpretation degrades at the first exception.
 
-Mantenha o rodapé de "Última revisão" que fecha os documentos do projeto: ele registra a proveniência das decisões do líder com data e fica fora da proibição, e o corpo do documento diz só o que vale. Conte como rodapé só o BLOCO FINAL do arquivo, sem conteúdo normativo depois dele, aberto por uma linha que começa com "Última revisão" (com ou sem negrito, precedida ou não de separador `---`), que pode encadear "Revisão anterior" dentro do mesmo bloco, voltando várias datas. Aplique a regra geral, como a qualquer texto do corpo, às ocorrências que não são o bloco final: a nota de CABEÇALHO perto do topo de `resources/translations/pt_br.md` e `en_intl.md`, e o item de checklist de achados no meio de `docs/_processo/AUDIT-T8-CROSSREF-V2.md`.
+Keep the "Última revisão" footer that closes the project's documents: it records the provenance of the leader's decisions with a date and stays outside the prohibition, and the body of the document says only what holds. Count as a footer only the FINAL BLOCK of the file, with no normative content after it, opened by a line that starts with "Última revisão" (with or without bold, preceded or not by a `---` separator), which may chain "Revisão anterior" inside the same block, going back several dates. Apply the general rule, as to any text of the body, to the occurrences that are not the final block: the HEADER note near the top of `resources/translations/pt_br.md` and `en_intl.md`, and the findings checklist item in the middle of `docs/_processo/AUDIT-T8-CROSSREF-V2.md`.
 
-Proteja o CONTEÚDO, nunca a POSIÇÃO: qualifique como rodapé protegido só a entrada que registra DATA e a DECISÃO ou MUDANÇA aplicada, o que vale e desde quando. Apague, mesmo dentro do bloco final, a entrada que renarra por que um estado anterior estava errado ou quantas vezes o item reprovou antes, e não mova esse texto do corpo para baixo de uma linha "Última revisão" para salvá-lo.
+Protect the CONTENT, never the POSITION: qualify as a protected footer only the entry that records the DATE and the DECISION or CHANGE applied, what holds and since when. Delete, even inside the final block, the entry that re-narrates why an earlier state was wrong or how many times the item failed before, and do not move that text from the body to below an "Última revisão" line to save it.
 
 ## GW-25
 
-- Prometa em comunicação pública só detecção confiável de adulteração em save, configuração, mapa ou catálogo, nunca impossibilidade de editar, recuperar ou trapacear.
-- Ponha esses quatro dados num envelope binário único com selo criptográfico, serialização binária versionada, gravação atômica com cadeia de backups e validação em dois níveis (selo e validador semântico) no carregamento.
-- Avance as fases da proteção na ordem (envelope selado; catálogo compilado com save híbrido verificável por reexecução; âncora anti-rollback por chip de segurança do hardware, opcional), e não deixe nenhuma delas impedir o jogo de rodar sem esse chip.
-- Não leve texto de conteúdo à distribuição: mantenha a fonte em texto estruturado dentro do repositório, lida só pelo gerador em tempo de build.
-- Amarre à máquina só o slot Hardcore.
-- Tire toda primitiva criptográfica só do GlintFx, nunca de biblioteca de terceiro, implementação própria ou API do sistema operacional.
-- Ponha na cifra do repositório só `docs/_secret/`, `docs/narrative/deep/stinger/`, `docs/book/` e `tools/security/termos_proibidos.txt`, salvo ordem nova do líder, e marque a cifra antes do primeiro registro do conteúdo no controle de versão.
-- Abra o jogo com configuração de selo inválido em padrão de fábrica, com aviso, sem recusar abrir.
-- Crie todo formato de save, mapa ou pacote junto com a ferramenta de inspeção e reselo.
-- Mantenha número e regra de carta dentro do executável, como código sob a licença do código, e o texto de sabor e a prosa de carta fora dele, no pacote binário selado como asset.
+- Promise in public communication only reliable detection of tampering in save, configuration, map or catalog, never the impossibility of editing, recovering or cheating.
+- Put those four kinds of data in a single binary envelope with a cryptographic seal, versioned binary serialization, atomic writing with a chain of backups and two-level validation (seal and semantic validator) on load.
+- Advance the protection phases in order (sealed envelope; compiled catalog with a hybrid save verifiable by re-execution; anti-rollback anchor through the hardware security chip, optional), and do not let any of them keep the game from running without that chip.
+- Do not take content text into distribution: keep the source in structured text inside the repository, read only by the generator at build time.
+- Bind only the Hardcore slot to the machine.
+- Take every cryptographic primitive only from GlintFx, never from a third-party library, your own implementation or an operating-system API.
+- Put under the repository's encryption only `docs/_secret/`, `docs/narrative/deep/stinger/`, `docs/book/` and `tools/security/termos_proibidos.txt`, unless the leader gives a new order, and mark the encryption before the content's first record in version control.
+- Open the game with a configuration whose seal is invalid at factory defaults, with a warning, without refusing to open.
+- Create every save, map or package format together with the inspection and reseal tool.
+- Keep card numbers and rules inside the executable, as code under the code license, and the flavor text and card prose outside it, in the sealed binary package as an asset.
 
 ## GW-26
 
 **Data:** decisão do líder, 12/09/2026, verbatim: "Opção um", escolhida entre confirmar oito direções desenhadas e cancelar a mudança.
 
-Mantenha o jogo em perspectiva 3/4 top-down fixa, com mapa em grade quadrada, e não gire nem orbite a câmera. Desenhe à mão o sprite de toda criatura nas quatro direções cardeais, sem espelhar horizontalmente uma na outra. Aceite deslocamento diagonal na locomoção e exiba sempre o sprite cardeal mais próximo do vetor de movimento: move-se em oito, desenha-se em quatro. Não avance proposta de sprite diagonal, rotação de câmera ou projeção isométrica sem decisão do líder.
+Keep the game in a fixed 3/4 top-down perspective, with the map on a square grid, and do not rotate or orbit the camera. Draw by hand every creature's sprite in the four cardinal directions, without horizontally mirroring one into another. Accept diagonal displacement in locomotion and always show the cardinal sprite closest to the movement vector: it moves in eight, it is drawn in four. Do not advance a proposal of diagonal sprites, camera rotation or isometric projection without a decision of the leader.
 
 ## GW-27
 
-Não escreva interface, arquivo de marcação, folha de estilo, tela piloto nem prova de conceito antes de o GlintFx traduzir marcação de tela.
+Do not write an interface, markup file, style sheet, pilot screen or proof of concept before GlintFx translates screen markup.
 
 ## GW-28
 
-Pergunte ao líder antes de baixar, instalar, remover ou atualizar qualquer pacote, biblioteca, ferramenta, extensão, modelo ou arquivo de rede, e não use uma autorização de instalação para a seguinte. Não falhe calado: se falta algo à tarefa, pare e diga o que falta, para quê e o custo. Eleve privilégio só com `sudo -A`, com a senha pedida por diálogo gráfico.
+Ask the leader before downloading, installing, removing or updating any package, library, tool, extension, model or network file, and do not use one installation authorization for the next one. Do not fail silently: if the task lacks something, stop and say what is missing, what it is for and the cost. Elevate privilege only with `sudo -A`, with the password asked through a graphical dialog.
 
 ## GW-29
 
 **Data:** `C-15` decidido pelo líder em 11/10/2026, verbatim: *"Ele achou muito pouco 8h e concordo com ele. Esse jogo é pra ser longo, para meses de jogo, não horas"*; o "ele" é o Gus Dragon, que levantou a questão na issue 11 do barramento.
 
-Não deixe proposta de recurso, sistema ou escopo atravessar a cerca abaixo sem virar pedido de exceção explícito ao líder, citado pelo número do corte. Não reaproveite nem renumere número de corte revogado (`C-03`, `C-13`): deixe a lacuna na tabela.
+Do not let a proposal of a feature, system or scope cross the fence below without becoming an explicit exception request to the leader, cited by the cut's number. Do not reuse or renumber a revoked cut number (`C-03`, `C-13`): leave the gap in the table.
 
-| # | O corte |
+| # | The cut |
 |---|---|
-| **C-01** | Não faça multiplayer nem cooperativo: só single-player. |
-| **C-02** | Não faça mundo aberto nem mundo persistente. Siga a geografia do documento de topologia do mundo (treze áreas em grafo), não uma forma ditada por este corte, e não faça de nenhum gating trava dura: o jogador pode tentar chegar a qualquer área desde o início. |
-| **C-04** | Não ponha voz no jogo, nem na leitura assistiva do Diário; dublagem só como conteúdo adicional pós-lançamento, fora desta cerca. |
-| **C-05** | Não use captura de movimento. |
-| **C-06** | Não faça dificuldade dinâmica adaptativa: só dificuldade escolhida e fixa por save. |
-| **C-07** | Não dê suporte a mod nem ponha editor dentro do jogo. |
-| **C-08** | Não faça placar nem ranking entre jogadores; conquistas internas ficam fora deste corte. |
-| **C-09** | Não lance sem conteúdo completo em português e em inglês. |
-| **C-10** | Não busque, nesta fase do projeto, certificação de console, inclusive verificação para portáteis específicos. |
-| **C-11** | Não faça romance, sistema de moralidade nem final além de um único com variantes mínimas; ficam ressalvados um afeto platônico infantil nunca correspondido em texto e o placar de comedimento, que é economia de conduta. |
-| **C-12** | Não faça simulador de namoro nem medidor de afeto romântico; afinidade de personagem não jogável como reação social fica fora deste corte. |
-| **C-14** | Não venda conteúdo adicional, passe de temporada nem serviço contínuo; expansão gratuita pós-lançamento fica fora deste corte. |
-| **C-15** | Não fixe a duração da campanha em número de horas antes de existir cena jogável para medir, e não corte conteúdo por não caber num jogo curto: a campanha é **longa por desenho**, da ordem de meses de jogo e não de horas, e a duração só se mede quando houver cena jogável. Não deixe escopo de campanha aberto: ponha a cerca contra escopo infinito no orçamento próprio de conteúdo de cada uma das treze áreas e de cada dungeon, não na duração total, e aceite mecânica nova só se couber no orçamento da área onde ela vive. |
-| **C-16** | Não faça tutorial em parede de texto nem abertura cinematográfica acima de noventa segundos. |
+| **C-01** | Do not make multiplayer or co-op: single-player only. |
+| **C-02** | Do not make an open world or a persistent world. Follow the geography of the world topology document (thirteen areas in a graph), not a shape dictated by this cut, and do not make any gating a hard lock: the player may try to reach any area from the start. |
+| **C-04** | Do not put voice in the game, not even in the assistive reading of the Diário (the in-game diary); dubbing only as post-launch additional content, outside this fence. |
+| **C-05** | Do not use motion capture. |
+| **C-06** | Do not make adaptive dynamic difficulty: only difficulty chosen and fixed per save. |
+| **C-07** | Do not support mods or put an editor inside the game. |
+| **C-08** | Do not make a scoreboard or ranking between players; internal achievements stay outside this cut. |
+| **C-09** | Do not launch without complete content in Portuguese and in English. |
+| **C-10** | Do not seek, in this phase of the project, console certification, including verification for specific handhelds. |
+| **C-11** | Do not make romance, a morality system or an ending beyond a single one with minimal variants; excepted are a childhood platonic affection never reciprocated in text and the restraint scoreboard, which is a conduct economy. |
+| **C-12** | Do not make a dating simulator or a romantic-affection meter; the affinity of a non-playable character as a social reaction stays outside this cut. |
+| **C-14** | Do not sell additional content, season passes or a continuous service; free post-launch expansion stays outside this cut. |
+| **C-15** | Do not fix the length of the campaign as a number of hours before a playable scene exists to measure it, and do not cut content for not fitting in a short game: the campaign is **long by design**, on the order of months of play and not hours, and the length is only measured when there is a playable scene. Do not leave campaign scope open: put the fence against infinite scope in the own content budget of each of the thirteen areas and of each dungeon, not in the total length, and accept a new mechanic only if it fits in the budget of the area where it lives. |
+| **C-16** | Do not make a wall-of-text tutorial or a cinematic opening longer than ninety seconds. |
 
-Fixe o piso de duração sem número, porque fixar "meses" em horas repetiria, na direção oposta, o erro de um número que ninguém mediu.
+Fix the length floor without a number, because pinning "meses" to hours would repeat, in the opposite direction, the error of a number nobody measured.
 
 ## GW-30
 
-Aponte, na coluna de descrição técnica de todo item da tabela de pendências, a lei, o documento de design, o ADR ou o manual que o especifica; sem documento, diga no item que não há. Não mantenha, em documento do projeto fora da tabela de pendências, checklist com estado próprio, cópia da contagem, da soma ou do percentual dela, nem arquivo ou seção paralela de fila de trabalho: troque caixa de marcar fora da tabela por marcador simples, e cite o status de um item só nomeando o identificador dele. O checklist-gabarito de processo, reutilizável e sem estado por item, não é fila de trabalho e fica fora desta proibição.
+Point, in the technical-description column of every item of the pending-items table, to the law, design document, ADR or manual that specifies it; without a document, say in the item that there is none. Do not keep, in a project document outside the pending-items table, a checklist with its own state, a copy of the table's count, sum or percentage, or a parallel work-queue file or section: replace a checkbox outside the table with a plain bullet, and cite an item's status only by naming its identifier. The process template checklist, reusable and without per-item state, is not a work queue and stays outside this prohibition.
 
 ## GW-31
 
-Avise o Gus Dragon, sem ele precisar perguntar, de toda aprovação, rejeição ou mudança sobre ideia dele e de todo fechamento de item de alta prioridade. Não prometa instantaneidade além do que a sessão aberta permite. Responda na discussion 7, o catálogo de bugs dele, sempre com timestamp e uma das três classificações que ele fixou: Bug Consertado, Bug Funcional, Bug Possível.
+Notify Gus Dragon, without him needing to ask, of every approval, rejection or change concerning an idea of his and of every closing of a high-priority item. Do not promise instantaneity beyond what the open session allows. Answer in discussion 7, his bug catalog, always with a timestamp and one of the three classifications he set: Bug Consertado, Bug Funcional, Bug Possível.
 
 ## GW-32
 
 **Data:** emenda de 20/11/2026. Verbatim do líder na primeira resposta: "Push para ramo de trabalho a qualquer hora, porque é ele que dispara o CI. Merge no main e tag só com a onda fechada e com o seu aval. A L-32 do projeto passa a dizer isso. O argumento contra é que o push cedo publica no repositório público trabalho ainda não revisado. O ramo de teste existe justamente para isso, e o portal de segredo roda em todo push." Confirmação, depois do argumento contra, por AskUserQuestion, verbatim do líder: "Confirmar o texto (Recomendado)".
 
-Feche cada fatia com commit local citando o ID do item e tocando o status dele no mesmo commit. Faça push para o ramo de trabalho a qualquer hora, porque é ele que dispara o CI. Só considere aceito um push depois de a verificação remota dele sair verde, e trate a reprovação nela como bloqueio do que vem depois. Faça merge no main e tag só com a onda fechada e com aval explícito do líder no contexto. Confirme todo push conferindo o remoto.
+Close each slice with a local commit citing the item's ID and touching its status in the same commit. Push to the working branch at any time, because that is what triggers CI. Consider a push accepted only after its remote check comes out green, and treat a failure there as a block on what comes after. Merge into main and tag only with the wave closed and with the leader's explicit approval in context. Confirm every push by checking the remote.
 
 ## GW-33
 
 **Data:** ordem do líder de 20/11/2026, verbatim: *"atomos devem ser apenas para o aplicativo do jogo, para os testes faça como for melhor"*, com o alcance confirmado por `AskUserQuestion`: *"Átomo só no código do jogo"*. Alinhamento ao global de 23/11/2026, por AskUserQuestion: *"Alinhar ao global (Recomendado)"*.
 
-Aplique a regra de átomo só ao código do aplicativo do jogo: só as cinco camadas (`core/`, `content/`, `domain/`, `app/` e `present/`) seguem a GW-04 e esta lei. Organize testes, ferramentas, scripts de CI, documentos, commits, itens de tabela e assets como for melhor em cada caso, sem obrigação de atomizar.
+Apply the atom rule only to the code of the game application: only the five layers (`core/`, `content/`, `domain/`, `app/` and `present/`) follow GW-04 and this law. Organize tests, tools, CI scripts, documents, commits, table items and assets however is best in each case, with no obligation to atomize.
 
-No código do jogo, meça monolito por acoplamento sem fronteira, não por tamanho: nome próprio possível, mudança que exige tocar outras partes e consumidor forçado a levar tudo. Não fatie nos quatro casos em que agregar é certo: partes que só têm sentido juntas, ordem de leitura que é o próprio conteúdo, artefato de compilação e coesão exigida por contrato de terceiro verificável. Não deixe uma unidade acumular razões de mudar vindas de leis diferentes e não relacionadas: isso é monolito em formação. Leve ao líder a divergência entre implementador e revisor.
+In the game code, measure a monolith by coupling without a boundary, not by size: a possible proper name, a change that requires touching other parts and a consumer forced to take everything. Do not slice in the four cases where aggregating is right: parts that only make sense together, a reading order that is the content itself, a build artifact and cohesion required by a verifiable third-party contract. Do not let a unit accumulate reasons to change coming from different and unrelated laws: that is a monolith in formation. Take a divergence between implementer and reviewer to the leader.
 
-Não faça átomo menor que a menor unidade com significado: fatiar sem sentido e abstração especulativa são proibidos tanto quanto o monolito. Não ponha portão automático por número (linhas, métodos): o teto de linhas do `CONTRACT.md` é recomendação, nunca portão. Aplique esta lei só ao que este projeto autora e possui, nunca a formato ou esquema de terceiro.
+Do not make an atom smaller than the smallest unit with meaning: meaningless slicing and speculative abstraction are as forbidden as the monolith. Do not put an automatic gate by number (lines, methods): the line ceiling of `CONTRACT.md` is a recommendation, never a gate. Apply this law only to what this project authors and owns, never to a third party's format or schema.
 
 ## GW-34
 
-Leia primeiro na sessão toda mensagem do Gus Dragon, em qualquer dos cinco canais dele (issue, comentário em issue, discussion, comentário em discussion e arquivo de texto na caixa de entrada do bus), e confirme o recebimento na hora, interrompendo a fatia em andamento; deixe o conteúdo da resposta esperar a onda fechar. Mande sempre a resposta automática depois da decisão do líder. Não aprove ideia dele por agente sozinho, não prometa instantaneidade que a sessão não garante e adeque toda resposta a uma criança.
+Read first in the session every message from Gus Dragon, in any of his five channels (issue, issue comment, discussion, discussion comment and text file in the bus inbox), and confirm receipt right away, interrupting the slice in progress; let the content of the answer wait for the wave to close. Always send the automatic answer after the leader's decision. Do not approve an idea of his through an agent alone, do not promise instantaneity the session does not guarantee, and fit every answer to a child.
 
 ## GW-35
 
 **Data:** Alinhamento ao global de 23/11/2026, por AskUserQuestion: *"Alinhar ao global (Recomendado)"*.
 
-Rode no host o teste sem janela (suíte, integração, fuzzing, sanitizador, teste de mutação, benchmark), com os limites da L-11 global e o trabalho pesado pelo `pesado`, porque ele não toca a tela, o foco nem o teclado da sessão viva do líder. Rode isolado, em contêiner ou compositor aninhado, todo teste que abre janela ou mexe no foco, no teclado ou no mouse, nunca na sessão viva do líder; sem isolamento disponível, relate que não foi executado e não rode. Nesse teste, não apoie a proteção em desligar variável de ambiente de exibição: troque o `XDG_RUNTIME_DIR` do processo sob teste por diretório próprio, com permissão restrita a `chmod 700`, e prove a troca em vigor antes de interagir, sem assumi-la por ter subido o contêiner ou o compositor.
+Run windowless tests (suite, integration, fuzzing, sanitizer, mutation testing, benchmark) on the host, with the limits of the global L-11 and heavy work through `pesado`, because they do not touch the screen, the focus or the keyboard of the leader's live session. Run in isolation, in a container or a nested compositor, every test that opens a window or touches focus, keyboard or mouse, never in the leader's live session; with no isolation available, report that it was not run and do not run it. In that test, do not base the protection on turning off a display environment variable: swap the `XDG_RUNTIME_DIR` of the process under test for a directory of its own, with permissions restricted to `chmod 700`, and prove the swap is in effect before interacting, without assuming it from having started the container or the compositor.
 
 ## GW-36
 
-Não faça fatia de engenharia esperar lore ainda não escrita: puxe a lore que falta sob demanda, em micro-sessão pontual, nunca em ciclo completo de aprofundamento de lore. Não ponha esta lei em competição com a lei do canon contraditório (GW-13): canon que contradiz bloqueia, canon que ainda não existe não bloqueia.
+Do not make an engineering slice wait for lore not yet written: pull the missing lore on demand, in a one-off micro-session, never in a full lore-deepening cycle. Do not put this law in competition with the law of contradictory canon (GW-13): canon that contradicts blocks, canon that does not exist yet does not block.
 
 ## GW-37
 
-Não edite, reescreva, corte, comprima nem acrescente fala, aparte, revide, cena ou traço de caracterização do Gus original já aprovado pelo líder linha a linha sem nova autorização explícita dele, nem quando a mudança parecer compressão honesta. Não confunda esta lei com a de homenagem a pessoa real (GW-16): aquela autoriza a homenagem existir; esta autoriza mudar o que já foi aprovado.
+Do not edit, rewrite, cut, compress or add to a line, aside, retort, scene or characterization trait of the original Gus already approved by the leader line by line without a new explicit authorization from him, not even when the change looks like honest compression. Do not confuse this law with the one on tributes to real people (GW-16): that one authorizes the tribute to exist; this one authorizes changing what was already approved.
 
 ## GW-38
 
 **Data:** decisão do líder, 12/09/2026, verbatim: "o jogador resolve, nao é pra ser automatico".
 
-Faça todo enigma do jogo, em toda dungeon, câmara ou área secreta, ceder só ao jogador que segura o controle, nunca a ferramenta do jogo: não deixe personagem anunciar o padrão em fala ou aparte, marcação de interface (HUD, scan, contorno de destaque, prompt) apontar a resposta, nem passagem ceder por insistência ou tentativa exaustiva confortável. Aplique a regra a todo enigma do jogo, escrito antes ou depois desta lei, sem exceção por antiguidade, e repita no texto de cada documento de puzzle a frase-guarda: qualquer solução em que o jogo aponte a resposta contradiz esta decisão. Faça o jogo conferir só o acerto, nunca o vocabulário técnico por trás dele. Permita a ferramenta que mostra estado observável do mundo, e proíba a que faz o raciocínio no lugar do jogador.
+Make every riddle of the game, in every dungeon, chamber or secret area, yield only to the player holding the controller, never to a game tool: do not let a character announce the pattern in a line or aside, an interface marking (HUD, scan, highlight outline, prompt) point to the answer, or a passage yield to insistence or comfortable exhaustive trial. Apply the rule to every riddle of the game, written before or after this law, with no exception for age, and repeat in the text of each puzzle document the guard sentence "qualquer solução em que o jogo aponte a resposta contradiz esta decisão" (any solution in which the game points to the answer contradicts this decision). Make the game check only the correct answer, never the technical vocabulary behind it. Allow the tool that shows the observable state of the world, and forbid the one that does the reasoning in the player's place.
 
 ## GW-39
 
 **Data:** ordem do líder, 07/12/2026. **Verbatim:** *"deixe já a lei de que o jogo deve ter o codigo preparado para i18n"*. A redação é do agente; o texto do líder é só o da citação.
 
-Prepare o código do jogo para internacionalização desde a primeira linha. Não ponha texto que chega ao jogador como literal no código: refira-se a ele por chave estável, resolvida no catálogo do idioma ativo. Resolva plural, gênero e ordem dos argumentos no catálogo, nunca por concatenação de pedaços no código. Formate número, data e unidade pelo idioma ativo. Fica fora desta lei o texto que não chega ao jogador (registro de diagnóstico, identificador, mensagem de teste). O conteúdo completo em português e em inglês no lançamento é o corte C-09 da GW-29; esta lei prepara o código para ele.
+Prepare the game code for internationalization from the first line. Do not put text that reaches the player as a literal in the code: refer to it by a stable key, resolved in the active language's catalog. Resolve plural, gender and argument order in the catalog, never by concatenating pieces in the code. Format numbers, dates and units by the active language. Text that does not reach the player (diagnostic log, identifier, test message) stays outside this law. The complete content in Portuguese and in English at launch is cut C-09 of GW-29; this law prepares the code for it.
