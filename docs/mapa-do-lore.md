@@ -137,6 +137,8 @@ Alívios cômicos, homenagens, easter eggs.
 - `docs/design/mecanicas/easter-egg-faro-de-inacia.md` e `easter-egg-sidequest-procure-por-pauli.md` - dois easter eggs educacionais com mecânica própria.
 - O manual completo de easter eggs e a proposta de balanceamento deles ficam cifrados: `docs/_secret/easter-eggs-manual.md`, `docs/_secret/proposta-balanceamento-easter-eggs.md` (ver eixo 12).
 - O aviso de ficção sobre reimaginar figuras históricas reais (`docs/design/roster-analogos/OBRA-DE-FICCAO-E-METODOLOGIA.md`, eixo 1) é o parente direto de `homenagens-diegeticas.md` aqui.
+- `docs/narrative/comic-reliefs/idcodes_ee.md` - falas do Gus para os códigos de trapaça clássicos (ID*, de Doom), sem efeito de jogo.
+- `docs/narrative/comic-reliefs/codigos-classicos_ee.md` - falas do Gus para os códigos de trapaça clássicos de outros jogos (Duke Nukem 3D, Quake, Mortal Kombat e outros), com a Dança e a Pausa, sem efeito de jogo.
 
 ## 12. A fronteira do cifrado
 
