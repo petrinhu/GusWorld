@@ -658,7 +658,7 @@ Parte do mesmo easter egg de [`idcodes_ee.md`](idcodes_ee.md): as regras de entr
 
 ### prince megahit
 
-1. Isso é argumento de linha de comando: era para digitar antes de o jogo abrir. O jogo já está aberto há um bom tempo.
+1. Você pediu trapaça no mesmo segundo em que o jogo abriu, antes mesmo de eu dizer oi. Oi, e não.
 2. Megahit: um parâmetro que se declara sucesso antes do lançamento. Em economia isso se chama otimismo, e aqui não ativa nada.
 3. Trapaça liberada por palavra secreta só funciona enquanto é segredo. Esta todo mundo conhece, e aqui nem segredo ela é.
 4. Pular de fase apertando uma tecla? Aqui não tem tecla de pular, tem chão, e eu ando nele.
