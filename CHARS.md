@@ -319,6 +319,38 @@ Facção rejeitada:
 
 ---
 
+## 10. Arquivos por personagem e perfis Big Five
+
+O perfil Big Five (instrumento IPIP-NEO-120 de Johnson 2014: 5 domínios e 30 facetas) é ferramenta de escrita de personagem fictício, não diagnóstico de pessoa real. Cada perfil é um arquivo próprio em `docs/narrative/characters/bfp/<slug>.md`, em que o slug é o nome do arquivo da ficha (ex.: `caua-volt`). A bateria de 120 itens, igual para todos, fica em `docs/narrative/characters/bfp/bateria-bfp.md`. Ficam fora do teste: Gus, Pyotor, Yakov e Brunus. Status dos perfis: todos "⏳ a gerar", com Cauã como o primeiro.
+
+Fichas por personagem (party e antagonistas):
+- Cauã "Volt": ficha `docs/narrative/characters/caua-volt.md`; deep `docs/narrative/deep/characters/caua-volt.md`; antologia `docs/narrative/deep/antologia/02-caua-volt.md`; perfil BFP `docs/narrative/characters/bfp/caua-volt.md`.
+- Dante "Grid": ficha `docs/narrative/characters/dante-grid.md`; deep `docs/narrative/deep/characters/dante-grid.md`; antologia `docs/narrative/deep/antologia/06-dante-grid.md`; perfil BFP `docs/narrative/characters/bfp/dante-grid.md`.
+- Iara "Lumen": ficha `docs/narrative/characters/iara-lumen.md`; deep `docs/narrative/deep/characters/iara-lumen.md`; antologia `docs/narrative/deep/antologia/03-iara-lumen.md`; perfil BFP `docs/narrative/characters/bfp/iara-lumen.md`.
+- Jaci "Proxy": ficha `docs/narrative/characters/jaci-proxy.md`; deep `docs/narrative/deep/characters/jaci-proxy.md`; antologia `docs/narrative/deep/antologia/07-jaci-proxy.md`; perfil BFP `docs/narrative/characters/bfp/jaci-proxy.md`.
+- Linda "Siren": ficha `docs/narrative/characters/linda-siren.md`; deep `docs/narrative/deep/characters/linda-siren.md`; antologia `docs/narrative/deep/antologia/05-linda-siren.md`; perfil BFP `docs/narrative/characters/bfp/linda-siren.md`.
+- Bento "Requiem": ficha `docs/narrative/characters/bento-requiem.md`; deep `docs/narrative/deep/characters/bento-requiem.md`; antologia `docs/narrative/deep/antologia/04-bento-requiem.md`; perfil BFP `docs/narrative/characters/bfp/bento-requiem.md`.
+- Bertoldo Platão: ficha `docs/narrative/characters/bertoldo-platao.md`; perfil BFP `docs/narrative/characters/bfp/bertoldo-platao.md`.
+- Sterling Locke: ficha `docs/narrative/characters/sterling-locke.md`; deep `docs/narrative/deep/antagonists/sterling-locke-deep.md`; antologia `docs/narrative/deep/antologia/08-sterling-locke.md`; perfil BFP `docs/narrative/characters/bfp/sterling-locke.md`.
+- Patch-Zero: ficha `docs/narrative/characters/patch-zero.md`; deep `docs/narrative/deep/antagonists/patch-zero-deep.md`; perfil BFP `docs/narrative/characters/bfp/patch-zero.md`.
+
+Fontes gerais sobre os personagens:
+- `sinopse.md`: visão geral do mundo.
+- `docs/narrative/characters/party.md`: a party.
+- `docs/narrative/foreshadowing.md`: pistas e preparações da trama.
+- `docs/narrative/in-world-docs.md`: documentos e cronistas dentro do mundo.
+- `docs/narrative/factions.md`: líderes e facções.
+- `docs/narrative/deep/_INDEX.md`: índice do material aprofundado.
+- `docs/narrative/comic-reliefs.md`: personagens de alívio cômico.
+- `docs/design/roster-analogos/`: análogos históricos; a metodologia está em `docs/design/roster-analogos/OBRA-DE-FICCAO-E-METODOLOGIA.md`.
+- `docs/narrative/environments/_INDEX.md`: NPCs ambientais por lugar.
+
+Projeto irmão do site (somente referência, outro projeto, não editar): o jogo é a fonte da verdade e o site apenas consome o que está aqui.
+- `../site_gusworld/docs/content/`: entrevistas e colunas das edições, por exemplo `edicao-6-entrevista-yakov-perguntas.md`, `edicao-7-entrevista-brunus-respostas.md` e `edicao-N-gus-le-o-bus.md`.
+- `../site_gusworld/docs/editorial/ROTEIRO-ENTREVISTAS.md`: roteiro das entrevistas.
+
+---
+
 ## Cross-ref
 
 - `Resources/gusworld/character-spec-*.md` (8 specs visuais imutáveis)
