@@ -241,9 +241,9 @@ Doc dedicado: `docs/design/mecanicas/hospital-economia.md` (a criar).
 
 ### Diário do Gus (UI canônica)
 
-Wiki in-game paginada que registra Knowledge Progression. Sub-seções:
+Wiki in-game paginada que registra Knowledge Progression, nas quatro abas aprovadas de `docs/narrative/diary/ui-spec.md` §2. Sub-seções:
 - **Bestiário** (inimigos, 5 estágios de documentação por espécie, `docs/narrative/diary/entries-fichas-bestiary.md` §5)
-- **Cartas** (mestria, combos descobertos, combos secretos)
+- **Combos:** a coleção e a mestria das cartas vivem na tela de montar o baralho, a bancada (`docs/design/mecanicas/deck-mao-sistema.md` §5), e o Diário só ganha uma página escrita pelo Gus, na aba de anotações, quando ele descobre um combo novo (estrutura em `docs/narrative/diary/ui-spec.md` §2.1.1; decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 31).
 - **Lore** (mundo, facções, settings, eventos)
 - **Companions** (perfis, arcs, mini-quests)
 - **Diagnóstico de hardware** (status do triângulo do Gus — vai mostrar degradação sutil pela sabotagem de Dante; foreshadowing)
