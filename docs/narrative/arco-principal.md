@@ -181,7 +181,7 @@ Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + 
 
 - **Ki:** Bento é o herdeiro próximo da Ordem Recursiva. Outros mestres da Ordem propõem **negociar com Sterling Corp** (aceitar parceria comercial pra "modernizar" as catedrais). Bento se opõe. Rachadura interna.
 - **Sho:** Gus + Bento exploram catedrais profundas. Confronto pillar 2 visual: Asmódico vs C-Arcane (`comic-reliefs/cena-02-tabulacoes-vs-espacos.md` dispara). Conjuro novo: **Cronômetro Ressonante**. Gus descobre cripto-glifos Neo-Sylvania que conectam com Patch-Zero (canal 4, bug visual em vitrais).
-- **Ten:** Mestres pró-Sterling tentam entregar uma catedral menor a engenheiros corporativos. Patch-Zero **estava lá**, dormente. Sterling Corp acorda sem querer. Cena Sterling: ele assiste o desastre por câmera, satisfeito ("teste útil"). Mestres pró-Sterling morrem off-screen (estilizado, compilação erro coletiva; P4).
+- **Ten:** Patch-Zero **estava lá**, dormente, na contaminação residual da Catedral Menor de Atelaiá, onde Garante e três ou quatro mestres pró-Sterling morreram em -0.5. Sterling Corp acorda sem querer. Cena Sterling: ele assiste o desastre por câmera, satisfeito ("teste útil"). Bento enfrenta o eco dos mortos, vestígios contaminados que reproduzem a voz e o padrão deles (estilizado, compilação erro coletiva; P4).
 - **Ketsu:** Combate contra Patch-Zero localizado (primeira manifestação canal 3: persona dialogável). Bento se junta. Ordem Recursiva oficialmente toma posição: contra Sterling.
 
 #### Arco Linda (Zona do Silêncio)

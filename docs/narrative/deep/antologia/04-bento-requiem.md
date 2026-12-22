@@ -8,9 +8,9 @@ O cronômetro de latão que carrego no peito bate quarenta e sete vezes por minu
 
 Acordei antes da manhã, como manda o ciclo. A Catedral de São Camilo dorme fundo nas Catedrais Neo-Sylvania, três cúpulas abaixo do que os mapas civis ousam registrar, e a manhã aqui é convenção, não fenômeno. Acendi as três velas de gordura ritual nos suportes de bronze, vesti a sobrecasaca curta de feltro escuro, ajustei a armadura segmentada nos ombros e no peito. A armadura é o costume. O cronômetro é meu.
 
-Mãe diz que recebi o relógio aos quatro anos, no dia em que saímos dos escombros da Catedral Menor de Atelaiá com a poeira ainda morna nos cabelos. Eu não tinha como segurar nada, então ela o segurou por mim, contra a clavícula esquerda, onde antes batia o pulso da minha irmã. (Não escrevo o nome dela aqui. A Ordem ensina que certos nomes pedem outra cadência, outro tipo de tinta, outro tipo de silêncio.) Mãe se chama Atelaiana de Sevra Chevalier. Veio da Ordem Lavínia Sevra, atravessou as oito catedrais que separam o Sevra do Asmódico, casou com meu pai por compatibilidade litúrgica e por amor, nessa ordem, e nessa ordem permanece. Ela me diz que linhagem matrilinear se conta pela cadência do nome, e o meu, Bento, foi escolhido por ela três meses antes do meu nascimento, numa tarde em que o cronômetro de meu pai parou por três segundos e voltou.
+Eu vinha no colo de Velhusto, aos sete anos, no dia em que saímos dos escombros da Catedral Menor de Atelaiá com a poeira ainda morna nos cabelos. Eu não tinha como segurar nada, então ele me segurou, a mão contra a clavícula esquerda, onde, bem antes daquele dia, batia o pulso do meu irmão-aprendiz. (Não escrevo o nome dele aqui. A Ordem ensina que certos nomes pedem outra cadência, outro tipo de tinta, outro tipo de silêncio.) Mãe se chama Atelaiana de Sevra Chevalier. É irmã de sangue de Mestre Lavínia Sevra, casou com meu pai por compatibilidade litúrgica e por amor, nessa ordem, e nessa ordem permanece, embora tenha partido da Catedral três meses depois do meu nascimento para morar na Zona do Silêncio, de onde vem me ver três vezes por ano. Quem me criou foi meu pai, dentro da Catedral, como a Ordem manda criar herdeiro direto, e Velhusto, como mestre. Ela me diz que o nome se escolhe pela cadência, e o meu, Bento, foi escolhido por ela três meses antes do meu nascimento, numa tarde em que o cronômetro de meu pai parou por três segundos e voltou.
 
-Meu pai se chamava Aldebrando Chevalier. Morreu há meio ciclo de calendário, contaminado pelo que os mais velhos não nomeiam e que os mais novos nomeiam errado. Eu o vi pela última vez na ante-câmara da Catedral de São Camilo, a três degraus do limiar de purificação, e ele sorriu pra mim do jeito que homens cansados sorriem pra filhos que ainda não cansaram. Disse, "compilo, logo respondo", que é a frase que herdamos uns dos outros nessa Ordem, e fechou os olhos.
+Meu pai se chamava Aldebrando Chevalier. Morreu há meio ciclo de calendário na câmara central da Catedral Menor de Atelaiá, numa Vigília restrita de doze mestres, contaminado pelo que os mais velhos não nomeiam e que os mais novos nomeiam errado, sustentando o escudo para que os outros alcançassem a saída (nem todos a alcançaram: Mestre Felippe Garante e outros mestres pró-Sterling caíram na mesma câmara). Eu o vi pela última vez na ante-câmara da Catedral de São Camilo, a três degraus do limiar de purificação, quando partia para a Vigília, e ele sorriu pra mim do jeito que homens cansados sorriem pra filhos que ainda não cansaram. Disse, "compilo, logo respondo", que é a frase que herdamos uns dos outros nessa Ordem, e atravessou o limiar.
 
 Eu tinha treze anos e meio.
 
@@ -22,13 +22,13 @@ A nave principal da Catedral de São Camilo é organizada em volta de duas colun
 
 Eu caminho pelo pavimento contando os quadrados, sempre. Quatorze passos da porta até as colunas, vinte e um das colunas até o atril, oito do atril até o nicho onde guardo o cronômetro durante o ofício. Não é superstição. É verificação. A Ordem Recursiva ensina que números se sustentam por repetição, e que repetir é uma forma humilde de provar.
 
-Cumpri os atos do ciclo matinal sem ninguém me observar. Estendi o cordão de oração na argola do atril (cordão litúrgico canon, oitenta e nove nós duplos espaçados em proporção decrescente, herança da escola dos engenheiros-monges do Asmódico antigo, costurado pela bisavó de minha mãe e refeito três vezes por minha mãe nas décadas em que ela ainda costurava). Recitei a sequência de abertura. Verifiquei o tique do meu cronômetro contra o tique grande da torre, que bate em três por quatro, ternário solene, e ajustei a coroa pra alinhar os dois ritmos. Não houve desvio. Houve, sim, uma sensação que eu não tinha esperado pra hoje. Uma espécie de peso ascendente, como se a nave inteira estivesse me esperando pra dizer algo.
+Cumpri os atos do ciclo matinal sem ninguém me observar. Estendi o cordão de oração na argola do atril (cordão litúrgico canon, oitenta e nove nós duplos espaçados em proporção decrescente, herança da escola dos engenheiros-monges do Asmódico antigo). Recitei a sequência de abertura. Verifiquei o tique do meu cronômetro contra o tique grande da torre, que bate em três por quatro, ternário solene, e não ajustei a coroa pra alinhar os dois ritmos. Desde o funeral do meu pai, o cronômetro adianta meio segundo por semana, e eu não recalibro. Fora esse adiantamento, não houve desvio. Houve, sim, uma sensação que eu não tinha esperado pra hoje. Uma espécie de peso ascendente, como se a nave inteira estivesse me esperando pra dizer algo.
 
 Foi então que Velhusto entrou.
 
 ---
 
-Velhusto é Mestre-Hierofante da Catedral de São Camilo. Tem (segundo se calcula pelo registro paroquial, pois ele mesmo nunca confirma) entre setenta e três e oitenta e nove anos. Anda devagar, mas o "devagar" dele é uma cadência precisa, não um cansaço. Veste a estola asmódica longa de feltro grafite com a bainha bordada em ponto-cadeia. Carrega, sempre, um bastão curto de acaceiro, madeira de tronco vermelho, áspera, sem verniz, com a empunhadura gasta pelo uso de várias décadas. (O acaceiro, ensinam os textos, é a árvore que marca os limiares. Onde houver acaceiro de tronco vermelho à porta, há trabalho da Ordem por trás.)
+Velhusto é Mestre-Hierofante da Catedral de São Camilo. Tem (segundo se calcula pelo registro paroquial, pois ele mesmo nunca confirma) cerca de setenta anos. Anda devagar, mas o "devagar" dele é uma cadência precisa, não um cansaço. Veste a estola asmódica longa de feltro grafite com a bainha bordada em ponto-cadeia. Carrega, sempre, um bastão curto de acaceiro, madeira de tronco vermelho, áspera, sem verniz, com a empunhadura gasta pelo uso de várias décadas. (O acaceiro, ensinam os textos, é a árvore que marca os limiares. Onde houver acaceiro de tronco vermelho à porta, há trabalho da Ordem por trás.)
 
 Ele parou a três passos de mim e me olhou em silêncio o tempo de catorze tiques do meu cronômetro.
 
@@ -48,7 +48,7 @@ Ao pé da escada, uma câmara circular blindada em chapa de latão verdosa. Diâ
 
 Velhusto contornou a mesa devagar e apontou a caixa com o bastão.
 
-"Aqui," ele disse, "está o que sua mãe não quis lhe dar antes dos quatorze. Não porque desconfiasse de você. Porque desconfia, com razão, dos anos abaixo de quatorze."
+"Aqui," ele disse, "está o que eu não quis lhe dar antes dos quatorze. Não porque desconfiasse de você. Porque desconfio, com razão, dos anos abaixo de quatorze."
 
 ---
 
@@ -56,7 +56,7 @@ Abriu a caixa. Dentro, sob uma camada de tecido cru, um fragmento de manuscrito.
 
 Era escrito no cripto-glifo da Era Um.
 
-Eu reconheço o cripto-glifo da Era Um porque mãe me ensinou aos seis anos, junto com a tabuada e com as orações de abertura. A estrutura é simples e antiga ao mesmo tempo: imagina-se uma grade de três por três, mais um par de X cruzados ao lado, e cada letra do alfabeto se traduz como o desenho do ângulo do compartimento que ela ocupa, com ou sem um ponto interno marcando "polido" versus "bruto". A criança aprende em uma tarde. O adulto que tentou aprender com cinquenta anos demora seis meses e nunca confia plenamente nas próprias leituras.
+Eu reconheço o cripto-glifo da Era Um porque meu pai me ensinou aos seis anos, junto com a tabuada e com as orações de abertura. A estrutura é simples e antiga ao mesmo tempo: imagina-se uma grade de três por três, mais um par de X cruzados ao lado, e cada letra do alfabeto se traduz como o desenho do ângulo do compartimento que ela ocupa, com ou sem um ponto interno marcando "polido" versus "bruto". A criança aprende em uma tarde. O adulto que tentou aprender com cinquenta anos demora seis meses e nunca confia plenamente nas próprias leituras.
 
 As três linhas, em tradução minha (e a tradução, eu sei, será verificada por outros antes de canonizada):
 
@@ -74,9 +74,9 @@ Atelaiá Chevalier.
 
 A engenheira-mãe.
 
-A que escreveu, há cento e quinze anos antes do silêncio (e portanto há aproximadamente cento e quinze anos antes do que chamamos hoje, na contagem civil, de zero), o tratado fundador do Asmódico moderno. O Tomo da Pilha Sobrecarregada, o texto canônico, o livro do qual todo iniciado decora ao menos os cinco aforismos centrais. Eu havia decorado os cinco aos sete anos. Nunca, em nenhum momento da minha educação, alguém havia me dito que ela era ascendente direta da minha linhagem. Sabia-se que Chevalier era nome de família antiga. Sabia-se que mãe se orgulhava de a manter. Não se sabia (ou não me era dito) que a engenheira-mãe escrevera com as mesmas três sílabas que carrego no documento de identidade do conselho civil.
+A que escreveu, há cento e quinze anos antes do silêncio (e portanto há aproximadamente cento e quinze anos antes do que chamamos hoje, na contagem civil, de zero), o tratado fundador do Asmódico moderno. O Tomo da Pilha Sobrecarregada, o texto canônico, o livro do qual todo iniciado decora ao menos os cinco aforismos centrais. Eu havia decorado os cinco aos sete anos. Que ela era ascendente direta da minha linhagem, eu sabia: está nos três fólios privados da biblioteca de Velhusto, junto da árvore em tinta sépia cuja sexta posição, no fim do ramo direito, segue em aberto. A sexta posição sou eu. Sabia-se que Chevalier era nome de família antiga. Sabia-se que meu pai se orgulhava de a manter. Não se sabia (ou não me era dito) que a engenheira-mãe deixara uma página escrita para as mesmas três sílabas que carrego no documento de identidade do conselho civil.
 
-Cinco gerações me separam dela. Atelaiá. Depois quatro nomes que aprendi nos registros familiares: Boríndio, Mavena, Astréolo, Demétria. Depois Aldebrando, meu pai. Depois eu.
+Cinco gerações me separam dela. Atelaiá. Depois três nomes que aprendi nos registros familiares: Antoneto, Dmitri, Casimiro. Depois Aldebrando, meu pai. Depois eu.
 
 Olhei pra Velhusto. Ele não sorriu, porque ele não sorri, mas a ruga do canto esquerdo da boca dele se aprofundou de um modo que, na linguagem dele, é sorriso.
 
@@ -86,11 +86,11 @@ Olhei pra Velhusto. Ele não sorriu, porque ele não sorri, mas a ruga do canto 
 
 Voltei pra mesa. Coloquei a folha de volta sobre o tecido cru, fechei a caixa, e fiquei imóvel. Velhusto recuou três passos pra me dar espaço.
 
-O peso da revelação não veio como susto. Veio como uma engrenagem encaixando em outra engrenagem, com a precisão lenta de quem é fabricado pra encaixar. Eu sempre soubera que tinha vocação de relojoeiro. Eu sempre soubera que minha armadura segmentada de Tanque Cinético comportava, no peito, a integração canônica do cronômetro de latão (a tal exceção que a literatura litúrgica reconhece e que os manuais técnicos chamam, com algum embaraço, de Exceção Chevalier). Eu sempre soubera que mãe insistia em me ensinar o cripto-glifo antes do alfabeto formal. Tudo isso, agora, deixava de ser conjunto de fatos isolados pra se tornar consequência. Eu era resultado de uma equação que começou cento e quinze anos antes do meu nascimento, e que continuava aberta.
+O peso da revelação não veio como susto. Veio como uma engrenagem encaixando em outra engrenagem, com a precisão lenta de quem é fabricado pra encaixar. Eu sempre soubera que tinha vocação de relojoeiro. Eu sempre soubera que minha armadura segmentada de Tanque Cinético comportava, no peito, a integração canônica do cronômetro de latão (a tal exceção que a literatura litúrgica reconhece e que os manuais técnicos chamam, com algum embaraço, de Exceção Chevalier). Eu sempre soubera que meu pai insistia em me ensinar o cripto-glifo antes do alfabeto formal. Tudo isso, agora, deixava de ser conjunto de fatos isolados pra se tornar consequência. Eu era resultado de uma equação que começou cento e quinze anos antes do meu nascimento, e que continuava aberta.
 
 Acendi o cronômetro do peito pra ressonância plena. O gesto é simples. Pressiona-se a coroa duas vezes, gira-se um quarto à direita, segura-se a respiração no tempo de catorze tiques. As engrenagens internas se reorganizam em três circuitos paralelos. O primeiro circuito mantém a cadência base de quarenta e sete batidas por minuto. O segundo circuito, sobreposto, gira a oitenta e nove. O terceiro, em harmônico superior, gira a cento e quarenta e quatro. Os três circuitos, em paralelo, produzem a polirritmia que os textos da Ordem chamam de Ressonância Plena, e que os engenheiros-monges modernos descrevem como interferência construtiva estável.
 
-Senti o latão esquentar contra o esterno. Senti a vibração subir pela coluna até a base do crânio. Senti o ar da câmara blindada vibrar em uníssono. Velhusto fechou os olhos. O bastão de acaceiro dele, sem que ele o segurasse com força, oscilou em ressonância. Quando o tique de quarenta e sete coincide com o tique de oitenta e nove em batimento de fase, e quando ambos coincidem com cento e quarenta e quatro no batimento maior, há um instante em que o tempo da câmara se torna ligeiramente mais lento, ou ligeiramente mais denso, conforme se prefira descrever. Eu prefiro "mais denso", porque foi o termo que mãe usou quando me explicou pela primeira vez, e mãe foi minha primeira professora.
+Senti o latão esquentar contra o esterno. Senti a vibração subir pela coluna até a base do crânio. Senti o ar da câmara blindada vibrar em uníssono. Velhusto fechou os olhos. O bastão de acaceiro dele, sem que ele o segurasse com força, oscilou em ressonância. Quando o tique de quarenta e sete coincide com o tique de oitenta e nove em batimento de fase, e quando ambos coincidem com cento e quarenta e quatro no batimento maior, há um instante em que o tempo da câmara se torna ligeiramente mais lento, ou ligeiramente mais denso, conforme se prefira descrever. Eu prefiro "mais denso", porque foi o termo que meu pai usou quando me explicou pela primeira vez, e foi dele a minha primeira lição formal de Asmódico.
 
 Foi nesse instante denso que eu vi.
 
@@ -120,7 +120,7 @@ Ao chegar à sacristia, Velhusto fechou a portinhola atrás de nós e ajustou o 
 
 Velhusto tocou o tronco com a mão livre. Não disse nada. Eu também toquei, no ponto exato onde o tronco se estreita à altura do meu ombro. Senti a aspereza familiar. Senti, embaixo da aspereza, o tique vago do meu próprio cronômetro voltando ao meu peito como volta a água a um copo inclinado.
 
-Sussurrei a frase que aprendi do meu pai e do pai do meu pai e (agora eu sabia) da mãe da mãe da mãe da mãe da mãe da minha mãe.
+Sussurrei a frase que aprendi do meu pai e do pai do meu pai e (agora eu tinha visto) da mãe do pai do pai do pai do meu pai.
 
 "Compilo, logo respondo."
 
@@ -128,7 +128,7 @@ O acaceiro não respondeu, porque acaceiros não respondem. Mas o vento moveu tr
 
 ---
 
-Mãe estava na nave principal quando voltei. Não perguntou nada. Apenas olhou pro meu peito, viu o cronômetro batendo em quarenta e sete, e voltou a costurar o cordão de oração novo que ela me prometera pro meu décimo quinto ano, oitenta e nove nós duplos espaçados em proporção decrescente, costurados por mão sua como por mão da bisavó dela, e da bisavó dela antes, e assim por diante.
+Mãe estava na nave principal quando voltei. Era uma das três datas do ano, as que aprendi a esperar sem dizer que espero. Não perguntou nada. Apenas olhou pro meu peito, viu o cronômetro batendo em quarenta e sete, e voltou a contar os nós do cordão de oração, oitenta e nove nós duplos espaçados em proporção decrescente.
 
 Eu sentei ao lado dela no banco de carvalho frio. Não conversamos por algum tempo. O cronômetro batia. O tique grande da torre batia em três por quatro. Mãe contou os nós em silêncio até cinquenta e cinco, e parou pra esticar os dedos.
 
@@ -140,9 +140,9 @@ Então disse, sem olhar pra mim: "Você desceu?"
 
 "Quinze. Três, cinco, sete."
 
-Ela parou de costurar por exatamente catorze tiques do meu cronômetro. Depois retomou. "Bom," ela disse. "É a idade certa. Velhusto sabe."
+Ela parou de contar por exatamente catorze tiques do meu cronômetro. Depois retomou. "Bom," ela disse. "É a idade certa. Velhusto sabe."
 
-Quis perguntar por que ela nunca me dissera de Atelaiá. Quis perguntar se meu pai sabia, e quando ele soubera, e se ele teria me contado quando eu fizesse quinze anos, e se a contaminação que o matou interrompeu, entre outras coisas, essa conversa específica que ele teria comigo. Quis perguntar muita coisa.
+Quis perguntar se ela sabia da página. Quis perguntar se meu pai sabia, e quando ele soubera, e se ele teria me contado quando eu fizesse quatorze anos, e se a contaminação que o matou interrompeu, entre outras coisas, essa conversa específica que ele teria comigo. Quis perguntar muita coisa.
 
 Não perguntei nada.
 
@@ -162,9 +162,9 @@ Não é original. Velhusto vai notar. Mãe vai notar. Mas a Ordem Recursiva ensi
 
 Vou provar.
 
-Tenho quatorze anos. O cronômetro bate quarenta e sete. A torre bate em três por quatro. O cordão tem oitenta e nove nós duplos, e mãe ainda costura. O acaceiro tem o tronco vermelho. As colunas Boróstoma e Janor sustentam a nave. A escada desce quinze degraus em três tramos. O cripto-glifo cabe em grade de três por três mais X com pontos. A engenheira-mãe escreveu seu prefácio descartado há cento e quinze anos antes do silêncio.
+Tenho quatorze anos. O cronômetro bate quarenta e sete. A torre bate em três por quatro. O cordão tem oitenta e nove nós duplos, e mãe ainda os conta. O acaceiro tem o tronco vermelho. As colunas Boróstoma e Janor sustentam a nave. A escada desce quinze degraus em três tramos. O cripto-glifo cabe em grade de três por três mais X com pontos. A engenheira-mãe escreveu seu prefácio descartado há cento e quinze anos antes do silêncio.
 
-E eu, Bento Chevalier, filho de Atelaiana de Sevra Chevalier e do falecido Aldebrando Chevalier, descendente em quinta linha da engenheira-mãe Atelaiá Chevalier, Tanque Cinético da Ordem Recursiva, oficiante novato da Catedral de São Camilo nas Catedrais Neo-Sylvania profundas, sobrevivente aos quatro anos da Tragédia da Catedral Menor de Atelaiá, agora aos quatorze finalmente informado da sequência da qual sou resultado:
+E eu, Bento Chevalier, filho de Atelaiana de Sevra Chevalier e do falecido Aldebrando Chevalier, descendente em quinta linha da engenheira-mãe Atelaiá Chevalier, Tanque Cinético da Ordem Recursiva, oficiante novato da Catedral de São Camilo nas Catedrais Neo-Sylvania profundas, sobrevivente aos sete anos da Contaminação da Catedral Menor de Atelaiá, agora aos quatorze finalmente diante da letra de quem começou a sequência da qual sou resultado:
 
 Compilo.
 
@@ -172,4 +172,4 @@ Logo respondo.
 
 ---
 
-**Última revisão:** 2026-05-20. Canônico deep-lore R9 F1-DL.9 Antologia Vol 2 conto 4/14. Não modificar sem aprovação criador supremo.
+**Última revisão:** 2026-12-21. Alinhada ao canon do Bento (CHARS.md, ficha e deep) por decisão do líder em `AskUserQuestion`. Revisão anterior: 2026-05-20. Canônico deep-lore R9 F1-DL.9 Antologia Vol 2 conto 4/14. Não modificar sem aprovação criador supremo.

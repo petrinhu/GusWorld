@@ -42,7 +42,7 @@ Saio dos Dutos pela escada de serviço, três lances. Três degraus, depois cinc
 
 Lá em cima, ao sol, a Periferia ostensiva tem aquela cor de manhã que mistura amarelo de neon mal apagado da noite anterior com o cinza-azul do céu real. A gente daqui chama isso de "luz dupla". É bonita de um jeito sujo. Eu gosto.
 
-Atravesso seis quadras até o Mercado da Sucata Honesta. O nome é piada também, mas dessa vez a piada virou contrato. Lá ninguém vende sucata mentirosa, ou seja, ninguém vende ferro pintado de cobre, alumínio passado a chumbo, capacitor seco enrolado em verniz. Quem mente é banido. Inácia Berenger ajudou a redigir as regras vinte anos atrás. Minha mãe ajudou a redigir muita coisa que ninguém sabe.
+Atravesso seis quadras até o Mercado da Sucata Honesta. O nome é piada também, mas dessa vez a piada virou contrato. Lá ninguém vende sucata mentirosa, ou seja, ninguém vende ferro pintado de cobre, alumínio passado a chumbo, capacitor seco enrolado em verniz. Quem mente é banido. Inácia Berenger ajudou a redigir as regras faz muitos anos. Minha mãe ajudou a redigir muita coisa que ninguém sabe.
 
 ## V
 
@@ -90,7 +90,7 @@ Eu sorrio uns dois milímetros de canto de boca, o suficiente pra ela perceber s
 
 ## VI
 
-Na saída do mercado, na esquina do bebedouro, tem alguém me esperando. Reconheço de longe pelo jeito de ficar em pé: peso distribuído noventa por cento na perna esquerda, dez na direita, postura de quem nunca relaxa totalmente. Vespa Calderón. Veterana do Underground dos Dutos, idade que ninguém sabe, talvez quarenta, talvez sessenta. Tem um cordão de noventa e nove nós no pulso esquerdo, herança do Calixto Rivaz que morreu há uns oito anos. Quer dizer, oitenta e nove nós. Eu sempre erro, quase digo noventa e nove, mas são oitenta e nove. É importante. Cordão de oitenta e nove nós tem peso simbólico que cordão de noventa e nove não tem.
+Na saída do mercado, na esquina do bebedouro, tem alguém me esperando. Reconheço de longe pelo jeito de ficar em pé: peso distribuído noventa por cento na perna esquerda, dez na direita, postura de quem nunca relaxa totalmente. Vespa Calderón. Veterana do Underground dos Dutos, vinte e quatro anos. Tem um cordão de noventa e nove nós no pulso esquerdo, herança do Calixto Rivaz que morreu há uns dois anos. Quer dizer, oitenta e nove nós. Eu sempre erro, quase digo noventa e nove, mas são oitenta e nove. É importante. Cordão de oitenta e nove nós tem peso simbólico que cordão de noventa e nove não tem.
 
 "Volt", ela diz. Ela é uma das únicas pessoas que me chama pelo codinome em público.
 
@@ -102,7 +102,7 @@ Na saída do mercado, na esquina do bebedouro, tem alguém me esperando. Reconhe
 
 "Devo um. Hoje quito."
 
-Ela estende a mão direita. Entre os dedos, um nó solto, de fio idêntico ao do cordão dela. Um único nó, daqueles complicados, dos que precisam de quatro voltas e duas passagens internas. Não é nó de marinheiro. É nó da subcultura, um daqueles que o Calixto ensinava em sessão fechada nos anos antes da queda da Subestação 7.
+Ela estende a mão direita. Entre os dedos, um nó solto, de fio idêntico ao do cordão dela. Um único nó, daqueles complicados, dos que precisam de quatro voltas e duas passagens internas. Não é nó de marinheiro. É nó da subcultura, um daqueles que o Calixto ensinava em sessão fechada nos anos antes da detonação do posto leste.
 
 Eu olho pro nó. Olho pra ela.
 
@@ -124,9 +124,9 @@ Guardo o nó no bolso interno da jaqueta, do lado esquerdo, perto do peito. Não
 
 ## VII
 
-Volto pra casa pela rua dos cabos aéreos. Essa rua eu gosto porque os cabos aéreos formam uma malha que, vista de baixo, parece partitura. Eu já tentei ler a partitura como se fosse música de verdade. Não dá certo, mas quase dá. O ritmo dos cabos no vento, se você fechar um olho e ouvir com o outro, bate em compasso treze-por-dezesseis. Compasso esquisito, irregular, daqueles que só músico ruim ou músico muito bom usa. Eu sou músico ruim. Bato esse compasso no peito quando ando, porque é o compasso da raiva que eu cataloguei aos zero anos e nunca soltei.
+Volto pra casa pela rua dos cabos aéreos. Essa rua eu gosto porque os cabos aéreos formam uma malha que, vista de baixo, parece partitura. Eu já tentei ler a partitura como se fosse música de verdade. Não dá certo, mas quase dá. O ritmo dos cabos no vento, se você fechar um olho e ouvir com o outro, bate em compasso treze-por-dezesseis. Compasso esquisito, irregular, daqueles que só músico ruim ou músico muito bom usa. Eu sou músico ruim. Bato esse compasso no peito quando ando, porque é o compasso da raiva que eu cataloguei aos oito anos e nunca soltei.
 
-Treze por dezesseis. Treze anos eu tenho. Treze anos atrás meu irmão morreu. Treze não está na sequência? Está, treze está na sequência. Eu sou um número da sequência ambulante. Meu irmão é um número da sequência morto. A gente é uma família que se conta sozinha.
+Treze por dezesseis. Treze anos eu tenho. Cinco anos atrás meu irmão morreu. Treze não está na sequência? Está, treze está na sequência. Cinco também. Eu sou um número da sequência ambulante. Meu irmão é um número da sequência morto. A gente é uma família que se conta sozinha.
 
 Eu não choro. Aos treze a gente não chora, a gente cataloga. Tem hora pra chorar, vai ter, mas não é hoje, não é manhã de quarta-feira de Ano 0 com conector C-89 no bolso direito e nó de oitenta e nove no bolso esquerdo.
 
@@ -134,7 +134,7 @@ Eu não choro. Aos treze a gente não chora, a gente cataloga. Tem hora pra chor
 
 Em casa, almoço com Inácia (Salvador, faz treze anos que mora só no que a gente guarda dele: caderno, conector, ferro de solda, frase repetida pela Inácia). Sopa de raiz com pão de centeio. Inácia cozinha bem quando quer e mal quando não quer; hoje quis. Eu como em silêncio. Ela come em silêncio. A gente é família de silêncio bom, daqueles que não doem.
 
-Depois do almoço, eu subo pro meu quarto. Quarto pequeno, três metros por cinco, teto baixo, janela única dando pro pátio interno. Eu tenho um terminal velho ali, dos antigos, com teclado mecânico real e tela monocromática verde. A Inácia me deu de presente de aniversário de onze anos, mas o terminal era do Salvador: ela tinha guardado lacrado num pano de algodão treze anos, esperando o momento certo. Frase do Salvador anotada por ela na primeira página do manual interno: "se você quer aprender Pythia direito, aprende em máquina honesta". Máquina honesta, pro Salvador, era máquina que não mente sobre o que está fazendo. A Inácia ratificou a frase no presente de aniversário. Eu aceitei sem protestar.
+Depois do almoço, eu subo pro meu quarto. Quarto pequeno, três metros por cinco, teto baixo, janela única dando pro pátio interno. Eu tenho um terminal velho ali, dos antigos, com teclado mecânico real e tela monocromática verde. A Inácia me deu de presente de aniversário de onze anos, mas o terminal era do Salvador: ela tinha guardado lacrado num pano de algodão desde a morte dele, esperando o momento certo. Frase do Salvador anotada por ela na primeira página do manual interno: "se você quer aprender Pythia direito, aprende em máquina honesta". Máquina honesta, pro Salvador, era máquina que não mente sobre o que está fazendo. A Inácia ratificou a frase no presente de aniversário. Eu aceitei sem protestar.
 
 Eu abro o terminal. Carrego o ambiente Pythia. Pythia é a linguagem bio-elétrica que minha gente usa, é o que eu falo melhor que português, é a linguagem que o Iremar Berenger meu tataravô ajudou a co-escrever lá em -95. Eu não tenho orgulho disso, porque orgulho de coisa antiga é coisa de adulto. Eu tenho costume. É a minha língua materna técnica.
 
@@ -162,7 +162,7 @@ Tarde já. Quatro da tarde, sol ainda alto na Periferia ostensiva (a gente fica 
 
 Cobertura. Concreto bruto, antena velha de TV de uma época em que ainda existia TV aberta, par de caixas d'água azuis, varal vazio. Eu vou até a beirada. Não pulo, claro (cético-irônico, lembra, não trágico), só sento. Pernas pra fora, balançando no ar de cinco andares.
 
-Daqui dá pra ver GusWorld City inteira do lado leste. Periferia ostensiva atrás de mim, Núcleo na frente, Catedrais Neo-Sylvania mais ao fundo (essas eu vejo só de noite, quando iluminam, hoje só silhueta). O Núcleo é onde fica o colégio técnico em que eu estudo três vezes por semana, por bolsa do Pelicano Branco. No colégio técnico tem um menino chamado Gus Vector Tavus Vance, onze anos, prodígio analítico, filho do Pyotor e da Gargi (separados quando ele tinha seis, mas convivência boa, modelo libertário-empresarial família funcional descentralizada, como minha mãe diria se quisesse explicar e ela nunca quer). Gus joga xadrez bem demais. Gus resolve puzzle de Vetor do Gambito em metade do tempo que eu levo. Gus é tipo um irmão mais novo que eu não pedi, e que eu não posso devolver, e que (caçamba) eu acho que eu gosto.
+Daqui dá pra ver GusWorld City inteira do lado leste. Periferia ostensiva atrás de mim, Núcleo na frente, Catedrais Neo-Sylvania mais ao fundo (essas eu vejo só de noite, quando iluminam, hoje só silhueta). Foi do Núcleo que desceu um menino chamado Gus Vector Tavus Vance, onze anos, prodígio analítico, filho do Pyotor e da Gargi (separados quando ele tinha seis, mas convivência boa, modelo libertário-empresarial família funcional descentralizada, como minha mãe diria se quisesse explicar e ela nunca quer). Desceu seguindo o sinal que deixava possuídos os aparatos lá dos Distritos Inferiores, e eu, vendo um forasteiro dos setores de cima mexendo no meu lar, achei que o defeito era culpa dele. Não era. O aparato da Era 1 no Pilar só desligou com nós dois juntos: ele lendo o circuito, eu sendo a corrente. Gus joga xadrez bem demais. Gus resolve puzzle de Vetor do Gambito em metade do tempo que eu levo. Gus é tipo um irmão mais novo que eu não pedi, e que eu não posso devolver, e que (caçamba) eu acho que eu gosto.
 
 Eu olho a cidade. Vento alto bate em compasso que eu não consigo identificar de cara, mas que se eu prestar atenção bate em padrão recorrente também: rajada curta, curta, média, longa, mais longa, plateau. Vento recorrente. Tudo é recorrente nessa caçamba de cidade se você fica olhando tempo demais.
 
@@ -172,7 +172,7 @@ Eu digo em voz baixa, pra ninguém ouvir, pra mim mesmo:
 
 Não é frase grande. Não é frase pequena. É a frase do dia. Cataloguei, soltei, segui.
 
-O sol vai descendo. O BPM cento e quarenta e quatro continua batendo em algum cabo ali embaixo, ou no meu peito, ou nos dois, não dá mais pra separar. Eu fico mais uns dez minutos. Depois desço. Tenho dever de Pythia pra entregar amanhã, e o conector C-89 que minha mãe pediu já está na caixa dela, e o nó da Vespa está no meu bolso esquerdo, e a chave-fenda cifrada do meu pai está na gaveta, e o meu irmão Davi ainda está morto, e eu ainda tenho treze anos, e amanhã eu vou ter treze anos de novo, e isso é o que é.
+O sol vai descendo. O BPM cento e quarenta e quatro continua batendo em algum cabo ali embaixo, ou no meu peito, ou nos dois, não dá mais pra separar. Eu fico mais uns dez minutos. Depois desço. O script de oitenta e nove hertz está salvo em dois lugares, e o conector C-89 que minha mãe pediu já está na caixa dela, e o nó da Vespa está no meu bolso esquerdo, e a chave-fenda cifrada do meu pai está na gaveta, e o meu irmão Davi ainda está morto, e eu ainda tenho treze anos, e amanhã eu vou ter treze anos de novo, e isso é o que é.
 
 Catalogo. Sigo.
 

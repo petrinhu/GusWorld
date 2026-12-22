@@ -125,7 +125,7 @@ Cor institucional: branco-estéril + cromo + acento vermelho-laser.
 - **-3**: Catedral de São Vargas saqueada.
 - **-3**: Captura tentada Patch-Zero. Falha parcial.
 - **-2**: Cross-contamination Polis-Vermelha. Cidade-irmã cai.
-- **-0.5**: Eliminação **Aldebrando Chevalier** (pai Bento) na Catedral Menor de Atelaiá, Vigília de doze mestres, interferência ressonante calibrada introduzida pela própria Sterling Corp (onze sobreviveram) para silenciar a descoberta dele nos cripto-glifos Era 1. Registro oficial: queda em ruína. Diário do mestre sobreviveu, preservado por Velhusto.
+- **-0.5**: Eliminação **Aldebrando Chevalier** (pai Bento) na Catedral Menor de Atelaiá, Vigília de doze mestres, interferência ressonante calibrada introduzida pela própria Sterling Corp (na mesma operação morreram Felippe Garante e três ou quatro mestres pró-Sterling; os demais sobreviveram) para silenciar a descoberta dele nos cripto-glifos Era 1. Registro oficial: queda em ruína. Diário do mestre sobreviveu, preservado por Velhusto.
 - **-0.25**: Patch-Zero escapa do laboratório central. Catalyst do jogo.
 
 ### Não fazer
@@ -171,7 +171,7 @@ Bento é seu protegido e sucessor designado se a Ordem sobreviver.
 ### Inimigos
 
 - **Sterling Corp** (após arco Bento).
-- **Facção pró-modernização interna** (já purgada off-screen no Ten do arco Bento; alguns mestres mortos por Patch-Zero acidental).
+- **Facção pró-modernização interna** (já purgada off-screen em -0.5, na mesma operação que matou Aldebrando; no Ten do arco Bento resta só o eco deles).
 
 ### Símbolo visual
 
@@ -201,9 +201,9 @@ Cor institucional: latão oxidado + preto-titânio + branco-osso.
 - **Mestre Ardenia Falke** (52, **desaparecida em -3**): opôs-se publicamente ao saque da Catedral de São Vargas. Sumiu. Velhusto guarda seu cronômetro intacto.
 - **Mestre Cândido Rui** (60, **desaparecido em -3**): também opôs-se publicamente. Sumiu. Mesmo destino.
 - **Aprendiz Hilário Tepenkov** (**morto em -7**, idade 14): companheiro de estudos Bento (que tinha 7 na época). Morreu na contaminação da Catedral Menor de Atelaiá. Foto preservada na biblioteca privada Velhusto.
-- **Aldebrando Chevalier** (**morto em -0.5**, 38): pai Bento. Mestre Asmódico. Eliminado por descobrir interferência precoce Sterling. Diário pessoal preservado por Velhusto, entregue a Bento no início do jogo.
+- **Aldebrando Chevalier** (**morto em -0.5**, 38): pai Bento. Mestre Asmódico. Eliminado por descobrir interferência precoce Sterling. Diário pessoal preservado por Velhusto, entregue a Bento três meses antes do início do jogo.
 - **Aprendiz Beatriz Pólvora** (16): aprendiz atual de Bento (designada após morte Aldebrando). Aparece em arco Bento como mentora reversa (Bento ensina ela enquanto ele próprio se forma).
-- **Mestre Felippe Garante** (48, *pró-Sterling, morto em -0.5 do jogo*): facção pró-modernização. Morto em contaminação parcial da Catedral Menor de Atelaiá (acidente Patch-Zero arco Bento). Outros 2 mestres pró-Sterling morrem na mesma cena (não nomeados; número exato vago, "três a quatro").
+- **Mestre Felippe Garante** (48, *pró-Sterling, morto em -0.5 do jogo*): facção pró-modernização. Morto em contaminação parcial da Catedral Menor de Atelaiá, na mesma operação em que morre Aldebrando. Outros três ou quatro mestres pró-Sterling morrem na mesma câmara (não nomeados); os demais mestres da Vigília sobrevivem. No arco Bento, ano 0, resta só o eco dele, vestígio contaminado que reproduz sua voz e seu padrão.
 
 ### Tradições internas
 
@@ -222,8 +222,9 @@ Cor institucional: latão oxidado + preto-titânio + branco-osso.
 - **-78**: Protocolo Selagem Asmódica decretado.
 - **-7**: *Contaminação da Catedral Menor de Atelaiá.* Hilário Tepenkov morre. Bento (7) sobrevive.
 - **-3**: *Saque da Catedral de São Vargas* por Sterling Corp. Ardenia Falke e Cândido Rui desaparecem. Velhusto cala publicamente para proteger restante.
-- **-0.5**: Aldebrando Chevalier morto. Velhusto entrega diário Aldebrando a Bento.
-- **Ano 0 (durante jogo)**: Rachadura interna pró-modernização vs tradicionalismo. Resolução arco Bento. Ordem oficializa anti-Sterling. Mestres pró-Sterling morrem em contaminação Catedral Menor.
+- **-0.5**: Aldebrando Chevalier morto. Na mesma operação morrem Felippe Garante e três ou quatro mestres pró-Sterling.
+- **-0.25**: Três meses antes do início do jogo, Velhusto entrega diário Aldebrando a Bento.
+- **Ano 0 (durante jogo)**: Rachadura interna pró-modernização vs tradicionalismo. Resolução arco Bento. Ordem oficializa anti-Sterling. Na Catedral Menor contaminada, Bento enfrenta o eco dos mestres pró-Sterling mortos em -0.5.
 
 ### Não fazer
 

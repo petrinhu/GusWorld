@@ -109,7 +109,7 @@ Convenções de colunas:
 | F111 | STE/E1/COM-BEN | Catedrais Neo-Sylvania saqueadas -3 (Velhusto cala-se) | Timeline + Ficha-Velhusto | T-(-3) + F-NPC-23 (atualização) | n/a | **Cinza-prateado** + **Verde** + **Amarela** | Cross-link com F041. |
 | F112 | STE/PAT | Sterling tentou capturar Patch-Zero em -3, 4 técnicos contaminados isolados em ala hermética | Timeline + Ficha-Patch-Zero | T-(-3) + F-PAT-02 | Knowledge média | **Cinza-prateado** + **Verde** | Origem operacional Patch-Zero como ameaça atual. |
 | F113 | STE/PAT/END | Polis-Vermelha caiu em -2 por cross-contamination via amostra importada | Timeline + Ficha-Polis-Vermelha | T-(-2) + F-LOC-PV | Knowledge baixa (ambient) | **Cinza-prateado** + **Azul** | Espelho de GusWorld City se Sterling vencer. |
-| F116 | STE/COM-BEN | Diretora Octávia Penedo via holograma corporativo no arco Bento (mestres pró-Sterling morrem) | Manuscrito + Ficha-Penedo | M-013 (linha) + F-NPC-24 | n/a (beat arco) | **Cinza-prateado** + **Amarela** | "teste útil" (frieza institucional). |
+| F116 | STE/COM-BEN | Diretora Octávia Penedo via holograma corporativo no arco Bento (eco dos mestres pró-Sterling mortos em -0.5) | Manuscrito + Ficha-Penedo | M-013 (linha) + F-NPC-24 | n/a (beat arco) | **Cinza-prateado** + **Amarela** | "teste útil" (frieza institucional). |
 | F122 | STE | Monóculo angular cromado com laser vermelho `#FF0000` (Sterling) | Ficha-Sterling | F-STE-01 (detalhe visual) | n/a (visual primário) | n/a | Único vermelho saturado fora de zonas Patch-Zero. |
 | F123 | STE/E3 | Janelarum 2.0 absorvido por Sterling em -10 (era plataforma independente) | Timeline | T-(-10) | n/a | **Cinza-prateado** | Cross-link com F031 e P-DOC05. |
 

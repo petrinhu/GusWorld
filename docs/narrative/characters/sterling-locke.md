@@ -169,7 +169,7 @@ Sterling não fica trancado na Cúpula esperando o clímax. **Aparece em cada ar
 |---|---|---|
 | **Cauã (Dutos)** | Holograma público elogiando "iniciativa da Federação" | Reveal indireto: FIR é vassala |
 | **Iara (Mirage)** | Holograma de alta fidelidade pessoal dirigido a Iara | Manipulação filosófica direta |
-| **Bento (Catedrais)** | Câmera de monitoramento; Sterling assiste desastre via terminal | Frieza absoluta: morte de mestres = "teste útil" |
+| **Bento (Catedrais)** | Câmera de monitoramento; Sterling assiste desastre via terminal | Frieza absoluta: eco dos mestres mortos em -0.5 = "teste útil" |
 | **Linda (Silêncio)** | Pronunciamento público minimizando "boatos sobre vírus digital" | Negação cínica |
 | **Dante (Periferia)** | Holograma elogioso a "talentos individuais da Periferia" | Sutil sinalização para Dante (handler reconhece operativo) |
 | **Jaci (Selve)** | Holograma drone oferecendo "ajuda" pra debelar surto que ele próprio causou | Sedução cínica + extração |

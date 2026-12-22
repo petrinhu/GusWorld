@@ -26,7 +26,7 @@
 
 ## Interno
 
-- **Wound:** treinado desde os 7 anos pela Ordem Recursiva. Pais distantes, missão sempre primeiro. Aos 14, herdeiro designado mas ainda inseguro de ser digno. **Wound primeiro (anterior a Hilário Tepenkov):** irmã biológica morta ou desaparecida antes de -7 (canon R9 conto 4 antologia: "minha irmã, pulso clavícula esquerda, nome não-escrito"). Bento carrega pulso na clavícula esquerda como marca canônica. Nome próprio da irmã não canonizado por escolha autoral. Em paralelo: aos 7 anos (canônico -7), viu Hilário Tepenkov (mestre-aprendiz, companheiro de estudos, 14 anos) cair em zona contaminada de Patch-Zero na Catedral Menor de Atelaiá. Carrega culpa silenciosa por ter sobrevivido (Hilário caiu antes de chegar ao escudo de Velhusto pegando-o no colo).
+- **Wound:** treinado desde os 7 anos pela Ordem Recursiva. Mãe distante, que partiu da Catedral três meses após o parto. Pai presente mas absorvido pela missão: criou-o dentro da Catedral, missão sempre primeiro. Aos 14, herdeiro designado mas ainda inseguro de ser digno. **Wound primeiro (anterior a Hilário Tepenkov):** irmão-aprendiz morto em zona Patch-Zero antes de -7 (canon `CHARS.md`). Bento carrega pulso na clavícula esquerda como marca canônica. Nome próprio do irmão não canonizado por escolha autoral. Em paralelo: aos 7 anos (canônico -7), viu Hilário Tepenkov (mestre-aprendiz, companheiro de estudos, 14 anos) cair em zona contaminada de Patch-Zero na Catedral Menor de Atelaiá. Carrega culpa silenciosa por ter sobrevivido (Hilário caiu antes de chegar ao escudo de Velhusto pegando-o no colo).
 - **Want:** ser digno do legado. Honrar Mestre-Hierofante.
 - **Need:** entender que dignidade não é repetir o passado, é **adaptar o passado pra que ele continue vivo**. Tradição flexível, não dogma.
 - **Belief:** "se eu seguir as regras certas, tudo se sustenta."
@@ -42,7 +42,7 @@
 | **Chamado** | Facção pró-modernização da Ordem aceita parceria Sterling. Mestre-Hierofante apoia Bento contra ela. |
 | **Recusa** | Bento hesita: brigar contra mestres mais velhos viola tradição. Conflito interno. |
 | **Mentor** | [[gus]] aparece como aliado externo improvável. Os dois discutem (Cena 2 `comic-reliefs/cena-02-tabulacoes-vs-espacos.md`). Mestre-Hierofante intervém calmamente: "tradição que não admite o novo morre velha." |
-| **Prova** | Desastre Patch-Zero na catedral menor (mestres pró-Sterling mortos off-screen, P4). Bento confronta Patch-Zero canal 3 ("limite do conhecimento"). Cripto-glifos lidos. |
+| **Prova** | Eco dos mortos na catedral menor: contaminação residual do Mestre Garante e dos mestres pró-Sterling, mortos off-screen em -0.5 no desastre Patch-Zero (P4). Bento confronta Patch-Zero canal 3 ("limite do conhecimento"). Cripto-glifos lidos. |
 | **Retorno** | Bento junta-se à party. Conjuro novo: **Cronômetro Ressonante**. Ordem Recursiva oficialmente toma posição anti-Sterling. |
 
 ---
@@ -112,7 +112,7 @@ Velhusto autoriza com condição: ir à biblioteca pública, ler 1 livro de C-Ar
 
 ### Aos 14 anos (3 meses antes do jogo), Velhusto entrega o diário de Aldebrando
 
-Velhusto chama Bento à biblioteca privada. Estende a arca de cedro com o diário do pai morto. "Ele teria querido que você lesse quando estivesse pronto. Eu não sei se você está. Mas é hora." Bento abre. Lê 4 páginas em silêncio. Para. Fecha. Olha pra Velhusto. Não pergunta nada. Velhusto: "Sterling Corp não é só ameaça filosófica. Aldebrando descobriu cedo." Bento: "Ele morreu por isso." Velhusto: "Sim." Silêncio longo. Bento: "Mestre. Vou continuar lendo, mas não hoje." Velhusto: "Como quiser." Bento sai com o diário. Não conta a ninguém durante 3 meses. Lê de noite, sozinho, página por página. Termina exatamente na semana em que Gus chega à catedral pela primeira vez (início do arco Bento). *Importa porque:* origem da maturidade emocional canônica em ato 2. Bento entra o arco já consciente do peso. Não chora porque chorou sozinho durante 3 meses. Aceita a parceria com Gus porque sabe que sozinho não vai conseguir vingar nada, e vingança não é o ponto.
+Velhusto chama Bento à biblioteca privada. Estende a arca de cedro com o diário do pai morto. "Ele teria querido que você lesse quando estivesse pronto. Eu não sei se você está. Mas é hora." Bento abre. Lê 4 páginas em silêncio. Para. Fecha. Olha pra Velhusto. Não pergunta nada. Velhusto: "Sterling Corp não é só ameaça filosófica. Aldebrando descobriu cedo." Bento: "Ele morreu por isso." Velhusto: "Sim." Silêncio longo. Bento: "Mestre. Vou continuar lendo, mas não hoje." Velhusto: "Como quiser." Bento sai com o diário. Não conta a ninguém até terminar. Lê de noite, sozinho, página por página. Termina exatamente na semana em que Gus chega à catedral pela primeira vez (início do arco Bento). *Importa porque:* origem da maturidade emocional canônica em ato 2. Bento entra o arco já consciente do peso. Não chora porque chorou sozinho durante a leitura. Aceita a parceria com Gus porque sabe que sozinho não vai conseguir vingar nada, e vingança não é o ponto.
 
 ---
 

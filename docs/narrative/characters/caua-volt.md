@@ -116,7 +116,7 @@ Inês cai num poço vertical de manutenção. Cauã ouve grito. Calcula: 4 segun
 
 ### Aos 12 anos, na cozinha da casa, primeira vez que Inácia chora na frente dele desde -5
 
-Cauã chega de noite. Inácia tá sentada à mesa. Caixa de zinco aberta na frente. Cartas espalhadas (doc 2 de [[in-world-docs]]; ela leu de novo). Quando Cauã entra, ela disfarça mas tarde. Cauã sem perguntar puxa uma cadeira. Senta do lado. Não fala. Inácia chora 3 minutos quietos. Cauã olha pras cartas mas não lê. Sabe que não é hora. Quando ela para, ele levanta, faz chá pros dois, volta, senta de novo. Bebem em silêncio. *Importa porque:* origem da contenção emocional canônica de Cauã (sabe quando não falar). Origem também da pista que Cauã vai seguir no jogo se Gus mostrar doc 13 (ele já sabia, vagamente, que tinha mais).
+Cauã chega de noite. Inácia tá sentada à mesa. Caixa de zinco aberta na frente. Cartas espalhadas (doc 2 de [[in-world-docs]]; ela leu de novo). Quando Cauã entra, ela disfarça mas tarde. Cauã sem perguntar puxa uma cadeira. Senta do lado. Não fala. Inácia chora 3 minutos quietos. Cauã olha pras cartas mas não lê. Sabe que não é hora. Quando ela para, ele levanta, faz chá pros dois, volta, senta de novo. Bebem em silêncio. *Importa porque:* consolida a contenção emocional canônica de Cauã (sabe quando não falar), aprendida aos 8, em -5, quando ele viu a Inácia chorar e sentou ao lado dela (`deep/characters/caua-volt.md` §2). Origem também da pista que Cauã vai seguir no jogo se Gus mostrar doc 13 (ele já sabia, vagamente, que tinha mais).
 
 ---
 
