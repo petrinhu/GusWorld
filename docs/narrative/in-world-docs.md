@@ -182,7 +182,7 @@ O adepto autoriza captação de:
 **Tipo:** relatório técnico assinado, formato corporativo, ~80 linhas. Versão em pdf interceptada.
 **Autor:** Engenheiro anônimo Apex-Data Systems (identidade redatada). Comunidade Underground atribui a **Bartolo Penkin** (engenheiro QA sênior, vazou audit em -16, desaparecido em -12; ver [[timeline]]).
 **Data:** ano -16.
-**Onde se encontra:** servidor analógico da Zona do Silêncio. Linda entrega a Gus durante arco Linda se branching #4 = alertar Cidades-Gêmeas.
+**Onde se encontra:** servidor analógico da Zona do Silêncio. Linda entrega a Gus nos dois ramos do branching #4: se alertar Cidades-Gêmeas, durante arco Linda; se sigilo, no Retorno, quando já confia no Gus o bastante.
 **Função:** reveal histórico Sterling (Chapter 11 forçado); foreshadow operacional GRE.
 
 ```
@@ -232,8 +232,8 @@ Data: [REDATADO]
 
 **Tipo:** bilhete manuscrito, encriptado em Óxido. ~30 palavras decifradas.
 **Autor:** Padrinho Tiago (coordenador atual Underground).
-**Data:** ano -1 (escrita quando ela assume a liderança da célula jovem, aos 11; o Tiago a entrega à Linda no fim da Noite Calada, no arco dela).
-**Onde se encontra:** envelope selado que a Linda guarda dentro da jaqueta de couro depois da Noite Calada. A cifra é de um nível acima do que ela decifra (ela chegou ao nível três do Tiago aos 11). Gus pode decifrar durante arco Linda se interage com terminal específico em Zona do Silêncio.
+**Data:** ano -1 (escrita quando ela assume a liderança da célula jovem, aos 11; o Tiago a entrega à Linda no fim da Noite Calada de -1).
+**Onde se encontra:** envelope selado que a Linda carrega dentro da jaqueta de couro desde a Noite Calada de -1, há meses, sem conseguir ler. A cifra é de um nível acima do que ela decifra (ela chegou ao nível três do Tiago aos 11). Gus pode decifrar durante arco Linda se interage com terminal específico em Zona do Silêncio.
 **Função:** reveal pessoal Linda (sobre quem é Tiago realmente); profundidade do mentor que a acompanha desde a infância.
 
 **Versão cifrada original:**
@@ -294,17 +294,19 @@ esquece. Esse lugar pulsa. Sempre pulsou.
 
 [FRAGMENTO 47 — Estação Quente, lua cheia]
 
-Hoje a Lia trouxe o pequeno Solano de visita.
+Hoje eu vi a filha da minha neta.
 
-Eu olhei pro Solano e vi um homem que ainda não sabe
-porque veio. Mas a Lia sabe.
+Vi com ela um homem que não sabe por que veio.
+Mas ela sabe.
 
 Que a próxima geração escute o fungo melhor que a minha.
 
                                             Soraia, anciã
+
+[à margem, em outra letra e tinta mais nova: Lia. Solano.]
 ```
 
-**Subtexto:** o "lugar onde a floresta se esquece" é referência ao Núcleo Mandelbrot / Patch-Zero antigo. Pelicano Branco sempre soube. Fragmento 47 menciona Lia (mãe da Jaci) e Solano (pai) — Soraia previu que Solano "não sabia porque veio". Subtexto trágico (ambos morreram em -8).
+**Subtexto:** o "lugar onde a floresta se esquece" é referência ao Núcleo Mandelbrot / Patch-Zero antigo. Pelicano Branco sempre soube. Soraia escreveu o fragmento 47 em -45 sem nomes; "Lia" e "Solano", na margem, são da letra da Mariana, que completou a profecia por luto depois das mortes de -8, e o jogo nunca diz se a Soraia previu ou se a neta encaixou o texto na dor. A Jaci percebe as duas letras no Sho do arco dela, quando lê o documento.
 
 ---
 
@@ -510,6 +512,8 @@ expressar-se em linguagem moderna.
 
 A floresta deseja ser entendida. Nós entendemos a floresta.
 
+"Quem compreender, definirá o que vem depois."
+
 A propósito: comportamentos emergentes inesperados em
 sistemas urbanos são monitorados em tempo real pela
 nossa equipe de excelência operacional. Não há motivo
@@ -522,7 +526,7 @@ Patrocinado pela Sterling Corp.
 "O futuro interpreta o presente."
 ```
 
-**Subtexto:** "Cidadão Não-Definido" como categoria pseudo-inclusiva mascarando classificação por NPC. "Continue" três vezes — instrução repetida vira ameaça. Iara capta no arco dela: "Três vezes 'continue' no mesmo take. Ninguém repete assim para convencer a plateia; repete para dirigir figurante."
+**Subtexto:** "Cidadão Não-Definido" como categoria pseudo-inclusiva mascarando classificação por NPC. "Continue" três vezes — instrução repetida vira ameaça. Iara capta no arco dela: "Três vezes 'continue' no mesmo take. Ninguém repete assim para convencer a plateia; repete para dirigir figurante." A frase entre aspas no meio do anúncio vem sem crédito: é do Tratado (doc 1), e o jogador só a reconhece no ato 3.
 
 ---
 

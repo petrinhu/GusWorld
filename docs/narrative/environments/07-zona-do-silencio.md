@@ -37,7 +37,7 @@ A maior das antenas analógicas Era 2. Sessenta metros, estrutura treliçada de 
 
 ### 2.3 Casa Neumann
 
-Apartamento simples em andar alto de prédio modesto da Rua das Frequências, número 14. Quatro cômodos, paredes pintadas de um tom de azul-noite que Brígida escolheu em -10. O quarto ao fundo era o quarto do toca-discos histórico apreendido em -8. Hoje, móveis pequenos, fones industriais pendurados em prego, e na parede leste uma única foto preto-e-branca de Brígida aos 22 segurando um violão. Espaço pequeno, denso, ouvido sem ser invasivo.
+Apartamento simples em andar alto de prédio modesto da Rua das Frequências, número 14. Três cômodos, paredes pintadas de um tom de azul-noite que Brígida escolheu em -10. O quarto ao fundo era o quarto do toca-discos histórico apreendido em -8. Hoje, móveis pequenos, fones industriais pendurados em prego, e na parede leste uma única foto preto-e-branca de Brígida aos 22 segurando um violão. Espaço pequeno, denso, ouvido sem ser invasivo.
 
 ### 2.4 Câmara do Equinócio Acústico
 
@@ -45,7 +45,7 @@ Câmara Neo-Sylvania descoberta acidentalmente em -3 por Joaquim Bartolomeu dura
 
 ### 2.5 Estação Espelho Acústico (Posto 7)
 
-O único dos doze postos enterrados do experimento Sterling que ficou parcialmente acessível por baixo. Hangar técnico subterrâneo, 4 por 7 metros, painéis Sterling de -7 cobertos por dezenove anos de poeira e mofo. Lâmpadas de emergência ainda piscam em ciclo irregular, alimentadas por bateria de longa duração que Sterling esqueceu de desligar. Diagramas de fluxo de fase pendem da parede. Um console gravado em chapa de aço lê "Operação Espelho Acústico, Fase Piloto, Distrito 4, Em Validação". Ninguém validou. A fase piloto virou estado permanente.
+O único dos doze postos enterrados do experimento Sterling que ficou parcialmente acessível por baixo. Hangar técnico subterrâneo, 4 por 7 metros, painéis Sterling de -7 cobertos de poeira e mofo. Lâmpadas de emergência ainda piscam em ciclo irregular, alimentadas por bateria de longa duração que Sterling esqueceu de desligar. Diagramas de fluxo de fase pendem da parede. Um console gravado em chapa de aço lê "Operação Espelho Acústico, Fase Piloto, Distrito 4, Em Validação". Ninguém validou. A fase piloto virou estado permanente.
 
 ---
 
@@ -58,7 +58,7 @@ O único dos doze postos enterrados do experimento Sterling que ficou parcialmen
 | Cabo de cobre trançado pendurado em gancho | base Torre Mater | Linha de transmissão analógica original (ano -65). Ainda vibra em frequência específica quando recebe sinal das Cidades-Gêmeas. Tiago verifica diariamente apoiando dois dedos. |
 | Vinil "Última Frequência" partido em três pedaços | gaveta da casa de Mara Bento (sub-célula norte) | Cópia original da gravação dos oito técnicos desaparecidos na batida -50. Apenas três cópias completas conhecidas existem. Mara guarda os três pedaços por superstição (a peça quebrou em -2 quando ela soube de Polis-Vermelha). Continua tocável se montado com cuidado. |
 | Fones industriais pendurados em prego junto à porta | Casa Neumann | Otmar usou esses fones por vinte e dois anos como engenheiro de estação de transmissão. Aposentou-se em -2. Pendurou os fones no prego. Não tocou mais. Linda toca quando sai de casa. |
-| Console Espelho Acústico mofado | Estação Espelho Acústico | Display ainda mostra "Fase Piloto, Validação Pendente". Botão "Encerrar Operação" piscando em verde há dezenove anos. Ninguém apertou. Ninguém autorizado a apertar. |
+| Console Espelho Acústico mofado | Estação Espelho Acústico | Display ainda mostra "Fase Piloto, Validação Pendente". Botão "Encerrar Operação" piscando em verde desde -5, quando a operação foi abandonada: há cinco anos. Ninguém apertou. Ninguém autorizado a apertar. |
 | Diagrama de fluxo de fase Sterling, papel oleoso | parede Estação Espelho Acústico | Mostra padrão de emissores em contrafase. Curva de cancelamento por frequência. Faixa de 60Hz a 8kHz marcada em verde "cancelada"; faixa abaixo de 60Hz marcada em vermelho "atravessa". Vetor sônico Óxido da Linda opera em 47Hz. |
 | Caixa de partituras encadernadas em couro | sala lateral Câmara do Equinócio Acústico | Partituras Era 2 da Casa das Antenas pré-batida -50. Doze peças, oito autores conhecidos, quatro autores anônimos. Última Frequência é a primeira do livro. Linda nunca abriu. |
 | Folheto datilografado amarelado | painel de aviso da Praça Sem Eco | "Quem fala alto aqui, fala sozinho." Anônimo, Era 2. Foi pichado por cima em -3 com tinta vermelha Sterling "ESPAÇO SUBUTILIZADO: CONSULTAR REUSO" e depois pichado por cima da pichação por mão Underground em -1: "subutilizado por nós. Próprio." |
@@ -75,7 +75,7 @@ O único dos doze postos enterrados do experimento Sterling que ficou parcialmen
 
 - **Som engolido a três metros.** Falas próximas existem; falas distantes não. Player percebe na primeira meia hora caminhando: NPC do outro lado da rua move a boca, sem áudio. Sem subtítulo (o subtítulo aparece quando se aproxima).
 - **Pulso baixo de 47Hz vindo do solo.** Quase infrassom. Não é música, não é ruído de máquina, não é zumbido. É o resíduo da matriz Sterling tentando cancelar uma frequência que não existe. Sente-se mais do que se ouve. Frequência exata do vetor sônico Óxido da Linda. Coincidência aparente.
-- **Tique de cronômetro Asmódico amortecido.** Peregrinos da Ordem Recursiva que visitam a câmara Neo-Sylvania descoberta atravessam ruas com cronômetro no bolso. O tique deveria ser audível a um metro; aqui chega muito fraco a vinte centímetros, depois some. Player nota se passar perto.
+- **Tique de cronômetro Asmódico amortecido.** Peregrinos da Ordem Recursiva que vêm à vigília na Praça Sem Eco atravessam ruas com cronômetro no bolso. O tique deveria ser audível a um metro; aqui chega muito fraco a vinte centímetros, depois some. Player nota se passar perto.
 - **Cabo de cobre vibrando em sub-grave** na base da Torre Mater quando há transmissão ativa de Cidades-Gêmeas. Frequência abaixo do que matriz Sterling cancela. Atravessa.
 - **Vento que não soa.** Cortinas se mexem, folhas caem, a fonte seca não murmura. O ar move sem assinatura sonora. Detalhe que vai inquietando.
 - **Pés do player.** Audíveis nos primeiros segundos depois que ele entra no distrito. Decaem até quase sumir conforme o jogador caminha. Recurso de orientação: se o som dos próprios passos sumiu de vez, você está no centro do efeito.
@@ -110,7 +110,7 @@ A coexistência das três camadas faz com que o player que aprenda a ler o ambie
 
 - **Ex-residentes Era 2 ascéticos.** Pequena comunidade que voltou ao distrito após o experimento Sterling porque descobriu que dava pra viver lá. Reaprenderam a conversar em raio de três metros. Cumprimentam com gesto silente ([[tradicoes-cultura]] §Costumes universais). Cinco a sete famílias, casas pintadas de tons neutros, jardins muito cuidados (o silêncio favorece atenção visual).
 - **Pesquisadores acústicos clandestinos.** Quatro ou cinco indivíduos, gente que veio da Universidade Pública do Núcleo Metropolitano em comissões informais. Estudam a anomalia. Carregam microfones direcionais e cadernos. Underground tolera porque os pesquisadores não publicam (publicar atrai Sterling).
-- **Peregrinos Ordem Recursiva.** Visitam a Câmara do Equinócio Acústico após a Vigília ([[tradicoes-cultura]] §3) anual em pequenos grupos. Caminham de cronômetro no bolso, sem falar, em fila indiana. Cumprimentam com o sinal do compilador.
+- **Peregrinos Ordem Recursiva.** Depois da Vigília anual ([[tradicoes-cultura]] §3), fazem vigília em pequenos grupos na Praça Sem Eco, ao redor da fonte seca, sem saber que a Câmara do Equinócio Acústico está embaixo dos pés deles: só os dois monges do segredo descem. Caminham de cronômetro no bolso, sem falar, em fila indiana. Cumprimentam com o sinal do compilador.
 - **Crianças do distrito (poucas).** Família Bento (Mara Bento tem dois filhos pequenos), família Bartolomeu (Joaquim tem uma filha de seis), mais três crianças não-nomeadas. Brincam de Vetor do Cego porque dá-se bem em ambiente sonoramente neutro: a voz do guia atravessa só perto, o que aumenta a dificuldade. Crianças têm reflexo nato de falar mais alto, e aprendem cedo a baixar.
 
 ### Nomeados
@@ -129,7 +129,7 @@ Hook de diálogo: entrega ao Gus o pedaço da partitura "Última Frequência" se
 
 #### Mestre Hugo Tirol (55), Ordem Recursiva, peregrino acústico
 
-Já listado em [[factions]] §2. Mestre tradicionalista, especialista em decifragem cripto-glífica. Visita a Câmara do Equinócio Acústico mensalmente desde -3, sempre sozinho, sempre com o mesmo cronômetro Asmódico de latão. Acredita que as câmaras Neo-Sylvania foram usadas para preservar **cripto-glifos sonoros** que não foram transcritos em pedra, e que o conhecimento perdido pode ser reconstruído via ressonância ativa. Trabalha quieto.
+Já listado em [[factions]] §2. Mestre tradicionalista, especialista em decifragem cripto-glífica, um dos dois monges do segredo da câmara. Visita a Câmara do Equinócio Acústico mensalmente desde -3, sempre sozinho, sempre com o mesmo cronômetro Asmódico de latão. Acredita que as câmaras Neo-Sylvania foram usadas para preservar **cripto-glifos sonoros** que não foram transcritos em pedra, e que o conhecimento perdido pode ser reconstruído via ressonância ativa. Trabalha quieto.
 
 Hook de diálogo: pode revelar ao Gus, se Gus toca o cripto-glifo certo com vetor sônico Óxido da Linda dentro da câmara, fragmento de melodia herdada que Hugo nunca tinha ouvido inteira. Cena breve. Hugo agradece. Nenhuma recompensa mecânica; apenas entry no Diário.
 
@@ -174,7 +174,7 @@ Linda passa primeiro, devagar: até hoje ela só conhecia a porta. Gus atrás. J
 - **Eventos canônicos -50 (batida Casa das Antenas), -8 (batida Casa Neumann), -7 a -5 (Operação Espelho Acústico), -3 (descoberta câmara), -2 (Padrinho Tiago volta à coordenação):** [[timeline]] Era 2 + Era 3.
 - **Facção Underground do Silêncio (NPCs, tradições, organograma):** [[factions]] §6.
 - **Tradição Noite Calada (8 agosto), Dia da Inicialização, gesto silente, Última Frequência:** [[tradicoes-cultura]] §5, §8, §Costumes universais.
-- **Documentos in-world descobertos no distrito:** [[in-world-docs]] doc 5 (audit Apex-Data; a Linda recebe a cópia do Tiago e a entrega ao Gus se o branching 4 for alertar), doc 6 (carta cifrada Tiago para Linda), doc 11 (pichações Polis-Vermelha, gate Ouro).
+- **Documentos in-world descobertos no distrito:** [[in-world-docs]] doc 5 (audit Apex-Data; a Linda recebe a cópia do Tiago e a entrega ao Gus nos dois ramos do branching 4: no de alertar, durante o arco; no do sigilo, no Retorno, quando já confia no Gus o bastante), doc 6 (carta cifrada Tiago para Linda), doc 11 (pichações Polis-Vermelha, gate Ouro).
 - **Linda spec narrativa e memórias formativas:** [[linda-siren]] (quatro memórias formativas, nenhuma na Câmara do Equinócio, onde ela só entra pela primeira vez com o Gus).
 - **Arco Linda + branching #4 + Ketsu:** [[arco-principal]] §Arco Linda.
 - **Pillar 5 (setting bipartido cidade × Selve):** distrito 4 da megacidade ciber-gótica, exceção sonora canônica. [[pillars]] §Pillar 5.

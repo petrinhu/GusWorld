@@ -118,7 +118,7 @@ A Câmara do Equinócio Acústico. Joaquim Bartolomeu decifrou três anos atrás
 
 ---
 
-Eu peguei o esquadro e o compasso que ficavam debaixo do banco. Eram do bisavô do Joaquim, o luthier, e antes dele tinham sido de mais alguém, e antes de mais alguém ainda. O esquadro era de latão escurecido nas pontas. O compasso tinha a ponta de aço e a outra ponta com um lápis muito gasto. Eu uso eles pra marcar no chão do Posto 7 os ângulos em que o som rebate melhor. Faz parte do treino. A Mara me ensinou.
+Eu peguei o esquadro e o compasso que o Joaquim tinha descido do prego de cobre da bancada dele e deixado debaixo do banco naquela noite. Eram do bisavô do Joaquim, o luthier, e antes dele tinham sido de mais alguém, e antes de mais alguém ainda. O esquadro era de latão escurecido nas pontas. O compasso tinha a ponta de aço e a outra ponta com um lápis muito gasto. Eu uso eles pra marcar no chão do Posto 7 os ângulos em que o som rebate melhor. Faz parte do treino. A Mara me ensinou.
 
 Tracei um ângulo de cinquenta e cinco graus a partir da pedra polida. Cinquenta e cinco está na sequência. Cinquenta e cinco é também o BPM da Última Frequência, que toca uma vez por ano, na Noite Calada, e que eu já ouvi sete vezes na vida e que eu vou ouvir mais quantas eu conseguir. Cinquenta e cinco BPM é o tempo do coração descansando. É um número que cabe.
 

@@ -41,7 +41,7 @@
 | **Recusa** | Recusa [[gus]] inicialmente, Underground não confia em "criança do Núcleo Metropolitano". |
 | **Mentor** | Gus oferece análise de óculos táticos: padrão sônico tem componente eletromagnético. Linda aceita parceria técnica. |
 | **Prova** | Decifragem da mensagem. Reveal: Sterling Corp planeja transmissão Patch-Zero global. Linda em choque. Patch-Zero canal 2 audível pela primeira vez na fita decodificada (sussurros de Polis-Vermelha). |
-| **Retorno** | Linda junta-se à party. Underground oficializa aliança com Gus + Cidades-Gêmeas. |
+| **Retorno** | Linda junta-se à party. No ramo alertar do branching 4, Underground oficializa aliança com Gus + Cidades-Gêmeas; no ramo sigilo, só com Gus. |
 
 ---
 
