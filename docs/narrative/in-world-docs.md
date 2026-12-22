@@ -353,7 +353,7 @@ operativo titular após conclusão do GRE-fase-1.
                                                      C. Vorto
 ```
 
-**Subtexto:** confirmação total. Player vê que Dante seguiu o cronograma à risca. "Cobertura emocional" mostra que toda gentileza foi performance. Knowledge alto pre-reveal: player descobre antes do reveal canônico no climax — recompensa por atenção.
+**Subtexto:** confirmação total. Player vê que Dante seguiu o cronograma, menos na terceira onda: o documento a marca para depois de 50% da campanha, e ela só veio perto dos 60% porque Dante a atrasou, alegando a Vorto uma instabilidade técnica que não existia. O jogador Ouro, ao comparar este documento com o log de telemetria depois do reveal, vê no atraso a primeira prova da hesitação dele. "Cobertura emocional" mostra que toda gentileza foi performance. Knowledge alto pre-reveal: player descobre antes do reveal canônico no climax — recompensa por atenção.
 
 ---
 

@@ -99,7 +99,7 @@ A Selve Profunda é onde a Era 1 deixou os vestígios **mais densos** do mundo. 
 - **Trilha de Latão dos Pioneiros** (landmark 2.2). 117 placas, 23 desaparecidas.
 - **Estação Pythia Bio** (landmark 2.3). Sucateada mas operante.
 - **Vilarejo do Pelicano Branco** (landmark 2.1). Formalizado em -45 por Soraia Vanderbist (trisavó da Jaci). Casas Era 2 simples, ainda em uso.
-- **Caderno Pythia de Lia Vanderbist** (prop) e farmacopeia familiar herdada (geração Soraia → Mariana → Lia → Jaci).
+- **Caderno Pythia de Lia Vanderbist** (prop) e farmacopeia familiar herdada (geração Soraia → mãe da Mariana → Mariana → Lia → Jaci).
 - **Bordado tradicional** da espiral logarítmica em mantos comunitários (prop banner). Mariana ensina meninas; arte Era 2 com motivo Era 1.
 
 ### Era 3 (Sterling)
