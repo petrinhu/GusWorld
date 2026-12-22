@@ -261,7 +261,7 @@ Combate começa.
 - **Arena:** entrada das Catedrais de Silício corrompidas. Estrutura híbrida instável (mistura cidade + Selve, falha técnica do Sterling).
 - **Mecânica:** Dante usa torres modulares Sterling-upgraded e implantes de root acelerados. Cada turno, ele tenta **explorar a degradação dos stats do Gus** (debuff que se acumula).
 - **Solução tática:** Gus precisa **desinstalar o rootkit** durante o combate via puzzle mid-combate (3 turnos de "desinstalação" durante os quais Gus fica vulnerável; party precisa cobrir).
-- **Resolução:** Dependendo do branching point #5:
+- **Resolução**, conforme o branching point #5 (em todos os ramos o Dante termina morto ou dado como morto):
   - **Executar:** Dante cai. Cena curta, sem fala. Party segue.
   - **Capturar:** Dante incapacitado (Pillar 4: companions imortais com incapacitação se aplica aqui também). Sterling o sabotará à distância no ato seguinte, e a FIR o dá como morto em custódia, sem corpo; o hook 3 de B.8, F105, deixa a dúvida.
   - **Redenção forçada:** mini-puzzle de re-hacking. Sucesso = Dante volta como aliado até a Caverna dos Perdidos, antes da fase 2 Sterling (raro, requer Knowledge alta). Falha = morre tentando.
@@ -319,7 +319,7 @@ Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no 
   - Cena 2: Bento em catedral aberta ao público; primeira lição de Asmódico a uma criança.
   - Cena 3: Cauã + Linda fundando oficina mista nos Dutos.
   - Cena 4 (F128): Beatriz Pólvora (17, +1 ano timeskip) abre Escola de Asmódico aberta a não-membros da Ordem Recursiva, na Praça do Compilador da Periferia (escolha simbólica: tradição catedral encontra território cooperativo Era 2). Crianças da Periferia se inscrevem. Mestre Almagre passa, faz um sinal de aprovação com a cabeça (não fala; recuperou). Bento aparece um segundo no fundo, segurando o escudo-catedral, sorri pequeno. Duração 8-12 segundos, sem diálogo. Costura cross-arco Catedrais + Periferia; tradição flexível continua viva, não dogma.
-- Dante: o Ouro depende só da Knowledge, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso ele morre na Caverna dos Perdidos salvando o Gus, e, com o perdão, o epílogo ganha a Oficina Alencar reaberta com o Almagre.
+- Dante: o Ouro depende só da Knowledge, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso ele morre na Caverna dos Perdidos salvando o Gus, e, se depois da Caverna o Gus o perdoa, o epílogo ganha a Oficina Alencar reaberta com o Almagre.
 - Diário entry final: "Sinal anômalo detectado em [cidade-irmã]." (Triple hook obrigatório, mesmo em Ouro; ameaça persiste.)
 
 ### Por que knowledge-gated, não escolha binária
