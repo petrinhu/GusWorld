@@ -45,7 +45,7 @@ Na estante de Otmar, o manual antigo de geometria euclidiana fica aberto na quad
 
 As antenas mortas externas exibem pichação Underground discreta, símbolo de mute em preto-carbono. Em cassete codificado em rotação entre as Cidades-Gêmeas, audível apenas para quem conhece a chave de Óxido sônico, sussurra-se o nome Helíaco Vyr. O Underground não sabe da Ordem Recursiva, mas sabe que existem outras redes parecidas com a nossa. Em fita de transcrição rápida de transmissão residual da Polis-Vermelha, mencionam-se as Colunas Boróstoma e Janor, como se fossem ponto cardeal de cidade ainda visível.
 
-O arquivo de fitas magnéticas conta oitenta e nove peças catalogadas, divididas entre transmissões interceptadas, gravações próprias e cópias de "Última Frequência" feitas em diferentes anos com diferentes qualidades de equipamento. Vinte e uma estações de rádio amador operam em rede ativa. A partitura original da peça vive sob fotocópia e sob microfilme, com cópia única em vinil partido em três pedaços na gaveta de Mara, guardado por superstição.
+O arquivo de fitas magnéticas conta oitenta e nove peças catalogadas, divididas entre transmissões interceptadas, gravações próprias e cópias de "Última Frequência" feitas em diferentes anos com diferentes qualidades de equipamento. Vinte e uma estações de rádio amador operam em rede ativa. A partitura da peça circula sob fotocópia e sob microfilme. O vinil original, o único prensado na sessão dos oito, está partido em três pedaços na gaveta de Mara, guardado por superstição; das cópias completas, que são três, uma é o vinil duplicado que toca na Noite Calada.
 
 ## 6. Trecho in-character
 
