@@ -103,7 +103,7 @@ Decisao do criador (2026-06-25): o audio entra **depois** do visual de combate e
 | **3.1** | **Magia sendo solta** (UM som por magia/familia: 5 sons-base, um por familia da roda, combat.md §6) | no CAST: ao iniciar o windup de conjuracao (Beat 1) e/ou ao spawnar o projetil. Casa com a assinatura sonora de cada familia (timing rapido Eletrico vs lento Bioquimico, vfx-combate-familias.md) | a definir, pos-visual |
 | **3.2a** | **Passos correndo** (melee desloca) | durante o deslocamento de aproximacao do melee (§2.2); cadencia dos passos casa com a distancia percorrida, sabor da locomocao (locomotion.md §4: passo por distancia, nao por timer) | a definir, pos-visual |
 | **3.2b** | **Golpe sendo dado** (impacto do melee) | no CONTATO do melee (Beat 2); pode variar leve por peso (Cinetico mais grave/seco) | a definir, pos-visual |
-| **3.3** | **Golpe/magia RECEBIDA = vocal de dor** ("ai" / "ui" / "uuhh") | no hit-react do alvo (§2.3), no instante do contato (Beat 2). NAO toca em FALHA (dano 0, sem hit-react). Voz coerente com a idade/personagem (Gus 11 anos, Pillar 4) | a definir, pos-visual |
+| **3.3** | **Golpe/magia RECEBIDA = efeito sonoro de impacto** (sem voz humana: corte C-04 da GW-29; decisao de 07/12/2026, `docs/decisoes-do-lider.md` linha 34) | no hit-react do alvo (§2.3), no instante do contato (Beat 2). NAO toca em FALHA (dano 0, sem hit-react). Impacto por peso da magia ou do golpe, sem voz de personagem | a definir, pos-visual |
 
 Notas pra o `audio-designer-composer` (quando entrar):
 - O hit-pause (§3.3) e oportunidade natural de acento sonoro (o silencio do freeze vende o impacto).
@@ -155,7 +155,7 @@ Uma direcao de batalha por ator (frente/3-4, virada pro oponente), conforme anim
 - [ ] Sem flip: party virada pra direita, inimigos pra esquerda; aparato no lado canonico (Pillar 3).
 - [ ] Camera estatica: screen-shake e deslocamento curto do frame, nao pan que segue o ator.
 - [ ] Troca retrato-placeholder -> sprite real nao quebra os ganchos de timing (mesmo beat de windup/contato).
-- [ ] (Audio, pos-visual) som de magia por familia, passos + golpe do melee, vocal de dor no hit-react, gatilhos certos.
+- [ ] (Audio, pos-visual) som de magia por familia, passos + golpe do melee, efeito sonoro de impacto no hit-react (sem voz humana, C-04), gatilhos certos.
 
 ---
 

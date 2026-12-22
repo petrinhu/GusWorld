@@ -369,7 +369,7 @@ Notas: (a) 6 das 13 áreas hospedam os interiores (as demais não têm mestre �
 
 ## 7. Ecossistemas por área + contraste Pillar 5 (criador, 2026-07-12)
 
-Cada área tem **UMA paleta clara** (barato: uma paleta por área, sem híbridos espalhados). O eixo Pillar 5 (megacidade ciber-gótica × Selve) usa **contraste DURO**: a mistura de paletas é reservada como recompensa.
+Cada área tem **UMA paleta clara** (barato: uma paleta por área, sem híbridos espalhados), agrupada numa das oito famílias de cenário (ver abaixo). O eixo Pillar 5 (megacidade ciber-gótica × Selve) usa **contraste DURO** entre as famílias da cidade e as da Selve. A fronteira mostra a mistura sempre, e a fusão plena fica no clímax final (decisão de 07/12/2026, `docs/decisoes-do-lider.md` linha 29, "Regra do mapa vence").
 
 | Área | Ecossistema (look) |
 |---|---|
@@ -390,6 +390,23 @@ Cada área tem **UMA paleta clara** (barato: uma paleta por área, sem híbridos
 **Regra de contraste (Pillar 5 canon):** cidade = frio/neon/gótico; Selve = orgânico/biolum/quente. **Única transição = Orla Recursiva**; fusão plena só na **Selve Profunda** (ato 3). Custo BARATO (uma paleta por área).
 
 **Detalhe de UX/UI (decisão do criador):** os **menus/HUD mudam de cor conforme a paleta da área atual** — imersão diegética. Custo BARATO na stack: é trocar as variáveis de cor do **RCSS** por área (UI servida pelo glintfx; cross-ref `reference_glintfx_api`). Um tema RCSS por paleta de área, aplicado ao entrar na área.
+
+**Famílias de cenário e ambientes sonoros (decisão de 07/12/2026, D77):** as 13 áreas se agrupam nas oito famílias de Pillar 5 (`docs/design/pillars.md`). Cada família tem um ambiente sonoro, com variação por área. O guia de arte, com as paletas, está em `docs/art/style-guide.md` §4.5.
+
+| # | Família | Áreas |
+|---|---|---|
+| 1 | GusWorld City | Distritos Inferiores; Núcleo Metropolitano |
+| 2 | Catedrais de Neo-Sylvania | Catedrais Neo-Sylvania |
+| 3 | Dutos Infernais | Dutos Infernais |
+| 4 | Periferia Industrial | Periferia; Ferrovelhos |
+| 5 | Setor Mirage | Setor Mirage |
+| 6 | Zona do Silêncio | Zona do Silêncio |
+| 7 | Selve Sombria | Selve Sombria; Selve Profunda (a confirmar) |
+| 8 | Catedrais de Silício + Cúpula Sterling | nenhuma das 13 áreas (conflito, ver abaixo) |
+
+Sem família definida: Orla Recursiva (transição entre 1 e 7, a confirmar), Montadora Confluência e Área faraday. Decisão pendente do líder.
+
+**Conflitos abertos (não resolvidos aqui):** (a) o clímax final é a Selve Profunda nesta seção, e o ato 3 é as Catedrais de Silício em `docs/design/pillars.md` Pillar 5; (b) a família 8 não tem área nesta lista de 13; (c) as paletas das famílias 2 a 6 e 8 são decisão pendente do líder.
 
 ## 8. Companions: lares e ordem de recrutamento (criador, 2026-07-12)
 

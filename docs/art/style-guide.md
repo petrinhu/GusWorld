@@ -40,7 +40,9 @@ Anti-ref: Genshin (PBR + anime AAA, fora de orçamento); Octopath Traveler (HD-2
 
 ## 4. Paletas
 
-Vigente, integralmente — hex/HSL são agnósticos de dimensão e continuam a paleta canônica pro pixel art.
+Vigente para a paleta de City (§4.1), a de Selve (§4.2) e a do Gus (§4.3): hex/HSL são agnósticos de dimensão e continuam a paleta canônica pro pixel art.
+
+Esta seção se reescreve pela decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 29, "Regra do mapa vence"): **uma paleta por área**, agrupadas nas **oito famílias de cenário** de `docs/design/pillars.md` (Pillar 5), e **oito ambientes sonoros** com variação por área. A regra de mistura entre cidade e floresta é a de `docs/design/mundo-topologia.md` §7, resumida em §4.4. As famílias e os ambientes sonoros são contados em 8 (Fibonacci).
 
 ### 4.1 GusWorld City (megacidade ciber-gótica)
 
@@ -88,6 +90,37 @@ Biolúmen vegetal, fractais visíveis, gótico-matemático. **Verde-azulado domi
 | Tavus-Drive glow | `#A78BFA` | Violeta — link visual à magia/Selve |
 
 **Regra-ouro:** Gus é o único objeto da cena com **laranja vibrante** + **dois neons simultâneos** (cyan óculos + violeta drive). Inimigos podem ter UM neon. Cenário tem zero.
+
+### 4.4 Regra de mistura entre famílias (reescreve a regra de não misturar)
+
+A regra antiga, "cidade e Selve nunca se misturam até o ato 3", sai desta seção. Vale a regra do mapa (decisão de 07/12/2026, linha 29), que está em `docs/design/mundo-topologia.md` §7:
+
+- **Fronteira (Orla Recursiva):** mostra a mistura de cidade e floresta sempre. Ela muda com a profundidade: começa construída e vai ficando natural conforme o jogador desce (`mundo-topologia.md` §4). É a única área de transição.
+- **Fusão plena de paletas:** só no clímax final. Qual área é o clímax final é conflito aberto entre documentos (ver §4.5).
+- **Demais áreas:** uma paleta limpa, sem híbrido espalhado. Mistura visual de cidade com Selve fora da fronteira e do clímax é reprovada.
+- **Gus:** a paleta de §4.3 vale em todas as áreas, sem mudança por família.
+
+### 4.5 Famílias de cenário, ambientes sonoros e pendências
+
+| # | Família (setting de Pillar 5) | Áreas do mundo (`mundo-topologia.md` §2 e §7) | Paleta | Ambiente sonoro |
+|---|---|---|---|---|
+| 1 | GusWorld City | Distritos Inferiores, Núcleo Metropolitano | §4.1 (vigente para a família; variação por área: decisão pendente do líder) | a definir, pelo `audio-designer-composer` |
+| 2 | Catedrais de Neo-Sylvania | Catedrais Neo-Sylvania | decisão pendente do líder (hex/HSL) | a definir |
+| 3 | Dutos Infernais | Dutos Infernais | decisão pendente do líder (hex/HSL) | a definir |
+| 4 | Periferia Industrial | Periferia, Ferrovelhos | decisão pendente do líder (hex/HSL) | a definir |
+| 5 | Setor Mirage | Setor Mirage | decisão pendente do líder (hex/HSL) | a definir |
+| 6 | Zona do Silêncio | Zona do Silêncio | decisão pendente do líder (hex/HSL) | a definir |
+| 7 | Selve Sombria | Selve Sombria; Selve Profunda (a confirmar) | §4.2 (vigente para a família) | a definir |
+| 8 | Catedrais de Silício + Cúpula Sterling | sem área correspondente nas 13 de `mundo-topologia.md` (ver conflito) | decisão pendente do líder (hex/HSL) | a definir |
+
+**Sem família definida (decisão pendente do líder):** Orla Recursiva (transição entre 1 e 7, a confirmar), Montadora Confluência e Área faraday.
+
+**Ambientes sonoros:** um por família, com variação por área, conforme a decisão de 07/12/2026. Os nomes e o desenho sonoro saem do `audio-designer-composer`. A âncora de cada família, por ora, é a identidade-síntese de `pillars.md` Pillar 5 (por exemplo, acústica reverberante solene nas Catedrais; silêncio gótico e ruído branco na Zona do Silêncio).
+
+**Conflitos abertos (não resolvidos aqui):**
+- Clímax final: `decisoes-do-lider.md` linha 29 fala em "clímax final"; `pillars.md` Pillar 5 põe o ato 3 nas Catedrais de Silício; `mundo-topologia.md` §7 põe a fusão plena na Selve Profunda. Decisão pendente do líder.
+- Ato 3 nesta seção (§6) é "Catedrais de Silício", e `mundo-topologia.md` §2 tem as Catedrais Neo-Sylvania como área de Selve, tier 4. São duas famílias diferentes (2 e 8).
+- Trechos de outras seções deste arquivo ainda dizem a regra antiga e ficam sem edição nesta rodada: §6 ("Regra dura: atos 1 e 2 nunca misturam paletas"), §12 ("Não é zona-híbrida-genérica") e §13 ("Mistura cidade+Selve fora do ato 3 → reprovado"). Esta §4.4 prevalece sobre eles nesse ponto, até a rodada que os ajustar.
 
 ## 5. Lighting bible
 
