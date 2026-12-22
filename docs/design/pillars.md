@@ -252,6 +252,8 @@ Wiki in-game paginada que registra Knowledge Progression, nas quatro abas aprova
 
 Uma por personagem da party (Gus + 6 companions). Auto-mode + manual. XP individual em combate + boost narrativo offscreen.
 
+Desenho proposto, a ratificar pelo líder (item `D81`, pela decisão do líder de 07/12/2026): `docs/design/mecanicas/arvores-de-habilidade.md`.
+
 ### Dificuldade — 4 modos (Fácil / Médio / Difícil / Hardcore)
 
 - **4 níveis**, cada um com consequência de morte própria (default = **Médio**; **fixa por save**). Detalhe canônico: `docs/design/mecanicas/modos-morte.md` + seção "Game over — 4 modos" acima.

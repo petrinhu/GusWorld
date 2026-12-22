@@ -1,0 +1,235 @@
+# Árvores de habilidade curtas (proposta, a ratificar pelo líder)
+
+> **Estado: proposta do `lead-game-designer`, a ratificar pelo líder (item `D81`).** Nada aqui é canon nem entra em teste como canon antes da ratificação. Base: a decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 39): o Gus e cada um dos seis companheiros têm uma árvore curta de 8 pontos em dois ramos, pagos com o que se ganha em lutas e marcos; cada ponto mexe só em número que já existe (pontos de ação, tamanho da mão, custo de examinar, duração do efeito da família), sem efeito novo; o modo automático escolhe pelo perfil e é o padrão.
+>
+> **Números:** todo número novo leva ao lado o marcador de playtest e vai à simulação (`D14`). Número sem o marcador já existe e mantém o estado que tem na fonte citada. As somas de facetas da seção 6 são dado dos perfis, não número de jogo, e não vão ao executável.
+
+**Pillars servidos:** Pillar 3 (sete árvores paralelas, cada uma alinhada ao dono, `docs/design/pillars.md`, linha 100), Pillar 1 (a leitura fica mais barata e a força bruta não cresce) e Pillar 4 (nenhum nó mexe em HP; o Gus cresce como leitor).
+
+**Cross-ref:** `combat.md` §2, §4, §5, §9, §12 e §17; `cartas-comuns-statlines.md`; `deck-mao-sistema.md` §3, §4 e §8c; `knowledge-progression.md`; `economia.md` §2; perfis em `docs/narrative/characters/bfp/`.
+
+---
+
+## 1. A leitura da decisão
+
+- **8 nós por personagem, em dois ramos, de 5 //PLAYTEST e de 3 //PLAYTEST nós.** A soma é o 8 do líder, e as duas partes ficam na sequência de Fibonacci.
+- Dentro de cada ramo os nós se compram em ordem; cada ponto compra o próximo nó de um dos dois ramos.
+- Os 8 são alcançáveis na campanha (seção 7). A escolha, manual ou automática, é a **ordem**: qual ramo cresce antes. No fim, todo personagem tem os 8, e por isso não há troca de pontos (decisão 1).
+- **Sem efeito novo:** cada nó move um número que já existe um degrau na sequência de Fibonacci, no sentido que favorece o personagem. Nenhum nó toca HP, Atk, Def, SPD, mana, a velocidade das cartas (canon pétreo, `cartas-comuns-statlines.md`, linhas 7 a 15), o custo de espera das cartas ou o espaço único de especial do Gus (`docs/decisoes-do-lider.md`, linha 41).
+- **O modo automático é o padrão** (seção 6); o manual se liga por personagem.
+
+## 2. As regras já fixadas que prendem os números
+
+| Alavanca | O que já existe | Fonte | O que sobra para a árvore |
+|---|---|---|---|
+| Pontos de ação | 3 AP por turno e até três ações por vez; as ações de 2 AP (Gambito-Reordenar e `SwapBattery`) ocupam duas das três | `combat.md`, linhas 35, 251 e 255; `docs/decisoes-do-lider.md`, linha 28 | um nó, desde que o teto de três ações vire número próprio, separado do AP (decisão 2) |
+| Tamanho da mão | base 5, Bento 4, teto no toolkit menos 1, seis comuns por família | `deck-mao-sistema.md`, linhas 128 a 130; `cartas-comuns-statlines.md`, linha 21 | com seis cartas, o teto do companheiro é 5, que já é a base: só o Bento tem espaço. O Gus tem a mão do mesmo tamanho que todos (`deck-mao-sistema.md`, linha 114) |
+| Custo de examinar | Scan a 1 AP; Scan passivo depois de 8 vitórias contra o tipo comum, 6 contra a elite e 3 contra o mini-chefe (canon DA-1); Scan do campo a 1 AP | `combat.md`, linhas 299, 704 e 1113; `knowledge-progression.md`, linhas 35 a 37 e 153 | os três limiares e o Scan do campo. O Scan a 0 AP fica de fora, porque quebra o AP escasso (`combat.md`, linha 845) e a trava por tipo (`knowledge-progression.md`, linha 130). O Gambito-Prever também fica, porque a decisão do líder separa examinar de prever (`docs/decisoes-do-lider.md`, linha 24) |
+| Duração do efeito da família | `Duration` de cada carta, em turnos; Knockback e Decrypt são instantâneos | `combat.md`, linhas 411, 425 e 428; tabelas de `cartas-comuns-statlines.md` | um nó por carta da própria família que tem duração (decisão 4). O Gus fica de fora: é o compilador universal, e um nó dele alcançaria as cinco famílias e tiraria dos companheiros o papel de especialistas (`combat.md`, linha 332) |
+
+## 3. A matriz: quantos nós cada alavanca dá a cada personagem
+
+| Personagem | Pontos de ação | Mão | Examinar | Duração | Nós próprios |
+|---|---|---|---|---|---|
+| Gus | 1 | 0 | 7 | 0 | a leitura é o ofício dele (Óculos e Matriz, `combat.md`, linha 21) |
+| Cauã | 1 | 0 | 7 | 2, Stun (risco 1) | 2 |
+| Jaci | 1 | 0 | 7 | 4: Regen, duas Poison, Corrode | 4 |
+| Linda | 1 | 0 | 7 | 4: três Disrupt e um Silence | 4 |
+| Bento | 1 | 1 | 7 | 1, Break | 2 |
+| Iara | 1 | 0 | 7 | 3, Expose | 3 |
+| Dante | 1 | 0 | 7 | 4 na leitura ampla, sobre a proposta `D80`; 0 na estreita | 4 ou 0 |
+
+Os 7 de examinar são dois nós em cada limiar e um no Scan do campo; os companheiros usam 3 ou 5 deles.
+
+**Achado principal:** com só as quatro alavancas, a árvore de 8 de cada companheiro tem de 2 a 4 nós próprios, e o resto vem do ponto de ação e da leitura, comuns a todos. É conflito entre "8 pontos", "só número que já existe" e o Pillar 3, que pede cada árvore alinhada ao dono. Vai ao líder (decisão 9).
+
+## 4. Catálogo dos nós
+
+| Nó (rótulo de trabalho) | Número que move | De | Para |
+|---|---|---|---|
+| `ap` | pontos de ação por turno, com o teto de três ações mantido | 3 | 5 //PLAYTEST |
+| `mao` | mão comum do Bento | 4 | 5 //PLAYTEST |
+| `limiar_comum` (dois nós) | vitórias até o Scan passivo contra o tipo comum | 8 | 5 //PLAYTEST, depois 3 //PLAYTEST |
+| `limiar_elite` (dois nós) | o mesmo, contra a elite | 6 | 5 //PLAYTEST, depois 3 //PLAYTEST |
+| `limiar_minichefe` (dois nós) | o mesmo, contra o mini-chefe | 3 | 2 //PLAYTEST, depois 1 //PLAYTEST |
+| `scan_campo` | AP do Scan do campo (o Scan-ambiente de `combat.md`, linha 1113) | 1 | 0 //PLAYTEST |
+| `dur_<carta>` | duração do efeito de uma carta da própria família | a da carta | o próximo número da sequência; valor por carta na seção 5 |
+
+- **`ap`:** com o ponto, uma ação de 2 AP não tira mais a terceira ação do turno, e cabem duas ações de 2 AP com mais uma; o personagem continua fazendo até três ações. O 5 é o número da sequência depois do 3. O nó pede que o teto de três ações vire parâmetro próprio (`MAX_ACOES_POR_VEZ`, com o valor da decisão do líder), hoje derivado do AP (`combat.md`, linha 255), e a tela passa a mostrar AP e ações separados.
+- **Limiares:** cada nó desce o limiar um degrau na sequência, e os dois nós do mesmo tier valem em qualquer ordem. O limiar continua por tipo: cada tipo novo recomeça com o Scan a 1 AP (`knowledge-progression.md`, linha 130). O nó vale para quem o tem: é o Scan daquele personagem que fica passivo mais cedo.
+- **`dur_<carta>`:** o degrau soma por cima da base da carta, que não muda; isso inclui a Erynin-Infecção, marcada CANON (`cartas-comuns-statlines.md`, linha 45). O degrau que parte de 3 vai a 5, o maior salto da tabela (risco 9).
+
+## 5. As sete árvores
+
+### Gus (todas as famílias)
+
+| Ramo | Nós, na ordem do ramo |
+|---|---|
+| 1, leitura dos tipos | `limiar_comum`, `limiar_elite`, `limiar_minichefe`, `limiar_comum`, `limiar_elite` |
+| 2, campo e ritmo | `ap`, `scan_campo`, `limiar_minichefe` |
+
+- Sete nós de leitura e um de ritmo: o Gus cresce como o leitor do grupo, pelo vértice dos Óculos e da Matriz (`docs/design/pillars.md`, linha 93), sem tocar no HP, que segue o menor da party (`combat.md`, linha 44).
+- Modo automático: não há perfil do Gus em `docs/narrative/characters/bfp/`, e esta proposta não inventa traço. Proposta: alternar os ramos começando pelo 1, sem traço nenhum (decisão 7). Ordem: `limiar_comum`, `ap`, `limiar_elite`, `scan_campo`, `limiar_minichefe`, `limiar_minichefe`, `limiar_comum`, `limiar_elite`.
+
+### Cauã (Elétrico)
+
+| Ramo | Nós, na ordem do ramo |
+|---|---|
+| 1, leitura | `limiar_comum`, `limiar_elite`, `limiar_minichefe`, `scan_campo`, `limiar_comum` |
+| 2, rajada | `ap`; Tavusa-Choque, Stun em turnos, 1 → 2 //PLAYTEST; Tavusa-Trava, Stun em turnos, 1 → 2 //PLAYTEST |
+
+- Perfil, pela leitura do comportamento: Assertividade 19 e Nível de atividade 18; Intelecto 9 e Cautela 8. A Cautela é a faceta em que as duas leituras dele mais se afastam (14 contra 8, `caua-volt.md`, linha 128).
+- Ordem: `ap`, Tavusa-Choque, Tavusa-Trava, depois o ramo 1 inteiro.
+
+### Jaci (Bioquímico)
+
+| Ramo | Nós, na ordem do ramo |
+|---|---|
+| 1, remédio | Sylvesse-Religação, Regen em turnos, 3 → 5 //PLAYTEST; Erynin-Ferrugem, Corrode em turnos, 4 → 5 //PLAYTEST; Erynin-Infecção, ticks de Poison, 3 → 5 //PLAYTEST; Erynin-Toxina, ticks de Poison, 3 → 5 //PLAYTEST; `ap` |
+| 2, leitura | `limiar_comum`, `limiar_elite`, `limiar_minichefe` |
+
+- O Regen entra pela leitura ampla (decisão 4): o status é utilitário (`combat.md`, linha 430), mas a carta é da família dela.
+- Perfil: Esforço por realização 20 e Autodisciplina 19; Intelecto 13 e Cautela 18.
+- Ordem: Religação, Ferrugem, Infecção, Toxina, `limiar_comum`, `ap`, `limiar_elite`, `limiar_minichefe`.
+
+### Linda (Sônico)
+
+| Ramo | Nós, na ordem do ramo |
+|---|---|
+| 1, compasso | Lhinin-Ruído, Disrupt em turnos, 1 → 2 //PLAYTEST; Lhinin-Onda, Disrupt em turnos, 1 → 2 //PLAYTEST; Lhinin-Estático, Disrupt em turnos, 2 → 3 //PLAYTEST; Lhinin-Silêncio, Silence em turnos, 2 → 3 //PLAYTEST; `ap` |
+| 2, leitura | `limiar_comum`, `limiar_elite`, `limiar_minichefe` |
+
+- Perfil: Esforço por realização 20 e Autodisciplina 19; Assertividade 17 e Nível de atividade 18; Intelecto 15 e Cautela 16.
+- Ordem: Ruído, Onda, Estático, Silêncio, `limiar_comum`, `ap`, `limiar_elite`, `limiar_minichefe`.
+
+### Bento (Cinético)
+
+| Ramo | Nós, na ordem do ramo |
+|---|---|
+| 1, leitura | `limiar_comum`, `limiar_elite`, `limiar_minichefe`, `scan_campo`, `limiar_comum` |
+| 2, muralha | Ondha-Fratura, Break em turnos, 4 → 5 //PLAYTEST; `ap`; `mao` |
+
+- O Cinético dá um nó de duração só: o Knockback é instantâneo (`combat.md`, linha 425), e a Ondhesse-Blindagem não declara a duração do Shield (`cartas-comuns-statlines.md`, linha 70).
+- O `mao` apaga a trava de identidade do Bento (`deck-mao-sistema.md`, linha 129) e por isso fica no fim do ramo e da ordem.
+- Perfil: Intelecto 20 e Cautela 18; Esforço por realização 20 e Autodisciplina 19; Assertividade 15 e Nível de atividade 14.
+- Ordem: Fratura, `limiar_comum`, `limiar_elite`, `limiar_minichefe`, `scan_campo`, `limiar_comum`, `ap`, `mao`.
+
+### Iara (Criptográfico)
+
+| Ramo | Nós, na ordem do ramo |
+|---|---|
+| 1, brecha | Rimin-Brecha, Expose em turnos, 2 → 3 //PLAYTEST; Rimin-Vulnerabilidade, Expose em turnos, 3 → 5 //PLAYTEST; Rimin-Backdoor, Expose em turnos, 3 → 5 //PLAYTEST; `scan_campo`; `ap` |
+| 2, leitura | `limiar_comum`, `limiar_elite`, `limiar_minichefe` |
+
+- O Decrypt é instantâneo (`combat.md`, linha 428). O `scan_campo` entra no ramo dela porque o Criptográfico é a família que o terreno paga em informação, não em dano (`combat.md`, linha 1213).
+- Perfil: Intelecto 17 e Cautela 18; Esforço por realização 19 e Autodisciplina 15. A diferença entre examinar e duração é de 1 ponto, abaixo do vão mínimo, e a ordem alterna.
+- Ordem: `limiar_comum`, Brecha, `limiar_elite`, Vulnerabilidade, `limiar_minichefe`, Backdoor, `scan_campo`, `ap`.
+
+### Dante (cartas `Universal`)
+
+| Ramo | Nós, na ordem do ramo |
+|---|---|
+| 1, fortificação | `dante_torre`, rodadas, 3 → 5 //PLAYTEST; `dante_cobertura`, turnos do Shield, 2 → 3 //PLAYTEST; `dante_torre_pesada`, rodadas, 3 → 5 //PLAYTEST; `dante_firewall`, turnos do protegido, 2 → 3 //PLAYTEST; `ap` |
+| 2, leitura | `limiar_comum`, `limiar_elite`, `limiar_minichefe` |
+
+- Vale só na leitura ampla e se o líder ratificar as seis do Dante (`cartas-comuns-statlines.md`, linhas 95 a 197). Na leitura estreita, ou sem o `D80`, o ramo 1 fica sem nó de duração, e a árvore dele vira sete nós de leitura e o `ap`.
+- Nenhum texto da árvore do Dante antecipa o arco dele (`CHARS.md`, linha 32).
+- Perfil: Esforço por realização 18 e Autodisciplina 19; Intelecto 11 e Cautela 18.
+- Ordem: torre, cobertura, torre pesada, firewall, `limiar_comum`, `ap`, `limiar_elite`, `limiar_minichefe`.
+
+## 6. Modo automático
+
+1. **Um par de facetas por alavanca**, o mesmo para todos, pelas definições do IPIP-NEO-120 nos perfis (`caua-volt.md`, linhas 41 a 62): pontos de ação, E3 Assertividade mais E4 Nível de atividade ("tomar a frente", "ritmo intenso"); mão, C2 Organização mais O4 Gosto pela variedade; examinar, O5 Intelecto mais C6 Cautela ("pensar antes de agir"); duração, C4 Esforço por realização mais C5 Autodisciplina ("levar adiante o planejado").
+2. **Uma leitura para todos, a do comportamento**, porque o modo escolhe como o personagem cresce na luta, e a luta é o que ele faz.
+3. **A afinidade de um nó** é a soma do par da alavanca dele.
+4. **A cada ponto**, o modo olha o próximo nó de cada ramo e compra o de afinidade maior quando a diferença chega ao vão mínimo de 5 //PLAYTEST. Abaixo do vão, compra no ramo que não recebeu o ponto anterior; no primeiro ponto, que não tem anterior, compra no ramo de afinidade maior, e no empate no ramo 1. Com um ramo completo, compra o outro. Sem perfil, como no Gus, toda comparação fica abaixo do vão, e a regra alterna a partir do ramo 1.
+5. **A ordem sai pronta**, calculada fora do jogo, e entra no catálogo selado como uma lista de oito nós por personagem (GW-17, GW-25). O texto dos perfis e as somas nunca chegam ao executável.
+6. **O modo lê o personagem, nunca o jogador:** não é dificuldade dinâmica (corte C-06, GW-29). O manual se liga por personagem, e o jogador volta ao automático quando quiser (decisão 7).
+
+| Personagem | Pontos de ação (E3 + E4) | Mão (C2 + O4) | Examinar (O5 + C6) | Duração (C4 + C5) | Tendência, com o vão mínimo |
+|---|---|---|---|---|---|
+| Cauã | 37 | 23 | 17 | 33 | rajada antes da leitura |
+| Jaci | 28 | 26 | 31 | 39 | remédio antes da leitura |
+| Linda | 35 | 25 | 31 | 39 | compasso antes da leitura |
+| Bento | 29 | 25 | 38 | 39 | sem tendência entre duração e examinar; leitura antes de `ap` e `mao` |
+| Iara | 30 | 30 | 35 | 34 | sem tendência: alterna |
+| Dante | 29 | 27 | 29 | 37 | fortificação antes da leitura |
+| Gus | sem perfil | | | | decisão 7 |
+
+- **Sensibilidade à leitura:** com a autoimagem, a Linda e a Jaci passam a alternar desde o primeiro ponto, a Iara e o Bento começam a alternância pelo outro ramo, e o Cauã e o Dante não mudam.
+- **O que sustenta os perfis:** a bateria é proposta para o piloto, versão 1 (`bateria-bfp.md`, linha 3); as decisões de conflito do perfil da Iara são provisórias até o líder ratificar (`iara-lumen.md`, linha 228); a revisão das notas da Linda que o combate pode tocar fica com o líder (`linda-siren.md`, linha 183). Se um perfil mudar, a ordem se recalcula fora do jogo, sem mudar a regra.
+
+## 7. Pagamento: lutas e marcos
+
+- **Pontos por XP.** Cada personagem acumula a própria XP pela participação em luta (`docs/design/pillars.md`, linha 103), com a fórmula de zona (`combat.md`, linha 693) e o teto por tipo e por dificuldade (`knowledge-progression.md`, linha 65). O ponto n chega quando a XP acumulada alcança o limiar n:
+
+| Ponto | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| XP acumulada, em unidades U | 1 //PLAYTEST | 2 //PLAYTEST | 3 //PLAYTEST | 5 //PLAYTEST | 8 //PLAYTEST | 13 //PLAYTEST | 21 //PLAYTEST | 34 //PLAYTEST |
+
+- **U** fica sem valor, porque o `base_xp` da fórmula também não tem valor no canon; o `D14` fixa U para o membro ativo ficar um pouco à frente do piso durante a campanha, no Médio.
+- **Piso por marco.** Em cada marco designado da história, o piso dos sete sobe 1 //PLAYTEST ponto, fora da party inclusive, até chegar aos 8 no último marco designado, antes da luta final. Os pontos de cada personagem são o maior valor entre o piso e os pontos por XP. É o "boost narrativo offscreen" do Pillar 3 ("não defasa"), entregue em pontos e não em XP: a XP só compra a árvore, porque o jogo não tem nível (`combat.md`, linha 838).
+- **Garantia:** o piso entrega os 8 pontos em qualquer dificuldade, inclusive no Hardcore, que tem o menor teto por tipo (`economia.md`, linhas 109 a 114). A XP adianta, mas nunca é a única porta.
+- **Sem crédito:** o ponto nunca se compra com crédito (renda fixa por luta, `economia.md`, linha 105, e a doutrina do comedimento).
+- Os marcos designados são escolha do `narrative-designer` com o `game-producer`, a ratificar pelo líder; os candidatos naturais são os marcos de capítulo de `economia.md`, linha 82.
+
+## 8. Riscos de degeneração
+
+| # | Risco | Quem | Medida | Remédio sem regra nova |
+|---|---|---|---|---|
+| 1 | Trava por Stun: os dois nós de Stun deixam o inimigo perder turnos seguidos. O canon não tem regra contra trava de Stun, e o custo do turno perdido depende do `PISO_DE_ESPERA`, ainda sem valor (`combat.md`, linha 126) | Cauã | lutas em que o inimigo perde dois turnos seguidos | tirar o nó |
+| 2 | Silêncio longo e Disrupt em área mais duradouro | Linda | fração dos turnos do elite e do mini-chefe sob Silence | tirar o nó do Silêncio |
+| 3 | Expose sempre ligado, com os dois nós de Expose forte | Iara | fração dos turnos com Expose no alvo; o Rimin-Exploit consome o Expose e já puxa contra (`cartas-comuns-statlines.md`, linha 82) | voltar um degrau |
+| 4 | Companheiro que não cai, com Regen e Poison mais longos; a Jaci já não caiu em nenhum dos 42 cenários do estudo da mira (`cartas-comuns-statlines.md`, linha 244) | Jaci | quedas por companheiro | tirar o nó do Regen |
+| 5 | Gus fora da mira por mais tempo, com o nó do Firewall e a torre (risco 2 da proposta `D80`, `cartas-comuns-statlines.md`, linha 141) | Dante | fração dos turnos do Gus coberto | tirar o nó do Firewall |
+| 6 | Trava do relógio: com o `ap`, cabem dois Gambito-Reordenar no turno. A trava depende de o empurrão passar da espera que o Reordenar custa (parâmetros ainda sem valor, `combat.md`, linha 127); o nó não cria a trava, só a acelera | todos | turnos seguidos em que o mesmo inimigo é adiado | o fator de espera do Gambito, que já existe |
+| 7 | Bento sem a trava de mão | Bento | duração das lutas com e sem o Bento, como já pede `deck-mao-sistema.md`, linha 129 | tirar o `mao` |
+| 8 | Leitura sem valor nos companheiros: o Gus está em toda luta e examina, e o limiar do companheiro só pesa quando ele examina no lugar do Gus | os seis | fração dos Scans feitos por companheiros | decisão 9 |
+| 9 | O degrau que parte de 3 é o maior salto (Poison, Regen, Expose e torre) | Jaci, Iara, Dante | esses nós em braço próprio | degrau de um em um, fora da sequência (decisão 4) |
+| 10 | Escolha rasa: com os 8 alcançáveis, todos terminam iguais, e a escolha é só a ordem | todos | quantos jogadores ligam o manual, no playtest | mais nós que pontos (decisão 1) |
+
+## 9. Medição (`D14`) e o que trava
+
+- O harness de lote do `D14` ainda não existe.
+- O bot atual dá ataque básico e no máximo uma carta de alvo único (`cartas-comuns-statlines.md`, linha 248): não examina, não usa Gambito e não sustenta status. Sem um bot que jogue carta, examine e use o Gambito, a simulação mede só parte do `ap`, e o resultado tem de dizer isso.
+- **Proposta de pré-registro, a assinar pelo líder antes de rodar** (rodada nova pede pré-registro novo, `cartas-comuns-statlines.md`, linha 239):
+  - cenário: o encontro de referência (`combat.md`, linhas 1067 a 1072), com a árvore vazia e com três, cinco e oito pontos, na ordem do modo automático de cada personagem;
+  - braços: com e sem os nós de Stun; o `ap` com o teto de três ações e como quarta ação; o degrau de duração pela sequência e de um em um;
+  - métricas: o deslocamento de vitória, de quedas do Gus e de duração em relação às faixas herdadas do líder (`cartas-comuns-statlines.md`, linha 241); as medidas dos riscos 1 a 8, com a faixa fixada pelo líder antes de rodar; o tempo até o Scan passivo por tipo e por dificuldade; e a troca do AP de Scan por ofensiva quando o Scan passivo ativa (`knowledge-progression.md`, linha 148);
+  - playtest: quantos abrem a árvore, quantos ligam o manual e se alguém sente falta de escolher.
+
+## 10. Fora desta proposta
+
+- Nome e texto de cada nó: do `narrative-writer` e do `ux-writer`, com chave de i18n (GW-39), sem texto na voz do Gus (GW-37).
+- A tela da árvore é decisão de UX; a candidata natural é a bancada, onde a mão se monta (`deck-mao-sistema.md` §5).
+- Nós, degraus, limiares de XP, U, o vão mínimo e as sete ordens do modo automático ficam no catálogo selado, compilado no executável (GW-25), como parâmetros nomeados, sem literal no corpo da regra e sem condição por dificuldade (GW-17).
+- A degradação do hardware do Gus pela sabotagem (`docs/design/pillars.md`, linha 266) não toca nos nós nesta proposta.
+
+## 11. Decisões que esta proposta pede ao líder (a recomendada primeiro)
+
+1. **Forma:** 8 nós em dois ramos de 5 e 3, todos alcançáveis, com a ordem como escolha e sem troca de pontos; mais nós que pontos, com parte deles de fora e a construção final diferente (com as quatro alavancas faltam nós para isso, seção 3); ramos que se excluem.
+2. **Ponto de ação:** o `ap` de 3 para 5 com o teto de três ações como número próprio; o passo de um ponto só, fora da sequência, com o mesmo teto; o ponto de ação como quarta ação, o que muda a decisão de 07/12/2026 sobre ações por vez; nenhum nó de ponto de ação, e o lugar vira leitura.
+3. **Quem examina:** todo membro da party, como no menu da tela de batalha (`battle-screen.md`, linha 152) e como esta proposta lê a decisão, que dá o custo de examinar aos sete; só o Gus, pelos Óculos e pela Matriz (`combat.md`, linhas 21 e 702), e aí nenhum companheiro chega a 8 nós.
+4. **Duração do efeito da família:** leitura ampla, a duração de qualquer efeito das cartas da família do personagem (entram o Regen da Jaci e, com o `D80`, as quatro do Dante); leitura estreita, só os status de família de `combat.md` §6. Nas duas, o Gus fica sem nó de duração. Subpergunta: degrau pela sequência, em que o 3 vai a 5, ou de um em um, fora da sequência.
+5. **Nós com risco de trava** (Stun do Cauã, Silêncio da Linda, Firewall do Dante): ficam e passam pela medição, saindo se a trava passar da faixa assinada; saem já, e o lugar vira leitura (o Cauã fica sem nó próprio).
+6. **Mão:** só o Bento, no fim da ordem dele, com a mão do Gus igual à de todos (`deck-mao-sistema.md`, linha 114) e a árvore como a única fonte de mão a mais, alinhando depois da ratificação as linhas do hardware e do stat mental (`deck-mao-sistema.md`, linhas 30 e 130); o Gus também ganha uma carta, fora da sequência e contra a igualdade de mão; nenhum nó de mão, e a trava do Bento fica para sempre.
+7. **Modo automático:** a regra da seção 6, pela leitura do comportamento, com a troca para o manual por personagem; a leitura da autoimagem; uma chave única para o jogo inteiro. **Para o Gus:** alternância neutra, sem traço; a linha de papel do `CHARS.md` (linha 22, "prodígio analítico"), declarada como papel e não como traço, com o ramo 1 inteiro primeiro; um perfil do Gus escrito pela narrativa, com o líder.
+8. **Pagamento:** XP individual por limiares e piso por marco para os sete, sem crédito; só XP, com XP de marco para os sete, e o último ponto pode não chegar no Hardcore; só marcos, e a luta deixa de pagar a árvore, contra a letra da decisão.
+9. **O conflito de fundo** (seção 3): aceitar as árvores como estão e medir se a leitura dos companheiros muda alguma decisão (risco 8); abrir mais um número que já existe, a força do status da família (como a redução de Def da Ondha-Fratura), só nas árvores com poucos nós próprios; árvore menor para quem não tem 8 nós bons, contra o "8 pontos".
+10. **Pré-registro** da seção 9, assinado antes de rodar.
+
+## 12. Conflitos achados no canon (registrados, sem edição; GW-13)
+
+1. `combat.md`, linha 255 (as três ações saem dos 3 AP) e linhas 35 e 253 (o AP cresce pela árvore), contra `docs/decisoes-do-lider.md`, linha 28 (até três ações por vez): AP a mais pede o teto de ações como número próprio.
+2. `combat.md`, linha 312 (a Tavus-Overclock devolve AP no turno), contra as três ações: o AP devolvido fica sem ação onde caber, ou vira quarta ação.
+3. `combat.md`, linhas 21 e 702 (o Scan passa pelos Óculos e pela Matriz, o triângulo só do Gus, `cartas-technomagik.md`, linha 312, e há companheiros sem hardware, `docs/design/pillars.md`, linha 97), contra `battle-screen.md`, linha 152 (todo membro tem Scan e Gambito no menu).
+4. `deck-mao-sistema.md`, linha 128 (toolkit de cerca de sete cartas), contra `cartas-comuns-statlines.md`, linha 21 (seis por família): com seis, o teto da linha 130 é igual à base.
+5. `deck-mao-sistema.md`, linhas 30 e 130 (a mão cresce pelo hardware e por um stat mental), contra o nó de mão; o stat mental não está nas statlines (`combat.md`, linha 1048).
+6. `docs/design/pillars.md`, linha 101 ("conforme arquétipo"), contra `docs/decisoes-do-lider.md`, linha 39 ("pelo perfil").
+7. `docs/design/pillars.md`, linha 103 (fora da party, XP automático), contra `economia.md`, linha 82 (o marco rende só crédito); a seção 7 concilia pelo piso.
+8. `combat.md`, linha 934 (a árvore cresce AP e Scan passivo) é mais estreita que as quatro alavancas da decisão.
+9. `docs/decisoes-do-lider.md`, linha 39: a coluna de onde a decisão vive aponta só para `docs/design/pillars.md`.
+10. `knowledge-progression.md`, linha 35 (limiar do comum, 8), contra `economia.md`, linha 114 (teto candidato do Hardcore, 5) e `knowledge-progression.md`, linha 55 (acima do teto zera o Eixo B): se o `KnowledgeKills` também parar no teto, o Scan passivo contra o comum nunca ativa no Hardcore sem a árvore.
+11. `knowledge-progression.md`, linha 153 (o Scan passivo custa 0 AP), contra as três ações: não está escrito se o Scan de 0 AP ocupa uma delas.
+12. `cartas-comuns-statlines.md`, linha 70: a Ondhesse-Blindagem não declara a duração do Shield, que expira por `Duration` (`combat.md`, linha 451).
+13. Lacunas, não contradições: nenhuma regra contra trava de Stun em `docs/design`; nenhum perfil do Gus em `docs/narrative/characters/bfp/`.

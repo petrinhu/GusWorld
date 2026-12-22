@@ -250,7 +250,7 @@ Dois recursos, propósitos distintos. AP limita **quantas** ações; Mana limita
 
 - `AP = 3` fixo por turno no vertical slice.
 - Reseta no `TurnStart`. Sem carry-over.
-- Cresce via skill tree em jogo posterior (fora do escopo do slice; o campo é parametrizável).
+- Cresce via skill tree em jogo posterior (fora do escopo do slice; o campo é parametrizável). Desenho proposto das árvores, a ratificar pelo líder (item `D81`): `arvores-de-habilidade.md`, onde o nó de ponto de ação depende de o teto de três ações virar número próprio.
 - **Por-ator** (relógio de ação, §4): AP pertence ao ator eleito pelo relógio. Cada membro da party tem seus 3 AP independentes quando age. Canonizado D.1 Sprint 1 W2, 2026-06-03. A lacuna de ativação (AP=3/multi-ação vs uma carta por ativação) foi fechada pela decisão do líder de 07/12/2026: valem os 3 AP com multi-ação, e cada ação soma o seu custo de espera no relógio (§3, §4).
 - **AP e "até três ações":** como quase toda ação custa 1 AP, os 3 AP dão até três ações por vez; as ações de 2 AP (Gambito-Reordenar, `SwapBattery`) ocupam duas das três.
 
