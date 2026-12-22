@@ -25,7 +25,7 @@ vendedores diferentes (decisão do líder, 12/09/2026; razão e limiar em doc de
 a margem de quanto conta como suspeito continua pendente de balanceamento, §11.2), um padrão salta:
 um vendedor específico destoa dos demais. Gus leva a observação à Inácia Berenger.
 
-> INÁCIA: "Deixa eu ver esses números de novo... Isso aqui não bate. Trinta anos nesse balcão,
+> INÁCIA: "Deixa eu ver esses números de novo... Isso aqui não bate. A vida inteira nesse balcão,
 > ninguém guarda sucata assim. Não sei o nome disso. Só sei que fede a papel forjado."
 
 Ela não dá aula. Ela fareja por ofício: décadas de balcão reconhecendo estoque inventado antes de

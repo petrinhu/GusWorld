@@ -24,7 +24,7 @@ O leitmotiv de Gus opera como assinatura analítica do protagonista. O sintetiza
 
 Bento ocupa exceção canônica: o cronômetro mecânico a 47 BPM evoca diretamente o teorema dos catetos (a hipotenusa pitagórica), inscrevendo na percussão fundacional do tanque a primeira pedra harmônica do edifício cerimonial fundador canônico do projeto. Linda, a 55 BPM, ancora-se no valor recorrente da meditação grave. Jaci, a 89 BPM e dórica como Gus, estabelece eco bio-orgânico do protagonista, gestualidade canônica do vínculo Pythia partilhado.
 
-Dante recebe o único leitmotiv duplo canônico do elenco. A versão sincera, ouvida em atos 1 e 2, é melódica em mixolídio sobre sax tenor a 89 BPM; a versão revelação, ouvida a partir do beat canônico de traição em ato 3, é a mesma melodia transposta para modo lócrio, executada em instrumental industrial a 55 BPM. As duas versões podem coexistir sobrepostas em cenas de tensão dupla (Caverna dos Perdidos, confronto de chantagem Edilma), e a sobreposição é canônica. Nenhum outro companion possui leitmotiv duplo.
+Dante recebe o único leitmotiv duplo canônico do elenco. A versão sincera, ouvida em atos 1 e 2, é melódica em mixolídio sobre sax tenor a 89 BPM; a versão revelação, ouvida a partir do beat canônico de traição em ato 3, é a mesma melodia transposta para modo lócrio, executada em instrumental industrial a 55 BPM. As duas versões podem coexistir sobrepostas em cenas de tensão dupla (Caverna dos Perdidos, a cela da Edilma no Ato 3), e a sobreposição é canônica. Nenhum outro companion possui leitmotiv duplo.
 
 ## §3. Leitmotivs antagonistas (quatro entradas)
 

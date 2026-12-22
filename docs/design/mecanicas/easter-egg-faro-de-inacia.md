@@ -41,7 +41,7 @@ Um vendedor específico (candidato natural: o "contato ligado ao Dante/FIR" que 
 
 **Como Inácia ensina (o núcleo do easter egg, o mais fácil de estragar):** ela não explica a lei. Ela reage por ofício. Linha ilustrativa, **não prosa final** (cabe a `narrative-writer` fechar o texto, L-76):
 
-> INÁCIA: "Deixa eu ver esses números de novo... Isso aqui não bate. Trinta anos nesse balcão, ninguém guarda sucata assim. Sempre sobra pouco, começando em um, dois, três. Esse aí só sobra muito, começando em sete, oito, nove. Não sei o nome disso. Só sei que fede a papel forjado."
+> INÁCIA: "Deixa eu ver esses números de novo... Isso aqui não bate. A vida inteira nesse balcão, ninguém guarda sucata assim. Sempre sobra pouco, começando em um, dois, três. Esse aí só sobra muito, começando em sete, oito, nove. Não sei o nome disso. Só sei que fede a papel forjado."
 
 Ela nomeia o **sintoma** (o padrão que ela reconhece) e recusa nomear a **causa** (não conhece o termo formal), coerente com `docs/narrative/comic-reliefs.md`, corte `C-16`, e com a regra geral de onboarding orgânico do projeto (sem parede de texto, sem tutorial).
 
