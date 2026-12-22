@@ -53,7 +53,7 @@ Hub social informal. Veteranos C-Arcane se reúnem ao fim do dia. Aprendizes cir
 
 Aqui acontece a cena diurna de oficina-em-pé descrita em §8 vinheta A: mestre ensinando conjuro a aprendizes ao ar livre, FIR passa de caminhão, Dante cumprimenta naturalmente, leitor 2ª-passada vê desconforto.
 
-**Cross-ref:** uma das cinco peças do Rádio do Padre Landell, o par de esferas de faísca, é achada na Periferia residencial, guardada por um dos refugiados Tesla/Einstein (`docs/design/mecanicas/radio-padre-landell.md` §6).
+**Cross-ref:** uma das cinco peças do Rádio do Padre Landell, o par de esferas de faísca, é achada na Periferia residencial, guardada por um dos refugiados Tesla/Einstein, como o bairro chama as oficinas que descendem das que acolheram os dois na Era 2 (`docs/design/mecanicas/radio-padre-landell.md` §6).
 
 ### 2.4 Subestação Industrial 11 (FIR ostensivo)
 

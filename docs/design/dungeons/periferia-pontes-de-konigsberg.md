@@ -133,7 +133,7 @@ implementar esta malha daqui a meses, não para quem já sabe o que ela quer diz
 
 ## 10. Âncora de lore: a mesma malha que Euler já resolveu em vida
 
-Resolver a travessia desta malha é o que concede ao jogador a carta **Ponte de Euler**: esta
+Resolver a travessia desta malha é a prova que desperta o Tavus-Eco da carta **Ponte de Euler**; com o rádio do padre Landell sintonizado no artefato, o Euler aparece e a entrega pela própria mão, e sem o rádio a malha resolvida só devolve a rota limpa ao bairro (`CHARS.md` §8d): esta
 dungeon é a missão de descoberta dela. Euler está no roster dos mestres do Codex
 (`docs/design/roster-analogos/09-euler.md`, canônico em
 `docs/narrative/deep/characters/mestre-mat-02-euler.md`), e o problema real das sete passarelas e

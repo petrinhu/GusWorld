@@ -90,7 +90,7 @@ Construção em pedra, vidro e biomassa programada. Computação analógica via 
 
 ### O Hiato (-700 a -150)
 
-Cinco séculos de regressão. Pequenos vilarejos sobrevivem na fronteira-Selve. Cidades caem. Mestres-Asmódicos passam tradição oralmente, depois em fragmentos escritos. Cripto-glifos preservados em catedrais lacradas.
+Cinco séculos de regressão, que os cronistas da Ordem contam como regime à parte dentro da janela formal da Era 2 (ver a nota da Era 2, abaixo). Pequenos vilarejos sobrevivem na fronteira-Selve. Cidades caem. Mestres-Asmódicos passam tradição oralmente, depois em fragmentos escritos. Cripto-glifos preservados em catedrais lacradas.
 
 **Sem evento documentado de relevância dramática.** O Hiato é silêncio narrativo deliberado: a humanidade quase desaparece, e ninguém vivo lembra direito por quê.
 
@@ -98,11 +98,11 @@ Cinco séculos de regressão. Pequenos vilarejos sobrevivem na fronteira-Selve. 
 
 ## Era 2: Era do Compilador
 
-> **Janela temporal:** ano **-150 a -25**. 125 anos de reconstrução cooperativa.
+> **Janela temporal:** ano **-150 a -25**, o Boom documentado. 125 anos de reconstrução cooperativa. Os cronistas da Ordem contam a Era 2 formal a partir do Êxodo de -720, com o Hiato como regime à parte e o Pré-Boom (-200 a -150) no fim dele, quando viveram alguns mestres do Codex (`deep/eras/era-2-boom-tecnico.md` §1 e §2.3).
 
 ### Características da era
 
-Pioneiros descobrem que substrato (Selve, mecanismos Neo-Sylvania, cripto-glifos) é **legível como linguagem**. Desenvolvem C-Arcane (digital baixo nível compilada), Asmódico (analógico herdado), Óxido (segurança), Pythia (scripting). Cidades crescem em torno de sítios Neo-Sylvania melhor preservados. Tom: pragmatismo cooperativo, código aberto, conhecimento compartilhado. **Era estável.**
+Pioneiros descobrem que substrato (Selve, mecanismos Neo-Sylvania, cripto-glifos) é **legível como linguagem**. Desenvolvem C-Arcane (digital baixo nível compilada), Asmódico (analógico herdado), Óxido (segurança), Pythia (scripting). Cidades crescem em torno de sítios Neo-Sylvania melhor preservados. Tom: pragmatismo cooperativo, código aberto, conhecimento compartilhado. **Era estável**, na versão dos registros oficiais: perseguições, expulsões e ocupações locais que as biografias dos mestres do Codex contam ficaram fora deles, como a noite de -80.
 
 ### Eventos-chave
 

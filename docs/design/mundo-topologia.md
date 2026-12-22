@@ -358,14 +358,14 @@ Hubs populados (cheias) têm poucos/zero; os ermos concentram (Zona do Silêncio
 
 | Área (campus) | Mestres | Âncora |
 |---|---|---|
-| **Dutos Infernais** — eletromagnetismo & energia | Faraday · Maxwell · Volta · Euler | Euler = dutos técnicos (canon); resto por campo |
+| **Dutos Infernais** — eletromagnetismo & energia | Faraday · Maxwell · Volta | por campo; a missão do Euler foi para as vielas da Periferia (decisão do líder de 12/09/2026) |
 | **Núcleo Metropolitano** — computação & matemática | von Neumann · Turing · Gödel · Ada Lovelace · Planck | von Neumann = Universidade Pública (canon) |
 | **Ferrovelhos** — economia austríaca | Menger · Hayek · Mises · Bastiat | Menger = Mercado da Sucata Honesta (canon; nota PS-G5 2026-07-14: o Mercado é geograficamente a charneira Núcleo↔Periferia, `PLACES.md`, mas é tratado como parte do "campus Ferrovelhos" por tema; o ícone do interior do Menger fica na borda Ferrovelhos↔charneira); ordem espontânea emerge do mercado de sucata |
-| **Periferia** — cientistas-refugiados cooperativos | Tesla · Einstein | ambos canon (Praça do Compilador, F067/F068); expulsos por mecenas coletivistas (axiologia) |
+| **Periferia** — cientistas-refugiados cooperativos | Tesla · Einstein · Euler | Tesla e Einstein morreram na Era 2: "refugiados Tesla/Einstein" é como o bairro chama as oficinas que descendem das que acolheram os dois, donde vêm a memória e o artefato; o Einstein foi expulso de um enclave administrativo, e o patrono do Tesla retirou o selo sem briga (deep de cada um); a Praça do Compilador é a âncora (F067, F068); o Euler entra pela missão das vielas, as Sete Pontes de Königsberg (decisão do líder de 12/09/2026) |
 | **Catedrais Neo-Sylvania** — ciência sagrada da Era 1 | Giordano Bruno · John Dee · Pythagoras · Newton | Bruno/Dee canon Era 1; Pythagoras Era 1; Newton = eco Catedral Atelaiá |
 | **Orla Recursiva** — geometria fractal | Mandelbrot | canon (borda da Orla, Rio Verdor; eco Núcleo Mandelbrot na Selve Profunda) |
 
-Notas: (a) 6 das 13 áreas hospedam os interiores (as demais não têm mestre — concentração temática, ok); (b) **flag de canon a resolver:** o roster trata "Periferia Industrial" = "Ferrovelhos" (glossário lore-bible), mas o mapa atual os separa — decidir depois se Ferrovelhos é sub-distrito da Periferia ou área própria; (c) o Núcleo (5) e as Catedrais/Dutos/Ferrovelhos (4) são densos de interiores, coerente com serem campi.
+Notas: (a) 6 das 13 áreas hospedam os interiores (as demais não têm mestre — concentração temática, ok); (b) **flag de canon a resolver:** o roster trata "Periferia Industrial" = "Ferrovelhos" (glossário lore-bible), mas o mapa atual os separa — decidir depois se Ferrovelhos é sub-distrito da Periferia ou área própria; (c) o Núcleo (5), as Catedrais e os Ferrovelhos (4), e os Dutos e a Periferia (3) são densos de interiores, coerente com serem campi.
 
 ## 7. Ecossistemas por área + contraste Pillar 5 (criador, 2026-07-12)
 
