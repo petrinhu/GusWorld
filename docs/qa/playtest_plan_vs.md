@@ -10,7 +10,7 @@
 
 **Objetivo:** validar a métrica primária do GDD §8: **time-to-fun ≤ 5min**. Provar que um jogador novato fecha o core loop (scan -> compilar -> prever -> combo -> resolve o Sentinela-Bit) sem briefing e sem nenhum modal de texto (anti-pillar wall-of-text).
 
-**Escopo (o VS):** 1 área-cidade em blockout + 1 combate-tutorial (só Sentinela-Bit, DA-1) + 1ª patrulha do puzzle Gambito. Build de release exportado (M.4), não editor.
+**Escopo (o VS):** a primeira fatia jogável, definida em `docs/design/primeira-fatia-jogavel.md`: a missão de abertura em qualidade final, da descida dos Distritos Inferiores até os Dutos, com investigação pelo scan, o enigma de energia em três circuitos com o Cauã, o primeiro combate em dupla, um ponto de save e morte só no modo Médio; ficam fora a floresta, o hospital completo, a loja, as outras dificuldades e a música final. Build de release exportado (M.4), não editor.
 
 **O que NÃO é:** não é teste de bug nem QA funcional (zero crash já é exit-criterion do M.1, fora daqui). Não é teste de balance numérico (D.1) nem de perf (M.2). Este é teste de **fun e onboarding**: o objeto medido é o tempo e o ponto de fricção do aprendizado, não a corretude do código.
 

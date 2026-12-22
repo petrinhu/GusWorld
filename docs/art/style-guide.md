@@ -209,7 +209,7 @@ Nenhum destes pontos foi decidido nesta atualização; listados aqui pra virarem
 7. Escopo de shaders 2D remanescentes (glitch/anomalia, holograma) — quais migram pro glintfx como screen-space/sprite shader.
 8. Implementação de VFX (spritesheet de frames vs. sistema de partículas 2D).
 
-**Revisão prevista:** após primeiro vertical slice (cidade + uma zona Selve + combate funcional). Atualizar paletas/budgets com dados reais de perf.
+**Revisão prevista:** após a primeira fatia jogável (`docs/design/primeira-fatia-jogavel.md`): a missão de abertura, dos Distritos Inferiores aos Dutos, com o primeiro combate em dupla e sem a floresta. Atualizar paletas/budgets com dados reais de perf das áreas que a fatia mostra.
 
 ---
 
