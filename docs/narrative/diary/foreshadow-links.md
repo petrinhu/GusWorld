@@ -65,7 +65,7 @@ Convenções de colunas:
 | F022 | DAN | Mestre Almagre acolheu Dante aos 9 (acredita genuinamente) | Ficha-Almagre + Manuscrito | F-NPC-15 + M-021 | n/a (ambient ato 2) | **Amarela** (Almagre payoff) | Ficha NPC ambient + Manuscrito curto pós-conversa Almagre. |
 | F023 | DAN | Hilário Murch (vizinho cético): "qualquer hora que precisar de segunda opinião" | Ficha-Murch | F-NPC-16 | Knowledge média | n/a | Ficha NPC ambient; sub-quest pós-reveal destrava bilhete adicional. |
 | F024 | DAN/PAT | Patch-Zero entry no Diário (~75%): "alguém perto de você não compila. interpretam por você." | Manuscrito (Patch-Zero invasion) | M-PZ-03 | n/a (auto-trigger 75%) | **Vermelha** + **Cinza-prateado** | **Plant central canal 1 Patch-Zero.** Entry corrompida, não-cursiva Gus, glitch fonte. Detalhe pleno [[entries-manuscrito-glossario]] §Patch-Zero invasions. |
-| F025 | DAN/E2 | Memorando interno FIR (doc 8 in-world): Vorto → Dante "protocolo 0xVR-23-K", payload em 3 ondas | Pickup | P-DOC08 | Ouro OU sub-quest "Auditoria Cruzada" pós-reveal | **Vermelha** + **Azul** (gate Ouro) | **Plant crítico Ouro.** Espelha [[in-world-docs]] §Doc 8. |
+| F025 | DAN/E2 | Memorando interno FIR (doc 8 in-world): Vorto → Dante "protocolo 0xVR-23-K", payload em 3 ondas | Pickup | P-DOC08 | Sub-quest "Auditoria Cruzada" (F125) antes do clímax, ou pós-reveal (branching #5 ou Knowledge alta); no gate Ouro só conta pela F125 | **Vermelha** + **Azul** (gate Ouro, pela F125) | **Plant crítico Ouro.** No gate, conta como parte da F125. Espelha [[in-world-docs]] §Doc 8. |
 | F026 | DAN/STE | Funeral Salviano: Vorto apareceu e ofereceu "ensinar como funciona justiça" a Dante (5 anos e meio) | Ficha-Dante double-layer | F-DAN-09 (Memória formativa pós-reveal) | sub-quest Ouro (memória formativa revelada) | **Vermelha** + **Cinza-prateado** + **Azul** | **Plant crítico Ouro.** Ficha cresce pós-reveal com "Memórias formativas" subseção. |
 | F027 | DAN/STE | Aos 10 Dante encontrou Sterling pessoalmente em FIR, "seu pai era ruim no sentido técnico" | Ficha-Dante double-layer | F-DAN-09 (Memória formativa pós-reveal) | sub-quest Ouro | **Vermelha** + **Cinza-prateado** + **Azul** | **Plant crítico Ouro.** Cresce com F026: Dante aceitou olhando nos olhos do destruidor. |
 | F028 | DAN | "Dante olha o saudação Periferia 'tá no fio' mas ele sorri largo" (2ª passada) | Manuscrito | M-052 (2ª passada) | Knowledge alta | **Vermelha** | Entry sticky-note retroativa Knowledge alta: Gus relê M-029 e nota inconsistência. |
@@ -145,7 +145,7 @@ Convenções de colunas:
 | F074 | COM-CAU/DAN | Caixa de zinco Era 2 idêntica entre Inácia Berenger e Galpão Cooperativo Alencar | Pickup + Mapa | P-OBJ-01 + MAP-06-07 + MAP-04-03 (cross-link) | Knowledge alta (cross-ref) | **Amarela** + **Vermelha** + **Verde** + **Azul** (gate Ouro) | **Plant crítico cross-ref e Ouro.** Cruzamento com F021 destrava +3 Mecânico-meta. |
 | F075 | COM-CAU | Doc 2 in-world: carta nunca enviada Inácia → Davi | Pickup | P-DOC02 | Knowledge média (sub-quest "favor pequeno" arco Cauã) | **Amarela** | Cross-link com F076 e F077. |
 | F076 | COM-CAU | Doc 9 in-world: diário pessoal queimado Davi Berenger | Pickup | P-DOC09 | Knowledge baixa | **Amarela** | "Vou trabalhar dobrado / Se algum d[QUEIMADO]". |
-| F077 | COM-CAU/END | Doc 13 in-world: bilhete final Davi → Inácia | Pickup | P-DOC13 | Ouro (Knowledge alta + sub-quest "favor pequeno") | **Amarela** + **Azul** | **Plant crítico Ouro.** Davi alvo, não vítima passiva. |
+| F077 | COM-CAU/END | Doc 13 in-world: bilhete final Davi → Inácia | Pickup | P-DOC13 | Ouro (Knowledge alta + sub-quest "favor pequeno") | **Amarela** + **Azul** (gate Ouro) | **Plant crítico Ouro.** Davi alvo, não vítima passiva. |
 | F078 | COM-CAU | Almagre conheceu Davi (Davi foi aprendiz 4 meses em -6/-5) | Ficha-Almagre + Ficha-Cauã | F-NPC-15 (atualização) + F-CAU-05 | Knowledge alta (sub-quest cross-arco) | **Amarela** | Cross-arco Cauã-Periferia. |
 | F079 | COM-CAU | Davi na subestação 7 com cabos amarrados com fio de nylon (memória formativa Cauã aos 5) | Ficha-Cauã (Memória formativa) | F-CAU-MF-01 | n/a (memória pré-jogo) | **Amarela** | Davi sabia desde criança. |
 
@@ -246,7 +246,7 @@ Visualmente: post-it colorido pequeno sobre a borda da página, com rabisco de l
 
 ### 3.3 Sticky note múltipla
 
-Plants críticos com cross-categoria (ex: F021 caixa zinco Galpão Cooperativo = **vermelha + azul**; F128 Beatriz Pólvora epilogue = **amarela + azul**; F074 caixa zinco Inácia = **amarela + vermelha + verde**) recebem múltiplas sticky stackedas visualmente. Player vê 3 post-its sobrepostos em uma entry (sinal de cross-link denso disponível).
+Plants críticos com cross-categoria (ex: F021 caixa zinco Galpão Cooperativo = **vermelha + azul**; F128 Beatriz Pólvora epilogue = **amarela + azul**; F074 caixa zinco Inácia = **amarela + vermelha + verde + azul**) recebem múltiplas sticky stackedas visualmente. Player vê os post-its sobrepostos em uma entry (sinal de cross-link denso disponível).
 
 ### 3.4 Sticky de cross-reference manual (Mecânico-meta)
 
@@ -283,7 +283,7 @@ Lista exaustiva dos plants Dante e o que cada sticky revela na 2ª-passada (pós
 | F022 | F-NPC-15 + M-021 | "Almagre acreditou nele. Acolheu aos 9. Pagou a fé de Almagre." | n/a |
 | F023 | F-NPC-16 | "Murch disse 'segunda opinião'. Cético contemporâneo. Eu deveria ter procurado." | Knowledge média |
 | F024 | M-PZ-03 | "Patch-Zero falou. 'alguém perto de você não compila. interpretam por você.' Era o Dante." | Auto-trigger 75% |
-| F025 | P-DOC08 | "Memorando interno FIR. Vorto → Dante. Protocolo 0xVR-23-K. Três ondas." | Ouro / Auditoria Cruzada |
+| F025 | P-DOC08 | "Memorando interno FIR. Vorto → Dante. Protocolo 0xVR-23-K. Três ondas." | Auditoria Cruzada (F125) antes do clímax / pós-reveal |
 | F026 | F-DAN-09 (Memória formativa) | "Vorto apareceu no funeral do Salviano. Ofereceu 'justiça'. Dante tinha 5 anos e meio." | Ouro |
 | F027 | F-DAN-09 (Memória formativa) | "Aos 10, Sterling pessoalmente. Olhos. 'Seu pai era ruim no sentido técnico.' Dante aceitou." | Ouro |
 | F028 | M-052 | "Saudação 'tá no fio'. Sorriso largo. Olhos parados. Eu reli." | Knowledge alta |
@@ -309,10 +309,13 @@ Lista exaustiva dos plants F### ligados a gates Bronze / Prata / Ouro. Entry afe
 
 | Plant | Entry afetada | Gate destravado | Cena ending impactada |
 |---|---|---|---|
+| F021 | P-OBJ-02 + MAP-06-07 (caixa zinco Galpão Cooperativo) | **Ouro** (gate: um dos plants colhidos antes da escolha da rota) | Conta no gate Ouro de [[knowledge-gates]] §4.3; cruzada com F074 destrava +3 Mecânico-meta. |
+| F025 | P-DOC08 (memorando FIR Vorto → Dante) | **Ouro** (Auditoria Cruzada, F125, antes do clímax, ou pós-reveal; no gate só conta pela F125) | Confirma documentalmente a operação rootkit. |
 | F057 | P-DOC11 (pichações Polis-Vermelha) | **Ouro** (branching arco Linda + posse docs 5, 7) | Bonus epilogue cena 3 (Cauã + Linda fundando oficina mista nos Dutos; eco F088). |
 | F063 | MAP-08-11 (Câmara Neo-Sylvania) | **Ouro** (replantio bonus epilogue) | Bonus epilogue cena 1 (vilarejo Pelicano Branco em festival; F101 pena recontextualizada; F102: primeiro nó de um cordão novo, dado pela Jaci). |
 | F064 | P-DOC15 (placa cripto-glífica Catedral-Mãe) | **Ouro** (branching arco Bento + Knowledge > 80% + decifragem) | Confirmação linhagem Neo-Sylvania → Verônica → Gus em climax Sterling Fase 2 (puzzle decodificação). |
-| F077 | P-DOC13 (bilhete final Davi → Inácia) | **Ouro** (Knowledge alta + sub-quest "favor pequeno") | Reveal pleno wound Cauã; Davi recontextualizado como agente. Influencia bonus epilogue cena 3. |
+| F074 | P-OBJ-01 + MAP-06-07 + MAP-04-03 (caixa zinco Inácia Berenger) | **Ouro** (gate: um dos plants colhidos antes da escolha da rota) | Conta no gate Ouro de [[knowledge-gates]] §4.3; cruzada com F021 destrava +3 Mecânico-meta. |
+| F077 | P-DOC13 (bilhete final Davi → Inácia) | **Ouro** (Knowledge alta + sub-quest "favor pequeno"; um dos plants do gate, colhido antes da escolha da rota) | Reveal pleno wound Cauã; Davi recontextualizado como agente. Influencia bonus epilogue cena 3. |
 | F084 | F-IAR-01 (origem Iara) | **Ouro** (sub-quest opcional Patrício Velô + Knowledge alta) | Revelação parcial: mãe biológica era operária Polis-Vermelha. Não destrava cena epilogue exclusiva mas alimenta densidade narrativa Ouro. |
 | F094 | P-OBJ-11 (caderno Lia) | **Ouro** (revelação parcial Sterling causa real -8) | Climax Sterling Fase 2 destrava dialogue extra (Jaci confronta Sterling com prova material da morte da mãe). |
 | F099 | M-060 + F-PAT-07 (Patch-Zero canal 3 climax) | **Ouro** (Knowledge alta + terceira opção destravada) | A negociação do fim da Fase 1 destrava o puzzle de compilação reversa na Fase 2 (rota oeste). Sem F099 + Knowledge alta, terceira opção não aparece. |
@@ -321,10 +324,10 @@ Lista exaustiva dos plants F### ligados a gates Bronze / Prata / Ouro. Entry afe
 | F104 | M-PZ-08 (Patch-Zero canal 1 pós-créditos) | **Universal** (toca em todos endings; intensidade varia) | Hook 2 pós-créditos. Bronze = pulsação intensa; Prata = moderada; Ouro = leve. |
 | F105 | M-EPI-HOOK3 (voz Dante ambígua) | **Universal** (pós-créditos) | Hook 3 pós-créditos. Pillar 4 contém ambiguidade. |
 | F115 | F-NPC-29 + M-040 (Vitória Marquês) | **Ouro** (sidequest opcional FIR dissensão) | Bonus epilogue cena adicional possível: FIR fragmentada após queda Sterling (cena curta texto/visual). |
-| F125 | M-049 + P-DOC08 (Auditoria Cruzada) | **Ouro** OU sub-quest pré-climax pra antecipar doc 8 | Influencia branching #5 (redenção forçada Dante): Knowledge alta + Auditoria Cruzada completa = mais opções climax Etapa 1. |
+| F125 | M-049 + P-DOC08 (Auditoria Cruzada) | **Ouro** (gate: um dos plants colhidos antes da escolha da rota; destrava o doc 8, F025) | Influencia branching #5 (redenção forçada Dante): Knowledge alta + Auditoria Cruzada completa = mais opções climax Etapa 1. |
 | F128 | M-EPI-04 (Beatriz Pólvora Escola Asmódico) | **Ouro exclusivo** (cena destravada apenas Ouro) | Bonus epilogue cena 4. Payoff F073 (aprendiz reversa) + F022 (Almagre recuperado em parte). |
 
-> **Total sticky note azul:** 14 plants gates ending. Plants críticos Ouro: F021, F025, F057, F063, F064, F077, F099, F125, F128 (9 plants). Player que perde 1-2 ainda alcança Ouro estruturalmente; perder 4+ rebaixa pra Prata mesmo com Knowledge total alta.
+> **Sticky note azul:** os plants desta tabela ligados a gates de ending. Plants críticos Ouro: F021, F025, F057, F063, F064, F074, F077, F099, F125, F128. O gate Ouro de [[knowledge-gates]] §4.3 só conta os plants colhidos antes da escolha da rota na Selve Profunda e pede no mínimo três entre F021, F074, F077 e F125 (com o F025 dentro da F125). Quem perde dois deles fica fora da rota Ouro, mesmo com Knowledge total alta. Os outros plants críticos não barram o Ouro: o F099 destrava, já na rota Ouro, o quebra-cabeça da Fase 2, e o F057, o F063, o F064 e o F128 pagam cenas do clímax e do epílogo.
 
 ---
 
@@ -435,7 +438,7 @@ Cross-reference manual disponível → Knowledge Mecânico-meta +2 + sticky dour
 
 ### 8.3 Endings Ouro: gate crítico ressaltado
 
-Endings Ouro requer Knowledge total ≥ 75% AND todas 9 categorias ≥ 30 AND Magia ≥ 45 AND Mecânico-meta ≥ 15 AND mínimo 3 plants críticos colhidos entre: **F021, F025, F125, F128, F099** ([[knowledge-gates]] §4.3).
+Endings Ouro requer Knowledge total ≥ 75% AND todas 9 categorias ≥ 30 AND Magia ≥ 45 AND Mecânico-meta ≥ 15 AND mínimo 3 plants críticos colhidos antes da escolha da rota na Selve Profunda, entre: **F021, F074, F077, F125** (o F025 conta dentro da F125) ([[knowledge-gates]] §4.3).
 
 [[foreshadow-links]] §5 lista todos plants críticos Ouro com entry específica. Player que quer Ouro pode usar este doc como checklist operacional. Não é spoiler do plot, e sim exposição transparente do critério.
 
