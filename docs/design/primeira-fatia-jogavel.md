@@ -203,7 +203,7 @@ O alinhamento de cada documento é trabalho do `TODO.md`; esta tabela só regist
 | `docs/design/mecanicas/economia.md:4` | economia mínima ativa no VS | a fatia não tem loja, e o crédito depende da pendência 3 |
 | `docs/design/gdd.md:109` | nos capítulos 1 e 2 o Gus está só | `docs/design/gus-abertura.md` §13.9: o Cauã é recrutado na abertura, e a primeira luta é em dupla |
 | `docs/design/pillars.md:275` | a revisão depois do VS pede cinco playtests externos | a decisão pede três testadores da família |
-| `docs/art/style-guide.md:222` | a sombra de sprite ainda não existe no GlintFx | a mensagem do GlintFx de 10/12/2026 diz que ele já desenha cenário e personagem "com formas, sombra e luz"; a conferir com ele se isso cobre o `R2D-SPRITE-SHADE` |
+| `docs/art/style-guide.md:221` | a sombra de sprite ainda aparece como pendente no GlintFx | o GlintFx respondeu em 22/12/2026 que a sombra no chão já existe na v0.12.0.2; só a luz com volume sobre o sprite espera, sem data (`R2D-SPRITE-SHADE`) |
 
 ---
 
