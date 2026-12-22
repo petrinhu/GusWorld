@@ -131,7 +131,7 @@ Total de sub-beats internos: 6 slots × 4 (Kishōtenketsu) = **24 sub-beats** + 
 
 GusWorld City funciona aparentemente. Janelarum trava periodicamente, mas as pessoas convivem. Holografia Sterling Corp está em todo poste no Setor Mirage. Anel Verde tem checkpoints federais. A Selve está aparentemente calma. Gus tem 11 anos e mora num apartamento modesto no Núcleo Metropolitano.
 
-### Setup (1-1.5h gameplay)
+### Setup
 
 | Sub-beat | Conteúdo |
 |---|---|
