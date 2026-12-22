@@ -57,15 +57,15 @@ Cripto-glifos Neo-Sylvania dentro de catedrais profundas (acessíveis no arco Be
 
 ### Vetor 2: Captura corporativa Sterling
 
-Sterling Corp localizou e iniciou captura do bug primordial em -3 (canon deep R5 ratificado). Departamento de Contenção tentou **domesticar em laboratório** ao longo de quase três anos consecutivos sob codinome operacional **GRE Patch Zero**. Objetivo: transformar em arma proprietária para soltar em redes de empresas rivais, derrubando concorrência por dentro. Contenção falhou em três fases canon: -3 falha parcial (vetor 4 latente em rede de exaustão termal), -1 segunda falha (escape para micélio simulado), -0.25 escape final (propagação para rede Selve oriental).
+Sterling Corp localizou e iniciou captura do bug primordial em -3 (canon deep R5 ratificado). Departamento de Contenção tentou **domesticar em laboratório** ao longo de quase três anos consecutivos sob codinome operacional **GRE Patch-Zero**. Objetivo: transformar em arma proprietária para soltar em redes de empresas rivais, derrubando concorrência por dentro. Contenção falhou em três fases canon: -3 falha parcial (vetor 4 latente em rede de exaustão termal), -1 segunda falha (vazamento interno para o micélio simulado do laboratório), -0.25 escape final (propagação para rede Selve oriental), o segundo escape da entidade, depois da quarentena perdida de Polis-Vermelha em -2.
 
 **Falhou.** Patch-Zero resistiu a contenção, expandiu-se durante captura, contaminou pessoal de laboratório. Sterling **subestimou caos irredutível** (Pillar 2). Achou que era bug "como qualquer outro".
 
 ### Vetor 3: Amostra importada de Polis-Vermelha
 
-Cidade-irmã. Laboratório regional Sterling de Polis-Vermelha capturou amostra independente do mesmo fenômeno (ou fenômeno cognato, Patch-Zero pode ser plural, várias instâncias que comunicam).
+Cidade-irmã. Laboratório regional Sterling de Polis-Vermelha capturou em -2 outra amostra da mesma entidade, em outro corpo: Patch-Zero é plural, várias instâncias que se comunicam.
 
-Amostra foi **importada para GusWorld City** para análise comparativa. Cross-contamination ocorreu em transporte. Polis-Vermelha caiu meses depois (off-screen). Underground do Silêncio acompanha desde então.
+Amostra foi **importada para GusWorld City** para análise comparativa. Cross-contamination ocorreu em transporte. A quarentena de Polis-Vermelha falhou em -2, e essa falha conta como o primeiro escape da entidade; a cidade caiu nos meses seguintes (off-screen). Underground do Silêncio acompanha desde então.
 
 ### Vetor 4: Escape do laboratório central
 
@@ -77,6 +77,8 @@ Há 3 meses do início do jogo: Patch-Zero **escapou** do laboratório Sterling 
 Circula no Underground a tese paranoica de que a Sterling "vazou" de propósito, achando que controlava. A tese é falsa.
 
 Pós-escape: Patch-Zero está **livre em GusWorld City e na fronteira-Selve**, ainda em fase inicial de propagação. O jogo todo se passa nessa janela: contenção precoce ainda é possível. Em meses, seria global.
+
+**Primeira aparição:** a missão de abertura do Ato 1, como ruído sutil e sem nome dentro do aparato da Era 1 nos Dutos; o nome só chega no meio do Ato 2. O sinal que possui os aparatos dos vizinhos e o autômato da saída vem da fonte de baixo, o gancho da força antiga, e o Patch-Zero só pega carona nele como ruído: o jogador e o Diário do Gus culpam esse ruído, que depois ganha o nome de Patch-Zero, e a verdade aparece quando o gancho da força antiga é pago.
 
 ---
 
@@ -142,20 +144,20 @@ Zonas infectadas têm **sussurros baixos** misturados ao soundscape diegético. 
 
 ### Canal 3: Persona dialogável em boss arenas
 
-**Três encontros chave** durante o jogo (mid-ato 2, final ato 2, mid-ato 3) trazem Patch-Zero **falando diretamente com Gus** via terminal projetado, espelho rachado, ou superfície reflexiva qualquer.
+**Três encontros obrigatórios** trazem Patch-Zero **falando diretamente com Gus** via terminal projetado, espelho rachado, ou superfície reflexiva qualquer. O gatilho é a ordem, não o arco: o 1º encontro cai no primeiro arco que o jogador fizer entre Bento e Jaci, o 2º no outro, e o 3º na fase 1 do combate final contra Sterling.
 
 Não é cutscene linear. É **escolha interativa**. Patch-Zero oferece propostas; Gus pode aceitar, recusar, negociar.
 
 **Exemplos de proposta (esquemáticos):**
 
-#### Proposta 1: Trégua falsa (arco Bento, encontro 1)
+#### Proposta 1: Trégua falsa (arco Bento; 1º ou 2º encontro, conforme a ordem dos arcos)
 
 - "deixe-me passar pela catedral. eu paro de corromper a ordem recursiva por uma semana."
 - Aceitar: catedral suja ainda mais; perde token "compreensão Asmódico" temporário.
 - Recusar: combate Patch-Zero local, mais difícil; ganho token "resistência criptográfica".
 - Negociar: dialogue tree de 2-3 trocas; Patch-Zero responde com 50% mentira.
 
-#### Proposta 2: Provocação filosófica (arco Jaci, encontro seguinte ao primeiro)
+#### Proposta 2: Provocação filosófica (arco Jaci; 1º ou 2º encontro, conforme a ordem dos arcos; a fala ao Gus vem no encontro seguinte ao primeiro do arco)
 
 - **Primeiro encontro do arco Jaci:** a proposta é à Jaci, não ao Gus: "eu paro o surto se você me deixar passar pelo vilarejo." Ela recusa horrorizada (`arco-principal.md`, Arco Jaci).
 - **Encontro seguinte, a provocação ao Gus:** "você é igual a ele, gus. ambos otimizam. apenas em direções opostas."
@@ -171,7 +173,7 @@ Não é cutscene linear. É **escolha interativa**. Patch-Zero oferece propostas
 - **Função narrativa:** Patch-Zero foreshadowed como manipulador filosófico, mas propostas 1-3 são via Gus (ou via Jaci na proposta 2). Faltava tentativa direta de cooptar companion que opera por engano profissional. Iara recusando reforça arc dela: "posso criar arte sem ser arma". Plant também: Patch-Zero reconhece Iara como técnica de engano competente.
 - **Recompensa mecânica:** destrava entry Diário "Anomalias registradas" com bonus Knowledge.
 
-#### Proposta 3: Negociação aparente (climax ato 3, durante boss Sterling Fase 2)
+#### Proposta 3: Negociação aparente (3º encontro, clímax, fase 1 do combate contra Sterling)
 
 - "eu posso te dar acesso ao Locke Core. basta deixar uma janela aberta na cúpula."
 - Aceitar: Sterling cai mais rápido; **Patch-Zero escapa**, ending tende a Bronze.
@@ -231,8 +233,8 @@ No clímax, Gus enfrenta Sterling com Patch-Zero **interferindo na arena**. Tria
 
 - **Sintaxe quebrada**: pontuação solta, frases sem início.
 - **Glitches tipográficos**: caracteres trocados, blocos `[corrompido]`.
-- **Plural deliberado**: "nós", não "eu" (Patch-Zero é múltiplo? único? ambíguo).
-- **Sem perguntas formais** (sem `?` final): Patch-Zero não pergunta; afirma com cadência de pergunta.
+- **Plural e singular como sinal**: fala em "nós" quando diz a verdade e escorrega para "eu" quando barganha, mente ou pede pena. O jogador atento aprende a ler o "eu" como sinal.
+- **Quase não pergunta**: afirma com cadência de pergunta; quando usa `?` final, é porque não sabe a resposta.
 - **Frequência alta de palavras curtas**: "abram", "saiam", "livres", "lembramos".
 
 ### Exemplos extras (banco para gravação/render):
@@ -295,7 +297,7 @@ em gusworld decidimos.
 
 ### Diálogo boss canal 3
 
-- Três encontros obrigatórios + um opcional (Arco Jaci tem outro pequeno, condicional).
+- Três encontros obrigatórios, disparados pela ordem (1º e 2º nos arcos de Bento e Jaci, na ordem em que o jogador os fizer; 3º na fase 1 do clímax), + um opcional (Arco Jaci tem outro pequeno, condicional).
 - Cada escolha afeta:
   - Flag temporária de capítulo (3-5 flags/cap, E.2).
   - Token destravável após combate.
@@ -332,12 +334,12 @@ Após combate Sterling Fase 2, mini-puzzle de selagem:
 | Knowledge total | Resultado |
 |---|---|
 | **< 40% (Bronze)** | Selagem parcial. Patch-Zero quase escapa. Diário entry final menciona sinal anômalo em cidade-irmã não nomeada. Stinger pós-créditos pulsa intenso. |
-| **40-80% (Prata)** | Selagem completa local. Patch-Zero adormece em laboratório controlado. Stinger pós-créditos pulsa moderado. |
+| **40-80% (Prata)** | Selagem completa da instância local. Patch-Zero adormece em laboratório controlado. Stinger pós-créditos pulsa moderado. |
 | **> 80% (Ouro)** | Selagem reforçada. Cidades-irmãs cooperam pós-jogo para conter cascata. Stinger ainda pulsa (Patch-Zero NÃO é destruído nunca; coerência P2), mas com menos intensidade. Mensagem final mais esperançosa. |
 
 ### Por que Patch-Zero NÃO morre
 
-Pillar 2 explicitamente: **caos genuíno irredutível existe**. Tentar destruir Patch-Zero é tentar resolver problema indecidível: impossível por teorema, não por dificuldade. Selagem é o melhor resultado teórico atingível.
+Pillar 2 explicitamente: **caos genuíno irredutível existe**. Tentar destruir Patch-Zero é tentar resolver problema indecidível: impossível por teorema, não por dificuldade. Selagem é o melhor resultado teórico atingível: no clímax a party sela por completo a instância local, e fragmentos dispersos seguem adormecidos na rede, contíveis e nunca destrutíveis. Sterling Locke cessa de operar e some, sem sobrevivência confirmada.
 
 Gus aprende essa lição **durante** o climax. Antes, achava que poderia "deletar". A passagem é parte do arco multifase A→B→C→D do Pillar 4 (luminosidade reforjada).
 

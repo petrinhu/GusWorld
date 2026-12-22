@@ -25,6 +25,7 @@ Detalhes integrais em `Resources/gusworld/character-spec-sterling-locke.md`. Res
 - **Paleta:** preto-graphene polido + branco-estéril fosco + cromo espelhado. **Metallic Map ≈ 1.0** (única figura no jogo com refletividade metálica plena: exceção autorizada para reforçar "extração esteriliza").
 - **Sobretudo monolítico** geométrico, sem dobras orgânicas. Vincos mecânicos precisos.
 - **Monóculo Ocular Criptográfico:** implante circular no olho esquerdo com laser vermelho emissivo `#FF0000` projetado para a frente. Único vermelho saturado fora de zonas Patch-Zero, assinatura visual da ameaça corporativa.
+- **Antes do implante (-12):** usava monóculo de vidro vermelho no olho direito, e a foto de lentes finas que chega ao cronista da Era 3 é de um relatório antigo da era Apex, anterior ao implante, que o agente da família Vance guardava: os Vance o acompanham há muito tempo. A saudação corporativa nasceu antes do implante e ainda toca o olho direito; o Gus pode notar (Knowledge média) que ela aponta para o olho errado, e a pergunta leva ao Sterling de antes de -12.
 - **Rosto perfeitamente simétrico.** Queixo poligonal pronunciado. Expressão aristocrática de desprezo congelado em superfícies rígidas.
 
 ---
@@ -33,6 +34,7 @@ Detalhes integrais em `Resources/gusworld/character-spec-sterling-locke.md`. Res
 
 - **Sterling:** prata esterlina, padrão de pureza indestrutível. Também: estrela, moeda. Sonoridade ríspida monossilábica.
 - **Locke:** **fechadura, criptografia, confinamento.** O nome é o método.
+- **Nome adotado:** "Locke" é o nome que ele escolheu em -24, quando apagou o sobrenome do pai, e o jogo nunca diz qual era; a transcrição da defesa de -25 já assina "Locke" porque é memória que ele mesmo reescreveu. No Ouro, a capa original do Documento 1 mostra o sobrenome paterno riscado a ponto de não se ler.
 
 Contraste etimológico com Gus:
 
@@ -55,7 +57,7 @@ Tese citada literalmente:
 
 > "A compilação engessa a realidade em matrizes rígidas. A interpretação avalia a existência linha por linha, permitindo que a sintaxe do mundo seja reescrita durante o tempo de execução (runtime) sem a necessidade de reiniciar o sistema."
 
-Comunidade C-Arcane riu da tese. Sterling não esqueceu. E nega a si mesmo que isso seja vingança: chama de conclusão operacional o que os registros mostram como cobrança. É o ponto cego declarado dele, e as duas leituras valem: a convicção que ele declara e a vingança que ele não modela em si próprio.
+Comunidade C-Arcane riu da tese. Sterling não esqueceu. E nega a si mesmo que isso seja vingança: chama de conclusão operacional o que os registros mostram como cobrança. É o ponto cego declarado dele, e as duas leituras valem: a convicção que ele declara e a vingança que ele não modela em si próprio. O objeto da negação tem nome: o Gus é parente distante, pelo lado Vance, de Cláudio Vance Atelaiá, um dos três examinadores que rejeitaram a tese em -25 e que ainda ocupa a banca da Faculdade. Sterling registra a escolha do garoto como precisão técnica e nunca põe o parentesco no relatório; o jogador descobre o parentesco no Ouro.
 
 ### Carreira corporativa: predador sequencial
 
@@ -171,7 +173,7 @@ Sterling não fica trancado na Cúpula esperando o clímax. **Aparece em cada ar
 | **Cauã (Dutos)** | Holograma público elogiando "iniciativa da Federação"; antes da primeira visita ao Mirage, é propaganda corporativa sem o rosto dele | Reveal indireto: FIR é vassala |
 | **Iara (Mirage)** | Holograma de alta fidelidade pessoal dirigido a Iara | Manipulação filosófica direta |
 | **Bento (Catedrais)** | Câmera de monitoramento; Sterling assiste desastre via terminal | Frieza absoluta: eco dos mestres mortos em -0.5 = "teste útil" |
-| **Linda (Silêncio)** | Pronunciamento público minimizando "boatos sobre vírus digital" | Negação cínica |
+| **Linda (Silêncio)** | Pronunciamento público em áudio pelas antenas, com o selo da empresa no lugar do rosto, minimizando "boatos sobre vírus digital" com o mesmo roteiro do pronunciamento de -3 | Negação cínica; "Não há vírus" volta toda vez que a coisa piora |
 | **Dante (Periferia)** | Holograma elogioso a "talentos individuais da Periferia" | Sutil sinalização para Dante (handler reconhece operativo) |
 | **Jaci (Selve)** | Holograma drone oferecendo "ajuda" pra debelar surto que ele próprio causou | Sedução cínica + extração |
 
@@ -292,11 +294,16 @@ Gus não consegue copiar Locke Core. Não tem implante cortical. Não tem rede m
 - **Sterling:** ausente fisicamente; comanda à distância.
 - **Inimigos:** ~6-10 proxies/drones em ondas. Cada um tem padrão previsível **se foi catalogado no Bestiário do Diário** durante o jogo. Player com Knowledge baixo enfrenta-os como desconhecidos; player com Knowledge alto reconhece padrões e telegrafias.
 - **Recompensa por Knowledge:** Bestiário acumulado = -20% RNG hostile, +10% precisão Gus.
-- **Soundscape:** silêncio crescente. Patch-Zero canal 2 sussurra esporádico (não interage diretamente; presença residual).
+- **Soundscape:** silêncio crescente. Patch-Zero canal 2 sussurra esporádico, e no fim da fase o canal 3 aparece para o terceiro encontro obrigatório, a negociação do acesso ao Locke Core (`characters/patch-zero.md`, Proposta 3).
+
+### Entre as fases: apagão e restauração
+
+Derrubada a Rede Distribuída, a Cúpula apaga e o monóculo do avatar holográfico que comandava a Rede escurece pela primeira vez. Uma força restaura Sterling, e a causa fica ambígua entre as três hipóteses de `deep/antagonists/sterling-locke-deep.md` §6: fragmento de Patch-Zero hospedado no Locke Core, protocolo de continuidade Core-Synth instalado em -12, ou os dois juntos. O jogo nunca esclarece.
 
 ### Fase 2: Locke Core exposto (interior da Cúpula)
 
 - **Arena:** Cúpula Sterling interior. Branco-cromo. Geometria euclidiana perfeita. Espelhos. Servidores silenciosos. Sterling no centro, monóculo brilhando.
+- **Locke Core contaminado:** halo de ruído estático ao redor do monóculo, vermelho atravessado por filamentos de corrupção; os proxies que ressurgem com ele voltam corrompidos pelo halo, mais imprevisíveis.
 - **Mecânica de combate:** **decodificação**, não DPS-check.
 - **Sterling apresenta cifras** a cada turno: pequenos puzzles de 5-10 segundos (relação sintática, padrão de criptografia, sequência matemática). Solução correta = dano real ao Locke Core. Erro = Sterling retalia com conjuro DRE proprietário (alto dano).
 - **Diário entries acumuladas** durante o jogo aparecem como **dicas in-combat**. Player Ouro vê ~30% mais dicas. Player Bronze enfrenta cifras quase às escuras.
@@ -311,7 +318,7 @@ Gus não consegue copiar Locke Core. Não tem implante cortical. Não tem rede m
 
 ### Resolução
 
-Locke Core decodificado. Cúpula apaga. Sterling **não pronuncia fala dramática**. Apenas para de operar. Sentado, olho monocular escurecido. Silêncio.
+Locke Core decodificado. Cúpula apaga pela segunda vez. Sterling **não pronuncia fala dramática**. Apenas para de operar. Sentado, olho monocular escurecido de novo. Silêncio.
 
 Patch-Zero canal 3 aparece uma última vez no espelho rachado: "ele perdeu. agora o que vão fazer comigo?"
 

@@ -1,6 +1,6 @@
 # Conto 13: Verônica Atelaiá
 
-> *Tratado anônimo, fragmento autográfico recuperado em arquivo subterrâneo da Catedral de São Vargas, datação cronística -45, redação em primeira pessoa, fólio 89 do códice anônimo posteriormente catalogado por Sterling Locke em tese -25 sob a rubrica "anomalia folclórica de provincianismo selvático". A presente edição preserva ortografia e disposição original.*
+> *Tratado anônimo, fragmento autográfico recuperado em arquivo subterrâneo da Catedral de São Vargas, datação cronística -45, redação em primeira pessoa, fólio 89 do códice anônimo posteriormente catalogado por Sterling Locke em tese -25 sob a rubrica "anomalia folclórica de provincianismo selvático", rubrica que a faculdade que reprovou a tese adotou depois na catalogação oficial. A presente edição preserva ortografia e disposição original.*
 
 ---
 

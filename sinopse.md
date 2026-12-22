@@ -89,7 +89,7 @@ Seis canônicos, peers de Gus entre 11 e 14 anos. Recrutamento livre (Pillar 4: 
 |---|---|---|---|---|---|---|
 | **"Volt"** | Cauã Berenger | 13 | Striker (EMP cinético) | Pythia | Dutos Infernais | Irmão Davi morto aos 16 na Subestação 7 (-5, alvo Sterling); Cauã tinha 8 |
 | **"Lumen"** | Iara Koslov | 12 | Infiltradora (clones holo) | Óxido | Setor Mirage | Ex-Cult Mirage, manipulada por Hierofante Adila Murmúrio, desertou em -1 |
-| **"Requiem"** | Bento Chevalier | 14 | Tanque gravitacional | Asmódico (exceção Pillar 2, magia analógica mecânica) | Catedrais Neo-Sylvania | Irmã biológica (nome não-escrito canon) morta/desaparecida antes de -7; Hilário Tepenkov morto em -7 no surto Patch-Zero da Catedral Atelaiá; Bento sobreviveu aos 7 |
+| **"Requiem"** | Bento Chevalier | 14 | Tanque gravitacional | Asmódico (exceção Pillar 2, magia analógica mecânica) | Catedrais Neo-Sylvania | Irmão-aprendiz (sem nome canon) morto antes de -7; Hilário Tepenkov morto em -7 no surto Patch-Zero da Catedral Atelaiá; Bento sobreviveu aos 7 |
 | **"Siren"** | Linda Neumann | 12 | Crowd Control sônico | Óxido | Zona do Silêncio | Oficina Neumann (toca-discos histórico) destruída por batida orquestrada Calveri/Sterling em -8; Linda tinha 4 |
 | **"Grid"** | Dante Alencar | 13 | Suporte/fortificação (Asmódico migrando para C-Arcane late game) | Asmódico → C-Arcane | Periferia | Pai Salviano Alencar morto, cooperativa Alencar destruída por engenharia financeira Sterling em -8; Dante recrutado por Diretor Cassiano Vorto (FIR) aos 8 anos. **Traidor canon da party** |
 | **"Proxy"** | Jaci Vanderbist | 11 | Healer biológica | Pythia (bio-hacking) | Selve Sombria (vilarejo Pelicano Branco) | Pais Lia e Solano mortos no surto silencioso de -8; criada pela avó Anciã Mariana Vanderbist |
@@ -114,14 +114,15 @@ Não-pessoa. Anti-padrão estrutural mais consciência alien emergente. Anti-Pil
 
 Origem canônica multi-causal:
 
-- **-820:** bug primordial deixado pela queda parcial de Neo-Sylvania.
-- **-8:** surto silencioso no Pelicano Branco (mortes Vanderbist) e na Catedral Atelaiá (morte Hilário Tepenkov, sobrevivência Bento aos 7).
-- **-0.25:** Patch-Zero escapa de contenção Sterling após a captura tentada em Core-Synth Bio-Tech.
+- **-820:** primeiro registro, três linhas em cripto-glifo na margem de um manuscrito da catedral perdida, achável na expedição do arco de Bento. A origem fica hipótese, e a mais citada é um bug primordial deixado pela queda parcial de Neo-Sylvania.
+- **-8:** surto silencioso no Pelicano Branco (mortes Vanderbist), que o Underground atribui ao Patch-Zero. A causa real, que aparece no Ouro do arco de Jaci, são testes clandestinos de bio-script DRE que cutucaram um fragmento dormente, primeira pista do que levou a Sterling a procurá-lo e achá-lo em -3.
+- **-7:** surto na Catedral Atelaiá (morte Hilário Tepenkov, sobrevivência Bento aos 7), a primeira manifestação registrada oficialmente.
+- **-0.25:** Patch-Zero escapa por acidente da contenção Sterling, no laboratório da Cúpula, onde uma equipe herdada da Core-Synth tentava domá-lo desde o achado de -3.
 
 Manifestação multi-canal canônica em quatro vetores:
 
 1. Texto glitchado em terminais e in-world docs.
-2. Sussurro de áudio em frequências subliminares (captado pela Matriz Ortodôntica de Gus em momentos específicos).
+2. Sussurro de áudio em frequências subliminares (gravado pela Matriz Ortodôntica de Gus desde o Dia 1, sem que ele perceba; a Linda é a primeira a ouvi-lo).
 3. Persona dialogável que aparenta interlocução (atrai e confunde).
 4. Bug de Perlin noise em zonas específicas da Selve Profunda (ruído determinístico vira ruído genuíno).
 
@@ -217,14 +218,14 @@ Cronologia compacta do antagonismo central. Datas em ano relativo ao presente do
 | **-22** | Sterling assume CTO da Apex-Data. |
 | **-19** | Apex-Data declara Chapter 11; Sterling articula aquisição predatória. |
 | **-12** | Sterling Corp formalmente fundada (sobre cadáveres de Apex, Nexus-Cloud, Core-Synth Bio-Tech). |
-| **-8** | Cooperativa Alencar destruída por engenharia financeira (Diretor Theodoro Calveri assina). Oficina Neumann destruída por batida orquestrada mesmo ano (Linda tem 4 anos). Surto silencioso Patch-Zero no Pelicano Branco (mortes Lia e Solano Vanderbist, Jaci órfã aos 3). |
-| **-7** | Surto Patch-Zero na Catedral Atelaiá. Hilário Tepenkov morto. Bento sobrevive aos 7 (wound canônica adicional, antecedida pela morte/desaparecimento da irmã biológica nome-não-escrito). |
+| **-8** | Cooperativa Alencar destruída por engenharia financeira (Diretor Theodoro Calveri assina). Oficina Neumann destruída por batida orquestrada mesmo ano (Linda tem 4 anos). Surto silencioso no Pelicano Branco, que o Underground atribui ao Patch-Zero (mortes Lia e Solano Vanderbist, Jaci órfã aos 3). |
+| **-7** | Surto Patch-Zero na Catedral Atelaiá. Hilário Tepenkov morto. Bento sobrevive aos 7 (wound canônica adicional, antecedida pela morte do irmão-aprendiz sem nome). |
 | **-5** | Davi Berenger (16) morto na Subestação 7 dos Dutos Infernais, alvo Sterling. Cauã (8) perde irmão. Dante (8) recrutado por Diretor Cassiano Vorto (FIR) no funeral do pai Salviano Alencar. Pyotor e Gargi Vance separam-se amigavelmente (Gus tem 6). |
 | **-3** | Saques coordenados Sterling à Catedral Atelaiá e à Catedral São Vargas. Joaquim Bartolomeu decifra a Câmara do Equinócio Acústico (Zona do Silêncio). |
 | **-2** | Polis-Vermelha cai após 128 anos de deriva institucional coletivista. Refugiados em diáspora esparsa. |
 | **-1** | Iara Koslov (12) deserta do Cult Mirage. Anciã Mariana Vanderbist levanta sementes-relíquia em Pelicano Branco. |
 | **-0.5** | Aldebrando Chevalier (pai de Bento) morre. Felippe (figura paralela canon) morre. |
-| **-0.25** | Patch-Zero escapa de contenção Sterling em Core-Synth Bio-Tech. |
+| **-0.25** | Patch-Zero escapa por acidente da contenção Sterling na Cúpula, operada por equipe herdada da Core-Synth. |
 | **0** | Presente do jogo. Gus tem 11 anos. |
 
 ## §12. Arco principal (síntese)
