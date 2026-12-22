@@ -177,7 +177,7 @@ Endings em GusWorld são gradiente knowledge-gated, não escolha binária. Sem m
 
 Os três caminhos visíveis na borda do Núcleo Mandelbrot Interno (F100) são plant visual final: fuga (leste, Bronze), confronto direto (norte, Prata), compilação reversa (oeste, Ouro). Player Bronze entrou sem Knowledge suficiente para ler o caminho oeste como opção; o caminho está lá, mas a habilidade de seguir não foi treinada. Quem segue com Knowledge alta pela rota oeste, escolhida na Selve, recebe em F099, no fim da Fase 1, na Cúpula, a terceira resposta ao Patch-Zero canal 3: a negociação honesta, que destrava o quebra-cabeça da Fase 2.
 
-Bronze paga o foreshadow de Polis-Vermelha caída como espelho: GusWorld City beira o mesmo destino. Sem epilogue bonus. Hook 1 pulsa intenso. Diário entry final em F104. Dante (capturado) morto pela Sterling Corp residual. Vilarejo do Pelicano Branco perde 100% das sementes-relíquia em F063.
+Bronze paga o foreshadow de Polis-Vermelha caída como espelho: GusWorld City beira o mesmo destino. Sem epilogue bonus. Hook 1 pulsa intenso. Diário entry final em F104. Dante: por branching #5, morto ou dado como morto; no ramo da captura, a FIR o dá como morto em custódia, sem corpo, e o F105 guarda a dúvida. Vilarejo do Pelicano Branco perde 100% das sementes-relíquia em F063.
 
 Prata paga o foreshadow como vitória limpa mas melancólica. Patch-Zero selado controlado. Polis-Vermelha começa recuperação lenta. Vilarejo seguro com 60% das sementes (recuperação parcial via sub-quest base Sterling abandonada). Dante: por branching #5. Hook 1 pulsa moderado. Diário entry F104 igual.
 
@@ -255,7 +255,7 @@ Operação Espelho Acústico (F045): Sterling testou controle social por supress
 
 Última Frequência (F087): música composta pelos 8 técnicos desaparecidos antes da batida de -50, tradição anual Noite Calada. F088 (vinil partido em 3 pedaços, quebrou em -2 quando Mara soube de Polis-Vermelha). Eco geracional do trauma. Linda toca rádio analógica e ouve sussurros distorcidos de Polis-Vermelha (Patch-Zero canal 2, F052) em Ten do arco. Reveal: Sterling planeja transmitir pelas antenas o protocolo de reabsorção, sem saber que ele carrega o fragmento e espalharia o surto em larga escala.
 
-Branching #4 (alertar Cidades-Gêmeas) destrava doc 11 (F057, gate Ouro pichações Polis-Vermelha). Plant + branch consequência sentida + payoff: Cidades-Gêmeas estabilizadas em Prata/Ouro; sem alerta = Bronze.
+Branching #4 (alertar Cidades-Gêmeas) destrava doc 11 (F057, gate Ouro pichações Polis-Vermelha). Plant + branch consequência sentida + payoff: o alerta destrava o doc 11 (F057) e estabiliza as Cidades-Gêmeas no Prata e no Ouro; sem ele, no Prata, elas demoram um pouco mais, sem perda total. O alerta não decide o ending, que segue só a Knowledge.
 
 ### 5.5 Jaci Proxy (Healer biológica, Pythia, Selve Profunda)
 
@@ -351,7 +351,7 @@ Plants novos sugeridos para fortalecer coerência ou densidade narrativa. **Não
 
 **STATUS:** APROVADA (2026-05-16), viralizada como F128. Plant agora GRAVADO em docs canônicos (`arco-principal.md` §Ouro, Cena 4 bonus epilogue).
 
-**Descrição:** quarta cena bonus epilogue Ouro (atualmente 3): Beatriz Pólvora (16), aprendiz atual de Bento, aos 17 abrindo Escola de Asmódico aberta a não-membros da Ordem Recursiva, na Praça do Compilador da Periferia (escolha simbólica). Crianças da Periferia se inscrevem. Mestre Almagre passa, olha, faz um sinal de aprovação com a cabeça (não fala). Bento aparece por um segundo no fundo, segurando o escudo-catedral, sorri pequeno.
+**Descrição:** quarta cena do bonus epilogue Ouro: Beatriz Pólvora (16), aprendiz atual de Bento, aos 17 abrindo Escola de Asmódico aberta a não-membros da Ordem Recursiva, na Praça do Compilador da Periferia (escolha simbólica). Crianças da Periferia se inscrevem. Mestre Almagre passa, olha, faz um sinal de aprovação com a cabeça (não fala). Bento aparece por um segundo no fundo, segurando o escudo-catedral, sorri pequeno.
 
 **Onde gravar:** `arco-principal.md` §Ouro (adicionar Cena 4 bonus epilogue) + `characters/bento-requiem.md` (não fazer; fica para Bento próprio caso aprovado).
 
@@ -439,7 +439,7 @@ Distribuição por Knowledge gate:
 | n/a (visível Knowledge baixa) | ~55 |
 | Knowledge média | ~37 |
 | Knowledge alta | ~21 |
-| Ouro (branching + Knowledge alta) | ~12 (incluindo F021, F025, F026, F027, F057, F063, F064, F074, F077, F080, F084, F094, F099, F125) |
+| Nível Ouro (Knowledge alta, às vezes com branching ou sub-quest; não é o ending) | F021, F025, F026, F027, F057, F063, F064, F074, F077, F080, F084, F094, F099, F125 |
 
 ---
 

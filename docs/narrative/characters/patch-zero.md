@@ -292,7 +292,7 @@ em gusworld decidimos.
 ### Entry fantasma no Diário
 
 - Subseção própria: "Anomalias registradas".
-- Conta para Knowledge Progression (ending Ouro requer catalogar X% das anomalias).
+- Conta para Knowledge Progression, na categoria Sterling/Patch-Zero; não há cota própria de anomalias para o Ouro, que segue a tabela de `diary/knowledge-gates.md` §4.
 - Algumas expiram se não lidas em segundos; jogador atento captura.
 
 ### Diálogo boss canal 3
