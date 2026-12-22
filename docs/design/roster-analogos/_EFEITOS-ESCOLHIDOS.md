@@ -19,7 +19,7 @@
 |---|---|---|---|---|
 | 5 | **Einstein** | **A: "Dilatação Temporal"** — desacelera 1 inimigo (empurra a próxima ação dele pra depois do próximo turno da party) | ativa mana~6, Cinético | VFX desejado: "imagem ondulada varrendo a tela" (ver pergunta glintfx) |
 | 6 | **Newton** | **B: "Poço Gravitacional" + "Ação e Reação"** — ativa puxa/imobiliza todos 1 turno + passiva reflete fração do dano físico | ativa mana~6 + passiva, Cinético | as DUAS leis reais do Newton |
-| 7 | **Planck** | **A: "Quantização do Dano"** (passiva) — o dano do Gus cai sempre em degraus fixos/discretos com chance conhecida, elimina quase-acertos | passiva mana-0 | plug técnico na variância `v` (§11) = decisão de engenharia |
+| 7 | **Planck** | **A: "Quantização do Dano"** (passiva) — o dano do Gus cai sempre em degraus fixos/discretos com chance conhecida, elimina quase-acertos | passiva, dois gastos (standby e disparo, decisão do líder de 02/09/2026) | plug técnico na variância `v` (§11) = decisão de engenharia |
 | 8 | **Mandelbrot** | **A: "Eco Fractal"** (ativa) — repete a última ação da party nesta rodada a 50% | ativa mana~6 | confirmado (redação ajustada "neste turno" → "nesta rodada", ver AMB-01) |
 
 ## Lote 3 (mestres 9-12) — decidido 2026-07-12
@@ -27,9 +27,9 @@
 | # | Mestre | Efeito ESCOLHIDO | Sub-categoria | Observação |
 |---|---|---|---|---|
 | 9 | **Euler** | **B: "Ponte de Euler" (passiva atalho) + "Traçar Rota" (ativa, revela o grafo de uma dungeon)** | fora-de-combate (exploração/puzzle) | amarra na topologia de atalhos (seed #7) |
-| 10 | **Gödel** | **A: "Sentença Indecidível"** — 1×/batalha, ignora o próximo efeito de imunidade/resistência/bloqueio do inimigo | passiva mana-0, **trunfo fora-da-roda** (`IgnoresWeaknessWheel`) | o trunfo canônico |
-| 11 | **Ada Lovelace** | **A: "Repetir o Algoritmo"** — no fim do turno de um aliado, chance de repetir a última ação sem AP (loop) | passiva mana-0 | confirmado |
-| 12 | **Turing** | **A: "Cripto-Chave Universal"** — revela cripto-glifos/textos ocultos + destrava cadeados tipo-cifra + acelera puzzles | passiva mana-0 (exploração) | chave-mestra, não específica |
+| 10 | **Gödel** | **A: "Sentença Indecidível"** — 1×/batalha, ignora o próximo efeito de imunidade/resistência/bloqueio do inimigo | ativa mana 0 (G-1, decisão do líder de 2026-07-15), **trunfo fora-da-roda** (`IgnoresWeaknessWheel`) | o trunfo canônico |
+| 11 | **Ada Lovelace** | **A: "Repetir o Algoritmo"** — no fim do turno de um aliado, chance de repetir a última ação sem AP (loop) | passiva, dois gastos (standby e disparo, decisão do líder de 02/09/2026) | confirmado |
+| 12 | **Turing** | **A: "Cripto-Chave Universal"** — revela cripto-glifos/textos ocultos + destrava cadeados tipo-cifra + acelera puzzles | fora de combate, mana 0 (exploração; decisão do líder de 03/09/2026) | chave-mestra, não específica |
 
 ## Lote 4 (mestres 13-16) — decidido 2026-07-12
 
@@ -38,16 +38,16 @@
 | 13 | **von Neumann** | **B: "Construtor Universal" (passiva: Token consumido volta 1×/combate) + "Molde Fiel" (ativa: clona 1 aliado por N turnos, stats reduzidos, repete a última ação dele)** | passiva + ativa mana~6 | as 2 descobertas reais; nicho unidade-extra |
 | 14 | **Giordano Bruno** | **B: eco do próprio Gus** (ativa: invoca um "Gus de outro ramo" temporário, repete a última ação, stats reduzidos) | ativa mana~6 | evita colisão com o clone do von Neumann; imagem forte (dois Gus) |
 | 15 | **John Dee** | **B: "Espelho Negro" (passiva: revela ocultos no scan) + "Scrying" (ativa: revela a próxima ação de todos os inimigos por N turnos)** | passiva + ativa mana~6 | foresight, nicho novo |
-| 16 | **Pythagoras** | **A: "Hipotenusa"** (passiva) — quando 2 aliados atacam o mesmo alvo, golpe-bônus de potência = √(a²+b²) dos dois (maior que cada, menor que a soma). É o teorema literal | passiva mana-0 (combo) | **VFX definido pelo criador:** traça uma linha vertical + uma horizontal até o inimigo, e o poder sai pela **hipotenusa** (diagonal). Barato (linhas geométricas). |
+| 16 | **Pythagoras** | **A: "Hipotenusa"** (passiva) — quando 2 aliados atacam o mesmo alvo, golpe-bônus de potência = √(a²+b²) dos dois (maior que cada, menor que a soma). É o teorema literal | passiva, dois gastos (standby e disparo, decisão do líder de 02/09/2026; combo) | **VFX definido pelo criador:** traça uma linha vertical + uma horizontal até o inimigo, e o poder sai pela **hipotenusa** (diagonal). Barato (linhas geométricas). |
 
 ## Lote 5 (mestres 17-20, os economistas) — decidido 2026-07-12 — **20/20 COMPLETO**
 
 | # | Mestre | Efeito ESCOLHIDO | Sub-categoria | Observação |
 |---|---|---|---|---|
-| 17 | **Hayek** | **A: passiva de diversidade** — se os membros da party fazem ações DIFERENTES no mesmo turno, bônus escalonado de precisão/dano (ordem espontânea emergente, nunca pune, só premia) | passiva mana-0 | — |
-| 18 | **Mises** | **A: passiva dupla** — (1) party aloca melhor (ações custam menos AP / rendem mais) + (2) debuff em inimigos com tag "comando central" (agem com atraso/erro de mira) | passiva mana-0 | precisa da tag nova "comando central" no motor |
+| 17 | **Hayek** | **A: passiva de diversidade** — se os membros da party fazem ações DIFERENTES no mesmo turno, bônus escalonado de precisão/dano (ordem espontânea emergente, nunca pune, só premia) | passiva, dois gastos (standby e disparo, decisão do líder de 02/09/2026) | — |
+| 18 | **Mises** | **A: passiva dupla** — (1) party aloca melhor (ações custam menos AP / rendem mais) + (2) debuff em inimigos com tag "comando central" (agem com atraso/erro de mira) | passiva, dois gastos (standby e disparo, decisão do líder de 02/09/2026) | precisa da tag nova "comando central" no motor |
 | 19 | **Menger** | **B: "Valor Marginal" (passiva: mostra o valor real de cada consumível) + "Escambo Espontâneo" (ativa 1×/encontro: loot excedente → Crédito na hora)** | fora-de-combate (economia) | amarra no Mercado da Sucata Honesta |
-| 20 | **Bastiat** | **A: lente do "não-visto"** — revela o CUSTO/CONSEQUÊNCIA oculta: efeitos colaterais ADIADOS de buffs/ataques inimigos, "free" com pegadinha, trade-off invisível | passiva mana-0 (lente causal) | **DIFERENCIAR dos outros reveladores** (criador): John Dee = objetos/passagens ocultas; Turing = cifras/cadeados; **Bastiat = consequência/custo causal oculto**, NÃO objetos físicos |
+| 20 | **Bastiat** | **A: lente do "não-visto"** — revela o CUSTO/CONSEQUÊNCIA oculta: efeitos colaterais ADIADOS de buffs/ataques inimigos, "free" com pegadinha, trade-off invisível | passiva, dois gastos (standby e disparo, decisão do líder de 02/09/2026; lente causal) | **DIFERENCIAR dos outros reveladores** (criador): John Dee = objetos/passagens ocultas; Turing = cifras/cadeados; **Bastiat = consequência/custo causal oculto**, NÃO objetos físicos |
 
 > **20/20 EFEITOS ESCOLHIDOS.** Próximos passos: (a) statline numérico por-carta (com a baseline de `cartas-technomagik.md` §2.2, agora destravável); (b) os sub-brainstorms abaixo; (c) redação dos diálogos de encontro (`narrative-writer`, molde de 2 movimentos + frase pedagógica).
 
@@ -78,7 +78,7 @@ Estilo: curto, techno-científico, evoca o feito real (o criador deu "Grav-Wave"
 | 19 | Menger | **Barter** |
 | 20 | Bastiat | **Hidden-Cost** |
 
-**20/20 NOMES ESCOLHIDOS.** (Nome completo da carta = `cardExec-[figura]`; o nome do efeito/poder é a alcunha acima, ex.: `cardExec-Einstein` = "Time-Dilate".)
+**20/20 NOMES ESCOLHIDOS.** (Identificador técnico da carta = `cardExec-[figura]`, que o jogador nunca vê; o título que ele lê é o do `CHARS.md` §8d, e o nome do efeito/poder é a alcunha acima, ex.: `cardExec-Einstein` = "Time-Dilate", título "Dilatação Temporal"; regra das três camadas em `cartas-technomagik.md` §8.1.1.)
 
 ## Frases pedagógicas (CARTAS-FRASES-PEDAGOGICAS) — 20/20 REVISADAS pelo criador 2026-07-13
 

@@ -60,7 +60,7 @@ Carta-capstone, a mais cara e a mais poderosa do Codex. O efeito precisa literal
 - a estação Faraday só fica estável com a Gaiola de Faraday ativa (senão, ela "queima" e reinicia o quebra-cabeça daquela estação);
 - a estação Euler pede reconectar um pequeno grafo de pontes sem repetir travessia (eco direto do puzzle de descoberta dele);
 - a estação Mandelbrot pede achar, num zoom progressivo pelos óculos táticos, o menor recorte que já contém o padrão inteiro;
-- a estação Bastiat só revela a armadilha escondida (que desativa a estação se não for vista antes de ativar) se a carta dele estiver equipada;
+- a estação Bastiat só revela o custo escondido de ativá-la (a consequência adiada que desativa a estação se não for vista antes) se a carta dele estiver equipada;
 - as estações Hayek/Menger/Mises formam um trio: só se resolvem se o jogador NÃO tentar controlar as três ao mesmo tempo, e sim deixar cada uma reagir à anterior, um pequeno eco jogável de ordem espontânea sem comando central.
 
 Todas as 20 precisam estar simultaneamente resolvidas, não em sequência. É o puzzle mais longo e mais exigente do jogo, mas cada peça individual reaproveita uma mecânica que o jogador já aprendeu ganhando a carta correspondente, então a dificuldade é de orquestração e memória, não de mecânica nova e desconhecida.
