@@ -50,7 +50,7 @@ A geometria estrutural Era 1 implica em planta a quadragésima sétima proposiç
 
 > Caderno escolar surrado, capa rasgada, etiqueta lateral marcada a caneta esferográfica: **Volt, turno noturno**. Anotação datada de -1, ramal Sudoeste pós-Calixto. Letra inclinada à direita, sem ornamento, frase curta.
 >
-> *Onze e quarenta. Treze ativos na rotação de hoje. Tao no comutador, Bel na entrada Norte, Pirilampo no QG remendando bateria do Tata. Inês comigo no Sudoeste. Tata dormindo. Os outros seis fora do roster.*
+> *Onze e quarenta. Treze ativos na rotação de hoje. Tao Berisi no comutador, Bel na entrada Norte, Pirilampo no QG remendando bateria do Tata. Inês comigo no Sudoeste. Tata dormindo. Os outros seis fora do roster.*
 >
 > *Varredura FIR cruzou o Leste às dez e dezessete. Mosca em órbita habitual, catorze segundos. Bel anotou tudo no caderno dela. Não passamos pela brecha hoje, não tinha o que descer. Compila e roda.*
 >

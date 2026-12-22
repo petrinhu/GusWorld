@@ -48,7 +48,7 @@ Cada doc segue template fixo (10 seções, padrão estável cross-settings). Pla
 
 - Nunca usar "runa" (terminologia canônica: Glyph / Token / Conjuro / Codex, ver [[lore-bible]] §7.10).
 - Nunca "Sindicato dos Ferro-Velhos" (correto: FIR, Federação Industrial de Reciclagem).
-- Nunca "Iolanda" nem party antiga (Kira/Dimi/Tao); substituídos integralmente.
+- Nunca "Iolanda" nem party antiga (Kira/Dimi/Tao, exceto Tao Berisi, runner canônico); substituídos integralmente.
 - Adultos não aparecem como party. NPCs ambientais adultos são contexto, nunca companion ou figura central.
 - Lore já em [[lore-bible]] / [[timeline]] / [[factions]] não é repetida; é referenciada via wikilink.
 - Não inventar comandos de build / teste / engine.

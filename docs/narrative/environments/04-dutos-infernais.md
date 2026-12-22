@@ -38,7 +38,7 @@ Plataforma elevada na entrada do nível 1, descendo do Núcleo Metropolitano. Ca
 
 Câmara grande do nível 3, originalmente reservatório hidrotérmico desativado nos anos -20 quando Sterling Corp redirecionou fluxo pra extração privada. Os runners ocuparam. Mobília improvisada: pneus empilhados como cadeiras, mesa central feita de placa de circuito-impresso antiga, lâmpadas remendadas pendendo do teto por fios trançados, fogareiro elétrico no canto, pilha de carregadores de pulso compartilhados em prateleira improvisada. Parede do fundo grafitada com mapa rabiscado dos níveis 1-6, mapa coletivo, atualizado continuamente. Nível 7 está marcado com X grande e a palavra "NÃO" em vermelho.
 
-**Função narrativa:** hub seguro alternativo do arco Cauã. Onde Gus conhece Tao, Inês, Bel, Pirilampo, Tata Bruno. Comunidade canônica. Pillar 4: vida cotidiana dos peers, sem adultos ofuscando.
+**Função narrativa:** hub seguro alternativo do arco Cauã. Onde Gus conhece Tao Berisi, Inês, Bel, Pirilampo, Tata Bruno. Comunidade canônica. Pillar 4: vida cotidiana dos peers, sem adultos ofuscando.
 **Primeira impressão:** o cheiro aparece primeiro (sugerido por VO: "cheira a fio queimado e café-de-neurônio"). Depois som: conversa baixa de seis crianças, alguém estalando os dedos (não necessariamente Cauã; tic regional dos runners), fogareiro chiando. Visão: laranja-quente quase domesticado.
 **Gancho exploratório:** mapa rabiscado na parede é interativo. Player que olha de perto vê detalhes anotados ("aqui o Pirilampo tropeçou", "buraco do setor 5", "MOSCA: não passar 14h"). Sub-quest Knowledge: descobrir o que é "MOSCA" (resposta: drone Sterling em órbita específica). Inês conta se Gus pergunta direito.
 
@@ -73,7 +73,7 @@ Nível 5, profundidade 80m. Pilar de pedra escura, dois metros de diâmetro, cra
 | **Mapa rabiscado dos níveis 1-6 (parede QG)** | Nível 3, parede fundo | Pintado coletivamente por todos os runners ao longo dos anos. Estilos sobrepostos. Cauã não pinta, só corrige. Bel e Pirilampo pintaram a maior parte. |
 | **Mesa-placa-de-circuito** | Centro do QG | Placa de motherboard antiga (Era 2 tardia) virada upside-down como tampo. Marcas de copos de café nas trilhas de cobre. |
 | **Pilha de carregadores de pulso compartilhados** | Prateleira QG | Tradição interna ([[factions]] §7): runners sem carga emprestam de outros sem cobrança. Lealdade técnica primitiva. |
-| **Fogareiro elétrico improvisado (Tao montou)** | Canto do QG | Resistência reaproveitada, panela única, café-de-neurônio sempre quase pronto. Cauã não cozinha; Tao cozinha. |
+| **Fogareiro elétrico improvisado (Tao Berisi montou)** | Canto do QG | Resistência reaproveitada, panela única, café-de-neurônio sempre quase pronto. Cauã não cozinha; Tao Berisi cozinha. |
 | **Caderno de Bel Galvão** | Em cima da mesa-placa | Bel anota observações táticas de combate. Letra grande, blocada, organizada. Cauã consulta antes de plano grande. |
 | **Pichação Pythia rebelde nos corredores 4-leste** | Paredes do nível 3 | Letras gigantes em verde-LED-spray: "while alive: roda", slogan do scripter rebelde Vespa (ver §6). |
 | **Cano de cobre rachado (Era 2)** | Nível 4, lateral direita | Vaza vapor lento permanentemente. Os runners chamam de "respiração do duto". Som de fundo característico do nível 4. Reparo pendente há 8 anos. |
@@ -90,7 +90,7 @@ Nível 5, profundidade 80m. Pilar de pedra escura, dois metros de diâmetro, cra
 - **Vapor escapando por válvulas em padrão pulsante:** chiados rítmicos a cada 3-7 segundos por válvula; várias válvulas operando dessincronizadas produzem padrão denso. Os runners conseguem ouvir pessoa nova caminhando porque o passo não-treinado pisa fora do ritmo do vapor.
 - **Scripts Pythia compilando ao vivo:** terminais industriais emitem chirps eletrônicos curtos durante compilação. Ciclos de meio segundo. Quando vários terminais compilam simultaneamente, vira coro de pequenos beeps. Cauã reconhece status de execução só pelo timbre.
 - **Sirenes baixas de turno de noite (22h a 06h):** alarme amarelo contínuo em volume baixo nos níveis 1-2, indica "operação noturna FIR oficial". Não é emergência; é protocolo administrativo. Runners aprendem a ignorar. Cena §8.A.
-- **Eco metálico de passos:** ferro batendo em ferro. Cada nível tem reverberação diferente; runners experientes localizam quem está caminhando só pelo som. Cauã sabe quem está pelo "passo do Tao" (mais leve) ou "passo do Bel" (mais firme).
+- **Eco metálico de passos:** ferro batendo em ferro. Cada nível tem reverberação diferente; runners experientes localizam quem está caminhando só pelo som. Cauã sabe quem está pelo passo do Tao Berisi (mais leve) ou "passo do Bel" (mais firme).
 - **Carne-de-rato-cinético sendo grelhada no fogareiro:** chiado de gordura caindo na resistência elétrica. Cheiro descrito como "frango defumado com nota metálica" ([[tradicoes-cultura]] §Comidas). Sustento principal dos runners.
 
 Spec sonora detalhada (Hz exatos, layers, mixagem turbinas vs Pythia chirps) delegada a Fase 2 com `audio-designer-composer`.
@@ -113,7 +113,7 @@ Spec sonora detalhada (Hz exatos, layers, mixagem turbinas vs Pythia chirps) del
 - **Técnicos FIR oficiais** (2-4 por nível, mais densidade no nível 1-2): uniformes azul-industrial sujos de fuligem. Carregam ferramentas plasma. Cumprimento mínimo entre si; alguns simpáticos com runners, outros hostis. Roteiros padronizados.
 - **Scripters Pythia clandestinos** (3-5 espalhados pelos níveis 2-4): operam fora do registro FIR. Vendem código de regulagem térmica pra pequenos negócios da Periferia que querem economizar conta de energia desviando calor dos Dutos. Risco constante. Roupas civis sujas, óculos de soldagem improvisados, mochilas com pen-drives e cabos.
 - **Contrabandistas de calor** (1-2 visíveis, mais ouvidos do que vistos): vendem cota térmica no mercado paralelo. Esquema: scripter Pythia faz pequeno desvio em terminal; contrabandista despacha calor pra cliente da Periferia via tubulação clandestina; FIR ignora se contrabandista paga propina. Sterling Corp não sabe (ou finge não saber, dependendo de Knowledge).
-- **Runners juvenis** (5-8 visíveis no QG): comunidade de Cauã. Tao, Inês, Bel, Pirilampo, Tata Bruno + outros menores não-nomeados. Cumprimento canônico: mão fechada batendo levemente no antebraço esquerdo. Verbal: "Tá no fio." / "Tá no volt."
+- **Runners juvenis** (5-8 visíveis no QG): comunidade de Cauã. Tao Berisi, Inês, Bel, Pirilampo, Tata Bruno + outros menores não-nomeados. Cumprimento canônico: mão fechada batendo levemente no antebraço esquerdo. Verbal: "Tá no fio." / "Tá no volt."
 
 **Nomeados (2):**
 
@@ -137,15 +137,15 @@ Spec sonora detalhada (Hz exatos, layers, mixagem turbinas vs Pythia chirps) del
 
 ### Vinheta A: Turno de noite no QG
 
-Três da manhã. Sirenes baixas amarelas do turno noturno FIR pulsando ao longe (níveis 1-2). No QG runners, é hora baixa. Tata Bruno (10) dormindo numa pilha de pneus, enrolado em jaqueta velha. Pirilampo (13) sentado de pernas cruzadas no chão, segurando bateria descartada na altura do rosto, soldando contato com isqueiro improvisado. Tao (12) escrevendo num caderno na luz mortiça do fogareiro. Cauã (13) encostado na parede grafitada do mapa, observando Tao em silêncio.
+Três da manhã. Sirenes baixas amarelas do turno noturno FIR pulsando ao longe (níveis 1-2). No QG runners, é hora baixa. Tata Bruno (10) dormindo numa pilha de pneus, enrolado em jaqueta velha. Pirilampo (13) sentado de pernas cruzadas no chão, segurando bateria descartada na altura do rosto, soldando contato com isqueiro improvisado. Tao Berisi (12) escrevendo num caderno na luz mortiça do fogareiro. Cauã (13) encostado na parede grafitada do mapa, observando-o em silêncio.
 
-Gus (11) sentado ao lado de Cauã. Olha pra Tao. Olha pro mapa. Olha pra Cauã.
+Gus (11) sentado ao lado de Cauã. Olha pra Tao Berisi. Olha pro mapa. Olha pra Cauã.
 
 Cauã, baixinho, sem virar a cabeça: "ele tá fazendo lista. lista de pessoas que ele se preocupa com. ele faz uma vez por semana."
 
 Gus: "todos os runners?"
 
-Cauã: "todos. mais a mãe dele. mais a irmã. mais a vizinha do segundo andar dela. Tao se preocupa com gente."
+Cauã: "todos. mais a mãe dele. mais a irmã. mais a vizinha do segundo andar dela. ele se preocupa com gente."
 
 Vapor escapa de cano rachado no canto. Bateria do Pirilampo crepita levemente. Tata Bruno respira pesado.
 
@@ -153,13 +153,13 @@ Cauã: "compila e roda, mano. dormiu nada."
 
 Gus: "também não."
 
-Eles ficam ali. Tao continua escrevendo. Sirenes baixas pulsam ao fundo. Pirilampo termina solda. Bateria acende verde. Pirilampo sorri pra si mesmo. Bota a bateria do lado do Tata Bruno como cobertor.
+Eles ficam ali. Tao Berisi continua escrevendo. Sirenes baixas pulsam ao fundo. Pirilampo termina solda. Bateria acende verde. Pirilampo sorri pra si mesmo. Bota a bateria do lado do Tata Bruno como cobertor.
 
 Sem progressão de gameplay. Sem cinemática salvável manualmente. Pillar 4: contemplação como gameplay legítimo. Diário entry destrava sobre "comunidade dos Dutos" automaticamente após a cena.
 
 ### Vinheta B: Pane na turbina principal
 
-Pico do meio-dia do dia 4 do arco Cauã. Calor máximo, demanda térmica alta. Cauã e Gus estão no QG quando o som muda: a vibração baixa contínua das turbinas **para**. Silêncio repentino, denso, errado. Tao levanta a cabeça do caderno. Bel sai do canto. Pirilampo solta a bateria.
+Pico do meio-dia do dia 4 do arco Cauã. Calor máximo, demanda térmica alta. Cauã e Gus estão no QG quando o som muda: a vibração baixa contínua das turbinas **para**. Silêncio repentino, denso, errado. Tao Berisi levanta a cabeça do caderno. Bel sai do canto. Pirilampo solta a bateria.
 
 Cauã: "turbina principal. caiu. não é teste."
 
@@ -223,7 +223,7 @@ Diário entry destrava sobre Pythia em situação real + improviso técnico Pill
 - GusWorld City, Dutos Infernais como rede subterrânea conectando os 5 distritos: [[lore-bible]] §5.1
 - Pythia, linguagem de scripting interpretada: [[lore-bible]] §7.9 + [[pillars]] §Pillar 2
 - FIR (facção detalhada, NPCs Vorto, Bruno Caval, sub-Diretores, eventos históricos): [[factions]] §3
-- Dutos Infernais (comunidade juvenil canônica, NPCs Tao, Inês, Bel, Pirilampo, Tata Bruno, tradições internas): [[factions]] §7
+- Dutos Infernais (comunidade juvenil canônica, NPCs Tao Berisi, Inês, Bel, Pirilampo, Tata Bruno, tradições internas): [[factions]] §7
 - Cronologia eventos: [[timeline]] -95 (Pythia codificada por Iremar Berenger + Anhuera Vanderbist), -19 (Inácia demitida Apex-Data), -13 (Salvador Berenger morre + Cauã nasce), -5 (Davi morre aos 16; Cauã tinha 8), -4 (comunidade canônica consolida), -2 (sensores Sterling instalados)
 - Tradições culturais (carne-de-rato-cinético, café-de-neurônio, Cubo do Cauã, compartilhar carregador): [[tradicoes-cultura]] §Comidas, §Brincadeiras infantis, §Costumes universais
 - Documentos in-world relacionados: [[in-world-docs]] doc 2 (carta nunca enviada Inácia), doc 9 (diário Davi queimado), doc 13 (bilhete final Davi, gate Ouro)

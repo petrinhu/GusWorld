@@ -200,7 +200,7 @@ Cada mapa segue padrão fixo:
 |---|---|---|---|---|
 | azul | **Turbinas Era 2 (núcleo operacional Pythia)** | Centro vertical, nível 2 | Era 2 | [[04-dutos-infernais|§2]] · Hosvaldo Pinhão técnico-chefe |
 | azul | **Posto FIR Duto 7** | Nível 2, ala leste | Era 3 (instalado pela FIR) | [[04-dutos-infernais|§2]] · drone-operário FIR |
-| azul | **QG Runners (acampamento juvenil Cauã)** | Nível 3 (profundidade média) | Era 3 (improvisação) | [[entries-fichas-bestiary|§3]] · runners Tao, Inês, Bel, Pirilampo, Tata |
+| azul | **QG Runners (acampamento juvenil Cauã)** | Nível 3 (profundidade média) | Era 3 (improvisação) | [[entries-fichas-bestiary|§3]] · runners Tao Berisi, Inês, Bel, Pirilampo, Tata |
 | cinza | **Pilar Era 1 cripto-glífico** | Nível 4 (profundidade máxima visitada) | Era 1 puro | sub-quest Hugo Tirol cross-arco (Knowledge alta) |
 | cinza | **Pichação "while alive: roda" (corredor 4-leste nível 3)** | Nível 3 | Era 3 atual | Vespa Calderón scripter rebelde |
 
