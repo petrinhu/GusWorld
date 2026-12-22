@@ -147,7 +147,7 @@ A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Sel
 - Duração ~120 segundos. Composta + sequência de puzzle Knowledge-driven.
 - Sterling cai sem fala dramática. Cessa de operar. Cúpula apaga.
 - Patch-Zero selado em laboratório controlado pós-jogo (não solto). Cooperação internacional ativa (Cidades-Gêmeas + Heliópolis-Nova).
-- Dante: o Ouro depende só da Knowledge, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso ele morre na Caverna dos Perdidos salvando o Gus, e, com o perdão, o epílogo ganha a Oficina Alencar reaberta com o Almagre; a Cena 4 (F128) não depende do Dante.
+- Dante: o Ouro depende só da Knowledge, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso ele morre na Caverna dos Perdidos salvando o Gus, e, se depois da Caverna o Gus o perdoa, o epílogo ganha a Oficina Alencar reaberta com o Almagre; a Cena 4 (F128) não depende do Dante.
 
 **Estado do mundo:**
 - Cidades-irmãs salvas em cascata pós-jogo (Cidades-Gêmeas + Heliópolis-Nova libertam-se de Sterling Corp).
@@ -158,7 +158,7 @@ A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Sel
 1. Vilarejo do Pelicano Branco em festival. Jaci com avó Mariana. Pena de pelicano branco (F101) recontextualizada. A Jaci, já com o cordão de 89 nós no pulso, dá o primeiro nó num cordão novo de cipó e o entrega à criança mais nova do vilarejo, contando a mesma história ("cada nó é um inverno"); a Mariana olha e não diz nada: a tradição passou de mão (F102).
 2. Bento em catedral aberta ao público. Primeira lição de Asmódico a uma criança. Engrenagem-mestre de dentes em razão recorrente girando de fundo.
 3. Cauã + Linda fundando oficina mista nos Dutos Infernais (Subestação 7 reconvertida como hub seguro juvenil pós-jogo). Mara Bento ouve vinil Última Frequência reconstituído (eco F088).
-4. **Cena Beatriz Pólvora** (F128). Beatriz aos 17 (+1 ano timeskip) abre Escola de Asmódico aberta a não-membros da Ordem Recursiva, na Praça do Compilador da Periferia (escolha simbólica: tradição catedral encontra território cooperativo Era 2). Crianças da Periferia se inscrevem. Mestre Almagre passa, faz sinal de aprovação com a cabeça (não fala; recuperou da quebra moral pós-reveal Dante). Bento aparece 1 segundo no fundo, segurando escudo-catedral, sorri pequeno. Duração 8-12 segundos sem diálogo. Tradição flexível continua viva, não dogma.
+4. **Cena Beatriz Pólvora** (F128). Beatriz aos 17 (+1 ano timeskip) abre Escola de Asmódico aberta a não-membros da Ordem Recursiva, na Praça do Compilador da Periferia (escolha simbólica: tradição catedral encontra território cooperativo Era 2). Crianças da Periferia se inscrevem. Mestre Almagre passa, faz sinal de aprovação com a cabeça (não fala; recuperou em parte da quebra moral pós-reveal Dante). Bento aparece 1 segundo no fundo, segurando escudo-catedral, sorri pequeno. Duração 8-12 segundos sem diálogo. Tradição flexível continua viva, não dogma.
 
 **F104 ainda toca em pulsação leve.** Patch-Zero **nunca** destruído (coerência Pillar 2). A ameaça persiste mesmo em Ouro. O sequel hook é canônico e universal.
 

@@ -42,7 +42,7 @@
 | **Recusa** | Hesita aceitar ajuda de fora ("Gus é de cidade, não conhece Selve"). A hesitação é procedimento herdado, não desconfiança pessoal: forasteiro passa por calibração antes de operar substrato local. Com o Gus aprovado pela avó, ela aceita rápido. |
 | **Mentor** | Anciã Mariana aprova Gus ("ele respeita o substrato"). Jaci cede. |
 | **Prova** | Jaci + Gus na Orla Recursiva colhendo sementes-relíquia. Boss-encontro [[patch-zero]] canal 3 (proposta filosófica: "eu paro o surto se você me deixar passar pelo vilarejo"). Jaci recusa horrorizada. |
-| **Retorno** | Jaci junta-se à party. Conjuros novos: **Antídoto Sintético** + **Bio-Sutura Rápida**. Antídoto pra surto sintetizado; vilarejo salvo. Patch-Zero escapou pra zona profunda. |
+| **Retorno do arco** | Jaci junta-se à party. Conjuros novos: **Antídoto Sintético** + **Bio-Sutura Rápida**. Antídoto pra surto sintetizado; vilarejo salvo. Patch-Zero escapou pra zona profunda. |
 
 ---
 
