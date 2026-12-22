@@ -1,4 +1,4 @@
-# Treze Ampolas, A Semente da Bisavó da Bisavó
+# Treze Ampolas, A Semente da Anhuera
 
 > Antologia Vol 2, conto 7/14. Narradora: Jaci "Proxy" Vanderbist, 11 anos, Healer biológica, Pythia bio-hacking, Selve Sombria, Vilarejo do Pelicano Branco. Manhã Ano 0, orla do vilarejo, depois Fonte da Margem-Clara, depois canteiro novo.
 
@@ -16,7 +16,7 @@ Mas hoje, manhã do quadragésimo sexto dia do ciclo, ano 0, o tronco vermelho d
 
 Eu tinha três anos quando minha mãe e meu pai não voltaram. A vó conta que eu estava no colo dela na margem do rio do Pelicano Roxo, e que o rio descia em ondas pequenas, e que eu olhei pra água um tempo antes de perguntar se eles iam voltar. A vó respondeu que não, mas que a gente sim. Eu aceitei. A vó depois me contou que a aceitação de uma criança de três anos não é aceitação de gente grande, é uma coisa anterior à ferida, e que a ferida se forma depois, no tempo dela. Eu acho que a minha se formou aos cinco ou seis. Foi quando comecei a perguntar pra vó sobre a Lia em voz baixa, sempre na hora do fogão, sempre depois de escurecer. A vó respondia coisa por coisa. Disse que a Lia cantarolava enquanto preparava emplasto. Disse que ela errava o quinto verso de uma canção que ninguém mais lembra, e errava sempre no mesmo lugar, e que a gente parou de corrigir porque o erro virou o jeito dela. Disse que o Solano, meu pai, era plantador de raiz funda, daqueles que param a enxada pra ouvir antes de cavar. Eu peguei essas três coisas e guardei no caderno-semente como se fossem três sementes. Não plantei ainda. Vou plantar quando souber o canteiro.
 
-O surto silencioso de menos oito foi rápido. A vó me contou aos oito que o corpo da Lia e do Solano parou de fazer o que precisa fazer entre uma respiração e outra, e que eles tinham tentado, e que não tinham conseguido. Aos oito eu já tinha referência completa pra morte. Pedi mais detalhe. A vó deu o que tinha sem dramatizar. Disse que o Mestre Loanis Penãoso, três outros adultos do vilarejo, e uma criança de Tucano-Cinza em visita foram juntos, no mesmo dia, com poucas horas entre uma queda e outra. Disse que o vilarejo aprendeu o termo surto silencioso naquela semana, e que o termo veio do caderno-semente da Soraia, que era a bisavó da Lia, que tinha registrado um surto parecido aos quinze anos dela. A vó também me disse, e isso eu escrevi no caderno-semente em letra pequena pra eu poder reler nas tardes em que duvido, que a Lia tinha terminado o emplasto do velho Bito da fronteira de Tartaruga-Fractal duas horas antes de cair. Que o emplasto funcionou. Que o velho Bito sobreviveu o ciclo. Que o último Conjuro da Lia foi cura, e que o Conjuro pegou no substrato e fixou.
+O surto silencioso de menos oito foi rápido. Aos nove eu achei a chave da gaveta da vó, abri o caderno mais velho e li que o corpo da Lia e do Solano parou de fazer o que precisa fazer entre uma respiração e outra, e que eles tinham tentado, e que não tinham conseguido. Aos nove eu já tinha referência completa pra morte. Pedi mais detalhe. A vó deu o que tinha sem dramatizar. Disse que o Mestre Loanis Penãoso, uma criança de Tucano-Cinza em visita e um pescador da laguna foram também, nas mesmas quarenta e oito horas. Disse que o vilarejo aprendeu o termo surto silencioso naquela semana, e que o termo veio do caderno-semente da Soraia, que era a bisavó da Lia, que tinha registrado um surto parecido aos quinze anos dela. A vó também me disse, e isso eu escrevi no caderno-semente em letra pequena pra eu poder reler nas tardes em que duvido, que a Lia tinha terminado o emplasto do velho Jovino da fronteira de Tartaruga-Fractal duas horas antes de cair. Que o emplasto funcionou. Que o velho Jovino sobreviveu o ciclo. Que o último Conjuro da Lia foi cura, e que o Conjuro pegou no substrato e fixou.
 
 Anotei isso no caderno-semente em duas linhas só. Boa raiz.
 
@@ -50,7 +50,7 @@ Eu não disse nada. Apertei a alça da bolsa.
 
 "Tá."
 
-"A Lia teve uma intuição três meses antes do surto. Disse pra Soraia, em carta. Não pra mim, eu era pequena. A Soraia guardou a carta. A vó me mostrou ontem. A Lia escreveu que o tronco vermelho do acaceiro da fileira leste, esse aqui, o segundo, estava com fungo em padrão de cinco e pausa em vez de quatro e pausa. Por dois dias. Depois voltou pro quatro e pausa. A Lia anotou. Não conseguiu rastrear de onde tinha vindo a interferência. Concluiu que era ruído. Engavetou. Três meses depois caiu."
+"A Lia teve uma intuição três meses antes do surto. Disse pro Bartolomeu de Tartaruga-Fractal, em carta, porque fungo é com ele. Não pra mim, eu era pequena. O Bartolomeu guardou a carta e, depois do surto, mandou pra vó. A vó me mostrou ontem. A Lia escreveu que o tronco vermelho do acaceiro da fileira leste, esse aqui, o segundo, estava com fungo em padrão de cinco e pausa em vez de quatro e pausa. Por dois dias. Depois voltou pro quatro e pausa. A Lia anotou. Não conseguiu rastrear de onde tinha vindo a interferência. Concluiu que era ruído. Engavetou. Três meses depois caiu."
 
 A Tatauín parou. Olhou pro fungo. Eu olhei pro fungo. O fungo batia em quatro e pausa, e eu sabia que ele batia em quatro e pausa porque eu tinha acabado de contar três vezes. A janela climática estava estável. A janela climática estava estável hoje.
 
@@ -72,9 +72,9 @@ Eu agachei de novo. Olhei o fungo de pertinho. Os sete anéis concêntricos. Um,
 
 A Tatauín ajoelhou do lado. Não tocou no fungo. A gente respeita. Ficou um tempo olhando.
 
-"Eu não vim te entregar isso pra te machucar, Jaci. Vim pra te entregar porque tu já tem idade pra colocar a peça no caderno. Tua mãe leu o que a gente só leu treze anos depois. Não foi descuido. Foi cedo demais. A gente lê cedo demais às vezes. Não é falha. É a hora de quem leu."
+"Eu não vim te entregar isso pra te machucar, Jaci. Vim pra te entregar porque tu já tem idade pra colocar a peça no caderno. Tua mãe leu o que a gente só leu oito anos depois. Não foi descuido. Foi cedo demais. A gente lê cedo demais às vezes. Não é falha. É a hora de quem leu."
 
-Eu pensei na vó dobrando o relato da Tatauín em três e guardando no bolso interno do manto. Pensei na Lia anotando cinco e pausa na carta pra Soraia, três meses antes. Pensei em quantos cadernos-semente atrás de quantas anciãs guardavam quantos relatos dobrados em três. Não chorei. Anotei na cabeça pra anotar no caderno depois.
+Eu pensei na vó dobrando o relato da Tatauín em três e guardando no bolso interno do manto. Pensei na Lia anotando cinco e pausa na carta pro Bartolomeu, três meses antes. Pensei em quantos cadernos-semente atrás de quantas anciãs guardavam quantos relatos dobrados em três. Não chorei. Anotei na cabeça pra anotar no caderno depois.
 
 "Boa raiz, Tatauín."
 
@@ -94,9 +94,9 @@ Sentei no banquinho do lado dela. O banquinho tinha cinco pés de madeira porque
 
 A vó pegou a ampola. Levantou contra a luz da janela. Lá dentro, presa entre duas camadas de gel preservativo translúcido, uma semente. Uma única semente. Espiral pequenina, marrom-escura, tamanho de unha de mindinho.
 
-"Essa aqui é da bisavó da bisavó da bisavó da tua bisavó."
+"Essa aqui é de uma avó lá de trás. Tão lá de trás que a gente não conta mais as avós no meio."
 
-Eu contei nos dedos. Bisavó da Lia é Soraia. Bisavó da Soraia é uma que eu nunca soube o nome. Bisavó dessa é a Anhuera Vanderbist. A vó tava me entregando uma semente da Anhuera.
+Eu ia contar nos dedos e parei, porque a vó tinha acabado de dizer que não se conta. Tão lá de trás, só tem um nome que eu sei. A vó tava me entregando uma semente da Anhuera.
 
 "Da Anhuera?"
 
@@ -114,7 +114,7 @@ A vó sorriu. Foi um sorriso seco, o tipo que ela dá quando vai me ensinar uma 
 
 "Por que hoje?"
 
-"Por que cinco e pausa, há treze anos, leu sua mãe. Por que quatro e pausa, hoje, lê você. Por que a Tatauín te contou. Por que tu agachou três vezes pra confirmar o fungo. Por que tu reconheceu a sequência sem precisar repetir o nome dela. Tu já tá pronta pra plantar uma semente que ficou noventa e dois anos esperando."
+"Por que cinco e pausa, há oito anos, leu sua mãe. Por que quatro e pausa, hoje, lê você. Por que a Tatauín te contou. Por que tu agachou três vezes pra confirmar o fungo. Por que tu reconheceu a sequência sem precisar repetir o nome dela. Tu já tá pronta pra plantar uma semente que ficou noventa e dois anos esperando."
 
 Eu não falei. Peguei a ampola. O vidro era frio.
 
@@ -138,11 +138,11 @@ Fui pra Fonte da Margem-Clara antes de plantar. Tinha que olhar a água. A vó m
 
 Um. Dois. Três.
 
-Olhei meu reflexo. O olho cyan e o olho verde. A vó conta que o médico-cyber itinerante chegou ao vilarejo em menos dois, ficou três dias, atendeu treze pessoas, partiu. Operou meu olho direito numa tarde porque tinha um problema de retina que ele detectou na primeira consulta e que ele consertou com uma técnica que ninguém do vilarejo entendeu. Eu lembro pedaços. Lembro de ter ficado deitada numa cadeira reclinada. Lembro de uma luz cyan acendendo perto do meu rosto. Lembro de o médico explicar pra vó que a cor do implante ia ficar levemente diferente do olho original, mas que era inevitável, e que se incomodasse muito a gente podia recolorir depois. A vó respondeu que cor não tem que ser igual, que cor é cor, e que se a Jaci quiser duas cores diferentes a Jaci vai ter duas cores diferentes. Eu não me incomodei. Achei interessante. A vó conta que o médico riu e disse que era a primeira paciente que reagia assim.
+Olhei meu reflexo. O olho cyan e o olho dourado. A vó conta que o médico-cyber itinerante chegou ao vilarejo em menos dois, ficou três dias, atendeu treze pessoas, partiu. Operou meu olho direito numa tarde porque tinha um problema de retina que ele detectou na primeira consulta e que ele consertou com uma técnica que ninguém do vilarejo entendeu. Eu lembro pedaços. Lembro de ter ficado deitada numa cadeira reclinada. Lembro de uma luz cyan acendendo perto do meu rosto. Lembro de o médico explicar pra vó que a cor do olho operado ia ficar diferente da do outro, mas que era inevitável, e que se incomodasse muito a gente podia recolorir depois. A vó respondeu que cor não tem que ser igual, que cor é cor, e que se a Jaci quiser duas cores diferentes a Jaci vai ter duas cores diferentes. Eu não me incomodei. Achei interessante. A vó conta que o médico riu e disse que era a primeira paciente que reagia assim.
 
 Quatro. Cinco. Seis.
 
-Lembro do nome dele em parte. Vance, sobrenome. Pyotor. Era o nome em parte do nome. O médico-cyber itinerante chamava Pyotor Vance, em rotação pela fronteira da Selve atendendo o nosso vilarejo e o Garça-Preta-Nova e o Caracará-Cinza e o Sabiá-de-Bronze. Eu ouvi o nome de novo agora outro dia. O Gus chegou ao vilarejo. O Gus tem onze anos, mesma idade que eu. O Gus disse que o pai dele é médico-cyber itinerante. O Gus disse o nome do pai em voz baixa, quase de passagem, como quem diz coisa que não faz parte da história principal. Eu registrei. Não comentei. Vó também registrou. Vó também não comentou. A gente vai conversar sobre isso quando tiver hora. Hoje não é hora. A coincidência tá na cabeça, no caderno-semente em uma linha só, e por enquanto basta a linha.
+O nome dele eu não sei. Ninguém me disse, e eu não perguntei, porque eu era pequena e o olho passou a funcionar, e o que funciona a gente não pergunta. A vó conta que ele andava em rotação pela fronteira da Selve, atendendo o nosso vilarejo e o Garça-Preta-Nova e o Caracará-Cinza e o Sabiá-de-Bronze. Às vezes eu procuro o rosto dele e não acho. Acho a luz cyan. Acho a mão que segurou meu queixo sem apertar. O resto ficou guardado num lugar que eu ainda não sei abrir.
 
 Sete. Oito. Nove. Dez.
 
@@ -152,7 +152,7 @@ A água ondulou as dez. Eu respirei. Levantei.
 
 O canteiro novo ficava atrás da bancada da vó, no terreno que ela tinha mandado revolver no inverno passado, três metros por cinco metros, esquadrado em ângulo reto contra a fundação da casa. Eu desenhei o local de plantio com a ponta da espátula. Ângulo de quarenta e cinco graus contra a parede, a três passos da quina sul. Furei a terra com o dedo. Profundidade de duas falanges, que é a profundidade canônica que a vó me ensinou pra semente de espiral pequena. Quebrei o lacre da ampola. A resina cedeu sem estalar (a vó tinha enfraquecido o lacre na pia, com vapor, antes de me passar; eu percebi pelo cheiro). A cortiça saiu. O gel preservativo escorreu translúcido até a borda. Eu desliguei a respiração na hora certa. Inclinei a ampola. A semente caiu na cova com o gel acompanhando, e o gel forrou o fundo da cova, e a semente repousou no gel como criança em ninho.
 
-Eu fechei a cova. Apertei a terra com três dedos. Três batidas leves. Pausa. Três batidas leves. Pausa. Cinco batidas leves. Pausa. Sete batidas leves. Pausa. Padrão de plantio do Pelicano Branco, herdado da Soraia, herdado da bisavó dela, herdado da bisavó dela, herdado da Anhuera. Três e cinco e sete. Vó dizia que era ritmo da terra, mas eu já reparei que três e cinco e sete também são os degraus de algumas das escadinhas do museu informal, e também são as fileiras de erva-de-pedra que a vó plantou ao redor da fonte, e também são as colunas de pedra antiga lá perto da Praça do Êxodo. Não perguntei. A vó também não explicou. A vó também sabe que eu também sei.
+Eu fechei a cova. Apertei a terra com três dedos. Três batidas leves. Pausa. Três batidas leves. Pausa. Cinco batidas leves. Pausa. Sete batidas leves. Pausa. Padrão de plantio do Pelicano Branco, herdado da Soraia, herdado das avós de antes dela, herdado da Anhuera. Três e cinco e sete. Vó dizia que era ritmo da terra, mas eu já reparei que três e cinco e sete também são os degraus de algumas das escadinhas do museu informal, e também são as fileiras de erva-de-pedra que a vó plantou ao redor da fonte, e também são as colunas de pedra antiga lá perto da Praça do Êxodo. Não perguntei. A vó também não explicou. A vó também sabe que eu também sei.
 
 Reguei com a água da Fonte da Margem-Clara que eu tinha trazido no cantil. Treze gotas. Eu sei que treze porque eu contei.
 
@@ -164,7 +164,7 @@ Levantei. Bati a terra das mãos. Olhei o canteiro. Anotei na cabeça pra anotar
 
 ---
 
-Voltei pra orla do vilarejo. Passei pelo acaceiro de tronco vermelho segundo da fileira leste. O fungo continuava em quatro batidas e pausa. Continuação não é interrupção. A frase tinha vindo na cabeça enquanto eu apertava a terra do canteiro. Não era frase minha. Era frase que tinha vindo de algum caderno-semente que eu li sem registrar a página. Talvez tenha sido da vó. Talvez tenha sido da Soraia. Talvez tenha sido da Anhuera, escrita há noventa e cinco anos no Códice e copiada em terceira geração pela mão de quem copiou em segunda. Continuidade institucional canônica. Eu sou a oitava geração desde a Anhuera. Estou viva. Plantei a semente dela.
+Voltei pra orla do vilarejo. Passei pelo acaceiro de tronco vermelho segundo da fileira leste. O fungo continuava em quatro batidas e pausa. Continuação não é interrupção. A frase tinha vindo na cabeça enquanto eu apertava a terra do canteiro. Não era frase minha. Era frase que tinha vindo de algum caderno-semente que eu li sem registrar a página. Talvez tenha sido da vó. Talvez tenha sido da Soraia. Talvez tenha sido da Anhuera, escrita há noventa e cinco anos no Códice e copiada em terceira geração pela mão de quem copiou em segunda. Continuidade institucional canônica. Eu venho da linha da Anhuera, de tão longe que a gente não conta. Estou viva. Plantei a semente dela.
 
 O vento entrou pela copa do acaceiro grande. Mexeu nas folhas. As folhas mexeram em padrão de cinco e oito, que é o padrão que folha de acaceiro faz no vento de leste manhã ano 0. O som das folhas é seco-úmido, parecido com o som da palha do cordão de oitenta e nove nós quando a vó dobra o pulso direito pra contar. Eu pensei no cordão. O cordão ainda tá com a vó. Vai estar com ela ainda por um tempo. Daqui a algum tempo vai vir pra mim. Eu vou contar. Sempre vai dar oitenta e nove. Aí eu lembro que é meu.
 
@@ -212,7 +212,7 @@ Eu peguei o caderno-semente do bolso. Abri na página seguinte à última entrad
 
 A vó sorriu sem mostrar dente. Não comentou nada. Eu também sorri. Não falei nada.
 
-Lá fora, o acaceiro grande continuou balançando em cinco e oito. O fungo segundo da fileira leste continuou batendo em quatro e pausa. A Fonte da Margem-Clara continuou ondulando em quase um Hertz. O canteiro novo continuou firmando. A semente da bisavó da bisavó da bisavó da minha bisavó continuou viva sob duas falanges de terra revolvida no inverno passado, regada por treze gotas de água de nascente alta, recebida em substrato pela tradutora oitava em descendência ininterrupta. Tudo continuou em padrão. Vó dizia que padrão é o jeito que a Selve escolheu pra não esquecer.
+Lá fora, o acaceiro grande continuou balançando em cinco e oito. O fungo segundo da fileira leste continuou batendo em quatro e pausa. A Fonte da Margem-Clara continuou ondulando em quase um Hertz. O canteiro novo continuou firmando. A semente da Anhuera continuou viva sob duas falanges de terra revolvida no inverno passado, regada por treze gotas de água de nascente alta, recebida em substrato pela tradutora mais nova da descendência ininterrupta. Tudo continuou em padrão. Vó dizia que padrão é o jeito que a Selve escolheu pra não esquecer.
 
 Eu confiei na frase. A vó também.
 

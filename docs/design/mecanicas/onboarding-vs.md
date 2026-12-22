@@ -50,7 +50,7 @@ Roteiro do Sentinela-Bit como tutorial (ScriptedBrain, intent 100% legível, com
 - **Telegrafia clara:** o Sentinela-Bit telegrafa um ataque de baixo dano (Cinético) com 1 turno de antecedência via IntentPreview. Postura + ícone + barra de mira (multimodal, Pillar 4 a11y).
 - **Dano não-letal por design:** com Gus HP34, o ataque do Sentinela faz dano calibrado para NUNCA chegar a fatal no tutorial (e a Análise Preditiva 1×/batalha, combat.md §2.1, é a rede de segurança final). Espaço para errar sem game over.
 - **Trade-off "AP em scan vs AP em ataque":** o jogador tem AP=3. A descoberta-chave: gastar 1 AP em Scan revela a fraqueza Elétrica do Sentinela, e Cauã (Elétrico, Atk14) fecha o combate em menos turnos. Sem Scan, o jogador atacaria neutro e levaria mais turnos. O jogo deixa ele SENTIR a diferença: a 1ª batalha sem otimizar é vencível; a dedução "Scan vale o AP" é a recompensa cognitiva (Pillar 1). KnowledgeKills=0 no VS (±30% variância, combat.md §17), Scan ainda custa AP (passivo só com 8 kills, knowledge-progression §8).
-- **Composição ativa:** Gus + Cauã + Jaci. Jaci (Bioquímico/healer) existe para o jogador aprender que dano não é tudo; mas no tutorial o foco é Cauã exploitando a fraqueza.
+- **Composição ativa:** Gus + Cauã. No tutorial o foco é Cauã exploitando a fraqueza.
 
 ## 5. Feedback de erro como ensino (combat.md §10)
 

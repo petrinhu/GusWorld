@@ -162,6 +162,8 @@ Placa na entrada do vilarejo:
 
 NPC saudando: *"Olá! Sou o prefeito. Antes era difícil. Agora é só plantar e esperar."*
 
+A linha "Estações: 4 por ano" é piada da homenagem (o Stardew Valley tem quatro estações), não o calendário do vilarejo, que tem oito estações sub-anuais (`deep/characters/jaci-proxy.md` §8).
+
 ---
 
 ### Mario Kart (2)

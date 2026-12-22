@@ -26,21 +26,21 @@ Apos 3 variantes mockadas (A compacto / B cinematografico / C tatico), o criador
 
 ```
 +--------+----------------------------------------------+
-| COCKPIT|  RELOGIO:  > Gus  [i]  Caua  [i]  Jaci  +2  |   topo (a dir do cockpit)
+| COCKPIT|  RELOGIO:  > Gus  [i]  Caua  [i]  [i]  +1   |   topo (a dir do cockpit)
 | retrato|----------------------------------------------|
 |  GRANDE|             VEZ DE GUS                       |   banner em FAIXA PROPRIA
 |  GUS   |          SUA VEZ: escolha uma acao           |   (nao sobre os atores)
 |        |----------------------------------------------|
 | HP ====| [Gus]                              [i] intent|   arena: party a ESQ-da-arena,
-| AP ooo | [Caua]                  -45 CRIT   [i]       |   inimigos a DIR, atores
-| MANA   | [Jaci] (status)                    [i]       |   DISTRIBUIDOS (space-around),
+| AP ooo | [Caua] (status)         -45 CRIT   [i]       |   inimigos a DIR, atores
+| MANA   |                                    [i]       |   DISTRIBUIDOS (space-around),
 |        |                                    [i]       |   intent sobre cada inimigo,
 | ACAO   |                                              |   floater sobre o alvo
 | [Scan] |                                              |
 | [Gamb] |----------------------------------------------|
 | [Atac]<| TERMINAL                                     |   log fino no rodape
 | [Defe] | COMPILADO: Descarga Tripla  Caua ataca: 25  |
-| COMPIL | Drone sofre 45 [CRIT]  Jaci recebe Regen     |
+| COMPIL | Drone sofre 45 [CRIT]  Caua recebe Regen     |
 | [Fugir]| > Vez de Gus_                                |
 +--------+----------------------------------------------+
 ```

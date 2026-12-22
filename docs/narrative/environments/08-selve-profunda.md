@@ -51,14 +51,14 @@ Coração geometricamente impossível da Selve Profunda. Clareira fractal aninha
 
 | Prop | Onde | O que conta |
 |---|---|---|
-| Ampola Pythia bio com líquido verde-esmeralda pulsante | jaleco da [[jaci-proxy|Jaci]] | Antídoto-base que Jaci sintetizou aos seis anos pela primeira vez sob supervisão de Mariana ([[jaci-proxy]] §Memórias formativas). Recarrega-se mensalmente. Ela carrega doze sempre, conta cada uma. |
+| Ampola Pythia bio com líquido verde-esmeralda pulsante | jaleco da [[jaci-proxy|Jaci]] | Antídoto-base que Jaci sintetizou aos seis anos pela primeira vez sob supervisão de Mariana ([[jaci-proxy]] §Memórias formativas). Recarrega em ciclo de doze a dezoito dias. Ela carrega treze sempre (doze com antídoto pronto e uma de reserva), conta cada uma. |
 | Pá curva de cabo de cumaru | encostada na cabana de Mariana | Pá da Anciã. Trabalho de carpintaria de Solano Vanderbist (pai da Jaci, morto -8) feito em -10 como presente para Mariana. O cabo tem dois entalhes pequenos: marcas dele para anotar profundidade. Mariana usa diariamente. |
 | Placa de latão verdoenga "EUCALYPTUS-FRACTALIS-7" | meio do caminho da Trilha dos Pioneiros | Placa #47 das 117 originais. Cripto-glifo no canto superior; transliteração Pythia no centro; data de catalogação "-78" gravada no canto inferior. Espécie ainda existe três metros da placa, intacta. |
-| Diário em couro com 14 páginas restantes em branco | mesa de Jaci na casa de farmacopeia | Diário herdado de Lia Vanderbist (mãe, morta -8). Lia escreveu até a página 156. Jaci começou na página 157 quando completou nove anos, com permissão da avó. Não preenche cada dia: só quando aprende coisa nova. Há treze páginas escritas dela em três anos. |
+| Diário em couro com 14 páginas restantes em branco | mesa de Jaci na casa de farmacopeia | Diário herdado de Lia Vanderbist (mãe, morta -8). Lia escreveu até a página 156. Jaci começou na página 157 quando completou nove anos, com permissão da avó. Não preenche cada dia: só quando aprende coisa nova. Há treze páginas escritas dela em dois anos. Não é o caderno-semente dela, que ela também mantém desde os nove. |
 | Ampola Pythia bio quebrada com líquido cinzento secando no chão | estação Pythia bio sucateada, mesa lateral | Tentativa-falha de antídoto contra surto -8. Lia trabalhou aqui na noite antes de morrer. Ampola caiu da mão dela; ninguém recolheu. Mariana não permitiu. Lá está, há oito anos. Mancha cinza fixa. |
 | Caderno aberto em mesa abandonada com letra rápida | estação Pythia bio sucateada, mesa de Lia | Última anotação manuscrita: "vetor não é endógeno. Vou ao norte. Volto antes do amanhecer." Ela não voltou. Mariana não fechou o caderno. Página seguinte em branco. |
 | Ampola cristal Neo-Sylvania com semente translúcida intacta | banco norte da Câmara Neo-Sylvania | Uma das 880 sementes ainda viáveis. Etiqueta em cripto-glifo: nome de espécie hoje extinta na superfície (último avistamento -340). Mariana resiste a abrir. Jaci respeita. Em ending Ouro, planta-se uma. Cresce. |
-| Cordão de cipó trançado com 11 nós | parede da cabana de Mariana | Mariana faz um nó por neto a cada solstício de inverno. Onze nós representam onze anos de Jaci. Cordão mais longo na parede atrás representa Mariana mesma (78 nós, cordão chega ao chão). |
+| Cordão de cipó trançado com 11 nós | parede da cabana de Mariana | Mariana faz um nó por neto a cada solstício de inverno. Onze nós representam onze anos de Jaci. Cordão mais longo na parede atrás representa Mariana mesma (89 nós, cordão chega ao chão). |
 | Painel cripto-glífico em rocha basáltica polida com 47 símbolos | parede norte da Câmara Neo-Sylvania | Mestre Hugo Tirol decifrou 19 dos 47 símbolos em -2. Tradução parcial: "guarda. reabre quando. fim do ciclo. semente para o seguinte." Restante ininteligível. Hugo continua trabalhando mensalmente. |
 | Pena de pelicano branco branca pura, presa em prego | porta da casa de farmacopeia | Pelicano branco apareceu na soleira da casa quando Jaci tinha cinco anos. Mariana disse "ele veio te ver". O pelicano deixou a pena, foi embora, nunca voltou. Jaci pregou. Foi a primeira coisa que ela pregou em parede sozinha. |
 | Clareira cinza sem nenhuma textura visível, com mancha de cinza no centro | borda externa do Núcleo Mandelbrot Interno, três zonas | Zonas de deleção GRE. Sterling editou sintaxe da Selve em runtime; o solo, a vegetação, e o ar local **deixaram de existir como pattern coerente** e foram substituídos por placeholder de renderização: cinza chapado. Anomalia visível a olho nu. Animais que entram saem com sintaxe quebrada (item próximo). |
@@ -98,7 +98,7 @@ A Selve Profunda é onde a Era 1 deixou os vestígios **mais densos** do mundo. 
 
 - **Trilha de Latão dos Pioneiros** (landmark 2.2). 117 placas, 23 desaparecidas.
 - **Estação Pythia Bio** (landmark 2.3). Sucateada mas operante.
-- **Vilarejo do Pelicano Branco** (landmark 2.1). Formalizado em -45 por Soraia Vanderbist (bisavó da Jaci). Casas Era 2 simples, ainda em uso.
+- **Vilarejo do Pelicano Branco** (landmark 2.1). Formalizado em -45 por Soraia Vanderbist (trisavó da Jaci). Casas Era 2 simples, ainda em uso.
 - **Caderno Pythia de Lia Vanderbist** (prop) e farmacopeia familiar herdada (geração Soraia → Mariana → Lia → Jaci).
 - **Bordado tradicional** da espiral logarítmica em mantos comunitários (prop banner). Mariana ensina meninas; arte Era 2 com motivo Era 1.
 
@@ -129,7 +129,7 @@ Toda essa densidade significa que a Selve Profunda é o lugar do jogo onde **a l
 
 #### Tatauín Branca (22), caçadora-coletora veterana
 
-Já listada em [[factions]] §4. Conhece Selve Profunda em detalhe. Em -3 ela teve encontro com primeira raposa-fractal mutante na Selve; documentou em desenho carbão na parede de uma das casas vazias do vilarejo. Mariana respeita Tatauín como ninguém respeita ninguém no vilarejo: trata-a quase como par, apesar da diferença de 56 anos. Tatauín tem corpo magro, mãos calejadas, fala devagar mas com firmeza absoluta. Tem cicatriz de queimadura na clavícula esquerda (acidente de criança com fogareiro Pythia, sem relação narrativa-traumática).
+Já listada em [[factions]] §4. Conhece Selve Profunda em detalhe. Em -3 ela teve encontro com primeira raposa-fractal mutante na Selve; documentou em desenho carbão na parede de uma das casas vazias do vilarejo. Mariana respeita Tatauín como ninguém respeita ninguém no vilarejo: trata-a quase como par, apesar da diferença de 67 anos. Tatauín tem corpo magro, mãos calejadas, fala devagar mas com firmeza absoluta. Tem cicatriz de queimadura na clavícula esquerda (acidente de criança com fogareiro Pythia, sem relação narrativa-traumática).
 
 Hook de diálogo: pode levar o Gus a três pontos altos da Selve onde a Cúpula Sterling é visível no horizonte. Conta a Gus que viu Lia Vanderbist (mãe da Jaci) saindo do vilarejo na noite antes da morte, mas que decidiu não contar pra Mariana até hoje porque a história "não muda nada". Knowledge alta destrava esta cena. Recompensa: entry Diário substancial sobre Lia + token Bioquímico + Stream + Área de mestria avançada.
 
@@ -137,7 +137,7 @@ Hook de diálogo: pode levar o Gus a três pontos altos da Selve onde a Cúpula 
 
 Sobrinho distante de Iremar Berenger (ancestral comum com [[caua-volt|Cauã]] cinco gerações antes), criou-se no vilarejo do Tucano-Cinza ao norte. Visita Pelicano Branco a cada quatro meses para trocar scripts com Jaci. Mais inquieto que Jaci, gosta de experimentar scripts agressivos, falha mais, aprende mais rápido em alguns vetores, esquece detalhes em outros. Inveja levemente a precisão da Jaci; respeita a vantagem dela. Trata Mariana como avó honorária.
 
-Hook de diálogo: oferece a Gus competição amigável de síntese Pythia: cada um sintetiza antídoto contra a mesma toxina em tempo limitado. Vivendel termina primeiro mas com efeito colateral leve. Jaci, se presente, comenta "perdão de ponto-e-vírgula", referência canônica ([[comic-reliefs/cena-02-tabulacoes-vs-espacos|comic-reliefs cena 2]]). Vivendel ri da própria pressa. Recompensa: token Pythia composto. Vivendel pode aparecer em sub-quest pós-recrutamento Jaci como referência de respaldo regional.
+Hook de diálogo: oferece a Gus competição amigável de síntese Pythia: cada um sintetiza antídoto contra a mesma toxina em tempo limitado. Vivendel termina primeiro mas com efeito colateral leve. Jaci, se presente, comenta que Pythia perdoa o erro, mas pede pra você recontar. Vivendel ri da própria pressa. Recompensa: token Pythia composto. Vivendel pode aparecer em sub-quest pós-recrutamento Jaci como referência de respaldo regional.
 
 #### Mestre Hugo Tirol (55), Ordem Recursiva, decifrador cripto-glífico
 
@@ -191,7 +191,7 @@ Trilha de aproximação ao Núcleo Mandelbrot Interno, três quilômetros a sul 
 ## 10. Cross-refs Bloco G
 
 - **Lore das três eras + cosmovisão Selve não-encantada:** [[lore-bible]] §3 (eras), §4 (cosmovisão), §6 (Selve Sombria).
-- **Hiato e Êxodo Neo-Sylvania (-700 a -720), fundação Pelicano Branco (-45), surto silencioso (-8), captura Patch-Zero (-3), cross-contamination (-2), escape Patch-Zero (-0.25):** [[timeline]] Era 1, Era 2, Era 3.
+- **Hiato e Êxodo Neo-Sylvania (-700 a -720), formalização do Pelicano Branco (-45), surto silencioso (-8), captura Patch-Zero (-3), cross-contamination (-2), escape Patch-Zero (-0.25):** [[timeline]] Era 1, Era 2, Era 3.
 - **Selve Sombria como facção natural + NPCs Pelicano Branco + linhagem Vanderbist:** [[factions]] §4.
 - **Tradição Dia das Sementes (22 junho), antídotos comunitários, bordado da espiral, cumprimentos Pelicano:** [[tradicoes-cultura]] §4, §Costumes universais.
 - **Documentos in-world descobertos no setting:** [[in-world-docs]] doc 7 (Fragmentos do Antigo Diário da Selve, Mariana entrega via Jaci), doc 14 (comunicação interna Sterling sobre escape Patch-Zero, refere câmara K-7 off-screen aqui), doc 15 (cripto-glifo Neo-Sylvania Catedral-Mãe, gate Ouro; pista cruzada de Hugo Tirol no painel norte da Câmara de Coleta de DNA).

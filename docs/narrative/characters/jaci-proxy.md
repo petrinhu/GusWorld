@@ -13,12 +13,13 @@
 ## Externo
 
 - **Goal:** proteger vilarejo do Pelicano Branco da extração Sterling Corp. Sintetizar antídotos contra surtos (causados clandestinamente por Sterling).
-- **Aparência:** ectomorfa severa, alva-vampírica (genética, não goth), heterocromia cibernética (1 olho cyan, 1 olho dourado), jaleco de kevlar cinza-claro, ampolas neon verde-esmeralda bioluminescentes.
+- **Aparência:** ectomorfa severa, alva-vampírica (genética, não goth), heterocromia cibernética (1 olho cyan, 1 olho dourado; sem prótese: o olho direito passou por correção de retina aos 9 anos, em -2, feita pelo Dr. Pyotor Vance, pai do Gus, e ela não sabe quem a operou), jaleco de kevlar cinza-claro, ampolas neon verde-esmeralda bioluminescentes.
+- **Plant de reencontro (cena prevista):** mais adiante, a Jaci encontra o Dr. Vance e se lembra dele; o Gus, presente, diz: "mas ele é meu pai! Então ele operou seu olho?". Até essa cena, ninguém conta a ela quem a operou.
 - **Voice:**
   - **Vocabulário:** científico misturado com nomes de plantas. Refere doenças por sintoma específico, não por nome ("o que mexe na linfa", "o que aperta o pulmão").
   - **Sintaxe:** frases médias, suaves. Cadência maternal apesar da idade.
   - **Tic:** organiza/conta ampolas o tempo todo (Cena 9 `comic-reliefs/cena-09-off-by-one.md`, off-by-one). Pequena obsessão de ordem.
-  - **Linguagem-âncora cômica:** **Pythia**. Compartilha com [[caua-volt]]. Defende leitura, perdão de erros menores. "Pythia te entende. Pythia perdoa o ponto-e-vírgula esquecido." Cena 2 `comic-reliefs/cena-02-tabulacoes-vs-espacos.md` (alia-se a Gus contra Bento).
+  - **Linguagem-âncora cômica:** **Pythia**. Compartilha com [[caua-volt]]. Defende leitura e exatidão: a Pythia dela perdoa o erro, mas pede pra recontar. "Pythia perdoa o erro." (pausa) "Mas Pythia também pede pra você recontar." Cena 2 `comic-reliefs/cena-02-tabulacoes-vs-espacos.md` (alia-se a Gus contra Bento).
 
 ---
 
@@ -38,7 +39,7 @@
 | Sub-beat | Conteúdo |
 |---|---|
 | **Chamado** | Surto no vilarejo (causado por escape Patch-Zero do laboratório Sterling). Jaci precisa sintetizar antídoto urgente. |
-| **Recusa** | Hesita aceitar ajuda de fora ("Gus é de cidade, não conhece Selve"). |
+| **Recusa** | Hesita aceitar ajuda de fora ("Gus é de cidade, não conhece Selve"). A hesitação é procedimento herdado, não desconfiança pessoal: forasteiro passa por calibração antes de operar substrato local. Com o Gus aprovado pela avó, ela aceita rápido. |
 | **Mentor** | Anciã Mariana aprova Gus ("ele respeita o substrato"). Jaci cede. |
 | **Prova** | Jaci + Gus na Orla Recursiva colhendo sementes-relíquia. Boss-encontro [[patch-zero]] canal 3 (proposta filosófica: "eu paro o surto se você me deixar passar pelo vilarejo"). Jaci recusa horrorizada. |
 | **Retorno** | Jaci junta-se à party. Conjuros novos: **Antídoto Sintético** + **Bio-Sutura Rápida**. Antídoto pra surto sintetizado; vilarejo salvo. Patch-Zero escapou pra zona profunda. |
@@ -83,7 +84,8 @@ Destrava: **upgrade ampolas pneumáticas** (capacidade de buffar 2 aliados simul
 
 ## Não fazer
 
-- Não estética "menina sombria mística". Jaci é técnica, não onírica. Heterocromia é prosthesis, não simbolismo.
+- Não estética "menina sombria mística". Jaci é técnica, não onírica. Heterocromia é resultado de correção de retina, sem prótese, não simbolismo.
+- Não revelar à Jaci quem a operou antes da cena do reencontro com o Dr. Vance.
 - Não vampire vibe (pele alva é genética, não goth).
 - Não maternal forçada. Jaci cuida porque sabe; não porque "menina sempre cuida".
 - Não morte-mãe arc dramatizado. Trauma é seed silente; não centro de monólogo.
@@ -104,7 +106,7 @@ Mariana coloca os ingredientes na bancada. "Faz." Jaci hesita. Mariana: "se erra
 
 ### Aos 8 anos, primeira vez vê fauna corrompida na Selve Profunda
 
-Acompanhou Tatauín Branca (caçadora-coletora) numa expedição autorizada. Encontram uma raposa-fractal cujo padrão de pelagem está **errado**. Não segue a sequência recorrente; é arbitrário. Tatauín para o grupo. "Não chega perto. Não toca." Jaci pergunta: "ela tá doente?" Tatauín: "tá sendo OUTRA COISA pela primeira vez. A Selve faz isso de vez em quando. A gente respeita." Voltam sem caçar. Jaci anota mentalmente o padrão arbitrário. *Importa porque:* primeira vez que Jaci vê Patch-Zero (em forma embrionária, sem nome). Origem da intuição que ela vai trazer no arco dela (ela reconhece quando algo "deixou de ser sistema"). Mariana, quando Jaci conta, fica em silêncio longo; Mariana já tinha visto. Não comentou na época pra não assustar.
+Acompanhou Tatauín Branca (caçadora-coletora) numa expedição autorizada. Encontram uma raposa-fractal cujo padrão de pelagem está **errado**. Não segue a sequência recorrente; é arbitrário. Tatauín para o grupo. "Não chega perto. Não toca." Jaci pergunta: "ela tá doente?" Tatauín: "tá sendo OUTRA COISA pela primeira vez. A Selve faz isso de vez em quando. A gente respeita." Voltam sem caçar. Jaci anota mentalmente o padrão arbitrário. *Importa porque:* primeira vez que Jaci vê Patch-Zero (em forma embrionária, sem nome). Origem da intuição que ela vai trazer no arco dela (ela reconhece quando algo "deixou de ser sistema"). Mariana, quando Jaci conta, fica em silêncio longo; Mariana já tinha visto. Não comentou na época pra não assustar. Aos 9, quando Jaci abre o próprio caderno-semente, a primeira anotação volta a essa raposa: "raposa-fractal não é doença, é outra coisa, perguntar à vó depois"; o silêncio da avó ainda pede pergunta.
 
 ### Aos 10 anos, primeiro funeral comunitário que conduz
 
@@ -112,7 +114,7 @@ Um ancião do vilarejo (Mestre Loanis Penãoso já morreu há tempo; este foi ou
 
 ### Aos 11 anos (3 meses antes do jogo), primeiros sinais do surto novo
 
-Jaci nota algo errado nas folhas de uma planta-índice (planta que ela monitora semanalmente desde os 7). Padrão de bioluminescência aperiódico. Conta pra Mariana. Mariana confirma. As duas passam a vigiar 6 plantas-índice durante semanas. Padrão se espalha. Mariana decide: "vou mandar mensageiro pra cidade. Ordem Recursiva precisa saber." Jaci pergunta: "vou junto?" Mariana: "ainda não. Mas em breve." Jaci começa a preparar antídotos em massa preventivamente. Está com 12 antídotos prontos quando Gus chega. *Importa porque:* origem da preparação canônica. Jaci entra o arco já com material. Não esperou ajuda: preparou. Quando Gus oferece parceria, ela aceita rápido porque está pronta há semanas.
+Jaci nota algo errado nas folhas de uma planta-índice (planta que ela monitora semanalmente desde os 7). Padrão de bioluminescência aperiódico. Conta pra Mariana. Mariana confirma e decide ali mesmo, três meses antes do jogo: "vou mandar mensageiro pra cidade. Ordem Recursiva precisa saber." Jaci pergunta: "vou junto?" Mariana: "ainda não. Mas em breve." As duas passam a vigiar 6 plantas-índice durante semanas. Padrão se espalha. O mensageiro só parte uma semana antes do jogo. Jaci começa a preparar antídotos em massa preventivamente. Está com 12 antídotos prontos quando Gus chega: 12 das 13 ampolas da bolsa, e a 13ª é a reserva. *Importa porque:* origem da preparação canônica. Jaci entra o arco já com material. Não esperou ajuda: preparou. Quando Gus oferece parceria, ela aceita rápido porque está pronta há semanas.
 
 ---
 
