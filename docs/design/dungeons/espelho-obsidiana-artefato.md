@@ -116,10 +116,10 @@ público). Ele não cobre, porque pertence à metade cifrada:
 - **C-06** (sem dificuldade dinâmica adaptativa): o efeito do espelho (cifrado) é um evento fixo de
   progresso de missão, disparado por completar a cadeia, não um ajuste que reage à performance do
   jogador. **Não é DDA. Cabe.**
-- **C-15** (escopo fechado, mecânica nova só se couber num jogo com fim): o artefato não é
-  mecânica nova de sistema — é item singleton de missão dentro de uma dungeon já orçada e já
-  aprovada (`D21`). **Cabe**, sem tensionar além do que o hub público já registrou para a dungeon
-  como um todo.
+- **C-15** (cerca de escopo no orçamento da área ou da dungeon onde a coisa vive): o artefato é
+  item, consome zero coluna (§7 regra 4, `docs/design/orcamento-de-conteudo.md`), linha 12, a Kola-SG3-12262
+  (`D21`), cujo teto segue pendente
+  (triagem D66 de 22/12/2026, a ratificar).
 - Nenhum outro corte é tocado por este documento.
 
 ## 6. Handoff

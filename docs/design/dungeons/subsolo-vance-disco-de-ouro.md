@@ -41,8 +41,8 @@ computável, não decreto de lore) que só cede a um pequeno teste de lógica/se
 ali a mesma leitura de padrão que a porta em forma de LP da Kola-SG3-12262 vai cobrar depois
 (`D21` beat 3). Combate é raro e concentrado perto do fim, não distribuído em toda a extensão.
 
-**Forma:** trilha curta e linear, com dois desvios opcionais e retorno garantido (áreas secretas,
-não caminho alternativo), mais uma **segunda entrada**, pelos Dutos Infernais (seção 4).
+**Forma:** trilha curta e linear, com desvios opcionais de retorno garantido que levam às 3 áreas secretas da exceção de mundo-topologia §4.1 (2 pendentes, D61), não a caminho alternativo
+(triagem D66 de 22/12/2026, a ratificar), mais uma **segunda entrada**, pelos Dutos Infernais (seção 4).
 
 **Parada obrigatória na Biblioteca Cintilante** (`PLACES.md:127`, acervo do auge cooperativo da Era
 1): é o único acervo do mundo antigo o bastante para **autenticar** uma peça da idade do disco de

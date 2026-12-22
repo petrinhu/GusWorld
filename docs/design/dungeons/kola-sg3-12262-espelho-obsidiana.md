@@ -64,34 +64,34 @@ que ele entra, mas o texto final de cada peça é responsabilidade do item corre
 
 ## 1. Identidade e orçamento
 
-**A Kola-SG3-12262 É a única dungeon orçada para a Selve Profunda.** `docs/design/mundo-topologia.md:58`
+**A Kola-SG3-12262 É a única dungeon orçada para a Selve Profunda.** `docs/design/mundo-topologia.md:63`
 já reservava, na tabela de distribuição de dungeons (13 no total, padrão numérico velado), **exatamente
 uma** dungeon para a Selve Profunda, rotulada "a dungeon final". Esta decisão (líder, 29/08/2026,
 registrada em `docs/_secret/dungeons/CAPTURA-BRUTA-kola-espelho-obsidiana.md`, secão "Decisões do
 líder, 29/08/2026, após a conferência de canon", item 1) preenche esse slot com a Kola-SG3-12262: não
-se cria dungeon nova, não se altera o total de 13, e a cerca do `mundo-topologia.md` fica intacta.
+se cria dungeon nova, não se altera o total de 13, e a cerca do `mundo-topologia.md` fica intacta (linha citada na triagem D66 de 22/12/2026, a ratificar).
 
-O conceito já registrado em `docs/design/mundo-topologia.md:95` para essa dungeon única ("mista
+O conceito já registrado em `docs/design/mundo-topologia.md:125` para essa dungeon única ("mista
 (clímax): culminante longa; gimmick = tudo junto (puzzle + labirinto + batalha)... rumo ao confronto
 final. O ápice") descreve exatamente a estrutura da Kola-SG3-12262 (secão 3 abaixo): dois retornos à
 caverna, dois puzzles de porta/fechadura, combate opcional no retorno, e desembocadura direta no
-confronto final. **Seguimento sugerido, não executado aqui:** o `mundo-topologia.md:95` continua
+confronto final. **Seguimento sugerido, não executado aqui:** o `mundo-topologia.md:125` continua
 descrevendo o conceito de forma genérica, sem nomear a Kola-SG3-12262; nomeá-la ali e apontar para
-este documento é edição pontual de outro arquivo, fora do escopo desta fatia (`D21`).
+este documento é edição pontual de outro arquivo, fora do escopo desta fatia (`D21`) (linhas citadas na triagem D66 de 22/12/2026, a ratificar).
 
-**O que este orçamento NÃO cobre — sinalizado, não resolvido aqui:** a dungeon de 8 níveis sob o
-subsolo do Edifício Vance (`D27`) é uma estrutura **separada**, geograficamente no Núcleo
-Metropolitano, área para a qual `docs/design/mundo-topologia.md:47` orça **zero** dungeons. A
-conferência de canon (`docs/_secret/dungeons/conferencia-canon-espelho-obsidiana.md`, secão 6)
-identificou que essa segunda estrutura fica **fora do orçamento fechado de 13** sem que o líder
-tenha decidido se ela conta contra o total, se é uma categoria à parte, ou se o
-`mundo-topologia.md` precisa de uma revisão numérica. **Correção de fato (05/09/2026): a "Área
-faraday especial" NÃO é exemplo de categoria à parte.** Ela está dentro do total de 13, é uma das
-áreas orçadas na própria tabela (`docs/design/mundo-topologia.md:17,26,59-60`). O único precedente
-real de algo fora do cômputo das 13 é o repositório leve do mini-mapa que a Montadora Confluência
-ganha (`docs/design/mundo-topologia.md:57`), explicitamente não-dungeon. **Isto nunca foi resolvido
-nas rodadas de decisão seguintes** (verificado: nenhuma das secões 10 a 17 da captura-bruta toca o
-assunto). Fica como lacuna nomeada (secão 6.1).
+**Orçamento da segunda dungeon (`D27`): orçada no Núcleo desde 06/09 (mundo-topologia §4)**
+(triagem D66 de 22/12/2026, a ratificar). A dungeon de 8 níveis sob o subsolo do Edifício Vance
+é uma estrutura **separada** desta, geograficamente no Núcleo Metropolitano, área para a qual
+`docs/design/mundo-topologia.md:53` orça **uma** dungeon, a própria `D27`, com uma segunda entrada
+pelos Dutos Infernais por uma porta de três estados (`docs/design/mundo-topologia.md:67`).
+Ela conta dentro do total de 13, na linha do Núcleo, e não toca o orçamento de 1 dungeon da
+Selve Profunda, que segue sendo a Kola-SG3-12262. A Área faraday especial também está dentro
+do total de 13, como uma das áreas orçadas na própria tabela
+(`docs/design/mundo-topologia.md:17,26,64`). O único precedente real de algo fora do cômputo
+das 13 é o repositório leve do mini-mapa que a filial da Montadora Confluência ganha
+(`docs/design/mundo-topologia.md:62`), explicitamente não-dungeon. Especificação completa da
+dungeon de 8 níveis e da porta: `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` (`D27`).
+A lacuna 6.1 fica fechada por esta mesma decisão (secão 6).
 
 ---
 
@@ -207,14 +207,14 @@ documento.
 
 ## 6. Lacunas nomeadas (não decidido, não preenchido por invenção deste documento)
 
-Estas sete pontas seguem em aberto depois de toda a apuração e todas as rodadas de decisão do
-líder já registradas; nenhuma foi resolvida por este documento, por dever da GW-13/GW-14:
+Destas sete pontas, seis seguem em aberto depois de toda a apuração e todas as rodadas de decisão do
+líder já registradas, e a 1 fechou em 06/09 (triagem D66 de 22/12/2026, a ratificar); nenhuma foi resolvida por este documento, por dever da GW-13/GW-14:
 
-1. **Orçamento da segunda dungeon (8 níveis, `D27`).** Se ela conta contra o total fechado de 13
-   dungeons, se é categoria à parte (o precedente real de algo fora do cômputo é o repositório
-   leve da Montadora Confluência, `docs/design/mundo-topologia.md:57`, explicitamente não-dungeon;
-   a Área faraday especial NÃO é exemplo disso, ela está dentro do total de 13), ou se o
-   `mundo-topologia.md` precisa de revisão numérica. Ver secão 1.
+1. **Orçamento da segunda dungeon (8 níveis, `D27`): fechada, orçada no Núcleo desde 06/09
+   (mundo-topologia §4)** (triagem D66 de 22/12/2026, a ratificar). Conta dentro do total de 13
+   dungeons, na linha do Núcleo Metropolitano (`docs/design/mundo-topologia.md:53`); o precedente
+   de algo fora do cômputo segue sendo só o repositório leve da Montadora Confluência
+   (`docs/design/mundo-topologia.md:62`), explicitamente não-dungeon. Ver secão 1.
 2. **Relação entre esta missão e a missão-capstone de Helion Tusk.** O corpus não diz se a missão
    do espelho acontece antes, depois ou em paralelo à missão-capstone dele
    (`docs/design/roster-analogos/21-helion-tusk.md`), que já tem a própria cadeia de acesso (as 20
@@ -253,7 +253,7 @@ com a decisão de ending tomada em uma de três rotas (Bronze/Prata/Ouro; ver ta
 qualquer elemento desta dungeon. Nenhum dos dois documentos de apuração de 29/08/2026
 (captura-bruta ou conferência de canon) cita `08-selve-profunda.md` ou o Núcleo Mandelbrot em
 nenhum momento — a conferência de canon checou orçamento de dungeons, geografia, personagens e
-cortes, mas não cruzou com o clímax já canonizado desta mesma área. `mundo-topologia.md:58` orça
+cortes, mas não cruzou com o clímax já canonizado desta mesma área. `mundo-topologia.md:63` (linha citada na triagem D66 de 22/12/2026, a ratificar) orça
 exatamente **uma** dungeon para a Selve Profunda, e este documento a preenche com a Kola-SG3-12262;
 `08-selve-profunda.md` registra, como canon fechado desde maio, um clímax diferente, na mesma área,
 com outro elenco e outro mecanismo.
@@ -272,25 +272,25 @@ jogador vive um evento central (a escolha de ending entre três rotas), não nav
 salas com desafios em série, como uma dungeon exige. O orçamento de 1 dungeon para a Selve Profunda
 (a Kola-SG3-12262) fica intacto, e o total de 13 não muda.
 
-**Isto é distinto e não resolve a mesma pergunta ainda em aberto para a dungeon de 8 níveis do
-Vance (`D27`, secão 1/6.1 acima):** aquela é uma dungeon de exploração de verdade (level design
-sala-a-sala), não uma cena de clímax, e por isso não cabe na mesma saída; segue como lacuna
-nomeada, decisão do líder pendente.
+**A dungeon de 8 níveis do Vance (`D27`, secão 1) não usa esta saída:** é dungeon de exploração de
+verdade (level design sala-a-sala), não cena de clímax, e por isso fica fora da secão 4.2 de
+`mundo-topologia.md`; está orçada no Núcleo desde 06/09 (mundo-topologia §4), dentro do total de
+13 (triagem D66 de 22/12/2026, a ratificar).
 
 ---
 
 ## 8. Cortes da GW-29 atravessados
 
-Nenhum corte é contradito por esta dungeon; um tensiona de leve, sem violar:
+Nenhum corte é contradito por esta dungeon; um consome orçamento, sem violar:
 
 - **C-02 (sem mundo aberto, sem mundo persistente):** a cadeia de idas e vindas (caverna → traje →
   caverna → subsolo do Vance → biblioteca → caverna) usa áreas já existentes e alcançáveis desde o
   início, consistente com `mundo-topologia.md:13`. **Cabe.**
-- **C-15 (escopo fechado, sem duração fixa em horas):** a cadeia é grande (duas dungeons, uma
-  missão de fabricação de item, uma parada obrigatória de biblioteca), mas não é vedada pelo corte
-  reescrito em 28/08/2026; o princípio que sobrevive nele (mecânica nova não entra só por ser boa,
-  precisa caber num jogo com fim) merece atenção quando o escopo total desta cadeia for medido
-  contra o resto do Ato 3. **Tensiona, não contradiz.**
+- **C-15 (cerca de escopo no orçamento de cada área e de cada dungeon, sem duração em horas):** a
+  cadeia (duas dungeons, uma missão de fabricação de item, uma parada obrigatória de biblioteca)
+  consome as linhas 2 e 12 do D66 (`docs/design/orcamento-de-conteudo.md` §3), com o teto da
+  linha 12 ainda pendente (triagem D66 de 22/12/2026, a ratificar). **Consome orçamento, não
+  contradiz.**
 - Nenhum outro corte é tocado.
 
 ---
@@ -307,8 +307,8 @@ Este documento fecha o `D21`. Trabalho seguinte, cada um seu próprio átomo:
   `docs/narrative/arco-principal.md`, este no `D51` desde 06/09/2026).
 - Redação em prosa final de qualquer beat desta cadeia: `narrative-writer`, só depois de as
   especificações técnicas acima existirem; a sequência com o clímax do Núcleo Mandelbrot já está
-  resolvida (secão 7), mas o veredito sobre o orçamento de dungeons da Selve Profunda (secão 7,
-  consequência sinalizada) segue pendente de decisão do líder e bloqueia qualquer redação que
-  dependa dele.
+  resolvida (secão 7), o orçamento de dungeons da Selve Profunda fechou em 05/09 (secão 7;
+  mundo-topologia §4.2), e a `D27` está orçada no Núcleo desde 06/09 (mundo-topologia §4), sem
+  bloqueio de orçamento sobre a redação (triagem D66 de 22/12/2026, a ratificar).
 - Redação da metade cifrada (revelação central, confronto final): mesma regra, além de exigir
   acesso à área cifrada `docs/_secret/dungeons/kola-sg3-12262-desfecho.md`.

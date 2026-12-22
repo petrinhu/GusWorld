@@ -147,9 +147,9 @@ tem item próprio na tabela de pendências, `D30` — editar os três agora seri
   acesso à área — a Kola-SG3-12262 já é alcançável desde o início. **Cabe.**
 - **C-06** (sem dificuldade dinâmica adaptativa): o consumo do campo é fixo por regra, não ajusta
   por performance do jogador. **Cabe.**
-- **C-15** (mecânica nova só se couber num jogo com fim): o campo cria uma interação de recurso
-  (carga que não vira carta) que já existia em espírito para o resto do jogo (mana=bateria); não é
-  sistema novo, é aplicação da regra existente a mais um item. **Cabe.**
+- **C-15** (cerca de escopo no orçamento da área ou da dungeon onde a coisa vive): o traje é
+  item, consome zero coluna (§7 regra 4, `docs/design/orcamento-de-conteudo.md`), linha 12, a Kola-SG3-12262,
+  cujo teto segue pendente (triagem D66 de 22/12/2026, a ratificar).
 - Nenhum outro corte é tocado.
 
 ## 9. Handoff
