@@ -60,7 +60,7 @@ o que vem depois.
 
 **Tipo:** carta manuscrita (papel envelhecido).
 **Autor:** Inácia Berenger (mãe de [[caua-volt]] e Davi).
-**Data:** ano -5 (semanas após o acidente Davi). Continuou escrevendo até -4. Última carta data de -3. Nenhuma enviada. Cauã tem 8 anos na época da primeira carta (nasc -13, acidente Davi -5).
+**Data:** ano -5 (semanas após o acidente Davi). Continuou escrevendo até -3, data da última carta. Nenhuma enviada. Cauã tem 8 anos na época da primeira carta (nasc -13, acidente Davi -5).
 **Onde se encontra:** caixa de zinco escondida atrás de painel solto no apartamento Berenger (Periferia Industrial baixa). Gus descobre em sidequest do arco Cauã se interage com Inácia + cumpre "favor pequeno" (consertar terminal antigo dela).
 **Função:** reveal emocional (camada do wound de Cauã); preparação para o doc 13 (gate Ouro).
 
@@ -901,7 +901,7 @@ contem pra Jaci quando ela puder ouvir.
 **Tipo:** manual de treinamento Sterling Corp, encadernado em capa preta com logo prata Sterling Sigma. ~12 páginas; tom corporativo asseptic militarizado.
 **Autor:** Departamento de Contenção Sterling Corp (sem assinatura individual; aprovação Diretora Octávia Penedo).
 **Data:** ano -1.
-**Onde se encontra:** vestiário Octante na incursão ato 3 (Cúpula Sterling). Pickup opcional; jogador atento pega antes do confronto Penedo (se Penedo aparece como mini-boss).
+**Onde se encontra:** vestiário Octante na incursão ato 3 (Cúpula Sterling). Pickup opcional; jogador atento pega antes de entrar na sala de holograma em que a Diretora Penedo tenta, sem combate, convencer o Gus a voltar; ela nunca aparece em pessoa.
 **Trigger:** ato 3, exploração lateral durante incursão. Gate: Knowledge média (acesso ao vestiário requer chave Óxido).
 **Função:** confirma operacionalmente o eufemismo "transferido pra Heliópolis-Nova" canônico ([[lore-bible]] §11.5 tabu); cria horror corporativo sutil (reorientação narrativa = lavagem de memória institucionalizada); reforça que Sterling sabe mais do que admite publicamente sobre Patch-Zero; subtexto: "perda de afeto pelos colegas" descreve o que aconteceu com o Dante (paralelo retroativo Knowledge alta). Cross-link: F038, F050.
 

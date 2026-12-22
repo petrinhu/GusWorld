@@ -173,10 +173,10 @@ Sterling não fica trancado na Cúpula esperando o clímax. **Aparece em cada ar
 |---|---|---|
 | **Cauã (Dutos)** | Holograma público elogiando "iniciativa da Federação"; antes da primeira visita ao Mirage, é propaganda corporativa sem o rosto dele | Reveal indireto: FIR é vassala |
 | **Iara (Mirage)** | Holograma de alta fidelidade pessoal dirigido a Iara | Manipulação filosófica direta |
-| **Bento (Catedrais)** | Câmera de monitoramento; Sterling assiste desastre via terminal | Frieza absoluta: eco dos mestres mortos em -0.5 = "teste útil" |
+| **Bento (Catedrais)** | Holograma da Diretora Penedo na cena; Sterling assiste ao desastre via terminal, fora de quadro, e só se ouve a voz dele | Frieza absoluta: eco dos mestres mortos em -0.5 = "teste útil" |
 | **Linda (Silêncio)** | Pronunciamento público em áudio pelas antenas, com o selo da empresa no lugar do rosto, minimizando "boatos sobre vírus digital" com o mesmo roteiro do pronunciamento de -3 | Negação cínica; "Não há vírus" volta toda vez que a coisa piora |
 | **Dante (Periferia)** | Holograma elogioso a "talentos individuais da Periferia" | Sutil sinalização para Dante (handler reconhece operativo) |
-| **Jaci (Selve)** | Holograma drone oferecendo "ajuda" pra debelar surto que ele próprio causou | Sedução cínica + extração |
+| **Jaci (Selve)** | Holograma drone com o rosto da Penedo oferecendo "ajuda" pra debelar surto que a própria empresa causou | Sedução cínica + extração |
 
 A primeira aparição dele é sempre no Setor Mirage, no Arco Iara, qualquer que seja a ordem dos arcos; antes dela, o rosto dele não aparece em holograma nenhum. A partir dela, a presença cresce em intimidade e ameaça a cada arco. **Setor Mirage e Periferia são os arcos onde Sterling aparece mais próximo do player**; Selve é onde aparece mais cínico.
 

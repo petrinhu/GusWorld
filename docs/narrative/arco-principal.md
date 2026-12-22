@@ -202,7 +202,7 @@ Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + 
 
 - **Ki:** Jaci é farmacêutica jovem do vilarejo do Pelicano Branco (fronteira-Selve; EE-14 em `comic-reliefs/homenagens-diegeticas.md`). Vilarejo é alvo de "saneamento ecológico" Sterling Corp (eufemismo: extração de bio-amostras forçada). Jaci precisa sintetizar antídoto para um surto que **a Sterling Corp causou por negligência e escondeu** (vetor 4 do Patch-Zero, escape do laboratório).
 - **Sho:** Gus + Jaci entram na Orla Recursiva colhendo sementes-relíquia. Tutorial Selve (bestiário, padrões fractais, scan via óculos). Conjuro novo: **Antídoto Sintético** + **Bio-Sutura Rápida**.
-- **Ten:** No coração da Orla, encontram **Patch-Zero canal 3** (boss arena dialogável; é o 1º encontro obrigatório se o arco Jaci vier antes do arco Bento, o 2º se vier depois). Patch-Zero oferece a Jaci: "eu paro o surto se você me deixar passar pelo vilarejo." Jaci recusa horrorizada. Sterling Corp aparece via holograma drone, oferece "ajuda" pra debelar o surto (cobrando o vilarejo como propriedade).
+- **Ten:** No coração da Orla, encontram **Patch-Zero canal 3** (boss arena dialogável; é o 1º encontro obrigatório se o arco Jaci vier antes do arco Bento, o 2º se vier depois). Patch-Zero oferece a Jaci: "eu paro o surto se você me deixar passar pelo vilarejo." Jaci recusa horrorizada. Sterling Corp aparece via holograma drone, com o rosto da Diretora Penedo, e oferece "ajuda" pra debelar o surto (cobrando o vilarejo como propriedade).
 - **Ketsu:** Combate Patch-Zero local (instância pequena). Jaci se junta. Antídoto sintetizado. Vilarejo salvo, mas Patch-Zero escapou para zona mais profunda da Selve.
 
 ---
