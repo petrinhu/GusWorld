@@ -120,7 +120,6 @@ A regra antiga, "cidade e Selve nunca se misturam até o ato 3", sai desta seç�
 **Conflitos abertos (não resolvidos aqui):**
 - Clímax final: `decisoes-do-lider.md` linha 29 fala em "clímax final"; `pillars.md` Pillar 5 põe o ato 3 nas Catedrais de Silício; `mundo-topologia.md` §7 põe a fusão plena na Selve Profunda. Decisão pendente do líder.
 - Ato 3 nesta seção (§6) é "Catedrais de Silício", e `mundo-topologia.md` §2 tem as Catedrais Neo-Sylvania como área de Selve, tier 4. São duas famílias diferentes (2 e 8).
-- Trechos de outras seções deste arquivo ainda dizem a regra antiga e ficam sem edição nesta rodada: §6 ("Regra dura: atos 1 e 2 nunca misturam paletas"), §12 ("Não é zona-híbrida-genérica") e §13 ("Mistura cidade+Selve fora do ato 3 → reprovado"). Esta §4.4 prevalece sobre eles nesse ponto, até a rodada que os ajustar.
 
 ## 5. Lighting bible
 
@@ -136,9 +135,9 @@ Vigente, agnóstico de dimensão.
 |---|---|---|---|---|
 | **Ato 1 — Distritos Inferiores** | Cidade (90%) | City BG mid + neon cyan | Magenta cresce no fim do ato | Isolamento → descoberta. Saturação cresce devagar. |
 | **Ato 2 — Selve Sombria** | Selve (80%) + flashbacks cidade (20%) | Selve BG + biolumen green | Violeta dominante, anomaly red pontual | Curiosidade → vertigem matemática. Maior contraste de value do jogo. |
-| **Ato 3 — Catedrais de Silício** | Convergência (50/50) | Mix deliberado: city + selve em mesma cena (corrupção) | Anomaly red + hot signal yellow | Crise → resolução. Primeira (e única) cena onde as duas paletas coexistem — é o ponto temático do jogo. |
+| **Ato 3 — Catedrais de Silício** | Convergência (50/50) | Mix deliberado: city + selve em mesma cena (corrupção) | Anomaly red + hot signal yellow | Crise → resolução. Única cena de fusão plena das duas paletas (fora dela, a mistura só aparece na fronteira, §4.4) — é o ponto temático do jogo. |
 
-**Regra dura:** atos 1 e 2 nunca misturam paletas. Mistura no ato 3 = recompensa narrativa.
+**Regra dura:** a mistura de paletas segue a §4.4: sempre na fronteira (Orla Recursiva), plena só no clímax final, e nenhuma nas demais áreas.
 
 ## 7. Silhouette rules
 
@@ -208,7 +207,7 @@ A linguagem de cor/forma/movimento por família é **agnóstica de dimensão** e
 - **Não é fotorrealista cyberpunk.** A cidade é estilizada gótica neon, não Cyberpunk 2077. Vigente.
 - **É chibi-SD canônico, NÃO realista, com tom analítico/gótico, não fofo/kawaii.** O princípio de proporção/tom é vigente; a formulação exata em pixel-grid é pendência de spec 2D (ver §3.2).
 - **Não é gore.** Sangue, vísceras, dismemberment proibidos. Inimigos derrotados "compilam erro" + dissolvem em partículas. Vigente.
-- **Não é zona-híbrida-genérica.** Cidade e Selve nunca se misturam visualmente até o ato 3 deliberado. Vigente.
+- **Não é zona-híbrida-genérica.** Cidade e Selve só se misturam na fronteira e no clímax final (§4.4). Vigente.
 - **Não é HD-2D (Octopath).** Esse visual combina sprites 2D com ambiente 3D, câmera de profundidade variável e desfoque tipo diorama/tilt-shift pra dar sensação de espaço. GusWorld não tem ambiente 3D em runtime, e a câmera é 3/4 fixa, sem giro nem órbita, sobre grade quadrada sem eixo de altura — não há profundidade nem plano de foco variável para esse efeito operar. Vigente. (Decisão do líder, 06/09/2026.)
 - **Não é open-world.** Áreas curadas, navegação limitada por região. Vigente.
 - **Não é marketing visualmente diferente do jogo.** Key art final renderiza no engine + retoque mínimo. Sem bait. Vigente.
@@ -220,7 +219,7 @@ A linguagem de cor/forma/movimento por família é **agnóstica de dimensão** e
 - Char SEM proporção SD 1:1:1 (exceto NPCs adultos em 1:1:1.2) → **pendência de spec 2D** (ver §3.2).
 - Char com cabeça redonda inflada + bracinhos curtos gordos (chibi tradicional) → reprovado. SD ectomorfo é a regra. Vigente (semiótica de forma, agnóstica).
 - Texture com lighting baked (sombra desenhada) → reprovado. Vigente. **Decisão do líder, 01/09/2026: a proibição se mantém.** Sombra e luz sobre os sprites vêm do motor, em tempo de execução, nunca do desenho. Essa capacidade ainda não existe no GlintFx — pedida pelo bus em 01/09/2026 (`inbox/glintfx/20260901-1650-gusworld-sombra-de-sprite.md`, repositório `petrinhu/gusworld_ia_autocomm`); enquanto ela não existir, o trabalho de arte que depende de sombra espera.
-- Mistura cidade+Selve fora do ato 3 → reprovado. Vigente.
+- Mistura cidade+Selve fora da fronteira (Orla Recursiva) e do clímax final → reprovado (§4.4). Vigente.
 - Outline em todos os assets (deve ser só chars + props hero) → **pendência**: o princípio ("outline seletivo, não universal") é agnóstico, mas se o PixelLab já aplica outline por padrão em todo asset, a regra pode precisar de reformulação técnica — pendente.
 - VFX usando família errada (ex: rúnico cyan dentro da Selve sem motivo) → reprovado. Vigente.
 - Gus com cabelo em qualquer hex ≠ `#FF6B1A` → reprovado. Vigente.

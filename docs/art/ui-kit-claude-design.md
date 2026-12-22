@@ -65,7 +65,7 @@ Rótulos de família usados pelo kit: eletrico `#3ad0e0`, termico `#e0703a`, gru
 **Bancada** (`90-bancada.html`), cabeçalho "GUS.WORLD // tavus-drive :: BANCADA". Barra superior com abas dos seis membros da party (GUS, Caua, Iara, Bento, Linda, Jaci) e contador de créditos em âmbar. Duas colunas:
 
 - **Esquerda, deck ativo:** chips de família, grade de cartas em duas colunas e trilha de rolagem própria para gamepad (setas e indicador).
-- **Direita, mão:** dividida em mão comum e slots especiais (só do Gus), mais um gráfico de curva de mana da mão, em barras por custo (1, 2, 3, 4, 5+).
+- **Direita, mão:** dividida em mão comum e o espaço único de especial (só do Gus; aceita ativa, passiva ou mista, uma por luta), mais um gráfico de curva de mana da mão, em barras por custo (1, 2, 3, 4, 5+).
 - **Embaixo, deck morto:** em moldura avermelhada, rotulado "one-way, nao volta", com as cartas riscadas, o botão de upload ao commons e uma mensagem de retorno em verde explicando que o código foi para o repositório comum e rendeu créditos.
 - **Rodapé:** dicas de tecla e a frase, verbatim: "loadout deterministico, sem sorteio, mao fixa fora do combate".
 
