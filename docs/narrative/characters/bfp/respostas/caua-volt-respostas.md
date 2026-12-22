@@ -337,10 +337,10 @@ E3 | 19 | Toma a frente no confronto com o forasteiro no território Pythia (abe
 E4 | 18 | Desce os Dutos antes do café, cumpre turnos, treina, traz peça de sucata para a mãe e anota tudo no caderno (deep §5 e §7).
 E5 | 15 | Energia alta e exclamativa (ficha, Voice), salto diagonal num pistão para pegar a Inês no ar (ficha, memória dos 10 anos) e descida solitária aos Dutos aos oito anos sem saber do perigo (deep §1).
 E6 | 14 | Rosto em neutralidade controlada e sorriso raro, mas verdadeiro (deep §3); diz tô vivo de costela quebrada (ficha, memória dos 10 anos) e fala com energia alta (ficha, Voice).
-O1 | 11 | Apesar de se dizer cético, já tentou ler os cabos aéreos como partitura (antologia §VII), e aos oito anos raciocinou que profundidade era o oposto de morte (deep §1).
-O2 | 16 | Pintou o mural Davi B. 16, desligaram a luz dele (deep §2), tenta ler cabo como partitura (antologia §VII) e achou bonito o compasso quebrado da Bel (deep §8).
+O1 | 11 | Apesar de se dizer cético, já tentou ler os cabos aéreos como partitura (antologia §VII) (antologia, hábito), e aos oito anos raciocinou que profundidade era o oposto de morte (deep §1).
+O2 | 16 | Pintou o mural Davi B. 16, desligaram a luz dele (deep §2), tenta ler cabo como partitura (antologia §VII) (antologia, hábito) e achou bonito o compasso quebrado da Bel (deep §8).
 O3 | 17 | Ficou cinco dias quase mudo e criou o estalo de dedo como controle para não chorar (ficha, memória dos 8 anos), e lê a dor da mãe sem que ela fale (ficha, memória dos 12 anos); ponto cego: ele diz que não chora.
-O4 | 9 | Mantém rotina de turnos e conta os mesmos degraus sempre (antologia §IV), usa a mesma calça remendada (deep §3) e prefere deixar o cano vazar a deixar a FIR entrar (deep §7).
+O4 | 9 | Mantém rotina de turnos e conta os mesmos degraus sempre (antologia §IV) (antologia, hábito), usa a mesma calça remendada (deep §3) e prefere deixar o cano vazar a deixar a FIR entrar (deep §7).
 O5 | 9 | Aprende sem teorizar e percebe as camadas das três Eras sem vocabulário para elas (deep §8); pensa no turno seguinte, não na pergunta grande (deep §2).
 O6 | 16 | Opera fora da autoridade FIR e Sterling, acolhe quem chega sem perguntar de onde veio e não condena Calixto retroativamente (deep §5).
 A1 | 8 | Presume a culpa do Gus no primeiro encontro (abertura §13.6) e guarda o aviso de que adulto salvador raramente salva (deep §1).
