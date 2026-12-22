@@ -521,7 +521,7 @@ ficam para o `economy-designer`, item de INBOX em `TODO.md`.
 - **Powerbank** com visor LED de carga própria restante.
 - **Carregador rápido** de bateria.
 - **Multímetro** (item de medição): informa estado de carga (SoC), estado de saúde (SoH) e capacidade de entregar corrente, na escala de volts do jogo ancorada nos 3 V da CR2032; a carga aparece sempre, a saúde só depois deste teste ou do teste na mesa (decisões do líder, 02/09/2026). Comprável por 13 cr OU adquirido na **missão do Volta**. Verbatim do líder: *"esses parametros podem ser testados na mesa de craft ou com um item chamado multimetro"*. É a peça que a ficha do Gus já lista no cinto dele (`docs/narrative/deep/characters/gus-dragon.md`). **Ferramenta de bancada e exploração, nunca de combate (decisão do líder, 05/09/2026, por `AskUserQuestion`):** o multímetro não pode ser usado durante o combate; ver "Estoque, vazão e saúde", item 9, acima.
-- **Ghost do Volta** = o **tutor** de todo o sistema de energia (baterias, ciclos, degradação, recarga). Casa com o roster (cada análogo ensina sua área; Volta = a pilha).
+- **Tavus-Eco do Volta** = quem explica a fundo o sistema de energia (baterias, ciclos, degradação, recarga), na conversa do encontro em que entrega a carta; o básico o jogador já aprendeu antes, jogando, e o que o Volta ensina fica no Diário para consulta (`technomagik.md`, Tavus-Eco; o AMB-24 descarta o fantasma genérico). Casa com o roster (cada análogo ensina sua área; Volta = a pilha).
 
 ### Bateria pirata / genérica
 Existe: mais barata, mas **mente sobre a carga**, morre cedo, pode **danificar a carta** ou ser vetor de vírus. A fraude do enquadramento no nível do hardware — caveat emptor também nas pilhas.
@@ -734,7 +734,7 @@ Três análogos do roster ensinam o sistema, cada um na sua especialidade real (
 
 - **von Neumann** — o hardware da carta: **memória** (ROM/EPROM, capacidade em Runa, arquitetura stored-program) e **clonagem/pirataria** (a auto-replicação é a carta "Construtor Universal" dele; quem entende de cópia explica a pirataria). Reforça a amarra canon **von Neumann ↔ linhagem Neumann/Óxido** (Linda "Siren" Neumann) e a Óxido = "segurança opaca" (anti-tamper, o falso a detectar).
 - **Turing** — a parte **forense/cripto**: detectar o vírus, ler o **conector interno escondido**, quebrar a cifra do falso (Enigma ↔ cripto-glifos).
-- **Volta** — a **energia**: baterias, ciclos, degradação, recarga (ghost-tutor; ver §5).
+- **Volta** — a **energia**: baterias, ciclos, degradação, recarga (Tavus-Eco que ensina na conversa do encontro, registrada no Diário; ver §5).
 
 ## 8. Vírus de carta: payloads (efeitos)
 

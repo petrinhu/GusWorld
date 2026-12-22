@@ -18,7 +18,7 @@ Família **Universal** · categoria **Ativa** · especial · mana **0** · 1×/b
 Duas vias fura-defesa **independentes**, que não se tocam:
 
 1. **A flag `ignores_weakness_wheel`**, sempre ligada enquanto a carta está no catálogo do portador: qualquer carta marcada com esta flag sempre resolve como se o alvo fosse neutro à roda de fraqueza (mult 1.0), sem depender de nenhum status.
-2. **O status `NullProof`**, concedido ao ser jogada (ao próprio Gödel ou a um aliado). No **próximo** golpe do portador contra um alvo Resistente **ou** Imune, o motor força o multiplicador a 1.0 e **consome** (remove) o status. Contra um alvo Neutro ou Fraco, o status **não é gasto** — só se consome quando há algo de fato a furar.
+2. **O status `NullProof`**, concedido ao ser jogada (ao portador da carta ou a um aliado). No **próximo** golpe do portador contra um alvo Resistente **ou** Imune, o motor força o multiplicador a 1.0 e **consome** (remove) o status. Contra um alvo Neutro ou Fraco, o status **não é gasto** — só se consome quando há algo de fato a furar.
 
 ## Por que é assim
 

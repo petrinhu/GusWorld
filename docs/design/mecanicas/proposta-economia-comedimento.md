@@ -221,7 +221,7 @@ Seeds adicionais propostos:
    negócio honesto, contrastado com um vendedor jovem desesperado (reputação queimada, precisa
    vender rápido e barato porque ninguém mais confia nele). Nenhum dos dois precisa mencionar
    poupança; a CONDIÇÃO deles já ensina. Risco: baixo, é mostrar-não-contar puro.
-5. **Volta, ghost-tutor de energia (§5 do mesmo doc).** Como ele já é o tutor diegético de
+5. **Volta, o Tavus-Eco que explica a energia (§5 do mesmo doc).** Como ele já é o tutor diegético de
    bateria/degradação/recarga, uma fala dele sobre cuidar de energia ao longo do tempo cai natural
    dentro do que ele já ensina mecanicamente. Risco: baixo, mas cuidado para não duplicar o
    tutorial de bateria com um sermão de poupança por cima; a lição deve vir JUNTO da explicação

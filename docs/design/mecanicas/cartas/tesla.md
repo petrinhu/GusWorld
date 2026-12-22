@@ -17,7 +17,7 @@ Família **Elétrico** · categoria **Ativa** · especial · mana 6 · poder-bas
 
 Depois do dano-base atingir o alvo primário, a descarga **salta** para os próximos inimigos vivos na ordem da fila (2 saltos = 3 alvos no total), retendo 62% do dano a cada salto (decaimento multiplicativo: 10 → 6 → 4, por exemplo). A cadeia para quando faltam alvos vivos ou quando o salto arredonda para zero.
 
-Esta é a **única** das 20 especiais com poder-base próprio (`power = 8`): todas as outras têm `power = 0` porque o dano/efeito delas vem inteiramente do programa (`EffectSpec`), não de um valor de poder direto na carta. A cadeia da Tesla precisa desse poder-base porque é dele que ela escala.
+Esta é uma das **duas** especiais com poder-base próprio (`power = 8`), com a `maxwell` (`power = 5`, ver `maxwell.md`): as outras têm `power = 0` porque o dano/efeito delas vem inteiramente do programa (`EffectSpec`), não de um valor de poder direto na carta. A cadeia da Tesla precisa desse poder-base porque é dele que ela escala.
 
 ## Por que é assim
 
