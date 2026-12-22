@@ -37,8 +37,8 @@ A sombra que paira sobre toda a estrutura é Sonja Murmúrio, morta em -34 aos t
 ## 4. Eventos seminais
 
 - **-35.** Fundação da Companhia Mirage por coletivo de cinco performadores incluindo Sonja Murmúrio. Movimento artístico genuíno. Manifesto de duas linhas em papel sulfite cinza.
-- **-27.** Reconhecimento oficial. Distrito 3 rebatizado Setor Mirage.
 - **-34.** Dissolução da antiga sociedade artística erudita à qual Sonja era remotamente ligada, no mesmo ano da morte dela. Vocabulário técnico residual incorporado à Companhia.
+- **-27.** Reconhecimento oficial. Distrito 3 rebatizado Setor Mirage.
 - **-8.** Primeira sondagem comercial Sterling Corp ao Setor.
 - **-34.** Adila Murmúrio assume liderança nominal sob tutela administrativa transitória aos seis anos, Sonja conduzida a retiro contemplativo em propriedade interna da Cult, e morre no mesmo ano em circunstâncias nunca esclarecidas. Atestado emitido por médico contratado da Cult menciona exaustão sensorial crônica, expressão ausente em qualquer compêndio clínico oficial. Cross-ref [[CHARS]] Sonja Murmúrio (morta -34 aos 33) + [[factions]] §5.
 - **-6.** Adila consolida tutela administrativa plena sob argumento de modernização operacional, 28 anos após a morte de Sonja. Companhia rebatizada Cult Mirage. Pacto Sensorial canonizado em oitenta e nove cláusulas. Iara Koslov adotada formalmente por Adila aos seis anos.

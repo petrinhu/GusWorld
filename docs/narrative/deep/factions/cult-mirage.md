@@ -65,10 +65,10 @@ A sede é o Setor inteiro. Não há um templo central, não há um relicário, n
 ## 5. Eventos seminais
 
 - **-35.** Fundação da Companhia Mirage por coletivo de cinco performadores incluindo Sonja Murmúrio. Ocupação de três galpões da antiga refinaria de pigmentos no Distrito 4. Manifesto de duas linhas em papel sulfite cinza.
+- **-34.** Dissolução da antiga sociedade artística erudita à qual Sonja era remotamente ligada, no mesmo ano da morte dela. Vocabulário técnico residual incorporado à Companhia.
 - **-27.** Reconhecimento oficial. Distrito 4 rebatizado de Setor Mirage. Início da cobrança de imposto de espetáculo.
 - **-20.** Adoção informal do título de hierofante pelos fundadores remanescentes. Início do drift terminológico.
 - **-15.** Adoção da palavra adepto para frequentadores. Primeiros rascunhos do Pacto Sensorial em formato pré-contratual.
-- **-34.** Dissolução da antiga sociedade artística erudita à qual Sonja era remotamente ligada, no mesmo ano da morte dela. Vocabulário técnico residual incorporado à Companhia.
 - **-8.** Primeira sondagem comercial Sterling Corp ao Setor. Otoniel Rens contratado como consultor financeiro externo.
 - **-34.** Adila Murmúrio assume liderança nominal sob tutela administrativa transitória, Sonja conduzida a "retiro contemplativo" em propriedade interna da Cult, e morre no mesmo ano em circunstâncias nunca esclarecidas. Atestado emitido por médico contratado da Cult menciona "exaustão sensorial crônica", expressão ausente em qualquer compêndio clínico oficial. Adila tem seis anos na época, herda a função sob curadoria de hierofantes de transição. Cross-ref [[CHARS]] Sonja Murmúrio (morta -34) + [[factions]] §5 cronologia oficial.
 - **-6.** Adila consolida tutela administrativa plena sob argumento de modernização operacional, passa de hierofante nominal a operacional plena 28 anos após a morte de Sonja. Companhia rebatizada Cult Mirage. Pacto Sensorial canonizado em oitenta e nove cláusulas. Iara Koslov adotada formalmente por Adila aos seis anos.
