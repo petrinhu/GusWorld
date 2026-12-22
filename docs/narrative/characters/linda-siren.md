@@ -24,9 +24,9 @@
 
 ## Interno
 
-- **Wound:** pais músicos do circuito Underground perderam toca-discos histórico em batida Sterling Corp + FIR aos 8 anos (Linda viu, criança). Toca-discos era passado de geração. Linda guardou agulha intacta, usa como pingente no pescoço.
+- **Wound:** pai engenheiro analógico e mãe musicista, do circuito Underground, perderam toca-discos histórico, apreendido em batida Sterling Corp + FIR quando Linda tinha 4 anos (Linda viu, criança). Toca-discos era passado de geração. Linda guardou agulha intacta, usa como pingente no pescoço.
 - **Want:** vingar perda simbólica do toca-discos + organizar resistência sonora.
-- **Need:** entender que **silêncio também é mensagem**. Underground não é só anti-ruído; é cultivo de espaço pra escuta. Linda confunde silêncio com vazio inicialmente.
+- **Need:** entender que **escutar não é vigiar**: escuta com atenção plena não exige varredura constante. Underground não é só anti-ruído; é cultivo de espaço pra escuta. Linda confunde escutar com vigiar inicialmente.
 - **Belief:** "quem ouve mais, sobrevive mais."
 - **Flaw:** hipervigilância. Não desliga. Cansaço crônico. Tem dificuldade de relaxar em qualquer ambiente sonoro.
 - **Strength:** ouvido absoluto + decodificação rápida de padrões sonoros. Detecta mentira por tom de voz (não infalível, mas raro errar).
@@ -41,7 +41,7 @@
 | **Recusa** | Recusa [[gus]] inicialmente, Underground não confia em "criança do Núcleo Metropolitano". |
 | **Mentor** | Gus oferece análise de óculos táticos: padrão sônico tem componente eletromagnético. Linda aceita parceria técnica. |
 | **Prova** | Decifragem da mensagem. Reveal: Sterling Corp planeja transmissão Patch-Zero global. Linda em choque. Patch-Zero canal 2 audível pela primeira vez na fita decodificada (sussurros de Polis-Vermelha). |
-| **Retorno** | Linda junta-se à party. Conjuro novo: **Eco do Cânion**. Underground oficializa aliança com Gus + Cidades-Gêmeas. |
+| **Retorno** | Linda junta-se à party. Underground oficializa aliança com Gus + Cidades-Gêmeas. |
 
 ---
 
@@ -51,11 +51,13 @@ Underground tem ala "antenas ativas" (luta por preservação) vs ala "antenas do
 
 ## Mini-quest pós-recrutamento (crise + reflexão)
 
-**Crise:** Cidades-Gêmeas Underground responde à mensagem decifrada. Sterling Corp localiza rádio analógica via triangulação. Ataque iminente à Zona do Silêncio em GusWorld City.
+**Crise (branching 4, ramo alertar):** Cidades-Gêmeas Underground responde à mensagem decifrada. Sterling Corp localiza rádio analógica via triangulação. Ataque iminente à Zona do Silêncio em GusWorld City.
 
-**Reflexão filosófica:** Linda duvida: "fui rápida demais. expus a comunidade. underground sobrevivia por estar escondido; agora vamos ser caçados." Gus contra-argumenta: "sobrevivência sem comunicação não é sobrevivência; é estoque. você ativou o sinal. cidades-irmãs respondem. **vocês existem agora**."
+**Crise (branching 4, ramo sigilo):** a Zona guarda a mensagem e não responde. Sem confirmação, Cidades-Gêmeas seguem chamando nas treze frequências reservadas. Sterling Corp segue a rotação dessas chamadas sem resposta e triangula a Zona. Ataque iminente, sem aliado avisado do outro lado.
 
-**Resolução:** defesa da Zona do Silêncio (combate tático em terreno + acústica de cânion). [[caua-volt]] + Linda treinam combo Pulso EM + Eco do Cânion (sinergia perfeita; rivalidade vira parceria operacional). Vitória defensiva. Underground sobrevive + ganha visibilidade internacional moderada.
+**Reflexão filosófica:** Linda já acredita, com a geração nova do Underground, que sobrevivência sem comunicação é estoque; na crise, perde a fé na frase. No ramo alertar, duvida: "fui rápida demais. expus a comunidade. underground sobrevivia por estar escondido; agora vamos ser caçados." Gus devolve a ela a frase: "sobrevivência sem comunicação não é sobrevivência; é estoque. você ativou o sinal. cidades-irmãs respondem. **vocês existem agora**." No ramo sigilo, duvida pelo avesso: "calei e eles vieram assim mesmo. as gêmeas não sabem de nada. se a gente cair, cai calada." Gus devolve a ela a mesma frase: "sobrevivência sem comunicação não é sobrevivência; é estoque." Linda entende que o sigilo foi tática de hora, não renúncia ao sinal: defender as antenas é defender a transmissão que ainda vai sair.
+
+**Resolução:** defesa da Zona do Silêncio (combate tático em terreno + acústica de cânion). Vitória defensiva. Underground sobrevive + ganha visibilidade internacional moderada (no ramo sigilo, sobrevive sem visibilidade, e Cidades-Gêmeas demoram a reagir). Depois da defesa, [[caua-volt]] + Linda treinam combo Pulso EM + onda infra-sônica, e o treino destrava o **Eco do Cânion** (sinergia perfeita; rivalidade vira parceria operacional).
 
 Destrava: **upgrade fones industriais** (modo "ressonância seletiva": Linda pode silenciar conjuros inimigos por 1 turno; cooldown longo, devastador).
 
@@ -94,7 +96,7 @@ Destrava: **upgrade fones industriais** (modo "ressonância seletiva": Linda pod
 
 ### Aos 4 anos, durante a batida Sterling Corp + FIR (canônico -8)
 
-Linda estava na cozinha. Otmar (pai) tava na sala. Brígida (mãe) no quarto. Quando bateram na porta, Otmar correu pro quarto onde tava o toca-discos. Conseguiu desparafusar a agulha em 30 segundos exatos (treinou). Ouviu passos subindo. Linda ouviu também. Caminhou da cozinha pro corredor. Viu Otmar saindo do quarto com a agulha na mão. Otmar parou. Olhou pra ela. Sem palavra, ajoelhou. Puxou a corrente do próprio pescoço (corrente vazia, esperava algo). Passou a agulha na corrente. Pôs no pescoço da Linda. Brígida vinha atrás. Os três foram pra sala juntos. A FIR levou o toca-discos em 6 minutos. Otmar não brigou. Brígida chorou. Linda não chorou. *Importa porque:* origem do wound. Origem da hipervigilância (Linda nunca esqueceu a velocidade com que os passos subiram a escada: 27 segundos da porta ao quarto, ela contou aos 8 anos quando entendeu a importância). Origem do pingente. Origem do "quem ouve mais, sobrevive mais."
+Linda estava na cozinha. Otmar (pai) tava na sala. Brígida (mãe) no quarto. Quando bateram na porta, Otmar correu pro quarto onde tava o toca-discos. Conseguiu desparafusar a agulha em menos de 30 segundos (treinou). Ouviu passos subindo. Linda ouviu também. Caminhou da cozinha pro corredor. Viu Otmar saindo do quarto com a agulha na mão. Otmar parou. Olhou pra ela. Sem palavra, ajoelhou. Puxou a corrente do próprio pescoço (corrente vazia, herdada, carregada por hábito). Passou a agulha na corrente. Pôs no pescoço da Linda. Brígida vinha atrás. Os três foram pra sala juntos. A FIR levou o toca-discos em 6 minutos. Otmar não brigou. Brígida chorou. Linda não chorou. *Importa porque:* origem do wound. Origem da hipervigilância (Linda nunca esqueceu a velocidade com que os passos subiram a escada: 27 segundos da porta ao quarto, ela contou aos 8 anos quando entendeu a importância). Origem do pingente. Origem do "quem ouve mais, sobrevive mais."
 
 ### Aos 5 anos, primeira Noite Calada (Brígida levou)
 

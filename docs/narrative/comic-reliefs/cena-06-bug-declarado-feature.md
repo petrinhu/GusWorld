@@ -2,7 +2,7 @@
 
 > Parte de [Alívios Cômicos](../comic-reliefs.md).
 
-**Contexto:** Cidade GusWorld, atravessando praça. Holograma corporativo gigante exibe propaganda da Sterling Corp.
+**Contexto:** Ato 2, com a Linda já na party: a cena só dispara depois do recrutamento dela e da primeira visita ao Setor Mirage (Arco Iara), onde o Sterling aparece pela primeira vez. Cidade GusWorld, atravessando praça. Holograma corporativo gigante exibe propaganda da Sterling Corp.
 
 ```
 [HOLOGRAMA gigante mostra Sterling Locke estilizado, sorrindo frio.]
