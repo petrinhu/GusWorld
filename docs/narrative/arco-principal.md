@@ -286,36 +286,36 @@ Combate começa.
 
 ## Endings: três variações knowledge-gated
 
-Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no local, Gus acompanha a Jaci ao vilarejo do Pelicano Branco no Retorno pós-clímax e depois volta pra casa). **Três variações** determinadas por **Knowledge Progression total no Diário do Gus** (não por escolhas binárias; é gradiente).
+Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no local, Gus acompanha a Jaci ao vilarejo do Pelicano Branco no Retorno pós-clímax e depois volta pra casa). No Retorno pós-clímax, em todos os endings, a Mariana ata o cordão de 89 nós no pulso da Jaci, e a foto antiga mostra que a conta era carinho. **Três variações** determinadas por **Knowledge Progression total no Diário do Gus** (não por escolhas binárias; é gradiente).
 
-### Bronze (Knowledge baixo, <40%)
+### Bronze (Knowledge baixo, abaixo de 50%)
 
 **Tom:** vitória amarga, sobrevivência apertada.
 
 - Sterling cai mas Patch-Zero quase escapa. Selagem parcial.
 - Várias perdas off-screen: Polis-Vermelha não consegue recuperação. Cidades-Gêmeas demoram a estabilizar. Vilarejo do Pelicano Branco perde sementes-relíquia.
-- Dante: morto ou dado como morto, conforme branching point #5.
+- Dante: morto ou dado como morto, conforme o branching #5.
 - Cena final: Gus na bancada, soldando. Mãe entra com chá. Janela: holografia Sterling apagou, mas neon ainda fraco. Sem som de pássaro mecânico.
 - Diário entry final: "Sinal anômalo detectado em [cidade-irmã não nomeada]." (Triple hook obrigatório.)
 
-### Prata (Knowledge médio, 40-80%)
+### Prata (Knowledge médio, 50% a 75%)
 
 **Tom:** vitória limpa, ainda melancólica.
 
 - Sterling cai. Patch-Zero selado (não destruído; coerência P2: caos irredutível na fronteira).
 - Polis-Vermelha começa recuperação lenta. Cidades-Gêmeas estabilizadas. Vilarejo seguro.
-- Dante: morto ou dado como morto, conforme branching point #5.
+- Dante: morto ou dado como morto, conforme o branching #5.
 - Cena final: Gus na bancada. Mãe entra. Janela: holografia Sterling apagou, neon de volta ao tom otimista. Som distante de pássaro mecânico (Catedrais Neo-Sylvania).
 - Diário entry final: "Sinal anômalo detectado em [cidade-irmã]." (Triple hook obrigatório.)
 
-### Ouro (Knowledge alto, >80%)
+### Ouro (Knowledge alto, 75% ou mais, com os gates por categoria de knowledge-gates §4.3)
 
 **Tom:** vitória plena, esperança fundada.
 
 - Sterling cai. Patch-Zero selado em laboratório controlado (não solto). Cooperação internacional ativa.
 - Cidades-irmãs salvas: Cidades-Gêmeas e Heliópolis-Nova se libertam de Sterling Corp em cascata pós-jogo. Polis-Vermelha em recuperação acelerada.
 - **Bonus epilogue (3-4 cenas adicionais):**
-  - Cena 1: vilarejo do Pelicano Branco em festival. Jaci com avó.
+  - Cena 1: vilarejo do Pelicano Branco em festival. Jaci com avó. Jaci, com o cordão no pulso, dá o primeiro nó num cordão novo de cipó e o entrega à criança mais nova do vilarejo, contando a mesma história ("cada nó é um inverno"). A Mariana olha e não diz nada: a tradição passou de mão.
   - Cena 2: Bento em catedral aberta ao público; primeira lição de Asmódico a uma criança.
   - Cena 3: Cauã + Linda fundando oficina mista nos Dutos.
   - Cena 4 (F128): Beatriz Pólvora (17, +1 ano timeskip) abre Escola de Asmódico aberta a não-membros da Ordem Recursiva, na Praça do Compilador da Periferia (escolha simbólica: tradição catedral encontra território cooperativo Era 2). Crianças da Periferia se inscrevem. Mestre Almagre passa, faz um sinal de aprovação com a cabeça (não fala; recuperou). Bento aparece um segundo no fundo, segurando o escudo-catedral, sorri pequeno. Duração 8-12 segundos, sem diálogo. Costura cross-arco Catedrais + Periferia; tradição flexível continua viva, não dogma.
