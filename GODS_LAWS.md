@@ -183,6 +183,8 @@ Do not delete the project's founding document before each one of the 28 items is
 
 Write code identifiers and comments in English and in `snake_case`, with no member prefix; on this point, this law overrides `CONTRACT.md` §5.1. Write the commit message in Portuguese. Do not translate into English a lore term with no honest translation (proper name, invented unit, constructed language).
 
+Os scripts de ferramenta anteriores à GW-22 na forma atual, `tools/security/commit_gate.py` e `tools/security/lei_zero_guard.py`, de agosto de 2026, ficam como exceção com identificadores e comentários em português; todo script novo nasce em inglês e em `snake_case`.
+
 ## GW-23
 
 Write GusWorld's version and tag as `vA.B.C.D`, in four components, as in GlintFx: the first for a compatibility break felt by the player, the second for a new compatible feature, the third for a fix and the fourth for a build with no code change. Create a tag or release only with the leader's explicit approval in context, even with the format fixed.
