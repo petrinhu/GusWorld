@@ -739,6 +739,11 @@ Cauã sits down next to him on the crate.
 ## DIALOGUE_CENA15_M3_N06_ELONGO
 Then sit properly, because this takes a while.
 
+### Inácia Berenger, Mercado da Sucata Honesta (D52)
+
+# decisão pendente do líder: fala nova do D52, com o texto em pt_br ainda em proposta a ratificar pelo líder; a forma em inglês do par mana e bateria também é decisão dele. Valor vazio cai para pt_br (contrato-i18n §3.2)
+## DIALOGUE_INACIA_BATERIA_N01_POUCOMANA
+
 ## §7. Errors + system messages
 
 ## ERROR_GENERIC

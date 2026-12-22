@@ -772,6 +772,15 @@ Cauã senta ao lado dele no caixote.
 ## DIALOGUE_CENA15_M3_N06_ELONGO
 Então senta direito, que é longo.
 
+### Inácia Berenger, Mercado da Sucata Honesta (D52)
+
+# proposta, a ratificar pelo líder: D52 (G26). Fala da Inácia no balcão sem
+# gate da barraca dela, fora da cena do faro (EE-23), quando o Gus põe na mesa
+# de chapa uma bateria de carga baixa; ensina sem explicar que mana e carga de
+# bateria são o mesmo recurso (C-16).
+## DIALOGUE_INACIA_BATERIA_N01_POUCOMANA
+Essa bateria tá com pouco mana. Põe pra carregar.
+
 ## §7. Errors + mensagens sistema
 
 ## ERROR_GENERIC
