@@ -73,7 +73,7 @@ Mapeamento sistemático de conflitos canon detectados via cross-validation deep-
 
 **Hipóteses:** clarividência narrativa esticada OU Bartolo desapareceu mais tarde.
 
-**RESOLVIDO (cascata F1-DL.REFAC):** dupla resolução. (1) Cronologia: Bartolo NÃO desapareceu -16; vazou o audit em -16, manteve perfil baixo por 4 anos e foi eliminado em **-12** (canon `timeline.md:114` + `lore-bible.md:571` + `factions`). A página 80 (gate Knowledge alta) pôde ser escrita até -12, quando Linda (nasc -12) já existia. (2) Subtexto: "Você sabe quem ela é" deixa de ser clarividência afetiva e passa a ser índice documental, Bartolo tinha acesso operacional, como engenheiro QA sênior Apex-Data, a relatório pré-natal de monitoramento de perfil genético-cognitivo de prole de funcionários-chave (nota canônica robusta em `in-world-docs.md` DD-017:745). Cross-ref `AUDIT-T3-CRONOLOGIA-V2` MD-T3v2 Validação OK (Bartolo DD-017 explicação Knowledge consistente).
+**RESOLVIDO (cascata F1-DL.REFAC):** dupla resolução. (1) Cronologia: Bartolo NÃO desapareceu -16; vazou o audit em -16, manteve perfil baixo por 4 anos e foi eliminado em **-12** (canon `timeline.md:114` + `lore-bible.md:571` + `factions`). A página 80 (gate Knowledge alta) é de -12, quando Linda (nasc -12) já existia. (2) Subtexto: "Você sabe quem ela é" fica como pista ambígua sobre o que Bartolo sabia da família Neumann; não há pasta pré-natal nem ligação da Linda com a Apex-Data (decisão do líder, 22/12/2026). Cross-ref `AUDIT-T3-CRONOLOGIA-V2` MD-T3v2 Validação OK (Bartolo DD-017 explicação Knowledge consistente).
 
 ---
 

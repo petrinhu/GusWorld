@@ -148,6 +148,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 | Signature | **Cronômetro Ressonante** (Cinético + Stream + Aliado) |
 | Família mágica | Cinético (gravitacional, inercial, compressivo, rotacional) |
 | Hook ambient | Sincroniza cronômetro de latão peitoral toda vez que entra em cena interna nova. |
+| Hábito | Veste a armadura de baixo para cima, sempre na mesma ordem: 18 minutos sozinho, 26 com o Cauã. |
 
 **Knowledge alta:**
 
@@ -155,6 +156,9 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 - Trauma anterior: testemunhou aos 7 anos a contaminação Patch-Zero da Catedral Menor de Atelaiá em -7. Hilário Tepenkov (Mestre-Aprendiz, 14 na época) morto. Bento sobreviveu por estar perto do escudo do Mestre-Hierofante Velhusto.
 - Linhagem direta: Atelaiá Chevalier (-115, codificador-mãe Asmódico) → 5 gerações → Aldebrando → Bento.
 - Aprendiz atual: Beatriz Pólvora (16, [[03-catedrais-neo-sylvania|bancada da Beatriz]]). Bento ensina enquanto ele próprio se forma.
+- Ofício Asmódico: nunca diz que uma peça "está pronta"; diz que "até hoje ela não recusou". A recusa para no dente exato da instrução errada; o emperro para em qualquer lugar.
+- Pra ele, recuo com espaços é um vazio que só se mede contando; por isso o Asmódico prefere a tabulação ([[comic-reliefs/cena-02-tabulacoes-vs-espacos|comic-reliefs cena 2]]).
+- Diz que já riu por fora uma vez. Não diz quando.
 - Sticky-note Bloco I: foreshadow F-022 ("o cronômetro perdeu 1 segundo, eu sei porque o meu também"), F-067 (Bento fala mais latim quando a Ordem está rachada).
 
 **Pulled quote (Gus em margem):** "ele anda lento mas a mecânica dele é a mais rígida do time. é teste de hipótese: previsibilidade ≠ lentidão."
@@ -186,7 +190,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 
 - Wound canônico: batida Sterling + FIR na casa Neumann em -8 (Linda tinha 4 anos). Toca-discos histórico apreendido. Pai **Otmar Neumann** (engenheiro analógico aposentado, 50) salvou agulha intacta antes da apreensão; entregou à filha. Pingente canônico.
 - Mãe **Brígida Neumann** (49), musicista (violão). Saúde frágil pós-batida. Hospeda versão antiga da Festa da Compilação ([[tradicoes-cultura]] §1).
-- Mentor: Padrinho Tiago Sevroski (55, coordenador atual Underground GusWorld City; saiu da aposentadoria pós-queda Polis-Vermelha em -2).
+- Mentor: Padrinho Tiago Sevroski (55, coordenador atual Underground GusWorld City; mentor dela desde a infância; voltou ao posto de coordenação pós-queda Polis-Vermelha em -2).
 - Operadora intermediária: Mara Bento (28, sub-célula norte, [[07-zona-do-silencio|Diário Linda]]) tem cópia partida em 3 pedaços do vinil "Última Frequência".
 - Sticky-note Bloco I: foreshadow F-051 (Linda toca agulha do pingente quando precisa de coragem), F-088 (sussurros de Polis-Vermelha na rádio analógica → escalation Patch-Zero).
 
@@ -255,9 +259,9 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 
 **Knowledge alta:**
 
-- Wound canônico: pais **Lia Vanderbist** (farmacêutica do Pelicano Branco) + **Solano Vanderbist** (mestre-herborista flamengo) mortos em -8 em "surto silencioso" do vilarejo. Causa oficial: anomalia botânica desconhecida. Causa real (ending Ouro): vetor experimental Sterling, testagem clandestina de bio-script DRE em vilarejo periférico. Jaci (3 anos) sobreviveu por estar em viagem com a avó Mariana.
+- Wound canônico: pais **Lia Vanderbist** (farmacêutica do Pelicano Branco) + **Solano Vanderbist** (plantador de origem flamenga) mortos em -8 em "surto silencioso" do vilarejo. Causa oficial: anomalia botânica desconhecida. Causa real (ending Ouro): vetor experimental Sterling, testagem clandestina de bio-script DRE em vilarejo periférico. Jaci (3 anos) sobreviveu por estar em viagem com a avó Mariana.
 - Avó: **Anciã Mariana Vanderbist** (89), líder informal Pelicano Branco. Mentora. Suspeita Sterling desde -8; nunca prova.
-- Linhagem direta: Anhuera Vanderbist (~-95, co-autora Pythia com Iremar Berenger) → Soraia → Mariana → Lia → Jaci.
+- Linhagem direta: Anhuera Vanderbist (~-95, co-autora Pythia com Iremar Berenger) → Soraia (avó de Mariana) → Mariana → Lia → Jaci.
 - Sticky-note Bloco I: foreshadow F-029 (Jaci nota cor errada em folha biolúmen 3 settings antes da chegada ao vilarejo → escalation Patch-Zero), F-118 (rivalidade amigável com Vivendel Berenger, 14, [[08-selve-profunda|Selve Profunda §6]]).
 - NPCs satélite: **Helena Sirinhaém** (50, herborista júnior aliada). **Bito Caldeira** (60, prefeito informal). **Tatauín Branca** (22, caçadora-coletora). **Vivendel Berenger** (14, bio-hacker Pythia rival amigável).
 
@@ -271,7 +275,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 
 ### 2.1 Sterling Locke: Antagonista absoluta
 
-> *Visual stub (1º contato, holograma propaganda Praça da Compilação):* silhueta monolítica corporativa. Monóculo angular cromado com laser vermelho `#FF0000`. Sem face visível na primeira aparição (cabeça cortada pelo enquadramento holográfico). Bullet em margem: "ele aparece só holograma até o ato 3. propaganda padrão. voz lisa. nada de subtexto. ele NÃO é como o Vorto."
+> *Visual stub (1º contato, holograma no Setor Mirage, ato 2; no ato 1 só há propaganda corporativa sem o rosto dele):* silhueta monolítica corporativa. Monóculo angular cromado com laser vermelho `#FF0000`. Sem face visível na primeira aparição (cabeça cortada pelo enquadramento holográfico). Bullet em margem: "ele aparece só holograma até o ato 3. propaganda padrão. voz lisa. nada de subtexto. ele NÃO é como o Vorto."
 >
 > *Visual médio (~50% campanha):* esboço mais ousado, Gus tentou rosto inteiro. Refez 4 vezes. Margem: "o monóculo dele não é acessório. é implante. Locke Core. (li nas notas do Bento, ele leu no diário do pai dele.)"
 >
@@ -295,11 +299,11 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 
 - Backstory: acadêmico dissidente que escolheu predação **por convicção, não por trauma** (anti-paternalismo declarado, [[factions]] §1 "não fazer"). Tese DRE rejeitada pela academia C-Arcane em -25. Migrou setor privado. Canibalização 3 conglomerados em sequência: Apex-Data Systems (-19), Nexus-Cloud (-15), Core-Synth Bio-Tech (-12). Consolidou Sterling Corp em -12.
 - Tese: "compilação é submissão ao hardware". Solução: máquina virtual universal interpretada que reescreve sintaxe em runtime. Lucro via licenciamento de "natureza on-demand" via Operação GRE (Global Runtime Environment).
-- Liberou Patch-Zero achando que controlava. Falhou. Finge publicamente que não existe ("comportamentos emergentes inesperados").
+- Achou Patch-Zero em -3 e tentou domar. Falhou: o escape de -0.25 foi acidente. Finge publicamente que não existe ("comportamentos emergentes inesperados").
 - Tenentes nomeados: **Diretora Octávia Penedo** (55, Contenção, falhou Patch-Zero, [[entries-docs-descobriveis|doc 14]]); **Diretor Theodoro Calveri** (52, Aquisições); **Diretora Solange Vix** (46, Imagem Pública, [[entries-docs-descobriveis|doc 12]]).
 - Sticky-note Bloco I: foreshadow F-002 (logo Sterling em todo poste do ato 1; propaganda saturada), F-040 (saudação "runtime estável" repetida 7x antes do reveal), F-110 (Locke Core mencionado em diário Aldebrando Chevalier, [[entries-docs-descobriveis|doc 9]]).
 
-**Pulled quote (Gus, primeira margem, ato 1):** "ele fala 'continue' em loop a cada 4 minutos. é áudio diegético. o áudio é a propaganda. a propaganda é o que ele acha que o mundo deve ser: continuar sem questionar."
+**Pulled quote (Gus, primeira margem, 1ª visita ao Setor Mirage):** "ele fala 'continue' em loop a cada 4 minutos. é áudio diegético. o áudio é a propaganda. a propaganda é o que ele acha que o mundo deve ser: continuar sem questionar."
 
 **Pulled quote (Gus, margem ato 3):** "ele não tem infância sofrida. (perguntei ao Velhusto.) ele escolheu isso. tem 25 anos de tese DRE pra provar."
 
@@ -392,7 +396,7 @@ Tabela operacional canônica. Cada NPC tem entry-stub no Diário após **convers
 
 | Nome | Idade | Setting home | Função | Hook ambient resumido | Knowledge gate / cross-ref |
 |---|---|---|---|---|---|
-| **Seu Bertoldo Caím** | 62 | [[01-cidade-cyber-gotica|Núcleo Metropolitano]] | técnico aposentado Era 2; banco fixo da Praça da Compilação 7h-9h | "vocês não viram a Lin Tórun assinar a placa, vocês não sabem o que é nostalgia." | Aliado passivo. Knowledge baixa: 1 hook. Média: 3 hooks (nomes engenheiros Era 2). Alta: leitura placa cripto-glífica sob asfalto, 7 nomes que ninguém lê. Cross-ref [[entries-mapas-timeline|Mapa 1]]. |
+| **Bertoldo "Platão" Caím** | 62 | [[01-cidade-cyber-gotica|Núcleo Metropolitano]] | técnico aposentado Era 2; banco fixo da Praça da Compilação 7h-9h; "Seu Bertoldo" no 1º encontro, "Platão" quando o bairro o chama | "o bairro conta que a Lin Tórun assinou a placa. ninguém aqui viu, nem eu. nostalgia é isso, moço." (numa revisita, nunca no 1º encontro) | Aliado passivo. Knowledge baixa: 1 hook. Média: 3 hooks (nomes engenheiros Era 2). Alta: aponta a placa cripto-glífica Era 1 sob o asfalto, 7 nomes que ninguém lê (não é a placa dos 4 engenheiros). Cross-ref [[entries-mapas-timeline|Mapa 1]]. |
 | **Vanda do Café** | 47 | [[01-cidade-cyber-gotica|Núcleo Metropolitano]] | vendedora itinerante café-de-neurônio | "o moço do 6º andar dali fica até as 2 da manhã. aquilo não é trabalho, é saudade." (refere a Gargi) | Vetor fofoca. Cobra 3 créditos por café. |
 | **Patrulheiro Donato Fox** | 28 | [[01-cidade-cyber-gotica|Mercado da Sucata]] | patrulha FIR fixa, não-violento casual | "Sterling diz isso, Sterling diz aquilo. eu só quero o turno acabar." | NPC ambíguo do regime. Foreshadow Vitória Marquês ([[factions]] §3). |
 | **Aprendiz Beatriz Pólvora** | 16 | [[03-catedrais-neo-sylvania|Catedrais Neo-Sylvania]] | aprendiz atual de Bento, bancada anexa | Engrenagens semiacabadas, caderno em latim de aprendiz. Bento corrige em margem ("respira antes do compasso, B."). | Sub-quest pós-arco Bento: ajudar Beatriz a terminar primeiro projeto autônomo. |
@@ -415,7 +419,7 @@ Tabela operacional canônica. Cada NPC tem entry-stub no Diário após **convers
 | **Anciã Mariana Vanderbist** | 89 | [[08-selve-profunda|Pelicano Branco]] | avó Jaci; líder informal vilarejo; lê Selve | Sabe ler Selve há décadas | Mentora cautelosa (não toma protagonismo). Suspeita Sterling desde -8. |
 | **Bito Caldeira** | 60 | [[08-selve-profunda|Pelicano Branco]] | prefeito informal vilarejo ([[comic-reliefs/homenagens-diegeticas|comic-reliefs EE-14]]) | Decisões coletivas passam por ele formalmente; substância vem da Anciã | NPC pacífico. |
 | **Tatauín Branca** | 22 | [[08-selve-profunda|Pelicano Branco]] | caçadora-coletora veterana; conhece Selve Profunda | "se você ver a copa parar de respirar, você não estava na floresta. estava no que ela não é." | Aliada útil. Sub-quest navegação Pântano. |
-| **Vivendel Berenger** | 14 | [[08-selve-profunda|Pelicano Branco]] | bio-hacker Pythia rival/aliado de Jaci | Competição amigável síntese antídoto | Jaci comenta "perdão de ponto-e-vírgula" ([[comic-reliefs/cena-02-tabulacoes-vs-espacos|comic-reliefs cena 2]]). Recompensa token Pythia composto. |
+| **Vivendel Berenger** | 14 | [[08-selve-profunda|Pelicano Branco]] | bio-hacker Pythia rival/aliado de Jaci | Competição amigável síntese antídoto | Jaci comenta "Pythia perdoa o erro. Mas Pythia também pede pra você recontar." ([[vozes-party]], guia da Jaci). Recompensa token Pythia composto. |
 
 **Notas operacionais:**
 
@@ -447,7 +451,7 @@ Cada facção tem ficha visual + texto. Knowledge cresce em 3 estados como nos c
 | Setting onde dominam | Cúpula Sterling + Tetra-Torre Janelarum + presença holográfica cross-cidade |
 | Knowledge baixa | "logo em todo poste. propaganda em loop a cada 4 minutos." |
 | Knowledge média | "monolítico. Vorto reporta. Adila tem contrato comercial. Octávia falhou Patch-Zero." |
-| Knowledge alta | "predação por convicção (-25 tese). Locke Core neural cortical. GRE = plano canônico. liberou Patch-Zero achando que controlava." |
+| Knowledge alta | "predação por convicção (-25 tese). Locke Core neural cortical. GRE = plano canônico. achou Patch-Zero em -3, tentou domar, falhou. o escape foi acidente." |
 
 ### 4.2 Ordem Recursiva
 
@@ -549,7 +553,7 @@ Cada facção tem ficha visual + texto. Knowledge cresce em 3 estados como nos c
 | Slogan | "Quem escuta, escuta tudo. Quem fala demais, é ouvido por todos." |
 | Knowledge baixa | "antenas mortas. silêncio. dois dedos na orelha (cumprimento)." |
 | Knowledge média | "células descentralizadas. rádio analógica cifrada (Óxido sônico). -50 Batida Casa das Antenas. Última Frequência canônica." |
-| Knowledge alta | "-16 audit Apex-Data preservado ([[entries-docs-descobriveis|doc 5]]). -2 Polis-Vermelha cai, Tiago sai aposentadoria. transmissões fragmentadas residuais." |
+| Knowledge alta | "-16 audit Apex-Data preservado ([[entries-docs-descobriveis|doc 5]]). -2 Polis-Vermelha cai, Tiago volta à coordenação. transmissões fragmentadas residuais." |
 
 ### 4.7 Dutos Infernais (comunidade descentralizada juvenil)
 

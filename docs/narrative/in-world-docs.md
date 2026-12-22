@@ -231,9 +231,9 @@ Data: [REDATADO]
 
 **Tipo:** bilhete manuscrito, encriptado em Óxido. ~30 palavras decifradas.
 **Autor:** Padrinho Tiago (coordenador atual Underground).
-**Data:** ano -1 (entregue à Linda quando ela assume liderança da célula jovem).
-**Onde se encontra:** envelope selado pendurado dentro da jaqueta de couro da Linda. Linda nunca decifrou (Óxido alto nível além da capacidade dela). Gus pode decifrar durante arco Linda se interage com terminal específico em Zona do Silêncio.
-**Função:** reveal pessoal Linda (sobre quem é Tiago realmente); profundidade do mentor distante.
+**Data:** ano -1 (escrita quando ela assume a liderança da célula jovem, aos 11; o Tiago a entrega à Linda no fim da Noite Calada, no arco dela).
+**Onde se encontra:** envelope selado que a Linda guarda dentro da jaqueta de couro depois da Noite Calada. A cifra é de um nível acima do que ela decifra (ela chegou ao nível três do Tiago aos 11). Gus pode decifrar durante arco Linda se interage com terminal específico em Zona do Silêncio.
+**Função:** reveal pessoal Linda (sobre quem é Tiago realmente); profundidade do mentor que a acompanha desde a infância.
 
 **Versão cifrada original:**
 ```
@@ -251,23 +251,23 @@ Tu vais coordenar. Vais errar. Vais corrigir.
 A célula não é tua. A célula é da próxima geração que tu
 vais formar.
 
-Eu te peguei do chão da Brígida em -8 enquanto teu pai
-chorava no quarto. Tu não chorou.
+Em -8 eu não estava lá. Teu pai me contou: a Brígida
+chorou, ele não brigou. Tu não chorou.
 
-A agulha do teu pingente atravessou a casa antes do
-toca-discos cair. Atravessará tudo se tu deixar.
+A agulha do teu pingente atravessou a casa antes de
+levarem o toca-discos. Atravessará tudo se tu deixar.
 
                                               Tio T.
 ```
 
-**Subtexto:** Tiago revela que estava presente na batida que destruiu o toca-discos da família Neumann. Era ele que ajudou Otmar a salvar a agulha. Linda lembra vagamente do "tio que veio depois". Vínculo pré-arco confirmado.
+**Subtexto:** Tiago não estava na batida que apreendeu o toca-discos da família Neumann; sabe dela pelo que o Otmar contou. O reveal é a primeira linha: o mentor que a acompanha desde a infância se assume pai-figura sem ser pai. Vínculo pré-arco confirmado.
 
 ---
 
 ## Documento 7 — *Fragmentos do Antigo Diário da Selve*
 
 **Tipo:** códice em pergaminho biomaterial, parcial. Linguagem: dialeto pré-Asmódico decifrável por cruzamento C-Arcane + Pythia.
-**Autor:** linhagem coletiva Vanderbist materna (passado oralmente, transcrito por **Soraia Vanderbist**, bisavó da Jaci, em ano -45).
+**Autor:** linhagem coletiva Vanderbist materna (passado oralmente, transcrito por **Soraia Vanderbist**, trisavó da Jaci, em ano -45).
 **Data:** transcrição ano -45; conteúdo oral data de séculos antes.
 **Onde se encontra:** baú lacrado na cabana da Anciã Mariana, Pelicano Branco. Jaci entrega a Gus no arco dela (sub-beat Sho), Mariana autoriza.
 **Função:** lore-expansão Selve (visão Pelicano Branco); foreshadow Patch-Zero (ancestral observava sinais).
@@ -293,8 +293,7 @@ esquece. Esse lugar pulsa. Sempre pulsou.
 
 [FRAGMENTO 47 — Estação Quente, lua cheia]
 
-Hoje a Lia trouxe o pequeno Solano de visita. Casaram
-ontem. Vão morar aqui. Estão felizes.
+Hoje a Lia trouxe o pequeno Solano de visita.
 
 Eu olhei pro Solano e vi um homem que ainda não sabe
 porque veio. Mas a Lia sabe.
@@ -711,7 +710,7 @@ conhece.' Dante não entendeu. Vai entender depois.
 
 **Tipo:** caderno técnico padrão Apex-Data Systems (capa rígida, papel pautado em quadrículas Engenharia). ~80 páginas escritas; legível.
 **Autor:** Bartolo Penkin (engenheiro QA sênior Apex-Data; vazou o audit do doc 5 em -16, manteve perfil baixo por 4 anos, desapareceu em -12).
-**Data:** ano -18 a -16.
+**Data:** ano -18 a -16; a página 80, em -12.
 **Onde se encontra:** porão da casa antiga dos Penkin, Periferia Industrial. Casa atualmente habitada por Mateus Penkin (sobrinho, fofoqueiro). Mateus permite acesso ao porão se Gus traz item específico (favor: peça de hardware Era 2 raro, recuperável em sub-quest cruzada Underground).
 **Trigger:** sub-quest sequencial pós-coleta do doc 5. Mateus comenta "o tio escreveu coisa que ele não vazou" se Gus mostra que tem o audit. Gate: Knowledge média (favor sub-quest); Knowledge alta destrava nota final marginal (a página 80, abaixo).
 **Função:** atribui retroativamente o doc 5 a Bartolo Penkin (canon, lore-bible §13 já confirma hipótese; este doc consolida via física); humaniza Bartolo (não é só nome em rodapé); estabelece vínculo prévio entre Padrinho Tiago e Bartolo. Cross-link: F036 (autor identificado), F074 (caixa zinco modelo Penkin/Berenger/Alencar = preservação Era 2 padronizada).
@@ -742,7 +741,7 @@ Você sabe quem ela é.
                                                   Bart.
 ```
 
-**Subtexto:** "cuida da Linda quando ela tiver idade" antecede em 8 anos o doc 6 (carta cifrada de Tiago a Linda). Knowledge alta retroativa permite player conectar: Tiago herdou a tutela emocional de Linda de Bartolo, não por acaso. "Você sabe quem ela é" deixa pista ambígua sobre o que Bartolo sabia da família Neumann e nunca disse. Sub-quest pós-DD-005 abre a leitura; Knowledge alta destrava a página 80 (a página existe mas o caderno parece terminar na 78 sem o gate). Coerência canônica retroativa (Knowledge alta cruza com [[timeline]]:113): Bartolo, como engenheiro QA sênior Apex-Data até -16, mantinha acesso operacional a relatório interno do laboratório de análise familiar, anterior ao nascimento de Linda em -12; o nome dela aparece em pasta pré-natal de monitoramento de perfil genético-cognitivo de prole de funcionários-chave, arquivada sob código de cliente externo cuja contraparte Bartolo não nomeia no diário. "Você sabe quem ela é" deixa de ser ambíguo afetivo e passa a ser índice documental: Bartolo sabia, com quatro anos de antecedência ao nascimento, que Linda estaria sob ficha aberta antes mesmo do primeiro choro.
+**Subtexto:** "cuida da Linda quando ela tiver idade" antecede em 11 anos o doc 6 (carta cifrada de Tiago a Linda). A página 80 é de -12, o ano em que a Linda nasce e o Bartolo desaparece. Knowledge alta retroativa permite player conectar: Tiago herdou a tutela emocional de Linda de Bartolo, não por acaso. "Você sabe quem ela é" deixa pista ambígua sobre o que Bartolo sabia da família Neumann e nunca disse. Sub-quest pós-DD-005 abre a leitura; Knowledge alta destrava a página 80 (a página existe mas o caderno parece terminar na 78 sem o gate).
 
 ---
 
@@ -888,7 +887,7 @@ contem pra Jaci quando ela puder ouvir.
                                             Sol.
 ```
 
-**Subtexto:** página 22 mostra Solano colocando Jaci em segurança 1 noite antes de morrer — paralelo direto com o bilhete final de Davi (doc 13), o pai/irmão que sabe e protege antes de cair. "Veio de cima" é a única vez em toda a documentação canônica de Pelicano Branco em que o vetor é nomeado em texto (mesmo sem identificar Sterling por nome). Bonus epilogue Ouro: Jaci replanta a fileira do feijão na mesma distância do leito que Solano havia anotado.
+**Subtexto:** página 22 mostra Solano colocando Jaci em segurança: ela dorme aquela noite na casa da Mariana e, no dia seguinte, sai com a avó na viagem ao Vilarejo do Pelicano Roxo (dois dias de marcha), onde a notícia as alcança. Paralelo direto com o bilhete final de Davi (doc 13), o pai/irmão que sabe e protege antes de cair. "Veio de cima" é a única vez em toda a documentação canônica de Pelicano Branco em que o vetor é nomeado em texto (mesmo sem identificar Sterling por nome). Bonus epilogue Ouro: Jaci replanta a fileira do feijão na mesma distância do leito que Solano havia anotado.
 
 ---
 
@@ -1032,9 +1031,9 @@ qualquer coisa em si mesmos.
 
 | Ato | Docs descobríveis (gate) | Notas |
 |---|---|---|
-| **Ato 1** | 12 (Setor Mirage), 4 (panfleto público), 1 (átrio Cúpula — fragmento público), 18 (folheto Lin Tórun no sebo da Praça do Compilador), 19 (caderneta Gargi — começa acessível, 3 retornos destrava) | Setup; Knowledge ainda baixa. Doc 18 ancora tom Era 2; doc 19 ancora safe base. |
+| **Ato 1** | 4 (panfleto público), 1 (átrio Cúpula — fragmento público), 18 (folheto Lin Tórun no sebo da Praça do Compilador), 19 (caderneta Gargi — começa acessível, 3 retornos destrava) | Setup; Knowledge ainda baixa. Doc 18 ancora tom Era 2; doc 19 ancora safe base. |
 | **Ato 2 — Arco Cauã** | 2, 9 | Caixa zinco apartamento Berenger. |
-| **Ato 2 — Arco Iara** | 4 (versão decifrada) | Iara decifra a versão original conhecida. |
+| **Ato 2 — Arco Iara** | 4 (versão decifrada), 12 (holograma do Setor Mirage, na primeira visita) | Iara decifra a versão original conhecida. O doc 12 vem da primeira visita ao Mirage, onde o Sterling aparece em holograma pela primeira vez. |
 | **Ato 2 — Arco Bento** | 3 (diário Atelaiá), 10 (tratado anônimo), 22 (tábua São Vargas — puzzle remontagem) | Biblioteca Velhusto + biblioteca pública + ruínas Catedral Menor. |
 | **Ato 2 — Arco Linda** | 5 (Apex-Data audit), 6 (carta Tiago), 11 (pichações Polis-Vermelha — Ouro), 17 (diário Bartolo — pós-doc 5) | Underground entrega gradualmente. Doc 17 atribui audit. |
 | **Ato 2 — Arco Dante** | 8 (memorando FIR — Ouro ou pós-reveal), 16 (caderno Salviano — sub-quest arco Dante) | Knowledge alta destrava 8 antes do reveal; 16 humaniza Salviano. |

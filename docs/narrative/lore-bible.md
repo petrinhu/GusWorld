@@ -282,6 +282,12 @@ Asmódico é **a linguagem analógica de Neo-Sylvania**. Roda em relojoaria de l
 - Cada habilidade tem ciclo próprio (cronômetro físico no peitoral; ver spec Bento).
 - Não é flexível como C-Arcane. É **previsível, rígido e firme**.
 
+**Ofício:**
+
+- O ofício nunca diz que uma peça "está pronta". Diz que "até hoje ela não recusou".
+- A recusa para no dente exato da instrução errada; o emperro para em qualquer lugar.
+- Recuo com espaços é um vazio que só se mede contando; por isso o Asmódico prefere a tabulação. É a raiz da guerra santa da Cena 2 entre o Gus e o Bento (`comic-reliefs/cena-02-tabulacoes-vs-espacos.md`).
+
 **Justificativa de pillar:** relógio mecânico é state machine, só substrato diferente. Asmódico segue Pillar 2 ("sistema formal computável"); apenas opera em latão e mola em vez de silício. Drama interno party: Asmódico é tese rival ao C-Arcane do Gus. Atrito narrativo (ver `comic-reliefs/cena-02-tabulacoes-vs-espacos.md`, "Tabulações vs Espaços", e `comic-reliefs/cena-08-comentarios-em-latim.md`, "Comentários em Latim").
 
 ### 7.10 Glossário terminológico (sem "runa")
@@ -362,7 +368,7 @@ Em zonas infectadas, o shader Perlin que rege flora/fauna **glitcha visualmente*
 
 ### 8.4 Relação com Sterling
 
-Sterling **liberou Patch-Zero achando que controlava**. Quando percebeu que não controla, tentou contenção massiva. Falhou. Agora finge publicamente que Patch-Zero não existe ("comportamentos emergentes inesperados"; ver `comic-reliefs/cena-06-bug-declarado-feature.md`).
+Sterling Corp **achou Patch-Zero em -3** e tentou domá-lo. Não conseguiu: o escape de -0.25 foi acidente, e a contenção massiva que veio depois também falhou. Agora finge publicamente que Patch-Zero não existe ("comportamentos emergentes inesperados"; ver `comic-reliefs/cena-06-bug-declarado-feature.md`).
 
 Patch-Zero **odeia** Sterling especificamente. Sterling tentou capturar e domesticar; Patch-Zero não esquece. Em diálogos com Gus, Patch-Zero refere a Sterling como "o que tentou nos enjaular". Plural deliberado.
 
@@ -479,12 +485,12 @@ Hospital cobra crédito por cura rápida (Pillar 4 / hospital + economia). Cura 
 
 - **-150**: Primeira linha C-Arcane compilada. Festa da Compilação anual ([[tradicoes-cultura]] §1).
 - **-115**: Asmódico codificado formalmente. **Mestre Atelaiá Chevalier** (ancestral direto Bento, 5 gerações antes) é codificador-mãe.
-- **-110**: Óxido desenvolvido. **Engenheira-mãe Tamara Neumann** (ancestral materna direta Linda).
+- **-110**: Óxido desenvolvido. **Engenheira-mãe Tamara Neumann** (ancestral direta da Linda, pelo lado do pai).
 - **-100**: Tomo da Pilha Sobrecarregada nasce. Documentação coletiva canônica.
 - **-95**: Pythia desenvolvida em parceria **Iremar Berenger + Anhuera Vanderbist** (ancestrais de Cauã e Jaci).
 - **-80**: *Tragédia da Catedral Menor de São Camilo.* 17 mestres morrem em uma noite por contaminação anomalia. Atelaiá Chevalier registra em diário pessoal (preservado até hoje; ver [[in-world-docs]] doc 3). Protocolo "Selagem Asmódica" criado em resposta. Trauma fundador Ordem Recursiva.
 - **-50**: Federação Industrial de Reciclagem (FIR) fundada como cooperativa de boa-fé.
-- **-45**: Vilarejo do Pelicano Branco formalizado. **Anciã Soraia Vanderbist** (bisavó Jaci) lidera.
+- **-45**: Vilarejo do Pelicano Branco formalizado. **Anciã Soraia Vanderbist** (trisavó Jaci) lidera.
 - **-45**: Tratado anônimo *Sobre o Comportamento Emergente dos Padrões Fechados* publicado em rede acadêmica clandestina. Atribuído hipoteticamente à **Verônica Atelaiá** (descendente Atelaiá Chevalier; última grande pensadora pré-Sterling). Teorizou Patch-Zero 42 anos antes da localização Sterling em -3 (ver [[in-world-docs]] doc 10). Ignorada na época.
 - **-40**: Underground do Silêncio surge informalmente.
 - **-35**: Cult Mirage surge como movimento artístico genuíno. Co-fundadora **Sonja Murmúrio** (mãe biológica da futura hierofante manipuladora Adila).
@@ -506,7 +512,7 @@ Hospital cobra crédito por cura rápida (Pillar 4 / hospital + economia). Cura 
 - **-6**: **Adila Murmúrio** consolida tutela administrativa plena Cult Mirage pró-Sterling (passa de Hierofante nominal a operacional plena). Sonja Murmúrio, morta em -34 aos 33 anos (canon timeline:86 + CHARS:82 + factions:505), deixa o vínculo materno operando há vinte e oito anos como ausência calibrada.
 - **-5**: **Dante (8 anos) recrutado por Diretor Cassiano Vorto da FIR.** Aliciamento canônico começa.
 - **-3**: Sterling Corp localiza bug primordial Patch-Zero. Tentativa de captura. Falha parcial. **Catedral Menor de São Vargas saqueada** por Sterling Corp. Mestres **Ardenia Falke** e **Cândido Rui** desaparecem. Wound institucional Ordem Recursiva.
-- **-2**: Cross-contamination via amostra Polis-Vermelha. **Polis-Vermelha cai.** **Padrinho Tiago** sai da aposentadoria.
+- **-2**: Cross-contamination via amostra Polis-Vermelha. **Polis-Vermelha cai.** **Padrinho Tiago** volta ao posto de coordenação do Underground.
 - **-1**: **Iara deserta do Cult Mirage** aos 11 anos.
 - **-0.5**: **Aldebrando Chevalier (pai Bento) morre** na Catedral Menor de Atelaiá, durante Vigília restrita de doze mestres: interferência ressonante calibrada que a Sterling Corp introduziu na câmara central para silenciá-lo, depois que ele descobriu o rastro precoce da corporação em cripto-glifo Era 1 profundo (na mesma operação morrem Felippe Garante e três ou quatro mestres pró-Sterling; os demais sobrevivem). Registro oficial: queda em ruína. Eliminação real atribuída a contrato Sterling Corp não verbalizado em fólio público. Diário pessoal de Aldebrando preservado por Velhusto, entregue a Bento três meses antes do início do jogo.
 - **-0.25 (3 meses antes)**: **Patch-Zero escapa do laboratório central Sterling.** Catalyst macro.
@@ -521,7 +527,7 @@ Personagens secundários canônicos com peso narrativo no arco principal ou side
 
 - **Anciã Mariana Vanderbist** (89), avó da Jaci. Líder informal Pelicano Branco. Lê Selve. Mentora cautelosa (não toma protagonismo).
 - **Mestre-Hierofante Velhusto** (70), líder Ordem Recursiva. Mentor distante Bento. Apoia tradicionalistas contra Sterling. Perdeu 3 aliados próximos no processo.
-- **Padrinho Tiago** (55), coordenador atual Underground em GusWorld City. Mentor distante Linda. Engenheiro telecom aposentado que voltou ao serviço.
+- **Padrinho Tiago** (55), coordenador atual Underground em GusWorld City. Mentor da Linda desde a infância dela. Engenheiro telecom; aposentado só do posto de coordenação, ao qual voltou em -2.
 - **Inácia Berenger** (45), mãe Cauã. Técnica QA ex-Apex-Data. Vive contida. Sabe mais do que conta. Guarda documentos comprometedores de Davi.
 - **Gargi Vance** (43), mãe Gus. Técnica de bancada eletrônica. Trabalha em casa. Safe-base canônica Gus. Personagem âncora emocional, ofuscada deliberadamente (não toma protagonismo).
 - **Pyotor Vance** (46), pai Gus. Médico-cyber itinerante (medicina + bioengenharia + bioeletrônica + eng robótica + implantes) em rotação fronteira-Selve atendendo vilarejos pós-Êxodo (Pelicano Branco, Garça-Preta-Nova, Caracará-Cinza, Sabiá-de-Bronze). Hobby: programação. Separado amigavelmente de Gargi desde Gus aos 6 anos (ano -5). Cartas raras (3-4 no jogo total).
@@ -537,7 +543,7 @@ Personagens secundários canônicos com peso narrativo no arco principal ou side
 - **Diretor Cassiano Vorto** (50), cabeça FIR em GusWorld City. Vassalo direto Sterling. Handler de Dante. Fala doce, frieza mafiosa. Vilão funcional (sem tese filosófica; só interesse). Mini-boss possível arco Cauã ou Dante.
 - **Hierofante Adila Murmúrio** (40), líder facção pró-Sterling Cult Mirage. Manipuladora canônica Iara. Carismática, sedutora. Mini-boss arco Iara.
 - **Octávia Penedo** (55), Diretora Departamento de Contenção Sterling Corp. Subordinada direta Sterling. Falha operacional com Patch-Zero ([[in-world-docs]] doc 14). Não aparece pessoalmente em combate; aparece por holograma em arco Bento ou ato 3.
-- **Theodoro Calveri** (52), Diretor de Aquisições Sterling Corp. Autor canônico da engenharia financeira que destruiu cooperativa Alencar em -8 e oficina Neumann no mesmo ano, mais 12 operações similares. Assinatura "deprecação eficiente, sem overhead emocional" (ver [[in-world-docs]] DD-016).
+- **Theodoro Calveri** (52), Diretor de Aquisições Sterling Corp. Autor canônico da engenharia financeira que destruiu cooperativa Alencar em -8, mais 12 operações similares. Assinatura "deprecação eficiente, sem overhead emocional" (ver [[in-world-docs]] DD-016).
 - **Solange Vix** (46), Diretora de Imagem Pública Sterling Corp. Roteirista da holografia corporativa. Autora canônica de 14 campanhas Sterling em 13 anos (inclui "Sustento Eficiente, Cidadania Tranquila"). Nunca aparece em pessoa, em holograma ou em voz.
 - **Sub-Diretor de Distrito FIR (3 outros)**, coronéis regionais FIR. Não nomeados in-game canonicamente; podem ser introduzidos em sidequest ato 2.
 - **Hierofantes Cult Mirage subordinados (3 menores):** **Cleomir Vasta**, **Tâmela Brida**, **Otoniel Rens**. Pró-Sterling. Subordinados Adila. Aparecem em cena coletiva festival Mirage.

@@ -51,7 +51,7 @@ Aniversário da primeira linha C-Arcane compilada com sucesso (ano -150). Equipe
 
 Sterling Corp comprou o evento principal há 8 anos. Mudanças:
 
-- **Holograma Sterling** no palco central. Pronunciamento ao vivo dele (uma das únicas aparições públicas anuais).
+- **Holograma Sterling** no palco central. Pronunciamento ao vivo dele (uma das únicas aparições públicas anuais). No jogo, o rosto dele só aparece se a Festa cair depois da primeira visita ao Setor Mirage; antes disso, o palco mostra propaganda corporativa sem o rosto dele.
 - **Distribuição gratuita de Janelarum infantil:** versão "educativa" do sistema operacional. Cooptação de geração.
 - **Bolo-de-bit corporativo:** versão Sterling Corp tem 32 partes (4x8, alusão a versão "mais avançada"). Crítica popular: "tem 32 partes e a gente come 8".
 - **Discurso da Pilha** ainda acontece, mas em palco lateral menor. Manifestação simbólica de continuidade comunitária.
@@ -66,7 +66,7 @@ Sterling Corp comprou o evento principal há 8 anos. Mudanças:
 
 ### No jogo
 
-- Possível trigger ambient ato 1 se jogo começa em agosto.
+- Possível trigger ambient ato 1 se jogo começa em agosto; no ato 1, o palco central mostra só propaganda corporativa, sem o rosto do Sterling.
 - NPCs comentam ("amanhã é Compilação, vai chover de drone").
 - Bolo-de-bit pode aparecer como item consumível (cura HP modesta + buff temporário de Knowledge: recompensa por participar).
 

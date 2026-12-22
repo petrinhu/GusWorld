@@ -395,12 +395,13 @@ Falas novas reutilizáveis, mesmo registro (sobrecarga sem drama):
 
 ### 6. Não fazer
 
-- Não estética "menina sombria mística". Jaci é técnica, não onírica; heterocromia é prótese, não simbolismo (herdado de `jaci-proxy.md`).
+- Não estética "menina sombria mística". Jaci é técnica, não onírica; heterocromia é resultado de correção de retina, sem prótese, não simbolismo (herdado de `jaci-proxy.md`).
 - Não vampire vibe (pele alva é genética, não goth).
 - Não maternal forçada: ela cuida porque sabe, não porque "menina sempre cuida" (herdado de `jaci-proxy.md`).
 - Não morte-dos-pais dramatizada: trauma é seed silente, nunca centro de monólogo (herdado de `jaci-proxy.md`).
 - Não deixar a filosofia de velocidade do Cauã vazar pra fala da Jaci: ela NUNCA diz "conserto depois", sempre reconta antes.
 - Não gritar em combate, mesmo em emergência: contraste absoluto com o calor gritado do Cauã; a urgência dela sobe em precisão, nunca em volume.
+- Não ler a caixa alta da Cena 9 (`comic-reliefs/cena-09-off-by-one.md`, "NÃO É OFF-BY-ONE.") como grito: é ênfase em voz firme.
 - Não verbalizar o subtexto Jaci x Gus em NENHUMA circunstância (ver "linha que não se cruza", §3.2); na dúvida, cortar.
 - Não deixar o emoji virar hábito de toda fala (poluição visual); a regra de raridade do §5 é rígida.
 - Não deixar outro personagem comentar ou perceber o subtexto (mata a sutileza, vira shipping ou triângulo, violando `party.md`).
@@ -589,6 +590,8 @@ Regra de voz: ao contrário do Cauã (o bordão SOME, silêncio total) e da Jaci
 - Não traduzir o latim litúrgico em nenhuma das duas línguas (regra bilíngue a); e não inventar latim novo fora deste guia sem revisão, dado que são cunhagens de vocabulário de canon (§4, já aprovadas em 2026-07-18).
 - Não deixar o sinal do compilador virar tique de toda fala grave: reservado, com peso, não decorativo.
 - Não gritar em combate nem em momento pesado: contraste absoluto com o Cauã; sob dano crítico a voz do Bento não sobe, ela simplesmente não se move (§2).
+- Não dizer que uma peça "está pronta": no ofício do Asmódico se diz "até hoje ela não recusou".
+- Não banalizar o riso: o riso do Bento é contido (§3, B6); ele já riu por fora uma vez e não diz quando.
 - Não verbalizar a culpa de Hilário/Aldebrando em monólogo extenso: trauma é seed silente mostrado por comportamento (pausa longa, sinal do compilador, mudança de assunto), nunca por discurso (§4).
 - Não usar travessão/em dash em nenhuma fala (convenção do projeto: só aspas; beat de ação ou reticências resolvem interrupção).
 - Não usar emoji: a paleta-piloto do §5 da Jaci é exclusiva dela por ora.
@@ -776,8 +779,6 @@ Iara tem pouca gíria de rua (não é registro de comunidade como o Cauã); a "g
 > **Cross-ref:** `characters/linda-siren.md` (canon completo, wound/want/need/flaw, memórias formativas, pulled quotes), `characters/party.md` (matriz de linguagens-âncora, conflito Cauã×Linda declarado "conflito principal", conflito Iara×Linda), `characters/caua-volt.md` (o conflito-vira-parceria, âncora da §3 deste guia), `characters/iara-lumen.md` (a outra Óxido; §3.2 dela já tinha falas provisórias da Linda, harmonizadas e oficializadas neste guia, ver §3.3), `characters/gus.md` (voice do Gus pro contraponto filosófico), `comic-reliefs/cena-06-bug-declarado-feature.md` (Cena 6, "Bug declarado Feature", pulled quotes canônicos, não reescritos) e `comic-reliefs/cena-14-comutador-vs-tocador-trono.md` (Cena 14, "Comutador vs Tocador-Trono") (registro casual de descanso, referência de tom fora de combate), `guia-dialogos.md` (formato: aspas, zero em-dash, beat de ação em vez de tag com advérbio).
 >
 > **Regra bilíngue:** cada fala concreta vem em **pt-br e en-intl lado a lado**. Como este é o primeiro guia de voz da Linda, **todas** as escolhas en-intl abaixo são **(PROPOSTA, confirmar)**, mesmo quando não repetido em cada linha. O slang pós-punk NÃO se traduz literal: mesma disciplina do guia do Cauã, buscar o equivalente que soa natural na boca de uma garota pós-punk de 12 anos em inglês, sem trend datável (o registro precisa soar igualmente crível em qualquer década).
->
-> **Nota de canon em aberto, NÃO resolvida aqui (flag pro líder):** `linda-siren.md` traz uma inconsistência de idade na batida Sterling Corp + FIR que originou o wound: a seção "Interno" diz "aos 8 anos", a seção "Memórias formativas" diz "aos 4 anos" (mesmo evento). Este guia **não escolhe** entre as duas: usa "criança pequena" / "quando era pequena" nas falas que tocam o wound (§4), e em um ponto específico transforma a própria imprecisão em traço de voz (a Linda genuinamente não tem certeza da própria idade na hora, plausível pra um trauma tão cedo), marcado como escolha do `narrative-writer`, não como resolução do canon. Decisão de qual idade é a oficial fica com o líder.
 
 ### 1. Resumo da voz
 
@@ -785,7 +786,7 @@ Linda tem 12 anos, é Crowd Control do Underground do Silêncio, linguagem-ânco
 
 Diferenciação obrigatória da Iara, decisão do líder, ponto 3 (ambas Óxido, "segurança opaca / elegância opaca", mas com dois sabores opostos de precisão): Iara é **visual**, cinema e holografia, elegância fria e opaca, "quase poesia", sussurra o fim das frases pra parecer sempre um pouco escondida. Linda é **auditiva**, mixagem e compasso, precisão seca e vigilante, sem ornamento nenhum. Onde a Iara pausa porque calculou o efeito da pausa, a Linda mantém o ritmo porque é assim que ela processa o mundo, cadência funcional, não performance. Ela lê mentira **pelo tom de voz** (auditivo), nunca por micro-expressão (isso é radar da Iara). Regra pro `narrative-writer`: se uma fala da Linda soar como direção de cena, roteiro ou "quase poesia", ela está errada, refazer, isso é território da Iara.
 
-Por baixo da vigilância mora o belief dela: "quem ouve mais, sobrevive mais." A strength (ouvido absoluto, decodifica padrão sonoro, raramente erra ao detectar mentira pelo tom) e a flaw (nunca desliga, cansaço crônico) são a mesma engrenagem virada em duas direções. O need é o oposto do belief de superfície: **silêncio também é mensagem**, o Underground não é só anti-ruído, é cultivo de espaço pra escuta, e Linda confunde silêncio com vazio até aprender a diferença.
+Por baixo da vigilância mora o belief dela: "quem ouve mais, sobrevive mais." A strength (ouvido absoluto, decodifica padrão sonoro, raramente erra ao detectar mentira pelo tom) e a flaw (nunca desliga, cansaço crônico) são a mesma engrenagem virada em duas direções. O need corrige o belief de superfície: **escutar com atenção plena não exige varredura constante**, e Linda confunde escutar com vigiar até aprender a diferença.
 
 *Nota de subtexto (não sublinhar em fala):* o sobrenome Neumann carrega, em surdina, o eco do análogo técnico von Neumann da linhagem Óxido; a Linda nunca comenta a própria etimologia, o peso fica só na autoria, nunca em diálogo.
 
@@ -935,9 +936,8 @@ Falas novas reutilizáveis, mesmo registro (ritmo ausente, sem cantarolar, sem m
 - EN: (takes off her headphones, slowly) "Listen." (long pause) "Just listen."
 - PT: (toca a agulha no peito, sem cantarolar) "Meu pai desparafusou isso em trinta segundos." (pausa) "Trinta segundos pra salvar uma agulha. Zero segundos pra salvar o resto."
 - EN: (touches the needle at her chest, no hum in her voice) "My father unscrewed this in thirty seconds." (pause) "Thirty seconds to save a needle. Zero seconds to save the rest."
-- PT: (sobre a batida, se perguntada direto, voz reta) "Eu tinha o quê. Quatro anos. Talvez oito." (pausa) "Não lembro direito." (pausa) "Lembro da agulha."
-- EN: (about the raid, if asked directly, flat voice) "I was, what. Four. Maybe eight." (pause) "I don't remember right." (pause) "I remember the needle."
-- *Nota de uso:* fala deliberada pra abraçar a inconsistência de idade do canon sem resolvê-la (ver nota de topo desta seção); usar só se o líder confirmar que prefere esta solução diegética à correção editorial direta do documento-fonte.
+- PT: (sobre a batida, se perguntada direto, voz reta) "Eu tinha o quê. Quatro anos." (pausa) "Não lembro direito." (pausa) "Lembro da agulha."
+- EN: (about the raid, if asked directly, flat voice) "I was, what. Four." (pause) "I don't remember right." (pause) "I remember the needle."
 - PT: "Eu não vou cantarolar isso." (pausa) "Isso não é matéria pra canção."
 - EN: "I'm not humming this one." (pause) "This isn't material for a song."
 - PT: (fones pendurados no pescoço, não nos ouvidos) "Deixa eu não ouvir nada por um minuto." (pausa) "Só um minuto."
@@ -968,7 +968,6 @@ Vocabulário técnico de áudio fundido a slang pós-punk atemporal (mesma disci
 - Não áudio gore (ouvido sangrando etc., Pillar 4).
 - Não roteiro de "menina rebelde sem causa": a causa é clara, Underground + memória dos pais (herdado, `linda-siren.md`).
 - Não deixar a cadência/cantarolar vazar pra dentro de um momento pesado real: regra oposta à dos outros companions, aqui o ritmo SOME por completo, não intensifica (§4).
-- Não cravar a idade exata da batida Sterling Corp + FIR (canon tem inconsistência 4 x 8 anos, não resolvida): usar "criança pequena"/"quando era pequena", ou a incerteza diegética da própria Linda (§4), nunca um número fixo, até o líder decidir.
 - Não deixar a voz soar "quase poesia" ou ornamentada: colide com o eixo reservado à Iara, mesma linguagem-âncora Óxido, sabor oposto (nota de blindagem §5).
 - Não usar emoji: a paleta-piloto do §5 do guia da Jaci é exclusiva dela por ora.
 - Não usar latim nem thee/thy/thou: registro litúrgico-arcaico exclusivo do Bento.

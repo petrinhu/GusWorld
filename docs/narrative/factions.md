@@ -418,8 +418,8 @@ Cor institucional: verde-ciano biolúmen + marrom-húmus + branco-fungo.
 - **-45**: Vilarejo do Pelicano Branco formalizado. **Soraia Vanderbist** lidera.
 - **-8**: Surto silencioso. **Lia e Solano Vanderbist** + **Mestre Loanis Penãoso** + 2 outros não nomeados morrem. Jaci órfã. Mariana assume guarda.
 - **-2 a -1**: Mariana percebe sinais Selve. Suspeita Sterling. Não consegue provar; mantém vigilância.
-- **-0.02 (1 semana antes do jogo)**: Mariana envia mensageiro a GusWorld City alertando Ordem Recursiva.
-- **Ano 0 (durante jogo)**: Surto causado por escape Patch-Zero. Arco Jaci. Vilarejo salvo; sementes parcialmente perdidas (40%). Recuperadas em sidequest pós-recrutamento.
+- **-0.02 (1 semana antes do jogo)**: Mariana envia a GusWorld City o mensageiro que decidira mandar três meses antes, alertando Ordem Recursiva.
+- **Ano 0 (durante jogo)**: Surto causado por escape Patch-Zero. Arco Jaci. Vilarejo salvo; das sementes-relíquia roubadas, cerca de 60% voltam na sidequest pós-recrutamento e 40% se perdem para sempre.
 
 ### Não fazer
 
@@ -546,7 +546,7 @@ Não é tecno-pastoral nem anti-tecnologia em geral. É **anti-vigilância**. Ad
 
 ### Figura central
 
-**Coordenador atual em GusWorld City: Padrinho Tiago** (NPC adulto, cerca de 55 anos; aposentado da Era 2 como engenheiro de telecom; volta da aposentadoria para resistir Sterling). Mentor distante de Linda (não pai biológico; pai-figura comunitária). Aparece esporadicamente; **não assume protagonismo**.
+**Coordenador atual em GusWorld City: Padrinho Tiago** (NPC adulto, cerca de 55 anos; engenheiro de telecom da Era 2; aposentado só do posto de coordenação, ao qual volta em -2 para resistir Sterling). Mentor de Linda desde a infância dela (não pai biológico; pai-figura comunitária). Aparece esporadicamente; **não assume protagonismo**.
 
 ### Objetivo
 
@@ -624,7 +624,7 @@ Cor institucional: preto-carbono + fúcsia-neon discreto.
 - **Dia da Inicialização**: individual, não-coletivo ([[tradicoes-cultura]] §8). 12 horas de silêncio + música única.
 - **Cumprimento canônico:** gesto silente (dois dedos na orelha). Verbal: "Frequência boa." / "Sem ruído."
 - **Música canônica:** "Última Frequência" (composição original dos 8 técnicos desaparecidos na batida Casa das Antenas, ~-50). Tocada apenas anualmente.
-- **Ritual Noite Calada:** ritual anual canon Underground Silêncio. Tocado uma vez por ano em Câmara Última Frequência (canon PLACES). Música: composição canon 55 BPM, modo frígio, vocal melismático Linda + reverb cavernoso. Função: memorial dos não-voltados (técnicos Underground perdidos pré-jogo: Bartolo Penkin, Calixto Rivaz, oito técnicos Casa das Antenas batida -50). Liderada por Mara Bento + Linda Siren canon ato 2+.
+- **Ritual Noite Calada:** ritual anual canon Underground Silêncio. Celebrado uma vez por ano na antena morta do pátio da Zona do Silêncio; a Câmara Última Frequência (canon PLACES) é a sede da música. Música: composição canon 55 BPM, modo frígio, vocal melismático da Linda (que só canta depois do arco dela) + reverb cavernoso. Função: memorial dos não-voltados (técnicos Underground perdidos pré-jogo: Bartolo Penkin, Calixto Rivaz, oito técnicos Casa das Antenas batida -50). Liderada por Mara Bento, com a Linda Siren depois do arco dela.
 - **Tatuagem opcional:** símbolo Underground (onda cruzada por linha reta) atrás da orelha.
 - **Pingente-agulha:** membros que perderam familiares em batida corporativa frequentemente carregam agulha de toca-discos como pingente (Linda canônica).
 - **Compromisso silente da inicialização:** novo membro nunca conta a outro a música que recebeu. Privacidade absoluta.
@@ -634,8 +634,8 @@ Cor institucional: preto-carbono + fúcsia-neon discreto.
 - **~-50**: *Batida na Casa das Antenas.* 14 técnicos presos, 6 ressurgem, 8 desaparecidos. Música "Última Frequência" composta antes da batida; partitura preservada. Origem da Noite Calada (8 agosto).
 - **-16**: Recebe e preserva audit interno Apex-Data ([[in-world-docs]] doc 5).
 - **-8**: Batida casa Neumann. Otmar salva agulha. Linda traumatizada.
-- **-2**: Polis-Vermelha cai. Underground residual de lá começa transmitir fragmentos. Padrinho Tiago sai da aposentadoria.
-- **-2 a 0**: Linda assume liderança célula jovem em GusWorld City.
+- **-2**: Polis-Vermelha cai. Underground residual de lá começa transmitir fragmentos. Padrinho Tiago volta ao posto de coordenação.
+- **-1**: Linda, aos 11, assume liderança célula jovem em GusWorld City.
 - **Ano 0 (durante jogo)**: Decifragem mensagem Cidades-Gêmeas (arco Linda). Sabotagem transmissor corporativo. Defesa Zona do Silêncio.
 
 ### Não fazer

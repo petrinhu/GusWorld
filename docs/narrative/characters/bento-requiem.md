@@ -16,11 +16,14 @@
 
 - **Goal:** preservar a Ordem Recursiva e o legado Neo-Sylvania contra Sterling Corp.
 - **Aparência:** endomorfo robusto, armadura gótica titânio + latão envelhecido, escudo-catedral, cronômetro mecânico no peito.
+- **Armadura:** veste de baixo para cima, sempre na mesma ordem: 18 minutos sozinho, 26 com o Cauã.
 - **Voice:**
   - **Vocabulário:** arcaizante. Usa "vossa mercê" formal raríssimo (não chega a ser pastiche; só pinceladas). Latim litúrgico ocasional (Cena 8 `comic-reliefs/cena-08-comentarios-em-latim.md`).
   - **Sintaxe:** frases longas, formais, com cláusulas subordinadas. Pausa antes de respostas importantes (Cena 2: longa pausa antes de responder Gus sobre espaços).
   - **Tic:** **faz o sinal do compilador no peito** (cruz sobre o cronômetro mecânico) quando algo importante acontece. Cena 1 `comic-reliefs/cena-01-sexta-feira-cinco-da-tarde.md`.
-  - **Linguagem-âncora cômica:** **Asmódico**. Defende tradição. Cenas 2 (Tabulações vs Espaços) e 8 (Comentários em Latim).
+  - **Linguagem-âncora cômica:** **Asmódico**. Defende tradição. Cenas 2 (Tabulações vs Espaços) e 8 (Comentários em Latim). O fundo da Cena 2: recuo com espaços é um vazio que só se mede contando, e o Asmódico prefere a tabulação.
+  - **Ofício:** nunca diz que uma peça "está pronta"; diz que "até hoje ela não recusou". A recusa para no dente exato da instrução errada; o emperro para em qualquer lugar.
+  - **Riso:** contido. Já riu por fora uma vez e não diz quando.
 
 ---
 

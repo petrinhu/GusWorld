@@ -70,7 +70,7 @@ Detalhes integrais em `characters/sterling-locke.md`. Resumo:
 
 - **Goal externo:** implementar GRE (Global Runtime Environment): envelopar a Selve em máquina virtual interpretada, deletar espécies por linha de comando.
 - **Filosofia:** DRE (Dynamic-Runtime Evaluation). Compilação é submissão; interpretação é controle.
-- **Modus operandi:** presença constante via hologramas + cameos pessoais em cada arco companion. Cresce em protagonismo do ato 1 ao 3.
+- **Modus operandi:** no ato 1, só propaganda corporativa sem o rosto dele. A partir da primeira visita ao Setor Mirage (Arco Iara), presença constante via hologramas em cada arco companion; em pessoa, só no clímax. Cresce em protagonismo do ato 1 ao 3.
 - **Sem redenção** (P4 + D.2). Vilão puro. Filosoficamente coerente, eticamente monstruoso.
 
 ### Patch-Zero (antagonista-sistema)
@@ -99,7 +99,7 @@ Ver `characters/party.md` para spec completa. Resumo:
 | Ato | Duração alvo | Função |
 |---|---|---|
 | **Ato 1 (Diagnóstico)** | 0-20% (~45min-1h30) | Setup. Cidade. Sumiço do Brunus (catalyst). Missão solo de abertura recruta o Companion #1 (Cauã). |
-| **Ato 2 (Compilação)** | 20-75% (~2h30-5h) | Cinco arcos companion novos (Iara, Bento, Linda, Dante, Jaci) + retorno de aprofundamento do Cauã. Sterling presente em todos. Knowledge cresce. Foreshadow Dante dispara após 3 recrutamentos completos (~60%). |
+| **Ato 2 (Compilação)** | 20-75% (~2h30-5h) | Cinco arcos companion novos (Iara, Bento, Linda, Dante, Jaci) + retorno de aprofundamento do Cauã. Sterling presente em todos; a primeira aparição dele é sempre no Setor Mirage (Arco Iara), e até ela as cenas Sterling dos outros arcos são propaganda corporativa sem o rosto dele. Knowledge cresce. Foreshadow Dante dispara após 3 recrutamentos completos (~60%). |
 | **Ato 3 (Decodificação)** | 75-100% (~1h-1h30) | Catedrais de Silício corrompidas → Cúpula Sterling. Dante reveal e mini-boss. Boss final 2 fases. Triple hook pós-créditos. |
 
 ---
@@ -167,14 +167,14 @@ Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + 
 
 - **Ki:** Disputa interna dos runners juvenis dos Dutos: a facção paciente do Cauã (defesa) contra a facção radical (ataque aberto à FIR). A FIR ameaça inundar os túneis com efluente industrial. O Cauã, agora com o Gus ao lado, volta para conter os dois fogos.
 - **Sho:** Gus + Cauã navegam os Dutos mais fundo. Combate vertical (os pulsos EMP do Cauã interagem com os pistões hidráulicos do setting). Plantam call-back de `comic-reliefs/cena-03-funciona-no-meu-drive.md` ("Funciona no meu Drive"). Conjuro novo destravado aqui: **Pulso EM Concêntrico**.
-- **Ten:** Descobrem laboratório FIR escondido nos Dutos, estudando frequências da Matriz Ortodôntica do Gus (sem saber que é dele). **Sterling Corp pediu à FIR que replicasse a tecnologia.** Aqui paga o payoff da **Subestação 7**: passando pelos destroços, o Cauã enfim conta o que o lugar significa (o irmão, Davi Berenger), fechando a semente plantada em silêncio na abertura. Cena Sterling: holograma elogiando "iniciativa da Federação" enquanto o Cauã ouve, congelado.
+- **Ten:** Descobrem laboratório FIR escondido nos Dutos, estudando frequências da Matriz Ortodôntica do Gus (sem saber que é dele). **Sterling Corp pediu à FIR que replicasse a tecnologia.** Aqui paga o payoff da **Subestação 7**: passando pelos destroços, o Cauã enfim conta o que o lugar significa (o irmão, Davi Berenger), fechando a semente plantada em silêncio na abertura. Cena Sterling: holograma corporativo elogiando "iniciativa da Federação" (sem o rosto do Sterling até a visita ao Setor Mirage) enquanto o Cauã ouve, congelado.
 - **Ketsu:** Combate. Destruição do laboratório FIR. O Cauã **não se junta aqui** (já é da party desde a abertura); o que fecha é a disputa dos runners resolvida e o luto pelo irmão amadurecido. Cena cômica `comic-reliefs/cena-10-nao-e-magia-e-cache.md` ("Não é magia, é cache") pode disparar aqui.
 
 #### Arco Iara (Setor Mirage)
 
 - **Ki:** Iara é desertora do Cult Mirage. Cult planeja festival de "atualização sensorial" patrocinado por Sterling Corp (na verdade, instalação massiva de monitoramento via holografia). Iara quer sabotar.
 - **Sho:** Infiltração ofuscamento. Gus aprende com Iara como Óxido funciona (`comic-reliefs/cena-05-expressao-regular.md`, "Expressão Regular", só dispara depois do recrutamento). Conjuro novo: **Decoy Lumen**.
-- **Ten:** No núcleo do Cult Mirage, descobrem terminal direto com Sterling Corp. Sterling aparece em pessoa por holograma de alta fidelidade (primeira aparição "íntima" no jogo). Diz à Iara: "Você acha que está sabotando, mas está apenas alimentando o sistema com escolha. Cada negação é uma instrução que ele lê."
+- **Ten:** No núcleo do Cult Mirage, descobrem terminal direto com Sterling Corp. Sterling aparece ao vivo, por holograma de alta fidelidade (primeira aparição "íntima" no jogo; em pessoa, só no clímax). Diz à Iara: "Você acha que está sabotando, mas está apenas alimentando o sistema com escolha. Cada negação é uma instrução que ele lê."
 - **Ketsu:** Combate nas Catacumbas do Cult; a prova documental contra a Adila é encontrada. Iara se junta, sabendo que a prova vai custar caro à ala artista. O festival fica para a mini-quest pós-recrutamento, que termina com a Adila descendo do palco silenciada. Sentimento: vitória amarga.
 
 #### Arco Bento (Catedrais de Neo-Sylvania)
@@ -187,9 +187,9 @@ Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + 
 #### Arco Linda (Zona do Silêncio)
 
 - **Ki:** Linda lidera célula do Underground do Silêncio. Sterling Corp pressiona pra demolir antenas mortas e construir nova infraestrutura corporativa. Linda recebe mensagem cifrada via rádio analógica de Cidades-Gêmeas: "resista, mantenha as antenas, segredo importante."
-- **Sho:** Gus + Linda decifram mensagem usando ressonância sônica + óculos táticos. Conjuro novo: **Eco do Cânion**. Cena cômica possível.
-- **Ten:** Mensagem revela: Sterling Corp planeja usar a rede de antenas para **transmitir Patch-Zero em larga escala** (broadcast viral). Cidades-Gêmeas estão monitorando há meses, prestes a soar alarme global. Linda em choque: Underground tem cobertura mas pouca força. Cena Sterling: holograma público minimizando "boatos sobre vírus digital".
-- **Ketsu:** Combate. Sabotagem de transmissor corporativo. Linda se junta. Cena melancólica: Linda toca rádio analógico, ouve sussurros distorcidos de Polis-Vermelha (Patch-Zero canal 2).
+- **Sho:** Gus + Linda decifram mensagem usando ressonância sônica + óculos táticos. Cena cômica possível.
+- **Ten:** Mensagem revela: Sterling Corp planeja usar a rede de antenas para **transmitir Patch-Zero em larga escala** (broadcast viral). Cidades-Gêmeas estão monitorando há meses, prestes a soar alarme global. Linda em choque: Underground tem cobertura mas pouca força. Na fita decodificada, o Patch-Zero canal 2 fica audível pela primeira vez (sussurros distorcidos de Polis-Vermelha). Cena Sterling: holograma público minimizando "boatos sobre vírus digital".
+- **Ketsu:** Combate. Sabotagem de transmissor corporativo. Linda se junta. Cena melancólica: Linda toca rádio analógico e volta a ouvir os sussurros de Polis-Vermelha. Depois do recrutamento, nos dois ramos do branching #4, vêm a crise da Linda (o texto de cada ramo está na ficha, `characters/linda-siren.md`) e a defesa da Zona; depois da defesa, no treino com o Cauã, destrava o conjuro novo: **Eco do Cânion**.
 
 #### Arco Dante (Periferia Industrial): arco do traidor
 
@@ -395,7 +395,7 @@ Toda decisão narrativa deve ter expressão mecânica.
 | 6 | Ruído/padrão sutil e **não-nomeado** no aparato da Era 1 (missão solo de abertura, `gus-abertura.md` §13.3 passo 6). Distinto do gancho velado da "força antiga" (Patch-Zero ≠ segredo de origem) | Patch-Zero consciência alien | Texto/log | Ato 1 (missão de abertura) | Ato 2 + 3 |
 | 7 | Áudio sussurrante em Polis-Vermelha (Linda rádio) | Patch-Zero global, infecção transcontinental | Áudio | Ato 2 (Arco Linda) | Ato 3 |
 | 8 | Cripto-glifos Neo-Sylvania | Lore profunda; Gus ativa partes desconhecidas | Visual | Ato 2 (Arco Bento) | Ato 3 / pós-jogo |
-| 9 | Sterling diz "iniciativa da Federação" (Arco Cauã) | FIR vassala Sterling, não rival | Diálogo | Ato 2 (Arco Cauã) | Ato 3 |
+| 9 | Holograma corporativo diz "iniciativa da Federação" (Arco Cauã; sem o rosto do Sterling até a visita ao Setor Mirage) | FIR vassala Sterling, não rival | Diálogo | Ato 2 (Arco Cauã) | Ato 3 |
 | 10 | Patch-Zero oferece propostas | Patch-Zero não é simples bug; pensa | Canal 3 boss | Ato 2 mid | Climax |
 
 ---
