@@ -475,7 +475,7 @@ Ordem de autoridade usada: `CHARS.md` (linha 263 e cabeçalho do §8d, linha 252
 
 - **Sem ficha nem antologia.** Todo o canon dele é o deep, a linha do inventário e as menções nos deep de outros mestres; não há fala direta, só fala relatada (deep:21).
 - **Datas.** O canon não dá o ano de nascimento, o da entrada na oficina, o do cubo, o da segunda recusa nem o da morte; não há idade em nenhum momento.
-- **Lugar.** O canon não diz onde ficava a oficina itinerante, onde ele morreu nem onde a carta foi selada; o design põe o encontro da carta nos Dutos Infernais (`docs/design/mundo-topologia.md:361`), sem data.
+- **Lugar.** O canon não diz onde ficava a oficina itinerante, onde ele morreu nem onde a carta foi selada; o design põe o encontro da carta nos Dutos Infernais (`docs/design/mundo-topologia.md:362`), sem data.
 - **Pessoas.** Nenhum nome do dono da oficina, de colega, de aprendiz ou de quem fez as duas ofertas da Ordem.
 - **O ensino.** O deep transpõe da pessoa real a integridade e as recusas, mas não o ensino público que a nota de pesquisa cita (deep:41): no canon do jogo, ninguém o vê ensinando ninguém, e a faceta Altruísmo ficou sem essa base.
 - **Tensão sem contradição dura.** O maxwell:11 lembra "o entusiasmo febril dos artesãos-relâmpago da geração de Faraday", e o deep o mostra recusando "sem cerimônia, sem discurso" e chama o Maxwell de artesão "mais silencioso ainda" (deep:21 e :35). Uma geração febril pode ter um artesão quieto; a medição seguiu o deep dele e não usou o maxwell:11 em resposta nenhuma.

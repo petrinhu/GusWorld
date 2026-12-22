@@ -473,7 +473,7 @@ Ordem de autoridade usada: CHARS.md; no lugar da ficha, a linha do CHARS.md:258;
 
 - **Sem ficha, antologia nem fala.** O canon não dá a ele uma frase dita em voz alta: o deep conta a vida em terceira pessoa, e a única escrita dele é a pergunta anotada na margem, que o deep não transcreve (deep:39).
 - **O nome.** O CHARS.md:258 o lista só como "von Neumann"; o design-13:24 dá um nome completo, que vem da pessoa real e que nenhum documento de canon do jogo usa.
-- **O ano e o lugar.** Nenhum ano de nascimento, de prova ou de morte, e nenhuma cidade; o design-13 §4 e o `docs/design/mundo-topologia.md`:362 põem a missão da carta na Universidade Pública, mas isso é o lugar do artefato, e não o da vida dele.
+- **O ano e o lugar.** Nenhum ano de nascimento, de prova ou de morte, e nenhuma cidade; o design-13 §4 e o `docs/design/mundo-topologia.md`:363 põem a missão da carta na Universidade Pública, mas isso é o lugar do artefato, e não o da vida dele.
 - **O que ele calculou, para quem e contra quem.** O deep:31 diz que "não nomeia o que ele ajudou a calcular, nem onde, nem contra quem", e a medição não preenche.
 - **Quem terminou o segundo tratado.** O deep:35 diz só "outra mão que não a dele".
 - **Os engenheiros não creditados.** O deep:33 não os nomeia nem diz se ele soube da controvérsia em vida.

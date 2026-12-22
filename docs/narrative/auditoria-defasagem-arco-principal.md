@@ -88,9 +88,9 @@
   início do Ato 3, na entrada das Catedrais de Silício.
 - **Os documentos de estrutura antigos concordam com o arco.** `pillars.md:185` e `:199`: Ato 3 é
   Catedrais de Silício corrompidas e depois Cúpula Sterling, combate final em duas fases. O conflito
-  já está registrado como aberto em `mundo-topologia.md:409`, item (a): o clímax final é a Selve
+  já está registrado como aberto em `mundo-topologia.md:410`, item (a): o clímax final é a Selve
   Profunda (`mundo-topologia.md:25`) e o Ato 3 é as Catedrais de Silício no Pillar 5; a família 8
-  (Catedrais de Silício + Cúpula) não tem área entre as 13 (`mundo-topologia.md:405`).
+  (Catedrais de Silício + Cúpula) não tem área entre as 13 (`mundo-topologia.md:406`).
 - **O confronto final da Kola.** `kola-sg3-12262-espelho-obsidiana.md:186-190` e `:229-231` dizem que
   a cadeia fecha com um confronto cujo alvo só a metade cifrada nomeia: canon só em área cifrada, não lido.
 
@@ -147,7 +147,7 @@ na fase dois, além de descrever a fase um e o destino de Sterling de um jeito q
   ending ou pelo Dragon Victory.
 - **P1.5** A dica do Diário no combate da fase 2 (`arco-principal.md:281`) diante da GW-38.
 - **P1.6** A ponte de `knowledge-gates.md:98` (escolha na Selve Profunda, luta na Cúpula) como
-  resposta ao conflito (a) de `mundo-topologia.md:409`: nenhuma decisão do líder a ratifica até hoje.
+  resposta ao conflito (a) de `mundo-topologia.md:410`: nenhuma decisão do líder a ratifica até hoje.
 - **P1.7** Se o confronto final da Kola, cujo alvo é cifrado, coincide com a luta da Cúpula ou é outro
   evento. Canon só em área cifrada, não lido; precisa de conferência por quem tem acesso.
 
@@ -283,7 +283,7 @@ na fase dois, além de descrever a fase um e o destino de Sterling de um jeito q
 
 O mesmo do ponto 1 (§1.2): `kola-sg3-12262-espelho-obsidiana.md:261-265`, `knowledge-gates.md:98`,
 `dragon-victory-deep.md:11-15`, `dante-grid.md:119-127`. Do lado do arco ficam `pillars.md:185` e
-`:199`, com o conflito registrado como aberto em `mundo-topologia.md:409`.
+`:199`, com o conflito registrado como aberto em `mundo-topologia.md:410`.
 
 ### 3.3 Divergência em uma frase
 
@@ -382,7 +382,7 @@ A única dependência é a aprovação do líder para editar `arco-principal.md`
    binária de `dante-grid.md:125`.
 6. A dica do Diário que pisca: `arco-principal.md:281`, a conferir contra a GW-38 (`GODS_LAWS.md:300`).
 7. Onde fica o clímax final: `pillars.md:185` e `:199` contra `mundo-topologia.md:25`, já registrado
-   em `mundo-topologia.md:409`. Entre os arquivos lidos, `knowledge-gates.md:98` é a única ponte que
+   em `mundo-topologia.md:410`. Entre os arquivos lidos, `knowledge-gates.md:98` é a única ponte que
    fixa a ordem; `environments/08-selve-profunda.md:183` liga as duas áreas sem fixá-la.
 8. O ritual é chamado de "clímax do arco Jaci" em `mundo-topologia.md:75` e `:319` e em
    `deep/settings/08-selve-profunda.md:47`, e de "clímax do ato 3" em

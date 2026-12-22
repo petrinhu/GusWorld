@@ -482,6 +482,6 @@ Candidatos examinados e não registrados. O `docs/design/mecanicas/cartas-statli
 - **Ano, idade e lugar da morte.** O canon não diz quando ele nasceu, quando morreu, quantos anos tinha nem onde estava "diante do fim" (deep:47).
 - **Nomes ao redor dele.** O rival de método oposto (deep:27) e o defensor do padrão oposto honrado junto com ele (deep:33) não têm nome nem dizem se são a mesma pessoa.
 - **A família.** A "casa de estudiosos" (deep:9) não tem nome, linhagem nem vínculo com as Famílias-Pilastra, e o deep:11 diz que ele não levava selo de nenhuma.
-- **Onde está o eco.** O deep:47 diz que o eco dorme junto da carta; o design:48 põe o tratado numa feira técnica abandonada, e o `docs/design/mundo-topologia.md`:363 liga o Hayek ao campus temático dos Ferrovelhos, sem lugar exato.
+- **Onde está o eco.** O deep:47 diz que o eco dorme junto da carta; o design:48 põe o tratado numa feira técnica abandonada, e o `docs/design/mundo-topologia.md`:364 liga o Hayek ao campus temático dos Ferrovelhos, sem lugar exato.
 - **A voz.** O deep não lhe dá nenhuma fala direta; tudo o que ele diz vem em discurso indireto do cronista.
 - **Fonte vista e não usada:** o `docs/design/roster-analogos/OBRA-DE-FICCAO-E-METODOLOGIA.md`:821 a :840 traz o prompt de persona e os resultados de um questionário político feitos para a pessoa real. Não é canon do personagem, e esta medição não o consultou para responder.

@@ -320,6 +320,7 @@ Camada distinta das 13 dungeons (§4) e dos lugares secretos (§5): eventos ou e
 3. A **Caverna dos Perdidos** (Selve Sombria, reveal do Dante; `PLACES.md:91`) (triagem D66 de 22/12/2026, a ratificar).
 
 **Efeito no orçamento:** nenhum membro desta categoria consome slot do total fechado de 13 dungeons do §4. A Selve Profunda mantém o orçamento de 1 dungeon (a Kola-SG3-12262) intacto mesmo hospedando também o ritual do Núcleo Mandelbrot: as duas coisas grandes da área não competem pelo mesmo slot porque só uma delas é dungeon.
+
 **Orçamento da dungeon de 8 níveis sob o Subsolo do Edifício Vance (`D27`):** é dungeon de exploração de verdade (level design sala-a-sala, não uma cena única) pelo critério acima, e está orçada em `Núcleo Metropolitano` na tabela do §4 — a mesma estrutura subterrânea dos Dutos Infernais, ligada por uma porta (nota após a tabela do §4). Especificação completa: `docs/design/dungeons/subsolo-vance-disco-de-ouro.md`.
 
 ## 5. Lugares secretos — gradiente numérico por distância (barato)

@@ -45,7 +45,7 @@ IDs: X-12 a X-27 para os 16 temas; por Mestre, a inicial e o número do conflito
 ## Menger
 
 - **ME1 | X-12. ME2 | X-16:** vale "gerações depois" do deep e da timeline; o `19-menger.md:28` é proposta.
-- **ME3, onde fica o Mercado | A, sem edição.** Vale o `PLACES.md:81` e o deep (charneira Núcleo e Periferia); o ícone do interior fica na borda Ferrovelhos, como o `mundo-topologia.md:363` já diz.
+- **ME3, onde fica o Mercado | A, sem edição.** Vale o `PLACES.md:81` e o deep (charneira Núcleo e Periferia); o ícone do interior fica na borda Ferrovelhos, como o `mundo-topologia.md:364` já diz.
 - **ME4 | X-17.**
 - **ME5, o que ele disputou | líder (Q-7).** A leitura vale já: o deep manda, a disputa foi de método e a moeda foi descoberta dele.
 
@@ -386,9 +386,9 @@ Cada contradição de canon que mudou, de onde saiu e como foi resolvida.
 | Quando viveu o John Dee | `mestre-ocu-02-john-dee.md:11` ("depois do colapso") contra a timeline (colapso final em -700, fim da Era 1) | Depois da Queda parcial de -750 e antes do Êxodo de -720. |
 | Quatro Famílias-Pilastra no tempo do Pythagoras | `mestre-ocu-03-pythagoras.md:11` contra `era-2-boom-tecnico.md` §7 (oito, Era 2) | Saiu o número: nenhuma das linhagens que a tradição contaria depois. |
 | Quem mediu primeiro a margem do Verdor | `mestre-mat-01-mandelbrot.md:15` contra `natureza-matematica-rigida-deep.md:21` (Atelaiá) | O Mandelbrot mediu primeiro, sem crédito, e a Atelaiá confirmou décadas depois. |
-| Os "refugiados Tesla/Einstein" vivos na Era 3 | `mundo-topologia.md:117` e :364 e `environments/06-periferia.md:56` contra `CHARS.md:252` (morreram na Era 2) | É o nome das oficinas que descendem das que acolheram os dois. |
-| "Expulsos por mecenas coletivistas" | `mundo-topologia.md:364` contra os deeps do Tesla (:23) e do Einstein (:11) | O Einstein foi expulso de um enclave; o patrono do Tesla retirou o selo sem briga. |
-| Onde fica o Euler | `mundo-topologia.md:361` (Dutos) contra a decisão do líder de 12/09/2026 (vielas) | O Euler foi para as vielas da Periferia. |
+| Os "refugiados Tesla/Einstein" vivos na Era 3 | `mundo-topologia.md:117` e :365 e `environments/06-periferia.md:56` contra `CHARS.md:252` (morreram na Era 2) | É o nome das oficinas que descendem das que acolheram os dois. |
+| "Expulsos por mecenas coletivistas" | `mundo-topologia.md:365` contra os deeps do Tesla (:23) e do Einstein (:11) | O Einstein foi expulso de um enclave; o patrono do Tesla retirou o selo sem briga. |
+| Onde fica o Euler | `mundo-topologia.md:362` (Dutos) contra a decisão do líder de 12/09/2026 (vielas) | O Euler foi para as vielas da Periferia. |
 | Como a carta do Euler chega à mão | `periferia-pontes-de-konigsberg.md:136` contra `CHARS.md:252` | A malha desperta o Tavus-Eco, e com o rádio ele entrega a carta. |
 | O "Ghost do Volta" | `cartas-hardware-pirataria-energia.md:524` e :737 e `proposta-economia-comedimento.md:224` contra o AMB-24 | Não há fantasma: o Tavus-Eco ensina uma vez, e o Diário guarda. |
 | A categoria das cartas Turing e Faraday | `cartas-technomagik.md:69`, :73, :74, :315 e :380 e `_EFEITOS:32` contra a decisão do líder de 03/09/2026 e a F-3 | O Turing é fora de combate, e o Faraday é híbrido. |
@@ -445,7 +445,7 @@ Valem para ele X-12 (P1), X-20 (P3) e X-27 (P2). Vale também X-19, mas sem o P5
 | ID | Conflito | Saída | Decisão | Edições |
 |---|---|---|---|---|
 | AR1 | `style-guide.md` §6 (L141), §12 (L211) e §13 (L223) contra a §4.4 | A | Vale a decisão do líder de 07/12/2026 (`decisoes-do-lider.md:29`). As três linhas passam a dizer a regra da §4.4, e o bullet da L123, que anunciava o resto, sai (GW-24). | E-B1 a E-B4 |
-| AR2 | `style-guide.md:139` contra o `mundo-topologia.md` §2 | B, parcial | Sai o "Primeira (e única) cena", porque a fronteira mistura sempre. Qual área é o clímax já é decisão pendente do líder (`style-guide.md:121`, `mundo-topologia.md:409`; e a recomendação N-6 da rodada 4, de uma rodada própria com o CTO). Não decido de novo. | E-B5 |
+| AR2 | `style-guide.md:139` contra o `mundo-topologia.md` §2 | B, parcial | Sai o "Primeira (e única) cena", porque a fronteira mistura sempre. Qual área é o clímax já é decisão pendente do líder (`style-guide.md:121`, `mundo-topologia.md:410`; e a recomendação N-6 da rodada 4, de uma rodada própria com o CTO). Não decido de novo. | E-B5 |
 | AR3 | `primeira-fatia-jogavel.md:206` cita `style-guide.md:189`, contra a mensagem do GlintFx de 10/12 | A + encaminhamento | A sombra de sprite está na L222 do `style-guide.md`, não na L189, e o ponteiro se corrige. Se a "sombra" que o GlintFx v0.12 desenha cobre o `R2D-SPRITE-SHADE`, só o GlintFx sabe: o CTO pergunta pelo bus, e a L222 do guia fica como está até a resposta (LEI ZERO). | E-B6 |
 | ON1 | `gus-abertura.md:52` ainda ensina a câmera | A | Decisão do líder de 07/12/2026 (`decisoes-do-lider.md:48`): o roteiro deixa de ensinar a girar a câmera, e a câmera é 3/4 fixa (GW-26). | E-C1 |
 | ON2 | `TODO.md:257` e `_EFEITOS-ESCOLHIDOS.md:14` tratam a escolha da Volta como barreira, sem o modo sem pressa | A | Decisão do líder de 07/12/2026 (`decisoes-do-lider.md:33`): com o modo sem pressa ligado, a escolha da carta da Volta espera o jogador. A barreira some para quem liga o modo, e o relógio continua para quem não liga. | E-C2; mudança 1 no `TODO.md` |
@@ -620,14 +620,14 @@ Verificação de cada redator do adendo:
 | QA-3 | A fala do Gus "Padrão de ronda... previsível." (`puzzle-gambito.md:61`), GW-37 (EX3). | (a) Recomendada: deixar a fala. Ela observa o que o jogador já vê, sem dar a regra (GW-38), e é a voz analítica dele. (b) Cortar a fala e deixar o Gus em silêncio na primeira patrulha. | Baixo. | (a) Nenhuma edição. (b) Corte da fala na L61, só com o sim dele. |
 | QA-4 | O `combat.md` §16 (L862 a L866: o domínio acumula `StatusEffectChange`, e o `app/` publica no `core/events/`) contra o ADR-028, ponto 1 (o domínio devolve os eventos como valor, e os barramentos `CombatBus` e `PlayerBus` moram em `app/`). GW-13. | (a) Recomendada: vence o ADR-028, que é o contrato técnico mais novo, e o §16 se reescreve por ele. (b) Manter o §16 e emendar o ADR-028. | Baixo agora; alto depois de escrita a primeira fatia de combate. | (a) No `combat.md` L866: troco o parágrafo que começa com `O domínio puro (`domain/combat/`) não emite eventos diretamente` por "O domínio puro (`domain/combat/`) devolve os eventos tipados como valor de retorno e não publica em barramento. Os barramentos tipados, `CombatBus` e `PlayerBus`, moram em `app/`, e o `present/` lê o estado por referência const e escuta os eventos para animar (`ADR-028`, ponto 1)." Na L864, troco `O combate comunica via dois buses desacoplados (arquitetura de engine).` por `O combate comunica por dois barramentos tipados em `app/`.` |
 
-Já aberto com o líder, e não decido de novo: o lugar do clímax final (AR2; `style-guide.md:121`, `mundo-topologia.md:409`, N-6 da rodada 4).
+Já aberto com o líder, e não decido de novo: o lugar do clímax final (AR2; `style-guide.md:121`, `mundo-topologia.md:410`, N-6 da rodada 4).
 
 ## Resumo para o livro, adendo
 
 | Contradição | Origem | Como foi resolvida |
 |---|---|---|
 | Quando o Bruno viveu | deep do Bruno :11 e :33 e `14-giordano-bruno.md:22` ("entre a Queda Parcial e o Êxodo", "meio século", "lacração iminente") contra `timeline.md:87`, cap-02 :31 e :35 (lacração em ~-750, Êxodo trinta anos depois) | Ele viveu o meio século antes da Queda, que levou à lacração. A lacração estava iminente de verdade, e o Dee veio logo depois. |
-| Onde fica a cripta do Bruno | `14-giordano-bruno.md:41` (ravina de vilarejo-fronteira) contra `mundo-topologia.md:352` e :365 (campus das Catedrais) | A cripta é de uma catedral menor arruinada, hoje na área das Catedrais, longe de onde quer que a Catedral-Mãe tenha estado. |
+| Onde fica a cripta do Bruno | `14-giordano-bruno.md:41` (ravina de vilarejo-fronteira) contra `mundo-topologia.md:353` e :366 (campus das Catedrais) | A cripta é de uma catedral menor arruinada, hoje na área das Catedrais, longe de onde quer que a Catedral-Mãe tenha estado. |
 | O espelho de obsidiana em dois mestres | `14-giordano-bruno.md:41` e :43 contra o espelho do Dee e a regra anti-triangulação (OBRA:471) | O puzzle do Bruno usa uma pedra-cantante polida, partida em sete lascas; o espelho fica só com o Dee. |
 | Quem julgou o Bruno | `brainstorm-backlog.md:37` ("Inquisidor-Mestre canon") contra o deep do Bruno :23 (juiz sem nome) | Foi o ofício do Inquisidor-Mestre, por um remanescente sem nome. |
 | A carta do Bruno "aberta" | `OBRA:469` contra `_EFEITOS:39` (opção B) | A carta está decidida desde 12/07/2026. |
@@ -642,7 +642,7 @@ Já aberto com o líder, e não decido de novo: o lugar do clímax final (AR2; `
 | Ler o inimigo custa recurso | `pillars.md:47` e `gdd.md:72` contra a decisão da leitura grátis | O básico é grátis, e o detalhe custa uma ação. |
 | O Turing acelera puzzles | `cartas-statlines-rascunho.md:20` contra a GW-38 | A carta destrava cadeados de cifra, e o puzzle segue do jogador. |
 | Cone de uma casa | `puzzle-gambito.md:66` contra a decisão do leque | O cone é um leque que segue o olhar do boneco. |
-| "Mundo aberto" | `mundo-topologia.md:1`, :13, :298 e :425 contra o corte C-02 | É um grafo de 13 áreas, sem gate duro e sem mundo aberto. |
+| "Mundo aberto" | `mundo-topologia.md:1`, :13, :298 e :426 contra o corte C-02 | É um grafo de 13 áreas, sem gate duro e sem mundo aberto. |
 | Carta comum "craftável" | `pillars.md:19`, `cartas-hardware-pirataria-energia.md:852`, `_vocabulario.md:97` e `cartas-technomagik.md:49` contra a decisão de 07/12/2026 | Carta não se fabrica, só se copia, na bancada do mercado negro. |
 | O Gus "compila" a especial | `deck-mao-sistema.md:53` contra `cartas-technomagik.md:68` e o `CHARS.md` §8d | O Tavus-Eco entrega a carta pronta, pela própria mão. |
 | Dois espaços de especial | `deck-mao-bancada.html:159`, `90-bancada.html:135` e `ui-kit-claude-design.md:68` contra a decisão de 07/12/2026 | É um espaço só, para qualquer tipo de especial. |
