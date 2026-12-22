@@ -29,7 +29,7 @@ Tom dominante: **densidade de ausência**. Não vazio. Ausência é mais pesado 
 
 ### 2.1 Praça Sem Eco
 
-Praça central do distrito. Sete antenas analógicas dispostas em hexágono irregular ao redor de uma fonte de pedra que **não jorra água**: a bomba foi desligada há doze anos porque o som do jato se cancelava sozinho aos três metros e ninguém ouvia. A fonte ficou seca. Crianças do distrito sentam na borda e leem. O concreto da praça tem mancha circular escura no centro: marca onde a banda Última Frequência tocou pela última vez antes da batida de -50, antes do experimento Sterling chegar.
+Praça central do distrito. Sete antenas analógicas dispostas em hexágono irregular ao redor de uma fonte de pedra que **não jorra água**: a bomba foi desligada em -3, há três anos, porque o som do jato se cancelava sozinho aos três metros e ninguém ouvia. A fonte ficou seca. Crianças do distrito sentam na borda e leem. O concreto da praça tem mancha circular escura no centro: marca onde a banda Última Frequência tocou pela última vez antes da batida de -50, antes do experimento Sterling chegar.
 
 ### 2.2 Torre Mater
 
@@ -41,7 +41,7 @@ Apartamento simples em andar alto de prédio modesto da Rua das Frequências, n�
 
 ### 2.4 Câmara do Equinócio Acústico
 
-Câmara Neo-Sylvania descoberta acidentalmente em -3 por Joaquim Bartolomeu durante reparo de cabo subterrâneo. Ele cavou três metros a mais do que devia e o pé enfiou num oco. A câmara é circular, oito metros de diâmetro, abóbada de pedra polida, painéis de cristal ressonante intercalados nas paredes. Quando alguém entra e fala, o som **volta**. Como se o distrito acima não existisse. Os monges da Ordem Recursiva ([[factions]] §2) que descobriram via Joaquim batizaram a câmara em referência à Vigília ([[tradicoes-cultura]] §3). Linda conhece a porta e nunca entrou; a primeira vez dela lá dentro é com o Gus (vinheta 2). Sterling Corp não sabe que existe.
+Câmara Neo-Sylvania descoberta acidentalmente em -3 por Joaquim Bartolomeu durante reparo de cabo subterrâneo. Ele cavou três metros a mais do que devia e o pé enfiou num oco. O Joaquim conta que foi engano, mas foi um canto: o cano da bomba da fonte da Praça Sem Eco desce até a abóbada, e o jato, que em cima se cancelava aos três metros, aqui embaixo cantava; durante o reparo, o canto subiu pelo cano até ele. Depois, os dois monges do segredo pediram a ele que desligasse a bomba, para a próxima turma de reparo não ouvir o mesmo canto, e o jogador acha o cano seco entrando pela abóbada. A câmara é circular, oito metros de diâmetro, abóbada de pedra polida, painéis de cristal ressonante intercalados nas paredes. Quando alguém entra e fala, o som **volta**. Como se o distrito acima não existisse. Os monges da Ordem Recursiva ([[factions]] §2) que descobriram via Joaquim batizaram a câmara em referência à Vigília ([[tradicoes-cultura]] §3). Linda conhece a porta e nunca entrou; a primeira vez dela lá dentro é com o Gus (vinheta 2). Sterling Corp não sabe que existe.
 
 ### 2.5 Estação Espelho Acústico (Posto 7)
 
@@ -174,7 +174,7 @@ Linda passa primeiro, devagar: até hoje ela só conhecia a porta. Gus atrás. J
 - **Eventos canônicos -50 (batida Casa das Antenas), -8 (batida Casa Neumann), -7 a -5 (Operação Espelho Acústico), -3 (descoberta câmara), -2 (Padrinho Tiago volta à coordenação):** [[timeline]] Era 2 + Era 3.
 - **Facção Underground do Silêncio (NPCs, tradições, organograma):** [[factions]] §6.
 - **Tradição Noite Calada (8 agosto), Dia da Inicialização, gesto silente, Última Frequência:** [[tradicoes-cultura]] §5, §8, §Costumes universais.
-- **Documentos in-world descobertos no distrito:** [[in-world-docs]] doc 5 (audit Apex-Data; a Linda recebe a cópia do Tiago e a entrega ao Gus nos dois ramos do branching 4: no de alertar, durante o arco; no do sigilo, no Retorno, quando já confia no Gus o bastante), doc 6 (carta cifrada Tiago para Linda), doc 11 (pichações Polis-Vermelha, gate Ouro).
+- **Documentos in-world descobertos no distrito:** [[in-world-docs]] doc 5 (audit Apex-Data; a Linda recebe a cópia do Tiago e a entrega ao Gus nos dois ramos do branching 4: no de alertar, durante o arco; no do sigilo, no Retorno do arco dela, a aliança formal que a põe na party, quando já confia no Gus o bastante), doc 6 (carta cifrada Tiago para Linda), doc 11 (pichações Polis-Vermelha, gate Ouro).
 - **Linda spec narrativa e memórias formativas:** [[linda-siren]] (quatro memórias formativas, nenhuma na Câmara do Equinócio, onde ela só entra pela primeira vez com o Gus).
 - **Arco Linda + branching #4 + Ketsu:** [[arco-principal]] §Arco Linda.
 - **Pillar 5 (setting bipartido cidade × Selve):** distrito 4 da megacidade ciber-gótica, exceção sonora canônica. [[pillars]] §Pillar 5.

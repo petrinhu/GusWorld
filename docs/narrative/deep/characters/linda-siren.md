@@ -110,11 +110,11 @@ No ramo do sigilo, a Zona guarda a mensagem e não responde. Sem confirmação, 
 
 A Resolução é a Defesa da Zona do Silêncio em combate tático que combina terreno reaproveitado, acústica de cânion urbano e sinergia plena Cauã mais Linda. Vinte e um minutos de combate sustentado em três fases, com participação de Mara em rádio de campo e de Joaquim em reparo emergencial de equipamento. Vitória defensiva. Sterling recua. Underground sobrevive e ganha visibilidade internacional moderada; no ramo do sigilo, sobrevive sem ganhar visibilidade. Otmar, presente no terceiro andar com Brígida, escuta tudo pelo amplificador. Após o combate, Otmar abraça Linda em silêncio prolongado. Brígida toca violão por cinco minutos seguidos, em afinação pura, sem tossir. Já depois da defesa, o Conjuro novo, Eco do Cânion, é destravado em treino conjunto com Cauã, em pátio reservado da Zona, sob supervisão de Joaquim que ajusta o amplificador de campo.
 
-A Coordenação Continental vem como coda do arco, fora do combate principal. Linda assume coordenação jovem da rede continental por consenso silente entre Tiago, Lazar Tovrov e Penha Cintra. Otília Vermelha, refugiada da Polis-Vermelha, aceita ajuda na sub-quest opcional de gate Ouro pela busca discreta da filha que pode estar em GusWorld City. O arco fecha com Linda na sala-bunker, à mesa longa, na zero hora e um minuto de oito de agosto, tocando "Última Frequência" em vinil duplicado, em transmissão simultânea entre células, com Otmar, Brígida, Tiago, Mara, Joaquim, Helga, Gus presentes em silêncio sustentado.
+A Coordenação vem como coda do arco, fora do combate principal, e cada ramo do branching 4 tem a sua. No ramo de alertar, Linda assume coordenação jovem da rede continental por consenso silente entre Tiago e os coordenadores Norte e Sul das Cidades-Gêmeas, Lazar Tovrov e Penha Cintra. Nesse ramo, Otília Vermelha, refugiada da Polis-Vermelha, aceita ajuda na sub-quest opcional de gate Ouro pela busca discreta da filha que pode estar em GusWorld City. No ramo do sigilo, Linda assume coordenação jovem das células da Zona por consenso silente de Tiago, Helga e Mara; o título continental espera a primeira transmissão que sair, e as Cidades-Gêmeas seguem chamando nas treze frequências reservadas. O arco fecha com Linda na sala-bunker, à mesa longa, na zero hora e um minuto de oito de agosto, tocando "Última Frequência" em vinil duplicado, em transmissão simultânea entre células, com Otmar, Brígida, Tiago, Mara, Joaquim, Helga, Gus presentes em silêncio sustentado.
 
 ## 7. Trecho in-character
 
-No ramo de alertar do branching 4, o log abaixo vai ao ar como transmissão às Cidades-Gêmeas. No ramo do sigilo, a Linda grava o mesmo texto e nunca o envia: a fita fica na gaveta da Mara, onde o jogador do sigilo pode achá-la (Ouro).
+No ramo de alertar do branching 4, o log abaixo vai ao ar como transmissão às Cidades-Gêmeas. No ramo do sigilo, a Linda grava o log no dia seguinte à defesa e nunca o envia: a fita fica na gaveta da Mara, onde o jogador do sigilo pode achá-la, achado de Knowledge alta. A fita difere da transmissão em duas passagens, e só nelas, que vêm depois do log: o cabeçalho de arquivo e os três bits de confirmação. As duas diferenças são de propósito, para que nenhum redator iguale os dois textos.
 
 > *Log de transmissão arquivada, fita magnética cópia única, frequência reservada três bandas acima do mínimo permitido em zona urbana. Gravação por Linda Neumann em equipamento próprio, datação Ano 0, fim de outono, no dia seguinte à defesa da Zona do Silêncio. Transcrição literal, sem cifra, autorizada para circulação interna restrita do arquivo Underground.*
 >
@@ -138,6 +138,12 @@ No ramo de alertar do branching 4, o log abaixo vai ao ar como transmissão às 
 >
 > *Câmbio.*
 
+No ramo do sigilo, a fita da gaveta da Mara traz estas duas passagens no lugar do cabeçalho e do parágrafo da transmissão para Lazar e Penha; o resto é igual, palavra por palavra.
+
+> *Gravação não transmitida, fita magnética cópia única, achada na gaveta da Mara. Gravação por Linda Neumann em equipamento próprio, datação Ano 0, fim de outono, no dia seguinte à defesa da Zona do Silêncio. Transcrição literal, sem cifra, autorizada para circulação interna restrita do arquivo Underground.*
+>
+> *Transmissão para Lazar e Penha em rotação semanal, decifragem parcial recebida e arquivada, três bits de confirmação prontos, que eu não devolvi, em padrão Óxido curto sem ornamento. Mensagem inteira em transcrição cifrada anexa, pacote oitenta e nove fitas catalogadas com Helga, peça nova número noventa em separado por enquanto.*
+
 ## 8. Sombra e ambiguidade
 
 A Era 3 chega com pressões que Linda administra em economia silente. As transmissões residuais da Polis-Vermelha rarefazem mês a mês, frequências vazias por noites inteiras, cassetes em branco que ninguém apaga deixados como vigília sobre a mesa longa de oito cadeiras. Linda reconhece em fragmento de fita codificada uma assinatura de timbre que repete em três transmissões diferentes ao longo do ano, identificada como possível operador residual de Polis-Vermelha que ainda transmite à mão de equipamento improvisado, e que cita as Colunas Boróstoma e Janor em transcrição rápida, como se fossem ponto cardeal de cidade ainda visível. Linda arquiva sem repetir, anota em caderno próprio, mostra a Helga em sessão privada. Helga datilografa cópia para arquivo interno em rotação restrita.
@@ -154,7 +160,7 @@ Os sinais paralelos da Era 3 começam a se inscrever no campo perceptivo de Lind
 
 Os números do Underground continuam a operar em ritmo discreto. Doze anos de Linda na inscrição da party. Quatro anos quando ouviu vinte e sete segundos da escada subida pela FIR. Oito anos antes do Ano 0 quando Otmar desparafusou a agulha em vinte e oito segundos. Treze frequências analógicas reservadas em rotação semanal. Vinte e uma estações de rádio amador ativas entre células. Oitenta e nove fitas magnéticas catalogadas pelo arquivo. Oito desaparecidos da Casa das Antenas em menos cinquenta. Oito de agosto na Noite Calada. Zero hora e um minuto exato quando "Última Frequência" é tocada em transmissão simultânea entre células. Doze horas de silêncio sustentado no Dia da Inicialização, individual, intransferível, com música única que o iniciado nunca conta a outro. Cinquenta e cinco anos de Tiago, paciência erudita, prazo aberto. Cinquenta de Otmar, anotação à margem da quadragésima sétima proposição. Quarenta e nove de Brígida, violão, tosse seca, afinação pura quando o dia está bom.
 
-Linda, doze, agulha no pescoço, ouvido absoluto, hipervigilância em correção lenta, coordenação jovem da rede continental por consenso silente, pendente de evolução para mandato adulto que ainda não tem data. A rede continua. O silêncio é matéria. A frequência é boa.
+Linda, doze, agulha no pescoço, ouvido absoluto, hipervigilância em correção lenta, coordenação jovem por consenso silente, da rede continental no ramo de alertar, das células da Zona no do sigilo, pendente de evolução para mandato adulto que ainda não tem data. A rede continua. O silêncio é matéria. A frequência é boa.
 
 ---
 
