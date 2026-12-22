@@ -14,7 +14,7 @@
 
 - **Goal:** proteger vilarejo do Pelicano Branco da extração Sterling Corp. Sintetizar antídotos contra surtos (causados clandestinamente por Sterling).
 - **Aparência:** ectomorfa severa, alva-vampírica (genética, não goth), heterocromia cibernética (1 olho cyan, 1 olho dourado; sem prótese: o olho direito passou por correção de retina aos 9 anos, em -2, feita pelo Dr. Pyotor Vance, pai do Gus, e ela não sabe quem a operou), jaleco de kevlar cinza-claro, ampolas neon verde-esmeralda bioluminescentes.
-- **Plant de reencontro (cena prevista):** mais adiante, a Jaci encontra o Dr. Vance e se lembra dele; o Gus, presente, diz: "mas ele é meu pai! Então ele operou seu olho?". Até essa cena, ninguém conta a ela quem a operou.
+- **Plant de reencontro (cena prevista):** no fim do clímax, na Cúpula, quando a arena silencia e o Dr. Vance cuida da party, a Jaci reconhece as mãos dele e se lembra de onde as conhece; o Gus, presente, diz: "mas ele é meu pai! Então ele operou seu olho?". Até essa cena, ninguém conta a ela quem a operou.
 - **Voice:**
   - **Vocabulário:** científico misturado com nomes de plantas. Refere doenças por sintoma específico, não por nome ("o que mexe na linfa", "o que aperta o pulmão").
   - **Sintaxe:** frases médias, suaves. Cadência maternal apesar da idade.

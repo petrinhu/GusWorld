@@ -52,7 +52,17 @@ Eu ouvi. Use o que você quiser. Pythia te entende.
 [BENTO finge não ter ouvido.]
 ```
 
-**Payoff:** estabelece linguagem-conflito como recorrente. Jaci aliada do Gus na flame war.
+**Variante do Cauã (se a Jaci ainda não estiver na party):** como a ordem do Ato 2 é livre, a fala tem reserva. Quem passa é o Cauã, que também escreve Pythia; na fala do Gus, "o Pythia da Jaci" vira "o Pythia do Cauã", e a passagem fica assim (o resto da cena não muda):
+
+```
+[CAUÃ passa por trás. Pausa.]
+
+CAUÃ
+[cochicho pra Gus; estala os dedos sem querer, faísca cyan]
+Ouvi, mano. Usa o que você quiser. Pythia te abraça.
+```
+
+**Payoff:** estabelece linguagem-conflito como recorrente. Jaci (ou o Cauã, na variante) aliada do Gus na flame war.
 
 **Notas de leitura (decisões do criador, 2026-07-26):**
 

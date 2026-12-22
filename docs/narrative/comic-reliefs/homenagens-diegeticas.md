@@ -185,7 +185,7 @@ Diálogo casual entre Cauã e Linda durante descanso:
 ```
 CAUÃ
 Você sabe daquela corrida no Mirage que a gente perdeu
-pelo Comutador-Antigo do Tao?
+pelo Comutador-Antigo do Tao Berisi?
 
 LINDA
 Não fale.

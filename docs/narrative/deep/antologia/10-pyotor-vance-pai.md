@@ -12,7 +12,7 @@ Cinco instrumentos abertos sobre o pano azul, na ordem em que eu sempre disponho
 
 A primeira paciente do dia é a Anciã Mariana Vanderbist. Ela tem oitenta e nove anos completos esta semana, e o tumor que cresce na crista ilíaca direita dela tem o tamanho aproximado de um ovo de codorna. Eu sei disso porque venho medindo desde a primeira consulta, há cinco semanas, e nas últimas oito semanas o crescimento desacelerou, o que é, ao mesmo tempo, uma boa notícia clínica e um sinal de que o organismo dela está cedendo terreno por outras vias. Câncer ósseo metastático em idosa de oitenta e nove anos não se cura. Se administra. Eu sou um administrador da dor alheia, é assim que eu me apresento mentalmente quando entro num vilarejo novo.
 
-Mariana entra apoiada no neto, um menino de uns treze anos, descalço, sério, com o cabelo cortado reto na nuca por uma tesoura caseira. Ela cumprimenta com a cabeça. Senta na cadeira de lona que eu trouxe na mochila. O neto fica em pé ao lado, mãos cruzadas atrás, como se já tivesse aprendido a postura que se assume diante de coisas inevitáveis.
+Mariana entra apoiada num menino do vilarejo, descalço, sério, com o cabelo cortado reto na nuca por uma tesoura caseira. Ela cumprimenta com a cabeça. Senta na cadeira de lona que eu trouxe na mochila. O menino fica em pé ao lado, mãos cruzadas atrás, como se já tivesse aprendido a postura que se assume diante de coisas inevitáveis.
 
 ## § II. Diálogo médico
 
@@ -38,7 +38,7 @@ Eu olhei pra ela. Mariana sorri com metade da boca, porque a outra metade dói s
 
 "Não é, não. O senhor escuta bem também. Que é mais raro."
 
-Eu não respondi. Apliquei o adesivo da bomba na pele dela, calibrei o gotejamento, verifiquei o link sem fio com o dermatoscópio pra confirmar que o sensor de temperatura estava sincronizado. O neto continuou em pé, mãos atrás. Quando eu terminei, Mariana levantou devagar, com a ajuda dele, e antes de sair virou e disse:
+Eu não respondi. Apliquei o adesivo da bomba na pele dela, calibrei o gotejamento, verifiquei o link sem fio com o dermatoscópio pra confirmar que o sensor de temperatura estava sincronizado. O menino continuou em pé, mãos atrás. Quando eu terminei, Mariana levantou devagar, com a ajuda dele, e antes de sair virou e disse:
 
 "Doutor, aquele seu menino. Aquele Gustaf. Quantos anos ele tem agora?"
 
@@ -46,7 +46,7 @@ Eu não respondi. Apliquei o adesivo da bomba na pele dela, calibrei o gotejamen
 
 "Onze. Onze é uma idade boa. É a idade em que a criança ainda enxerga o mundo inteiro, mas já começa a entender que o mundo inteiro não tá enxergando ela de volta. Cuida bem dele."
 
-Eu disse que cuidava. Ela balançou a cabeça como quem não acredita totalmente, mas também não tem força pra discutir, e saiu apoiada no neto, descendo os três degraus de madeira que levam à rua de terra. Três degraus. Sempre são três, ou cinco, ou sete, nos vilarejos. Nunca quatro, nunca seis. Não sei por que. É um costume antigo de carpinteiro de fronteira, e eu já desisti de perguntar a origem.
+Eu disse que cuidava. Ela balançou a cabeça como quem não acredita totalmente, mas também não tem força pra discutir, e saiu apoiada no menino, descendo os três degraus de madeira que levam à rua de terra. Três degraus. Sempre são três, ou cinco, ou sete, nos vilarejos. Nunca quatro, nunca seis. Não sei por que. É um costume antigo de carpinteiro de fronteira, e eu já desisti de perguntar a origem.
 
 ## § III. Reflexão sobre Gus (loop recursivo)
 
