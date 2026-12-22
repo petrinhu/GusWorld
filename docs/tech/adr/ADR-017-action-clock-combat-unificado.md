@@ -1,6 +1,6 @@
 # ADR-017 — Combate unificado por Action-Clock (pedido do Gus + velocidade-por-carta)
 
-**Status:** ACEITO (decisão do líder 2026-07-16). Constrói ISOLADO agora; cutover do motor DEPOIS do M7 fechar. One-way-door de feel de combate.
+**Status:** ACEITO (decisão do líder 2026-07-16), emendado em 2026-12-22 (seção "Alinhamento de 22/12/2026"; pontos técnicos do CTO pendentes de ratificação, ver `ADR-028`). Constrói ISOLADO agora; cutover do motor DEPOIS do M7 fechar. One-way-door de feel de combate.
 **Origem:** pedido do Gus Dragon (`docs/design/mecanicas/pedido-arceus-battle-engine.md`) + a velocidade-por-carta compilada/interpretada já canônica (`combat-flavor.md §1-2`). Decisão de UNIFICAR os dois num sistema só (são a mesma camada: timing de ação). Pareceres: `software-architect` (técnico) + `lead-game-designer` (feel), convergentes.
 
 ## Decisão
@@ -31,6 +31,18 @@ Cada personagem exibe, **sobre a cabeça**, uma **barra de carga** (fração = q
 - **Brilho = pontinho especular MANUAL host-drawn [decisão do líder], não glow RCSS.** Mantém o "verde vivo aceso / verde escuro apagado + pontinho branco especular" já especificado. _(Rejeitado: glow real via `filter: drop-shadow` do glintfx — obrigaria o LED a X-ray e criaria dependência cross-camada; se um dia quiser mais brilho, um quad pré-blurado no render2d resolve host-drawn, preservando oclusão e sem depender da lib.)_
 Viável: confirmado (glintfx mediu perf e oclusão antes de recomendar).
 
+## Alinhamento de 22/12/2026 (emenda do software-architect)
+
+Esta emenda alinha o ADR ao que o líder decidiu em 07/12/2026 (`docs/decisoes-do-lider.md`, "ações por vez na luta") e ao canon de `docs/design/mecanicas/combat.md` §3 e §4. A decisão de mecânica é do líder; os pontos técnicos vêm do CTO e estão pendentes de ratificação (GW-13, ver `ADR-028`).
+
+- **Até três ações por vez, espera somada (decisão do líder).** O relógio reseta uma vez por turno, no `TurnEnd`, e não a cada ação. A espera até a próxima vez do ator é a soma do custo de espera de cada ação do turno. "Passar" custa 0 AP e não soma espera. Substitui o reset pós-ação do texto original.
+- **Piso de espera (pendente do líder).** `PISO_DE_ESPERA` impede que um turno sem ação devolva o mesmo ator ao mesmo instante. O valor e se o turno perdido por Stun paga só o piso ficam para o playtest.
+- **Aritmética inteira (ponto técnico do CTO).** Fatores como razões inteiras, uma única regra de arredondamento, ordem de operações fixa. O replay byte a byte do D13 é o detector permanente.
+- **Desempate completo.** A cadeia termina no identificador único do ator, além da preferência do jogador (`combat.md` §4).
+- **Resolução atrasada (ponto técnico do CTO).** Só a transição que resolve a carta enfileira a pendência. Stun, Disrupt, Silence ou dano ao lançador cancelam as pendências dele, com evento tipado de erro. Cancela quem chega em instante estritamente menor; no mesmo instante, a pendência resolve antes de qualquer turno eleito ali. Entre pendências, a ordem é instante, id do lançador e id da pendência, sem consumir sorteio.
+- **Sorteio do relógio.** O relógio nunca consome sorteio. Consomem a mira do inimigo (com refazimento por firewall, provocação ou Gambito), a fórmula de dano e a fuga (`combat.md` §4).
+- **Pendências do líder mantidas abertas:** o formato exato da trava anti-inanição (ticks ou contagem de ações) e os números marcados `//PLAYTEST`.
+
 ## Arquitetura
 
 ```
@@ -38,12 +50,11 @@ struct ActionClockEntry { CombatActor* actor; int next_action_at; int last_acted
 // escalonador = heap por next_action_at; pop() = próximo a agir.
 // desempate: (last_acted_at asc → SPD desc → preferência do jogador)  [segue o pedido do Gus, D3]
 
-// reset pós-ação:
-next_action_at = global_tick + round( BASE_CLOCK / SPD_efetivo
-                                       × cardSpeedMult(carta)
-                                       × styleMult(estilo, cadeiaAgil) )
+// reset no TurnEnd (emenda de 22/12/2026, ver "Alinhamento" abaixo):
+espera(acao) = inteiro_de( BASE_CLOCK, SPD_efetivo, fator_da_acao(acao), fator_do_estilo(estilo, cadeiaAgil) )
+next_action_at = instante_corrente + max( PISO_DE_ESPERA, soma das espera(acao) do turno )
 ```
-- **Ticks INTEIROS** (não float) — consistência com a §11 (tudo int/lround), preview determinístico trivial, zero risco de não-determinismo cross-compiler (CI Windows MSVC + Linux já validado). [D2 arch]
+- **Ticks INTEIROS** (não float) — consistência com a §11 (tudo int/lround), preview determinístico trivial, zero risco de não-determinismo cross-compiler (CI Windows MSVC + Linux já validado). [D2 arch] Os fatores entram como razões inteiras (por exemplo 85/100), com uma única regra de arredondamento declarada; a fórmula de ponto flutuante original foi retirada pelo risco de divergência entre plataformas (`combat.md` §4).
 - **Cast interpretado ("resolve N casas à frente") = resolução AGENDADA num tick futuro** (`PendingResolution{efeito, alvo, resolve_at}`, evento one-shot no mesmo clock; cancelável por Stun/Disrupt/Silence/dano antes de `resolve_at` → RUNTIME ERROR, já canon). Nunca foi implementado em código (só doc) → nasce direto no modelo novo, sem clamp de array.
 - **Estilo NÃO toca a fórmula de dano na ordem de RNG:** `multEstilo` entra na cadeia divisiva §11 como fator novo (padrão `multExpose`/`multAmbiente`), ANTES do sorteio de canal — zero mudança no consumo de RNG, zero mudança no Planck/average-preserving. **Nunca toca `multFraqueza`** (a roda de fraqueza continua o eixo dominante; o estilo AMPLIFICA a leitura certa: Forte na fraqueza 1.5×1.5=2.25×; Forte na resistência 0.66×1.5≈0.99× — reforça "vence por lógica").
 

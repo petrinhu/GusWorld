@@ -79,3 +79,4 @@ serviço.
 ## ADR de processo (20/11/2026)
 
 - [`ADR-026`](ADR-026-tdd-guard-em-conteiner.md): guard de TDD roda a suíte em contêiner, sem volume de host, e falha de infraestrutura avisa o agente. Corrige o falso vermelho medido no guard, que liberava produção. Status Proposed até a ratificação das decisões técnicas listadas no ADR.
+- [`ADR-028`](ADR-028-contrato-tecnico-das-regras.md): contrato técnico das regras (saída por eventos como valor, estado por valor, dono único do catálogo, o que o save guarda, três classes de falha, evolução de enum, id e save, comparação por bytes, depuração fora do release). Status Proposed, a ratificar pelo líder; aceite de `D3`, `D5`, `D11`, `E2`, `E6`, `D13` e `D14`.
