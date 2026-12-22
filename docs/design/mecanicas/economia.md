@@ -77,7 +77,7 @@ tier de periculosidade, e seeds de entrega narrativa: ver `proposta-economia-com
 
 | Source | Valor | Anti-grind |
 |---|---|---|
-| Encontro vencido | **8 cr** × `max(0, 1 − (player_zone − enemy_zone) × 0.15)` | herda XP differential já implementado — farm de zona baixa definha |
+| Encontro vencido (inimigo comum) | **8 cr fixos por luta**, do começo ao fim do jogo (renda fixa, §2.2; sem `mult(zona)`) | teto de vitórias por tipo e dificuldade (§2.2); depois do teto o encontro segue e rende só o básico |
 | Baú / terminal hackeado | **13–34 cr** (fixo por achado) | curatorado, não farmável |
 | Marco narrativo (beat de capítulo) | **55 / 89 / 144 cr** | sequência recorrente; determinístico; não repetível |
 
@@ -96,7 +96,29 @@ A missão-capstone do Helion Tusk (a carta 21, "A Carta Perdida de Tusk") paga u
 
 - **Razão ~62% entre vizinhos** (sequência Fibonacci/φ): a economia geral é mais magra no Difícil/Hardcore, então um número absoluto menor pesa igual à economia mais farta do Fácil — peso relativo idêntico em todo modo.
 - **Hardcore RESETA** (save isolado, canon `project_morte_dificuldade_canon` / `reference_save_crypto_v2`): os 144 cr não são rede de segurança, são troféu de uma corrida que pode terminar em permadeath.
-- **Precedente restrito:** é o 1º valor de crédito do jogo que varia por MODO de dificuldade em vez de por zona (a tabela acima varia por `mult(zona)`). Escopo travado à recompensa desta missão-capstone — NÃO gera ripple pra outros faucets (encontro, baú, marco narrativo continuam variando por zona, não por modo).
+- **Precedente restrito:** é o 1º valor de crédito do jogo que varia por MODO de dificuldade em vez de por zona (a tabela acima varia por modo; o encontro comum deixou de variar por `mult(zona)` pela renda fixa de §2.2). Escopo travado à recompensa desta missão-capstone. NÃO gera ripple pra outros faucets (encontro, baú e marco narrativo não variam por modo).
+
+### §2.2 Renda fixa por luta e teto por tipo de inimigo comum (decisão do líder, 07/12/2026)
+
+**Status:** decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md` linhas 38 e 40). Os números por dificuldade são `//PLAYTEST`, saem da simulação (D14) e do playtest.
+
+- **Renda fixa:** a vitória contra inimigo comum rende **8 cr** do começo ao fim do jogo, sem `mult(zona)`. O crédito poupado cedo mantém o valor (doutrina do comedimento, §0). A renda cresce só pelos prêmios de marco da história (§2) e pelos baús; as lutas do fim compensam em experiência e material, não em crédito. Os preços da loja não precisam inflar.
+- **Teto por tipo:** cada tipo de inimigo comum tem um teto de vitórias que rendem crédito, experiência e conhecimento. O teto fica menor quanto maior a dificuldade. Contagem de vitórias = Fibonacci, pela régua numérica do projeto.
+- **Depois do teto:** o encontro ainda acontece, é resolvido pelo selo e rende só o básico. Avançar rende; repetir não.
+
+| Dificuldade | Teto de vitórias por tipo comum | Status |
+|---|---|---|
+| Fácil | `//PLAYTEST` | candidato de partida 21 (Fibonacci), a confirmar pela simulação |
+| Médio | `//PLAYTEST` | candidato de partida 13 (Fibonacci), a confirmar pela simulação |
+| Difícil | `//PLAYTEST` | candidato de partida 8 (Fibonacci), a confirmar pela simulação |
+| Hardcore | `//PLAYTEST` | candidato de partida 5 (Fibonacci), a confirmar pela simulação |
+
+**Conflito de fonte (aberto):** `knowledge-progression.md` §2 e §3 usam N-aparições (~20 para trash) como teto de Knowledge, e a frase "não há spawn infinito" não vale para os encontros aleatórios de `encontros-aleatorios.md` §2 (rampa com platô de 8% sem fim). O teto por dificuldade deste parágrafo é o que contém o farm; a reconciliação fica com o líder.
+
+**Decisão pendente do líder:**
+- P1: o valor do "básico" depois do teto (zero, fração dos 8 cr, ou só XP básica).
+- P2: o encontro depois do teto é resolvido pelo selo automaticamente (como o auto-kill do Ouro) ou o jogador ainda escolhe encarar? O texto do líder diz só "resolvido pelo selo".
+- P3: o teto vale só para inimigo comum (leitura literal de "inimigo comum") ou também para elite e mini-boss.
 
 ---
 
@@ -126,7 +148,7 @@ A derrota NÃO é game-over e NÃO perde progresso: é um **custo econômico** (
 - Como o HP de Gus é o menor da party (combat.md §2.1), o % incide sobre statlines desiguais e **preserva a hierarquia de fragilidade** (companion tanky revive com mais HP absoluto; Gus segue o mais frágil).
 - Sai capenga, mas SEM death-loop: a **Análise Preditiva** (combat.md §2.1, recarrega por batalha) cobre o próximo golpe fatal, garantindo um colchão.
 - **Só ofertado em wipe REAL** (party toda incapacitada). Nunca acionável voluntariamente estando vivo.
-- **Anti-abuso (net-negativo sempre):** perder rende ~6 cr de "HP de mercado" (13% da party, ~18 HP, ~6 cr a 1 cr / 3 HP), mas custa o crédito do encontro (8 cr × mult) mais XP, loot e Knowledge, que NÃO são recebidos na derrota. Perder de propósito pra curar é sempre pior que curar pagando.
+- **Anti-abuso (net-negativo sempre):** perder rende ~6 cr de "HP de mercado" (13% da party, ~18 HP, ~6 cr a 1 cr / 3 HP), mas custa o crédito do encontro (8 cr, §2.2) mais XP, loot e Knowledge, que NÃO são recebidos na derrota. Perder de propósito pra curar é sempre pior que curar pagando.
 
 #### 3.3.2 Cura completa a crédito (dívida)
 
@@ -142,7 +164,7 @@ Alternativa ao safe mode: sai com **cura completa**, devendo. Saldo fica NEGATIV
 | **Dívida total** | principal mais encargos (tetos próprios) | **~72 cr fixo** |
 
 - **Encargos são cobrança morta:** juros e multa aumentam o que se deve, mas NUNCA compram mais cura nem movem o cap. O Hospital só empresta até o cap do principal.
-- **Quitação automática:** o jogador escolhe o **plano** ao sair do Hospital (reajustável nas próximas saídas): **agressivo (62%** do crédito recebido vai pra dívida) / **médio (50%)** / **suave (38%)**; o resto fica livre pra jogar. Ordem de abate: **multa, depois juros, depois principal** (estanca a fonte de juros primeiro). Pior caso (~68 cr) quita em ~17 encontros de mult baixo no plano médio: sempre quitável jogando normal.
+- **Quitação automática:** o jogador escolhe o **plano** ao sair do Hospital (reajustável nas próximas saídas): **agressivo (62%** do crédito recebido vai pra dívida) / **médio (50%)** / **suave (38%)**; o resto fica livre pra jogar. Ordem de abate: **multa, depois juros, depois principal** (estanca a fonte de juros primeiro). Pior caso (~68 cr) quita em ~17 vitórias de 8 cr no plano médio (68 / (8 × 50%)): sempre quitável jogando normal.
 - **Bloqueia SÓ compras voluntárias** (loja / craft / itens). **NUNCA bloqueia o Hospital** (curar sempre disponível = anti-softlock; ao bater o cap, resta o safe mode grátis, que nunca trava).
 
 #### 3.3.3 Trava anti-bola-de-neve (regra dura)
@@ -177,7 +199,7 @@ Quanto MENOR o conhecimento, PIOR o auto-resolve (mais dano, menos loot, mais ri
 
 > Nota sobre o tier "Sem selo": o modelo de simulação contemplava parâmetros para `Sem selo = 40%/+40%`, mas a decisão do gate de onboarding (§3.4.1) torna esse tier inacessível por esta mecânica (cai direto na luta). Os parâmetros `40%/+40%` ficam atribuídos ao **Bronze**, que é a primeira faixa de fato ofertada. A escala efetiva é **Bronze 40%/+40% → Prata 13%/+13%**.
 
-- `x` reduz a entrada de crédito do encontro (8 cr × mult de zona, §2): `cr_auto = 8 × mult × (1 − x)`.
+- `x` reduz a entrada de crédito do encontro (8 cr fixos, §2.2): `cr_auto = 8 × (1 − x)`.
 - `y` majora o dano sofrido pela party, que vira custo de cura no Hospital a 1 cr / 3 HP (§3.1): `cura_auto = ceil(HP_perdido × (1 + y) / 3)`.
 
 ### 3.4.3 Probabilidade de derrota (cai no §3.3)
@@ -203,7 +225,7 @@ Simulação sobre as statlines do VS (party HP-total 144; trash; dano real por t
 
 **Invariantes econômicos (canon anti-degeneração):**
 
-1. **Auto-resolver é SEMPRE pior que lutar** (delta de saldo negativo em todo selo e toda zona, incl. mult alto). O combate nunca morre por arbitragem de skip. É a trava anti-preguiça.
+1. **Auto-resolver é SEMPRE pior que lutar** (delta de saldo negativo em todo selo; a renda é fixa por luta, §2.2, então a comparação vale do começo ao fim do jogo). O combate nunca morre por arbitragem de skip. É a trava anti-preguiça.
 2. **Não é free-money:** o auto nunca supera o saldo de lutar; no Bronze é net-negativo absoluto.
 3. **Não é death-loop:** o pior caso é da ordem de um encontro; o §3.3 (safe mode + dívida plafonada) é o colchão anti-softlock. A multa por reincidência do §3.3 (trava em 13 cr) já desencoraja spammar auto-resolve com a party machucada.
 4. **Anti-abuso herda o §3.3.1:** perder de propósito no auto pra "ganhar HP de mercado" continua net-negativo (perde o encontro inteiro: crédito + XP + loot + Knowledge).
@@ -225,7 +247,7 @@ Reforço do contrato de incentivo (canon em battle-screen.md §3.1):
 
 Todo faucet/sink deste documento tem sua contraparte: o Hospital (§3.3) é o **sink** da derrota; a vitória em combate é o **faucet** equivalente. A tela de resultado imprime `BUILD SUCCEEDED` / `exit 0` (frases do acervo em combat-flavor.md §3b) e concede:
 
-- **Crédito do encontro** — já quantificado em §2 (`8 cr × mult(zona)`).
+- **Crédito do encontro:** já quantificado em §2 e §2.2 (8 cr fixos por luta, até o teto por tipo).
 - **XP, loot e Knowledge** (o selo do bestiário sobe — ver [`knowledge-progression.md`](knowledge-progression.md)) mais **mestria de carta** (+1 por uso, Pillar 1). Sistema de progressão paralelo à economia de crédito; não duplicado aqui.
 - **Métrica de build (turnos = "compile time"):** build **rápido** ganha rótulo de elogio (`blazing fast` / `clean build`, acervo em combat-flavor.md §3b) **mais bônus de eficiência de loot/XP**; build **lento** recebe rótulo **NEUTRO** (`Build complete` / `Compiled` / `Done` / `Finished`) — **nunca xinga o jogador**, só constata.
 - Este bônus de eficiência é o mesmo referenciado em §3.4.5 como o que o auto-resolve **nunca** alcança (reforça: lutar de verdade > pular > perder).

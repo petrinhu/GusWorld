@@ -52,12 +52,17 @@ de Trash o jogador está em variância quase-determinística, o sinal narrativo 
 | Derrotar o inimigo em combate | **+1** | observação completa do padrão do início ao fim |
 | Fugir do combate (Flee, combat.md §14) | **0** | não observou o ciclo completo; sem aprendizado |
 | Scan do tipo (1 AP, combat.md §12) | **0** (DA-2 canon) | Scan revela dado; kill = ciclo completo em combate. KnowledgeKills continua int. |
-| Matar o mesmo tipo após teto de N-aparições | **0 Knowledge categorial** (Eixo B) | knowledge-gates.md §8 (anti-grind: bestiary cap dá zero) |
+| Vitória contra o mesmo tipo comum acima do teto por dificuldade (economia.md §2.2) | **0 Knowledge categorial** (Eixo B); o encontro segue e rende só o básico | knowledge-gates.md §8 (anti-grind: bestiary cap dá zero); decisão do líder 07/12/2026 |
 
 Nota: a variância (Eixo A) continua a decair com kills mesmo além do bestiary cap, mas como o tipo
-não reaparece (N-aparições esgotado) o ponto é teórico. Não há grind farmável porque não há spawn infinito.
+não reaparece (N-aparições esgotado) o ponto é teórico. Esta frase vale só para encontros designados.
+Os encontros aleatórios (encontros-aleatorios.md §2) não têm fim, então a contenção do farm passa a ser o
+teto por tipo e dificuldade (economia.md §2.2). Conflito aberto: N-aparições continua como teto de spawn
+ou sai? Decisão pendente do líder (P-KP1).
 
 ## 4. XP diferencial por zona × Knowledge (dois sinais convergentes anti-grind)
+
+**Teto do líder (07/12/2026):** o teto de vitórias por tipo comum (economia.md §2.2) também limita a XP. Depois do teto, o encontro rende só o básico. O diferencial por zona abaixo segue como está. Os valores do básico são decisão pendente do líder (P1 em economia.md §2.2).
 
 `xp = base_xp × max(0, 1 - (player_zone - enemy_zone) × 0.15)` (combat.md §11, canônica; vive em game/, F2-G.8).
 
@@ -120,7 +125,7 @@ alinhada à curva §5, e confirma o tom (Pillar 4).
 
 | Risco de degeneração | Trava nesta spec |
 |---|---|
-| Grind por repetição | N-aparições FINITO por tier (§2): sem spawn infinito, sem farm. XP↓ + variância↓ + Knowledge-cap convergem (§4). |
+| Grind por repetição | Teto de vitórias por tipo e dificuldade (economia.md §2.2) limita crédito, XP e Knowledge do tipo comum; N-aparições (§2) limita só o spawn designado. Os encontros aleatórios não têm fim (encontros-aleatorios.md §2), então o teto é o que segura o farm. XP↓ + variância↓ + Knowledge-cap convergem (§4). Conflito de fonte em aberto (P-KP1). |
 | Hiper-especialista trivializa TODOS de um tipo cedo demais | Só Trash chega a ±5%; Elite/Mini-boss/Boss param em ±8/±17/±30% pelo teto de aparições. Boss SEMPRE ±30%. |
 | Scan passivo vira "Scan grátis pra tudo" | Threshold POR TIPO (não global): cada novo tipo recomeça em "Scan custa 1 AP". Conhecimento não transfere. |
 | Catch-up / pity artificial | NENHUM. A curva é monotônica e determinística; não há rubber-band. Pillar 1 (sem aleatoriedade punitiva, mas também sem muleta). |

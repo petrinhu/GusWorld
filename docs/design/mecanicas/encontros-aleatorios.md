@@ -186,6 +186,7 @@ O teto de 8% (em vez de crescer até forçar encontro) é deliberado: explorar c
 | **PEM / save** | Ortogonal (§4.2): PEM afeta o save da dungeon, manual e automático (`save-por-local.md` §1.2), nunca a taxa de encontro. |
 | **`DIFICULDADE-TABELA-DADO`** | O spawn-path deste sistema é o primeiro consumidor de produção do `difficulty_multiplier_for` (HP/Atk por tier × dificuldade). |
 | **`ENCONTRO-FREQ-DIFICULDADE`** | Consome o slot `multDificuldade` (§4.1). Só é escrevível agora que este sistema existe. |
+| **Teto por tipo (economia.md §2.2, decisão do líder 07/12/2026)** | A rampa (§2) não muda: depois do teto de vitórias do tipo comum na dificuldade, o encontro segue e rola como qualquer outro, resolvido pelo selo, e rende só o básico. O director não conta vitórias por tipo; o contador é do `EnemyKnowledgeTracker` (implementação canônica em knowledge-progression.md, bloco após §9). Pendências P2 e P3 em economia.md §2.2: se o encontro pós-teto resolve sozinho e se o teto vale para elite e mini-boss. |
 | **Save** | Nada persiste (§3). |
 | **Determinismo / speedrun** | Com seed fixa, a sequência de encontros é função da rota (contagem de tiles + rolls). Encounter manipulation por TAS/speedrun é possível e ACEITA (single-player; é a categoria clássica do catálogo de exploits, registrada, não combatida). |
 
