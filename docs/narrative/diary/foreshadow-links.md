@@ -142,7 +142,7 @@ Convenções de colunas:
 
 | F### | Cat. | Plant (resumo curto) | Tipo Diário | Entry ID Diário | Knowledge gate 2ª-passada | Sticky note | Notas |
 |---|---|---|---|---|---|---|---|
-| F074 | COM-CAU/DAN | Caixa de zinco Era 2 idêntica entre Inácia Berenger e Galpão Cooperativo Alencar | Pickup + Mapa | P-OBJ-01 + MAP-06-07 + MAP-04-03 (cross-link) | Knowledge alta (cross-ref) | **Amarela** + **Vermelha** + **Verde** | **Plant crítico cross-ref.** Cruzamento com F021 destrava +3 Mecânico-meta. |
+| F074 | COM-CAU/DAN | Caixa de zinco Era 2 idêntica entre Inácia Berenger e Galpão Cooperativo Alencar | Pickup + Mapa | P-OBJ-01 + MAP-06-07 + MAP-04-03 (cross-link) | Knowledge alta (cross-ref) | **Amarela** + **Vermelha** + **Verde** + **Azul** (gate Ouro) | **Plant crítico cross-ref e Ouro.** Cruzamento com F021 destrava +3 Mecânico-meta. |
 | F075 | COM-CAU | Doc 2 in-world: carta nunca enviada Inácia → Davi | Pickup | P-DOC02 | Knowledge média (sub-quest "favor pequeno" arco Cauã) | **Amarela** | Cross-link com F076 e F077. |
 | F076 | COM-CAU | Doc 9 in-world: diário pessoal queimado Davi Berenger | Pickup | P-DOC09 | Knowledge baixa | **Amarela** | "Vou trabalhar dobrado / Se algum d[QUEIMADO]". |
 | F077 | COM-CAU/END | Doc 13 in-world: bilhete final Davi → Inácia | Pickup | P-DOC13 | Ouro (Knowledge alta + sub-quest "favor pequeno") | **Amarela** + **Azul** | **Plant crítico Ouro.** Davi alvo, não vítima passiva. |

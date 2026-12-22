@@ -139,7 +139,7 @@ A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Sel
 
 ### 4.3 Ouro (rota de compilação reversa, high-knowledge)
 
-**Threshold canônico:** Knowledge total **≥ 75% (~600 pontos)** AND **TODAS as 9 categorias agregadas ≥ 30 pontos** AND **Magia formal ≥ 45** AND **Cross-reference (Mecânico-meta) ≥ 15 pontos** AND **mínimo 3 plants F### específicos colhidos** entre: F021 (caixa zinco Galpão Cooperativo), F025 (memorando FIR Vorto→Dante), F125 (Auditoria Cruzada completa), F128 (gate epilogue Beatriz), F099 (negociação Patch-Zero terceira opção).
+**Threshold canônico:** Knowledge total **≥ 75% (~600 pontos)** AND **TODAS as 9 categorias agregadas ≥ 30 pontos** AND **Magia formal ≥ 45** AND **Cross-reference (Mecânico-meta) ≥ 15 pontos** AND **mínimo 3 plants F### específicos colhidos antes da escolha da rota na Selve Profunda**, entre: F021 (caixa zinco Galpão Cooperativo), F025 (memorando FIR Vorto→Dante, destravado antes do clímax pela Auditoria Cruzada), F074 (caixa zinco Inácia Berenger), F125 (Auditoria Cruzada completa). O F099 (negociação Patch-Zero terceira opção) não entra no gate: na rota Ouro, ele destrava o quebra-cabeça da Fase 2. O F128 (Cena 4 Beatriz) também não entra: é o payoff do epílogo.
 
 **Filosofia:** vitória plena, esperança fundada. Doc 15 (F064) confirma linhagem Neo-Sylvania → Verônica → Gus: "selar, não erradicar". Sterling redirected pela própria DRE (auto-compilação reversa via diálogo + puzzle: Gus aplica o paradigma do inimigo contra ele mesmo, alegoria perfeita do theme). GRE desfeito limpo. Selve preserved.
 
@@ -305,7 +305,7 @@ Estimativas por perfil de player observado em playtests internos hipotéticos (c
 
 - Joga em ~5-6h. Mata todos os inimigos repetidamente até cap. Ignora docs, ignora NPCs.
 - **Knowledge total final:** ~280-340 pontos (Bestiary cap Natureza + Magia mas Cultural / Eras quase zero).
-- **Endings disponíveis:** Bronze (mesmo com total agregado de 50% ou mais, por causa do gate negativo de categoria zerada).
+- **Endings disponíveis:** Bronze. A faixa fica abaixo do piso da Prata (~380), e mesmo um farmer extremo que passasse do piso ficaria no Bronze, porque quem ignora NPCs não atende a média de companions que a Prata exige (§4.2).
 - **Sentimento esperado:** o jogo entende e responde. **Ending Bronze é o espelho.**
 
 ---

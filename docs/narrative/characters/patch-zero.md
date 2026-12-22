@@ -176,9 +176,9 @@ Não é cutscene linear. É **escolha interativa**. Patch-Zero oferece propostas
 #### Proposta 3: Negociação aparente (3º encontro, clímax, fase 1 do combate contra Sterling)
 
 - "eu posso te dar acesso ao Locke Core. basta deixar uma janela aberta na cúpula."
-- Aceitar: Sterling cai mais rápido; **Patch-Zero escapa**, ending tende a Bronze.
-- Recusar: combate Sterling mais difícil mas Patch-Zero contido; ending tende a Prata/Ouro.
-- Negociar: Patch-Zero exige garantia; Gus oferece selagem honesta; **Knowledge alto destrava terceira opção (ending Ouro)**.
+- Aceitar: Sterling cai mais rápido na Fase 1; a janela fica aberta, e quem aceitou fica sem saber se foi essa janela que deixou o Patch-Zero restaurar o Sterling.
+- Recusar: a Fase 1 segue mais difícil; a janela fecha.
+- Negociar: Patch-Zero exige garantia; Gus oferece selagem honesta; **com Knowledge alta, a terceira opção destrava o quebra-cabeça de compilação reversa da Fase 2 (rota oeste)**. O ending continua decidido só pela Knowledge (`diary/knowledge-gates.md` §4).
 
 **Visual:** Patch-Zero aparece como **silhueta refratada em vidro rachado**. Vermelho saturado piscando (canal visual). Voz com **glitch overlay** (efeito de áudio digital corrompido).
 
