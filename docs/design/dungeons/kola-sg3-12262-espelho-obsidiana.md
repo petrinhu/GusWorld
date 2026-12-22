@@ -52,7 +52,7 @@ um é seu próprio átomo) — apontar, não copiar:
 | Especificação da dungeon de 8 níveis sob o subsolo do Edifício Vance | `D27` |
 | Especificação do artefato-espelho (pareamento por RF, ganho de 30%, camada de tradução) | `D28` |
 | Propagação das consequências ao `CHARS.md`, `sinopse.md`, `docs/design/technomagik.md` e
-> `docs/narrative/arco-principal.md` | `D30` |
+> `docs/narrative/arco-principal.md` (este, desde 06/09/2026, no `D51`) | `D30` |
 | Entrada da Era Lendária e do sistema de dois calendários em `docs/narrative/timeline.md` | `D22` |
 | Expansão mínima do Sylvarin e o texto da inscrição da porta | `D23` (depende de `D22`) |
 | Dicionário de Sylvarin em PDF | `D24` (depende de `D23`) |
@@ -304,7 +304,7 @@ Este documento fecha o `D21`. Trabalho seguinte, cada um seu próprio átomo:
 - `D25` (traje térmico), `D27` (dungeon de 8 níveis), `D28` (artefato-espelho): três especificações
   técnicas paralelas, sem dependência entre si, todas com `D21` como pré-requisito.
 - `D30` (propagação a `CHARS.md`, `sinopse.md`, `docs/design/technomagik.md`,
-  `docs/narrative/arco-principal.md`).
+  `docs/narrative/arco-principal.md`, este no `D51` desde 06/09/2026).
 - Redação em prosa final de qualquer beat desta cadeia: `narrative-writer`, só depois de as
   especificações técnicas acima existirem; a sequência com o clímax do Núcleo Mandelbrot já está
   resolvida (secão 7), mas o veredito sobre o orçamento de dungeons da Selve Profunda (secão 7,

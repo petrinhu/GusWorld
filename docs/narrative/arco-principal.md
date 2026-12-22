@@ -96,11 +96,11 @@ Ver `characters/party.md` para spec completa. Resumo:
 
 ## Estrutura de três atos (visão alto nível)
 
-| Ato | Duração alvo | Função |
+| Ato | Fatia da campanha (sem horas, C-15) | Função |
 |---|---|---|
-| **Ato 1 (Diagnóstico)** | 0-20% (~45min-1h30) | Setup. Cidade. Sumiço do Brunus (catalyst). Missão solo de abertura recruta o Companion #1 (Cauã). |
-| **Ato 2 (Compilação)** | 20-75% (~2h30-5h) | Cinco arcos companion novos (Iara, Bento, Linda, Dante, Jaci) + retorno de aprofundamento do Cauã. Sterling presente em todos; a primeira aparição dele é sempre no Setor Mirage (Arco Iara), e até ela as cenas Sterling dos outros arcos são propaganda corporativa sem o rosto dele. Knowledge cresce. Foreshadow Dante dispara após 3 recrutamentos completos (~60%). |
-| **Ato 3 (Decodificação)** | 75-100% (~1h-1h30) | Catedrais de Silício corrompidas → Cúpula Sterling. Dante reveal e mini-boss. Boss final 2 fases. Triple hook pós-créditos. |
+| **Ato 1 (Diagnóstico)** | 0-20% | Setup. Cidade. Sumiço do Brunus (catalyst). Missão solo de abertura recruta o Companion #1 (Cauã). |
+| **Ato 2 (Compilação)** | 20-75% | Cinco arcos companion novos (Iara, Bento, Linda, Dante, Jaci) + retorno de aprofundamento do Cauã. Sterling presente em todos; a primeira aparição dele é sempre no Setor Mirage (Arco Iara), e até ela as cenas Sterling dos outros arcos são propaganda corporativa sem o rosto dele. Knowledge cresce. Foreshadow Dante dispara após 3 recrutamentos completos (~60%). |
+| **Ato 3 (Decodificação)** | 75-100% | Catedrais de Silício corrompidas → Cúpula Sterling. Dante reveal e mini-boss. Boss final 2 fases. Triple hook pós-créditos. |
 
 ---
 
