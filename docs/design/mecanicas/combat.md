@@ -1054,12 +1054,22 @@ Stats para TDD do encontro F2-E.5. HP pós-inflação +60% (Trash 34→55, Elite
 
 Obs.: HP Gus (34) é o menor da party por hard cap canônico (§2.1).
 
+**Party, statlines propostas (proposta, a ratificar pelo líder, statline por statline; item `D80`). Nenhuma linha desta tabela é canon nem entra em teste como canon antes da ratificação:**
+
+| Personagem | HP | Atk | Def | SPD | Família | Estado |
+|---|---|---|---|---|---|---|
+| Iara "Lumen" Koslov | 55 | 8 | 5 | 8 | Criptográfico | `//PLAYTEST`, proposta, a ratificar pelo líder |
+| Linda "Siren" Neumann | 55 | 5 | 5 | 8 | Sônico | `//PLAYTEST`, proposta, a ratificar pelo líder |
+| Dante "Grid" Alencar | 55 | 5 | 8 | 8 | nenhuma: cartas `Universal`, fora da roda (decisão do líder de 07/12/2026) | `//PLAYTEST`, proposta, a ratificar pelo líder |
+
+Limites que prendem os números, razões e a proposta de pré-registro: `cartas-comuns-statlines.md`, seção "Valores de combate que faltam".
+
 **Inimigos do encontro de referência:**
 
 | Inimigo | Tier | HP | Atk | Def | Tipo | Fraqueza (1.5×) | Brain (slice) | AP/turno |
 |---|---|---|---|---|---|---|---|---|
 | Sentinela-Bit | Trash | **33** | **12** | 8 | Cinético | Elétrico | ScriptedBrain | 1 (§13.1) |
-| Daemon-Guard | Elite | **144** | TBD | 14 | Cinético | Elétrico | ScriptedBrain (placeholder; UtilityBrain = jogo posterior) | 1 no VS, 2 na regra de design (§13.1) |
+| Daemon-Guard | Elite | **144** | 21 `//PLAYTEST` (proposta, a ratificar pelo líder) | 14 | Cinético | Elétrico | ScriptedBrain (placeholder; UtilityBrain = jogo posterior) | 1 no VS, 2 na regra de design (§13.1) |
 
 Notas:
 - **HP do Sentinela-Bit = 33 e Atk = 12, MEDIDOS (não mais provisório)** — aplicado 2026-08-07, item `BAL-STATLINES-APLICAR`, achado da Fase A do estudo de pacing PACING-SIM (`docs/design/mecanicas/analise-pacing-fase-a.md` §4). **HP** desfaz a inflação de +60% de 2026-06-03 (volta ao patamar pré-inflação: 34 histórico → **33** = 0,60×55, o ponto vencedor medido). **Atk** sai do provisório de 2026-06-25 (10) e sobe 2 pontos (**12**): desfazer a inflação de HP sozinha NÃO aprova — com HP 33 e Atk 10 a luta mede "segura demais" (vitória 99,88%, quedas do Gus 0,12%), reprovada pela própria faixa de aprovação do líder; o pacote vencedor exige os DOIS movimentos juntos. Dano no Gus (Def 5) = `max(1, 12-5) = 7`/golpe. Medido no ponto vencedor (ponto 31 da grade): vitória 92,81%, duração média 3,89 rodadas (janela-alvo 3-5 em 96,92% das lutas), Gus caindo em 7,19% das lutas — dentro do teto de 12% fixado pelo líder. Ressalva do próprio estudo: o TTK em GOLPES (não rodadas) continua ~11, não 3-5 — os dois alvos "3 a 5" (rodadas vs golpes) nunca foram a mesma pergunta, mesmo antes da inflação.
@@ -1068,7 +1078,7 @@ Notas:
   - **Atk 10 é contido de propósito** (1 acima da Jaci, 4 abaixo do Cauã): o Bento é parede, não DPS. ⚠️ **Consequência registrada, porque medida e não estimada:** contra a Def 8 do Sentinela-Bit o golpe básico dele sai `max(1, 10-8) = 2`, o **dobro** do `max(1, 9-8) = 1` da Jaci-proxy — o terceiro membro passa a contribuir 2 de dano por golpe onde as fases já medidas contribuíam 1, então os pontos que trocam o ocupante do slot não são comparáveis golpe-a-golpe com a série histórica. Contra a Def 14 do Daemon-Guard os dois empatam no piso (`max(1, ·) = 1`). Preservar exatamente o raw 1 contra Def 8 exigiria Atk ≤ 9; o valor aprovado é 10, e este parágrafo existe para que a diferença não passe por acaso.
   - **SPD 5 é o mais lento da party** (canon: cálculo lento, armadura pesada). Fica abaixo do Sentinela-Bit (SPD 8, `//SIM`), então o Bento fica pronto depois do trash no relógio de ação (menor velocidade efetiva, `combat.md §4`).
   - **HP 55 é par com os outros companheiros, não maior** — decisão explícita do líder de **não** dar um HP muito maior (tipo 89): a resistência do Bento vem da **Def**, não de pool extra. HP inflado anularia o preço da ação **Provocar** (`spec-provocar-soft-enrage-criterio-cap.md` §2), porque ele nunca cairia sob pressão. Com Def 13 o preço aparece de fato: provocado, a Def efetiva cai a `floor(13 × 0,5) = 6` (`provoke::provoked_def_from_base`) e o golpe do Sentinela-Bit passa de `max(1, 12-13) = 1` para `max(1, 12-6) = 6` por golpe.
-- Atk do Daemon-Guard e SPD dos inimigos (Trash e Elite) seguem TBD (definir na implementação / playtest); fora do escopo desta revisão.
+- **Atk do Daemon-Guard e SPD dos inimigos: proposta do `lead-game-designer`, a ratificar pelo líder (item `D80`), tudo `//PLAYTEST`.** Atk do Daemon-Guard 21 (braço a medir: 13). SPD do Sentinela-Bit 8, o mesmo valor `//SIM` com que o trash aprovado foi medido, agora como marcador de playtest. SPD do Daemon-Guard 8 (braço: 13), no lugar do 10 `//SIM`, que só rodou no braço elite que a Fase A mostrou ser artefato de medição (`analise-pacing-fase-a.md` §5). A medição do elite espera o bot que joga carta e a decisão do líder sobre o elite cair por carta. Razões e proposta de pré-registro: `cartas-comuns-statlines.md`, seção "Valores de combate que faltam".
 - AP/turno por tier segue §13.1 (Trash 1 / Elite 2 / Mini-boss 3; no VS todos a 1 AP até o UtilityBrain).
 - Cauã (Elétrico) é o DPS natural deste encontro pela roda de fraqueza (§6).
 

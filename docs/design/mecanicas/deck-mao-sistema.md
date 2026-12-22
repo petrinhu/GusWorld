@@ -92,7 +92,7 @@ O **capacitor** (`capacitor-item.md`) e outros itens de bolsa **NÃO competem** 
 
 ## 8b. Catálogo das cartas comuns — ESTRUTURA (fechada 2026-07-16)
 
-Ancorado no canon (`combat.md §6`): as 5 famílias = especialidades dos companions; Gus = universal. Ataque básico é **ação inata (não-carta)** → as comuns são TODAS coloridas por família.
+Ancorado no canon (`combat.md §6`): as 5 famílias = especialidades dos companions; Gus = universal. Ataque básico é **ação inata (não-carta)** → as comuns são coloridas por família, **exceto as seis do Dante**, que são da família `Universal`, fora da roda de fraquezas (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 37).
 
 | Família | Companion | Identidade | Status |
 |---|---|---|---|
@@ -101,6 +101,7 @@ Ancorado no canon (`combat.md §6`): as 5 famílias = especialidades dos compani
 | Sônico | Linda Siren | área-CC/interrupção | Disrupt/Silence |
 | Cinético | Bento Requiem | impacto/deslocamento | Knockback/Break |
 | Criptográfico | Iara Lumen | utilidade/anti-buff | Expose/Decrypt |
+| Universal (fora da roda) | Dante Grid | torres e coberturas (fortificação) | nenhum de família: Shield (utilitário) e, se o líder aprovar, o Firewall |
 
 - **Template de arquétipos por família** (decisão do líder): desenha o molde 1×, instancia nas 5 (anti-OE). **~6-7 arquétipos:**
   1. **Jab** (mana 1, dano baixo, sem status) — o spam controlado.
@@ -109,8 +110,9 @@ Ancorado no canon (`combat.md §6`): as 5 famílias = especialidades dos compani
   4. **Status-puro** (mana 1-2, controle, pouco/zero dano — aplica o status forte).
   5. **Utilidade de classe** (o não-dano da cor: Bio=cura leve/regen, Cripto=scan+, Sônico=silence, Cinético=escudo/reposição, Elétrico=recarga/overclock).
   6. **Finalizador-sinérgico** (mana 3, bônus se o alvo JÁ tem o status da família — sinergia intra-família).
-  7. (opcional por família.) Total ≈ 5×7 = **~35 comuns**.
+  7. (opcional por família.) Total ≈ 5×7 = **~35 comuns** de família, mais as **6 do Dante** (`Universal`).
 - **Gus (universal):** a coleção dele pode cruzar famílias (companions ficam travados na sua), adquirida como todos (compra/loot/acha, compete por crédito); a MÃO é do mesmo tamanho (5 comuns + 1 espaço único de especial, este só do Gus) → **vantagem = versatilidade de coleção, não mais slots**. Flag `IsUniversalCompiler` (canon F2-E.10, `combat.md §6`).
+- **Dante (`Universal`):** as seis comuns dele seguem o mesmo molde, com os mesmos custos; como ele não tem status de família, o Golpe+status vira "a torre é o golpe" e o Finalizador cobra a sinergia com a torre do próprio Dante. O conteúdo das seis é **proposta, a ratificar pelo líder** (`cartas-comuns-statlines.md`, seção do Dante, item `D80`). Se a coleção do Gus, que cruza famílias, alcança também as seis do Dante: decisão pendente do líder.
 
 RESTA: **números `//PLAYTEST`** (em parecer com o `economy-designer`, 2026-07-16) + o **conteúdo real** de cada arquétipo × família (statlines) + playtest N=3.
 
