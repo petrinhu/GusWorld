@@ -57,3 +57,11 @@ Contagem: CRÍTICO 0; IMPORTANTE 1 (AUD2-01); MENOR 1 (AUD2-02).
 ## 9. Leitura dos jobs do Build (thread principal, 22/12/2026)
 
 Run do Build do commit fc8bccc, lido com `gh api .../actions/runs/51172963825/jobs`: Windows (MSVC) concluído com sucesso; as outras oito entradas (Fedora GCC e Clang, Ubuntu GCC e Clang, Arch GCC e Clang, CachyOS GCC e Clang) ainda em fila, sem conclusão. A matriz não pode ser dada por verde nesta leitura.
+
+## Adendo de 22/12/2026
+
+Releitura do CI feita pela thread principal, só leitura. Nada acima foi editado.
+
+- AUD2-01: FECHADO. Run 51172963825 do workflow Build, head fc8bccc (ancestral de onda-8). Lido com `gh api repos/petrinhu/GusWorld/actions/runs/51172963825/jobs`: as nove entradas da matriz concluíram com `success` (Fedora, Ubuntu, Arch e CachyOS em GCC e Clang; Windows em MSVC).
+- AUD2-02: ABERTO. A correção de TODO.md:362 ("cinco entradas" para "nove entradas em cinco plataformas") aguarda a aprovação do líder. Nada foi alterado no TODO.md.
+- Veredito: a pendência de AUD-2 restante é só o AUD2-02. A seção 7 descreve a leitura anterior, de antes do verde.
