@@ -83,7 +83,7 @@ Nível -1: depósito convencional, equipamento holográfico. Nível -2: arquivo 
 ## 4. Áudio diegético (ganchos)
 
 - **Pop hipersaturado Cult Mirage**, ritmo 128 BPM, vocais filtrados em auto-tune extremo. Toca em loop em alto-falantes públicos. Letra geralmente sobre "ser visto", "brilhar", "pertencer ao espetáculo". Quem mora aqui já não ouve conscientemente; só sente.
-- **Holografia Sterling Voice em loop** ([[in-world-docs]] doc 12). Versão Setor Mirage tem variação: "cidadã Não-Definida, sua identidade hoje é uma escolha estética". Loop a cada 90 segundos. Sutilmente fora de fase entre quatro postes diferentes; o som "viaja" pela rua. É nestes postes, na primeira visita do arco Iara (Ato 2), que o rosto do Sterling aparece pela primeira vez no jogo, qualquer que seja a ordem dos arcos. Numa passagem ambient no Ato 1, os postes mostram só a propaganda corporativa, sem o rosto dele.
+- **Holografia Sterling Voice em loop** ([[in-world-docs]] doc 12). Versão Setor Mirage tem variação: "cidadã Não-Definida, sua identidade hoje é uma escolha estética". Loop a cada 89 segundos. Sutilmente fora de fase entre quatro postes diferentes; o som "viaja" pela rua. É nestes postes, na primeira visita do arco Iara (Ato 2), que o rosto do Sterling aparece pela primeira vez no jogo, qualquer que seja a ordem dos arcos. Numa passagem ambient no Ato 1, os postes mostram só a propaganda corporativa, sem o rosto dele.
 - **Aplausos pré-gravados** vazando dos teatros menores em pulsos irregulares. Aplausos sem espetáculo, espetáculo sem público, depende do horário.
 - **Anúncio biossensor de festival próximo:** "Sua adesão sensorial foi reconhecida. Bem-vindo, adepto." (voz feminina suave, dirigida diretamente ao Tavus-Drive do Gus se ele passar perto do Caleidoscópio com bio-tag aberto). Gus pode silenciar com configuração; Iara fez o tutorial dela mesma.
 - **Tique mecânico baixíssimo** vindo de algum lugar não-localizável no Beco dos Vestígios. Cronômetro de latão antigo, escondido. Iara nunca soube de quem; sabe que é ali. Bento, se vier visitar (cross-arco), identifica: "alguém da Ordem deixou em vigília passiva. Ainda funciona."
@@ -108,7 +108,7 @@ Significado: **antes de tudo, este lugar foi cooperativo.** A cidade Neo-Sylvani
 
 Sobrevivências visíveis:
 
-- 4 placas de latão localizáveis (sub-quest Iara mapeia 3; doc opcional Knowledge alta encontra a 4ª na fonte pública do Cult).
+- 4 placas de latão localizáveis (sub-quest Iara mapeia 3; a 4ª, na fonte pública do Cult, a Iara nunca achou, e é o Gus quem a encontra pelo doc opcional de Knowledge alta).
 - Vão de fonte pública seca em frente ao Caleidoscópio (originalmente cooperativa de água gratuita; hoje pedestal de outdoor LED).
 - Galerias subterrâneas de Era 2 (parte vira Catacumba Cult; parte ainda lacrada).
 - Tipografia das placas em fonte serifada característica do período (-100 a -80, padrão Compilador-Cidade-3).
@@ -146,7 +146,7 @@ Encontrou Iara aos quatro anos, à porta da catedral menor, em -8, quando era ho
 - **Visual:** alto, magro, cabelo curto descolorido violeta-pálido (cor Cult mas desbotada deliberadamente). Cicatriz de queimadura no antebraço direito (acidente de festival, ano -3). Veste Holohaute simples, sem refração ativa.
 - **Hook de diálogo (primeira passagem, sem Iara ao lado):** "Procura artista? Tem muita gente boa aqui. Não custa caro." (Subtexto: protege o beco encaminhando visitantes pros artistas independentes.)
 - **Hook (com Iara, ato 2 mid):** "Ela cresceu. Eu não consigo olhar direito. Manda lembrança pra mim mesmo, depois." Iara não responde. Sérgio entende o silêncio.
-- **Sub-quest:** se Knowledge alta + arco Iara avançado, Sérgio entrega a Iara a fita cassete Sonja "Sonja, equinócio -34" (prop §3). Confirma ele tinha-a guardada por 1 ano. Sub-quest secundária: levar fita pra Joaquim Bartolomeu (Underground técnico, [[factions]] §6) que consegue extrair áudio. Conteúdo: Sonja recitando poema obscuro de despedida 1 mês antes do retiro forçado. Eco pesado em Adila.
+- **Sub-quest:** se Knowledge alta + arco Iara avançado, Sérgio entrega a Iara a fita cassete Sonja "Sonja, equinócio -34" (prop §3). Confirma ele tinha-a guardada por 1 ano. Sub-quest secundária: levar fita pra Joaquim Bartolomeu (Underground técnico, [[factions]] §6) que consegue extrair áudio. Conteúdo: Sonja recitando poema obscuro de despedida 1 mês antes do retiro forçado. Eco pesado em Adila. Quando o áudio sai, o Florín ouve a fita e reconhece a voz, e a lembrança de menino de quatro anos se confirma: as mãos da Sonja sujas de tinta violeta.
 
 #### Florín Estopa, 38, Hierofante artista independente
 
@@ -172,10 +172,11 @@ Performadora da facção artista, especialista em dança holográfica em gradien
 
 ## 7. Ganchos mecânicos
 
-- **Puzzle Setor Mirage:** "**Camadas de Fachada**". Em pontos canônicos (4 marcados em sub-quest mapeada por Iara), Gus precisa **desligar painel LED por 8 segundos** com decoy lumen + token sônico apropriado para revelar placa Era 2. Knowledge Progression (Pillar 1): cada placa lida acumula contexto cooperativa antiga. 4 placas = contexto pleno + cripto-glifo Neo-Sylvania da §5.1 destrava-se.
+- **Puzzle Setor Mirage:** "**Camadas de Fachada**". Em pontos canônicos (3 marcados pela Iara; a 4ª o Gus acha), Gus precisa **desligar painel LED por 8 segundos** com decoy lumen + token sônico apropriado para revelar placa Era 2. Knowledge Progression (Pillar 1): cada placa lida acumula contexto cooperativa antiga. 4 placas = contexto pleno + cripto-glifo Neo-Sylvania da §5.1 destrava-se.
 - **Encontro Cult Mirage:** infiltração no Caleidoscópio. Combate **assimétrico**: Gus + Iara contra patrulha de adeptos-soldados (não-letal, Pillar 4). Hierofantes menores (Cleomir Vasta, Tâmela Brida) são mini-bosses opcionais. Adila é o mini-boss canônico do arco. Mecânica: **decoy lumen** atrai patrulha pra setor errado; party real avança por corredor lateral.
 - **Encontro corredor-de-espelhos** (catacumbas Cult, nível -2): arena com 5 espelhos refrativos. Inimigos veem 5 Gus; Gus vê 5 inimigos. Cada espelho quebrado anula uma cópia. Iara guia ordem ótima (Knowledge média = guia; baixa = adivinhação).
 - **Exploração vertical:** prédios do Mirage têm 4-5 andares, fachadas escaláveis por andaime de eventos Cult. Cobertura visual permite ver "atrás" dos hologramas. Recompensa Knowledge: lore-fragments + linha-de-visão pra Praça do Olho Refratado.
+- **Revisita, telhados:** numa revisita ao Setor com a Iara na party, os óculos táticos do Gus captam sobre os telhados o clone holográfico de uma menina de nove anos ainda aceso; a Iara não comenta.
 - **Stealth ambient:** distrito tem patrulhas Cult contratadas + drones Sterling de baixa altitude. Gus pode atravessar sem combate usando **cifragem Iara** (token criptográfico + bool aliado). Falha em ato 2 = encontro forçado; sucesso = bypass + bonus Knowledge entry sobre rotas Cult.
 - **Hub social:** Praça do Olho Refratado funciona como hub menor durante ato 2; Gus volta entre arcos pra ouvir ambient mudar (NPCs comentam progresso da resistência artista, fofocas Cult, descontentamento crescente pós-festival sabotado).
 - **Salão do Tapete Perfeito** (Catacumbas do Cult, nível -1): câmara-armadilha com o piso mutilado e a prova por paridade de cor, decisão do líder 12/09/2026. Especificação completa: `docs/design/dungeons/mirage-piso-mutilado.md`.
@@ -213,7 +214,7 @@ Iara: "Eu tinha dez anos quando achei esta, e voltei
 
 Gus: "Tem mais?"
 
-Iara: "Tem quatro que eu sei, espalhadas onde ninguém
+Iara: "Tem três que eu sei, espalhadas onde ninguém
        olha duas vezes; e onde ninguém olha, quase sempre,
        tem mais do que a gente sabe."
 

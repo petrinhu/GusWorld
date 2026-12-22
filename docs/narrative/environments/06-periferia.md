@@ -2,7 +2,7 @@
 
 > **Status:** Canônico (Bloco F, environmental storytelling).
 > **Era predominante:** Era 2 (auge cooperativo C-Arcane, oficinas independentes) com **colapso Era 3 visível** (FIR vassala Sterling, propaganda Janelarum em telas públicas travando).
-> **Ato narrativo:** Ato 2 (arco [[dante-grid]]; transitável em ato 1 como ambient).
+> **Ato narrativo:** Ato 2 (arco [[dante-grid]]; transitável em ato 1 como ambient, já com a versão sincera do tema do Dante no som ambiente).
 > **Companion home:** [[dante-grid]] (Asmódico em público, C-Arcane no late game, FIR, **TRAIDOR canônico**).
 
 > **Cross-ref imutáveis:** [[lore-bible]] §5.1 (distrito 2 Ferrovelhos), [[factions]] §3 (FIR), [[timeline]] (-8 cooperativa Alencar destruída, -5 Dante recrutado por Vorto, -0.5 memorando interno FIR), [[in-world-docs]] doc 8 (memorando Vorto-Dante), [[tradicoes-cultura]] §7 (Festival do Reaproveitamento).

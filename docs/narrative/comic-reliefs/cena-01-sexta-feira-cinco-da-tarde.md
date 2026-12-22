@@ -2,7 +2,7 @@
 
 > Parte de [Alívios Cômicos](../comic-reliefs.md).
 
-**Contexto:** Ato 2, oficina central, depois que o Bento entra na party. Cauã acabou de testar um conjuro novo.
+**Contexto:** Ato 2, oficina central, no primeiro capítulo sem cena cômica depois do recrutamento do Bento (o capítulo do recrutamento fica com a Cena 2). Cauã acabou de testar um conjuro novo.
 
 ```
 [INT. BANCADA DE COMPILAÇÃO, CIDADE, 17h00]

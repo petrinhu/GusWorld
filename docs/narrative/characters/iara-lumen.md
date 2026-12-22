@@ -18,7 +18,7 @@
   - **Vocabulário:** termos de filmagem, holografia, manipulação de imagem. Latim ocasional misturado.
   - **Sintaxe:** frases longas elegantes, com pausas calculadas. Quase poesia.
   - **Tic:** termina frases sussurrando levemente, como se sempre estivesse meio escondida.
-  - **Linguagem-âncora cômica:** **Óxido**. Defende elegância opaca. "Quatro caracteres fazem o trabalho de oitenta linhas em C-Arcane" (Cena 5 `comic-reliefs/cena-05-expressao-regular.md`). Vs Pythia: "Pythia é poesia. Óxido é arquitetura."
+  - **Linguagem-âncora cômica:** **Óxido**. Defende elegância opaca. "Quatro caracteres fazem o trabalho de oitenta linhas em C-Arcane" (Cena 5 `comic-reliefs/cena-05-expressao-regular.md`). Vs Pythia: "Pythia é prosa. Óxido é poesia."
 
 ---
 
@@ -40,7 +40,7 @@
 | **Chamado** | Cult Mirage planeja festival "atualização sensorial" patrocinado Sterling. Iara quer sabotar mas precisa parceiro técnico. |
 | **Recusa** | Recusa [[gus]] como "criança honesta demais pra esse trabalho". |
 | **Mentor** | Gus prova competência decifrando regex Óxido enquanto Iara o observa sem se anunciar ("Pra você, é múmia falando. Pra mim, é poesia."). Iara aceita parceria. A Cena 5 (`comic-reliefs/cena-05-expressao-regular.md`) é pós-recrutamento. |
-| **Prova** | Infiltração no núcleo do Cult. Confronto Sterling holograma alta fidelidade (manipulação filosófica). Iara quase cede ("Você acha que está sabotando, mas está apenas alimentando o sistema com escolha. Cada negação é uma instrução que ele lê."); Gus a ancora. |
+| **Prova** | Infiltração no núcleo do Cult. Confronto Sterling holograma alta fidelidade (manipulação filosófica). Iara quase cede ("Cada negação sua é instrução que ele lê. Você acha que recusa. Apenas alimenta. Continue."); Gus a ancora. |
 | **Retorno** | Iara junta-se à party. Conjuro novo: **Decoy Lumen**. Reveal: facção artista existe internamente; futuro arco pós-recrutamento. |
 
 ---

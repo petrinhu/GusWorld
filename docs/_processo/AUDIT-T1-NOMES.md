@@ -83,7 +83,7 @@ Família Vanderbist: **Anciã Mariana Vanderbist** (89 anos canon), **Lia + Sola
 
 Família Neumann: **Brígida Neumann** (mãe Linda), **Tamara Neumann** (Era 2 -110), **Camila Neumann** (-21).
 
-Família Alencar: **Salviano Alencar** (pai Dante morto -8). **Edilma Alencar** (mãe Dante, sequestrada Caverna dos Perdidos canon Dragon Victory).
+Família Alencar: **Salviano Alencar** (pai Dante morto -7.5). **Edilma Alencar** (mãe Dante, presente e isolada, sem sequestro até o Ato 3, quando é levada à Caverna dos Perdidos).
 
 Cult Mirage: **Hierofante Adila Murmúrio** (~40, +/- 32 quando Iara), **Sonja Murmúrio** (mãe Adila, morta -34), **Cleomir Vasta**, **Filomena Garda**, **Tâmela Brida**, **Florín Estopa**, **Marlena Aurora**, **Patrício Velô**, **Sérgio Brimber**, **Otoniel Rens**.
 

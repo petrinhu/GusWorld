@@ -9,7 +9,7 @@
 
 VOZ STERLING (gravação)
 O Global Runtime Environment não tem bugs.
-Tem... comportamentos emergentes inesperados.
+Tem comportamentos emergentes inesperados.
 
 GUS
 [parado na praça, irritado]

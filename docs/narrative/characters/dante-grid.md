@@ -68,7 +68,7 @@ Gus + Dante neutralizam patrulha FIR. Dante demonstra habilidade técnica. Cena 
 
 **Reflexão filosófica falsa:** Dante encena dúvida: "será que estou no caminho certo? a oficina é tudo?" Gus responde sinceramente. Dante absorve sem internalizar. **Player de Knowledge alta percebe a falsidade**; player normal não.
 
-**Resolução:** vitória aparente. Dante volta. **Telemetria do Gus está agora 100% espelhada.** Stats começam a degradar visivelmente após este ponto (B.7 mecânico).
+**Resolução:** vitória aparente. Dante volta. **Telemetria do Gus sobe para ~50% espelhada.** Os 100% e a degradação visível dos stats (B.7 mecânico) chegam depois de três recrutamentos, ~60%.
 
 Destrava: **upgrade dedos modulares** (capacidade de hack rápido em terminais; útil também para Gus, indiretamente: Dante facilita progresso, reforçando confiança).
 
@@ -121,7 +121,7 @@ Rootkit progride em ondas:
 | Pré-recrutamento manutenção | ~5% (instalação básica) |
 | Pós-recrutamento manutenção | ~50% (instalação intermediária) |
 | Cena 4 `comic-reliefs/cena-04-force-push.md` (auto após 3 recrutamentos, ~60%) | ~80% (instalação avançada) |
-| Pós-arco 4 | 100% (instalação completa). **Stats começam a degradar visivelmente.** |
+| Depois da Cena 4 (3 recrutamentos, ~60%) | 100% (instalação completa). **Stats começam a degradar visivelmente.** |
 | Pós-reveal climax | Removido durante combate mini-boss (puzzle in-combat) |
 
 ---
