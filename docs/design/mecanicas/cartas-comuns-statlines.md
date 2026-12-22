@@ -176,7 +176,7 @@ A outra linguagem da ficha (`CHARS.md`, linha 32) também compila rápido, entã
 
 **Sub-questões, com a resposta recomendada primeiro:**
 
-- Fórmula do disparo: dano fixo, sem sorteio; ou a fórmula do §11, que consome sorteio e põe um passo novo na ordem de consumo do §11; ou a subtrativa `max(1, X - Def)`, que contra a Def 14 do elite dá 1 e mata a torre.
+- Fórmula do disparo: dano fixo, sem sorteio; ou a fórmula do §11, que consome sorteio e põe um passo novo na ordem de consumo do §11; ou a subtrativa `max(1, X - Def)`, que contra a Def 14 do elite dá 1 e anula o dano da torre.
 - Primeiro disparo: já no fechamento da rodada do plantio; ou só no da rodada seguinte.
 - A regra vale também para os gadgets de Object (Torre-Autômata e Drone-Vigia): sim, uma regra só; ou só para o Dante.
 - Shield sobre Shield (a cobertura num aliado que já tem a Blindagem): o pool soma (`StackRule` `StackMagnitude`), e o risco de turtle fica no item 3 dos riscos; ou fica só o maior, o que pede regra de acúmulo que o enum de `StackRule` não tem.

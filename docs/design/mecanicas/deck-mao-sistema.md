@@ -110,7 +110,7 @@ Ancorado no canon (`combat.md §6`): as 5 famílias = especialidades dos compani
   4. **Status-puro** (mana 1-2, controle, pouco/zero dano — aplica o status forte).
   5. **Utilidade de classe** (o não-dano da cor: Bio=cura leve/regen, Cripto=scan+, Sônico=silence, Cinético=escudo/reposição, Elétrico=recarga/overclock).
   6. **Finalizador-sinérgico** (mana 3, bônus se o alvo JÁ tem o status da família — sinergia intra-família).
-  7. (opcional por família.) Total ≈ 5×7 = **~35 comuns** de família, mais as **6 do Dante** (`Universal`).
+  7. (opcional por família.) Total = 5×6 = **30 comuns** de família, com um sétimo arquétipo opcional por família, mais as **6 do Dante** (`Universal`).
 - **Gus (universal):** a coleção dele pode cruzar famílias (companions ficam travados na sua), adquirida como todos (compra/loot/acha, compete por crédito); a MÃO é do mesmo tamanho (5 comuns + 1 espaço único de especial, este só do Gus) → **vantagem = versatilidade de coleção, não mais slots**. Flag `IsUniversalCompiler` (canon F2-E.10, `combat.md §6`).
 - **Dante (`Universal`):** as seis comuns dele seguem o mesmo molde, com os mesmos custos; como ele não tem status de família, o Golpe+status vira "a torre é o golpe" e o Finalizador cobra a sinergia com a torre do próprio Dante. O conteúdo das seis é **proposta, a ratificar pelo líder** (`cartas-comuns-statlines.md`, seção do Dante, item `D80`). Se a coleção do Gus, que cruza famílias, alcança também as seis do Dante: decisão pendente do líder.
 
