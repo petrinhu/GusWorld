@@ -48,8 +48,8 @@ Cenas de humor LucasArts-like (Monkey Island, Amazon Queen, Day of the Tentacle,
 
 | Ato | Cenas |
 |---|---|
-| Ato 1 (introdução cidade) | 1 (sexta-feira), 6 (Sterling propaganda) |
-| Ato 2 (incursões companions, distribuídas conforme recrutamento) | 2 (tabs vs espaços, após recrutar Bento), 3 (funciona no meu, Cauã), 5 (regex, Iara), 7 (Pilha Sobrecarregada), 9 (off-by-one, Jaci), 10 (cache, Cauã) |
+| Ato 1 (introdução cidade) | 6 (Sterling propaganda) |
+| Ato 2 (incursões companions, distribuídas conforme recrutamento) | 1 (sexta-feira, após recrutar Bento), 2 (tabs vs espaços, após recrutar Bento), 3 (funciona no meu, Cauã), 5 (regex, após recrutar Iara), 7 (Pilha Sobrecarregada), 9 (off-by-one, Jaci), 10 (cache, Cauã) |
 | Ato 2 (após 3 recrutamentos, ~60%) | 4 (force push, foreshadow Dante) |
 | Ato 2/3 transição | 8 (comentários latim, Bento) |
 
@@ -93,8 +93,8 @@ Ou seja: o certo ganha por mais de dois para um, e **não se escreve fala errada
 
 | Ato | Cenas adicionadas |
 |---|---|
-| Ato 1 (introdução cidade) | 11 (Janelarum trava), 12 (Atualização obrigatória), EE-3 (Encanador), EE-7 (Guia) |
-| Ato 2 (incursões) | 13 (Linha de comando, após recrutar Cauã), 14 (Comutador vs Tocador-Trono) |
+| Ato 1 (introdução cidade) | 11 (Janelarum trava), EE-3 (Encanador), EE-7 (Guia) |
+| Ato 2 (incursões) | 12 (Atualização obrigatória, Setor Mirage, após recrutar Iara), 13 (Linha de comando, após recrutar Cauã), 14 (Comutador vs Tocador-Trono) |
 | Ato 2 (mini-quest do Cauã, pós-crise) | 15 (Pergunta amanhã, três movimentos separados no tempo; o Movimento 3 dispara na carta `@jit` da própria mini-quest) |
 | Ato 2 (pares sem o Gus, requer o Gus fora do grupo ativo) | 16 (Ela está pensando, Cauã x Iara), 17 (Pra frente e pra trás, Jaci x Linda) |
 | Ato 2 tardio (pós-Cena 4, a partir de ~75%) | 18 (A peça que ainda gira, fase tardia do deslize do Dante) |

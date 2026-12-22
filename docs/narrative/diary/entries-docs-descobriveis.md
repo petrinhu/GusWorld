@@ -376,7 +376,7 @@ Tom autoral por origem:
 
   Bento Chevalier, em -2.
   ```
-- **Função:** confirma lore-bible §13 linha -3 (Sterling Corp saqueou Catedral, Ardenia + Cândido desaparecidos); a **gravação marginal feita por Bento aos 12 anos** (1 ano antes do jogo) é micro-ato canônico do Bento de preservar memória institucional, substrato silencioso da maturidade contida; conecta visualmente com F071 (cronômetro Ardenia intacto na vitrine de Velhusto, "ela está adiantada de nós em algum lugar"); convida player a perguntar onde estão os 7 nomes ilegíveis (sem resposta em G1; sequel hook).
+- **Função:** confirma lore-bible §13 linha -3 (Sterling Corp saqueou Catedral, Ardenia + Cândido desaparecidos); a **gravação marginal feita por Bento aos 12 anos** (2 anos antes do jogo) é micro-ato canônico do Bento de preservar memória institucional, substrato silencioso da maturidade contida; conecta visualmente com F071 (cronômetro Ardenia intacto na vitrine de Velhusto, "ela está adiantada de nós em algum lugar"); convida player a perguntar onde estão os 7 nomes ilegíveis (sem resposta em G1; sequel hook).
 
 ### DD-023: Fragmento de placa de pedra ("Águas-de-Espelho"), Era 1 isolada
 

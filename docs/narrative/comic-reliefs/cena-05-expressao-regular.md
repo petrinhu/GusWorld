@@ -2,13 +2,13 @@
 
 > Parte de [Alívios Cômicos](../comic-reliefs.md).
 
-**Contexto:** Setor Mirage. Iara decifrou um conjuro do inimigo escrito em Óxido. Quer mostrar pro Gus.
+**Contexto:** Setor Mirage, com Iara já na party. Iara decifrou um conjuro do inimigo escrito em Óxido. Quer mostrar pro Gus.
 
 ```
 [BECO HOLOGRÁFICO. Iara projeta o conjuro decodificado.]
 
 IARA
-[orgulhosa]
+[grave, contida]
 Olha que beleza. Quatro caracteres fazem o trabalho
 de oitenta linhas em C-Arcane.
 
@@ -19,8 +19,8 @@ GUS
 Iara, isso é... legível?
 
 IARA
-Pra mim, é poesia.
 Pra você, é múmia falando.
+Pra mim, é poesia.
 
 GUS
 Posso escrever três conjuros aninhados que fazem
@@ -33,7 +33,7 @@ GUS
 Sim, mas eu vou conseguir LER em seis meses.
 
 IARA
-[sussurro provocante, andando devagar]
+[sussurro grave, fechando a projeção]
 Aprenda. Óxido recompensa a paciência.
 
 [GUS encara o conjuro mais um segundo. Suspira.]

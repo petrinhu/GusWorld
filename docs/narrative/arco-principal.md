@@ -173,16 +173,16 @@ Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + 
 #### Arco Iara (Setor Mirage)
 
 - **Ki:** Iara é desertora do Cult Mirage. Cult planeja festival de "atualização sensorial" patrocinado por Sterling Corp (na verdade, instalação massiva de monitoramento via holografia). Iara quer sabotar.
-- **Sho:** Infiltração ofuscamento. Gus aprende com Iara como Óxido funciona (`comic-reliefs/cena-05-expressao-regular.md`, "Expressão Regular" pode disparar). Conjuro novo: **Decoy Lumen**.
+- **Sho:** Infiltração ofuscamento. Gus aprende com Iara como Óxido funciona (`comic-reliefs/cena-05-expressao-regular.md`, "Expressão Regular", só dispara depois do recrutamento). Conjuro novo: **Decoy Lumen**.
 - **Ten:** No núcleo do Cult Mirage, descobrem terminal direto com Sterling Corp. Sterling aparece em pessoa por holograma de alta fidelidade (primeira aparição "íntima" no jogo). Diz à Iara: "Você acha que está sabotando, mas está apenas alimentando o sistema com escolha. Cada negação é uma instrução que ele lê."
-- **Ketsu:** Combate. Sabotagem parcialmente bem-sucedida (festival cancelado, mas Sterling colheu dados). Iara se junta. Sentimento: vitória amarga.
+- **Ketsu:** Combate nas Catacumbas do Cult; a prova documental contra a Adila é encontrada. Iara se junta, sabendo que a prova vai custar caro à ala artista. O festival fica para a mini-quest pós-recrutamento, que termina com a Adila descendo do palco silenciada. Sentimento: vitória amarga.
 
 #### Arco Bento (Catedrais de Neo-Sylvania)
 
 - **Ki:** Bento é o herdeiro próximo da Ordem Recursiva. Outros mestres da Ordem propõem **negociar com Sterling Corp** (aceitar parceria comercial pra "modernizar" as catedrais). Bento se opõe. Rachadura interna.
-- **Sho:** Gus + Bento exploram catedrais profundas. Confronto pillar 2 visual: Asmódico vs C-Arcane (`comic-reliefs/cena-02-tabulacoes-vs-espacos.md` dispara). Conjuro novo: **Cronômetro Ressonante**. Gus descobre cripto-glifos Neo-Sylvania que conectam com Patch-Zero (canal 4, bug visual em vitrais).
+- **Sho:** Gus + Bento exploram catedrais profundas. Confronto pillar 2 visual: Asmódico vs C-Arcane. Conjuro novo: **Cronômetro Ressonante**. Gus descobre cripto-glifos Neo-Sylvania que conectam com Patch-Zero (canal 4, bug visual em vitrais).
 - **Ten:** Patch-Zero **estava lá**, dormente, na contaminação residual da Catedral Menor de Atelaiá, onde Garante e três ou quatro mestres pró-Sterling morreram em -0.5. Sterling Corp acorda sem querer. Cena Sterling: ele assiste o desastre por câmera, satisfeito ("teste útil"). Bento enfrenta o eco dos mortos, vestígios contaminados que reproduzem a voz e o padrão deles (estilizado, compilação erro coletiva; P4).
-- **Ketsu:** Combate contra Patch-Zero localizado (primeira manifestação canal 3: persona dialogável). Bento se junta. Ordem Recursiva oficialmente toma posição: contra Sterling.
+- **Ketsu:** Combate contra Patch-Zero localizado (primeira manifestação canal 3: persona dialogável). Bento se junta. Ordem Recursiva oficialmente toma posição: contra Sterling. Logo depois dispara a Cena 2 (`comic-reliefs/cena-02-tabulacoes-vs-espacos.md`).
 
 #### Arco Linda (Zona do Silêncio)
 

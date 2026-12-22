@@ -152,7 +152,7 @@ A Ordem **não é culto místico**. É uma sociedade erudita conservadora que re
 
 ### Figura central
 
-**Mestre-Hierofante Velhusto** (NPC adulto; ofuscado deliberadamente em foco; **não assume protagonismo**). Cerca de 70 anos. Voz solene baixa. Apoiou Bento contra a facção pró-Sterling, com custo: perdeu três aliados de longa data nesse arco.
+**Mestre-Hierofante Velhusto** (NPC adulto; ofuscado deliberadamente em foco; **não assume protagonismo**). Cerca de 70 anos. Voz solene baixa. Apoiou Bento contra a facção pró-Sterling, com custo: perdeu Aldebrando.
 
 Bento é seu protegido e sucessor designado se a Ordem sobreviver.
 
@@ -520,7 +520,7 @@ Cor institucional: gradient violeta-magenta-cyan saturado.
 - **-6**: Adila consolida tutela operacional plena. Iara adotada formalmente aos 6 anos.
 - **-1**: Iara deserta aos 11.
 - **-1**: Operação Atualização Sensorial planejada para ano 0.
-- **Ano 0 (durante jogo)**: Festival sabotado por Iara + Gus (Ketsu arco Iara). Crise reverberante para a facção.
+- **Ano 0 (durante jogo)**: Festival sabotado por Iara + Gus (resolução pós-recrutamento do arco Iara; Adila desce do palco silenciada). Crise reverberante para a facção.
 
 ### Não fazer
 

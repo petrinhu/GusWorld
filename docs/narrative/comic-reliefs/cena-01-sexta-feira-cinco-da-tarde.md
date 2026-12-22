@@ -2,7 +2,7 @@
 
 > Parte de [Alívios Cômicos](../comic-reliefs.md).
 
-**Contexto:** Ato 1, oficina central. Cauã acabou de testar um conjuro novo.
+**Contexto:** Ato 2, oficina central, depois que o Bento entra na party. Cauã acabou de testar um conjuro novo.
 
 ```
 [INT. BANCADA DE COMPILAÇÃO, CIDADE, 17h00]

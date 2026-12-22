@@ -12,9 +12,9 @@ O Setor Mirage não foi planejado. Cresceu por contaminação. Em -35, quando ai
 
 Os primeiros oito anos foram artísticos no sentido mais agudo da palavra. Performances holográficas em frequências espectrais que a Cidade nunca tinha tolerado em volume institucional, cinema imersivo projetado em paredes côncavas de poliuretano expandido, galerias permanentes onde a luz era escultura e o vestuário do visitante alterava a obra. Pessoas paravam de trabalhar para frequentar o Distrito 4. Em -27 a prefeitura cedeu, redesenhou o zoneamento, batizou o quadrante de Setor Mirage, e começou a cobrar imposto de espetáculo.
 
-A transição de coletivo para algo mais opaco aconteceu sem cerimônia. A partir de -20 os hierofantes começaram a usar o título de hierofante. A partir de -15 os adeptos começaram a se chamar de adeptos. Sonja resistiu nomenclatura durante anos, depois cedeu por exaustão, depois passou a usá-la com uma ironia que ninguém mais percebia. Quando Sterling Corp começou a sondar o Setor em -8, ela já estava cansada demais para reconhecer o que estava acontecendo.
+A transição de coletivo para algo mais opaco aconteceu sem cerimônia. A partir de -20 os hierofantes começaram a usar o título de hierofante. A partir de -15 os adeptos começaram a se chamar de adeptos. Os artistas que sobraram do coletivo de Sonja resistiram à nomenclatura durante anos, depois cederam por exaustão, depois passaram a usá-la com uma ironia que ninguém mais percebia. Quando Sterling Corp começou a sondar o Setor em -8, eles já estavam cansados demais para reconhecer o que estava acontecendo.
 
-Em -34 a filha biológica de Sonja, Adila Murmúrio, então com 6 anos, assumiu sob tutela transitória (consolidação plena -6) a liderança da Companhia, agora rebatizada de Cult Mirage, sob o argumento de "modernização operacional". Sonja foi conduzida a um "retiro espiritual" numa propriedade do Setor que ninguém mais conseguiu visitar. No mesmo ano, Adila adotou formalmente uma menina de seis anos chamada Iara Koslov, retirada de um programa de assistência cultural cujo financiamento Sterling acabava de adquirir. Em -34, Sonja morreu logo após a transferência. As circunstâncias permanecem inexplicadas, e o atestado, assinado por médico contratado da Cult, fala em "exaustão sensorial crônica", expressão que não consta em nenhum compêndio clínico oficial.
+Em -34 a filha biológica de Sonja, Adila Murmúrio, então com 6 anos, assumiu sob tutela transitória (consolidação plena -6) a liderança da Companhia, sob o argumento de "modernização operacional". Sonja foi conduzida a um "retiro espiritual" numa propriedade do Setor que ninguém mais conseguiu visitar. Em -34, Sonja morreu logo após a transferência. As circunstâncias permanecem inexplicadas, e o atestado, assinado por médico contratado da Cult, fala em "exaustão sensorial crônica", expressão que não consta em nenhum compêndio clínico oficial. Vinte e oito anos depois, em -6, no ano da consolidação plena, Adila adotou formalmente uma menina de seis anos chamada Iara Koslov, que vivia havia dois anos no andar técnico das galerias.
 
 A degeneração que se seguiu foi lenta o suficiente para parecer natural. Pelo critério de qualquer artista do coletivo original, em -1 já não havia mais Companhia Mirage. Havia Cult.
 
@@ -42,7 +42,7 @@ A sede é o Setor inteiro. Não há um templo central, não há um relicário, n
 
 ## 4. Figuras-chave
 
-**Hierofante Adila Murmúrio.** Quarenta anos. Carismática no sentido em que o termo é usado pela literatura clínica sobre psicopatia funcional: charme superficial, ausência de remorso, manipulação calibrada, capacidade rara de identificar e explorar fragilidade emocional em terceiros. Tomou a Cult da própria mãe biológica em -6 sob argumento administrativo e adotou Iara no mesmo ano por razão que Iara, anos depois, descreveria como aquisição de matéria-prima narrativa. Repetia para a filha, quando Iara ainda tinha seis anos, oito anos, nove anos, a mesma frase em variações sutis: "Você tem dom para tornar mentiras belas." Iara ouviu como elogio até os dez anos. Aos onze, entendeu. A deserção de Iara em -1 foi a derrota privada mais significativa de Adila em toda a sua carreira de hierofante, e ela jamais a mencionou publicamente. Adila não tem cena de duelo final. Permanece no Setor, controla a Cult, e processa a perda de Iara em silêncio com a paciência industrial de quem sabe que tempo é insumo abundante.
+**Hierofante Adila Murmúrio.** Quarenta anos. Carismática no sentido em que o termo é usado pela literatura clínica sobre psicopatia funcional: charme superficial, ausência de remorso, manipulação calibrada, capacidade rara de identificar e explorar fragilidade emocional em terceiros. Herdou a Companhia da própria mãe biológica em -34, sob tutela transitória, consolidou a liderança plena em -6 sob argumento administrativo e adotou Iara no mesmo ano por razão que Iara, anos depois, descreveria como aquisição de matéria-prima narrativa. Repetia para a filha, quando Iara ainda tinha seis anos, oito anos, nove anos, a mesma frase em variações sutis: "Você tem dom para tornar mentiras belas." Iara ouviu como elogio até os dez anos. Aos onze, entendeu. A deserção de Iara em -1 foi a derrota privada mais significativa de Adila em toda a sua carreira de hierofante, e ela jamais a mencionou publicamente. Adila não tem cena de duelo final. Desce do palco do Festival silenciada, cai e fica caída, e o tempo, que ela sempre tratou como insumo abundante, deixa de trabalhar a favor dela.
 
 **Hierofante Cleomir Vasta.** Trinta e sete anos. Especialista em holografia de larga escala, capaz de projetar superfícies imersivas em estádios inteiros. Subordinado a Adila, leal por convicção, sem complexidade ideológica significativa. Acredita que o espetáculo justifica a coleta.
 
@@ -56,7 +56,7 @@ A sede é o Setor inteiro. Não há um templo central, não há um relicário, n
 
 **Hierofante Patrício Velô.** Quarenta e dois anos. Observador quieto. Conhece detalhes técnicos da operação de extração que os outros artistas ignoram. Fornece informação se a Knowledge da party for suficientemente alta.
 
-**Performador Sérgio Brimber.** Vinte e quatro anos. Holografista talentoso, simpatizante clandestino da facção artista, contrabandista de cartas e materiais. Conhece Iara desde a infância dela na Cult; era um dos poucos adultos do Setor que tratava a menina como criança e não como projeto.
+**Performador Sérgio Brimber.** Vinte e quatro anos. Holografista talentoso, simpatizante clandestino da facção artista, contrabandista de cartas e materiais. Encontrou Iara aos quatro anos, à porta da catedral menor, quando ele mesmo tinha dezesseis; foi um dos poucos no Setor que tratavam a menina como criança e não como projeto.
 
 **Adepta Filomena Garda.** Vinte e oito anos. Sequela neurológica leve, herança de um "acidente sensorial" em festival anterior, calibração de gradient mal ajustada que provocou episódio convulsivo prolongado. Marginalizada pela Cult depois do incidente, ainda frequenta o Setor por inércia, oferece informação a quem a trate com cuidado.
 
@@ -66,7 +66,7 @@ A sede é o Setor inteiro. Não há um templo central, não há um relicário, n
 
 - **-35.** Fundação da Companhia Mirage por coletivo de cinco performadores incluindo Sonja Murmúrio. Ocupação de três galpões da antiga refinaria de pigmentos no Distrito 4. Manifesto de duas linhas em papel sulfite cinza.
 - **-27.** Reconhecimento oficial. Distrito 4 rebatizado de Setor Mirage. Início da cobrança de imposto de espetáculo.
-- **-20.** Adoção informal do título de hierofante pelos cinco fundadores. Início do drift terminológico.
+- **-20.** Adoção informal do título de hierofante pelos fundadores remanescentes. Início do drift terminológico.
 - **-15.** Adoção da palavra adepto para frequentadores. Primeiros rascunhos do Pacto Sensorial em formato pré-contratual.
 - **-10.** Dissolução da antiga sociedade artística erudita à qual Sonja era remotamente ligada. Vocabulário técnico residual incorporado à Companhia.
 - **-8.** Primeira sondagem comercial Sterling Corp ao Setor. Otoniel Rens contratado como consultor financeiro externo.
@@ -75,7 +75,7 @@ A sede é o Setor inteiro. Não há um templo central, não há um relicário, n
 - **-3.** Marlena Aurora internada em "reabilitação sensorial" após confronto público com Adila durante reunião interna.
 - **-2.** Florín Estopa apresenta protesto formal contra adendos do Pacto Sensorial em reunião interna fechada. Anotações marginais ácidas no Anexo Z. Sérgio Brimber preserva clandestinamente uma cópia.
 - **-1.** Iara Koslov deserta aos onze anos. Operação Atualização Sensorial planejada para o Ano 0 entra em fase de calibração.
-- **Ano 0.** Festival de Atualização Sensorial sabotado por Iara e Gus durante o arco Iara. Crise reverberante para a facção pró-Sterling. Ala artista respira pela primeira vez em anos.
+- **Ano 0.** Festival de Atualização Sensorial sabotado por Iara e Gus na resolução pós-recrutamento do arco Iara, depois que ela entra na party; Adila desce do palco silenciada. Crise reverberante para a facção pró-Sterling. Ala artista respira pela primeira vez em anos.
 
 ## 6. Trecho in-character
 

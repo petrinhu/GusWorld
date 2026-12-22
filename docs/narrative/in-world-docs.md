@@ -172,7 +172,7 @@ O adepto autoriza captação de:
  Pública para "refinamento de calibragem holográfica".]
 ```
 
-**Subtexto:** "toda mentira bela é verdade" é também o que Adila ensinou à Iara aos 7 anos. Player com Knowledge alta cruza.
+**Subtexto:** "toda mentira bela é verdade" é também o que Adila ensinou à Iara aos 6 anos, na primeira aula, a do mentir bonito. Player com Knowledge alta cruza.
 
 ---
 
@@ -955,7 +955,7 @@ O lar interpreta sobre você. Você executa.
 **Data:** ano -10 (placa de inauguração reformada); pedaços recuperados em -3 após saque Sterling.
 **Onde se encontra:** ruínas da Catedral Menor de São Vargas (sub-área visitável do setting Catedrais Neo-Sylvania, ato 2 arco Bento). Pedaços espalhados pelo chão sob entulho.
 **Trigger:** quebra-cabeça de remontagem (puzzle visual; reúne 3 pedaços). Gate: Knowledge baixa (puzzle simples); Knowledge alta destrava nota lateral marginal (gravação fina de Bento aos 12 anos).
-**Função:** confirma lore-bible §13 linha -3 (Sterling Corp saqueou Catedral, Ardenia + Cândido desaparecidos); a gravação marginal feita por Bento aos 12 anos (1 ano antes do jogo) é micro-ato canônico do Bento de preservar memória institucional — substrato silencioso da maturidade contida; conecta visualmente com F071 (cronômetro Ardenia intacto na vitrine de Velhusto, "ela está adiantada de nós em algum lugar"); convida player a perguntar onde estão os 7 nomes ilegíveis (sem resposta em G1 — sequel hook). Cross-link: F041, F071.
+**Função:** confirma lore-bible §13 linha -3 (Sterling Corp saqueou Catedral, Ardenia + Cândido desaparecidos); a gravação marginal feita por Bento aos 12 anos (2 anos antes do jogo) é micro-ato canônico do Bento de preservar memória institucional — substrato silencioso da maturidade contida; conecta visualmente com F071 (cronômetro Ardenia intacto na vitrine de Velhusto, "ela está adiantada de nós em algum lugar"); convida player a perguntar onde estão os 7 nomes ilegíveis (sem resposta em G1 — sequel hook). Cross-link: F041, F071.
 
 ```
 CATEDRAL MENOR DE SÃO VARGAS
@@ -982,7 +982,7 @@ Os mestres não.
 Bento Chevalier, em -2.
 ```
 
-**Subtexto:** Bento gravou a margem aos 12 anos, 1 ano antes do início do jogo — micro-ato de preservação que ninguém pediu, ninguém aprovou, ninguém leu (até Gus, talvez). É a forma de Bento processar o que ainda não consegue dizer em voz alta: registrar em pedra, em letra pequena, em lugar que requer Knowledge alta pra ser achado. Os 7 nomes ilegíveis ficam deliberadamente sem solução em G1 (sequel hook); player Ouro percebe que a Catedral-Mãe (doc 15) também tem assinatura ilegível — padrão.
+**Subtexto:** Bento gravou a margem aos 12 anos, 2 anos antes do início do jogo — micro-ato de preservação que ninguém pediu, ninguém aprovou, ninguém leu (até Gus, talvez). É a forma de Bento processar o que ainda não consegue dizer em voz alta: registrar em pedra, em letra pequena, em lugar que requer Knowledge alta pra ser achado. Os 7 nomes ilegíveis ficam deliberadamente sem solução em G1 (sequel hook); player Ouro percebe que a Catedral-Mãe (doc 15) também tem assinatura ilegível — padrão.
 
 ---
 

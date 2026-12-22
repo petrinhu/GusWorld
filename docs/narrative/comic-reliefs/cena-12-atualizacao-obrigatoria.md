@@ -2,7 +2,7 @@
 
 > Parte de [Alívios Cômicos](../comic-reliefs.md). Convenções de nomes diegéticos (Janelarum, Pinguium, Comutador, Tocador-Trono): [convenções diegéticas](convencoes-diegeticas-guerra-de-plataforma.md).
 
-**Contexto:** Setor Mirage. Iara tenta executar conjuro num terminal público Janelarum.
+**Contexto:** Setor Mirage, Ato 2, com Iara já na party. Iara tenta executar conjuro num terminal público Janelarum.
 
 ```
 [BECO MIRAGE, terminal de pesquisa publicitária piscando.]

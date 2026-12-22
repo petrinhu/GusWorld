@@ -153,7 +153,7 @@ Convenções de colunas:
 
 | F### | Cat. | Plant (resumo curto) | Tipo Diário | Entry ID Diário | Knowledge gate 2ª-passada | Sticky note | Notas |
 |---|---|---|---|---|---|---|---|
-| F081 | COM-IAR | Iara aos 9 ouve Adila com Cleomir: "ela é boa, mas é cedo demais... Espera ela ter algo a perder." | Ficha-Iara (Memória formativa) | F-IAR-MF-01 | n/a (memória formativa) | **Amarela** | Iara preparou deserção por 2 anos. |
+| F081 | COM-IAR | Iara aos 9 ouve Adila com Cleomir: "ela é boa, mas é cedo demais... Espera ela ter algo a perder." | Ficha-Iara (Memória formativa) | F-IAR-MF-01 | n/a (memória formativa) | **Amarela** | Iara observou Adila por 2 anos; a deserção ela decidiu em dezessete minutos. |
 | F082 | COM-IAR/STE | Doc 4 in-world: panfleto Atualização Sensorial + cláusula oculta cessão de dados | Pickup | P-DOC04 | Knowledge baixa (panfleto) / média (decifragem Óxido) | **Amarela** + **Cinza-prateado** | Cult-Sterling contrato direto. |
 | F083 | COM-IAR/E3 | Adila guarda rancor paradoxal pela mãe Sonja | Ficha-Adila | F-NPC-25 | Knowledge alta | **Amarela** | Culpa internalizada. Sub-quest opcional Ouro Patrício Velô destrava aproximação. |
 | F084 | COM-IAR/END | Iara: pais biológicos desconhecidos, "Iara Koslov" escolhido por funcionário Cult | Ficha-Iara | F-IAR-01 | Ouro (sub-quest opcional revela mãe biológica era operária Polis-Vermelha) | **Amarela** + **Azul** | **Plant crítico Ouro.** Identidade fluida fundadora. |

@@ -2,7 +2,7 @@
 
 > Parte de [Alívios Cômicos](../comic-reliefs.md).
 
-**Contexto:** Catedrais de Neo-Sylvania, sessão de treinamento. Bento ensina Gus a escrever Asmódico.
+**Contexto:** Ato 2, Catedrais de Neo-Sylvania, depois que o Bento entra na party; sessão de treinamento. Bento ensina Gus a escrever Asmódico.
 
 ```
 [CATEDRAL, sala de estudos. Cronômetro de latão tique-taqueia.]

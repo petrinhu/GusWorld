@@ -209,8 +209,8 @@ Movimento original (Era 2 tardia) era performance artística genuína. Anual, mo
 
 ### No jogo
 
-- Catalyst do arco Iara (sub-beat Ki). Festival planejado para acontecer no ato 1 / 2 transição. Sabotado por Iara + Gus (Ketsu).
-- Cancelamento parcial gera reverberação social: NPCs do Setor Mirage discutem.
+- Catalyst do arco Iara (sub-beat Ki). Festival acontece no Ato 2, depois que Iara entra na party. Sabotado por Iara + Gus na resolução pós-recrutamento, em que Adila desce do palco silenciada.
+- A sabotagem e a queda pública de Adila geram reverberação social: NPCs do Setor Mirage discutem.
 
 ---
 

@@ -24,7 +24,7 @@
 
 ## Interno
 
-- **Wound:** **manipulação pessoal pela hierofante Adila Murmúrio** (`factions.md` §5). Cult Mirage criou Iara desde os 6 anos (órfã adotada como "promessa artística"). Adila ensinou-a a "tornar mentiras belas". Iara desertou aos 11 ao entender o que Adila colhia (dados psicológicos de adeptos via espetáculos).
+- **Wound:** **manipulação pessoal pela hierofante Adila Murmúrio** (`factions.md` §5). Adila adotou Iara formalmente aos 6 anos (órfã, como "promessa artística" da Cult Mirage). Adila ensinou-a a "tornar mentiras belas". Iara desertou aos 11 ao entender o que Adila colhia (dados psicológicos de adeptos via espetáculos).
 - **Want:** vingança fria contra Adila + libertar facção artista genuína.
 - **Need:** descobrir que pode criar **arte sem ser arma**. Que beleza pode servir à vida, não consumir.
 - **Belief:** "tudo é encenação. quem não percebe, é encenado."
@@ -39,8 +39,8 @@
 |---|---|
 | **Chamado** | Cult Mirage planeja festival "atualização sensorial" patrocinado Sterling. Iara quer sabotar mas precisa parceiro técnico. |
 | **Recusa** | Recusa [[gus]] como "criança honesta demais pra esse trabalho". |
-| **Mentor** | Gus prova competência via leitura de regex Óxido (Cena 5 `comic-reliefs/cena-05-expressao-regular.md` aproximada). Iara aceita parceria. |
-| **Prova** | Infiltração no núcleo do Cult. Confronto Sterling holograma alta fidelidade (manipulação filosófica). Iara quase cede ("você acha que recusa, apenas alimenta"); Gus a ancora. |
+| **Mentor** | Gus prova competência decifrando regex Óxido enquanto Iara o observa sem se anunciar ("Pra você, é múmia falando. Pra mim, é poesia."). Iara aceita parceria. A Cena 5 (`comic-reliefs/cena-05-expressao-regular.md`) é pós-recrutamento. |
+| **Prova** | Infiltração no núcleo do Cult. Confronto Sterling holograma alta fidelidade (manipulação filosófica). Iara quase cede ("Você acha que está sabotando, mas está apenas alimentando o sistema com escolha. Cada negação é uma instrução que ele lê."); Gus a ancora. |
 | **Retorno** | Iara junta-se à party. Conjuro novo: **Decoy Lumen**. Reveal: facção artista existe internamente; futuro arco pós-recrutamento. |
 
 ---
@@ -94,7 +94,7 @@ Destrava: **upgrade capa de refração** (clone holográfico permanente: Iara ma
 
 ### Aos 4 anos, deixada à porta de catedral menor anexa Setor Mirage (anônima)
 
-Não lembra. Não sabe quem deixou. Sabe que foi noite porque uma das primeiras coisas que registra ao ser acolhida pela Cult Mirage é alguém comentando "tava chovendo". Foi encontrada por **Sérgio Brimber** (holografista jovem aos 16 anos na época, futuro adepto Cult). Sérgio nunca esquece. Iara não pergunta sobre os pais biológicos. Sterling Corp tem ficha (sub-quest opcional Ouro pode descobrir parcialmente: mãe biológica era operária de Polis-Vermelha; pai não-identificado). *Importa porque:* origem da identidade fluida. Iara nunca teve nome próprio antes do registro civil; "Iara Koslov" foi escolhido por funcionário Cult Mirage. Ela aceita mas sabe que é construção.
+Não lembra. Não sabe quem deixou. Sabe que foi noite porque uma das primeiras coisas que registra ao ser acolhida pela Cult Mirage é alguém comentando "tava chovendo". Foi encontrada por **Sérgio Brimber** (holografista jovem aos 16 anos na época, futuro performador Cult). Sérgio nunca esquece. Iara não pergunta sobre os pais biológicos. Sterling Corp tem ficha (sub-quest opcional Ouro pode descobrir parcialmente: mãe biológica era operária de Polis-Vermelha; pai não-identificado). *Importa porque:* origem da identidade fluida. Iara nunca teve nome próprio antes do registro civil; "Iara Koslov" foi escolhido por funcionário Cult Mirage. Ela aceita mas sabe que é construção.
 
 ### Aos 6 anos, primeira sessão de treinamento com **Adila Murmúrio**
 

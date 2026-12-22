@@ -67,7 +67,7 @@ Nível -1: depósito convencional, equipamento holográfico. Nível -2: arquivo 
 | **Cabo Óxido coaxial preto** | Saindo de fresta de calçada perto do Caleidoscópio | Vai pra subestação Sterling Corp. Carrega dados psicológicos de adeptos em fluxo contínuo durante festivais. Iara já tentou cortar (perdeu; Sterling instala 3 redundantes). |
 | **Holograma de Adila em loop, 4 metros de altura** | Fachada Caleidoscópio | Sorriso eterno, gesto de mão aberta espalmada palma pra cima (saudação Cult). Sem áudio. Repete a cada 11 segundos. Iara: "olha o piscar dela. Ela nunca pisca. Você sabia que ninguém nunca pisca em holograma comercial?" |
 | **Cartaz de "criança desaparecida" do bairro velho** | Coberto por 3 cartazes mais novos em ponto de ônibus | Era 2 tardia. Iara tem 5 anos? Foto borrada. Player não tem como confirmar; lacuna deliberada. |
-| **Caixinha de fita cassete oxidada** | Bancada de antiquário no Beco dos Vestígios | Etiqueta: "Sonja, performance equinócio -32". Não funciona; mecanismo travado. Caixa, sim, abre. Aliado artista Sérgio Brimber recolocou ali em -1, escondida à vista. |
+| **Caixinha de fita cassete oxidada** | Bancada de antiquário no Beco dos Vestígios | Etiqueta: "Sonja, performance equinócio -34". Não funciona; mecanismo travado. Caixa, sim, abre. Aliado artista Sérgio Brimber recolocou ali em -1, escondida à vista. |
 | **Espelho rachado de loja fechada** | Vitrine do Beco dos Vestígios | Rachadura em padrão de prisma. Reflete cinco Gus em ângulos levemente diferentes. Patch-Zero canal 3 pode aparecer aqui em playthrough específico (encontro opcional ato 2). |
 | **Frasco de pigmento violeta vencido** | Atelier de Marlena Aurora, mural inacabado | Etiqueta de fabricação Era 2 cooperativa. Pigmento moído à mão. Marlena usava porque o industrial Sterling "tem chumbo escondido na fórmula" (Florín confirma se interrogado). |
 | **Folheto Atualização Sensorial XIV** ([[in-world-docs]] doc 4) | Terminais públicos do distrito | Versão pública: panfleto branco com gradient. Versão decifrada por Iara (Óxido): cláusula oculta de cessão de dados. |
@@ -138,15 +138,15 @@ Em ato 3 (cenário hipotético cross-act), se ending Ouro, hierofantes artistas 
 
 ### NPCs nomeados (3)
 
-#### Sérgio Brimber, 24, holografista, ex-mentor Iara
+#### Sérgio Brimber, 24, holografista, aliado de Iara
 
-Encontrado-de-bebê de Iara em -12 ([[iara-lumen]] memórias formativas). Trabalhou pra Cult Mirage desde os 16; hoje vive dilacerado entre lealdade pública à Adila e dívida moral com a Iara. Carrega culpa contida.
+Encontrou Iara aos quatro anos, à porta da catedral menor, em -8, quando era holografista de dezesseis ([[iara-lumen]] memórias formativas). Performador da Cult Mirage juvenil desde -6; hoje vive dilacerado entre lealdade pública à Adila e dívida moral com a Iara. Carrega culpa contida.
 
 - **Onde:** ateliê pequeno no Beco dos Vestígios; cobertura: "designer de imersão freelancer Cult".
 - **Visual:** alto, magro, cabelo curto descolorido violeta-pálido (cor Cult mas desbotada deliberadamente). Cicatriz de queimadura no antebraço direito (acidente de festival, ano -3). Veste Holohaute simples, sem refração ativa.
 - **Hook de diálogo (primeira passagem, sem Iara ao lado):** "Procura artista? Tem muita gente boa aqui. Não custa caro." (Subtexto: protege o beco encaminhando visitantes pros artistas independentes.)
 - **Hook (com Iara, ato 2 mid):** "Ela cresceu. Eu não consigo olhar direito. Manda lembrança pra mim mesmo, depois." Iara não responde. Sérgio entende o silêncio.
-- **Sub-quest:** se Knowledge alta + arco Iara avançado, Sérgio entrega a Iara a fita cassete Sonja "Sonja, equinócio -32" (prop §3). Confirma ele tinha-a guardada por 1 ano. Sub-quest secundária: levar fita pra Joaquim Bartolomeu (Underground técnico, [[factions]] §6) que consegue extrair áudio. Conteúdo: Sonja recitando poema obscuro de despedida 1 mês antes do retiro forçado. Eco pesado em Adila.
+- **Sub-quest:** se Knowledge alta + arco Iara avançado, Sérgio entrega a Iara a fita cassete Sonja "Sonja, equinócio -34" (prop §3). Confirma ele tinha-a guardada por 1 ano. Sub-quest secundária: levar fita pra Joaquim Bartolomeu (Underground técnico, [[factions]] §6) que consegue extrair áudio. Conteúdo: Sonja recitando poema obscuro de despedida 1 mês antes do retiro forçado. Eco pesado em Adila.
 
 #### Florín Estopa, 38, Hierofante artista independente
 
@@ -158,15 +158,15 @@ Já listado em [[factions]] §5 como aliado potencial. Aparece aqui como NPC de 
 - **Hook (pós-arco Iara, ala artista liberada):** "Iara, ela perguntou por você ontem. Marlena. Tá em pé." (Marlena Aurora, libertada na sub-quest pós-recrutamento.)
 - **Função:** porta-voz silencioso da resistência artista. Fornece informação sub-quest se Knowledge alta. Nunca confronta Adila publicamente; sobrevive pela mediocridade aparente.
 
-#### Yara Ducourt, 47, vendedora "mais real que o real"
+#### Yara Ducourt, 32, performadora-artista da resistência
 
-Vendedora dos perfumes-memória. Cobertura cínica que esconde informante leve do Underground (não membro formal; sympathizer).
+Performadora da facção artista, especialista em dança holográfica em gradient violeta-magenta-cyan. Ex-aprendiz de Marlena Aurora até a detenção dela em -3; ex-amante de Patrício Velô. Mantém um ateliê clandestino subterrâneo no Setor.
 
-- **Onde:** loja minúscula na Rua dos Espelhos, etiqueta "Memórias Engarrafadas".
-- **Visual:** mulher larga, vestido violeta gasto, óculos redondos, cabelo grisalho preso com fivela industrial. Cheira a essências misturadas (pelo trabalho).
-- **Hook (primeira passagem):** "Quer cheirar uma infância que não teve? 12 créditos. Eu invento na hora. Você fica com vontade de chorar; é genuíno." (Cinismo profissional; subtexto: respeita Gus o suficiente pra não vender pra ele.)
-- **Hook (pós-decifragem doc 4):** "Eles tão vendendo VOCÊ pra eles mesmos agora. Sabe disso, né. Não sou eu que te disse." (Repete o gesto silente Underground com dois dedos na orelha; sem afirmar pertencimento.)
-- **Função:** vetor de informação informal. Iara conhece desde criança ("uma das poucas adultas do bairro que nunca me ofereceu virar promessa").
+- **Onde:** ateliê no subsolo da Rua dos Espelhos, sem etiqueta na porta.
+- **Visual:** postura de bailarina, vestido violeta gasto, cabelo preso com fivela industrial. Move-se como quem ensaia mesmo parada.
+- **Hook (primeira passagem):** "Aqui embaixo ninguém dança pra vender nada. Se veio comprar, errou de escada." (Subtexto: protege o ateliê; respeita Gus o suficiente pra não mentir pra ele.)
+- **Hook (pós-decifragem doc 4):** "Eles tão vendendo VOCÊ pra eles mesmos agora. Sabe disso, né. Não sou eu que te disse." (Despede-se com o "brilhe baixo" do código artista.)
+- **Função:** aliada passiva da rota Iara. Com Knowledge alta, no arco Iara avançado, dá a pista decisiva sobre a estrutura do Festival de Atualização Sensorial. Iara conhece desde criança ("uma das poucas adultas do bairro que nunca me ofereceu virar promessa").
 
 ---
 
@@ -207,14 +207,15 @@ antiga.
 
 LED reacende. Logo Cult volta.
 
-Iara: "Tinha 10 quando achei. Voltei seis vezes.
-       Achei que era único.
-       Não é."
+Iara: "Eu tinha dez anos quando achei esta, e voltei
+       seis vezes, sempre de madrugada, achando que era
+       a única coisa honesta da praça. Não é a única."
 
 Gus: "Tem mais?"
 
-Iara: "Tem quatro. Quatro que eu sei.
-       Pode ter mais."
+Iara: "Tem quatro que eu sei, espalhadas onde ninguém
+       olha duas vezes; e onde ninguém olha, quase sempre,
+       tem mais do que a gente sabe."
 
 (Continua andando. Não olha pra trás.)
 ```
@@ -270,14 +271,15 @@ Indiferente à perseguição.
 - **[[in-world-docs]] doc 4** (panfleto Atualização Sensorial; versão decifrada Iara revela cláusula oculta de cessão de dados). Aparece em terminais públicos do distrito.
 - **[[in-world-docs]] doc 12** (anúncio Sterling Voice, variação Mirage). Captura automática por óculos táticos.
 - **[[timeline]] -35** (fundação Cult Mirage genuína; Sonja co-funda).
-- **[[timeline]] -12** (Iara nasce; abandonada bebê em catedral menor anexa ao Setor Mirage).
-- **[[timeline]] -6** (Adila assume liderança pró-Sterling; Sonja forçada a retiro espiritual; morre ano seguinte). Marca de queimadura no palco (§2.2) é desse período.
+- **[[timeline]] -34** (Adila assume a Cult sob tutela transitória; Sonja forçada a retiro espiritual; morre no mesmo ano). Marca de queimadura no palco (§2.2) é desse período.
+- **[[timeline]] -12** (Iara nasce; aos quatro anos, em -8, é deixada em catedral menor anexa ao Setor Mirage).
+- **[[timeline]] -6** (Adila consolida a liderança plena pró-Sterling).
 - **[[timeline]] -6** (Iara adotada formalmente aos 6; treinamento manipulação começa).
-- **[[timeline]] -1** (Iara deserta aos 11). Catedrala menor anexa onde foi deixada-de-bebê fica em quadra adjacente ao Caleidoscópio.
+- **[[timeline]] -1** (Iara deserta aos 11). Catedral menor anexa onde foi deixada aos quatro anos fica em quadra adjacente ao Caleidoscópio.
 - **[[factions]] §5** (Cult Mirage: facção pró-Sterling dominante + facção artista subjugada; NPCs nomeados Adila, Cleomir, Tâmela, Otoniel, Florín, Marlena, Patrício Velô, Sérgio, Filomena, Sonja).
 - **[[tradicoes-cultura]] §6** (Atualização Sensorial, catalyst arco Iara).
 - **[[tradicoes-cultura]] cumprimentos Mirage** ("brilhe bem" / "cores firmes"; gesto mão aberta palma pra cima). Variação artista: "brilhe baixo".
-- **[[iara-lumen]] memórias formativas** (Sérgio Brimber a encontra bebê; Adila a treina dos 6 aos 11; Iara deserta aos 11). Quatro memórias inteiramente ancoradas geograficamente neste distrito.
+- **[[iara-lumen]] memórias formativas** (Sérgio Brimber a encontra aos quatro anos; Adila a treina dos 6 aos 11; Iara deserta aos 11). Quatro memórias inteiramente ancoradas geograficamente neste distrito.
 - **[[lore-bible]] §5.1 distrito 3** (Setor Mirage canônico). §8.3 canal 2 (Patch-Zero sussurra em zonas infectadas; sub-encontro opcional nível -3).
 - **[[pillars]] §Pillar 5** (setting com identidade visual única; contraste deliberado com Selve até ato 3).
 
