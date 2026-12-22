@@ -69,7 +69,7 @@ já reservava, na tabela de distribuição de dungeons (13 no total, padrão num
 uma** dungeon para a Selve Profunda, rotulada "a dungeon final". Esta decisão (líder, 29/08/2026,
 registrada em `docs/_secret/dungeons/CAPTURA-BRUTA-kola-espelho-obsidiana.md`, secão "Decisões do
 líder, 29/08/2026, após a conferência de canon", item 1) preenche esse slot com a Kola-SG3-12262: não
-se cria dungeon nova, não se altera o total de 13, e a cerca do `mundo-topologia.md` fica intacta (linha citada na triagem D66 de 22/12/2026, a ratificar).
+se cria dungeon nova, não se altera o total de 13, e a cerca do `mundo-topologia.md` fica intacta (triagem D66 de 22/12/2026, a ratificar).
 
 O conceito já registrado em `docs/design/mundo-topologia.md:125` para essa dungeon única ("mista
 (clímax): culminante longa; gimmick = tudo junto (puzzle + labirinto + batalha)... rumo ao confronto
@@ -77,7 +77,7 @@ final. O ápice") descreve exatamente a estrutura da Kola-SG3-12262 (secão 3 ab
 caverna, dois puzzles de porta/fechadura, combate opcional no retorno, e desembocadura direta no
 confronto final. **Seguimento sugerido, não executado aqui:** o `mundo-topologia.md:125` continua
 descrevendo o conceito de forma genérica, sem nomear a Kola-SG3-12262; nomeá-la ali e apontar para
-este documento é edição pontual de outro arquivo, fora do escopo desta fatia (`D21`) (linhas citadas na triagem D66 de 22/12/2026, a ratificar).
+este documento é edição pontual de outro arquivo, fora do escopo desta fatia (`D21`) (triagem D66 de 22/12/2026, a ratificar).
 
 **Orçamento da segunda dungeon (`D27`): orçada no Núcleo desde 06/09 (mundo-topologia §4)**
 (triagem D66 de 22/12/2026, a ratificar). A dungeon de 8 níveis sob o subsolo do Edifício Vance
@@ -253,7 +253,7 @@ com a decisão de ending tomada em uma de três rotas (Bronze/Prata/Ouro; ver ta
 qualquer elemento desta dungeon. Nenhum dos dois documentos de apuração de 29/08/2026
 (captura-bruta ou conferência de canon) cita `08-selve-profunda.md` ou o Núcleo Mandelbrot em
 nenhum momento — a conferência de canon checou orçamento de dungeons, geografia, personagens e
-cortes, mas não cruzou com o clímax já canonizado desta mesma área. `mundo-topologia.md:63` (linha citada na triagem D66 de 22/12/2026, a ratificar) orça
+cortes, mas não cruzou com o clímax já canonizado desta mesma área. `mundo-topologia.md:63` (triagem D66 de 22/12/2026, a ratificar) orça
 exatamente **uma** dungeon para a Selve Profunda, e este documento a preenche com a Kola-SG3-12262;
 `08-selve-profunda.md` registra, como canon fechado desde maio, um clímax diferente, na mesma área,
 com outro elenco e outro mecanismo.

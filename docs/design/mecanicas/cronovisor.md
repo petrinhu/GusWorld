@@ -103,7 +103,7 @@ Efeito que o jogador observa: o Joaquim não é comprado com moeda. Ele entrega 
 
 ## 6. O dungeon que o Joaquim teme: Periferia, vielas
 
-**Escolhido:** o dungeon das **vielas da Periferia residencial**, do tipo **labirinto** (`mundo-topologia.md` §2, linhas 56 e 91).
+**Escolhido:** o dungeon das **vielas da Periferia residencial**, do tipo **labirinto** (`mundo-topologia.md` §4, linhas 56 e 91).
 
 **Dificuldade no grafo:** tier 2, média (`mundo-topologia.md` §2, linha 22). Alcançável cedo, sem depender de nenhuma área difícil.
 
@@ -146,7 +146,7 @@ Nenhuma personagem nova entra neste documento. Não há proposta pendente de pes
 
 A escolha da bancada da Gargi tem três razões:
 
-1. Ela é a bancada em uso. Um ajuste ao vivo pede ferramenta espalhada, energia e alguém trabalhando ao lado, e a sala da Gargi é o lugar onde isso acontece todas as noites. (PLACES.md:84 registra uso atual pelo Gus; a conciliação fica para o líder) (revisão 22/12/2026)
+1. Segundo este documento, ela é a bancada em uso; a pendência sobre o uso registrado está na bancada herdada, acima. Um ajuste ao vivo pede ferramenta espalhada, energia e alguém trabalhando ao lado, e a sala da Gargi é o lugar onde isso acontece todas as noites.
 2. Ela fica no apartamento, que é a safe base do Gus. A cena de ajuste fica no lugar que o jogador já conhece.
 3. A bancada do subsolo deixa em aberto o que há sob o alçapão. Usá-la para o ajuste traria uma pergunta de canon que este documento não pode decidir.
 
