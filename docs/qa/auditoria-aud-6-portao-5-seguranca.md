@@ -39,7 +39,7 @@ Portões de CI no commit auditado (API pública, lidos em 22/12/2026):
 
 Portão 5, metade (b), conferido por conteúdo:
 - .git/hooks/commit-msg existe e tem o mesmo conteúdo de tools/git-hooks/commit-msg (48 linhas, idênticos), delegando a tools/security/commit_gate.py. .git/hooks/pre-commit existe (LEI ZERO).
-- Há core.hooksPath global (~/.gitconfig:8 aponta para /home/petrus/.claude/githooks). O .git/config do repositório não o sobrescreve. O gancho global /home/petrus/.claude/githooks/commit-msg chama _chain.sh, que faz exec no gancho local somente se ele for executável (_chain.sh:28-32). O gancho local não é sombreado.
+- Há core.hooksPath global (~/.gitconfig:8 aponta para $HOME/.claude/githooks). O .git/config do repositório não o sobrescreve. O gancho global $HOME/.claude/githooks/commit-msg chama _chain.sh, que faz exec no gancho local somente se ele for executável (_chain.sh:28-32). O gancho local não é sombreado.
 - A chave git-crypt existe por nome (.git/git-crypt/keys/default). Nada além disso foi lido.
 - Os termos (tools/security/termos_proibidos.txt) estão no .gitattributes como cifrados (.gitattributes:12). Quando a lista não é legível, commit_gate.py bloqueia (commit_gate.py:223-245), que é a falha fechada que a GW-19 exige.
 - docs/security/commit-gate.md existe.
