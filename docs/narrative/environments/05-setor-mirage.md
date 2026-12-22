@@ -272,7 +272,7 @@ Indiferente à perseguição.
 - **[[in-world-docs]] doc 4** (panfleto Atualização Sensorial; versão decifrada Iara revela cláusula oculta de cessão de dados). Aparece em terminais públicos do distrito.
 - **[[in-world-docs]] doc 12** (anúncio Sterling Voice, variação Mirage). Captura automática por óculos táticos.
 - **[[timeline]] -35** (fundação Cult Mirage genuína; Sonja co-funda).
-- **[[timeline]] -34** (Adila assume a Cult sob tutela transitória; Sonja forçada a retiro contemplativo; morre no mesmo ano). Marca de queimadura no palco (§2.2) é desse período.
+- **[[timeline]] -34** (Adila assume a Cult sob tutela transitória; Sonja forçada a "retiro contemplativo"; morre no mesmo ano). Marca de queimadura no palco (§2.2) é desse período.
 - **[[timeline]] -12** (Iara nasce; aos quatro anos, em -8, é deixada em catedral menor anexa ao Setor Mirage).
 - **[[timeline]] -6** (Adila consolida a liderança plena pró-Sterling).
 - **[[timeline]] -6** (Iara adotada formalmente aos 6; treinamento manipulação começa).

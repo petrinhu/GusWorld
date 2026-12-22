@@ -54,7 +54,7 @@
 | **Chamado** | Patrulha FIR ameaça inundar os túneis com efluente industrial. Disputa interna dos runners racha a comunidade. O Cauã, agora com o Gus, volta para conter. |
 | **Prova** | Combate vertical no laboratório FIR oculto. O Cauã quase se fere por impulsividade (puxa o cabo errado); o Gus resolve via cálculo. Lição: "rápido só vence se for **certo** rápido". |
 | **Payoff Subestação 7** | Passando pelos destroços, o Cauã enfim conta o que o lugar significa (o irmão, Davi Berenger), fechando a semente plantada em silêncio na abertura. |
-| **Retorno** | Conjuro novo destravado aqui: **Pulso EM Concêntrico**. A disputa dos runners se resolve; o luto amadurece. |
+| **Retorno do arco** | Conjuro novo destravado aqui: **Pulso EM Concêntrico**. A disputa dos runners se resolve; o luto amadurece. |
 
 ---
 
