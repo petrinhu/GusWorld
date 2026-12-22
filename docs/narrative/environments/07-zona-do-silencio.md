@@ -33,7 +33,7 @@ Praça central do distrito. Sete antenas analógicas dispostas em hexágono irre
 
 ### 2.2 Torre Mater
 
-A maior das antenas analógicas Era 2. Sessenta metros, estrutura treliçada de aço galvanizado escurecido pelo tempo, base ocupada por **Padrinho Tiago Sevroski** como espaço comunitário do Underground ([[factions]] §6). Cabos antigos descem em curva pelo lado leste. Um deles ainda vibra muito de leve quando alguém transmite de Cidades-Gêmeas, sinal residual do equipamento original. Tiago aprendeu a sentir o cabo com a mão. Linda aprendeu vendo Tiago.
+A maior das antenas analógicas Era 2. Sessenta metros, estrutura treliçada de aço galvanizado escurecido pelo tempo, base ocupada por **Padrinho Tiago Sevroski** como posto de escuta dele, a céu aberto; o espaço comunitário do Underground é a sala-bunker da torre baixa ([[factions]] §6). Cabos antigos descem em curva pelo lado leste. Um deles ainda vibra muito de leve quando alguém transmite de Cidades-Gêmeas, sinal residual do equipamento original. Tiago aprendeu a sentir o cabo com a mão. Linda aprendeu vendo Tiago.
 
 ### 2.3 Casa Neumann
 
