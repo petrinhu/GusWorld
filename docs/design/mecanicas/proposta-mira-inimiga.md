@@ -8,6 +8,13 @@
 >
 > Decisão do líder em 2026-08-01: **peso + telegrafar + carta (provocação OU firewall) + momento
 > de contexto narrativo**. Este doc detalha as quatro peças para aprovação.
+>
+> **Atualização de 22/12/2026 (`TODO.md` D79):** a decisão do líder de 07/12/2026
+> (`docs/decisoes-do-lider.md`, "mira do inimigo por sorteio com pesos") manteve o sorteio com
+> pesos do §1 e fixou o momento do sorteio: ele acontece quando a intenção é comprometida, fica
+> gravado, e o que a intenção mostra é exatamente o que acontece; firewall, provocação ou Gambito
+> usados depois de ver a intenção fazem o inimigo refazer a escolha na hora. A regra vive agora em
+> `combat.md` §13.2; o resto deste documento continua proposta onde não foi aprovado item a item.
 
 ---
 
@@ -57,6 +64,20 @@ inteira.
 Proposta: cada personagem da party carrega uma **nota de atração**, e o inimigo sorteia entre os
 vivos usando essas notas como peso. Não é "o de maior nota sempre" (viraria decoreba) nem sorteio
 puro (viraria ruído): é sorteio ponderado.
+
+### Quando o sorteio acontece (decisão do líder de 07/12/2026)
+
+- O sorteio acontece quando a intenção do inimigo é comprometida, que é quando ela fica legível
+  para o jogador, e o alvo sorteado fica gravado no estado do combate.
+- A partida se reproduz igual a partir da mesma semente.
+- Firewall (§2.B), provocação (§2.A) ou Gambito usados depois de ver a intenção fazem o inimigo
+  refazer a escolha na hora, e a intenção mostra o novo alvo.
+- Examinar ou prever (Scan, Gambito-Prever) nunca refaz a escolha (decisão do líder de 07/12/2026,
+  "personalidade do inimigo esperto"); as mudanças de estado (F1 dano causado, F2 HP baixo) entram
+  no peso do próximo sorteio, não refazem o já comprometido.
+- Caminho da decisão: o líder pediu primeiro o que diz a pesquisa, viu Slay the Spire (intenção
+  mostrada verdadeira, sorteio de semente) e Into the Breach (determinístico) e escolheu manter o
+  sorteio. Regra completa em `combat.md` §13.2.
 
 ### Fatores propostos (aprovar um a um)
 
@@ -180,7 +201,7 @@ de origem: o jogador ouve a promessa, vê a intenção, e entende a IA sem preci
 | **M3** | Após a traição | Dante | quem ele conhece melhor | `dante-grid.md`: ele foi da party, sabe as fraquezas, a vendeta é dele *contra* vocês |
 | **M4** | Facção ofendida por escolha do jogador | facção da quest | quem tomou a decisão | consequência de escolha, não roteiro fixo |
 | **M5** | Boss revisitado | o boss derrotado antes | quem deu o golpe final | rancor acumulado; premia memória de jogo |
-| **M6** | Anomalia / Patch-Zero | ninguém | — | **exceção deliberada**: o Patch-Zero é caótico por canon (`is_chaotic`), não declara nem cumpre promessa. O contraste com todos os outros é o que faz ele assustar. |
+| **M6** | Anomalia / Patch-Zero | ninguém | — | **exceção deliberada**: o Patch-Zero é caótico por canon (`is_chaotic`), não declara nem cumpre promessa. O contraste com todos os outros é o que faz ele assustar. Pela decisão do líder de 07/12/2026, o caos dele sai novo a cada tentativa, mesmo depois de recarregar (`combat.md` §13). |
 
 ### A frase
 

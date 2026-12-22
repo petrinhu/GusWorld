@@ -71,6 +71,7 @@ QTE; real-time twitch; HP-sponge boss; dano inflacionado por level; "spam habili
 - **Caos calibrado em camadas:**
   - Maioria da Selve: **caos determinístico** (parece caos, é Mandelbrot).
   - **Fronteira final / Patch-Zero**: caos genuíno irredutível — limite do conhecimento, núcleo de terror narrativo.
+  - **Caos novo por tentativa** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`): contra o Patch-Zero, o comportamento caótico sai diferente a cada nova luta, mesmo que o jogador repita as escolhas depois de recarregar. É a única exceção à regra de que recarregar repete o resultado, e a gravação da partida continua reproduzindo tudo exatamente (`combat.md` §13).
   - **Contraste no combate:** o Sterling é a fechadura que se decora; o Patch-Zero é o caos que não se decora (`combat.md` §13).
 
 ### Antagonista coerente

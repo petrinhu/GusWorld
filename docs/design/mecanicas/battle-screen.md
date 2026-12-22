@@ -16,7 +16,7 @@
 | 2 | **Angulo dos atores** | **Side-view de perfil** (Chrono Trigger / FF). Party a esquerda olhando pra direita; inimigos a direita olhando pra esquerda. | Ve todos de corpo inteiro: ideal pra COMANDAR 3 personagens no relógio de ação (`ADR-017`). A referencia-mae (Chrono Trigger) e exatamente assim. | **Zero arte nova:** usa as poses leste (party) e oeste (inimigos) que ja existem. Sem flip (Pillar 3 respeitado). Nao depende das diagonais (ARTE-DIAGONAL-8DIR fica fora do caminho critico). |
 | 3 | **Layout** | **Comando-first** (menu de verbos do ator ativo; cartas + pipeline abrem so ao COMPILAR). | Tela limpa e legivel; casa com Chrono Trigger/Sea of Stars/Pokemon (todos comando-first). Nao polui com 3-4 inimigos. As cartas tomam o palco na hora certa. | A mao de 15 cartas NAO fica sempre na tela; surge num leque + pipeline de 3 slots quando o jogador escolhe COMPILAR. |
 | 4 | **Feedback / juice** | **Numeros flutuantes sobre o alvo + caixa de log.** | O numero da impacto imediato; o log carrega as mensagens de sistema longas que o combat.md EXIGE (ERRO DE COMPILACAO, COMPILADO, ANALISE PREDITIVA). | Dois canais de feedback: popup de dano (curto, sobre o alvo) + log rolando (mensagens de sistema + historico). |
-| 5 | **Telegraph de intent** | **Icone de intencao flutuando sobre o inimigo** (estilo Slay the Spire). | Padrao-ouro de legibilidade; casa com Scan (revela) e Gambito-Prever (aprofunda alvo/area). Pillar 1: informacao habilita acao. | Cada inimigo mostra um simbolo do plano (atacar quem + dano previsto / defender / aplicar status). **Patch-Zero** (intent caotico, one-way door ja canon) mostra um icone "ruido" embaralhado. |
+| 5 | **Telegraph de intent** | **Icone de intencao flutuando sobre o inimigo** (estilo Slay the Spire). | Padrao-ouro de legibilidade; casa com Scan (revela) e Gambito-Prever (aprofunda alvo/area). Pillar 1: informacao habilita acao. | Cada inimigo mostra um simbolo do plano (atacar quem + dano previsto / defender / aplicar status). **Patch-Zero** (intent caotico, one-way door ja canon) mostra um icone "ruido" embaralhado. Camadas grátis e paga da intenção: §3.6 (decisão do líder de 07/12/2026). |
 
 ---
 
@@ -71,7 +71,7 @@ O motor (`domain/combat/`) ja entrega o estado; a BattleScreen e a CAMADA DE APR
 | Ator ativo + AP (3) + Mana (ramp) | painel da base |
 | HP de cada ator + Shield (pool) | barra sob cada ator + no painel |
 | Status effects (Stun, Poison, Expose...) | icones sob o ator afetado |
-| IntentPreview do inimigo (telegraph) | icone de intent sobre o inimigo |
+| IntentPreview do inimigo (telegraph) | icone de intent sobre o inimigo: camada grátis sempre, camada paga depois do Gambito-Prever (§3.6) |
 | Mao de 15 cartas + pipeline de 3 slots | overlay de COMPILAR |
 | Roda de fraqueza (revelada por Scan) | indicado ao mirar (fraco/neutro/resistente/imune) |
 | Dano por canal (FALHA / CRIT / COMUM) | numero flutuante + sufixo no log ([CRITICO], FALHA DE COMPILACAO) |
@@ -179,6 +179,27 @@ A pre-selecao e sempre apenas sugestao: a mira e 100% navegavel, o jogador escol
 ### Acessibilidade (Pillar 4 / WCAG)
 
 A mira e navegavel por teclado e controller, nao so mouse (mesmo principio tap-to-place do par.3.2). O inimigo mirado tem destaque multimodal (contorno + seta + nome/HP no painel), nunca so cor (daltonismo).
+
+---
+
+## 3.6 Leitura de intenção: grátis e paga (decisão do líder de 07/12/2026)
+
+Regra de jogo em [`combat.md`](combat.md) §12 e §13.2 (`docs/decisoes-do-lider.md`, "leitura de intenção grátis e paga" e "mira do inimigo por sorteio com pesos"). Esta seção diz só o que o jogador vê; a forma de desenhar é do GlintFx e da camada de apresentação, sem desenho próprio do jogo (LEI ZERO).
+
+| Camada | Quando aparece | O que mostra, sobre cada inimigo |
+|---|---|---|
+| **Grátis** | sempre, desde que a intenção é comprometida | o tipo da próxima ação, o alvo e o dano aproximado |
+| **Paga** | depois do Gambito-Prever sobre aquele inimigo (uma ação, 1 AP) | o número exato, a área, se o golpe é rápido ou forte, quanto tempo falta para ele agir e, no inimigo de várias ações, a sequência inteira do turno |
+
+- **O alvo mostrado é o alvo real:** o sorteio da mira acontece quando a intenção é comprometida e fica gravado, então o ícone nunca mostra um alvo que o inimigo não vai atacar.
+- **Mira refeita:** quando o jogador usa firewall, provocação ou Gambito depois de ver a intenção, o inimigo refaz a escolha na hora e o ícone passa a mostrar o novo alvo, no mesmo instante, para o jogador ver a consequência do que fez (feedback imediato).
+- **Examinar não muda nada:** Scan e Gambito-Prever nunca mudam o ícone de alvo nem de ação; só acrescentam a camada paga.
+- **Patch-Zero:** as duas camadas mostram o ícone de ruído (decisão 5 do §1), nunca um alvo falso.
+- **Pendências do líder:** a forma do "dano aproximado" (faixa ou ordem de grandeza); como a sequência inteira do inimigo de várias ações aparece sem mentir, enquanto a contradição registrada em `combat.md` §13.1 não se acerta.
+
+## 3.7 Luta final com cinco atores na party (decisão do líder de 07/12/2026)
+
+Só na luta final contra o Patch-Zero entram cinco atores do lado do jogador (`combat.md` §2; `docs/decisoes-do-lider.md`, "party na luta final"). O layout deste documento (§2, D2/D3) prevê party de até 3 numa coluna e passa do limite atual do motor (`MaxPartySize` 1 a 4): essa luta pede tela e balanceamento próprios. Como a arena acomoda cinco atores da party com os inimigos é decisão pendente do líder, a desenhar quando a luta final entrar em escopo.
 
 ---
 
