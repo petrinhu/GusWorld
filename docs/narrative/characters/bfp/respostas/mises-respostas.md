@@ -407,7 +407,7 @@ C | 106
 
 ## Diferenças entre autoimagem e comportamento
 
-Seis facetas se movem entre as rodadas, e todas mudam de soma; a tabela traz as seis, ordenadas pela diferença absoluta, com desempate pela ordem da chave (N1 a C6). A maior diferença é um empate de 3 pontos entre a Assertividade e a Autoeficácia. O ponto cego que a bateria pede para registrar (regra 4) tem um nome: a dedução como álibi. Ele se vê como quem só segue o raciocínio até onde ele leva, e por isso não se atribui o comando da sala que abriu (E3), a eficácia do teorema que a rede batizou (C1), a ajuda do seminário sem pagamento (A3), o esforço da enésima dedução (C4), a briga que travou com o rival (A4) nem a emoção que anotou na margem (O3). Nos domínios, a Conscienciosidade sobe de 102 para 106 e troca de faixa, do alto para o muito alto; a Extroversão sobe de 66 para 69 e a Abertura de 77 para 78, sem trocar de faixa; o Neuroticismo (38) e a Amabilidade (98) não mudam.
+Seis facetas se movem entre as rodadas, e todas mudam de soma; a tabela traz as cinco maiores diferenças, ordenadas pela diferença absoluta, com desempate pela ordem da chave (N1 a C6), e por esse desempate a sexta, C4 Esforço por realização (+1), fica fora da tabela e é comentada na lista abaixo. A maior diferença é um empate de 3 pontos entre a Assertividade e a Autoeficácia. O ponto cego que a bateria pede para registrar (regra 4) tem um nome: a dedução como álibi. Ele se vê como quem só segue o raciocínio até onde ele leva, e por isso não se atribui o comando da sala que abriu (E3), a eficácia do teorema que a rede batizou (C1), a ajuda do seminário sem pagamento (A3), o esforço da enésima dedução (C4), a briga que travou com o rival (A4) nem a emoção que anotou na margem (O3). Nos domínios, a Conscienciosidade sobe de 102 para 106 e troca de faixa, do alto para o muito alto; a Extroversão sobe de 66 para 69 e a Abertura de 77 para 78, sem trocar de faixa; o Neuroticismo (38) e a Amabilidade (98) não mudam.
 
 | Posição | Faceta | Autoimagem | Comportamento | Diferença (comportamento menos autoimagem) |
 |---|---|---|---|---|
@@ -415,14 +415,13 @@ Seis facetas se movem entre as rodadas, e todas mudam de soma; a tabela traz as 
 | 2 | C1 Autoeficácia | 15 | 18 | +3 |
 | 3 | O3 Emotividade | 10 | 11 | +1 |
 | 4 | A3 Altruísmo | 15 | 16 | +1 |
-| 5 | A4 Cooperação | 19 | 18 | menos 1 |
-| 6 | C4 Esforço por realização | 19 | 20 | +1 |
+| 5 | A4 Cooperação | 19 | 18 | -1 |
 
 - **E3 Assertividade (+3):** ele nunca quis cátedra e provou que o comando único fica cego (deep:11 e :21), e se vê como quem só abriu a sala. O observador vê quem conduziu o seminário por conta própria e formou ali parte da geração seguinte (deep:11), quem escreveu o axioma no topo do quadro (deep:17) e quem respondeu ao rival (deep:21). O item 72 não sobe: assumir o controle das coisas é o que a obra dele recusa.
 - **C1 Autoeficácia (+3):** ele não se dá a nota cheia porque sabe onde a conta para e porque perdeu os cadernos (deep:37 e :29). O observador vê o teorema batizado pela rede, o rival que reconhece o problema técnico (deep:23), o tratado que sobrevive (deep:45) e o recomeço que se sustentou (deep:29).
 - **O3 Emotividade (+1):** ele se vê como quem raramente nota a própria reação; o observador vê que ele notou o eco a ponto de anotar a data e uma palavra (deep:37).
 - **A3 Altruísmo (+1):** ele chamaria o seminário de interesse pela pergunta; o observador vê anos de ensino sem pagamento, aberto a quem quisesse (deep:11).
-- **A4 Cooperação (menos 1):** ele chama de dedução o que fez com o rival; o observador vê que o teorema nasceu como resposta a uma proposta concorrente e que ele sustentou a posição contra o consenso de bancada (deep:21 e :9). É a única faceta em que o comportamento mostra menos do traço do que a autoimagem.
+- **A4 Cooperação (-1):** ele chama de dedução o que fez com o rival; o observador vê que o teorema nasceu como resposta a uma proposta concorrente e que ele sustentou a posição contra o consenso de bancada (deep:21 e :9). É a única faceta em que o comportamento mostra menos do traço do que a autoimagem.
 - **C4 Esforço por realização (+1):** ele chama de trabalho comum o que faz; o observador vê o seminário sem pagamento ao lado do cargo e o giz gasto até o cotoco (deep:11 e :37).
 
 ---

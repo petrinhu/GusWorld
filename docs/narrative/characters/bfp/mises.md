@@ -117,10 +117,9 @@ As duas leituras concordam no essencial: o Mises é calmo, honesto, rigoroso, in
 | C1 Autoeficácia | 15 | 18 | +3 |
 | O3 Emotividade | 10 | 11 | +1 |
 | A3 Altruísmo | 15 | 16 | +1 |
-| A4 Cooperação | 19 | 18 | menos 1 |
-| C4 Esforço por realização | 19 | 20 | +1 |
+| A4 Cooperação | 19 | 18 | -1 |
 
-A diferença é o comportamento menos a autoimagem: o sinal positivo quer dizer que ele mostra mais do traço do que reconhece. Seis facetas mudam de soma, e a tabela traz as seis, pela diferença absoluta e, no empate, pela ordem da chave (N1 a C6).
+A diferença é o comportamento menos a autoimagem: o sinal positivo quer dizer que ele mostra mais do traço do que reconhece. Seis facetas mudam de soma, e a tabela traz as cinco maiores diferenças, pela diferença absoluta e, no empate, pela ordem da chave (N1 a C6); por esse desempate, o Esforço por realização (de 19 para 20, +1) fica fora da tabela.
 
 **Ele conduz e se veria abrindo a porta.** Na Assertividade (de 10 para 13), ele se vê como quem só abriu a sala; o observador vê quem formou uma geração, escreveu o axioma e respondeu ao rival (deep §1 a §3).
 
