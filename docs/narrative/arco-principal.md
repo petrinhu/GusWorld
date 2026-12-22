@@ -216,8 +216,8 @@ Estrutura **foldback + knowledge-gated**. Branches curtos divergem temporariamen
 | 1 | **Ato 2, ordem dos slots companion** | Escolha de ordem dos 6 slots de Ato 2 (5 recrutamentos + retorno do Cauã). O Companion #1 (Cauã) é fixo, recrutado na abertura; **não há mais escolha de qual companion vem primeiro**. | Sem reconvergência forçada: todos os slots virão, ordem solta. |
 | 2 | **Ato 2, Arco Iara, Ten** | Decisão: confrontar Sterling holograma direto (mais agressivo) OU sair em silêncio (preserva opção de retorno). Afeta 1-2 falas no próximo arco e flag no Diário. | Reconverge no Ketsu do próprio arco. |
 | 3 | **Ato 2, Arco Bento, Sho** | Decisão: aceitar Asmódico como linguagem secundária do Gus (3 tokens novos) OU rejeitar (mantém pureza C-Arcane, ganha bônus mestria). | Reconverge imediatamente; diferença mecânica permanente. |
-| 4 | **Ato 2, Arco Linda, Ten** | Decisão: alertar Cidades-Gêmeas imediatamente (corre risco de comprometer Underground local) OU manter sigilo (Underground sobrevive, Cidades-Gêmeas demoram a reagir). | Reconverge; afeta uma das variações de ending (Ouro requer alertar). |
-| 5 | **Ato 3, Dante reveal** | Decisão final: **executar** Dante (rápido, melancólico) / **capturar** (mais difícil mecanicamente, abre cena pós-combate) / **oferecer redenção forçada** (Dante sabotado por Sterling em tempo real; arriscado, alta chance de falha, abre única possibilidade de ending Ouro). | Reconverge no boss final Sterling. |
+| 4 | **Ato 2, Arco Linda, Ten** | Decisão: alertar Cidades-Gêmeas imediatamente (corre risco de comprometer Underground local) OU manter sigilo (Underground sobrevive, Cidades-Gêmeas demoram a reagir). | Reconverge; afeta a Knowledge do ending: o alertar destrava o DD-011. |
+| 5 | **Ato 3, Dante reveal** | Decisão final: **executar** Dante (rápido, melancólico) / **capturar** (mais difícil mecanicamente, abre cena pós-combate) / **oferecer redenção forçada** (Dante sabotado por Sterling em tempo real; arriscado, alta chance de falha, abre a única possibilidade da Caverna dos Perdidos e do Dragon Victory). | Reconverge no boss final Sterling. |
 
 Três dos seis slots (Iara, Bento, Linda) têm branching curto interno. Três (retorno do Cauã, Dante, Jaci) são lineares (curados para tom + escopo).
 
@@ -245,7 +245,7 @@ Reveal contextualiza retroativamente tudo. Player que prestou atenção: "ah." P
 ### Cena de reveal
 
 - **Lugar:** entrada das Catedrais de Silício corrompidas.
-- **Trigger:** party precisa de hack na entrada da Cúpula. Dante se oferece. Gus aceita.
+- **Trigger:** party precisa de hack na barreira da entrada das Catedrais de Silício. Dante se oferece. Gus aceita.
 - **Sequência:** Dante começa o hack. Mid-hack, **sua mão modular começa a operar em padrão Sterling reconhecível** (player com Knowledge alta detecta no ato; player com Knowledge baixa só vê depois). Patch-Zero (canal 1) faz entry no Diário em tempo real: `dante = vetor de injeção. cobertura confirmada.` Gus levanta a Tavus-Drive lentamente. Dante para o hack. Vira-se. Sem culpa, sem raiva. Apenas cansaço.
 - **Linha de Dante:** "Eu não pedi pra você confiar."
 - **Linha de Gus:** "Você também não pediu pra fazer manutenção. Mas se ofereceu."
@@ -263,7 +263,7 @@ Combate começa.
 - **Solução tática:** Gus precisa **desinstalar o rootkit** durante o combate via puzzle mid-combate (3 turnos de "desinstalação" durante os quais Gus fica vulnerável; party precisa cobrir).
 - **Resolução:** Dependendo do branching point #5:
   - **Executar:** Dante cai. Cena curta, sem fala. Party segue.
-  - **Capturar:** Dante incapacitado (Pillar 4: companions imortais com incapacitação se aplica aqui também). Sterling o sabotará à distância no ato seguinte; Dante morre off-screen ou sobrevive (decisão final pós-créditos B.8: vivo off-screen, capturado ou fugitivo).
+  - **Capturar:** Dante incapacitado (Pillar 4: companions imortais com incapacitação se aplica aqui também). Sterling o sabotará à distância no ato seguinte, e a FIR o dá como morto em custódia, sem corpo; o hook 3 de B.8, F105, deixa a dúvida.
   - **Redenção forçada:** mini-puzzle de re-hacking. Sucesso = Dante volta como aliado até a Caverna dos Perdidos, antes da fase 2 Sterling (raro, requer Knowledge alta). Falha = morre tentando.
 
 ### Etapa 2: Sterling Fase 1: Rede Distribuída
@@ -286,7 +286,7 @@ Combate começa.
 
 ## Endings: três variações knowledge-gated
 
-Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no local, Gus volta pra casa). **Três variações** determinadas por **Knowledge Progression total no Diário do Gus** (não por escolhas binárias; é gradiente).
+Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no local, Gus acompanha a Jaci ao vilarejo do Pelicano Branco no Retorno pós-clímax e depois volta pra casa). **Três variações** determinadas por **Knowledge Progression total no Diário do Gus** (não por escolhas binárias; é gradiente).
 
 ### Bronze (Knowledge baixo, <40%)
 
@@ -294,7 +294,7 @@ Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no 
 
 - Sterling cai mas Patch-Zero quase escapa. Selagem parcial.
 - Várias perdas off-screen: Polis-Vermelha não consegue recuperação. Cidades-Gêmeas demoram a estabilizar. Vilarejo do Pelicano Branco perde sementes-relíquia.
-- Dante: se vivo (capturado), morto pela Sterling Corp residual.
+- Dante: morto ou dado como morto, conforme branching point #5.
 - Cena final: Gus na bancada, soldando. Mãe entra com chá. Janela: holografia Sterling apagou, mas neon ainda fraco. Sem som de pássaro mecânico.
 - Diário entry final: "Sinal anômalo detectado em [cidade-irmã não nomeada]." (Triple hook obrigatório.)
 
@@ -304,7 +304,7 @@ Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no 
 
 - Sterling cai. Patch-Zero selado (não destruído; coerência P2: caos irredutível na fronteira).
 - Polis-Vermelha começa recuperação lenta. Cidades-Gêmeas estabilizadas. Vilarejo seguro.
-- Dante: morte/captura conforme branching point #5.
+- Dante: morto ou dado como morto, conforme branching point #5.
 - Cena final: Gus na bancada. Mãe entra. Janela: holografia Sterling apagou, neon de volta ao tom otimista. Som distante de pássaro mecânico (Catedrais Neo-Sylvania).
 - Diário entry final: "Sinal anômalo detectado em [cidade-irmã]." (Triple hook obrigatório.)
 
@@ -319,7 +319,7 @@ Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no 
   - Cena 2: Bento em catedral aberta ao público; primeira lição de Asmódico a uma criança.
   - Cena 3: Cauã + Linda fundando oficina mista nos Dutos.
   - Cena 4 (F128): Beatriz Pólvora (17, +1 ano timeskip) abre Escola de Asmódico aberta a não-membros da Ordem Recursiva, na Praça do Compilador da Periferia (escolha simbólica: tradição catedral encontra território cooperativo Era 2). Crianças da Periferia se inscrevem. Mestre Almagre passa, faz um sinal de aprovação com a cabeça (não fala; recuperou). Bento aparece um segundo no fundo, segurando o escudo-catedral, sorri pequeno. Duração 8-12 segundos, sem diálogo. Costura cross-arco Catedrais + Periferia; tradição flexível continua viva, não dogma.
-- Dante: redenção forçada só destrava ending Ouro se branching #5 = redenção e sucesso, e nesse ramo Dante morre na Caverna dos Perdidos, salvando o Gus. Caso contrário, Ouro alcançável, também com Dante morto.
+- Dante: o Ouro depende só da Knowledge, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso ele morre na Caverna dos Perdidos salvando o Gus, e, com o perdão, o epílogo ganha a Oficina Alencar reaberta com o Almagre.
 - Diário entry final: "Sinal anômalo detectado em [cidade-irmã]." (Triple hook obrigatório, mesmo em Ouro; ameaça persiste.)
 
 ### Por que knowledge-gated, não escolha binária

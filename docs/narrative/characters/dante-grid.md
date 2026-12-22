@@ -105,10 +105,10 @@ Player decide. Três opções (detalhes em `arco-principal.md`):
 | Opção | Resultado |
 |---|---|
 | **Executar** | Rápido, melancólico. Dante cai. |
-| **Capturar** | Incapacitado. Sterling sabotará à distância (morte off-screen ato 3 ou sobrevida em B.8 hook 3). |
-| **Oferecer redenção forçada** | Mini-puzzle hacking. Sucesso = Dante volta como aliado até a Caverna dos Perdidos, antes da fase 2 Sterling. Falha = morre. **Único caminho que destrava Ouro requer Knowledge alta + sucesso aqui.** |
+| **Capturar** | Incapacitado. Sterling sabotará à distância (dado como morto em custódia pela FIR, sem corpo mostrado; o hook 3 de B.8, F105, deixa a dúvida). |
+| **Oferecer redenção forçada** | Mini-puzzle hacking. Sucesso = Dante volta como aliado até a Caverna dos Perdidos, antes da fase 2 Sterling. Falha = morre. **Único caminho para a Caverna e para o Dragon Victory; requer Knowledge alta + sucesso aqui. O Ouro depende só da Knowledge.** |
 
-**Edilma Alencar em todos os ramos:** no Ato 3 ela é levada à Caverna dos Perdidos. Na redenção com sucesso, ela sai da Caverna com o Gus, antes da fase 2 (cena em `deep/characters/dante-grid.md` §6). Na execução e na captura, a party a liberta depois do clímax com a chave da cela que o Dante deixou na bancada da oficina antes do reveal, e quem conta a ela o que houve com o filho é o Gus. A chave prova que ele planejava soltá-la, em qualquer ramo.
+**Edilma Alencar em todos os ramos:** no Ato 3 ela é levada à Caverna dos Perdidos. Na redenção com sucesso, ela sai da Caverna com o Gus, antes da fase 2 (cena em `deep/characters/dante-grid.md` §6). Na execução, na captura e na redenção que falha, a party a liberta depois do clímax com a chave da cela que o Dante deixou na bancada da oficina antes do reveal, e quem conta a ela o que houve com o filho é o Gus. A chave prova que ele planejava soltá-la, em qualquer ramo.
 
 ---
 
