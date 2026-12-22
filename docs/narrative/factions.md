@@ -606,7 +606,7 @@ Cor institucional: preto-carbono + fúcsia-neon discreto.
 
 - **Lazar Tovrov** (60): coordenador Cidade-Gêmea Norte. Voz familiar nas rádios; nunca visto pessoalmente.
 - **Penha Cintra** (45): coordenadora Cidade-Gêmea Sul.
-- **Otília Vermelha** (44): sobrevivente Polis-Vermelha, refugiada em Cidades-Gêmeas. Sua filha pode estar em GusWorld City; busca anônima (sub-quest opcional Ouro).
+- **Otília Vermelha** (44): sobrevivente Polis-Vermelha, refugiada em Cidades-Gêmeas. Sua filha pode estar em GusWorld City; busca anônima (sub-quest opcional Ouro, que abre na coda do arco Linda no ramo alertar do branching 4 ou, no ramo sigilo, depois da defesa da Zona, com a primeira transmissão que Linda deixa sair, pessoal, para Otília).
 
 #### Polis-Vermelha Underground residual
 
