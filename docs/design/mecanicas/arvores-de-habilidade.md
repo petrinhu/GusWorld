@@ -33,13 +33,13 @@
 |---|---|---|---|---|---|
 | Gus | 1 | 0 | 7 | 0 | a leitura é o ofício dele (Óculos e Matriz, `combat.md`, linha 21) |
 | Cauã | 1 | 0 | 7 | 2, Stun (risco 1) | 2 |
-| Jaci | 1 | 0 | 7 | 4: Regen, duas Poison, Corrode | 4 |
+| Jaci | 1 | 0 | 7 | 4 na leitura ampla: Regen, duas Poison, Corrode; 3 na estreita, sem o Regen | 4 ou 3 |
 | Linda | 1 | 0 | 7 | 4: três Disrupt e um Silence | 4 |
 | Bento | 1 | 1 | 7 | 1, Break | 2 |
 | Iara | 1 | 0 | 7 | 3, Expose | 3 |
 | Dante | 1 | 0 | 7 | 4 na leitura ampla, sobre a proposta `D80`; 0 na estreita | 4 ou 0 |
 
-Os 7 de examinar são dois nós em cada limiar e um no Scan do campo. O Gus usa os 7; o Cauã e o Bento, 5; a Iara, 4; a Jaci, a Linda e o Dante, 3 (o Dante usa os 7 na árvore de reserva da seção 5).
+Os 7 de examinar são dois nós em cada limiar e um no Scan do campo. O Gus usa os 7; o Cauã e o Bento, 5; a Iara, 4; a Jaci, a Linda e o Dante, 3. Nas árvores de reserva da seção 5, a Jaci usa 4 e o Dante, os 7.
 
 **Achado principal:** com só as quatro alavancas, a árvore de 8 de cada companheiro tem de 2 a 4 nós próprios, e o resto vem do ponto de ação e da leitura, comuns a todos. É conflito entre "8 pontos", "só número que já existe" e o Pillar 3, que pede cada árvore alinhada ao dono. Vai ao líder (decisão 9).
 
@@ -59,7 +59,7 @@ Os 7 de examinar são dois nós em cada limiar e um no Scan do campo. O Gus usa 
 - **Limiares:** cada nó desce o limiar um degrau na sequência, e os dois nós do mesmo tier valem em qualquer ordem. O limiar continua por tipo: cada tipo novo recomeça com o Scan a 1 AP (`knowledge-progression.md`, linha 130). O nó vale para quem o tem: é o Scan daquele personagem que fica passivo mais cedo.
 - **`scan_campo`:** o 0 é o primeiro termo da sequência. O nó vale só para o Scan do campo; o Scan do alvo segue a 1 AP até o limiar do tipo. Se um Scan de 0 AP ocupa uma das três ações é a pergunta do conflito 11.
 - **Partida fora da sequência:** quatro nós partem de número que já existe fora dela, o 4 da mão do Bento, da Erynin-Ferrugem e da Ondha-Fratura, e o 6 do limiar da elite. O degrau vai ao vizinho real, o 5 nos quatro casos, e anda um só, menos que o degrau entre dois termos. O líder confirma esses quatro (decisão 1).
-- **`dur_<carta>`:** o degrau soma por cima da base da carta, que não muda; isso inclui a Erynin-Infecção, marcada CANON (`cartas-comuns-statlines.md`, linha 45). Pelo acréscimo absoluto, o degrau que parte de 3 é o maior entre os nós de duração: dá dois turnos ou ticks a mais, onde os outros dão um (risco 9). Pela proporção, o maior é o de 1 para 2, que dobra o Stun e o Disrupt (riscos 1 e 2).
+- **`dur_<carta>`:** o degrau soma por cima da base da carta, que não muda; isso inclui a Erynin-Infecção, marcada CANON (`cartas-comuns-statlines.md`, linha 45). Pelo acréscimo absoluto, o degrau que parte de 3 é o maior entre os nós de duração: dá dois turnos ou ticks a mais, onde os outros dão um (risco 9). Pela proporção, o maior é o de 1 para 2, que dobra a duração do Stun e do Disrupt (riscos 1 e 2).
 
 ## 5. As sete árvores
 
@@ -90,9 +90,9 @@ Os 7 de examinar são dois nós em cada limiar e um no Scan do campo. O Gus usa 
 | 1, remédio | Sylvesse-Religação, Regen em turnos, 3 → 5 //PLAYTEST; Erynin-Ferrugem, Corrode em turnos, 4 → 5 //PLAYTEST (partida fora da sequência); Erynin-Infecção, ticks de Poison, 3 → 5 //PLAYTEST; Erynin-Toxina, ticks de Poison, 3 → 5 //PLAYTEST; `ap` |
 | 2, leitura | `limiar_comum`, `limiar_elite`, `limiar_minichefe` |
 
-- O Regen entra pela leitura ampla (decisão 4): o status é utilitário (`combat.md`, linha 430), mas a carta é da família dela.
+- O Regen entra pela leitura ampla (decisão 4): o status é utilitário (`combat.md`, linha 430), mas a carta é da família dela (`cartas-comuns-statlines.md`, linha 48). Na leitura estreita, a Jaci perde a Religação e fica com 7 nós, e o oitavo vem da reserva de leitura, na **árvore de reserva**: ramo 1, remédio, Ferrugem, Infecção, Toxina, `ap` e um segundo `limiar_comum`, como no fim do ramo de leitura do Cauã e do Bento; ramo 2, leitura, sem mudança. O segundo `limiar_comum` não traz número novo (seção 4) e, ao contrário do `scan_campo`, não amplia o risco 11.
 - Perfil: Esforço por realização 20 e Autodisciplina 19; Intelecto 13 e Cautela 18.
-- Ordem: Religação, Ferrugem, Infecção, Toxina, `limiar_comum`, `ap`, `limiar_elite`, `limiar_minichefe`.
+- Ordem: Religação, Ferrugem, Infecção, Toxina, `limiar_comum`, `ap`, `limiar_elite`, `limiar_minichefe`. Na árvore de reserva, pela mesma regra da seção 6: Ferrugem, Infecção, Toxina, `limiar_comum`, `ap`, `limiar_elite`, o segundo `limiar_comum`, `limiar_minichefe`.
 
 ### Linda (Sônico)
 
@@ -204,7 +204,7 @@ Os 7 de examinar são dois nós em cada limiar e um no Scan do campo. O Gus usa 
 ## 10. Fora desta proposta
 
 - Nome e texto de cada nó: do `narrative-writer` e do `ux-writer`, com chave de i18n (GW-39). Esta proposta não escreve texto na voz do Gus, e nenhum nó muda fala, aparte, réplica, cena ou traço do Gus já aprovado pelo líder (GW-37).
-- Os nomes de carta deste arquivo são os rótulos das tabelas de `cartas-comuns-statlines.md`, os mesmos da tabela de velocidade (linha 319 em diante). Os nomes aprovados pelo líder, que superam os provisórios, estão na linha 264 do mesmo arquivo, e o que a tela mostra é decisão de implementação (linha 274).
+- Os nomes de carta deste arquivo são os rótulos das tabelas de `cartas-comuns-statlines.md`, os mesmos da tabela de velocidade (linha 319 em diante). Os nomes aprovados pelo líder, que superam os provisórios, estão na linha 264 do mesmo arquivo, e a relação entre o nome exibido e o slug interno é decisão de implementação (linha 274, na última frase).
 - A tela da árvore é decisão de UX; a candidata natural é a bancada, onde a mão se monta (`deck-mao-sistema.md` §5).
 - Nós, degraus, limiares de XP, U, o vão mínimo e as sete ordens do modo automático ficam no catálogo selado, compilado no executável (GW-25), como parâmetros nomeados, sem literal no corpo da regra e sem condição por dificuldade (GW-17).
 - A degradação do hardware do Gus pela sabotagem (`docs/design/pillars.md`, linha 266) não toca nos nós nesta proposta.
@@ -214,7 +214,9 @@ Os 7 de examinar são dois nós em cada limiar e um no Scan do campo. O Gus usa 
 1. **Forma.** (a, recomendada) A leitura da seção 1: 8 nós em dois ramos de 5 e 3, todos alcançáveis, com a ordem como escolha e sem troca de pontos; o degrau vai ao vizinho real na sequência, inclusive nos quatro nós que partem de número fora dela (seção 4), e o 0 do `scan_campo` conta como termo. (b) A leitura contrária à da seção 1: mais nós que pontos, com parte dos nós de fora e construções finais diferentes; com as quatro alavancas faltam nós para isso (seção 3). (c) Ramos que se excluem. Em qualquer opção, o líder pode fixar nó a nó uma exceção à sequência nos quatro nós de partida fora dela.
 2. **Ponto de ação.** (a, recomendada) O `ap` de 3 para 5, com o teto de três ações como número próprio. (b) O passo de um ponto só, fora da sequência, com o mesmo teto. (c) O ponto de ação como quarta ação, o que muda a decisão de 07/12/2026 sobre ações por vez. (d) Nenhum nó de ponto de ação, e o lugar vira leitura.
 3. **Quem examina.** (a, recomendada) Todo membro da party, como no menu da tela de batalha (`battle-screen.md`, linha 152) e como esta proposta lê a decisão, que dá o custo de examinar aos sete. (b) Só o Gus, pelos Óculos e pela Matriz (`combat.md`, linhas 21 e 702); aí nenhum companheiro chega a 8 nós.
-4. **Duração do efeito da família.** (a, recomendada) Leitura ampla: a duração de qualquer efeito das cartas da família do personagem, o que põe o Regen da Jaci e, com o `D80`, as quatro do Dante. (b) Leitura estreita: só os status de família de `combat.md` §6, e o Dante vai para a árvore de reserva da seção 5. Nas duas, o Gus fica sem nó de duração. Subpergunta: (a, recomendada) degrau ao vizinho real, em que o 3 vai a 5; (b) degrau de um em um, fora da sequência.
+4. **Duração do efeito da família.** (a, recomendada) Leitura ampla: a duração de qualquer efeito das cartas da família do personagem, o que põe o Regen da Jaci e, com o `D80`, as quatro do Dante. (b) Leitura estreita: só os status de família de `combat.md` §6 (linhas 326 a 330); o efeito em cada árvore está logo abaixo. Nas duas, o Gus fica sem nó de duração. Subpergunta: (a, recomendada) degrau ao vizinho real, em que o 3 vai a 5; (b) degrau de um em um, fora da sequência.
+   - **Leitura estreita, pelo §6:** o Stun é do Elétrico, e os dois nós de Stun do Cauã ficam; o Poison e o Corrode são do Bioquímico, e ficam a Erynin-Ferrugem e os dois nós de Poison da Jaci; o Disrupt, o Silence, o Break e o Expose também são de família, e as árvores da Linda, do Bento e da Iara não mudam. O Regen não está no §6, e a lista de status do §9 dá a ele a origem "utilitário" (linha 430): a Jaci perde a Religação e fica com 7 nós, e o oitavo vem da reserva de leitura, um segundo `limiar_comum` (árvore de reserva da seção 5); a alternativa, um segundo degrau na Ferrugem ou num dos nós de Poison, pede número novo e cai nos riscos 4 e 9. As cartas do Dante são `Universal`, fora das cinco famílias, e ele vai para a árvore de reserva da seção 5.
+   - **Lacunas a conferir antes de ratificar:** `combat.md` não diz se o efeito utilitário de uma carta da família conta como da família: o registro do status guarda a "família que originou" (linha 413), e a lista dá ao Regen a origem "utilitário". Também não diz se o Stun mais longo dos nós do Cauã tira mais de um turno: o §9 descreve o Stun como a perda do "próximo turno" (linha 421), no singular, e as cartas declaram o Stun em turnos (`cartas-comuns-statlines.md`, linhas 34 e 36). A segunda lacuna vale nas duas leituras (risco 1).
 5. **Nós com risco de trava** (Stun do Cauã, Silêncio da Linda, Firewall do Dante). (a, recomendada) Ficam e passam pela medição, e saem se a trava passar da faixa assinada. (b) Saem já, e o lugar vira leitura; o Cauã fica sem nó próprio.
 6. **Mão.** (a, recomendada) Só o Bento tem nó de mão, no fim da ordem dele; a mão do Gus segue igual à de todos (`deck-mao-sistema.md`, linha 114), e a árvore vira a única fonte de mão a mais, com as linhas do hardware e do stat mental (`deck-mao-sistema.md`, linhas 30 e 130) alinhadas a ela depois da ratificação. (b) O Bento e também o Gus, que ganha uma carta fora da sequência e deixa de ter a mão igual à de todos. (c) Nenhum nó de mão, e a trava do Bento fica para sempre.
 7. **Modo automático.** (a, recomendada) A regra da seção 6, pela leitura do comportamento, com a troca para o manual por personagem. (b) A mesma regra pela leitura da autoimagem. (c) Uma chave única de automático e manual para o jogo inteiro. **Para o Gus:** (a, recomendada) alternância neutra, sem traço. (b) A linha de papel do Gus (`CHARS.md`, linha 22, "prodígio analítico"; ficha em `docs/narrative/characters/gus.md`, linha 5, "Role mecânico: Utility / Control"), declarada como papel e não como traço, com o ramo 1 inteiro primeiro. (c) Um perfil do Gus escrito pela narrativa, com o líder.
@@ -237,4 +239,4 @@ Os 7 de examinar são dois nós em cada limiar e um no Scan do campo. O Gus usa 
 11. `knowledge-progression.md`, linha 153 (o Scan passivo custa 0 AP), contra as três ações: não está escrito se o Scan de 0 AP ocupa uma delas.
 12. `cartas-comuns-statlines.md`, linha 70: a Ondhesse-Blindagem não declara a duração do Shield, que expira por `Duration` (`combat.md`, linha 451).
 13. `combat.md`, linha 310, chama a carta de Tavus-Overclock, e `cartas-comuns-statlines.md`, linha 37, de Tavusa-Overclock, o prefixo das outras cinco elétricas; este arquivo usa a forma do combate.
-14. Lacunas, não contradições: nenhuma regra contra trava de Stun em `docs/design`; nenhum perfil Big Five do Gus em `docs/narrative/characters/bfp/`, e a ficha dele (`docs/narrative/characters/gus.md`) não traz um.
+14. Lacunas, não contradições: nenhuma regra contra trava de Stun em `docs/design`; nenhum perfil Big Five do Gus em `docs/narrative/characters/bfp/`, e a ficha dele (`docs/narrative/characters/gus.md`) não traz um; e as duas lacunas registradas na decisão 4.
