@@ -849,7 +849,7 @@ Duas camadas que se combinam:
 
 | | COMUM | ESPECIAL / SUPER original | ESPECIAL / SUPER pirata |
 |---|---|---|---|
-| Craftável | sim, já era canon (`cartas-technomagik.md` §2.2) | **não, nunca** | **sim — decisão de hoje** |
+| Fabricável nas estações do grupo | não: carta não se fabrica, só se copia (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md` linha 42); a COMUM só recebe o modificador no cast (`cartas-technomagik.md` §2.2) e pode ser copiada na bancada do mercado negro | **não, nunca** | **não nas estações; cópia pirata na bancada do mercado negro (§15)** |
 | Mecanismo | compilação-no-cast (runtime) | progresso narrativo (Tavus-Eco do mestre, condicionado ao rádio do padre Landell sintonizado; para a SUPER, missão-capstone — mecanismo de entrega fechado em 03/09/2026, §15.6) | homebrew via RSB, gravado numa carta vazia, na bancada das oficinas do mercado negro/ferro-velho (§4 e §14 acima) |
 | Fidelidade | não se aplica — não há "original" separado da carta pra imitar, é sistema aberto por natureza | é a régua, 100% por definição | **teto de 20%** (§15.2) |
 

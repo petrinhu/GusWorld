@@ -1,4 +1,4 @@
-# MUNDO-TOPOLOGIA — as 13 áreas do mundo aberto
+# MUNDO-TOPOLOGIA: as 13 áreas do grafo do mundo
 
 > **Status:** PROPOSTA (decisões do criador, brainstorm interativo 2026-07-12). Esqueleto estrutural; ecossistemas finos, tipos de dungeon e ordem de companions a brainstormar/detalhar depois.
 >
@@ -10,7 +10,7 @@
 
 ## 1. Princípio de acesso (canon, gdd §7.1)
 
-Mundo **aberto por design**: todas as áreas principais são alcançáveis desde o começo. Gating **nunca** por barreira dura — só por **dificuldade** (mais longe da origem = ecossistema + inimigos mais duros) e por **áreas especiais contornáveis** (destravam com item/carta/habilidade e viram atalhos, nunca o único caminho). A origem do grafo é os **Distritos Inferiores**: a primeira área de exploração livre, não a casa do Gus (ver nota em §2).
+Mundo **sem gate duro por design**, e sem mundo aberto (corte C-02 do GW-29): as 13 áreas formam um grafo com charneiras, e todas as áreas principais são alcançáveis desde o começo. Gating **nunca** por barreira dura — só por **dificuldade** (mais longe da origem = ecossistema + inimigos mais duros) e por **áreas especiais contornáveis** (destravam com item/carta/habilidade e viram atalhos, nunca o único caminho). A origem do grafo é os **Distritos Inferiores**: a primeira área de exploração livre, não a casa do Gus (ver nota em §2).
 
 ## 2. As 13 áreas (híbrido ancorado no canon) + gradiente de dificuldade
 
@@ -295,7 +295,7 @@ números são Fibonacci, e essa é a razão da escolha, não coincidência: 21 +
 
 **As duas camadas são DISTINTAS, não a mesma coisa contada duas vezes:**
 
-- **§5 (barata):** entre áreas do mundo aberto, 1-2 salas, tiles reusados.
+- **§5 (barata):** entre áreas do grafo, 1-2 salas, tiles reusados.
 - **§4.1 (esta, cara):** dentro de uma dungeon específica, sala feita à mão.
 
 **⚠️ Superação deliberada e informada do filtro de produção (linha 5 deste documento).** O filtro diz *"o caro (dungeons feitas à mão) fica capado; o barato (lugares secretos pequenos, interiores) escala"* — e continua valendo para tudo o mais neste documento; **esta seção é a exceção registrada**, não uma correção dele. O orquestrador apresentou ao líder a alternativa enxuta (11 áreas secretas, mantendo o filtro estrito) e apontou que 32 é o tipo de número que costuma ser cortado depois sob pressão de prazo. **O líder escolheu 32 mesmo assim, ciente do trade-off, em 31/08/2026, por `AskUserQuestion`.** Registrado aqui para que ninguém "corrija" o número para baixo depois achando que ele escapou da regra, e para que um corte futuro, se vier, seja feito sabendo exatamente o que está sendo cortado.
@@ -422,7 +422,7 @@ Lares canônicos, mapeados nos tiers de dificuldade:
 | Jaci "Proxy" | Selve Sombria | T4 |
 
 - **Ordem ABERTA, só sugerida por dificuldade** (gdd §7.1): sem ordem forçada; a distância-dificuldade nudga naturalmente Iara/Dante (T2) → Linda (T3) → Bento/Jaci (T4). Cada arco tem de funcionar em qualquer ordem (já é o design canon do Ato 2, "ordem livre").
-- **Dante recrutável CEDO (simmer longo):** o Ferrovelhos (Periferia Industrial, lar dele) é T2/perto da origem, então o Dante naturalmente entra entre os primeiros — quanto mais tempo na party antes da revelação, mais dolorosa a traição. Nudge por proximidade, **sem gate duro**; um jogador que o deixe pra depois aceita um simmer mais curto (edge case do mundo aberto). Casa com o foreshadow que dispara "após 3 slots de Ato 2".
+- **Dante recrutável CEDO (simmer longo):** o Ferrovelhos (Periferia Industrial, lar dele) é T2/perto da origem, então o Dante naturalmente entra entre os primeiros — quanto mais tempo na party antes da revelação, mais dolorosa a traição. Nudge por proximidade, **sem gate duro**; um jogador que o deixe pra depois aceita um simmer mais curto (edge case do acesso sem gate duro). Casa com o foreshadow que dispara "após 3 slots de Ato 2".
 
 ### 8.1 Companheiros no mapa fora da luta (decisão do líder de 07/12/2026)
 
