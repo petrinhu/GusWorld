@@ -95,11 +95,11 @@ Crescimento por trigger único catalogado. Cada trigger tem ID de eventual no sa
 
 Endings em GusWorld são **gradiente knowledge-gated, não escolha binária** ([[arco-principal]] §Endings). O climax estrutural é o mesmo nos três casos. O que muda é a textura do epilogue + sub-cenas bonus + fechamento dos arcos companion + estado do mundo pós-jogo.
 
-A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Selve Profunda, ato 3), onde 3 caminhos visíveis se apresentam (F100): leste (Bronze, fuga), norte (Prata, confronto direto), oeste (Ouro, compilação reversa), e os três levam à luta final na Cúpula Sterling. Knowledge baixa só consegue ler o caminho leste como opção real; Knowledge média lê leste e norte; Knowledge alta lê os três, e a terceira opção destrava em diálogo com Patch-Zero canal 3 no climax (F099).
+A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Selve Profunda, ato 3), onde 3 caminhos visíveis se apresentam (F100): leste (Bronze, fuga), norte (Prata, confronto direto), oeste (Ouro, compilação reversa), e os três levam à luta final na Cúpula Sterling. Knowledge baixa só consegue ler o caminho leste como opção real; Knowledge média lê leste e norte; Knowledge alta lê os três; na rota oeste, o diálogo com o Patch-Zero canal 3 no fim da Fase 1, na Cúpula (F099), oferece a terceira resposta, a negociação honesta, que destrava o quebra-cabeça da Fase 2.
 
 ### 4.1 Bronze (rota de fuga, low-knowledge)
 
-**Threshold canônico:** Knowledge total **< 40% do cap operacional (~280 pontos absolutos)** OR não atende gate Prata (uma das categorias críticas zerada).
+**Threshold canônico:** Knowledge total **abaixo de 50% do cap operacional (~380 pontos absolutos)** OR não atende gate Prata (uma das categorias críticas zerada).
 
 **Filosofia:** vitória amarga, sobrevivência apertada. Sterling cai mas Patch-Zero quase escapa. Selagem parcial. GusWorld City beira o destino de Polis-Vermelha (foreshadow F113 paga como espelho).
 
@@ -283,7 +283,7 @@ Estimativas por perfil de player observado em playtests internos hipotéticos (c
 - **Knowledge total final:** ~220-300 pontos.
 - **Categorias plenas:** zero. Companions médios ~3-4 (os recrutados em arco direto). E1 / E2 / E3 baixos. Cultural quase zero.
 - **Endings disponíveis:** Bronze garantido. Prata bloqueado por categoria zerada.
-- **Sentimento esperado:** "Eu venci, mas o mundo tá meio quebrado." Sterling foge; cidade-irmã não nomeada pulsa.
+- **Sentimento esperado:** "Eu venci, mas o mundo tá meio quebrado." Sterling some da cadeira, e o Diário anota o boato de fuga; cidade-irmã não nomeada pulsa.
 
 ### 7.2 Player Prata (Default explorador)
 
@@ -305,7 +305,7 @@ Estimativas por perfil de player observado em playtests internos hipotéticos (c
 
 - Joga em ~5-6h. Mata todos os inimigos repetidamente até cap. Ignora docs, ignora NPCs.
 - **Knowledge total final:** ~280-340 pontos (Bestiary cap Natureza + Magia mas Cultural / Eras quase zero).
-- **Endings disponíveis:** Bronze (mesmo com total agregado >40% por causa do gate negativo de categoria zerada).
+- **Endings disponíveis:** Bronze (mesmo com total agregado de 50% ou mais, por causa do gate negativo de categoria zerada).
 - **Sentimento esperado:** o jogo entende e responde. **Ending Bronze é o espelho.**
 
 ---

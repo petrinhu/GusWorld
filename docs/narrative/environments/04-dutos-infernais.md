@@ -201,7 +201,7 @@ Diário entry destrava sobre Pythia em situação real + improviso técnico Pill
 
 ## 9. Conexões cross-setting
 
-- **Para Periferia Industrial (FIR, [[factions]] §3):** Dutos são propriedade nominal FIR. Hierarquia mafiosa FIR opera por cima dos runners; Vorto sabe da existência da comunidade (ele participou pessoalmente da decisão de "não atritar com crianças órfãs por agora" em -10). Cauã odeia Vorto sem ter conhecido pessoalmente; intuição de gato. Caminhões FIR carregam matéria-prima extraída via Dutos diariamente.
+- **Para Periferia Industrial (FIR, [[factions]] §3):** Dutos são propriedade nominal FIR. Hierarquia mafiosa FIR opera por cima dos runners; Vorto sabe da existência da comunidade (ele participou pessoalmente da decisão de "não atritar com crianças órfãs por agora" em -4). Cauã odeia Vorto sem ter conhecido pessoalmente; intuição de gato. Caminhões FIR carregam matéria-prima extraída via Dutos diariamente.
 
 - **Para Subestação 7 antiga (área fora dos Dutos):** túnel curto do QG conecta ao corredor que leva à subestação 7, onde Davi morreu em -5. Cauã passa por aí toda vez que sai do QG pra cidade. Mural lateral é a lápide informal. Em sub-quest Knowledge Ouro (após Gus recebe doc 13, bilhete final de Davi, de Inácia), Cauã pode levar Gus à subestação 7 in person. Cena emocional contida. Pillar 4, sem catarse.
 
