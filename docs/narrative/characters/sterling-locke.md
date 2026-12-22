@@ -27,6 +27,7 @@ Detalhes integrais em `Resources/gusworld/character-spec-sterling-locke.md`. Res
 - **Monóculo Ocular Criptográfico:** implante circular no olho esquerdo com laser vermelho emissivo `#FF0000` projetado para a frente. Único vermelho saturado fora de zonas Patch-Zero, assinatura visual da ameaça corporativa.
 - **Antes do implante (-12):** usava monóculo de vidro vermelho no olho direito, e a foto de lentes finas que chega ao cronista da Era 3 é de um relatório antigo da era Apex, anterior ao implante, que o agente da família Vance guardava: os Vance o acompanham há muito tempo. A saudação corporativa nasceu antes do implante e ainda toca o olho direito; o Gus pode notar (Knowledge média) que ela aponta para o olho errado, e a pergunta leva ao Sterling de antes de -12.
 - **Rosto perfeitamente simétrico.** Queixo poligonal pronunciado. Expressão aristocrática de desprezo congelado em superfícies rígidas.
+- **Cabelo:** escuro e grisalho, penteado para trás; o grisalho começou aos vinte e dois, em -25, o ano da tese rejeitada.
 
 ---
 
@@ -324,7 +325,7 @@ Patch-Zero canal 3 aparece uma última vez no espelho rachado: "ele perdeu. agor
 
 Gus + party selam Patch-Zero (puzzle final curto; 2-3 minutos). Selagem completa = ending Prata mínimo; com Knowledge suficiente = Ouro disponível.
 
-Sterling fica lá. Vivo? Morto? Não importa narrativamente. O jogo deixa ambíguo. **Funcionalmente: Sterling Corp desmoronou**. A pessoa Sterling é irrelevante a partir daqui.
+Sterling fica lá, sentado, enquanto a party sela o Patch-Zero; quando o Gus se vira, a cadeira está vazia. Vivo? Morto? Não importa narrativamente. O jogo deixa ambíguo. **Funcionalmente: Sterling Corp desmoronou**. A pessoa Sterling é irrelevante a partir daqui.
 
 (Hook sequel: deixar ambíguo permite revisitar se quisermos. G1 fecha aqui.)
 

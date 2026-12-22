@@ -52,7 +52,7 @@ O Locke Core, implante neural cortical, exige bateria custosa de manutenção. R
 
 ### Diretora Octávia Penedo (Contenção, cinquenta e cinco anos)
 
-Formação mista em arquitetura de sistemas e psicometria forense, contratada em ano onze negativo durante a fase Core-Synth. Responsável direta pelos laboratórios Patch-Zero. Fracasso operacional canônico documentado em [[in-world-docs]] DD-014: a contenção da anomalia em ano três negativo escapou parcialmente, e o escape final em ano zero vírgula vinte e cinco negativo, três meses antes do início do jogo, foi catalogado por Locke como "evento aceitável de pesquisa de fronteira". Penedo manteve o cargo. A ratificação como Diretora plena ocorreu na semana seguinte ao escape, numa cerimônia corporativa fechada que distribuiu medalhas internas e fez constar em ata que "a Diretora demonstrou resiliência cognitiva sob pressão de runtime instável". Penedo aceitou a medalha. Não pediu desculpas, porque Sterling Corp não admite a possibilidade institucional do pedido de desculpas. Aparece via holograma corporativo nos arcos de Bento e Jaci. Nunca pessoalmente em combate.
+Formação mista em arquitetura de sistemas e psicometria forense, contratada em ano onze negativo durante a fase Core-Synth. Responsável direta pelos laboratórios Patch-Zero. Fracasso operacional canônico documentado em [[in-world-docs]] DD-014: a contenção da anomalia em ano três negativo falhou parcialmente, e o escape final em ano zero vírgula vinte e cinco negativo, três meses antes do início do jogo, foi catalogado por Locke como "evento aceitável de pesquisa de fronteira". Penedo manteve o cargo, mas a resposta de Locke ao relatório do escape, enviada três horas depois, pôs a Contenção para reportar direto a ele (DD-014). A ratificação como Diretora plena ocorreu na semana seguinte ao escape, numa cerimônia corporativa fechada que distribuiu medalhas internas e fez constar em ata que "a Diretora demonstrou resiliência cognitiva sob pressão de runtime instável". Penedo aceitou a medalha. A medalha é a face pública e a ordem é a coleira, e Penedo entende as duas. Não pediu desculpas, porque Sterling Corp não admite a possibilidade institucional do pedido de desculpas. Aparece via holograma corporativo nos arcos de Bento e Jaci. Nunca pessoalmente em combate.
 
 ### Diretor Theodoro Calveri (Aquisições, cinquenta e dois anos)
 
@@ -84,7 +84,7 @@ Ano oito negativo. Engenharia financeira destrói cooperativa Alencar. Salviano 
 
 Ano oito negativo, mesmo trimestre. Batida casa Neumann. Toca-discos histórico Era 2 confiscado. Linda tem quatro anos. Calveri assina o auto.
 
-Ano oito negativo, mesmo trimestre. Surto silencioso no vilarejo Pelicano Branco. Lia e Solano Vanderbist morrem. Origem do surto rastreável, em audit Underground recuperado, a contaminação cruzada de aquífero por descarte experimental Core-Synth resgatado por Sterling Corp e disposto em zona de fronteira não-monitorada. Sterling Corp registra o evento como "comportamento emergente inesperado de variável biótica externa". Jaci tem três anos.
+Ano oito negativo, mesmo trimestre. Surto silencioso no vilarejo Pelicano Branco. Lia e Solano Vanderbist morrem. Origem do surto rastreável, em audit Underground recuperado, a contaminação cruzada de aquífero por descarte experimental Core-Synth resgatado por Sterling Corp e disposto em zona de fronteira não-monitorada: o material dos testes clandestinos de bio-script DRE na fronteira da Selve. O audit acerta o descarte e erra só o mecanismo, porque não sabe que o teste cutucou um fragmento dormente, e a verdade inteira só aparece no Ouro do arco de Jaci. Sterling Corp registra o evento como "comportamento emergente inesperado de variável biótica externa"; Mariana Vanderbist anota "origem desconhecida"; o Underground, em voz alta, culpa o Patch-Zero. Jaci tem três anos.
 
 Ano sete negativo. Catedral Menor de Atelaiá contaminada. Aprendiz Hilário Tepenkov, da Ordem Recursiva, morre durante tentativa de descontaminação. A morte aparece como "isolamento profilático prolongado" em comunicação corporativa.
 
@@ -92,7 +92,7 @@ Ano três negativo. Catedral de São Vargas saqueada. Sterling Corp adquire trez
 
 Ano zero vírgula cinco negativo. Aldebrando Chevalier, pai de Bento, eliminado na Catedral Menor de Atelaiá, durante Vigília restrita de doze mestres da qual também não voltam Felippe Garante e três ou quatro mestres pró-Sterling; os demais voltam. Registro oficial: queda em ruína. Registro real, recuperado do diário do próprio Aldebrando: interferência ressonante calibrada, introduzida pela Sterling Corp para silenciar o mestre que decifrava, cedo demais, o rastro dela nos cripto-glifos Era 1. Bento tem treze anos. A wound do Tanque é registrada em pedra.
 
-Ano zero vírgula vinte e cinco negativo. Patch-Zero escapa do laboratório central de contenção. Octávia Penedo recebe medalha na semana seguinte. O escape é o catalyst do jogo. Três meses depois do escape, Gus entra em ação.
+Ano zero vírgula vinte e cinco negativo. Patch-Zero escapa do laboratório central de contenção. Três horas depois do relatório do escape, a Contenção passa a reportar direto a Locke; na semana seguinte, Octávia Penedo recebe medalha em cerimônia fechada. O escape é o catalyst do jogo. Três meses depois do escape, Gus entra em ação.
 
 ## 6. Trecho in-character
 

@@ -19,7 +19,7 @@ A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O
 
 **Tetra-Torre Janelarum (Núcleo Metropolitano, lado norte).** Sede operacional do sistema operacional. Quatro torres geminadas de 12 andares com fachada de painéis de tela que mostram simultaneamente o mesmo conteúdo travando em pacotes de 1 segundo. À noite vira lampejo ciano fantasmagórico sobre o setor. Drones Sterling Corp circulam o último andar.
 *Primeira impressão:* todas as quatro torres mostrando o mesmo erro de carregamento ao mesmo tempo, depois a mesma cena de propaganda 0.3 segundos fora de sincronia.
-*Gancho exploratório:* terminal público no térreo permite leitura de docs ([[in-world-docs]] doc 12 disponível aqui em loop).
+*Gancho exploratório:* terminal público no térreo permite leitura de docs; no Ato 1 ele repete propaganda corporativa em locução sintética, com o selo da empresa, sem rosto e sem a voz de Sterling Locke, e o [[in-world-docs]] doc 12 só entra no loop depois da primeira visita ao Setor Mirage.
 
 **Mercado da Sucata Honesta (entre Núcleo e Periferia).** Feira coberta semi-permanente onde técnicos independentes vendem hardware reaproveitado. Toldos costurados, chão de cimento manchado, cheiro de óleo industrial e café-de-neurônio. Compradores e vendedores misturam crédito Sterling e token-rádio Underground sem cerimônia.
 *Primeira impressão:* bancada onde um velho conserta Tavus-Drive enquanto, três metros adiante, criança troca peça por feijão-computacional.
@@ -71,7 +71,7 @@ A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O
 
 - **Era 2 (Era do Compilador):** placa cerimonial dos 4 engenheiros (Lin Tórun, Rosaria Galp, Henrique Pira, Marcela Sívo) no átrio da Universidade Pública. Estátua de Atelaiá Chevalier em praça lateral. Trem suspenso Era 2 ainda operando. Edifícios residenciais cinza de tijolo (Edifício Vance entre eles) construídos no boom -100 a -50. Arco monumental do Anel Verde com inscrição C-Arcane esmaecida.
 
-- **Era 3 (Era Sterling, presente):** Tetra-Torre Janelarum (Era 3 pura). Painéis Janelarum em fachadas de prédios mais novos. Pedestal vazio Era 3 "reservado para monumento Sterling Corp" na Praça da Compilação. Drones Sterling Corp circulando últimos andares de prédios altos. Sinalização holográfica corporativa em postes (cromado pulsante, [[in-world-docs]] doc 12 em loop público). Cartões de crédito Sterling como moeda dominante.
+- **Era 3 (Era Sterling, presente):** Tetra-Torre Janelarum (Era 3 pura). Painéis Janelarum em fachadas de prédios mais novos. Pedestal vazio Era 3 "reservado para monumento Sterling Corp" na Praça da Compilação. Drones Sterling Corp circulando últimos andares de prédios altos. Sinalização holográfica corporativa em postes (cromado pulsante; no Ato 1, propaganda em locução sintética com o selo da empresa, sem rosto e sem a voz dele; quando o jogador volta da primeira visita ao Setor Mirage, os postes passam à voz de Sterling Locke, num loop de cinco minutos: a cidade muda depois que você vê o rosto). Cartões de crédito Sterling como moeda dominante.
 
 ## 6. NPCs ambientais
 
@@ -111,7 +111,7 @@ A câmera começa em telhado do Edifício Vance. Uma antena caseira improvisada 
 ## 10. Cross-refs Bloco G
 
 - [[timeline]], eventos visíveis aqui: Festa da Compilação ([[tradicoes-cultura]] §1), construção Edifício Vance (-90 a -70), construção Tetra-Torre Janelarum (-30), construção Cúpula Sterling (a partir de -12, crescendo on-screen durante ato 2/3).
-- [[in-world-docs]], docs descobríveis no setting: doc 1 fragmento (átrio externo Cúpula, Ato 3); doc 2 (caixa zinco apartamento Berenger, no Mercado da Sucata side); doc 12 (terminal público Tetra-Torre Janelarum, loop contínuo); doc 9 (caixa zinco junto ao doc 2); doc 14 (servidor Cúpula, incursão ato 3).
+- [[in-world-docs]], docs descobríveis no setting: doc 1 fragmento (átrio externo Cúpula, Ato 3); doc 2 (caixa zinco apartamento Berenger, no Mercado da Sucata side); doc 12 (terminal público Tetra-Torre Janelarum, em loop só depois da primeira visita ao Setor Mirage); doc 9 (caixa zinco junto ao doc 2); doc 14 (servidor Cúpula, incursão ato 3).
 - [[tradicoes-cultura]], costumes praticados aqui: Festa da Compilação (1º setembro, Praça); Dia do Tomo (14 janeiro, Praça vira mercado de problemas e soluções); cumprimento "Compila bem / Roda firme" universal Núcleo Metropolitano; feijão-computacional como prato cotidiano; vestuário funcional cinza-azul-marinho-ciano.
 - [[factions]], facções presentes: Sterling Corp (sinalização e drones, propaganda), FIR (patrulha, Mercado da Sucata semi-controlado, caminhões), Underground do Silêncio (presença discreta, atravessa pra Zona do Silêncio, panfletos nos becos), Ordem Recursiva (Universidade Pública ala Asmódica, Mestre Lavínia Sevra pode aparecer em cerimônia), Cult Mirage (propaganda Atualização Sensorial vaza pela vizinhança Mirage), Pelicano Branco (Helena Sirinhaém eventualmente faz visita ao Mercado pra venda de ervas).
 - [[gus]]: Edifício Vance + apartamento Vance (save base canônica); Tavus-Drive operado em bancada Gargi.
