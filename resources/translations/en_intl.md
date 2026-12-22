@@ -291,7 +291,7 @@ This choice is permanent for this save. To play differently, start a new save.
 Easy
 
 ## SAVE_DIFFICULTY_FACIL_DESC
-If you lose, you return to your last save.
+A calm experience, just to enjoy the lore and the scenery.
 
 ## SAVE_DIFFICULTY_MEDIO_LABEL
 Normal
@@ -300,13 +300,13 @@ Normal
 Recommended
 
 ## SAVE_DIFFICULTY_MEDIO_DESC
-If you lose, you wake up at the Hospital. Costs a bit of credit.
+The risk is real, but it never stalls your journey.
 
 ## SAVE_DIFFICULTY_DIFICIL_LABEL
 Hard
 
 ## SAVE_DIFFICULTY_DIFICIL_DESC
-If you lose, you wake up far away and badly weakened. You recover gradually.
+A tense, challenging experience.
 
 ## SAVE_DIFFICULTY_HARDCORE_LABEL
 Hardcore
@@ -506,33 +506,33 @@ Choose:
 # decisão pendente do líder: fala original do Gus (GW-37); não traduzir nem alterar sem autorização nova do líder. Valor vazio cai para pt_br (contrato-i18n §3.2)
 ## DIALOGUE_GUS_INTRO_002
 
-### NPC Bertoldo (M7-DIALOGO, npc_intro) — values empty until post-v1.0.0 (canon)
+### NPC Bertoldo (M7-DIALOGO, npc_intro): valores em inglês a preencher antes do lançamento da 1.0 (C-09 do GW-29)
 
-# decisão pendente do líder: bloco Bertoldo, en_intl.md linha 368, diz 'values empty until post-v1.0.0 (canon)', que conflita com C-09 (GW-29). GW-13 impede avançar sobre canon contraditório. Valor vazio cai para pt_br
+# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
 ## DIALOGUE_NPC_INTRO_N0_GREET
 
-# decisão pendente do líder: bloco Bertoldo, en_intl.md linha 368, diz 'values empty until post-v1.0.0 (canon)', que conflita com C-09 (GW-29). GW-13 impede avançar sobre canon contraditório. Valor vazio cai para pt_br
+# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
 ## DIALOGUE_NPC_INTRO_N1_HOOK
 
-# decisão pendente do líder: bloco Bertoldo, en_intl.md linha 368, diz 'values empty until post-v1.0.0 (canon)', que conflita com C-09 (GW-29). GW-13 impede avançar sobre canon contraditório. Valor vazio cai para pt_br
+# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
 ## DIALOGUE_NPC_INTRO_N1_HOOK_CHOICE_CURIOSO
 
-# decisão pendente do líder: bloco Bertoldo, en_intl.md linha 368, diz 'values empty until post-v1.0.0 (canon)', que conflita com C-09 (GW-29). GW-13 impede avançar sobre canon contraditório. Valor vazio cai para pt_br
+# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
 ## DIALOGUE_NPC_INTRO_N1_HOOK_CHOICE_PRAGMATICO
 
-# decisão pendente do líder: bloco Bertoldo, en_intl.md linha 368, diz 'values empty until post-v1.0.0 (canon)', que conflita com C-09 (GW-29). GW-13 impede avançar sobre canon contraditório. Valor vazio cai para pt_br
+# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
 ## DIALOGUE_NPC_INTRO_N1_HOOK_CHOICE_SECO
 
-# decisão pendente do líder: bloco Bertoldo, en_intl.md linha 368, diz 'values empty until post-v1.0.0 (canon)', que conflita com C-09 (GW-29). GW-13 impede avançar sobre canon contraditório. Valor vazio cai para pt_br
+# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
 ## DIALOGUE_NPC_INTRO_N2A_CURIOSO
 
-# decisão pendente do líder: bloco Bertoldo, en_intl.md linha 368, diz 'values empty until post-v1.0.0 (canon)', que conflita com C-09 (GW-29). GW-13 impede avançar sobre canon contraditório. Valor vazio cai para pt_br
+# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
 ## DIALOGUE_NPC_INTRO_N2B_PRAGMATICO
 
-# decisão pendente do líder: bloco Bertoldo, en_intl.md linha 368, diz 'values empty until post-v1.0.0 (canon)', que conflita com C-09 (GW-29). GW-13 impede avançar sobre canon contraditório. Valor vazio cai para pt_br
+# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
 ## DIALOGUE_NPC_INTRO_N2C_SECO
 
-# decisão pendente do líder: bloco Bertoldo, en_intl.md linha 368, diz 'values empty until post-v1.0.0 (canon)', que conflita com C-09 (GW-29). GW-13 impede avançar sobre canon contraditório. Valor vazio cai para pt_br
+# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
 ## DIALOGUE_NPC_INTRO_N3_RECONVERGE
 
 ---
@@ -768,7 +768,7 @@ Autosave complete.
 
 ## §8. Combat data names (cards, status, families, combos)
 
-> Structural parity with pt_br.md §8 (values empty until post-v1.0.0).
+> Structural parity with pt_br.md §8 (valores a preencher antes do lançamento da 1.0, C-09 do GW-29).
 
 ### Card families (FAMILY_<id>_NAME)
 

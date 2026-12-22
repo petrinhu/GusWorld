@@ -240,7 +240,7 @@ principalmente para quem **escreve** o formato.
 
 | Item | O que precisa deste contrato |
 |---|---|
-| `D10` | mapa como dado: modela célula (bloqueio contínuo, `blocks_path`/`blocks_move`, marca de autoria e máscara de travessia), objeto (lista de volumes `sensor`/`enabled`, âncora, payload opaco), UUID de mapa e de área, destino de teleporte `{uuid, posição}` |
+| `D10` | mapa como dado: o POCO de domínio, que o `present/` traduz uma vez, guarda UUID de mapa e de área, destino de teleporte `{uuid, posição}`, marcadores (spawn, porta de save) e o payload opaco dos objetos; colisão e passo são resolvidos pelo GlintFx, e a regra recebe o comando resolvido (decisão do CTO, `docs/decisoes-do-lider.md` linha 91); se o POCO também recebe, só para leitura, `blocks_path`/`blocks_move`, a máscara de travessia e os volumes `sensor`/`enabled`, para regras como o cone de visão e a ronda, é escolha do `D10` (§7.6) |
 | `D11` | save como estado do jogador: não duplica nada que já vive no mapa (ex.: intensidade de campo de dungeon, `G8`); usa UUID de mapa/área como chave externa |
 | `E1` | envelope selado do **save** — distinto do selo aberto do **mapa** (§1); não depende deste contrato para o mecanismo de cifra, mas depende dele para saber que o mapa **não** entra nesse envelope selado do mesmo jeito |
 | `E3` | validador semântico: para a parte que toca mapa, confere o selo aberto (§2.7) e, no mínimo, pula bloco desconhecido na leitura (§2.6) |
