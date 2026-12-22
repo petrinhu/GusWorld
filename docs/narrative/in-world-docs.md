@@ -28,6 +28,7 @@
 **Autor:** Sterling Locke.
 **Data:** ano -25.
 **Onde se encontra:** terminal público no átrio externo da Cúpula Sterling (Ato 3, fragmento liberado para "esclarecimento educativo" — propaganda). Versão completa só em interior Cúpula, late game.
+**Capa original (gate Ouro, interior da Cúpula):** o sobrenome paterno do autor aparece riscado a ponto de não se ler. "Locke" é o nome que ele adotou em -24, um ano depois da tese, e é o que a história guardou.
 **Função:** lore-expansão (cosmovisão DRE explícita); foreshadow filosófico do confronto final.
 
 ```
@@ -125,7 +126,7 @@ verdade. Mas a verdade desta noite tem dezessete corpos.
                                             Mestre da Quarta Catedral
 ```
 
-**Subtexto:** o número 13 (mestres em -80) e a sobrevivência de 4 (sobreviventes canon) ecoa o trauma análogo de Bento aos 7 anos na Catedral Menor de Atelaiá em -7, episódio em que o paralelo numérico 13 mestres/4 sobreviventes operou como repetição estrutural ritual (Atelaiá Chevalier registrara o padrão em -80 sob a sua pena de cronista, e o padrão repetiu-se cerimonialmente em -7 com nova geração testemunha). Padrão recorrente; a Selve "escolhe" via aleatoriedade aparente, parte do horror. Bento sobreviveu por estar próximo do escudo de Velhusto.
+**Subtexto:** o número 13 (mestres em -80) e a sobrevivência de 4 (sobreviventes canon) ecoa o trauma análogo de Bento aos 7 anos na Catedral Menor de Atelaiá em -7, episódio em que o paralelo numérico 13 mestres/4 sobreviventes operou como repetição estrutural ritual (Atelaiá Chevalier registrara o padrão em -80 sob a sua pena de cronista, e o padrão repetiu-se cerimonialmente em -7 com nova geração testemunha). Padrão recorrente; a Selve "escolhe" via aleatoriedade aparente, parte do horror. Bento sobreviveu por estar próximo do escudo de Velhusto. Os dezessete corpos não fecham com os nove mestres perdidos porque oito já estavam na câmara quando o grupo chegou; quem eram os oito é pista Ouro de que alguém escavou ali antes de -80.
 
 ---
 
@@ -210,7 +211,7 @@ ser:
         não-identificada.
 
 O QA recomenda revisão imediata da decisão e investigação
-interna do CTO recém-empossado, S. Locke.
+interna do ex-CTO S. Locke.
 
 Apêndice A: lista de funcionários demitidos em 12 meses
              (anexo).
@@ -491,8 +492,8 @@ o limite, não negá-lo.
 
 **Tipo:** transcrição de holograma público recorrente no Setor Mirage.
 **Autor:** Departamento de Imagem Pública Sterling Corp.
-**Data:** ano 0 (atual; loop contínuo).
-**Onde se encontra:** Setor Mirage, qualquer poste; Gus pode capturar transcrição via óculos táticos automaticamente.
+**Data:** ano 0 (atual; loop contínuo de 89 segundos, o dos postes do Setor Mirage; os postes do Núcleo rodam outro loop, de 5 minutos; os dois só depois da primeira visita ao Mirage).
+**Onde se encontra:** Setor Mirage, qualquer poste, a partir da primeira visita (ato 2, arco Iara); Gus pode capturar transcrição via óculos táticos automaticamente.
 **Função:** sátira (mantém tom equilibrado — não é só dark); contraste irônico com docs 5 e 8.
 
 ```
@@ -521,7 +522,7 @@ Patrocinado pela Sterling Corp.
 "O futuro interpreta o presente."
 ```
 
-**Subtexto:** "Cidadão Não-Definido" como categoria pseudo-inclusiva mascarando classificação por NPC. "Continue" três vezes — instrução repetida vira ameaça. Linda capta no arco dela: "ele diz 'continue' como quem fala com cachorro."
+**Subtexto:** "Cidadão Não-Definido" como categoria pseudo-inclusiva mascarando classificação por NPC. "Continue" três vezes — instrução repetida vira ameaça. Iara capta no arco dela: "Três vezes 'continue' no mesmo take. Ninguém repete assim para convencer a plateia; repete para dirigir figurante."
 
 ---
 
@@ -622,7 +623,7 @@ Reporte às 06:00 amanhã.
                                                       Locke
 ```
 
-**Subtexto:** Sterling reconhece privadamente que Patch-Zero pensa. Único momento em todo material disponível em que Sterling se aproxima de admitir limite de conhecimento — e mesmo assim, contém. "Reveja seus pressupostos" é o mais perto de admissão pública que ele faz. Player atento percebe: Sterling sabia há 3 meses. Esperou para conter sozinho. Falhou de novo.
+**Subtexto:** Sterling reconhece privadamente que Patch-Zero pensa. Único momento em todo material disponível em que Sterling se aproxima de admitir limite de conhecimento — e mesmo assim, contém. "Reveja seus pressupostos" é o mais perto de admissão pública que ele faz. Player atento percebe: Sterling sabia há 3 meses. Esperou para conter sozinho. Falhou de novo. As "sucursais Polis-Vermelha" da recomendação de Penedo são os escritórios residuais que a Sterling Corp mantém na cidade em quarentena desde -2.
 
 ---
 

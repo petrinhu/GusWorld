@@ -326,7 +326,7 @@ A coexistência dos dois aspectos é deliberada. Patch-Zero não é "monstro" ne
 Patch-Zero não foi criado por uma fonte só. Quatro vetores convergiram:
 
 1. **Bug primordial do Sistema**: emergiu na Selve Sombria sozinho, antes de Sterling. Era pequeno, contido em uma região do Núcleo Mandelbrot Interno. Pré-existente.
-2. **Captura corporativa**: Sterling Corp localizou o bug e **tentou domesticar** em laboratório. Quis transformar em arma proprietária (vazado em redes inimigas, derruba concorrência). Falhou em conter.
+2. **Captura corporativa**: Sterling Corp localizou o bug e **tentou domesticar** em laboratório. Quis transformá-lo em arma proprietária, para soltar em redes inimigas e derrubar a concorrência. Falhou em conter.
 3. **Amostra importada**: laboratórios Sterling Corp em uma cidade-irmã (ver §10) capturaram amostra adicional e enviaram para a sede. Cross-contamination.
 4. **Escape**: Patch-Zero escapou do laboratório central três meses antes do jogo. Agora se propaga sozinho. Foge do controle de Sterling e do controle de qualquer um.
 
@@ -354,7 +354,7 @@ Zonas infectadas têm sussurros baixos misturados ao soundscape. Não são vozes
 
 #### Canal 3: Persona dialogável em boss arenas
 
-Em três encontros chave (mid-ato 2, final ato 2, mid-ato 3), Patch-Zero **fala diretamente com Gus** via terminal projetado, espelho rachado, ou superfície reflexiva qualquer. Oferece propostas:
+Em três encontros obrigatórios (o 1º no primeiro arco que o jogador fizer entre Bento e Jaci, o 2º no outro, o 3º na fase 1 do clímax), Patch-Zero **fala diretamente com Gus** via terminal projetado, espelho rachado, ou superfície reflexiva qualquer. Oferece propostas:
 
 - Trégua falsa ("eu te ajudo a derrotar Sterling se você me liberta na rede").
 - Provocação filosófica ("você é igual a ele, gus. ambos otimizam. apenas em direções opostas.").
@@ -488,7 +488,7 @@ Hospital cobra crédito por cura rápida (Pillar 4 / hospital + economia). Cura 
 - **-110**: Óxido desenvolvido. **Engenheira-mãe Tamara Neumann** (ancestral direta da Linda, pelo lado do pai).
 - **-100**: Tomo da Pilha Sobrecarregada nasce. Documentação coletiva canônica.
 - **-95**: Pythia desenvolvida em parceria **Iremar Berenger + Anhuera Vanderbist** (ancestrais de Cauã e Jaci).
-- **-80**: *Tragédia da Catedral Menor de São Camilo.* 17 mestres morrem em uma noite por contaminação anomalia. Atelaiá Chevalier registra em diário pessoal (preservado até hoje; ver [[in-world-docs]] doc 3). Protocolo "Selagem Asmódica" criado em resposta. Trauma fundador Ordem Recursiva.
+- **-80**: *Tragédia da Catedral Menor de São Camilo.* 17 corpos em uma noite por contaminação anomalia, 9 deles do grupo de 13 mestres; os outros 8 já estavam na câmara quando o grupo chegou. Atelaiá Chevalier registra em diário pessoal (preservado até hoje; ver [[in-world-docs]] doc 3). Protocolo "Selagem Asmódica" criado em resposta. Trauma fundador Ordem Recursiva.
 - **-50**: Federação Industrial de Reciclagem (FIR) fundada como cooperativa de boa-fé.
 - **-45**: Vilarejo do Pelicano Branco formalizado. **Anciã Soraia Vanderbist** (trisavó Jaci) lidera.
 - **-45**: Tratado anônimo *Sobre o Comportamento Emergente dos Padrões Fechados* publicado em rede acadêmica clandestina. Atribuído hipoteticamente à **Verônica Atelaiá** (descendente Atelaiá Chevalier; última grande pensadora pré-Sterling). Teorizou Patch-Zero 42 anos antes da localização Sterling em -3 (ver [[in-world-docs]] doc 10). Ignorada na época.
@@ -534,7 +534,7 @@ Personagens secundários canônicos com peso narrativo no arco principal ou side
 - **Yakov Vance** (42), tio paterno do Gus, irmão mais novo de Pyotor (4 anos a menos). Um dos melhores engenheiros de software do reino, também geólogo; combina ambas formações na maior mineradora do reino. Stack canon de prospecção subterrânea não-invasiva em 5 tecnologias: (a) radar GPR de penetração subterrânea, (b) sísmica de reflexão por explosões controladas, (c) tomografia muônica passiva por raios cósmicos, (d) magnetotelúrica de condutividade por fluxo iônico, (e) espectrometria microbiana bioluminescente de sub-superfície. Inovação canon registrada: 89% de redução de mortalidade em prospecção subterrânea via fusão multi-sensor. Apresentará xadrez ao Gus em visita esporádica anos depois (complementar à programação de Pyotor).
 - **Atelaiana de Sevra Chevalier**, mãe biológica viva do Bento, irmã consanguínea de Mestre Lavínia Sevra. Partiu da Catedral três meses após o parto (canon R4 deep-lore).
 - **Irmão-aprendiz do Bento** (nome intencionalmente não-escrito; canon [[CHARS]] §2 e §5). Morto em zona Patch-Zero antes de -7. Wound primeiro Bento, antecede Hilário Tepenkov. Pulso na clavícula esquerda como marca canônica. Detalhes a definir em sequel.
-- **Edilma Alencar** (44), mãe Dante. Operária têxtil. Vive isolada em apartamento subsidiado pós-morte de Salviano, sem sequestro; a chantagem sobre Dante é ameaça de fundo, não cativeiro. Interações mínimas no jogo; aparece em cena pós-reveal Dante (silêncio). Cross-ref [[characters/dante-grid]] (arco wound canônico).
+- **Edilma Alencar** (44), mãe Dante. Operária têxtil. Vive isolada em apartamento subsidiado pós-morte de Salviano, sem sequestro até o Ato 3: até lá, a chantagem sobre Dante é ameaça de fundo; no Ato 3 ela é levada à Caverna dos Perdidos. Interações mínimas no jogo; aparece em cena pós-reveal Dante (silêncio). Cross-ref [[characters/dante-grid]] (arco wound canônico).
 - **Otmar Neumann** (50), pai Linda. Engenheiro analógico. Vive em apartamento simples Zona do Silêncio.
 - **Brígida Neumann** (49), mãe Linda. Musicista (violão). Hospeda versão antiga da Festa da Compilação ([[tradicoes-cultura]] §1).
 

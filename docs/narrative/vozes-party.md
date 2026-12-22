@@ -662,12 +662,18 @@ Contraponto ao Cauã (calor gritado) e à Jaci (calma clínica): a Iara trata co
 Não é rivalidade fraterna tipo Cauã, com ponto marcado de cada lado; é um **jogo intelectual de leitura**. Iara decifra qualquer pessoa em segundos (strength canônica), menos o Gus. A honestidade total dele é, pra ela, um dado que não fecha, e isso a incomoda e intriga ao mesmo tempo: ela o provoca tentando achar a máscara que ele "deveria" ter, e cada tentativa fracassa porque não existe máscara pra encontrar. O arco evolui pra respeito relutante, o Gus como o "código aberto" que ela aprende, aos poucos, a confiar.
 
 **Eco do canon** (`comic-reliefs/cena-05-expressao-regular.md`, não reescrever, só ancorar aqui):
+- IARA (PT): "Olha que beleza. Quatro caracteres fazem o trabalho de oitenta linhas em C-Arcane."
+- IARA (EN): "Look at that beauty. Four characters do the work of eighty lines of C-Arcane."
+- GUS (PT): "Iara, isso é... legível?"
+- GUS (EN): "Iara, is that... readable?"
+- IARA (PT): "Pra você, é múmia falando. Pra mim, é poesia."
+- IARA (EN): "To you, it's a mummy talking. To me, it's poetry."
+
+**Exemplo de voz, a disputa da legibilidade (fora da Cena 5)**
 - IARA (PT): "Quatro caracteres. Oitenta linhas. Você escolhe."
 - IARA (EN): "Four characters. Eighty lines. You choose."
 - GUS (PT): "Legibilidade não é fraqueza."
 - GUS (EN): "Legibility isn't a weakness."
-- IARA (PT): "Pra você, é múmia falando. Pra mim, é poesia."
-- IARA (EN): "To you, it's a mummy talking. To me, it's poetry."
 
 **Exemplo A, primeira leitura (ela tenta e falha)**
 - IARA (PT): "Você segura a respiração quando mente. A maioria segura." (pausa, estudando-o) "Você não segurou." (mais sussurrado) "Isso é... raro."

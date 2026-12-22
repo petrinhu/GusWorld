@@ -225,7 +225,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 
 **Knowledge alta (pós-reveal):**
 
-- Wound canônico declarado: cooperativa familiar Alencar destruída por engenharia financeira FIR-Sterling em -8. Pai **Salviano Alencar** (mestre cooperativo da Era 2) morre 6 meses depois, oficialmente por insuficiência cardíaca (comunidade suspeita que a causa real foi outra). Mãe **Edilma Alencar** (44, operária têxtil): vive isolada em apartamento subsidiado, sem sequestro; a chantagem Sterling contra Dante é ameaça de fundo, não cativeiro. Cross-ref [[lore-bible]] §14.
+- Wound canônico declarado: cooperativa familiar Alencar destruída por engenharia financeira FIR-Sterling em -8. Pai **Salviano Alencar** (mestre cooperativo da Era 2) morre 6 meses depois, oficialmente por insuficiência cardíaca (comunidade suspeita que a causa real foi outra). Mãe **Edilma Alencar** (44, operária têxtil): vive isolada em apartamento subsidiado, sem sequestro até o Ato 3; até lá, a chantagem Sterling contra Dante é ameaça de fundo, e no Ato 3 ela é levada à Caverna dos Perdidos. Cross-ref [[lore-bible]] §14.
 - Wound canônico real: aliciado em -5 por **Diretor Cassiano Vorto** (FIR, 50). Subordinado de fato a Sterling Locke. Handler: Vorto remotamente.
 - "Saída pública em rivalidade com a FIR" foi encenação. Dante continua reportando.
 - Mestor de Periferia: **Padim Tércio Almagre** (58, "tragédia silenciosa"; sente algo mas não verbaliza, [[06-periferia|Periferia §6]]). Vizinhos: **Mestre Hilário Murch** (64, cético) + **Senhor Mateus Penkin** (fofoqueiro).
@@ -303,7 +303,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 - Tenentes nomeados: **Diretora Octávia Penedo** (55, Contenção, falhou Patch-Zero, [[entries-docs-descobriveis|doc 14]]); **Diretor Theodoro Calveri** (52, Aquisições); **Diretora Solange Vix** (46, Imagem Pública, [[entries-docs-descobriveis|doc 12]]).
 - Sticky-note Bloco I: foreshadow F-002 (logo Sterling em todo poste do ato 1; propaganda saturada), F-040 (saudação "runtime estável" repetida 7x antes do reveal), F-110 (Locke Core mencionado em diário Aldebrando Chevalier, [[entries-docs-descobriveis|doc 9]]).
 
-**Pulled quote (Gus, primeira margem, 1ª visita ao Setor Mirage):** "ele fala 'continue' em loop a cada 4 minutos. é áudio diegético. o áudio é a propaganda. a propaganda é o que ele acha que o mundo deve ser: continuar sem questionar."
+**Pulled quote (Gus, primeira margem, 1ª visita ao Setor Mirage):** "ele fala 'continue' em loop a cada 89 segundos. é áudio diegético. o áudio é a propaganda. a propaganda é o que ele acha que o mundo deve ser: continuar sem questionar."
 
 **Pulled quote (Gus, margem ato 3):** "ele não tem infância sofrida. (perguntei ao Velhusto.) ele escolheu isso. tem 25 anos de tese DRE pra provar."
 
@@ -342,7 +342,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 - 3 encontros canônicos Canal 3 (Persona dialogável): arco Bento (Trégua falsa); arco Jaci (Provocação filosófica "você é igual a ele, gus"); ato 3 (Negociação aparente). Cada um com 3 opções (aceitar / recusar / negociar); todas têm consequência mas nenhuma é "boa" (Patch-Zero mente em porcentagem variável).
 - Odeia Sterling especificamente ("o que tentou nos enjaular"; plural deliberado).
 - Destino narrativo canônico: selado, não destruído. Pós-créditos stinger (B.8 [[arco-principal]]).
-- Sticky-note Bloco I: foreshadow F-007 (1º glitch texto Diário ato 1 sem trigger player), F-055 (raposa-fractal com pelo errado, [[02-selve-sombria|Orla Recursiva]]), F-099 (Patch-Zero chama si próprio "nós em Polis-Vermelha já são livres"), F-128 (célula pulsando em laboratório distante, stinger).
+- Sticky-note Bloco I: foreshadow F051 (1º glitch texto Diário ato 1 sem trigger player), F049 (raposa-fractal com pelo errado, [[02-selve-sombria|Orla Recursiva]]), F059 (Patch-Zero chama si próprio "nós em Polis-Vermelha já são livres"), F104 (pós-créditos: sinal anômalo no Diário, depois do stinger da célula pulsando em laboratório distante).
 
 **Pulled quote (Patch-Zero falando, transcrição direta entry):**
 ```
@@ -449,7 +449,7 @@ Cada facção tem ficha visual + texto. Knowledge cresce em 3 estados como nos c
 | Aliados | FIR (vassala formal); Cult Mirage facção pró |
 | Inimigos | Selve, Ordem Recursiva, Underground, Patch-Zero, Gus + party |
 | Setting onde dominam | Cúpula Sterling + Tetra-Torre Janelarum + presença holográfica cross-cidade |
-| Knowledge baixa | "logo em todo poste. propaganda em loop a cada 4 minutos." |
+| Knowledge baixa | "logo em todo poste. propaganda em loop a cada 5 minutos." |
 | Knowledge média | "monolítico. Vorto reporta. Adila tem contrato comercial. Octávia falhou Patch-Zero." |
 | Knowledge alta | "predação por convicção (-25 tese). Locke Core neural cortical. GRE = plano canônico. achou Patch-Zero em -3, tentou domar, falhou. o escape foi acidente." |
 
@@ -691,7 +691,7 @@ Devolvo a escolha entre as duas para o líder.
 | Fraqueza | Nenhuma estável. Selagem requer Compilação Reversa + Asmódico (Bento) + Pythia bio (Jaci) + Criptográfico (Iara): 4 linguagens em sincronia, ato 3 climax. |
 | Loot | Nada material. **Hook sequel** (B.8 stinger pós-créditos). |
 | Companion-counter | **Party completa 4+ companions** (Cauã + Bento + Iara + Jaci mínimo; Linda + Dante restaurado em Ouro). Gus orquestra. |
-| Cross-ref Bloco I | F-007 (1º glitch ato 1), F-055 (raposa-fractal), F-099 ("nós em Polis-Vermelha"), F-128 (stinger célula laboratório distante) |
+| Cross-ref Bloco I | F051 (1º glitch ato 1), F049 (raposa-fractal), F059 ("nós em Polis-Vermelha"), F104 (pós-créditos, depois do stinger da célula em laboratório distante) |
 
 **Notas operacionais boss:**
 

@@ -49,7 +49,7 @@ Cenas de humor LucasArts-like (Monkey Island, Amazon Queen, Day of the Tentacle,
 | Ato | Cenas |
 |---|---|
 | Ato 1 (introdução cidade) | nenhuma |
-| Ato 2 (incursões companions, distribuídas conforme recrutamento) | 1 (sexta-feira, após recrutar Bento), 2 (tabs vs espaços, após recrutar Bento), 3 (funciona no meu, Cauã), 5 (regex, após recrutar Iara), 6 (Sterling propaganda, após recrutar Linda; sem o rosto dele antes da visita ao Setor Mirage), 7 (Pilha Sobrecarregada), 9 (off-by-one, Jaci), 10 (cache, Cauã) |
+| Ato 2 (incursões companions, distribuídas conforme recrutamento) | 2 (tabs vs espaços, no capítulo do recrutamento do Bento), 1 (sexta-feira, no primeiro capítulo sem cena cômica depois do recrutamento do Bento), 3 (funciona no meu, Cauã), 5 (regex, após recrutar Iara), 6 (Sterling propaganda, depois do recrutamento da Linda e da primeira visita ao Setor Mirage, o que vier por último), 7 (Pilha Sobrecarregada), 9 (off-by-one, Jaci), 10 (cache, Cauã) |
 | Ato 2 (após 3 recrutamentos, ~60%) | 4 (force push, foreshadow Dante) |
 | Ato 2/3 transição | 8 (comentários latim, Bento) |
 

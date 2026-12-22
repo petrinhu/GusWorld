@@ -174,35 +174,35 @@ Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + 
 
 - **Ki:** Iara é desertora do Cult Mirage. Cult planeja festival de "atualização sensorial" patrocinado por Sterling Corp (na verdade, instalação massiva de monitoramento via holografia). Iara quer sabotar.
 - **Sho:** Infiltração ofuscamento. Gus aprende com Iara como Óxido funciona (`comic-reliefs/cena-05-expressao-regular.md`, "Expressão Regular", só dispara depois do recrutamento). Conjuro novo: **Decoy Lumen**.
-- **Ten:** No núcleo do Cult Mirage, descobrem terminal direto com Sterling Corp. Sterling aparece ao vivo, por holograma de alta fidelidade (primeira aparição "íntima" no jogo; em pessoa, só no clímax). Diz à Iara: "Você acha que está sabotando, mas está apenas alimentando o sistema com escolha. Cada negação é uma instrução que ele lê."
+- **Ten:** No segundo nível das Catacumbas do Cult, descobrem o terminal que liga esse nível direto à Sterling Corp. Sterling aparece ao vivo, por holograma de alta fidelidade (primeira aparição "íntima" no jogo; em pessoa, só no clímax). Diz à Iara, em frases curtas: "Cada negação sua é instrução que ele lê. Você acha que recusa. Apenas alimenta. Continue." Iara quase cede; Gus a ancora.
 - **Ketsu:** Combate nas Catacumbas do Cult; a prova documental contra a Adila é encontrada. Iara se junta, sabendo que a prova vai custar caro à ala artista. O festival fica para a mini-quest pós-recrutamento, que termina com a Adila descendo do palco silenciada. Sentimento: vitória amarga.
 
 #### Arco Bento (Catedrais de Neo-Sylvania)
 
 - **Ki:** Bento é o herdeiro próximo da Ordem Recursiva. Outros mestres da Ordem propõem **negociar com Sterling Corp** (aceitar parceria comercial pra "modernizar" as catedrais). Bento se opõe. Rachadura interna.
 - **Sho:** Gus + Bento exploram catedrais profundas. Confronto pillar 2 visual: Asmódico vs C-Arcane. Conjuro novo: **Cronômetro Ressonante**. Gus descobre cripto-glifos Neo-Sylvania que conectam com Patch-Zero (canal 4, bug visual em vitrais).
-- **Ten:** Patch-Zero **estava lá**, dormente, na contaminação residual da Catedral Menor de Atelaiá, onde Garante e três ou quatro mestres pró-Sterling morreram em -0.5. Sterling Corp acorda sem querer. Cena Sterling: ele assiste o desastre por câmera, satisfeito ("teste útil"). Bento enfrenta o eco dos mortos, vestígios contaminados que reproduzem a voz e o padrão deles (estilizado, compilação erro coletiva; P4).
-- **Ketsu:** Combate contra Patch-Zero localizado (primeira manifestação canal 3: persona dialogável). Bento se junta. Ordem Recursiva oficialmente toma posição: contra Sterling. Logo depois dispara a Cena 2 (`comic-reliefs/cena-02-tabulacoes-vs-espacos.md`).
+- **Ten:** Patch-Zero **estava lá**, dormente, na contaminação residual da Catedral Menor de Atelaiá, onde Garante e três ou quatro mestres pró-Sterling morreram em -0.5. Sterling Corp acorda sem querer. Cena Sterling: a Diretora Penedo aparece em holograma corporativo; o Sterling assiste ao desastre por terminal, fora de quadro; ouve-se só a voz dele, satisfeita: "teste útil". Quem ainda não foi ao Setor Mirage não reconhece a voz. Bento enfrenta o eco dos mortos, vestígios contaminados que reproduzem a voz e o padrão deles (estilizado, compilação erro coletiva; P4).
+- **Ketsu:** Combate contra Patch-Zero localizado (manifestação canal 3: persona dialogável; é o 1º encontro obrigatório se o arco Bento vier antes do arco Jaci, o 2º se vier depois). Bento se junta. Ordem Recursiva oficialmente toma posição: contra Sterling. Logo depois dispara a Cena 2 (`comic-reliefs/cena-02-tabulacoes-vs-espacos.md`).
 
 #### Arco Linda (Zona do Silêncio)
 
 - **Ki:** Linda lidera célula do Underground do Silêncio. Sterling Corp pressiona pra demolir antenas mortas e construir nova infraestrutura corporativa. Linda recebe mensagem cifrada via rádio analógica de Cidades-Gêmeas: "resista, mantenha as antenas, segredo importante."
 - **Sho:** Gus + Linda decifram mensagem usando ressonância sônica + óculos táticos. Cena cômica possível.
-- **Ten:** Mensagem revela: Sterling Corp planeja usar a rede de antenas para **transmitir Patch-Zero em larga escala** (broadcast viral). Cidades-Gêmeas estão monitorando há meses, prestes a soar alarme global. Linda em choque: Underground tem cobertura mas pouca força. Na fita decodificada, o Patch-Zero canal 2 fica audível pela primeira vez (sussurros distorcidos de Polis-Vermelha). Cena Sterling: holograma público minimizando "boatos sobre vírus digital".
+- **Ten:** Mensagem revela: Sterling Corp planeja transmitir pela rede de antenas o **protocolo de reabsorção**, certa de que vai conter o Patch-Zero; a Linda e o Underground descobrem que o protocolo carrega o fragmento e **espalharia o surto em larga escala**. A Sterling não sabe. Cidades-Gêmeas estão monitorando há meses, prestes a soar alarme global. Linda em choque: Underground tem cobertura mas pouca força. Na fita decodificada, o Patch-Zero canal 2 fica audível pela primeira vez (sussurros distorcidos de Polis-Vermelha). Cena Sterling: pronunciamento em áudio pelas antenas, com o selo da Sterling Corp no lugar do rosto, minimizando "boatos sobre vírus digital"; o roteiro da Vix é o mesmo do pronunciamento de -3.
 - **Ketsu:** Combate. Sabotagem de transmissor corporativo. Linda se junta. Cena melancólica: Linda toca rádio analógico e volta a ouvir os sussurros de Polis-Vermelha. Depois do recrutamento, nos dois ramos do branching #4, vêm a crise da Linda (o texto de cada ramo está na ficha, `characters/linda-siren.md`) e a defesa da Zona; depois da defesa, no treino com o Cauã, destrava o conjuro novo: **Eco do Cânion**.
 
 #### Arco Dante (Periferia Industrial): arco do traidor
 
 - **Ki:** Dante mantém oficina independente na Periferia Industrial (cena cômica de ambiente: `comic-reliefs/cena-11-janelarum-travou-de-novo.md`). Vive em rivalidade com FIR (publicamente). Aceita fazer manutenção da Matriz Ortodôntica do Gus de graça ("senta aí, não vou cobrar"). Gus confia.
 - **Sho:** Mini-quest pré-recrutamento: Gus + Dante neutralizam patrulha FIR. Dante mostra habilidade técnica excepcional (instalação rápida de torres modulares). Cena cômica plant: `comic-reliefs/cena-04-force-push.md` NÃO dispara ainda. Foreshadow visual: expressão de Dante já tem 1-2 micro-momentos frios.
-- **Ten:** Reveal aparente: FIR é vassala Sterling. Dante "descobre" isso junto com Gus (encenação; ele sempre soube). Indignação fingida. Cena Sterling: holograma diz que "talentos individuais da Periferia merecem reconhecimento corporativo".
+- **Ten:** Reveal aparente: FIR é vassala Sterling. Dante "descobre" isso junto com Gus (encenação; ele sempre soube). Indignação fingida. Cena Sterling: holograma corporativo (sem o rosto do Sterling até a visita ao Setor Mirage) diz que "talentos individuais da Periferia merecem reconhecimento corporativo".
 - **Ketsu:** Combate contra unidade FIR-Sterling. Dante se junta. Conjuro novo (técnico): **Torre Modular Anti-Aérea** (suporte tático). **A partir deste arco, telemetria do Gus começa a ser espelhada para Sterling Corp.** Sem que jogador saiba ainda.
 
 #### Arco Jaci (fronteira-Selve / vilarejo do Pelicano Branco)
 
-- **Ki:** Jaci é farmacêutica jovem do vilarejo do Pelicano Branco (fronteira-Selve; EE-14 em `comic-reliefs/homenagens-diegeticas.md`). Vilarejo é alvo de "saneamento ecológico" Sterling Corp (eufemismo: extração de bio-amostras forçada). Jaci precisa sintetizar antídoto para um surto que **a Sterling Corp causou clandestinamente** (vetor 4 do Patch-Zero, escape do laboratório).
+- **Ki:** Jaci é farmacêutica jovem do vilarejo do Pelicano Branco (fronteira-Selve; EE-14 em `comic-reliefs/homenagens-diegeticas.md`). Vilarejo é alvo de "saneamento ecológico" Sterling Corp (eufemismo: extração de bio-amostras forçada). Jaci precisa sintetizar antídoto para um surto que **a Sterling Corp causou por negligência e escondeu** (vetor 4 do Patch-Zero, escape do laboratório).
 - **Sho:** Gus + Jaci entram na Orla Recursiva colhendo sementes-relíquia. Tutorial Selve (bestiário, padrões fractais, scan via óculos). Conjuro novo: **Antídoto Sintético** + **Bio-Sutura Rápida**.
-- **Ten:** No coração da Orla, encontram **Patch-Zero canal 3** (boss arena dialogável). Patch-Zero oferece a Jaci: "eu paro o surto se você me deixar passar pelo vilarejo." Jaci recusa horrorizada. Sterling Corp aparece via holograma drone, oferece "ajuda" pra debelar o surto (cobrando o vilarejo como propriedade).
+- **Ten:** No coração da Orla, encontram **Patch-Zero canal 3** (boss arena dialogável; é o 1º encontro obrigatório se o arco Jaci vier antes do arco Bento, o 2º se vier depois). Patch-Zero oferece a Jaci: "eu paro o surto se você me deixar passar pelo vilarejo." Jaci recusa horrorizada. Sterling Corp aparece via holograma drone, oferece "ajuda" pra debelar o surto (cobrando o vilarejo como propriedade).
 - **Ketsu:** Combate Patch-Zero local (instância pequena). Jaci se junta. Antídoto sintetizado. Vilarejo salvo, mas Patch-Zero escapou para zona mais profunda da Selve.
 
 ---
@@ -272,6 +272,7 @@ Combate começa.
 - **Mecânica:** combate contra **enxame de proxies/drones Sterling**. Sterling não aparece pessoalmente; opera remoto. Player precisa **derrotar a Rede primeiro**.
 - **Vantagem por Knowledge:** acumulação de Bestiário ajuda: drones têm padrões previsíveis se inimigo foi catalogado. Player Bronze (low Knowledge) sofre mais.
 - **Soundscape:** silêncio crescente. Patch-Zero ambient (canal 2) sussurra esporadicamente, mas é ruído residual.
+- **Patch-Zero, 3º encontro obrigatório (canal 3):** no corredor, oferece ao Gus acesso ao Locke Core em troca de uma janela aberta na Cúpula (F099).
 
 ### Etapa 3: Sterling Fase 2: Locke Core exposto
 
@@ -285,7 +286,7 @@ Combate começa.
 
 ## Endings: três variações knowledge-gated
 
-Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado, Gus volta pra casa). **Três variações** determinadas por **Knowledge Progression total no Diário do Gus** (não por escolhas binárias; é gradiente).
+Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no local, Gus volta pra casa). **Três variações** determinadas por **Knowledge Progression total no Diário do Gus** (não por escolhas binárias; é gradiente).
 
 ### Bronze (Knowledge baixo, <40%)
 
@@ -406,7 +407,7 @@ Toda decisão narrativa deve ter expressão mecânica.
 2. **Slot de Ato 2 (1º)**: Kishōtenketsu interno.
 3. **Slot de Ato 2 (2º)**: Kishōtenketsu interno.
 4. **Slot de Ato 2 (3º)**: Kishōtenketsu + foreshadow Dante auto-trigger (após 3 recrutamentos).
-5. **Slot de Ato 2 (4º)**: Kishōtenketsu + Patch-Zero canal 3.
+5. **Slot de Ato 2 (4º)**: Kishōtenketsu interno. Os encontros 1 e 2 do Patch-Zero canal 3 caem nos slots dos arcos Bento e Jaci, na ordem do jogador; o 3º fica na fase 1 do clímax.
 6. **Slot de Ato 2 (5º)**: Kishōtenketsu + ambiente cresce (cidade fria, drones aumentam).
 7. **Slot de Ato 2 (6º)**: Kishōtenketsu + dialogue retroativo (Patch-Zero comenta Dante).
 8. **Climax**: Catedrais corrompidas → Cúpula. Dante reveal → mini-boss. Sterling fase 1 (Rede) → fase 2 (Locke Core). Patch-Zero selado. Triple hook.
