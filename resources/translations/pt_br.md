@@ -538,7 +538,7 @@ Meus óculos táticos detectaram uma anomalia. Sterling está fazendo algo errad
 Onze anos não é jovem demais pra perceber que os adultos mentem.
 
 ### NPC Bertoldo (M7-DIALOGO, npc_intro, blueprint F2-N.1 docs/design/narrativa/dialogue-tree-npc-intro.md)
-### Prosa final de voz (narrative-writer, polimento pos-playtest ao vivo do lider): velho tecnico de praca,
+### Falas placeholder até o polimento final de voz (narrative-writer, depois do playtest ao vivo do líder): velho técnico de praça,
 ### seco-afetuoso, meia-frase, respeita a inteligencia do Gus (P4). Grafo/estrutura inalterados (§2 blueprint).
 
 ## DIALOGUE_NPC_INTRO_N0_GREET

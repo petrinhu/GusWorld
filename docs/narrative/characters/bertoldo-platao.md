@@ -1,6 +1,6 @@
 # Bertoldo "Platão" Caím: função, revelação e cena do aparelho
 
-> **Status:** PROPOSTA N4 (documento de design). Não é canon até o líder decidir as pontas da seção 9. As três escolhas do líder de 11/10/2026 já estão aplicadas no texto.
+> **Status:** Canon. As três escolhas do líder de 11/10/2026 estão aplicadas no texto, e as pontas que seguem abertas na seção 9 não suspendem o que já está decidido.
 > **Camada de rigor:** N4 (documento). Redação final das falas é do `narrative-writer` (L-76, lei global).
 > **Leis que governam este texto:** GW-13 (canon desatualizado bloqueia), GW-14 (nada declarado morto por agente), GW-16 (o filho do líder só como "Gus Dragon"), GW-29 (cortes C-04, C-11, C-15), GW-33 (unidade com fronteira própria), L-34, GW-38 (o jogador resolve, a ferramenta não), GW-22 (identificadores em inglês, texto em pt-br), L-32 (sem travessão).
 > **Companheiros:** `docs/design/mecanicas/cronovisor.md`, `docs/design/mecanicas/radio-padre-landell.md`, `docs/narrative/deep/antagonists/demiurgo.md`, `docs/narrative/deep/antagonists/pleroma-setiano.md`.
@@ -10,20 +10,20 @@
 
 ## 1. Quem ele é hoje, e o que muda
 
-**Ponto de partida, canon já existente.** Seu Bertoldo Caím é o NPC ambiental de 62 anos, técnico aposentado da Era 2, que lê jornal de papel no banco da Praça da Compilação entre 7h e 9h (`CHARS.md`, §7, linha 119; `docs/narrative/environments/01-cidade-cyber-gotica.md`, linha 82). Já é o guia do Vertical Slice por decisão DA-1 (`docs/design/narrativa/dialogue-tree-npc-intro.md`, linhas 17 e 114), com a classificação "aliado passivo" e um hook sobre Lin Tórun (`docs/narrative/diary/entries-fichas-bestiary.md`, linha 395). Não é companion.
+**Ponto de partida, canon já existente.** Bertoldo Caím é o NPC de 62 anos, técnico aposentado da Era 2, que lê jornal de papel no banco da Praça da Compilação entre 7h e 9h (`CHARS.md`, §7, linha 119; `docs/narrative/environments/01-cidade-cyber-gotica.md`, linha 82). Já é o guia do Vertical Slice por decisão DA-1 (`docs/design/narrativa/dialogue-tree-npc-intro.md`, linhas 17 e 114), com a classificação "aliado passivo" e um hook sobre Lin Tórun (`docs/narrative/diary/entries-fichas-bestiary.md`, linha 395). Não é companion nem antagonista: é NPC com ficha própria.
 
-**O que o líder acrescenta.** O mesmo homem é `Bertoldo "Platão" Caím`. Como o bairro o chama, é só Platão. Na primeira conversa, ele continua sendo o velho erudito cansado do banco. Na volta à cidade, depois de a party ter avançado, ele passa a ter uma camada nova: sabe da história do Demiurgo e dos setianos, e fala disso com a voz herdada de outra época.
+**O que o líder acrescenta.** O mesmo homem é `Bertoldo "Platão" Caím`. Como o bairro o chama, é só Platão. Na caixa de diálogo do primeiro encontro com o Gus, o rótulo é "Seu Bertoldo"; "Platão" aparece quando quem o chama é o bairro. Na primeira conversa, ele continua sendo o velho erudito cansado do banco, e não sabe do *Timeu* nem do Demiurgo: tem só a erudição de técnico. Na volta à cidade, depois de a party ter avançado, ele passa a ter uma camada nova: sabe da história do Demiurgo e dos setianos, e fala disso com a voz herdada de outra época.
 
 **O que não muda.** O VS continua inteiro sem nenhuma revelação nova. A camada do Platão é aditiva: quem não volta a ele não perde nada que seja necessário para seguir.
 
-**Pontas de canon que este documento não decide:**
+**Laços com o canon vizinho:**
 
-- **P-A. Ligação de família com a Vanda.** A antologia da Gargi diz que a Vanda chama o Bertoldo de "tio" e que a placa Tavus veio do armário dele (`docs/narrative/deep/antologia/11-gargi-vance-mae.md`, §IV, linha 58). O `CHARS.md` não fixa parentesco. Se "tio" for parentesco de sangue, a família do Platão já está ligada à Vanda e à Gargi. Se for só tratamento de vizinhança, o texto da Gargi precisa de uma linha de esclarecimento. **Decisão do líder.**
-- **P-B. Sobreposição com o Brunus.** O `CHARS.md` (linha 86) dá ao Brunus Vetorial o papel de "guardião da memória do ancestral (foreshadow arco Dragon)". O Platão também guarda uma memória de ancestral, a do Timeu. A diferença proposta é de objeto: o Brunus guarda o ancestral Vance, e o Platão guarda o ancestral dele mesmo, que descreveu o Demiurgo. **Decisão do líder** sobre se as duas guardas ficam separadas ou se uma absorve a outra.
+- **A Vanda e o "tio".** A antologia da Gargi diz que a Vanda chama o Bertoldo de "tio" e que a placa Tavus veio do armário dele (`docs/narrative/deep/antologia/11-gargi-vance-mae.md`, §IV, linha 58). O "tio" é tratamento de vizinhança, não parentesco: a família do Platão não tem laço de sangue com a Vanda nem com a Gargi. Ele também não conhece o Gus; no primeiro encontro, o menino é um desconhecido para ele.
+- **A guarda do Brunus e a do Platão.** O `CHARS.md` (linha 86) dá ao Brunus Vetorial o papel de "guardião da memória do ancestral (foreshadow arco Dragon)". As duas guardas se separam pelo objeto: o Brunus guarda a memória do ancestral do arco Dragon, e o Platão guarda o texto do *Timeu*, herdado do ancestral dele mesmo, que descreveu o Demiurgo.
 
 ## 2. O apelido e de onde ele vem
 
-**Apelido:** "Platão", dado pelos vizinhos do bairro, como deboche. Ele fala demais e filosofa, e o bairro cansa de ouvir.
+**Apelido:** "Platão", dado pelos vizinhos do bairro, como deboche. Com o bairro, ele fala demais e filosofa, e o bairro cansa de ouvir. Com o Gus, que ele não conhece, é o contrário: frase curta, e ele sabe mais do que diz.
 
 **Como o apelido esconde a verdade.** A piada é o disfarce. Todo mundo ri do nome, e ninguém pergunta por que um técnico de Era 2 usaria o nome de um filósofo antigo. A resposta literal, que o jogo guarda para o fim, é que o nome é herança de família, não piada. O apelido funciona porque o que ele revela é justamente o que o bairro acha ridículo.
 
@@ -43,10 +43,10 @@
 
 ## 4. Por que ele sabe
 
-- **O texto desceu pela família.** O conceito de Demiurgo nasceu num diálogo de Platão, o *Timeu* (ver seção 5 sobre a fonte). O ancestral do Platão de Neo-Sylvania é quem o copiou e guardou. Esse ancestral não aparece como personagem: é só o nome da cópia.
-- **O que ele tem na mão é um texto, não uma lembrança.** Ele conhece o original, porque leu o original. Por isso sabe o que o Demiurgo era antes de virar a figura das Catedrais.
-- **Herança guardada sem consciência do valor já é padrão deste personagem.** A antologia da Gargi (`docs/narrative/deep/antologia/11-gargi-vance-mae.md`, §IV, linhas 58 e 78) traz a Vanda levando à mãe do Gus uma placa Tavus "embrulhada num pano de prato", dita como "do tio Bertoldo, ele guardava no armário e nem sabia se funcionava". A Gargi decide guardar e arquivar a peça, porque "o coincidir é gordo demais para ser só coincidência". Ou seja, o Bertoldo já guarda coisa antiga sem saber o peso dela, e a mãe do Gus já desconfiou de uma dessas coisas. Isso é função narrativa, não parentesco: a mesma forma serve ao texto do Timeu, herdado e guardado sem se saber o que é. A escolha de desenho repete um gesto que o canon já fez uma vez. A P-A (sangue ou costume) continua com o líder, e a função vale nos dois casos.
-- **Ponta P-D.** O ancestral do Platão precisa de nome em canon? Proposta: não. O texto basta, e um nome só faria da família uma árvore a justificar. O líder decide.
+- **O texto desceu pela família.** O conceito de Demiurgo nasceu num diálogo de Platão, o *Timeu* (ver seção 5 sobre a fonte). O Platão de Neo-Sylvania descende do autor: o ancestral é quem escreveu o texto, e a família guardou a cópia de geração em geração. Esse ancestral não aparece como personagem, e os elos entre ele e o Bertoldo são a ponta P-D.
+- **O que ele tem na mão é um texto, não uma lembrança.** No primeiro encontro, ele guarda o texto sem saber o que é. A camada vem depois: quando a party volta à cidade, ele já leu o original, e por isso sabe o que o Demiurgo era antes de virar a figura das Catedrais.
+- **Herança guardada sem consciência do valor já é padrão deste personagem.** A antologia da Gargi (`docs/narrative/deep/antologia/11-gargi-vance-mae.md`, §IV, linhas 58 e 78) traz a Vanda levando à mãe do Gus uma placa Tavus "embrulhada num pano de prato", dita como "do tio Bertoldo, ele guardava no armário e nunca me disse se funcionava". A Gargi decide guardar e arquivar a peça, porque "o coincidir é gordo demais para ser só coincidência". Ou seja, o Bertoldo já guarda coisa antiga sem saber o peso dela, e a mãe do Gus já desconfiou de uma dessas coisas. Isso é função narrativa, não parentesco: a mesma forma serve ao texto do Timeu, herdado e guardado sem se saber o que é. A escolha de desenho repete um gesto que o canon já fez uma vez.
+- **Ponta P-D.** Os elos intermediários da família, entre o autor do *Timeu* e o Bertoldo, precisam de nome em canon? Proposta: não. O texto basta, e nomear cada elo faria da família uma árvore a justificar. O líder decide.
 
 ## 5. O que ele conta sobre Yaldabaoth e os setianos, sem explicar a origem do mundo
 
@@ -88,7 +88,7 @@ O documento do Yaldabaoth (`demiurgo.md`) usa a caracterização valentiniana co
 - [Pergunta antes de afirmar, sobre o que é lembrar] (rascunho: uma pergunta curta sobre se aprender é recordar).
 - [Corrige o nome da coisa, sem tom de correção] (rascunho: o nome que o bairro dá não é o que a coisa é).
 
-**Distinção de voz, para o teste de leitor cego.** Ele fala em frases de subordinação longa, com perguntas retóricas. O Bertoldo do VS fala em frases curtas e comenta nomes de engenheiros. A troca de registro é o que marca a revelação.
+**Distinção de voz, para o teste de leitor cego.** Ele fala em frases de subordinação longa, com perguntas retóricas. O Bertoldo do VS, diante do Gus, fala em frases curtas e sabe mais do que diz. No primeiro encontro, não cita engenheiro nenhum; o primeiro nome de engenheiro que o Gus ouve dele vem numa revisita (a Lin Tórun, pelo que o bairro conta). A troca de registro é o que marca a revelação.
 
 ## 7. Mecanismo de confirmação pelo aparelho
 
@@ -133,10 +133,8 @@ A cena da revelação tem de funcionar inteira sem o aparelho, porque o Cronovis
 
 Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção recomendada primeiro.
 
-- **P-A.** Parentesco do Platão com a Vanda e a Gargi: sangue, ou tratamento de vizinhança? Recomendado: definir antes de escrever a revelação, porque o texto da Gargi já usa "tio".
-- **P-B.** Sobreposição com a guarda do Brunus: separar as duas guardas ou fundir? Recomendado: separar, porque o objeto é diferente (seção 1).
 - **P-C.** Condição mínima da revelação. Recomendado: conhecer a figura do Yaldabaoth por qualquer fonte (seção 3).
-- **P-D.** Nome do ancestral do Platão. Recomendado: não nomear (seção 4).
+- **P-D.** Nome dos elos intermediários da família, entre o autor do *Timeu* e o Bertoldo. Recomendado: não nomear (seção 4).
 - **P-E.** Quanto da escola setiana entra na fala. Recomendado: usar o nome, sem a doutrina inteira (seção 5).
 - **P-F.** Caso adversarial, aparelho contra mentira de NPC. Recomendado: o aparelho confirma só o canon verdadeiro (seção 7).
 - **P-G.** Canal de confirmação. Recomendado: Cronovisor confirma, rádio dá acesso (seção 7). Exige ratificação em `cronovisor.md` e `radio-padre-landell.md`.

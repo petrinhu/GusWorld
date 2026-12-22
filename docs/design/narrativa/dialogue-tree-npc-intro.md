@@ -12,9 +12,9 @@
 
 **Função dramática:** "âncora de chegada". Estabelece tom (cidade ciber-gótica habitada, não vazia), valida a curiosidade do Gus (P4), e dá o gancho diegético para o 1º nó de lore SEM entregar a solução (P1: info, não poder). NÃO dá quest, NÃO dá item, NÃO ensina botão.
 
-**Tom de voz (stub):** velho técnico de praça, seco-afetuoso, fala em meia-frase, trata Gus como adulto-pequeno (respeita a inteligência, não infantiliza). Contraponto geracional: ele lembra a Era 2, Gus lê o presente. Subtexto > texto: ele sabe mais do que diz.
+**Tom de voz (stub):** velho técnico de praça, seco-afetuoso, fala em meia-frase, trata Gus como adulto-pequeno (respeita a inteligência, não infantiliza). Contraponto geracional: ele lembra a Era 2, Gus lê o presente. Subtexto > texto: ele sabe mais do que diz. A meia-frase é com o Gus, que ele não conhece; com o bairro, ele fala demais e filosofa, e é por isso que o bairro o chama de Platão.
 
-**Identidade canônica (DA-1, ratificada 2026-06-03):** **Seu Bertoldo Caím** (CHARS.md §7, ambient: 62 anos, técnico aposentado Era 2, lê jornal de papel na Praça da Compilação 7-9h). Encaixe natural: já vive no overworld da cidade, persona-mentor de praça pronta, lastro técnico para apontar lore Era 2 sem ser expositor. Fixado como guia do VS (NÃO Gargi Vance, NÃO companion).
+**Identidade canônica (DA-1, ratificada 2026-06-03):** **Bertoldo "Platão" Caím** (CHARS.md §7: 62 anos, técnico aposentado Era 2, lê jornal de papel na Praça da Compilação 7-9h; ficha em `docs/narrative/characters/bertoldo-platao.md`). Na caixa de diálogo do primeiro encontro, o rótulo é "Seu Bertoldo" (`ACTOR_BERTOLDO`); "Platão" é como o bairro o chama. Encaixe natural: já vive no overworld da cidade, persona-mentor de praça pronta, lastro técnico para apontar lore Era 2 sem ser expositor. Fixado como guia do VS (NÃO Gargi Vance, NÃO companion).
 
 ## 2. Grafo de nós
 
@@ -90,7 +90,7 @@ Os 3 ramos de escolha (`n2a/b/c`) convergem todos para `n3_reconverge` (tronco c
 
 | Estado lido | Node | Intent stub |
 |---|---|---|
-| nada limpo ainda (só `met`) | `n8a` | reconhecimento leve, reforço suave do gancho ("ainda nao foi ver?") |
+| nada limpo ainda (só `met`) | `n8a` | reconhecimento leve; o reforço suave do gancho é o primeiro nome de engenheiro que ele diz ao Gus, a Lin Tórun, pelo que o bairro conta e sem ter visto, numa linha só que aponta de novo a placa (gancho de `docs/narrative/environments/01-cidade-cyber-gotica.md` §6) |
 | `combat_sentinela.cleared` true | `n8b` | nota que o garoto "se virou la dentro"; +linha alt se Knowledge>=1 | 
 | `puzzle_patrol.cleared` true (fim do VS) | `n8c` | fecho do slice: 1 frase de foreshadow (cidade x Selve, P5 contraste), gancho para além do VS |
 
@@ -111,7 +111,7 @@ First-visit alvo: **≤30-45s de leitura** (janela 0:45-1:30 menos a caminhada).
 
 | # | Decisão | Escolha |
 |---|---|---|
-| **DA-1** | Identidade do NPC introdutório | **Seu Bertoldo Caím** (existente, CHARS.md §7). Fixado como guia do VS. NÃO Gargi (queima beat família), NÃO companion. |
+| **DA-1** | Identidade do NPC introdutório | **Bertoldo "Platão" Caím** (existente, CHARS.md §7). Fixado como guia do VS. NÃO Gargi (queima beat família), NÃO companion. |
 | **DA-2** | Lib/sistema de diálogo | O **blueprint de diálogo deste doc segue válido** (é dado de design agnóstico de engine); o runtime de diálogo será re-derivado em C++23 pelo squad técnico. |
 | **DA-3** | NPC dispara nota de cor no Diário no first-visit? | **SIM**, 1 nota de cor não-bestiary, voz analítica de Gus (P4). Escrita = narrative-writer. |
 | **DA-4** | `npc_intro.choice` tem callback futuro? | **Reservar para callback pós-VS** (companion/ending reconhece o tom do Gus). Persistir desde já (custo trivial). |

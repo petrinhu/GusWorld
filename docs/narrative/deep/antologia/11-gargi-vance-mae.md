@@ -55,7 +55,7 @@ A placa é boa. Boa no sentido de bem feita, de quem soldou conhecendo o ponto e
 
 Não é uma placa-mãe. É uma placa de controle, possivelmente de uma antiga unidade de telemetria doméstica. Era 2 confirmada pela disposição dos capacitores: três fileiras curtas, espaçamento meio milímetro maior do que o padrão posterior. O verniz endurece num tom âmbar que só envelhece assim quando passou de cinquenta anos. Devolve à luz da lupa um cyan que mistura com o âmbar e vira um verde-pântano, e eu fico olhando esse verde-pântano pensando em quem teria entregue isso na oficina.
 
-Veio da Vanda. A Vanda do café tinha trazido na semana passada, embrulhada num pano de prato. Disse "Gargi, isso aqui é do tio Bertoldo, ele guardava no armário e nem sabia se funcionava. Vê se vale alguma coisa". Eu disse que ia ver. Vejo agora.
+Veio da Vanda. A Vanda do café tinha trazido na semana passada, embrulhada num pano de prato. Disse "Gargi, isso aqui é do tio Bertoldo, ele guardava no armário e nunca me disse se funcionava. Vê se vale alguma coisa". Tio de vizinhança, não de sangue: a Vanda chama de tio todo velho da rua. Eu disse que ia ver. Vejo agora.
 
 Vale. Vale como vale um livro antigo, mais pela impressão do que pelo conteúdo. O circuito é simples: um relógio, dois temporizadores, uma fileira de relays. Pode ter sido controle de irrigação automatizado de um jardim suspenso, daqueles que o Núcleo tinha em quase todo edifício até a Sterling começar a engolir a infraestrutura comum. Funcionalmente reparável. Limpo o verniz envelhecido com solvente suave, passo o pincel antiestático nas trilhas, troco dois capacitores cansados.
 

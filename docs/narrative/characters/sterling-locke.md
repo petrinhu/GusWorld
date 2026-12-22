@@ -55,7 +55,7 @@ Tese citada literalmente:
 
 > "A compilação engessa a realidade em matrizes rígidas. A interpretação avalia a existência linha por linha, permitindo que a sintaxe do mundo seja reescrita durante o tempo de execução (runtime) sem a necessidade de reiniciar o sistema."
 
-Comunidade C-Arcane riu da tese. Sterling não esqueceu.
+Comunidade C-Arcane riu da tese. Sterling não esqueceu. E nega a si mesmo que isso seja vingança: chama de conclusão operacional o que os registros mostram como cobrança. É o ponto cego declarado dele, e as duas leituras valem: a convicção que ele declara e a vingança que ele não modela em si próprio.
 
 ### Carreira corporativa: predador sequencial
 
@@ -123,6 +123,7 @@ Para isso, ele precisa de uma chave de descriptografia que mapeie a Selve como �
 - **Monossilábico ríspido em momentos de tensão.** Quando provocado, encurta as falas. Não grita. Não treme.
 - **Curiosidade clínica.** Quando confrontado com algo novo (raro), pergunta como cientista, não como humano: "Interessante. Origem?"
 - **Desprezo congelado.** Mostra desprezo sem expressar emoção. Sobrancelha imóvel, olho monocular fixo.
+- **Charme público calculado.** Em público (holograma roteirizado, pronunciamento, negociação de aquisição), é cordial, fluente e agradável de ouvir, sem humor, e o charme é roteiro como toda fala pública dele. No privado, o charme some e sobram a frieza e o desprezo.
 
 ### Linguagens que Sterling NÃO usa
 
@@ -167,14 +168,14 @@ Sterling não fica trancado na Cúpula esperando o clímax. **Aparece em cada ar
 
 | Arco companion | Forma de aparição Sterling | Função narrativa |
 |---|---|---|
-| **Cauã (Dutos)** | Holograma público elogiando "iniciativa da Federação" | Reveal indireto: FIR é vassala |
+| **Cauã (Dutos)** | Holograma público elogiando "iniciativa da Federação"; antes da primeira visita ao Mirage, é propaganda corporativa sem o rosto dele | Reveal indireto: FIR é vassala |
 | **Iara (Mirage)** | Holograma de alta fidelidade pessoal dirigido a Iara | Manipulação filosófica direta |
 | **Bento (Catedrais)** | Câmera de monitoramento; Sterling assiste desastre via terminal | Frieza absoluta: eco dos mestres mortos em -0.5 = "teste útil" |
 | **Linda (Silêncio)** | Pronunciamento público minimizando "boatos sobre vírus digital" | Negação cínica |
 | **Dante (Periferia)** | Holograma elogioso a "talentos individuais da Periferia" | Sutil sinalização para Dante (handler reconhece operativo) |
 | **Jaci (Selve)** | Holograma drone oferecendo "ajuda" pra debelar surto que ele próprio causou | Sedução cínica + extração |
 
-Cresce em intimidade e ameaça do primeiro ao sexto arco. **Setor Mirage e Periferia são os arcos onde Sterling aparece mais próximo do player**; Selve é onde aparece mais cínico.
+A primeira aparição dele é sempre no Setor Mirage, no Arco Iara, qualquer que seja a ordem dos arcos; antes dela, o rosto dele não aparece em holograma nenhum. A partir dela, a presença cresce em intimidade e ameaça a cada arco. **Setor Mirage e Periferia são os arcos onde Sterling aparece mais próximo do player**; Selve é onde aparece mais cínico.
 
 ### Métodos preferidos
 
@@ -324,7 +325,7 @@ Sterling fica lá. Vivo? Morto? Não importa narrativamente. O jogo deixa ambíg
 
 ## Pulled quotes (voice samples)
 
-### Cena pública (holograma Setor Mirage, ato 1)
+### Cena pública (holograma Setor Mirage, ato 2)
 
 > "Sterling Corp não promete utopia. Sterling Corp entrega runtime."
 

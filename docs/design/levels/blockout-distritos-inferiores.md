@@ -4,7 +4,7 @@
 
 **Fonte da verdade do traçado:** `distritos_inferiores.csv` (90x60, `tile_size` 2.0 m). Este doc explica o porquê; o CSV manda no o quê.
 
-**Cross-ref:** core-loop-exploracao.md §2/§3/§4/§5; onboarding-vs.md §2/§7; puzzle-gambito.md §8; dialogue-tree-npc-intro.md §1 (Bertoldo na Praça da Compilação); combat.md §17; gdd.md §6/§7; pillars.md; PLACES.md (Praça da Compilação e Distritos Inferiores canon); `docs/narrative/environments/01-cidade-cyber-gotica.md` §2/§3 (fonte da Engrenagem-Mestra, pedestal Era 3 vazio, holograma Sterling, pichação "Compila com a gente").
+**Cross-ref:** core-loop-exploracao.md §2/§3/§4/§5; onboarding-vs.md §2/§7; puzzle-gambito.md §8; dialogue-tree-npc-intro.md §1 (Bertoldo na Praça da Compilação); combat.md §17; gdd.md §6/§7; pillars.md; PLACES.md (Praça da Compilação e Distritos Inferiores canon); `docs/narrative/environments/01-cidade-cyber-gotica.md` §2/§3 (fonte da Engrenagem-Mestra, pedestal Era 3 vazio, holograma corporativo da Sterling Corp, pichação "Compila com a gente").
 
 **Convenção:** pt-br. Termos game-dev no original (blockout, graybox, gold path, sightline, choke point, landmark, vantage point). Sem em-dash.
 
@@ -52,13 +52,13 @@ Eixo X para a direita (0..89), Y para baixo (0..59). Bordas do mapa (x=0, x=89, 
 | # | Região | Faixa | Função (por que existe) |
 |---|---|---|---|
 | R1 | Portal Norte + Alameda | x40..49, y0..8 | Chegada. Entrada em (44,0)/(45,0), spawn em (44,3). Corredor de 10 de largura com sightline reta para o sul: o jogador vê o holograma à esquerda e o vão da praça ao fundo. |
-| R2 | Terraço de Chegada | x30..57, y1..6 | Átrio antes da praça. Holograma Sterling e primeiro poste. Dois canteiros quebram a largura. |
+| R2 | Terraço de Chegada | x30..57, y1..6 | Átrio antes da praça. Holograma corporativo da Sterling Corp, sem o rosto do Sterling, e primeiro poste. Dois canteiros quebram a largura. |
 | R3 | Quarteirões Norte | x3..15 e x19..29 e x58..70 e x74..88, y1..7 | Massa construída. Definem a alameda por contraste, não por muro de arena. |
 | R4 | Becos Norte | x16..18 e x71..73, y1..8 | Duas descidas laterais paralelas à alameda. A leste é o começo da rota do explorador (§7). |
 | R5 | Rua do Terraço | x1..88, y8 | Rua leste-oeste, quebrada por 6 canteiros para não virar linha reta. |
 | R6 | Anel Norte | x1..19 e x25..65 e x71..88, y9..11 | Distribuição. Dois quarteirões atravessam (x20..24 e x66..70) e forçam desvio. |
 | R7 | Muro Norte do Hub | x25..39 e x50..63, y12 | Fecha a praça deixando só a boca da alameda (x40..49). Choke de entrada com propósito: enquadra a primeira visão da fonte. |
-| **R8** | **Praça da Compilação (hub)** | **x26..63, y13..29** | **Coração social.** Fonte da Engrenagem-Mestra ao centro, pedestal Era 3 vazio do lado oposto, banco do Bertoldo, placa Era 2. 4 canteiros e 4 postes quebram os 38x17 de vão. |
+| **R8** | **Praça da Compilação (hub)** | **x26..63, y13..29** | **Coração social.** Fonte da Engrenagem-Mestra ao centro, pedestal Era 3 vazio do lado oposto, banco do Bertoldo, placa Era 2 (uma réplica: a placa cerimonial dos 4 engenheiros é outra e fica no átrio da Universidade Pública). 4 canteiros e 4 postes quebram os 38x17 de vão. |
 | R9 | Aberturas do hub | x25 em y20..22; x64 em y16..18 | Únicas passagens laterais. A oeste desce ao bairro residencial, a leste à praceta do terminal. |
 | R10 | Bairro Oeste | x1..24, y13..33 | Três ruas norte-sul (x1..3, x12..14, x22..24), duas fileiras de quarteirões, uma rua horizontal em y21..22. Duas casas cibergóticas. |
 | R11 | Beco morto oeste | x22..24, y23..33 | Branch curto com retorno: âncora de loot no fundo (23,33). Beco com recompensa, não beco vazio. |
@@ -122,7 +122,7 @@ Todas as peças vivem em `resources/sprites/world/distritos_inferiores/`. Coorde
 
 | Peça (arquivo) | Âncora | Volume | Por que ali |
 |---|---|---|---|
-| `holo_sterling.png` | (35,4) | nenhum | Primeira coisa que o jogador vê ao entrar, à esquerda da alameda. Vira o landmark "de onde eu vim" quando ele olhar para trás. Canon: holograma em cada esquina dizendo "continue". |
+| `holo_sterling.png` | (35,4) | nenhum | Primeira coisa que o jogador vê ao entrar, à esquerda da alameda. Vira o landmark "de onde eu vim" quando ele olhar para trás. Canon: propaganda holográfica corporativa em cada esquina dizendo "continue". No Ato 1, que é o do Vertical Slice, o holograma é da Sterling Corp e não mostra o rosto do Sterling, que só aparece a partir da primeira visita ao Setor Mirage, no Ato 2. |
 | `fonte_latao.png` | (43,21) | x42..45, y18..20 | Centro geométrico e social da praça, no eixo da entrada: da boca da alameda (x40..49) a sightline cai direto nela. Landmark âncora do hub. Canon: fonte da Engrenagem-Mestra, mecanismo Era 1 girando há 700 anos. |
 | `placa_lore.png` | (36,24) | nenhum | Logo abaixo e à esquerda da fonte, no caminho óbvio de quem falou com o Bertoldo e segue para o sul. Primeiro nó de lore, ensina o Scan. |
 | `terminal_hack.png` | (69,15) | nenhum | Praceta do bairro leste, fora do gold path. Recompensa quem explorou a abertura leste do hub; abre a leitura do flanco (R16). |

@@ -9,12 +9,12 @@
 
 Cidade ciber-gótica de baixa estatura comparada ao que se imagina por "megacidade": ela é **densa**, não alta. Prédios de 8 a 14 andares predominam, encostando uns nos outros, escadarias externas de ferro fundido subindo por fachadas que misturam pedra Era 1 reaproveitada, latão Era 2 oxidado e painéis Janelarum Era 3 rachados. Neon ciano risca o céu noturno em letreiros que travam três segundos a cada quatro. A grid das ruas é ortogonal no Núcleo Metropolitano (herança dos engenheiros de C-Arcane que projetaram o Hub) e quebra em ângulos estranhos nos distritos periféricos, onde a cidade nova teve que contornar fundações Neo-Sylvania que ninguém ousou demolir.
 
-A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O trem suspenso passa pontual. A fonte central da Praça da Compilação ainda gira em mecanismo de latão de 700 anos. E o holograma cromado de Sterling Locke aparece em cada esquina, dizendo "continue", mês após mês, com a voz neutra de quem está convencido de que ninguém vai parar.
+A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O trem suspenso passa pontual. A fonte central da Praça da Compilação ainda gira em mecanismo de latão de 700 anos. E a propaganda holográfica cromada da Sterling Corp aparece em cada esquina, dizendo "continue", mês após mês, com a voz neutra de quem está convencido de que ninguém vai parar. No Ato 1, o holograma é só corporativo, sem o rosto de Sterling Locke; o rosto dele só entra nos hologramas a partir da primeira visita ao Setor Mirage, no Ato 2.
 
 ## 2. Landmarks (5)
 
 **Praça da Compilação (Núcleo Metropolitano).** Centro civil. Pedra Neo-Sylvania pavimenta o chão sob asfalto Era 2 que rachou e expôs blocos hexagonais incrustados de cripto-glifos. No centro, **fonte da Engrenagem-Mestra**: mecanismo de latão Era 1 ainda gira a água numa cadência de razão recorrente. Pedestal Era 3 vazio do lado oposto, "reservado para futuro monumento Sterling Corp" (placa diz; está lá há 8 anos).
-*Primeira impressão:* fonte de latão antiga girando perfeita no meio de praça enquanto holograma Sterling pisca atrás dela.
+*Primeira impressão:* fonte de latão antiga girando perfeita no meio de praça enquanto o holograma corporativo da Sterling Corp, sem rosto, pisca atrás dela.
 *Gancho exploratório:* placa cerimonial Era 2 no átrio da Universidade Pública (ver landmark Edifício Vance/Núcleo) lista 4 nomes; player que decodifica cripto-glifo Era 1 sob o chão da praça descobre 7 nomes em pedra que ninguém mais lê.
 
 **Tetra-Torre Janelarum (Núcleo Metropolitano, lado norte).** Sede operacional do sistema operacional. Quatro torres geminadas de 12 andares com fachada de painéis de tela que mostram simultaneamente o mesmo conteúdo travando em pacotes de 1 segundo. À noite vira lampejo ciano fantasmagórico sobre o setor. Drones Sterling Corp circulam o último andar.
@@ -60,7 +60,7 @@ A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O
 ## 4. Áudio diegético (ganchos)
 
 - Tique sincronizado do cronômetro de latão da fonte Engrenagem-Mestra, em loop perpétuo de fundo (1 tique por segundo, exato).
-- Voz cromada Sterling repetindo "continue" em loop a cada 4 minutos no Setor Mirage-adjacente (ouvido distante do Núcleo).
+- Voz cromada da propaganda Sterling Corp repetindo "continue" em loop a cada 4 minutos no Setor Mirage-adjacente (ouvido distante do Núcleo).
 - Chuva de drone metálica passando alto sobre Anel Verde (cresce em frequência conforme jogo progride, indicador ambient de pressão Sterling).
 - Pulso elétrico de transformador FIR mal ajustado no Mercado da Sucata (zumbido de 60Hz baixinho, perto da bancada de Inácia).
 - Buzina distante de trem suspenso Era 2 atravessando a cidade ao amanhecer e ao crepúsculo (pontual; população programa rotina por ela).
@@ -79,7 +79,7 @@ A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O
 
 **Nomeados (3):**
 
-- **Seu Bertoldo Caím** (62, técnico aposentado Era 2): senta no mesmo banco da Praça da Compilação toda manhã das 7h às 9h. Lê jornal de papel. Hook: "vocês não viram a Lin Tórun assinar a placa, vocês não sabem o que é nostalgia." Comenta nome dos engenheiros Era 2 com erudição cansada. Aliado passivo (informações grátis se Gus para pra conversar).
+- **Bertoldo "Platão" Caím** (62, técnico aposentado Era 2; "Platão" é o deboche do bairro): senta no mesmo banco da Praça da Compilação toda manhã das 7h às 9h. Lê jornal de papel. Hook, numa revisita e nunca no primeiro encontro: "O bairro conta que a Lin Tórun assinou a placa. Ninguém aqui viu, nem eu. Nostalgia é isso, moço." Com o bairro, comenta nome dos engenheiros Era 2 com erudição cansada e fala até cansar quem escuta; com o Gus, fala pouco. Aliado passivo (informações grátis se Gus para pra conversar).
 - **Vanda do Café** (47, vendedora itinerante café-de-neurônio): empurra carrinho pelo Núcleo Metropolitano. Conhece rotina de todo mundo. Hook: "o moço do 6º andar dali, ele fica até as 2 da manhã. Aquilo não é trabalho, é saudade." Refere-se a Gargi, mãe de Gus. Vetor de fofoca útil; cobra 3 créditos por café.
 - **Patrulheiro Donato Fox** (28, FIR): patrulha fixa Mercado da Sucata Honesta. Não-violento em interações casuais; cumpre cota. Hook: "Sterling diz isso, Sterling diz aquilo. Eu só quero o turno acabar." NPC ambíguo do regime; sinal de que FIR não é monolítica (foreshadow de Vitória Marquês em outras zonas; [[factions]] §3).
 

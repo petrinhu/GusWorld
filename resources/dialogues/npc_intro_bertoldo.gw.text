@@ -1,6 +1,7 @@
 // npc_intro_bertoldo.gw.text
 //
-// NPC introdutorio do Vertical Slice: Seu Bertoldo Caim (CHARS.md §7, ambient).
+// NPC introdutório do Vertical Slice: Bertoldo "Platão" Caím (CHARS.md §7; ficha em
+// docs/narrative/characters/bertoldo-platao.md). Rótulo da caixa: "Seu Bertoldo".
 // Formato-texto proprio da casa, extensao .gw.text (decisao do lider, 24/08/2026,
 // item G2 da tabela; padrao .gw.<tipo> para todo formato nosso).
 //
@@ -40,11 +41,12 @@
 // NAO sao tocadas por este grafo (contrato do blueprint §4: o NPC reage ao mundo,
 // nao o controla).
 //
-// Prosa das falas (chaves DIALOGUE_NPC_INTRO_*, game/translations/pt_br.md §6):
-// transcricao dos stubs de intent do blueprint (§2 tabela de nos), dentro do
-// orcamento de tempo do blueprint §8 (≤30-45s, ~5-6 linhas curtas). Polimento
-// final de voz (narrative-writer) fica para onda de redacao dedicada - mesmo
-// status das demais chaves DIALOGUE_GUS_INTRO_* ja no catalogo (placeholder).
+// Prosa das falas (chaves DIALOGUE_NPC_INTRO_*, resources/translations/pt_br.md):
+// PLACEHOLDER até o polimento final de voz. É a transcrição dos stubs de intent
+// do blueprint (§2 tabela de nós), dentro do orçamento de tempo do blueprint §8
+// (≤30-45s, ~5-6 linhas curtas). O polimento (narrative-writer) fica para onda
+// de redação dedicada, com o mesmo status das chaves DIALOGUE_GUS_INTRO_* do
+// catálogo.
 
 #meta dialogue_id npc_intro_bertoldo
 #meta default_register warm

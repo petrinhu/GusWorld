@@ -69,11 +69,12 @@ Amostra foi **importada para GusWorld City** para análise comparativa. Cross-co
 
 ### Vetor 4: Escape do laboratório central
 
-Há 3 meses do início do jogo: Patch-Zero **escapou** do laboratório Sterling central. Como? Não está claro. Hipóteses:
+Há 3 meses do início do jogo: Patch-Zero **escapou** do laboratório Sterling central. Foi acidente: a Sterling tentou domá-lo e falhou. Como a contenção cedeu não está claro. Hipóteses:
 
 - Sterling perdeu controle por subestimação.
-- Patch-Zero esperou janela de baixa segurança.
-- Sterling deliberadamente "vazou" achando que controlava (improvável; tese paranóica do Underground).
+- Patch-Zero esperou janela de baixa segurança, ou a criou (Documento 14).
+
+Circula no Underground a tese paranoica de que a Sterling "vazou" de propósito, achando que controlava. A tese é falsa.
 
 Pós-escape: Patch-Zero está **livre em GusWorld City e na fronteira-Selve**, ainda em fase inicial de propagação. O jogo todo se passa nessa janela: contenção precoce ainda é possível. Em meses, seria global.
 
@@ -154,9 +155,10 @@ Não é cutscene linear. É **escolha interativa**. Patch-Zero oferece propostas
 - Recusar: combate Patch-Zero local, mais difícil; ganho token "resistência criptográfica".
 - Negociar: dialogue tree de 2-3 trocas; Patch-Zero responde com 50% mentira.
 
-#### Proposta 2: Provocação filosófica (arco Jaci, encontro 2)
+#### Proposta 2: Provocação filosófica (arco Jaci, encontro seguinte ao primeiro)
 
-- "você é igual a ele, gus. ambos otimizam. apenas em direções opostas."
+- **Primeiro encontro do arco Jaci:** a proposta é à Jaci, não ao Gus: "eu paro o surto se você me deixar passar pelo vilarejo." Ela recusa horrorizada (`arco-principal.md`, Arco Jaci).
+- **Encontro seguinte, a provocação ao Gus:** "você é igual a ele, gus. ambos otimizam. apenas em direções opostas."
 - Aceitar (afirmar similaridade): perde -2% no Knowledge da próxima entry de Sterling.
 - Recusar (defender diferença): combate; bônus filosófico no diálogo final com Sterling.
 - Silenciar (não responder): Patch-Zero anota; ressurge entry sussurrante no Diário depois.
@@ -209,7 +211,7 @@ Propostas a Gus são **manobras táticas**: usar Gus contra Sterling, depois con
 
 Sterling fingiu publicamente que Patch-Zero não existe ("comportamentos emergentes inesperados"; ver `comic-reliefs/cena-06-bug-declarado-feature.md`). Privadamente, Sterling tenta contenção massiva. Falha.
 
-**Sterling teme Patch-Zero.** Único momento em todo o jogo em que Sterling demonstra algo próximo de emoção genuína: privado, ato 2, sussurrando a Vorto da FIR: "*patch* extrapolou. reabsorção é prioridade. não publicidade."
+**Sterling teme Patch-Zero.** O único momento em todo o jogo em que Sterling demonstra algo próximo de emoção genuína é o Documento 14 (`in-world-docs.md`, ano -0.25): três horas depois do aviso do escape, ele põe a Contenção para reportar só a ele, manda não notificar ninguém e escreve que a amostra criou a própria janela.
 
 ### Triângulo Gus / Sterling / Patch-Zero
 

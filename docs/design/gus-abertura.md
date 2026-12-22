@@ -302,7 +302,7 @@ Encaixa **imediatamente após o Beat 5** (§6): o Gus sai do apartamento Vance, 
 
 ### 13.4. A catadora: **Doralice** (NPC novo, trágico-simpático)
 
-- **Nome:** **Doralice** (sobrenome opcional, não fixado — NPC humilde, single-name como o Bertoldo; nomear depois se necessário).
+- **Nome:** **Doralice** (sobrenome opcional, não fixado; NPC humilde, de nome único; nomear depois se necessário).
 - **Perfil:** uma **avó catadora** dos Ferrovelhos que cata sucata pra **sustentar os netos**; **não sabia** o que era o caco e sente **culpa** ao entender que adoeceu a própria vizinhança (a dela).
 - **Função:** humaniza o custo do mistério (não é vilã — é gente comum ganhando a vida, coerente com a axiologia canônica) e eleva o peso (uma família depende dela); é o espelho que revela a **empatia** do Gus (11 anos, analítico mas gentil — não humilha a coitada, resolve o problema). Subverte a expectativa de "catador = homem velho".
 - **Custo:** BARATO — 1 NPC + diálogo. Sem arco de vilão, sem sistema de confronto.
