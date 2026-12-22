@@ -2,7 +2,7 @@
 
 > **Personagem:** Patch-Zero, antagonista-sistema não-humano, anti-padrão e consciência alien, origem multi-causal, manifestação em quatro canais, contível e não destrutível (CHARS.md, linha 40). Não tem corpo, rosto nem idade (ficha:403; bestiário, `diary/entries-fichas-bestiary.md`, campo "Idade").
 >
-> **Momento de referência:** primeira aparição no jogo: Ato 1, missão solo de abertura "O Mistério dos Aparatos", passo 6, quando o Gus desce aos Dutos Infernais e acha, dentro do aparato da Era 1 ainda ligado no Pilar Era 1, um "ruído/padrão sutil e não-nomeado" (abertura §13.3, passo 6, linha 299; decisão do criador de 2026-07-12 em abertura §13.9, linha 357; arco, tracker de foreshadowing, item 6, linha 395). Entram: tudo o que vem antes, datado pela data do mundo e não pelo momento em que o jogador acha o documento: a Anomalia Primeira de -820, a selagem da Era 1 e a dormência, o acidente da Catedral Menor de Atelaiá em -7 e a morte anterior do irmão-aprendiz do Bento (CHARS.md, linhas 62 e 135), a captura de -3, a falha de -1, o escape de -0.25, a propagação pelo micélio até o anel externo do Núcleo e os sinais nas plantas-índice da Jaci três meses antes do jogo; entra também o retrato atemporal da ficha (Função narrativa, Natureza, Relação com Sterling Locke, Estilo geral, Não fazer) e do deep §2. Ficam fora como evento: as entradas de Diário, os sussurros captados, as propostas e os encontros do canal 3, os reconhecimentos de companions (F024, F126, F127), a rádio da Linda (F052, F130), o clímax, a selagem e o stinger, que são todos do Ato 2 em diante; o texto de algumas entradas e sussurros entra só na rodada 1, como autodescrição, pela regra das falas sem data abaixo. Ficam fora por discordância de data: o relato de Tatauín do Ano 0 e as placas viradas (deep §6, porque o canon não diz se o surto do Ano 0 começa antes ou depois do Dia 1; conflito 16) e os sinais na Selve datados de -1 e -0.5, anteriores ao escape que teria levado o Patch-Zero até lá (conflito 16). Ficam fora por autoria não atribuída: as possessões dos aparatos dos vizinhos (passo 2) e o autômato corrompido "pelo mesmo sinal" (passo 8), que nenhuma fonte atribui ao Patch-Zero (conflito 10). Ficam fora como base de nota, por autoria disputada, o surto de -8 no Pelicano Branco (conflito 7) e as mortes de -0.5 na Catedral Menor de Atelaiá (conflito 6).
+> **Momento de referência:** primeira aparição no jogo: Ato 1, missão solo de abertura "O Mistério dos Aparatos", passo 6, quando o Gus desce aos Dutos Infernais e acha, dentro do aparato da Era 1 ainda ligado no Pilar Era 1, um "ruído/padrão sutil e não-nomeado" (abertura §13.3, passo 6, linha 299; decisão do criador de 2026-07-12 em abertura §13.9, linha 357; arco, tracker de foreshadowing, item 6, linha 395). Entram: tudo o que vem antes, datado pela data do mundo e não pelo momento em que o jogador acha o documento: a Anomalia Primeira de -820, a selagem da Era 1 e a dormência, o acidente da Catedral Menor de Atelaiá em -7 e a morte anterior do irmão-aprendiz do Bento (CHARS.md, linhas 62 e 135), a captura de -3, a falha de -1, o escape de -0.25, a propagação pelo micélio até o anel externo do Núcleo e os sinais nas plantas-índice da Jaci três meses antes do jogo; entra também o retrato atemporal da ficha (Função narrativa, Natureza, Relação com Sterling Locke, Estilo geral, Não fazer) e do deep §2. Ficam fora como evento: as entradas de Diário, os sussurros captados, as propostas e os encontros do canal 3, os reconhecimentos de companions (F024, F126, F127), a rádio da Linda (F052, F130), o clímax, a selagem e o stinger, do Ato 2 em diante, e também a entrada glitch sem nome do Diário no Ato 1 e o sussurro que a Matriz Ortodôntica grava desde o Dia 1, que o C-level fixou depois da medição (conflito 5) e ficam para o líder; o texto de algumas entradas e sussurros entra só na rodada 1, como autodescrição, pela regra das falas sem data abaixo. Ficaram fora da medição o relato de Tatauín do Ano 0 e as placas viradas (deep §6) e os sinais na Selve datados de -1 e -0.5; o C-level datou depois o relato antes do Dia 1 e atribuiu os sinais à presença nativa dormente, agitada pelas escavações da Sterling (conflito 16), e os dois caem agora antes do momento, o que fica para o líder. Ficam fora as possessões dos aparatos dos vizinhos (passo 2) e o autômato corrompido "pelo mesmo sinal" (passo 8): o sinal vem da fonte de baixo, o gancho da força antiga, e o Patch-Zero só pega carona como ruído dentro do autômato (conflito 10). Ficam fora como base de nota o surto de -8 no Pelicano Branco, que veio dos testes de bio-script DRE da Sterling ao cutucar um fragmento dormente dele (conflito 7), e as mortes de -0.5 na Catedral Menor de Atelaiá, causadas pela interferência ressonante da Sterling, que agitou o resíduo dormente dele (conflito 6).
 >
 > **Duas rodadas:** a rodada 1 (autoimagem) responde como o Patch-Zero se vê, de boa-fé, com o que sabe de si naquele momento; a rodada 2 (comportamento) responde pelo que o canon mostra que ele faz até o momento de referência, como registraria um observador atento que o conhece bem. A bateria é `docs/narrative/characters/bfp/bateria-bfp.md`: escala de 1 a 5, reverso como 6 menos a resposta, soma por faceta (4 a 20) e por domínio (24 a 120). Como ele não é pessoa, cada premissa de item foi traduzida pelo equivalente dele (regra 5; tabela na seção "Premissas respondidas pelo equivalente"). O canon diz que ele mente em porcentagem variável (ficha:35) e que nem ele sabe se o que o move é vontade, instinto ou reflexo (ficha:36): na rodada 1, a fala dele foi lida "a sós", sem a camada de mentira tática, e o desconhecimento de si conta como base de resposta, separado da lacuna.
 >
@@ -396,7 +396,7 @@ C1 | 18 | Escapou de tudo o que o conteve desde -3 e chegou ao Núcleo em quaren
 C2 | 5 | Por onde passa, desordena: a raiz perde o próprio sistema radicular, a colmeia abre fora da espiral (deep:33 e 31), e ele deixa fragmentos de si espalhados, como o vetor latente na rede de exaustão (deep:57).
 C3 | 5 | Violou os protocolos de selagem (deep:57; doc 14, in-world-docs.md:588 e 589) e as regras da própria matemática da Selve (deep:19); a mentira é traço atemporal (ficha:35), e não há promessa cumprida na janela.
 C4 | 18 | Fez mais do que a Sterling previa: ela o tomou por bug "como qualquer outro" e ele se expandiu durante a captura (ficha:62), até o escape final na terceira fase (deep:57).
-C5 | 15 | Leva o plano adiante de fase em fase, latente em -3, micélio simulado em -1, rede orgânica em -0.25 (deep:57); o item 25 fica em 3 porque o "esperou uma janela" do Documento 14 está em conflito com a ficha e o deep (conflito 2).
+C5 | 15 | Leva o plano adiante de fase em fase, latente em -3, micélio simulado em -1, rede orgânica em -0.25 (deep:57); o item 25 fica em 3 porque o "esperou uma janela" do Documento 14 não entrou na medição; o C-level fixou depois que ele criou a janela (conflito 2), e o item fica para o líder.
 C6 | 13 | Não age às cegas, e o escape só veio na terceira fase (deep:57), mas a propagação de quarenta e oito horas até o Núcleo é precipitação, daí 4 no item 90; o 120 fica em 3 porque o canon não sabe se é reflexo (ficha:36).
 
 DOMÍNIOS
@@ -475,13 +475,13 @@ Registro como item de método: a rodada 1 usou o banco de falas sem data da fich
 
 ### Conflitos entre fontes
 
-Em ordem de importância para o enredo e para o leitor. Ordem de autoridade usada: CHARS.md, ficha, deep; abaixo deles, sinopse, lore-bible, timeline, arco, documentos in-world, deep de eras, de ontologia, de magia e de facções, ambientes e diário. Nenhum conflito foi resolvido aqui. Em cada item: o que cada fonte diz, o que este teste usou, com um de três rótulos ("sustentou", com as facetas; "só delimitou a janela"; "não sustentou nota nem delimitou a janela"), e a recomendação pela hierarquia. São 27.
+Em ordem de importância para o enredo e para o leitor. Ordem de autoridade usada: CHARS.md, ficha, deep; abaixo deles, sinopse, lore-bible, timeline, arco, documentos in-world, deep de eras, de ontologia, de magia e de facções, ambientes e diário. Os 27 foram decididos em 22/12/2026 pelo C-level (PZ-1 a PZ-27), por ordem do líder, vários sobre decisões do líder (S3, S6 e a C20 de 08/07/2026). Em cada item: o que cada fonte diz, o que este teste usou, com um de três rótulos ("sustentou", com as facetas; "só delimitou a janela"; "não sustentou nota nem delimitou a janela"), e a resolução, com o aviso de quando ela diverge do que o teste usou; as notas não foram refeitas.
 
 1. **Ele tem vontade e agenda, ou só distorce.**
    - CHARS.md:40: "anti-padrão + consciência alien". Ficha:31 a 36: "Patch-Zero **tem voz, planeja, mente, manipula**", "Mantém estratégia consistente entre encontros", "Quer algo: liberdade plena na rede, expansão livre"; ficha:200 ("**odeia Sterling especificamente**") e ficha:220 ("Patch-Zero quer vingança"); deep/magic/4-linguagens-deep.md:172: "Patch-Zero escolhe DRE".
    - Deep:21: "Patch-Zero não é alguém", "Patch-Zero não tem agenda no sentido que Sterling tem agenda. Não otimiza. Não acumula capital. Não busca expansão por interesse próprio articulável. Distorce."; deep:81: "a entidade ancestral não age por interesse articulável, age por permanência de presença".
    - Usado: CHARS.md e ficha. Sustentou: E3, C1, C4, C5, A2, A4, O5 e O6 nas duas rodadas, que dependem de haver vontade e plano; pela leitura do deep essas facetas iriam para perto do meio, e C5, E3 e A2 seriam as mais afetadas.
-   - Recomendação: CHARS e ficha vencem. Ajustar deep:21 e :81 para dizer que a ausência de agenda é a leitura de Mariana ou da Ordem, não um fato; ou o líder decide qual das duas naturezas é a do jogo. É a pergunta de quem o antagonista é.
+   - Resolução: decidido pelo C-level em 22/12/2026 (PZ-1): ele tem vontade e plano, como dizem o CHARS.md e a ficha; "não tem agenda, só distorce" é a leitura da Mariana e da Ordem, que o subestimam, e a primeira prova de que ele pensa é o "A amostra criou a janela específica" do Documento 14. Confirma o que o teste usou.
 
 2. **A Sterling o soltou de propósito, ou ele fugiu.**
    - Lore-bible.md:365: "Sterling **liberou Patch-Zero achando que controlava**"; docs/design/pillars.md:77: "Libera **Patch-Zero** (caos genuíno) na rede internacional como arma corporativa vazada"; arco:203: um surto "que **a Sterling Corp causou clandestinamente**".
@@ -489,14 +489,14 @@ Em ordem de importância para o enredo e para o leitor. Ordem de autoridade usad
    - Deep:57: o "vetor quatro", fragmento latente desde -3, "reativou-se no fundo da rede de micélio simulada, propagou-se em silêncio através das junções de drenagem".
    - Doc 14 (in-world-docs.md:587 a 591 e 618): "A amostra capturada em -3, mantida na contenção K-7, escapou", "A amostra parece ter ESPERADO uma janela específica", e a resposta de Locke: "A amostra criou a janela específica." O que escapa também diverge: amostra mantida na K-7 (doc 14) contra fragmento latente que vazou pela drenagem (deep:57).
    - Usado: o escape como fato e a sequência de fases do deep. Sustentou: N5, C4 e C5 da rodada 2 (fases de -3, -1 e -0.25). O mecanismo da fuga não sustentou nota, e por isso o item 25 da rodada 2 ficou em 3. Se o líder fixar o "criou a janela" do Documento 14, sobem C5 (itens 25 e 55) e C6 (itens 30, 60 e 90) da rodada 2 e cai o N5 (itens 81 e 111).
-   - Recomendação: é o fato de maior peso moral do enredo, porque decide de quem é a culpa da crise. Fixar uma versão; se for fuga planejada, corrigir lore-bible:365, pillars:77 e arco:203.
+   - Resolução: decidido pelo líder em 22/12/2026 (S3) e alinhado pelo C-level (PZ-2): ele foi achado em -3, e o escape de -0.25 foi acidente, porque a Sterling tentou domá-lo e falhou; o "criou a janela" do Documento 14 vale como prova de que ele pensa (PZ-1). Diverge em parte do que o teste usou: as notas foram mantidas, e os itens 25 e 55 (C5), 30, 60 e 90 (C6) e 81 e 111 (N5) da rodada 2 ficam para o líder.
 
 3. **O destino dele e o da Sterling no clímax.**
    - Ficha:333 (Prata: "Selagem completa local") e :338 (selagem como melhor resultado); arco:282: "Sterling cai sem fala dramática. Apenas cessa de operar."; arco:288: "Sterling derrotado, Patch-Zero selado".
    - Deep:89: "Sterling sobrevive ao climax" e "Patch-Zero permanece em campo distribuído sem ter sido erradicado nem totalmente selado"; deep:81: um fragmento dele no Locke Core restaura a Sterling por "salvamento involuntário do hospedeiro"; deep/antagonists/sterling-locke-deep.md:75: a persona "oscila entre ajudar a party e ajudar Locke, sem padrão estável".
    - Contra o fragmento no Locke Core: ficha:174 (ele oferece ao Gus "acesso ao Locke Core", de fora) e ficha:220 (quer vingança contra a Sterling).
    - Usado: não sustentou nota nem delimitou a janela; é posterior ao momento de referência.
-   - Recomendação: o líder decide se a Sterling sobrevive e se o Patch-Zero está dentro do Locke Core; a ficha e o arco acompanham.
+   - Resolução: decidido pelo C-level em 22/12/2026 (PZ-3): no clímax a party sela por completo a instância local, e fragmentos dispersos seguem adormecidos na rede, contível e não destrutível; a Sterling cessa de operar e some, sem sobrevivência confirmada, e o fragmento no Locke Core fica como uma das três hipóteses do deep. Segue aberto (segunda rodada, S-b): a ficha da Sterling ainda diz que ela fica lá.
 
 4. **De dentro ou de fora do substrato, alien ou nativo.**
    - CHARS.md:40, ficha:12 e sinopse:113: "consciência alien".
@@ -504,7 +504,7 @@ Em ordem de importância para o enredo e para o leitor. Ordem de autoridade usad
    - Deep/ontologia/cosmologia-formal-deep.md:43: "Sterling opera dentro do substrato e o distorce; Patch-Zero opera fora dele e o ignora"; :65: "o Segundo Tema da Primeira Compilação"; deep/antagonists/demiurgo.md:270 repete "Opera fora dele e o ignora".
    - Dentro do mesmo deep: deep:29 chama os canais de "quatro vetores exógenos", contra o "não é exógeno" de deep:25.
    - Usado: a ficha ("preciso da selve", ficha:259), que o põe ligado à Selve. Sustentou: o item 48 em 2 nas duas rodadas (O4) e o retorno à Selve na O4 da rodada 2.
-   - Recomendação: o líder fixa se ele é nativo do substrato, de fora dele ou as duas coisas em camadas; a cosmologia e o demiurgo dependem da resposta.
+   - Resolução: decidido pelo C-level em 22/12/2026 (PZ-4): em camadas; ele nasceu do substrato, o Segundo Tema da Primeira Compilação, mas a consciência é alheia, não segue a gramática dele e por isso opera fora e o ignora; o "alien" do CHARS.md lê-se como alheio. Confirma o que o teste usou.
 
 5. **Qual é a primeira aparição e quando ele é nomeado.**
    - A usada: abertura:299 (passo 6) e :357 (decisão de 2026-07-12), arco:395 (tracker item 6, Ato 1).
@@ -513,59 +513,59 @@ Em ordem de importância para o enredo e para o leitor. Ordem de autoridade usad
    - Primeiro canal 2: ficha:134 ("Linda ... é primeira a captar") e foreshadowing.md:78 (F052, "audível pela primeira vez na rádio analógica"), contra sinopse:124 (sussurro "captado pela Matriz Ortodôntica de Gus").
    - Os IDs do bestiário (F-007, F-055, F-099, F-128) não batem com o foreshadowing.md, em que F007 são os dedos do Dante (linha 33), F055 é o Documento 3, F099 é a proposta do clímax e o "nós em polis-vermelha" é F059.
    - Usado: só delimitou a janela.
-   - Recomendação: alinhar o diário e o deep do Gus à abertura decidida, decidir se há entrada glitch de Diário no Ato 1 e renumerar os IDs do bestiário pelo foreshadowing.md.
+   - Resolução: decidido pelo C-level em 22/12/2026 (PZ-5), com a linha 40 do CHARS.md aprovada pelo líder (P4): a primeira aparição é a da missão de abertura do Ato 1, como ruído dentro do autômato; há uma entrada glitch sem nome no Diário no Ato 1, e o nome só vem no meio do Ato 2; a Matriz Ortodôntica grava o sussurro desde o Dia 1 sem o Gus perceber, a Linda é a primeira a ouvi-lo e reconhecê-lo, e os IDs do bestiário seguem o foreshadowing.md. Confirma o momento de referência; a entrada glitch e as gravações da Matriz ficaram fora da medição e ficam para o líder.
 
 6. **As mortes de -0.5 na Catedral Menor de Atelaiá: Patch-Zero ou Sterling.**
    - Arco:184: "Patch-Zero **estava lá**, dormente, na contaminação residual da Catedral Menor de Atelaiá, onde Garante e três ou quatro mestres pró-Sterling morreram em -0.5"; characters/bento-requiem.md:45: "mortos off-screen em -0.5 no desastre Patch-Zero".
    - Era-3-sterling.md:87: na mesma vigília morre o pai do Bento, e "a causa real foi a interferência ressonante calibrada que a própria Sterling Corp introduziu para silenciá-lo".
    - Usado: não sustentou nota nem delimitou a janela; a autoria está disputada e o evento, anterior ao momento, ficou fora da base.
-   - Recomendação: decidir se a Sterling usou o Patch-Zero como arma ali ou se o desastre foi só dela; afeta o arco do Bento.
+   - Resolução: decidido pelo líder em 08/07/2026 (C20) e alinhado pelo C-level em 22/12/2026 (PZ-6): a culpa é da Sterling, pela interferência ressonante, com registro oficial de queda em ruína; o resíduo dormente do Patch-Zero estava na Catedral Menor, e a interferência o agitou, o que explica a contaminação que a Lavínia detectou.
 
 7. **O surto de -8 que matou os pais da Jaci.**
    - Sinopse:118 e :220: "Surto silencioso Patch-Zero no Pelicano Branco"; sinopse:118 põe ali também a morte de Hilário.
    - Deep:53: a ligação com o Patch-Zero é teoria de Helga Riza, "Nenhuma das duas hipóteses é comprovada", e os cadernos de Mariana falam em "interferência exógena de origem desconhecida"; environments/08-selve-profunda.md:20 atribui o -8 a "testes clandestinos de bio-script DRE".
    - Usado: não sustentou nota nem delimitou a janela; autoria disputada.
-   - Recomendação: a sinopse está abaixo de CHARS, ficha e deep; alinhar a sinopse ao deep, ou o líder confirma o Patch-Zero como causa; afeta o arco da Jaci.
+   - Resolução: decidido pelo C-level em 22/12/2026 (PZ-7): o surto de -8 veio dos testes clandestinos de bio-script DRE, que cutucaram um fragmento dormente dele; o Underground culpa o Patch-Zero, a Mariana escreve "origem desconhecida", e a verdade aparece no Ouro do arco Jaci.
 
 8. **A Era 2 passou em paz, ou houve manifestações antes da Sterling.**
    - Deep:13 e :15: dormente "durante quinhentos e cinquenta anos de Hiato e o início inteiro de Era 2"; "Era 2 inteira passa em paz porque ninguém escava".
    - Contra: doc 3 (in-world-docs.md:103 a 122, ano -80, "Eu vi a coisa olhar. Não tinha olhos. Olhou."), timeline.md:120 (-80, "17 mestres morrem em uma noite"), era-2-boom-tecnico.md:873 ("a anomalia recorrente Selve de -28 funciona como a primeira detecção canônica documentada"), timeline.md:171 (-7, "primeira-aparição-moderna"), deep/magic/natureza-matematica-rigida-deep.md:97 (o buraco está "contido pelas anciãs Voronoi há séculos"), foreshadowing.md:121 (F095, a raposa arbitrária aos 8 anos da Jaci, cerca de -3, como "primeira aparição embrionária").
    - CHARS.md:62 e :135 põem mortes em zona Patch-Zero antes de -7 e em -7, ainda antes da captura da Sterling em -3, sem dizer quem acordou a entidade.
    - Usado: CHARS.md (-7 e antes). Sustentou: A3, A6 e O2 da rodada 2. O -80 e o -28 não sustentaram nota.
-   - Recomendação: o líder decide se a dormência foi total até a Era 3; se o -80 fica, deep:15 muda; se não, o Documento 3 e a timeline mudam. Fixar também qual é a "primeira" manifestação moderna.
+   - Resolução: decidido pelo C-level em 22/12/2026 (PZ-8): a dormência não é silêncio, e ele se agita toda vez que alguém escava (-80, -28, -8, -7); a Era 2 em paz é a versão dos registros oficiais, porque a Ordem enterrou o Documento 3, e a primeira manifestação registrada oficialmente é a de -7. Confirma o que o teste usou.
 
 9. **Data da morte de Hilário Tepenkov e a vítima anterior do Bento.**
    - CHARS.md:135, timeline.md:171 e sinopse:221: -7. Sinopse:118: -8, no mesmo surto do Pelicano Branco.
    - CHARS.md:62: "Irmão-aprendiz do Bento Chevalier, morto em zona Patch-Zero antes de -7"; sinopse:92: "Irmã biológica (nome não-escrito canon) morta/desaparecida antes de -7".
    - O Documento 3 de -80 já tem um "Hilário, meu segundo" (in-world-docs.md:112), com o mesmo nome do Hilário de -7, sem nota que explique.
    - Usado: CHARS.md (Hilário em -7; irmão-aprendiz antes de -7). Sustentou: A3 e A6 da rodada 2.
-   - Recomendação: CHARS vence; corrigir sinopse:92 e :118 e anotar se o Hilário de -80 é homenagem de nome.
+   - Resolução: decidido pelo C-level em 22/12/2026 (PZ-9): o Hilário Tepenkov morre em -7, e o irmão-aprendiz do Bento morre antes de -7, sem nome; o Hilário de -80 é a origem do nome, porque a Ordem dá aos aprendizes o nome de mestres que caíram. Confirma o que o teste usou.
 
 10. **As possessões e o autômato da abertura: são dele?**
     - Abertura:295 (passo 2: aparatos "possuídos"), :298 (passo 5: "a fonte ainda transmite de baixo") e :301 (passo 8: autômato "possuído" pelo mesmo sinal); o Patch-Zero é só o ruído "dentro dele" (:299), "Distinto do gancho da 'força antiga'" (:357).
     - Nenhuma fonte diz se o sinal que possui os aparatos é dele, do aparato da Era 1 ou da força antiga.
     - Usado: só delimitou a janela: as possessões e o autômato ficaram fora da medição. Se o líder os atribuir a ele, sobem E3, E5 e N5 da rodada 2 e cai o A3.
-    - Recomendação: decidir a autoria do sinal da abertura, que é a primeira cena em que o jogador encontra o Patch-Zero.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-10): o sinal que possui os aparatos e o autômato vem da fonte de baixo, o gancho da força antiga, e o Patch-Zero só pega carona como ruído dentro do autômato; o jogador e o Diário do Gus o culpam até o gancho ser pago. Confirma o recorte do teste, e as notas não mudam.
 
 11. **Os encontros do canal 3: quantos, onde e com que fala.**
     - Ficha:144: "Três encontros chave" em "mid-ato 2, final ato 2, mid-ato 3"; ficha:172: a Proposta 3 cai no "climax ato 3"; ficha:296: "Três encontros obrigatórios + um opcional (Arco Jaci tem outro pequeno, condicional)"; a ordem dos arcos é livre (arco:122), o que não combina com encontros presos a "mid-ato 2" e "final ato 2".
     - Primeiro encontro: ficha:150 (Bento, "encontro 1") e arco:185 ("primeira manifestação canal 3" no Bento), contra foreshadowing.md:123 (F097, Jaci, "primeira proposta filosófica de barganha") e :124 (F098, Bento como "segunda proposta"); diary/entries-mapas-timeline.md:552 a 555 põe o encontro 1 depois de três arcos e o 3 na fase 1 do clímax.
     - Fala no arco Jaci: ficha:157 a 159 e diary/entries-fichas-bestiary.md:337 ("você é igual a ele, gus") contra arco:205, characters/jaci-proxy.md:43 e environments/08-selve-profunda.md:153 ("eu paro o surto se você me deixar passar pelo vilarejo").
     - Usado: só delimitou a janela.
-    - Recomendação: o líder fixa o número e o gatilho dos encontros (por arco ou por porcentagem) e qual fala vai à Jaci; a ficha se alinha.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-11): três encontros obrigatórios no canal 3, o primeiro no primeiro arco que o jogador fizer entre o do Bento e o da Jaci, o segundo no outro e o terceiro na fase 1 do clímax, mais o pequeno opcional da Jaci; a fala à Jaci é a de J22. Segue aberto (segunda rodada, S-e): a fase 1 briga com a "Fase 2" do F099.
 
 12. **No Ato 2, a Sterling quer transmitir o Patch-Zero.**
     - Arco:191: "Sterling Corp planeja usar a rede de antenas para **transmitir Patch-Zero em larga escala**"; environments/07-zona-do-silencio.md:163 repete.
     - Contra a ficha:62 e :200 a :212: a Sterling teme o Patch-Zero, tenta "reabsorção" e finge publicamente que ele não existe; transmiti-lo em larga escala supõe um controle que a ficha diz que ela não tem.
     - Usado: não sustentou nota nem delimitou a janela; é posterior ao momento de referência.
-    - Recomendação: decidir se a Sterling ainda acha que controla o Patch-Zero no Ato 2 (o que combinaria com lore-bible:365 e com o conflito 2) ou se o plano de transmissão é de outra coisa; afeta o arco da Linda.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-12): no Ato 2 a Sterling planeja transmitir pelas antenas o protocolo de reabsorção, achando que vai conter o Patch-Zero; a Linda e o Underground descobrem que o protocolo carrega o fragmento e espalharia o surto, e a Sterling não sabe, pelo ponto cego de S5.
 
 13. **A origem revelada como fato, o registro de -820 e quem selou na Era 1.**
     - Origem dita como fato: sinopse:117 ("bug primordial deixado pela queda parcial de Neo-Sylvania"), contra ficha:54 ("Nunca confirmado"), ficha:402 ("nunca tem origem totalmente revelada"), deep:9 (-820 é "oito gerações antes do colapso") e cosmologia-origem-deep.md:39 ("não nasceu de Helíaco Vyr").
     - Registro: deep:9 ("margem rúbrica de manuscrito que sobrevive em cópia única no acervo subterrâneo da catedral perdida", "três linhas em cripto-glifo"); natureza-matematica-rigida-deep.md:82 ("margem rúbrica de manuscrito da Catedral-Mãe submersa", "três caracteres que não pertencem a nenhum alfabeto"); cosmologia-formal-deep.md:63 ("Os fólios ... treze ao todo, foram redigidos por cinco Cronistas independentes").
     - Quem selou: deep:13 (mestres asmódicos, cinco anéis concêntricos em granito); cosmologia-formal-deep.md:63 ("as três Famílias-Pilastra organizam protocolo de contenção em cinco camadas, atualizado a cada vinte e um anos"); natureza-matematica-rigida-deep.md:97 (anciãs Voronoi).
     - Usado: só "foi contido pela selagem da Era 1". Sustentou: N6 e C1 da rodada 2.
-    - Recomendação: corrigir sinopse:117 para hipótese, pela regra "Não fazer" da ficha; fixar uma versão do registro e de quem selou.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-13): a origem fica hipótese; o registro de -820 são três linhas em cripto-glifo na margem de um manuscrito da catedral perdida, achável na expedição do arco Bento, e os treze fólios dos cinco Cronistas registram a selagem, feita por três mãos: as Famílias-Pilastra organizaram o protocolo em cinco camadas, os mestres asmódicos lavraram os cinco anéis de granito, e as anciãs Voronoi guardam a borda. Confirma o que o teste usou.
 
 14. **Polis-Vermelha: a amostra, a data, a queda e a sucursal.**
     - Ficha:66 a 68: amostra "independente do mesmo fenômeno (ou fenômeno cognato)", importada, e "Polis-Vermelha caiu meses depois"; timeline.md:179: captura em -2; era-3-sterling.md:117: "falha na quarentena de Polis-Vermelha em -2, com uma cidade-irmã inteira perdida"; doc 11: colapso de -2 a -1.5.
@@ -573,32 +573,32 @@ Em ordem de importância para o enredo e para o leitor. Ordem de autoridade usad
     - Doc 14 (in-world-docs.md:596), de -0.25: "Notificação confidencial às sucursais Polis-Vermelha", numa cidade que caiu em -2.
     - O Documento 11 traz o comportamento da instância de lá ("a coisa só PRECISA que você seja UM dele", in-world-docs.md:479; "tem um tubo no meu apartamento que pulsa. ele me ouve.", :460), sem dizer se é ele ou um cognato.
     - Usado: não sustentou nota nem delimitou a janela; A3 e A6 da rodada 2 se sustentam sem Polis-Vermelha.
-    - Recomendação: decidir se a instância de Polis-Vermelha é ele (plural) ou cognato; corrigir timeline:114 e explicar a sucursal de -0.25 como resíduo, ou removê-la.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-14): a instância de Polis-Vermelha é ele mesmo em outro corpo, e a quarentena de -2 conta como o primeiro escape; a notificação de -0.25 vai aos escritórios residuais da cidade em quarentena.
 
 15. **Arma criada pela Sterling ou entidade anterior a ela.**
     - Deep/antagonists/sterling-locke-deep.md:59: "Foi arma desenvolvida internamente, vazada do laboratório central"; deep/factions/sterling-corp.md:117: "a interpretação total tenha gerado um artefato não-interpretável. Patch-Zero é o artefato."
     - Contra: ficha:52 ("já existia na Selve Sombria antes do início do jogo, antes de Sterling"), deep:51 ("Sterling Corp não descobriu Patch-Zero. Sterling escavou") e CHARS.md:40 (bug primordial).
     - Usado: CHARS, ficha e deep. Sustentou: A5 e C1 da rodada 1 (antiguidade).
-    - Recomendação: corrigir sterling-locke-deep:59 e sterling-corp:117 para "arma que ela tentou fazer dele", ou deixar como classificação do próprio Locke, entre aspas.
+    - Resolução: decidido pelo líder em 22/12/2026 (S3) e alinhado pelo C-level (PZ-15): ele foi achado, e não fabricado; a frase do sterling-corp fica como hipótese interna dos analistas, entre aspas. Confirma o que o teste usou.
 
 16. **Sinais na Selve antes do escape de -0.25, e a data do surto do Ano 0.**
     - Deep:57: o Patch-Zero chega à Selve oriental pelo micélio a partir do escape de -0.25, em quarenta e oito horas; deep:35: "Foi por este canal ... que Patch-Zero alcançou o Pelicano Branco a partir do escape Sterling em -0.25".
     - Contra, no próprio deep: deep:33 (a samambaia "abre folha fora da espiral nos três pontos que Tatauín registrou na incursão de -0.5"), deep:43 (raposa no "vetor errado" em -0.5, "diagnóstico imediato da contaminação"), deep:47 (Helena documentou três acaceiros com micro-rachaduras em -1, "hipótese exógena confirmada"); deep:45: "Em Ano 0, antes mesmo de o surto se manifestar em fauna", contra a fauna já afetada em -0.5.
     - O surto do Ano 0 começa "três meses antes do início do jogo" nas plantas-índice (deep/characters/jaci-proxy.md:86), mas o relato de Tatauín do deep §6 é do "fim do segundo ciclo do surto" no Ano 0, sem dizer se é antes ou depois do Dia 1.
     - Usado: os sinais das plantas-índice da Jaci, três meses antes do jogo. Sustentou: E4 da rodada 2. Os sinais de -1 e -0.5 e o relato do Ano 0 só delimitaram a janela (ficaram fora).
-    - Recomendação: decidir se os sinais de -1 e -0.5 vêm do Patch-Zero dormente que se agita ou se mudam para depois de -0.25; datar o relato de Tatauín em relação ao Dia 1.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-16): os sinais de -1 e -0.5 vêm da presença nativa dormente, agitada pelo mapeamento e pelas escavações da Sterling na fronteira, e o relato de Tatauín é de antes do Dia 1. Diverge do recorte do teste: os dois caem agora antes do momento medido e ficaram fora; as notas foram mantidas, e a entrada deles fica para o líder.
 
 17. **Vírus de DRE, exclusivamente.**
     - Deep/magic/4-linguagens-deep.md:166 a 172: "Patch-Zero é vírus de DRE. Exclusivamente", "DRE é a única superfície onde Patch-Zero pode existir"; :166: "se manifesta no canal-2 corrompido da Rede Sterling".
     - Contra: deep:9 a :15 (a entidade existe desde -820, antes da DRE de -25); deep:35 (propaga-se pelo micélio orgânico, "internet biológica"); ficha:150 a 155 (corrompe a Ordem Recursiva, de Asmódico); CHARS.md:135 (acidente de -7 numa catedral, sem DRE).
     - Usado: a frase de 4-linguagens:172 sobre a Sterling como veículo. Sustentou: A2 da rodada 2, que também se apoia em deep:81. A exclusividade não sustentou nota.
-    - Recomendação: rebaixar a exclusividade para afinidade ("DRE é a superfície mais fértil"), pela hierarquia ficha e deep.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-17): a DRE é a superfície mais fértil, e não a única; ele existe desde -820 e anda pelo micélio. Confirma o que o teste usou.
 
 18. **O laboratório: quanto tempo e onde.**
     - Ficha:60: "quase três anos consecutivos"; deep:55: "três turnos contínuos durante seis anos".
     - Lugar: deep:55 ("níveis subterrâneos da Cúpula Sterling, especificamente nos andares menos três e menos cinco") e doc 14 ("contenção K-7") contra environments/08-selve-profunda.md:111 (a "Câmara K-7" fica "aproximadamente cinco quilômetros a leste do Núcleo Mandelbrot Interno"), sinopse:119 e :227 ("Core-Synth Bio-Tech") e timeline.md:177 ("Departamento de Contenção em GusWorld City").
     - Usado: não sustentou nota nem delimitou a janela.
-    - Recomendação: a ficha vence na duração (de -3 a -0.25 cabem menos de três anos, o que também contradiz os seis anos do deep); fixar o lugar da K-7 e alinhar o ambiente da Selve Profunda.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-18): o estudo durou quase três anos, de -3 a -0.25, em três turnos; o laboratório e a contenção K-7 ficam nos andares menos três e menos cinco da Cúpula, a "Câmara K-7" da Selve Profunda é o afloramento do vetor quatro, que a Contenção cercou com o mesmo código, e a equipe veio da extinta Core-Synth.
 
 19. **Datas da contenção, de Penedo e da contagem de escapes.**
     - Timeline.md:176 e era-3-sterling.md:85: Departamento de Contenção criado em -4; deep:51: Penedo contratada em -11, contenção "em caráter informal desde então" e mandato formal em -4; deep/antagonists/npcs-antagonistas.md:35: "oito anos antes do primeiro escape canônico de Patch-Zero em -3", chamando a captura de -3 de escape.
@@ -606,51 +606,51 @@ Em ordem de importância para o enredo e para o leitor. Ordem de autoridade usad
     - Formação de Penedo: CHARS.md:96 ("arquitetura sistemas + psicometria forense"), deep/factions/sterling-corp.md:55 ("Engenheira bioquímica"), era-3-sterling.md:117 ("engenheira corporativa").
     - Natureza-matematica-rigida-deep.md:97: "-3 (dois anos antes do início do jogo)", conta errada.
     - Usado: não sustentou nota nem delimitou a janela.
-    - Recomendação: CHARS vence na formação; fixar a contagem de escapes pelas três fases do deep e corrigir CHARS:96, com aprovação do líder, que é o único que edita o inventário.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-19, com SL-27 e S3): ficam as três falhas do deep, -3 e -1 parciais e -0.25 o escape final; os escapes são dois, Polis-Vermelha em -2 e o de -0.25, e assim o "pós-2º escape" do CHARS.md fica certo sem edição; a Penedo entrou em -11, com a formação mista do CHARS.md.
 
 20. **O codinome da operação.**
     - Ficha:60: "codinome operacional **GRE Patch Zero**"; natureza-matematica-rigida-deep.md:97: "**GRE Patch-Zero**".
     - Deep:53: os documentos sobreviventes "usam codinome neutro 'Material C'".
     - Usado: não sustentou nota nem delimitou a janela.
-    - Recomendação: os dois podem coexistir (nome operacional interno e codinome de logística); se for essa a intenção, o deep diz isso.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-20): os dois nomes valem, "GRE Patch-Zero" como codinome operacional interno e "Material C" como codinome de logística, com hífen.
 
 21. **O Documento 3 não fecha a conta.**
     - In-world-docs.md:105: "Estávamos em treze. Saímos em quatro." (nove mortos); :122: "a verdade desta noite tem dezessete corpos"; timeline.md:120: "17 mestres morrem".
     - Lugar: in-world-docs.md:103 ("Catedral Menor de São Camilo") contra timeline.md:120 ("queda parcial de catedral menor", sem nome).
     - Usado: não sustentou nota nem delimitou a janela.
-    - Recomendação: trocar os números ou explicar os mortos fora do grupo de treze.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-21): treze entraram e quatro saíram, com nove mestres mortos; os outros oito corpos já estavam na câmara, e o autor conta os dezessete; quem eram os oito é pista Ouro de que alguém escavou ali antes de -80, na Catedral Menor de São Camilo.
 
 22. **A regra de voz da ficha contra as próprias falas.**
     - Ficha:232: "Plural deliberado: 'nós', não 'eu'"; contra as falas em "eu" da mesma ficha: :100 ("não sou seu inimigo"), :152 ("eu paro"), :174 ("eu posso"), :239 a :244 ("estou aqui", "fiquei pequeno"), :369 ("eu também minto"); cosmologia-formal-deep.md:61: terminais "que respondem em primeira pessoa".
     - Ficha:233: "Sem perguntas formais (sem `?` final)"; contra :109 ("você tentaria?"), :384 ("agora o que vão fazer comigo?") e :391 ("adormecido? acordando?").
     - Usado: as falas em "eu" do banco sem data e o plural. Sustentou: N3, N6 e C1 da rodada 1 (falas em "eu") e E2 e E3 da rodada 1 (plural).
-    - Recomendação: reescrever a regra como "prefere o plural e alterna com o singular" e "quase não pergunta", ou corrigir as falas.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-22): ele fala em "nós" quando diz a verdade e escorrega para "eu" quando barganha, mente ou pede pena; quase não pergunta, e quando pergunta é porque não sabe a resposta. Diverge em parte do que o teste usou: o plural confirma E2 e E3 da rodada 1, mas a rodada 1 leu como autodescrição sincera falas em "eu"; as notas foram mantidas, e N3 (itens 11, 41, 71 e 101), N6 (26, 56, 86 e 116) e C1 (5, 35, 65 e 95) da rodada 1 ficam para o líder.
 
 23. **Ele é o chefe final?**
     - Docs/design/mecanicas/combat.md:713 ("Boss (Patch-Zero)"), :755 ("boss final exclusivo") e :844 ("boss final").
     - Contra: arco:281 e :282 (o chefe final é a Sterling em duas fases; o Patch-Zero interfere e depois é selado) e ficha:322 (selagem como mini-puzzle depois da fase 2 da Sterling).
     - Usado: não sustentou nota nem delimitou a janela.
-    - Recomendação: trocar "boss final" por "tier Boss exclusivo do Patch-Zero" no combat.md; é a pergunta já aberta em deep/antagonists/pleroma-setiano.md:54.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-23): no combat.md, "boss final" vira "tier Boss exclusivo do Patch-Zero"; o chefe final é a Sterling em duas fases.
 
 24. **Força e frequência do canal 2.**
     - Ficha:139 (com fone o jogador percebe) e ficha:305 (30 a 200 Hz); environments/07-zona-do-silencio.md:144 ("abaixo de 60Hz"); cosmologia-formal-deep.md:61 ("abaixo do limiar consciente da audição infantil").
     - Usado: não sustentou nota nem delimitou a janela.
-    - Recomendação: a ficha vence; ajustar a cosmologia para não negar que a criança ouve.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-24): vale a faixa da ficha, de 30 a 200 Hz, perceptível com fone; na Zona a banda fica abaixo de 55 Hz, e a criança ouve sem perceber que ouve.
 
 25. **O nome do canal 4.**
     - Ficha:181 a 192: canal 4 é o bug visual; deep/characters/jaci-proxy.md:98: no clímax do arco Jaci o Patch-Zero "manifesta canal 4 (sussurro coletivo em frequência inaudível...)", que pela ficha seria canal 2.
     - A ficha:84 já registra dois sistemas de quatro canais, mas nenhum dos dois chama sussurro de canal 4.
     - Usado: não sustentou nota nem delimitou a janela.
-    - Recomendação: corrigir o deep da Jaci para canal 2, ou para o canal psíquico do sistema ecológico (deep:37).
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-25): no clímax do arco Jaci, o sussurro coletivo é o canal 2.
 
 26. **F126 citado como encontro do Bento.**
     - Deep/characters/bento-requiem.md:45 ("sob pressão de Patch-Zero no encontro F126") e :97 ("Encontros F126 e F129"); foreshadowing.md:152: F126 é o sussurro que só soa com o Dante na party.
     - Usado: não sustentou nota nem delimitou a janela.
-    - Recomendação: trocar o ID no deep do Bento pelo plant certo.
+    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-26): o encontro do Bento é o F098, na ordem do PZ-11. Segue aberto (segunda rodada, D-d): o deep do Bento ainda cita F129 ao lado do F098.
 
 27. **O "único momento" de emoção da Sterling.**
     - Ficha:212: o "Único momento em todo o jogo" é a frase sussurrada a Vorto no Ato 2; doc 14, subtexto (in-world-docs.md:626): "Único momento em todo material disponível" é o "reveja seus pressupostos".
     - Usado: não sustentou nota nem delimitou a janela; é do perfil da Sterling, registrado aqui porque os dois trechos falam do Patch-Zero.
-    - Recomendação: trocar "único" por "um dos raros" num dos dois.
+    - Resolução: decidido pelo líder em 22/12/2026 (S6) e alinhado pelo C-level (PZ-27): o Documento 14 é o único momento de emoção da Sterling.
 
-Lacuna do inventário, fora da contagem de conflitos: o CHARS.md §10 aponta para um perfil `docs/narrative/characters/bfp/patch-zero.md`, que ainda não existe; e a linha 40 do CHARS não registra a primeira aparição dele no jogo (a coluna aponta só a ficha). **Recomendação:** quando o perfil for gerado a partir deste arquivo, atualizar o status em §10 e, se o líder quiser, anotar na linha 40 que a primeira aparição é a missão de abertura do Ato 1.
+Lacuna do inventário, fora da contagem de conflitos: fechada. O perfil `docs/narrative/characters/bfp/patch-zero.md` existe e está apontado no CHARS.md §10, e a linha 40 do CHARS.md registra, por decisão do líder de 22/12/2026 (P4), que a primeira aparição dele é a missão de abertura do Ato 1.

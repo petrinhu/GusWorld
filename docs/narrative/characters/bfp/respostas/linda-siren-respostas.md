@@ -2,7 +2,7 @@
 
 > **Personagem:** Linda "Siren" Neumann, 12 anos, Crowd Control sônico, linguagem-âncora Óxido, coordenadora da célula jovem do Underground do Silêncio, Zona do Silêncio.
 >
-> **Momento de referência:** primeira aparição no jogo: Ato 2, Arco Linda, na Zona do Silêncio, aos 12 anos (o recrutamento dela é de ordem livre, `party.md` e `arco-principal.md`). Começa no Chamado, a mensagem cifrada das Cidades-Gêmeas que chega pela rádio analógica enquanto a Sterling pressiona para demolir as antenas mortas, e segue pela Recusa ao Gus ("criança do Núcleo Metropolitano"), pelo Mentor (a análise eletromagnética dos óculos dele), pela Prova (a decifragem e o choque) e pela mini-quest pré-recrutamento (convencer a ala das antenas dormentes sem rachar a comunidade). Termina na entrada na party. Entra também tudo o que ela viveu antes: as quatro memórias formativas (4, 5, 9 e 11 anos), o retrato atemporal do deep (§1 a §4 e §8) e a transmissão do Tiago de cerca do ano menos um. Fica de fora tudo o que vem depois do recrutamento: a crise da triangulação e a reflexão "fui rápida demais", a defesa da Zona, o upgrade dos fones, a coordenação continental, o banter de party (Cenas 14, 15, 16 e 17, guias de voz com Cauã, Gus e Iara) e o deep §5 no que fala dos companheiros de party. Ficam fora também, por discordância entre as fontes sobre se caem antes ou depois do recrutamento: a Cena 6 (conflito 11), o combate e a sabotagem do transmissor (conflito 9), o desbloqueio do Eco do Cânion (conflito 12), a entrega dos documentos 5, 6 e 11 (conflitos 15 e 22), a primeira visita à Câmara do Equinócio (conflito 16), a entrada MG-019 do Diário (conflito 28) e os eventos do log do deep §7 (conflito 14). O branching 4 (alertar ou guardar sigilo) é escolha do jogador e não sustenta nota.
+> **Momento de referência:** primeira aparição no jogo: Ato 2, Arco Linda, na Zona do Silêncio, aos 12 anos (o recrutamento dela é de ordem livre, `party.md` e `arco-principal.md`). Começa no Chamado, a mensagem cifrada das Cidades-Gêmeas que chega pela rádio analógica enquanto a Sterling pressiona para demolir as antenas mortas, e segue pela Recusa ao Gus ("criança do Núcleo Metropolitano"), pelo Mentor (a análise eletromagnética dos óculos dele), pela Prova (a decifragem e o choque) e pela mini-quest pré-recrutamento (convencer a ala das antenas dormentes sem rachar a comunidade). Termina na entrada na party. Entra também tudo o que ela viveu antes: as quatro memórias formativas (4, 5, 9 e 11 anos), o retrato atemporal do deep (§1 a §4 e §8) e a transmissão do Tiago de cerca do ano menos um. Fica de fora tudo o que vem depois do recrutamento: a crise da triangulação e a reflexão "fui rápida demais", a defesa da Zona, o upgrade dos fones, a coordenação continental, o banter de party (Cenas 14, 15, 16 e 17, guias de voz com Cauã, Gus e Iara) e o deep §5 no que fala dos companheiros de party. Ficaram fora também, por discordância entre as fontes sobre se caíam antes ou depois do recrutamento: a Cena 6 (conflito 11), o combate e a sabotagem do transmissor (conflito 9), o desbloqueio do Eco do Cânion (conflito 12), a entrega dos documentos 5, 6 e 11 (conflitos 15 e 22), a primeira visita à Câmara do Equinócio (conflito 16), a entrada MG-019 do Diário (conflito 28) e os eventos do log do deep §7 (conflito 14). Pelas decisões do líder de 22/12/2026, a Cena 6, o Eco do Cânion e o log do §7 ficam depois do recrutamento (L11, L12 e L14), e os documentos 5 e 11 dependem do branching 4, que o arco põe depois dele; a posição do documento 6, da primeira visita à Câmara e da MG-019 diante do recrutamento não foi fixada; e o combate e a sabotagem do transmissor vêm antes da entrada dela na party (L9), dentro da janela, sem terem entrado nas notas, o que fica para o líder. O branching 4 (alertar ou guardar sigilo) é escolha do jogador e não sustenta nota.
 >
 > **Duas rodadas:** a rodada 1 (autoimagem) responde como a Linda se vê, de boa-fé, com o que sabe de si naquele momento. A rodada 2 (comportamento) responde pelo que ela faz nas cenas e textos do canon dentro da janela, como registraria um observador atento que a conhece bem. A bateria é `docs/narrative/characters/bfp/bateria-bfp.md`: escala de 1 a 5, reverso como 6 menos a resposta, soma por faceta (4 a 20) e por domínio (24 a 120).
 >
@@ -411,7 +411,7 @@ As cinco maiores diferenças por faceta, pela diferença absoluta de soma. Desem
 
 ### Conflitos entre fontes
 
-Em ordem de importância: primeiro os que mudam fatos da biografia, por último os de detalhe e estilo. Em cada item: o que cada fonte diz, o que este teste usou e a recomendação pela hierarquia CHARS.md, ficha, deep, antologia (as cenas, os documentos in-world, os ambientes e os documentos de facção ficam abaixo da ficha e do deep). Nenhum conflito foi resolvido aqui.
+Em ordem de importância: primeiro os que mudam fatos da biografia, por último os de detalhe e estilo. Em cada item: o que cada fonte diz, o que este teste usou, pela hierarquia CHARS.md, ficha, deep, antologia (as cenas, os documentos in-world, os ambientes e os documentos de facção ficam abaixo da ficha e do deep), e a resolução. Os 28 foram decididos pelo líder em 22/12/2026 (L1 a L28); quando a resolução diverge do que o teste usou, o item diz isso, e as notas não foram refeitas.
 
 1. **Idade da Linda na batida que levou o toca-discos: 4 ou 8 anos.**
    - CHARS.md, linha 31 (party): "toca-discos histórico destruído por Sterling+FIR aos 8".
@@ -422,21 +422,21 @@ Em ordem de importância: primeiro os que mudam fatos da biografia, por último 
    - era-2-boom-tecnico.md, linha 731: tenta conciliar com uma "perda dupla" em -8, a oficina quando ela tinha quatro e o toca-discos quando ela tinha oito "no mesmo ciclo", o que é impossível com o nascimento em -12.
    - O guia de voz já levou isso ao líder em 18/07/2026 (vozes-party.md, linha 780) e propôs a fala "Quatro anos. Talvez oito"; não houve decisão.
    - Usado: 4 anos, a memória formativa, que é a versão de CHARS.md linha 71, deep, timeline e lore-bible. Nenhuma resposta depende do número exato; o que pesa é ela não ter chorado (N6, O3).
-   - Recomendação: manter 4 anos e corrigir CHARS.md linha 31, ficha linha 27, zona linha 56 ("há oito anos") e era-2 linha 731; retirar a fala "Talvez oito" do guia de voz se o líder confirmar. Se o líder preferir 8 anos, mudam a ficha linha 95, o deep linhas 11 e 151, a timeline linha 169, a lore-bible linha 503, a antologia linha 19 e o CHARS.md linha 71, e a batida passa a cair em -4, o que muda também a data de -8 em todas essas fontes.
+   - Resolução: decidido pelo líder em 22/12/2026 (L1): ela tinha 4 anos na batida, com a edição da linha 31 do CHARS.md aprovada, e o guia de voz diz "Eu tinha o quê. Quatro anos.". Confirma o que o teste usou.
 
 2. **O que a família perdeu e quem fez a batida.**
    - Apreensão: ficha, linhas 27 e 97 ("A FIR levou o toca-discos em 6 minutos"); deep, linha 13; timeline.md, linha 169 ("apreendido como equipamento clandestino não-licenciado"); antologia, linha 21 ("levaram o toca-discos e deixaram os discos").
    - Destruição: CHARS.md, linha 31 ("destruído por Sterling+FIR"); in-world-docs.md, linha 258 ("antes do toca-discos cair") e linha 263 ("batida que destruiu o toca-discos").
    - Outra perda e outro autor: CHARS.md, linha 71 ("oficina Neumann destruída por batida Calveri/Sterling -8"); era-2, linha 731 (perda da oficina e do toca-discos); ordem-recursiva.md, linha 195 (Brígida, "oficina Underground técnica"). A ficha e o deep não falam de oficina nem de Calveri.
    - Usado: apreensão do toca-discos pela FIR, a pedido da Sterling (ficha e deep).
-   - Recomendação: trocar "destruído" por "apreendido" em CHARS.md linha 31 e no documento 6; decidir se a oficina e a Calveri existem; se existem, entram na ficha e no deep; se não, saem de CHARS.md linha 71, era-2 e ordem-recursiva.
+   - Resolução: decidido pelo líder em 22/12/2026 (L2): o toca-discos foi apreendido, e não há oficina Neumann nem Calveri na batida. Confirma o que o teste usou. Segue aberto (segunda rodada, L-a): a linha 98 do CHARS.md ainda fala da "oficina Neumann" e espera o líder.
 
 3. **Quem estava na batida, quem chorou e quando a agulha chegou ao pescoço dela.**
    - Ficha, linha 97, e deep, linha 13: o Otmar desparafusa a agulha, ajoelha e a põe no pescoço dela antes de a FIR chegar ao quarto; "Otmar não brigou. Brígida chorou. Linda não chorou"; os três vão juntos para a sala. Nenhum outro adulto na casa.
    - Documento 6, linhas 254 e 255: "Eu te peguei do chão da Brígida em -8 enquanto teu pai chorava no quarto. Tu não chorou." O subtexto (linha 263) diz que o Tiago estava presente, ajudou a salvar a agulha e que ela lembra vagamente do "tio que veio depois". O foreshadowing (F086) grava isso como plant.
    - Antologia, linhas 23 a 25: a Brígida a abraça depois que a porta bate, e só "O Otmar veio depois" com a agulha; linha 33: a Mara chega no dia seguinte.
    - Usado: ficha e deep (ela não chorou, o pai não chorou, a mãe chorou).
-   - Recomendação: o líder decide se o Tiago estava na batida, porque o documento 6 é um reveal de enredo. Se estava, a ficha e o deep ganham o Tiago e trocam quem chorou; se não, o documento 6 e o F086 são reescritos.
+   - Resolução: decidido pelo líder em 22/12/2026 (L3): na batida só estava a família; o Tiago não estava. Confirma o que o teste usou.
 
 4. **Quando o Tiago entrou na vida dela.**
    - Documento 6: presente na batida de -8.
@@ -444,83 +444,83 @@ Em ordem de importância: primeiro os que mudam fatos da biografia, por último 
    - Ficha, linha 105: conduz a inicialização dela aos 9 (-3); linha 109: os cifrados aos 11 (-1).
    - Timeline.md, linha 181: sai da aposentadoria em -2, reorganiza a célula e "Adota Linda como pupila informal pouco depois". Underground, linha 43, e factions.md, linha 549: aposentado por volta de -20, volta por volta de -2.
    - Usado: ficha e deep (mentor desde a infância, em quem ela confia no nível mais fundo; A1).
-   - Recomendação: pela hierarquia vale a ficha e o deep; corrigir a timeline linha 181 e o underground linha 43 (o Tiago já frequentava a casa e o Underground antes de voltar à coordenação em -2) ou dizer que a aposentadoria era só do cargo.
+   - Resolução: decidido pelo líder em 22/12/2026 (L4): o Tiago é mentor dela desde a infância, e a aposentadoria foi só do cargo. Confirma o que o teste usou.
 
 5. **A profissão dos pais.**
    - Ficha, linha 27: "pais músicos do circuito Underground".
    - CHARS.md, linha 124, timeline.md, linha 163, e factions.md, linha 602: o Otmar é engenheiro analógico; só a Brígida é musicista.
    - Zona, linha 60: o Otmar foi engenheiro de estação de transmissão por dezessete anos e se aposentou em -2; zona, linha 66: a placa do banco diz "22 anos" de turnos.
    - Usado: pai engenheiro, mãe musicista.
-   - Recomendação: ficha linha 27 passa a "pai engenheiro analógico e mãe musicista"; alinhar a zona linha 60 com a linha 66 (17 ou 22 anos).
+   - Resolução: decidido pelo líder em 22/12/2026 (L5): pai engenheiro analógico e mãe musicista, e o Otmar tem 22 anos de turnos. Confirma o que o teste usou.
 
 6. **A pasta pré-natal da Linda e as datas do Bartolo Penkin.**
    - Documento 17 (in-world-docs.md, linha 745): o nome dela estaria numa pasta pré-natal de monitoramento genético-cognitivo de "prole de funcionários-chave" da Apex-Data, e o Bartolo saberia disso "com quatro anos de antecedência ao nascimento". Nem CHARS.md, nem a ficha, nem o deep dizem que um dos pais foi funcionário da Apex-Data, e o item 5 acima põe os dois em outros ofícios.
    - O mesmo subtexto diz que a página 80 "antecede em 8 anos o doc 6"; com a página escrita até -12 e o documento 6 em -1, a distância é de 11 anos. O cabeçalho do documento 17 (linha 714) data o diário de -18 a -16.
    - Timeline.md, linha 152: o engenheiro do audit "desaparece em 2 semanas" em -16; documentos 5 e 17 e INCOHERENCES.md C5 (resolvido): desaparece em -12. A timeline não recebeu a correção.
    - Usado: nada; a Linda não sabe disso no momento de referência.
-   - Recomendação: o líder decide se a pasta pré-natal é canon da biografia dela; se for, entra na ficha e no deep com o vínculo de um dos pais com a Apex-Data; corrigir "8 anos" e a timeline linha 152.
+   - Resolução: decidido pelo líder em 22/12/2026 (L6): a pasta pré-natal não é canon da biografia dela, e o Documento 17 perde o nome dela e a ligação com a Apex-Data; "8 anos" vira 11, e na timeline o engenheiro do audit desaparece em -12. Confirma o que o teste usou.
 
 7. **A Need da ficha contra a própria ficha.**
    - Ficha, linha 29 (Need): ela "confunde silêncio com vazio inicialmente".
    - Ficha, linha 101 (memória dos 5 anos): "Origem da capacidade de ouvir o que falta (silêncio como mensagem). Aos 5 anos ela já sabia que som carrega gente."
    - Deep, linha 27: "Ela trata silêncio como matéria"; deep, linha 37: a correção do arco é perceber que escutar com atenção plena não exige varredura constante, o que é outra Need.
    - Usado: o comportamento de escuta da memória dos 5 anos e do deep §2 (O1, O3); nenhuma resposta depende da Need.
-   - Recomendação: alinhar a Need da ficha à formulação do deep linha 37 (ela confunde escutar com vigiar), que não contradiz a memória dos 5 anos.
+   - Resolução: decidido pelo líder em 22/12/2026 (L7): a Need da ficha passa à formulação do deep, ela confunde escutar com vigiar. Confirma o que o teste usou.
 
 8. **De quem é a lição "sobrevivência sem comunicação é estoque".**
    - Underground, linha 29: a geração nova, a Linda incluída, já "acredita que escassez de visibilidade é morte lenta, que sobrevivência sem comunicação é estoque, não vida".
    - Ficha, linha 56, e deep, linha 107: na crise pós-recrutamento ela duvida ("fui rápida demais") e é o Gus quem lhe ensina a frase.
    - Usado: a posição da geração nova, que é anterior ao jogo (O4, O6, C6); a crise fica fora.
-   - Recomendação: decidir se a Linda já sabe a frase e a perde na crise (o deep do Underground fica e a cena ganha esse peso) ou se aprende com o Gus (o underground linha 29 troca a frase por outra).
+   - Resolução: decidido pelo líder em 22/12/2026 (L8): ela já acredita na frase, perde a fé nela na crise, e o Gus a devolve. Confirma o que o teste usou; a crise segue fora da janela.
 
 9. **A ordem entre combate e recrutamento, e o branching 4.**
    - Arco, linha 192 (Ketsu): "Combate. Sabotagem de transmissor corporativo. Linda se junta."
    - Ficha, linhas 44 e 54 a 58, e deep, linhas 105 a 109: ela entra na party no Retorno, e a crise e a defesa da Zona vêm depois; zona, linha 141, chama a defesa de "Sub-beat Ketsu".
    - Arco, linha 219: o branching 4 deixa ao jogador alertar as Cidades-Gêmeas ou guardar sigilo, mas a crise da ficha, linha 54, presume que o alerta foi dado.
    - Usado: combate, sabotagem, crise e reflexão ficam fora da medição.
-   - Recomendação: alinhar o arco à ficha (recrutamento antes da defesa) e escrever a crise da ramificação de sigilo.
+   - Resolução: decidido pelo líder em 22/12/2026 (L9): o recrutamento vem antes da defesa, e a crise também é escrita para o ramo do sigilo; no arco, o combate e a sabotagem do transmissor vêm antes de ela se juntar ao grupo. Diverge em parte do que o teste usou: a crise e a reflexão ficam depois do recrutamento, fora da janela, mas o combate e a sabotagem caem antes dele e ficaram fora da medição; as notas foram mantidas, e a entrada desses dois eventos fica para o líder. Segue aberto (segunda rodada, L-h): o log do §7 é transmissão às Gêmeas e não cabe no ramo do sigilo.
 
 10. **Quando ela ouve pela primeira vez os sussurros de Polis-Vermelha.**
    - Timeline.md, linha 180 (-2): "Linda começa a captar sussurros em sua rádio analógica".
    - Ficha, linha 43, e deep, linha 103 (Prova): "Patch-Zero canal 2 audível pela primeira vez na fita decodificada"; foreshadowing F052 e diary/foreshadow-links.md, linha 122, dizem o mesmo.
    - Arco, linha 192: ela ouve os sussurros só depois do combate.
    - Usado: só o choque da Prova (N6); a primeira escuta não sustenta nota.
-   - Recomendação: na timeline linha 180, trocar "sussurros" por "transmissões fragmentadas"; o arco segue a ficha.
+   - Resolução: decidido pelo líder em 22/12/2026 (L10): em -2 ela capta transmissões fragmentadas, e os sussurros vêm na Prova. Confirma o que o teste usou.
 
 11. **A Cena 6 ("Bug declarado Feature") no Ato 1.**
    - comic-reliefs.md, linha 51: a Cena 6 é do Ato 1 (introdução à cidade); cena-06, linha 19: "LINDA [passando junto, fones nas orelhas]" ao lado do Gus na praça.
    - Ficha, linha 41, e deep, linhas 71 e 99: no Ato 2 ela recusa o Gus na primeira aproximação, o que não fecha com já andar junto com ele no Ato 1.
    - A ficha (linhas 66, 75 e 76), o foreshadowing (F032 e F103) e o guia de voz usam a cena como pulled quote canônico.
    - Usado: a cena fica fora da medição, apesar de servir para O5 e O6.
-   - Recomendação: mover a Cena 6 para depois do recrutamento dela no Ato 2, ou trocar a Linda por outra personagem na versão do Ato 1.
+   - Resolução: decidido pelo líder em 22/12/2026 (L11): a Cena 6 vai para depois do recrutamento dela, no Ato 2, e pelo C-level (SL-26) dispara depois do recrutamento dela e da primeira visita ao Mirage, o que vier por último. Confirma o recorte do teste.
 
 12. **Quando o Eco do Cânion é destravado.**
    - Arco, linha 190 (Sho): durante a decifragem, antes do recrutamento.
    - Ficha, linha 44 (Retorno): ao entrar na party; ficha, linha 58: no treino com o Cauã depois da crise.
    - Deep, linha 63: "Conjuro de upgrade pós-arco, destravado após a defesa da Zona"; deep, linha 105: no treino conjunto com o Cauã no Retorno.
    - Usado: nada.
-   - Recomendação: um só momento, de preferência o do deep linha 63 (depois da defesa), que é o que depende do Cauã já estar com ela.
+   - Resolução: decidido pelo líder em 22/12/2026 (L12): o Eco do Cânion se desbloqueia depois da defesa da Zona.
 
 13. **A idade em que ela assume a célula jovem.**
    - Ficha, linha 109: "Aos 11 já liderava células de 4 outras crianças"; documento 6 (in-world-docs.md, linha 234): entregue "quando ela assume liderança da célula jovem", em -1.
    - Deep, linha 23: "Aos doze, já liderava célula de quatro outras crianças".
    - Factions.md, linha 638, underground, linha 71, e settings/07-silencio.md, linha 37: "-2 a 0", ou seja, a partir dos 10.
    - Usado: ela lidera a célula na janela (todas as fontes concordam nisso; E3).
-   - Recomendação: pela hierarquia, 11 anos (ficha); ajustar o deep linha 23 e as três linhas de facção e cenário.
+   - Resolução: decidido pelo líder em 22/12/2026 (L13): ela lidera a célula desde os 11 anos. Confirma o que o teste usou.
 
 14. **O log do deep §7: antes ou depois do recrutamento.**
    - Deep, linha 115: datado do Ano 0, fim de outono, depois da decifragem dos oito bits (linha 123), que é a Prova, anterior ao recrutamento.
    - Deep, linha 125: "Brígida tocou violão por cinco minutos seguidos ontem à noite, em afinação pura, sem tossir"; o deep, linha 109, põe esse mesmo fato logo depois da defesa da Zona, que é pós-recrutamento.
    - Deep, linha 123: "identifiquei a filha que Otília busca"; deep, linha 103: na Prova ela só "reconhece nomes" e "guarda"; deep, linha 111, e factions.md, linha 609: a filha "pode estar" em GusWorld City, na sub-quest Ouro.
    - Usado: do log só os hábitos (ela conta, registra, não diz ao Tiago o que percebe); nenhum evento.
-   - Recomendação: datar o log depois da defesa ou tirar dele a linha da Brígida; alinhar o que ela sabe da filha da Otília.
+   - Resolução: decidido pelo líder em 22/12/2026 (L14): o log do deep §7 fica datado depois da defesa, e "identifiquei" vira "suspeito". Confirma o que o teste usou, que tirou do log só os hábitos. Segue aberto (segunda rodada, L-h): o log não cabe no ramo do sigilo.
 
 15. **O documento 6: quem entrega e se ela consegue decifrar.**
    - In-world-docs.md, linha 235: o envelope está "pendurado dentro da jaqueta de couro da Linda", e ela "nunca decifrou (Óxido alto nível além da capacidade dela)"; o Gus decifra num terminal.
    - Tradicoes-cultura.md, linha 191: o Tiago entrega o documento 6 ao fim da Noite Calada, na sub-quest obrigatória do arco.
    - Factions.md, linha 545: "Linda é especialista" na cifra Óxido sônica; ficha, linha 109: aos 11 decifrou o nível três do Tiago.
    - Usado: nada; o documento não sustenta nota (C1 não se apoia nele).
-   - Recomendação: decidir se o envelope já está com ela ou se o Tiago o entrega; se ela é especialista, explicar por que esta cifra está fora do alcance dela (outro nível, outra chave).
+   - Resolução: decidido pelo líder em 22/12/2026 (L15): o Tiago entrega o Documento 6 na Noite Calada, e a cifra está acima do nível dela. Segue aberto (segunda rodada, L-m): o DD-006 ainda põe o envelope na jaqueta dela.
 
 16. **A Câmara do Equinócio Acústico.**
    - Antologia, linha 117: "Eu nunca entrei. Sei a porta."
@@ -528,40 +528,40 @@ Em ordem de importância: primeiro os que mudam fatos da biografia, por último 
    - Zona, linha 120: a câmara é "segredo de oito pessoas" e a lista tem nove nomes.
    - Zona, linha 178: "quatro das cinco memórias formativas" dela ocorrem na casa e na câmara; a ficha tem quatro memórias, e a inicialização é na câmara silente de uma antena lacrada (ficha, linha 105), não na Câmara do Equinócio.
    - Usado: nada.
-   - Recomendação: pela hierarquia a antologia perde; decidir se ela treina na câmara e corrigir a contagem da zona linha 120 e a linha 178.
+   - Resolução: decidido pelo líder em 22/12/2026 (L16): ela nunca entrou na Câmara, e a primeira vez é com o Gus; "oito pessoas" vira nove, e "cinco memórias" vira quatro. Segue aberto (segunda rodada, L-f): o segredo de nove briga com os peregrinos da Ordem que visitam a Câmara em grupos.
 
 17. **O Posto 7 (Estação Espelho Acústico).**
    - Antologia, linhas 3 e 9: estação do Underground, "um buraco redondo na rocha", quinze metros de diâmetro, de origem ignorada.
    - Zona, linha 48, e foreshadowing F045: hangar técnico Sterling de 4 por 7 metros, com console da Operação Espelho Acústico piscando há dezenove anos.
    - Usado: nada (evento da antologia).
-   - Recomendação: a antologia perde; renomear o lugar do conto ou descrevê-lo como o hangar da zona.
+   - Resolução: decidido pelo líder em 22/12/2026 (L17): vale a zona, e o Posto 7 é o hangar técnico Sterling de 4 por 7 metros; a descrição do conto da antologia passa a seguir a zona.
 
 18. **A linhagem Neumann.**
    - Lore-bible.md, linha 482: Tamara é "ancestral materna direta" da Linda; CHARS.md, linha 71: a Brígida é "Descendente linhagem Tamara Neumann"; mas o pai também é Neumann (CHARS.md, linha 124).
    - Timeline.md, linha 244: "Tamara Neumann (~-110) → 4 gerações → Otmar + Brígida"; era-2, linha 731: "cinco elos" até a Linda.
    - Antologia, linha 83: Camila Neumann, "sua bisavó-tia", tradutora do Tablete da Pancada de Neve (também em era-2 e ordem-recursiva.md, linha 195); a Camila não está no CHARS.md.
    - Usado: nada.
-   - Recomendação: dizer se Neumann é o sobrenome de solteira da Brígida ou do Otmar; acertar o número de gerações; acrescentar a Camila ao CHARS.md se for canon.
+   - Resolução: decidido pelo líder em 22/12/2026 (L18): Neumann é o sobrenome do Otmar, e a Brígida é Neumann por casamento; a Tamara é ancestral do Otmar, e a Camila é bisavó-tia, sem entrar no CHARS.md. Segue aberto (segunda rodada, L-a e L-c): a linha 72 do CHARS.md ainda chama a Tamara de ancestral direta da Brígida e da Linda, fora das edições aprovadas, e a Camila aparece na linha 73 do CHARS.md, contra a decisão de deixá-la fora dele; as duas esperam o líder.
 
 19. **A Noite Calada: onde é e quem canta.**
    - Ficha, linha 101, e deep, linha 19: na antena morta do pátio da Zona, com a música em transmissão simultânea entre células.
    - Factions.md, linha 627: tocada na "Câmara Última Frequência", com "vocal melismático Linda" e "Liderada por Mara Bento + Linda Siren canon ato 2+"; PLACES.md, linha 115, liga a câmara ao conto da antologia.
    - Deep, linha 33: ela "continua a tocar uma vez por ano, em vinil duplicado".
    - Usado: a presença dela desde os cinco (E2, O4); quem canta não sustenta nota.
-   - Recomendação: alinhar o lugar e dizer se a Linda já canta na Noite Calada antes do arco ou só depois.
+   - Resolução: decidido pelo líder em 22/12/2026 (L19): a Noite Calada é na antena morta do pátio, e a Linda só canta nela depois do arco. Confirma o que o teste usou.
 
 20. **O compasso e o esquadro de luthier.**
    - CHARS.md, linha 88, deep, linha 91, e settings/07-silencio.md, linha 27: herança do bisavô do Joaquim.
    - Deep, linha 147: "herdados da bisavó luthier".
    - Antologia, linhas 7 e 121: o eixo, o esquadro e o compasso são "do bisavô da Mara".
    - Usado: nada.
-   - Recomendação: bisavô do Joaquim (CHARS.md); corrigir o deep linha 147 e a antologia.
+   - Resolução: decidido pelo líder em 22/12/2026 (L20): o compasso e o esquadro são do bisavô do Joaquim. Segue aberto (segunda rodada, L-g): o lugar deles diverge, debaixo do banco do Posto 7 ou num prego de cobre.
 
 21. **O cordão de 89 nós.**
    - CHARS.md, linha 87, e antologia, linha 37: é da Mara.
    - Deep, linha 147: "O cordão de oitenta e nove nós de Helga", no pescoço da avó dela numa foto.
    - Usado: nada.
-   - Recomendação: da Mara (CHARS.md); corrigir o deep linha 147.
+   - Resolução: decidido pelo líder em 22/12/2026 (L21): o cordão de 89 nós é da Mara. Segue aberto (segunda rodada, L-b): a Helga ainda aparece com o cordão de 89 nós e a mesma foto de -20 no deep do Underground e no settings 07.
 
 22. **Quem entrega o documento 5.**
    - In-world-docs.md, linha 184: "Linda entrega a Gus" se o branching 4 for alertar.
@@ -569,40 +569,40 @@ Em ordem de importância: primeiro os que mudam fatos da biografia, por último 
    - Timeline.md, linha 152: "Linda recebe cópia anos depois".
    - O documento 11 depende do branching 4 e do gate Ouro (in-world-docs.md, linha 453), e por isso também fica fora.
    - Usado: nada.
-   - Recomendação: um só entregador; pela hierarquia dos documentos, o in-world-docs (Linda).
+   - Resolução: decidido pelo líder em 22/12/2026 (L22): quem entrega o Documento 5 é a Linda, que recebe a cópia do Tiago e a repassa.
 
 23. **Casa no térreo com escada.**
    - Deep, linha 11: a casa Neumann fica "no térreo de prédio modesto".
    - Deep, linha 13: quem subiu "a escada do prédio gastou vinte e sete segundos da porta da rua até o batente do quarto"; ficha, linha 97: "Ouviu passos subindo".
    - Usado: os 27 segundos contados aos 8 (N1, origem da hipervigilância), sem depender do andar.
-   - Recomendação: trocar "térreo" por um andar alto no deep linha 11.
+   - Resolução: decidido pelo líder em 22/12/2026 (L23): a casa fica num andar alto. Confirma o que o teste usou, que não dependia do andar.
 
 24. **Os 30 segundos da agulha e a corrente vazia.**
    - Ficha, linha 97: "Conseguiu desparafusar a agulha em 30 segundos exatos (treinou)".
    - Deep, linha 13: treinava em trinta e "Conseguiu em vinte e oito"; deep, linha 47: "vinte e oito segundos".
    - A corrente: ficha, "corrente vazia, esperava algo"; deep, linha 13, "herdada do avô paterno por hábito sem propósito declarado"; antologia, linha 25, "que ele já carregava pra esse caso".
    - Usado: nada.
-   - Recomendação: 28 segundos de um treino de 30 (deep) cabe nas duas versões se a ficha disser "em menos de 30"; a corrente é detalhe de estilo.
+   - Resolução: decidido pelo líder em 22/12/2026 (L24 e L25): a ficha diz "em menos de 30 segundos", e a corrente é herdada e usada por hábito.
 
 25. **Fala pouco ou cantarola.**
    - Deep, linha 27: "Linda fala pouco".
    - Ficha, linha 19, e vozes-party.md, linha 784: frases médias em compasso, e "Às vezes cantarola enquanto fala".
    - Deep, linha 77: o Bento é "o único da party que Linda aceita ouvir cantarolando sem irritação", o que soa estranho para quem cantarola.
    - Usado: as duas coisas, lidas como fala econômica e cadenciada (E6, N4).
-   - Recomendação: estilo; nada a corrigir se o líder aceitar que ela fala pouco e cantarola quando fala.
+   - Resolução: decidido pelo líder em 22/12/2026 (L24 e L25): a fala dela é econômica e cadenciada, e ela cantarola quando fala. Confirma o que o teste usou.
 
 26. **"Família Bento (Brígida)" no CHARS.md.**
    - CHARS.md, linha 84 (Padrinho Tiago): "vínculo com Linda e família Bento (Brígida)"; a Brígida é mãe da Linda, e a família do Bento é Chevalier (CHARS.md, linha 61).
    - Usado: nada.
-   - Recomendação: provável troca de nome; corrigir para "família Neumann (Brígida)" ou dizer se "Bento" aqui é a Mara Bento.
+   - Resolução: decidido pelo líder em 22/12/2026 (L26): o texto passa a "família Neumann (Brígida)".
 
 27. **"Idade canônica em ato 1".**
    - Timeline.md, linha 163: "Linda Neumann nasce (idade canônica em ato 1: 12)"; ela só entra no Ato 2 (arco, linhas 102 e 122).
    - Usado: 12 anos.
-   - Recomendação: trocar "ato 1" por "Ano 0".
+   - Resolução: decidido pelo líder em 22/12/2026 (L27): na timeline, "idade canônica em ato 1: 12" vira "Ano 0". Confirma o que o teste usou.
 
 28. **A primeira visita do Gus à Zona.**
    - Diary/entries-manuscrito-glossario.md, linha 71 (MG-019): "Primeira visita à Zona do Silêncio com a Linda", ela para no meio da rua e fica ouvindo "nada" por 30 segundos.
    - Zona, linha 153 (vinheta 1): o Gus entra no distrito sozinho.
    - Usado: nada (o momento, antes ou depois do recrutamento, não está fixado).
-   - Recomendação: estilo; dizer se a vinheta 1 vem antes da MG-019.
+   - Resolução: decidido pelo líder em 22/12/2026 (L28): a vinheta 1, com o Gus sozinho, vem antes da MG-019, a visita com a Linda.
