@@ -321,7 +321,7 @@ Facção rejeitada:
 
 ## 10. Arquivos por personagem e perfis Big Five
 
-O perfil Big Five (instrumento IPIP-NEO-120 de Johnson 2014: 5 domínios e 30 facetas) é ferramenta de escrita de personagem fictício, não diagnóstico de pessoa real. Cada perfil é um arquivo próprio em `docs/narrative/characters/bfp/<slug>.md`, em que o slug é o nome do arquivo da ficha (ex.: `caua-volt`). A bateria de 120 itens, igual para todos, fica em `docs/narrative/characters/bfp/bateria-bfp.md`. Ficam fora do teste: Gus, Pyotor, Yakov e Brunus. Status dos perfis: Cauã "Volt", Bento "Requiem", Dante "Grid", Iara "Lumen", Jaci "Proxy" e Linda "Siren" com perfil gerado; os demais "⏳ a gerar".
+O perfil Big Five (instrumento IPIP-NEO-120 de Johnson 2014: 5 domínios e 30 facetas) é ferramenta de escrita de personagem fictício, não diagnóstico de pessoa real. Cada perfil é um arquivo próprio em `docs/narrative/characters/bfp/<slug>.md`, em que o slug é o nome do arquivo da ficha (ex.: `caua-volt`). A bateria de 120 itens, igual para todos, fica em `docs/narrative/characters/bfp/bateria-bfp.md`. Ficam fora do teste: Gus, Pyotor, Yakov e Brunus. Status dos perfis: Cauã "Volt", Bento "Requiem", Dante "Grid", Iara "Lumen", Jaci "Proxy", Linda "Siren", Bertoldo Platão, Sterling Locke e Patch-Zero com perfil gerado; os demais "⏳ a gerar".
 
 Fichas por personagem (party e antagonistas):
 - Cauã "Volt": ficha `docs/narrative/characters/caua-volt.md`; deep `docs/narrative/deep/characters/caua-volt.md`; antologia `docs/narrative/deep/antologia/02-caua-volt.md`; perfil BFP `docs/narrative/characters/bfp/caua-volt.md`.

@@ -215,7 +215,7 @@ Sob pressão, ele não entra em pânico: "Mantenho a calma sob pressão" recebe 
 - **Autodescrição e hábito:** `docs/narrative/deep/antologia/06-dante-grid.md`, usada só para o modo como ele se descreve e para os hábitos dele, nunca para fatos.
 - **Precedência:** em conflito entre fontes, vale `CHARS.md`, depois a ficha, depois o deep; a antologia só vale para autodescrição e hábito; cenas e demais documentos vêm por último.
 
-**Frases sem base no canon.** As quatro frases citadas em "As facetas" ficaram em 3, e as facetas delas, Gregarismo, Interesses artísticos, Liberalismo e, no comportamento, Compaixão, pedem leitura com folga.
+**Frases sem base no canon.** As quatro frases citadas em "As trinta facetas" ficaram em 3, e as facetas delas, Gregarismo, Interesses artísticos, Liberalismo e, no comportamento, Compaixão, pedem leitura com folga.
 
 **Decisões do líder de 21/12/2026, já aplicadas.** A Edilma, mãe do Dante, está presente e isolada, sem sequestro: a chantagem é ameaça, não cativeiro. As notas foram dadas com a mãe isolada e fora de qualquer cativeiro, e a Ansiedade não carrega medo de refém; a decisão confirma a ausência de cativeiro. O conflito 4 do arquivo de respostas, sobre o estado da Edilma, foi escrito antes dessa decisão.
 
