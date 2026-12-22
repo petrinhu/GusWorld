@@ -65,9 +65,9 @@ QTE; real-time twitch; HP-sponge boss; dano inflacionado por level; "spam habili
 - **Sintaxe de cartas** legível e curada: tipo + modificador + alvo, gramática internamente consistente.
 - **~200 combinações pré-planejadas** + **5-10 combos secretos** descobríveis por experimentação.
 - **Inimigos especiais = bugs/vírus**; debug = puzzle.
-- **Fractais e padrões numéricos recorrentes visíveis** na flora da Selve; scan revela fórmula do bioma.
+- **Fractais e padrões numéricos recorrentes visíveis** na flora da Selve; o padrão está no próprio mundo, à vista, e quem o lê é o jogador. O scan dos óculos mostra só o que existe: que o objeto é interativo, o estado dele e a silhueta, nunca a regra, a fórmula nem o método (lei do enigma, GW-38; decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, "Lei vence, textos ajustados").
 - **Ruído Coerente (Perlin/Simplex) como standard de RNG natural** — determinístico, seedable, multi-octave, fractal real. Usado em geração de bioma, padrões de spawn, comportamento de fauna passiva, textura procedural.
-- **Diegético:** óculos táticos do Gus **revelam o noise underlying** (modo scan = vê o gradient Perlin literal por trás do "caos aparente").
+- **Diegético, como enfeite:** no modo scan, os óculos táticos do Gus podem mostrar o gradiente de ruído por trás do "caos aparente" como efeito visual, só em lugar onde nenhuma passagem depende dele. O efeito não carrega informação de enigma e nunca substitui a leitura do jogador (GW-38; decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`).
 - **Caos calibrado em camadas:**
   - Maioria da Selve: **caos determinístico** (parece caos, é Mandelbrot).
   - **Fronteira final / Patch-Zero**: caos genuíno irredutível — limite do conhecimento, núcleo de terror narrativo.

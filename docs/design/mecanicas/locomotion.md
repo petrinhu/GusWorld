@@ -42,7 +42,7 @@ A pose **neutra** (pernas juntas) é **UMA SÓ** por direção: serve de idle E 
 
 ## 3. Naming de arquivos e montagem do ping-pong
 
-### Naming sugerido (placeholder; tamanho/tile = pendência §7)
+### Naming sugerido (placeholder; tamanho/tile = pendência §8)
 
 Padrão: `{personagem}_{estado}_{direcao}_{pose}`.
 
@@ -120,7 +120,31 @@ Antes de qualquer sprite existir, o personagem é um **retângulo placeholder** 
 
 ---
 
-## 7. Pendências futuras (explícitas, fora do escopo deste doc)
+## 7. Companheiros em fila fora da luta (decisão do líder de 07/12/2026)
+
+**Decisão** (`docs/decisoes-do-lider.md`, "Fila atrás do Gus"): fora da luta, os companheiros seguem em fila pelo rastro dos passos do Gus, sem desviar de obstáculos por conta própria, e falam frases curtas em pontos marcados do mapa. Esta seção registra a decisão; não reabre a §1.
+
+**Regra da fila:**
+
+- O rastro é a sequência das células que o Gus ocupou, na ordem, já resolvidas pelo GlintFx. O primeiro companheiro pisa a célula de onde o Gus acabou de sair; o seguinte pisa a célula de onde o primeiro saiu, e assim por diante.
+- O companheiro repete o passo do rastro, inclusive o diagonal. Como aquele passo já passou pela regra do canto (§1) quando o Gus o deu, o companheiro não toma caminho próprio e não precisa de busca de caminho.
+- Cada companheiro mostra o sprite cardeal mais próximo do próprio vetor de movimento (GW-26), desenhado à mão e sem espelhamento (§1), e troca de pose pela distância que ele mesmo percorre (§4).
+- Gus parado: a fila para, e cada companheiro fica no quadro neutro da direção em que estava.
+
+**Fronteira com o GlintFx (LEI ZERO, GW-05):** o GusWorld guarda o rastro como lógica de jogo e diz qual célula cada companheiro deve ocupar a cada passo. Mover a entidade pela grade, consultar a colisão e desenhar o sprite são do GlintFx, como para o Gus. Se o framework não oferecer como mover uma entidade para uma célula dada, ou como fazer o companheiro não bloquear o Gus quando ele volta sobre a fila, isso vira pedido ao GlintFx pelo bus, sem contorno no jogo.
+
+**Frases em pontos marcados:** o ponto é marcador do mapa; onde ficam e como disparam está em `docs/design/mundo-topologia.md` §8.1.
+
+**Decisões pendentes do líder:**
+
+- Quantos companheiros aparecem na fila fora da luta: só os da party de luta (Gus e dois companheiros, `docs/decisoes-do-lider.md`) ou todos os recrutados.
+- O que acontece quando algo ocupa ou corta o rastro (porta que fecha, objeto que se move, inimigo que entra na fila).
+- Como a fila se refaz depois de teleporte, troca de área ou entrada e saída de luta.
+- Se o Gus atravessa um companheiro ao voltar sobre a própria fila ou se a fila abre passagem.
+
+---
+
+## 8. Pendências futuras (explícitas, fora do escopo deste doc)
 
 | Pendência | Quando / com quem |
 |---|---|

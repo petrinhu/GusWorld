@@ -21,7 +21,7 @@ A área não é level design (isso é F2-G.1 do level-designer); é a **gramáti
 | **Combate** | encontro turn-based | silhueta de inimigo visível no overworld + ping de Scan | Óculos: contorno hostil no HUD |
 | **Puzzle (Gambito)** | puzzle de patrulha/trajetória | obstáculo de movimento (patrulha, projétil ambiental) bloqueando passagem | Óculos: tabuleiro holográfico sobreponível |
 | **NPC** | diálogo / quest stub | NPC com indicador de fala flutuante (`...`) | nenhuma (social, não técnico) |
-| **Lore** | fragmento decifrável (in-world-doc, terminal, glifo) | brilho sutil + ping de Scan ao alcance | Óculos + Matriz: decodifica texto/glifo |
+| **Lore** | fragmento decifrável (in-world-doc, terminal, glifo) | brilho sutil + ping de Scan ao alcance | Óculos + Matriz: mostram o texto ou o glifo como ele está; decifrar é do jogador (GW-38) |
 | **Terminal** | hack ambiental (porta, ponte, energia) | painel inerte que Scan revela como interativo | Tavus-Drive: joga carta ambiental (GDD §6.2) |
 
 Navegação entre nós: caminho curto e legível (hub + ramos, alinhado a Pillar 5 "hub + radiais"). O VS tem ~1 nó de cada tipo.
@@ -30,23 +30,26 @@ Navegação entre nós: caminho curto e legível (hub + ramos, alinhado a Pillar
 
 Scan é **passivo-ambiente contínuo** fora de combate (não consome AP, que só existe em combate). Materializa o triângulo: **Óculos** captam, **Matriz** amplifica alcance.
 
-- **Alcance:** raio fixo ao redor de Gus (proposta: ~8m em escala de blockout; calibrar em F2-G.EXPLORE). Fora do raio, nós aparecem como silhueta neutra; dentro do raio, revelam tipo + 1 dado.
-- **O que revela por tipo de nó:** combate = fraqueza-âncora prevista (se já scaneado antes em batalha, herda Knowledge); puzzle = vetor da patrulha/projétil; lore = "decifrável" + dica de método; terminal = "interativo via carta X".
-- **Padrão matemático do bioma (GDD §6.1):** ao scanear flora/estrutura da cidade, Óculos expõem o padrão (sequência numérica recorrente nas fachadas, grade ortogonal do circuito). Decifrar o padrão abre passagem ou expõe um "bug" escondido (nó de combate oculto).
+- **Regra do scan (lei do enigma, GW-38; decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, "Lei vence, textos ajustados"):** sobre objetos e elementos de enigma, o scan mostra só o que existe: que o objeto é interativo, o estado dele e a silhueta. Nunca mostra a regra, a fórmula nem o método. A leitura de inimigo não é enigma e segue o §8 e `knowledge-progression.md`. O realce de interativo é uniforme para todo elemento de um enigma, nunca filtrado pelo acerto (decisão técnica do CTO de 07/12/2026, objeto interativo do mapa, `docs/tech/contrato-mapa-glintfx.md`).
+- **Alcance:** raio fixo ao redor de Gus (proposta: ~8m em escala de blockout; calibrar em F2-G.EXPLORE). Fora do raio, nós aparecem como silhueta neutra; dentro do raio, revelam o tipo, se são interativos e o estado.
+- **O que revela por tipo de nó:** combate = fraqueza-âncora prevista (se já scaneado antes em batalha, herda Knowledge); puzzle = vetor da patrulha/projétil (direção atual, estado observável; o ciclo e a janela segura o jogador lê, `puzzle-gambito.md`); lore = que o fragmento é decifrável, sem dica de método; terminal = que o painel é interativo e o estado dele (ligado, desligado, travado), sem dizer qual carta resolve.
+- **Padrão matemático do bioma (GDD §6.1):** o padrão está no próprio mundo, à vista (sequência numérica recorrente nas fachadas, grade ortogonal do circuito), e quem o lê é o jogador. O scan marca os elementos interativos e o estado deles, sem expor o padrão. Decifrar o padrão abre passagem ou expõe um "bug" escondido (nó de combate oculto), e o jogo confere só o acerto.
+- **Efeito do ruído como enfeite:** o efeito visual de ver o gradiente de ruído por trás do caos aparente continua existindo, só onde nenhuma passagem depende dele (`pillars.md` Pillar 2).
+- **Frase-guarda:** qualquer solução em que o jogo aponte a resposta contradiz esta decisão.
 - **Onboarding (F2-D.6):** o 1º nó de lore ensina Scan-overworld antes de qualquer combate. "Aponte o olhar, leia o padrão" via affordance visual, sem wall-of-text (anti-pillar).
 
 ## 4. Gatilho de combate
 
 Aproximação física ao nó de combate dentro de um raio de contato dispara a transição para a FSM de combate (combat.md §3, `SetupPhase`). Feedback de transição < 150ms (flash de HUD + congelamento + wipe para a arena). Regra de vantagem é DECISÃO ABERTA (ver §10).
 
-- Inimigo tem **cone de detecção visível** (Óculos pintam o cone no chão). Entrar no cone = inimigo investe; contornar = combate evitável (stealth opcional, coerente com GDD §6.3 patrulhas).
+- Inimigo tem **cone de detecção visível** (Óculos pintam o cone no chão). O cone se abre em leque, com as casas diagonais à frente, e aponta sempre para onde o desenho do inimigo olha (§4.1). Entrar no cone = inimigo investe; contornar = combate evitável (stealth opcional, coerente com GDD §6.3 patrulhas).
 - Inimigo já derrotado naquela sessão **não respawna** (anti-grind, §8).
 
 ### 4.1 Contrato de detecção (o que o jogo espera enxergar)
 
 **Escopo.** Esta subseção fixa o que a lógica do GusWorld pergunta e recebe sobre detecção de inimigos no overworld. Como a visibilidade é calculada, e como a colisão por célula é resolvida, pertencem ao GlintFx (decisão do líder de 22/08/2026, `ESCOPO.md` do GlintFx). Aqui se define só o contrato entre a lógica do jogo e o framework.
 
-**Tensão que o contrato resolve.** Este documento descreve a detecção em espaço contínuo (§4 "raio de contato" e "cone pintado no chão"; §7 "atualizado em tempo real"), enquanto o mapa é uma grade de células. A lógica do jogo decide sempre sobre células: a posição contínua é apresentação, não critério.
+**Tensão que o contrato resolve.** Este documento descreve a detecção em espaço contínuo (§4 "raio de contato" e "cone pintado no chão"; §7, o indicador de presença), enquanto o mapa é uma grade de células. A lógica do jogo decide sempre sobre células: a posição contínua é apresentação, não critério.
 
 | Parte | Quem | O que é |
 |---|---|---|
@@ -59,15 +62,22 @@ Aproximação física ao nó de combate dentro de um raio de contato dispara a t
 - **Contato (§4):** o "raio de contato" vira um conjunto de células de contato, declarado na parte 1. A escala de metros (§3, ~8m) pertence ao Scan e não entra na detecção.
 - **Cone (§4, §7):** o cone pintado no chão é a apresentação do mesmo conjunto que a lógica consultou. Lógica e apresentação consomem a mesma resposta do mesmo passo; não existem dois cones com formas diferentes.
 - **Consequência:** detecção positiva no overworld dispara o investimento do inimigo (§4); no Gambito, o mesmo evento é a falha do puzzle (`puzzle-gambito.md` §2, reset suave D2).
-- **Forma já usada no Gambito:** `puzzle-gambito.md` §2 e §8 descrevem o cone como uma célula à frente. É o caso particular do mesmo contrato, com conjunto de tamanho um. Este contrato o generaliza sem mudar o puzzle.
+- **Forma já usada no Gambito:** `puzzle-gambito.md` §2 e §8 descrevem o cone como uma célula à frente. É caso particular do mesmo contrato (um conjunto de células declarado por tipo), com conjunto de tamanho um, e não do leque do overworld; se o Gambito herda o leque fica em aberto, abaixo. Este contrato o generaliza sem mudar o puzzle.
 
 **Caso em diagonal (exposto pela GW-26).** Quando o Gus está em célula diagonal ao inimigo, essa célula é perguntada como qualquer outra célula do conjunto, e a resposta continua booleana. O fato de o Gus ter chegado por movimento diagonal não muda a pergunta.
 
-**DECISÃO ABERTA (não decidida neste documento):**
+**Decididas (antes abertas neste documento):**
 
-- **Forma do conjunto:** se as células diagonais à frente do inimigo entram no conjunto de detecção (parte 1). Isto define o que o jogador consegue ler no cone.
-- **Orientação do inimigo que anda em diagonal:** o cone segue o sprite cardeal mais próximo (quatro) ou o vetor exato de movimento (oito). A GW-26 fixa o sprite em quatro, mas não diz qual orientação alimenta o conjunto de detecção.
-- **Frequência da consulta:** a pergunta é refeita a cada passo de célula (do Gus e do inimigo), ou a cada quadro enquanto o movimento é contínuo dentro da célula.
+- **Forma do conjunto (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, "Leque seguindo o boneco"):** o conjunto se abre em leque e inclui as casas diagonais à frente do inimigo, além das casas em linha reta à frente. O alcance, e com ele a largura do leque em cada fileira, é dado de design por tipo de inimigo (parte 1) e se ajusta no playtest; este documento não fixa número.
+- **Orientação (mesma decisão):** o conjunto aponta sempre para onde o desenho do inimigo olha, numa das quatro direções cardeais. Quem anda em diagonal mostra o cardeal mais próximo do vetor de movimento (GW-26), e é esse mesmo cardeal que orienta o conjunto: o que o jogador vê no boneco concorda com o que está pintado no chão. Não existe orientação em oito para a detecção.
+- **Frequência da consulta (decisão técnica do CTO de 07/12/2026, orçamento de desempenho, `docs/decisoes-do-lider.md`):** a pergunta é refeita a cada passo de célula, do Gus ou do inimigo, nunca a cada quadro. O cone pintado muda no mesmo passo, porque lógica e apresentação leem a mesma resposta.
+
+Com isto fica respondida a parte do jogo da pergunta (1) do `D64`: o jogo espera enxergar um leque de células, orientado pelo cardeal do desenho, consultado por passo de célula. Como a visibilidade e a oclusão são calculadas continua sendo do GlintFx (LEI ZERO); se a consulta da parte 2 ainda não existe no framework, ela vira pedido ao GlintFx pelo bus, sem contorno no jogo.
+
+**Ainda em aberto:**
+
+- **Empate na diagonal pura:** quando o vetor de movimento fica exatamente entre dois cardeais, qual deles o desenho mostra (e, por consequência, para onde o leque aponta). `locomotion.md` não fixa o desempate. Decisão pendente do líder.
+- **Cone do Gambito:** `puzzle-gambito.md` §2 e §8 usam cone de uma célula à frente, que deixa de ser caso particular do leque com diagonais. Se o tabuleiro do Gambito herda o leque ou guarda a forma própria é decisão pendente do líder, junto da pergunta (2) do `D64`.
 
 ## 5. Gatilho do puzzle Gambito
 
@@ -85,8 +95,8 @@ Os 3 vértices têm papel ativo no overworld; sem isto a spec violaria Pillar 3.
 
 | Vértice | Papel na exploração |
 |---|---|
-| **Óculos Táticos** | input/scan contínuo: revela tipo de nó, cone de detecção inimiga, tabuleiro de patrulha, padrão do bioma |
-| **Matriz Ortodôntica** | amplifica alcance do Scan-overworld e filtra ruído da cidade (combat.md §12 "sonar maxilar"); destaca anomalias |
+| **Óculos Táticos** | input/scan contínuo: revela tipo de nó, cone de detecção inimiga, tabuleiro de patrulha, e o que é interativo no bioma, com o estado e a silhueta; o padrão do bioma fica à vista do jogador, sem leitura feita pelos óculos (§3, GW-38) |
+| **Matriz Ortodôntica** | amplifica alcance do Scan-overworld e filtra ruído da cidade (combat.md §12 "sonar maxilar"); destaca anomalias com o mesmo realce uniforme do §3, nunca filtrado pelo acerto de um enigma |
 | **Tavus-Drive** | executa cartas ambientais em nós-terminal (GDD §6.2 duplo-uso: a mesma carta resolve combate e puzzle) |
 
 ## 7. Feedback visual ≤150ms (HUD diegético)
@@ -95,7 +105,7 @@ GDD §4 exige reação < 150ms. Na exploração:
 
 - **Mapa/HUD holográfico:** minimapa diegético dos Óculos; nós aparecem como ícones por tipo ao entrar no alcance do Scan.
 - **Ping de Scan:** ao revelar um nó, pulso visual + som curto (< 150ms do cruzamento do alcance ao ícone aparecer).
-- **Indicador de presença:** cone de detecção inimiga pintado no chão, atualizado em tempo real.
+- **Indicador de presença:** cone de detecção inimiga pintado no chão, em leque, atualizado a cada passo de célula pela mesma resposta que a lógica usa (§4.1); a animação da pintura entre um passo e outro é apresentação, desenhada pelo GlintFx.
 - **Notificação de decifração:** ao decifrar lore/padrão, micro-toast diegético (`PADRÃO IDENTIFICADO`) + entrada no Diário do Gus.
 - Multimodal (Pillar 4 a11y): ícone + cor + som, nunca só cor.
 
@@ -126,4 +136,4 @@ Itens ratificados pelo criador supremo Sprint 2 W2 2026-06-03.
 **Cross-docs confirmados (Sprint 2 W2):** `puzzle-gambito.md` §8 (caminho único VS, reset suave, sem custo) e `knowledge-progression.md` §8 (Scan-overworld = meia-revelação, zero kill-count) criados no mesmo sprint. Cross-refs casam.
 
 ---
-**Última revisão:** 2026-06-03 (F2-D.5 Sprint 2 W2). Decisões DA-1/DA-2/DA-3 canonizadas pelo criador supremo 2026-06-03.
+**Última revisão:** 2026-12-22 (`D74`: scan pela GW-38 no §3 e no §6, cone em leque e frequência por passo no §4.1 e no §7, pelas decisões de 07/12/2026). Decisões DA-1/DA-2/DA-3 canonizadas pelo criador supremo 2026-06-03.

@@ -424,6 +424,17 @@ Lares canônicos, mapeados nos tiers de dificuldade:
 - **Ordem ABERTA, só sugerida por dificuldade** (gdd §7.1): sem ordem forçada; a distância-dificuldade nudga naturalmente Iara/Dante (T2) → Linda (T3) → Bento/Jaci (T4). Cada arco tem de funcionar em qualquer ordem (já é o design canon do Ato 2, "ordem livre").
 - **Dante recrutável CEDO (simmer longo):** o Ferrovelhos (Periferia Industrial, lar dele) é T2/perto da origem, então o Dante naturalmente entra entre os primeiros — quanto mais tempo na party antes da revelação, mais dolorosa a traição. Nudge por proximidade, **sem gate duro**; um jogador que o deixe pra depois aceita um simmer mais curto (edge case do mundo aberto). Casa com o foreshadow que dispara "após 3 slots de Ato 2".
 
+### 8.1 Companheiros no mapa fora da luta (decisão do líder de 07/12/2026)
+
+Decisão (`docs/decisoes-do-lider.md`, "Fila atrás do Gus"): os companheiros seguem em fila pelo rastro dos passos do Gus, sem desviar de obstáculos por conta própria, e falam frases curtas em pontos marcados do mapa. A regra da fila está em `docs/design/mecanicas/locomotion.md` §7.
+
+- **Consequência para o layout:** como a fila só repete o rastro, nenhum trecho do mapa precisa de largura extra para a party passar; onde o Gus passa, a fila passa.
+- **Ponto de frase:** é marcador do mapa, com tipo e id estável no canal de propriedades (`docs/tech/contrato-mapa-glintfx.md` §2.4), como o spawn e o ponto de save. O marcador diz quem fala e qual chave de texto toca; o texto sai do catálogo por chave (GW-39) e aparece só como texto, sem voz (corte C-04, GW-29).
+- **Lei do enigma:** frase de companheiro nunca anuncia o padrão nem a resposta de um enigma (GW-38). Frase-guarda: qualquer solução em que o jogo aponte a resposta contradiz esta decisão.
+- **Texto das frases:** fica com a narrativa; este documento não escreve fala.
+
+Decisões pendentes do líder: onde ficam os pontos de frase em cada área e quantos por área (cabe no orçamento por área do `D66`); se a frase toca uma vez por save ou se repete; e o que acontece quando o companheiro do marcador não está na fila.
+
 ## 9. Itens-chave e atalhos (seed #7, decisões do líder 2026-07-18)
 
 O gating é sempre por **dificuldade, nunca barreira dura** (§1). As **áreas especiais contornáveis** viram **atalhos** — encurtam entre dois pontos **já alcançáveis pelo caminho longo**, NUNCA são o único acesso. O que destrava um atalho vem de **três fontes misturadas**:
