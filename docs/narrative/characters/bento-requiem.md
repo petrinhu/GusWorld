@@ -46,7 +46,7 @@
 | **Recusa** | Bento hesita: brigar contra mestres mais velhos viola tradição. Conflito interno. |
 | **Mentor** | [[gus]] aparece como aliado externo improvável. Os dois discutem. Mestre-Hierofante intervém calmamente: "tradição que não admite o novo morre velha." |
 | **Prova** | Eco dos mortos na catedral menor: contaminação residual do Mestre Garante e dos mestres pró-Sterling, mortos off-screen em -0.5 (P4) pela interferência ressonante da Sterling Corp, que agitou o resíduo dormente do Patch-Zero na Catedral Menor; o registro oficial diz queda em ruína. Bento confronta Patch-Zero canal 3 ("limite do conhecimento"). Cripto-glifos lidos. |
-| **Retorno** | Bento junta-se à party. Conjuro novo: **Cronômetro Ressonante**. Ordem Recursiva oficialmente toma posição anti-Sterling. |
+| **Retorno do arco** | Bento junta-se à party. Conjuro novo: **Cronômetro Ressonante**. Ordem Recursiva oficialmente toma posição anti-Sterling. |
 
 ---
 

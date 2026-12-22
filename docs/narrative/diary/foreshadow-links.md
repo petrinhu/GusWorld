@@ -171,7 +171,7 @@ Convenções de colunas:
 | F098 | PAT/COM-BEN | Patch-Zero canal 3 arco Bento (mapeado §2.3) | (ver §2.3 F098) | n/a | n/a | n/a | Cross-ref. |
 | F110 | STE/COM-BEN | Mestres pró-modernização Ordem aceitam parceria Sterling (mapeado §2.2) | (ver §2.2 F110) | n/a | n/a | n/a | Cross-ref. |
 | F111 | STE/E1/COM-BEN | Catedrais saqueadas -3 (mapeado §2.2) | (ver §2.2 F111) | n/a | n/a | n/a | Cross-ref. |
-| F128 | END/COM-BEN | Cena 4 bonus epilogue Ouro: Beatriz Pólvora abre Escola de Asmódico aberta | Manuscrito (entry epilogue Ouro) | M-EPI-04 | Ouro (cena exclusiva ending Ouro) | **Amarela** + **Azul** | **Plant crítico Ouro.** Payoff F073 + F022 (Almagre recuperado). |
+| F128 | END/COM-BEN | Cena 4 bonus epilogue Ouro: Beatriz Pólvora abre Escola de Asmódico aberta | Manuscrito (entry epilogue Ouro) | M-EPI-04 | Ouro (cena exclusiva ending Ouro) | **Amarela** + **Azul** | **Plant crítico Ouro.** Payoff F073 + F022 (Almagre recuperado em parte). |
 
 ### 2.7 Companion-Linda (F046, F065, F085-F089): 7 plants
 
@@ -322,7 +322,7 @@ Lista exaustiva dos plants F### ligados a gates Bronze / Prata / Ouro. Entry afe
 | F105 | M-EPI-HOOK3 (voz Dante ambígua) | **Universal** (pós-créditos) | Hook 3 pós-créditos. Pillar 4 contém ambiguidade. |
 | F115 | F-NPC-29 + M-040 (Vitória Marquês) | **Ouro** (sidequest opcional FIR dissensão) | Bonus epilogue cena adicional possível: FIR fragmentada após queda Sterling (cena curta texto/visual). |
 | F125 | M-049 + P-DOC08 (Auditoria Cruzada) | **Ouro** OU sub-quest pré-climax pra antecipar doc 8 | Influencia branching #5 (redenção forçada Dante): Knowledge alta + Auditoria Cruzada completa = mais opções climax Etapa 1. |
-| F128 | M-EPI-04 (Beatriz Pólvora Escola Asmódico) | **Ouro exclusivo** (cena destravada apenas Ouro) | Bonus epilogue cena 4. Payoff F073 (aprendiz reversa) + F022 (Almagre recuperado). |
+| F128 | M-EPI-04 (Beatriz Pólvora Escola Asmódico) | **Ouro exclusivo** (cena destravada apenas Ouro) | Bonus epilogue cena 4. Payoff F073 (aprendiz reversa) + F022 (Almagre recuperado em parte). |
 
 > **Total sticky note azul:** 14 plants gates ending. Plants críticos Ouro: F021, F025, F057, F063, F064, F077, F099, F125, F128 (9 plants). Player que perde 1-2 ainda alcança Ouro estruturalmente; perder 4+ rebaixa pra Prata mesmo com Knowledge total alta.
 

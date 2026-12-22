@@ -45,7 +45,7 @@
 | **Encontro hostil** | Nos Dutos, junto ao Pilar Era 1, o Cauã confronta o Gus: forasteiro dos setores de cima mexendo no lar dele (território Pythia); presume que o Gus **causou** o defeito. Atrito. Sem resgate: o Cauã não é passivo. |
 | **Prova (cooperação)** | O aparato da Era 1 só desliga com os dois juntos. Gus **lê** (scan) a topologia corrompida do circuito e dita a sequência; o Cauã **é a corrente** e redireciona a energia. Puzzle cooperativo em cadeia de 3 sub-circuitos (`gus-abertura.md` §13.5). |
 | **1º combate cooperativo** | Na saída, um autômato corrompido pelo mesmo sinal do aparato bloqueia um corredor estreito. Gus + Cauã enfrentam **juntos**: primeiro combate do jogo, cooperativo, não solo (`gus-abertura.md` §13.3 passo 8). |
-| **Retorno** | Rivais viram aliados por terem resolvido o aparato juntos. O Cauã entra na party como Companion #1. Os Dutos viram hub seguro alternativo. Semente velada da Subestação 7 plantada só no ambiente (o Cauã reage mal ao lugar; nada é explicado ainda). |
+| **Retorno do arco** | Rivais viram aliados por terem resolvido o aparato juntos. O Cauã entra na party como Companion #1. Os Dutos viram hub seguro alternativo. Semente velada da Subestação 7 plantada só no ambiente (o Cauã reage mal ao lugar; nada é explicado ainda). |
 
 ### Fase 2: retorno de aprofundamento (slot de Ato 2)
 

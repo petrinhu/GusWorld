@@ -41,7 +41,7 @@
 | **Recusa** | Recusa [[gus]] como "criança honesta demais pra esse trabalho". |
 | **Mentor** | Gus prova competência decifrando regex Óxido enquanto Iara o observa sem se anunciar ("Pra você, é múmia falando. Pra mim, é poesia."). Iara aceita parceria. A Cena 5 (`comic-reliefs/cena-05-expressao-regular.md`) é pós-recrutamento. |
 | **Prova** | Infiltração no núcleo do Cult. Confronto Sterling holograma alta fidelidade (manipulação filosófica). Iara quase cede ("Cada negação sua é instrução que ele lê. Você acha que recusa. Apenas alimenta. Continue."); Gus a ancora. |
-| **Retorno** | Iara junta-se à party. Conjuro novo: **Decoy Lumen**. Reveal: facção artista existe internamente; futuro arco pós-recrutamento. |
+| **Retorno do arco** | Iara junta-se à party. Conjuro novo: **Decoy Lumen**. Reveal: facção artista existe internamente; futuro arco pós-recrutamento. |
 
 ---
 

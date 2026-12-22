@@ -54,7 +54,7 @@ Dante segue **a estrutura aparente**, mas cada beat é cobertura para a operaç�
 | **Recusa** | Resiste ajuda inicial ("não preciso") | Cumprimento de roteiro: parecer relutante. |
 | **Mentor** | [[gus]] prova competência via desativação coordenada de drones | Dante "aceita parceria" porque era o objetivo desde sempre. |
 | **Prova** | Combate com FIR; Dante salva Gus de uma armadilha (genuíno; precisa do Gus vivo) | Genuíno operacionalmente. Estratégia. |
-| **Retorno** | Junta-se à party. Torre Modular Anti-Aérea destravada. Manutenção gratuita do aparelho ortodôntico do Gus oferecida. | **Rootkit começa a ser instalado nesta manutenção.** |
+| **Retorno do arco** | Junta-se à party. Torre Modular Anti-Aérea destravada. Manutenção gratuita do aparelho ortodôntico do Gus oferecida. | **Rootkit começa a ser instalado nesta manutenção.** |
 
 ---
 
