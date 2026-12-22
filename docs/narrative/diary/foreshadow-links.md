@@ -197,7 +197,7 @@ Convenções de colunas:
 | F095 | COM-JAC/PAT | Raposa-fractal aos 8 anos Jaci (memória formativa, mapeado §2.3) | (ver §2.3 F095) | n/a | n/a | n/a | Cross-ref. |
 | F096 | COM-JAC/PAT | Bilhete código Pythia bio Mariana: "não passar daqui sem mim ou sem Jaci. Mestre Loanis morreu por seis metros a mais." | Pickup + Mapa | P-OBJ-12 + MAP-08-08 | Knowledge baixa (Jaci lê de primeira) | **Amarela** | Fronteira mortal Selve Profunda. |
 | F101 | COM-JAC/END | Pena de pelicano branco na porta da casa (Mariana a Jaci 5 anos): "ele veio te ver" | Ficha-Mariana (Memória formativa Jaci) | F-NPC-19 + F-JAC-MF-02 | Ouro | **Amarela** + **Azul** | Foreshadow bonus epilogue Ouro. |
-| F102 | COM-JAC | Cordão de cipó trançado Mariana com 11 nós (1 por solstício Jaci) | Ficha-Mariana (detalhe visual) | F-NPC-19 | n/a (visual) | **Amarela** (Ouro: 12º nó adicionado in-frame) | Marca de tempo; em Ouro cresce in-frame epilogue. |
+| F102 | COM-JAC | Cordão de oitenta e nove nós da Mariana; "cada nó é um inverno" é a história que ela conta às crianças | Ficha-Mariana (detalhe visual) | F-NPC-19 | n/a (visual) | **Amarela** (Ouro: Jaci dá o primeiro nó de um cordão novo) | Marca de tempo passado vivido juntas. |
 | F121 | E1/COM-JAC | Espiral logarítmica sobre folha estilizada bordada em mantos Pelicano Branco | Ficha-Pelicano-Branco | F-FAC-PB | n/a (visual) | **Verde** + **Amarela** | Tradição matemática viva. |
 | F124 | STE/COM-JAC | Mariana descobriu drone Sterling camuflado em -0.5 com Tatauín, resolveu não tocar | Ficha-Mariana + Timeline | F-NPC-19 (atualização) + T-(-0.5) | Knowledge média | **Cinza-prateado** + **Amarela** | Escolha tática prudente. |
 
@@ -310,7 +310,7 @@ Lista exaustiva dos plants F### ligados a gates Bronze / Prata / Ouro. Entry afe
 | Plant | Entry afetada | Gate destravado | Cena ending impactada |
 |---|---|---|---|
 | F057 | P-DOC11 (pichações Polis-Vermelha) | **Ouro** (branching arco Linda + posse docs 5, 7) | Bonus epilogue cena 3 (Cauã + Linda fundando oficina mista nos Dutos; eco F088). |
-| F063 | MAP-08-11 (Câmara Neo-Sylvania) | **Ouro** (replantio bonus epilogue) | Bonus epilogue cena 1 (vilarejo Pelicano Branco em festival; F101 pena recontextualizada; F102 12º nó adicionado). |
+| F063 | MAP-08-11 (Câmara Neo-Sylvania) | **Ouro** (replantio bonus epilogue) | Bonus epilogue cena 1 (vilarejo Pelicano Branco em festival; F101 pena recontextualizada; F102: primeiro nó de um cordão novo, dado pela Jaci). |
 | F064 | P-DOC15 (placa cripto-glífica Catedral-Mãe) | **Ouro** (branching arco Bento + Knowledge > 80% + decifragem) | Confirmação linhagem Neo-Sylvania → Verônica → Gus em climax Sterling Fase 2 (puzzle decodificação). |
 | F077 | P-DOC13 (bilhete final Davi → Inácia) | **Ouro** (Knowledge alta + sub-quest "favor pequeno") | Reveal pleno wound Cauã; Davi recontextualizado como agente. Influencia bonus epilogue cena 3. |
 | F084 | F-IAR-01 (origem Iara) | **Ouro** (sub-quest opcional Patrício Velô + Knowledge alta) | Revelação parcial: mãe biológica era operária Polis-Vermelha. Não destrava cena epilogue exclusiva mas alimenta densidade narrativa Ouro. |

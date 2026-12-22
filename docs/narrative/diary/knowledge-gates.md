@@ -95,7 +95,7 @@ Crescimento por trigger único catalogado. Cada trigger tem ID de eventual no sa
 
 Endings em GusWorld são **gradiente knowledge-gated, não escolha binária** ([[arco-principal]] §Endings). O climax estrutural é o mesmo nos três casos. O que muda é a textura do epilogue + sub-cenas bonus + fechamento dos arcos companion + estado do mundo pós-jogo.
 
-A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Selve Profunda, ato 3), onde 3 caminhos visíveis se apresentam (F100): leste (Bronze, fuga), norte (Prata, confronto direto), oeste (Ouro, compilação reversa). Knowledge baixa só consegue ler o caminho leste como opção real; Knowledge média lê leste e norte; Knowledge alta lê os três, e a terceira opção destrava em diálogo com Patch-Zero canal 3 no climax (F099).
+A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Selve Profunda, ato 3), onde 3 caminhos visíveis se apresentam (F100): leste (Bronze, fuga), norte (Prata, confronto direto), oeste (Ouro, compilação reversa), e os três levam à luta final na Cúpula Sterling. Knowledge baixa só consegue ler o caminho leste como opção real; Knowledge média lê leste e norte; Knowledge alta lê os três, e a terceira opção destrava em diálogo com Patch-Zero canal 3 no climax (F099).
 
 ### 4.1 Bronze (rota de fuga, low-knowledge)
 
@@ -105,12 +105,12 @@ A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Sel
 
 **Cena climax (rota leste):**
 - Duração ~30 segundos. Narração curta.
-- Sterling sobrevive (não derrotado tecnicamente; foge para refúgio corporativo subterrâneo); GRE continua em standby parcial.
-- Companions sobrevivem todos. Dante: se vivo (capturado em branching #5), morto pela Sterling Corp residual off-screen pós-jogo.
+- Sterling cai e some da cadeira; no Bronze, o Diário anota o boato de que ele fugiu para um refúgio corporativo subterrâneo, sem confirmação; GRE continua em standby parcial.
+- Companions sobrevivem todos. Dante: como em todos os endings, morto ou dado como morto (na captura, em custódia, sem corpo; F105).
 
 **Estado do mundo:**
 - Polis-Vermelha não consegue recuperação (espelho ativo).
-- Cidades-Gêmeas demoram a estabilizar (player não alertou em branching #4).
+- Cidades-Gêmeas demoram a estabilizar, e mais ainda se o player não alertou no branching #4.
 - Vilarejo do Pelicano Branco perde 100% das sementes-relíquia (F063 não pago).
 - Cena final: Gus na bancada, soldando. Mãe entra com chá. Janela: holografia Sterling apagou, mas neon ainda fraco. Sem som de pássaro mecânico Catedrais.
 - Diário entry final F104 ("sinal anômalo detectado em [cidade-irmã]") toca em pulsação intensa.
@@ -126,7 +126,7 @@ A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Sel
 **Cena climax (rota norte):**
 - Duração ~60 segundos. Cena composta.
 - Sterling cai. Patch-Zero selado controlado (não destruído; coerência Pillar 2: caos irredutível existe).
-- Dante: morte ou captura conforme branching #5 escolhido pelo player.
+- Dante: morto ou dado como morto, conforme o branching #5.
 
 **Estado do mundo:**
 - Polis-Vermelha começa recuperação lenta (foreshadow F113 contido).
@@ -155,7 +155,7 @@ A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Sel
 - Vilarejo do Pelicano Branco recupera 100% das sementes-relíquia.
 
 **Bonus epilogue (4 cenas adicionais):**
-1. Vilarejo do Pelicano Branco em festival. Jaci com avó Mariana. Pena de pelicano branco (F101) recontextualizada. Mariana adiciona 12º nó no cordão de cipó (F102, pagando 4 anos em 1 frame).
+1. Vilarejo do Pelicano Branco em festival. Jaci com avó Mariana. Pena de pelicano branco (F101) recontextualizada. A Jaci, já com o cordão de 89 nós no pulso, dá o primeiro nó num cordão novo de cipó e o entrega à criança mais nova do vilarejo, contando a mesma história ("cada nó é um inverno"); a Mariana olha e não diz nada: a tradição passou de mão (F102).
 2. Bento em catedral aberta ao público. Primeira lição de Asmódico a uma criança. Engrenagem-mestre de dentes em razão recorrente girando de fundo.
 3. Cauã + Linda fundando oficina mista nos Dutos Infernais (Subestação 7 reconvertida como hub seguro juvenil pós-jogo). Mara Bento ouve vinil Última Frequência reconstituído (eco F088).
 4. **Cena Beatriz Pólvora** (F128). Beatriz aos 17 (+1 ano timeskip) abre Escola de Asmódico aberta a não-membros da Ordem Recursiva, na Praça do Compilador da Periferia (escolha simbólica: tradição catedral encontra território cooperativo Era 2). Crianças da Periferia se inscrevem. Mestre Almagre passa, faz sinal de aprovação com a cabeça (não fala; recuperou da quebra moral pós-reveal Dante). Bento aparece 1 segundo no fundo, segurando escudo-catedral, sorri pequeno. Duração 8-12 segundos sem diálogo. Tradição flexível continua viva, não dogma.
@@ -210,7 +210,7 @@ Cada barra micro mostra **valor absoluto** (ex: "E1: 32") + **gradiente cromáti
 
 ### 5.4 Notificações de gate atingido
 
-Quando Knowledge cruza threshold de gate (40%, 50%, 75% etc), notificação discreta canto inferior:
+Quando Knowledge cruza threshold de gate (50% e 75%), notificação discreta canto inferior:
 
 ```
 ┌─────────────────────────────────────────┐

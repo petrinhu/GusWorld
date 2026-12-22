@@ -333,9 +333,9 @@ Após combate Sterling Fase 2, mini-puzzle de selagem:
 
 | Knowledge total | Resultado |
 |---|---|
-| **< 40% (Bronze)** | Selagem parcial. Patch-Zero quase escapa. Diário entry final menciona sinal anômalo em cidade-irmã não nomeada. Stinger pós-créditos pulsa intenso. |
-| **40-80% (Prata)** | Selagem completa da instância local. Patch-Zero adormece em laboratório controlado. Stinger pós-créditos pulsa moderado. |
-| **> 80% (Ouro)** | Selagem reforçada. Cidades-irmãs cooperam pós-jogo para conter cascata. Stinger ainda pulsa (Patch-Zero NÃO é destruído nunca; coerência P2), mas com menos intensidade. Mensagem final mais esperançosa. |
+| **abaixo de 50% (Bronze)** | Selagem parcial. Patch-Zero quase escapa. Diário entry final menciona sinal anômalo em cidade-irmã não nomeada. Stinger pós-créditos pulsa intenso. |
+| **50-75% (Prata)** | Selagem completa da instância local. Patch-Zero adormece em laboratório controlado. Stinger pós-créditos pulsa moderado. |
+| **75% ou mais (Ouro)** | Selagem reforçada. Cidades-irmãs cooperam pós-jogo para conter cascata. Stinger ainda pulsa (Patch-Zero NÃO é destruído nunca; coerência P2), mas com menos intensidade. Mensagem final mais esperançosa. |
 
 ### Por que Patch-Zero NÃO morre
 
