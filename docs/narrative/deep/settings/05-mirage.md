@@ -42,7 +42,7 @@ A sombra que paira sobre toda a estrutura é Sonja Murmúrio, morta em -34 aos t
 - **-8.** Primeira sondagem comercial Sterling Corp ao Setor.
 - **-34.** Adila Murmúrio assume liderança nominal sob tutela administrativa transitória aos seis anos, Sonja conduzida a retiro contemplativo em propriedade interna da Cult, e morre no mesmo ano em circunstâncias nunca esclarecidas. Atestado emitido por médico contratado da Cult menciona exaustão sensorial crônica, expressão ausente em qualquer compêndio clínico oficial. Cross-ref [[CHARS]] Sonja Murmúrio (morta -34 aos 33) + [[factions]] §5.
 - **-6.** Adila consolida tutela administrativa plena sob argumento de modernização operacional, 28 anos após a morte de Sonja. Companhia rebatizada Cult Mirage. Pacto Sensorial canonizado em oitenta e nove cláusulas. Iara Koslov adotada formalmente por Adila aos seis anos.
-- **-3.** Marlena Aurora internada em reabilitação sensorial após confronto público com Adila durante reunião interna.
+- **-3.** Marlena Aurora internada em reabilitação sensorial após protestar contra Adila no palco do festival de -3.
 - **-1.** Iara Koslov deserta aos onze anos. Operação Atualização Sensorial planejada para o Ano 0 entra em fase de calibração.
 - **Ano 0.** Festival de Atualização Sensorial sabotado por Iara e Gus na resolução pós-recrutamento do arco Iara, depois que ela entra na party; Adila desce do palco silenciada. Crise reverberante para a facção pró-Sterling. Ala artista respira pela primeira vez em anos.
 
@@ -56,7 +56,7 @@ As pinturas herdadas de Sonja, guardadas no depósito climatizado de Adila, cont
 
 ## 6. Trecho in-character
 
-> **Adepta Filomena Garda, caderno doméstico, registro privado datado -0.5, transcrito sem revisão.**
+> **Adepta Filomena Garda, caderno doméstico, registro privado datado -3, transcrito sem revisão.**
 >
 > *Eles me chamaram pra subir três níveis de cor. Cleomir falou em pessoa, na sala lateral do Caleidoscópio, com a voz que ele usa quando lê a carta. Aceitei. Já tinha frequentado cinco sessões esse trimestre, calibrei a pulseira, abri o anexo do Pacto. Subi.*
 >

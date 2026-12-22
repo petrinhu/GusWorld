@@ -710,7 +710,10 @@ interface IEnemyBrain {
 | **Trash** | `ScriptedBrain` | determinístico, roteiro fixo. Intent 100% legível. |
 | **Elite** | `UtilityBrain` | pontuação de utilidade por ação (escolhe melhor jogada por heurística). Intent legível. |
 | **Mini-boss** | `UtilityBrain` | utility sem ruído Perlin; intent legível porém complexo. Gambito-Prever funciona normalmente. |
+| **Chefe (Sterling e chefes de arco)** | `UtilityBrain` sem ruído, roteiro por fase | o mesmo padrão a cada tentativa, que o jogador aprende e decodifica; Gambito-Prever funciona. |
 | **Boss do Patch-Zero (tier exclusivo)** | `UtilityBrain` + **ruído Perlin exclusivo** | caos irredutível reservado EXCLUSIVAMENTE para Patch-Zero; Gambito-Prever retorna ruído. N.2 R3, one-way door 2026-06-03. |
+
+**Caos novo por tentativa (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`):** Contra o Patch-Zero, o comportamento caótico sai diferente a cada nova luta, mesmo que o jogador repita as escolhas depois de recarregar. É a única exceção à regra de que recarregar repete o resultado, e a gravação da partida continua reproduzindo tudo exatamente.
 
 **Vertical slice F2-E.5 entrega apenas `ScriptedBrain` + a interface `IEnemyBrain`** (com `IntentPreview`). `UtilityBrain` e a camada de ruído ficam para jogo posterior, mas a interface já contempla os três níveis.
 

@@ -72,7 +72,7 @@ A sede é o Setor inteiro. Não há um templo central, não há um relicário, n
 - **-8.** Primeira sondagem comercial Sterling Corp ao Setor. Otoniel Rens contratado como consultor financeiro externo.
 - **-34.** Adila Murmúrio assume liderança nominal sob tutela administrativa transitória, Sonja conduzida a "retiro contemplativo" em propriedade interna da Cult, e morre no mesmo ano em circunstâncias nunca esclarecidas. Atestado emitido por médico contratado da Cult menciona "exaustão sensorial crônica", expressão ausente em qualquer compêndio clínico oficial. Adila tem seis anos na época, herda a função sob curadoria de hierofantes de transição. Cross-ref [[CHARS]] Sonja Murmúrio (morta -34) + [[factions]] §5 cronologia oficial.
 - **-6.** Adila consolida tutela administrativa plena sob argumento de modernização operacional, passa de hierofante nominal a operacional plena 28 anos após a morte de Sonja. Companhia rebatizada Cult Mirage. Pacto Sensorial canonizado em oitenta e nove cláusulas. Iara Koslov adotada formalmente por Adila aos seis anos.
-- **-3.** Marlena Aurora internada em "reabilitação sensorial" após confronto público com Adila durante reunião interna.
+- **-3.** Marlena Aurora internada em "reabilitação sensorial" após protestar contra Adila no palco do festival de -3.
 - **-2.** Florín Estopa apresenta protesto formal contra adendos do Pacto Sensorial em reunião interna fechada. Anotações marginais ácidas no Anexo Z. Sérgio Brimber preserva clandestinamente uma cópia.
 - **-1.** Iara Koslov deserta aos onze anos. Operação Atualização Sensorial planejada para o Ano 0 entra em fase de calibração.
 - **Ano 0.** Festival de Atualização Sensorial sabotado por Iara e Gus na resolução pós-recrutamento do arco Iara, depois que ela entra na party; Adila desce do palco silenciada. Crise reverberante para a facção pró-Sterling. Ala artista respira pela primeira vez em anos.
@@ -87,7 +87,7 @@ A sede é o Setor inteiro. Não há um templo central, não há um relicário, n
 >
 > "Cláusula 53. Sequela neurológica eventual decorrente de descalibração de gradient durante festival será considerada manifestação ascensional não-prevista, isenta de responsabilização institucional, e tratada internamente como caso pastoral."
 >
-> [*margem*] *Filomena Garda. Caso pastoral. Vinte e oito anos. Vejam ela tentar andar reto no corredor sul. Caso pastoral.*
+> [*margem*] *Filomena Garda. Caso pastoral. Vinte e seis anos. Vejam ela tentar andar reto no corredor sul. Caso pastoral.*
 >
 > "Cláusula 71. O adepto cede, em caráter perpétuo e irrevogável, os direitos sobre a totalidade dos dados comportamentais coletados pela vestimenta Holohaute durante o período de adesão, incluindo, sem limitação, resposta dérmica, microexpressão, dilatação pupilar, padrão de marcha, latência de aplauso, e qualquer outra métrica derivada das treze cores espectrais calibradas."
 >

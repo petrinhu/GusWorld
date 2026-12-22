@@ -65,7 +65,7 @@ Visualmente: também é o ponto físico onde **termina o cabo Óxido coaxial** q
 
 ### 2.5 Quintal dos Penkin (foreshadow Dante, §3 e §8)
 
-Casinha térrea geminada três quadras ao norte da oficina Dante. Quintal pequeno, varal e horta minúscula. Família Penkin (vizinhos imediatos de Dante; Mateus é sobrinho de **Bartolo Penkin**, desaparecido em -12). Senhor Mateus Penkin é o vizinho fofoqueiro nomeado §6.
+Três lotes contíguos, três quadras ao norte da oficina Dante. Na frente, a casinha térrea geminada onde o Mateus mora: quintal pequeno, varal e horta minúscula, e a antena no telhado. Atrás, a sucataria antiga do Bartolo, galpão fechado sob lona azul desde -12, que é exploração Ouro. Família Penkin (vizinhos imediatos de Dante; Mateus é sobrinho de **Bartolo Penkin**, desaparecido em -12). Senhor Mateus Penkin é o vizinho fofoqueiro nomeado §6.
 
 **O quintal tem uma antena local** improvisada no telhado (UHF/VHF; padrão Underground original Era 2). Por trás dela, **uma segunda antena pequena, mais nova, montada à noite**, em banda suspeita (visível com óculos táticos do Gus em segunda passagem). Mateus diz que "instalei pra pegar futebol da Cidade-Gêmea melhor". Banda real: telemetria curta. Knowledge alta cruza retroativamente: foi instalada por Dante em -1, "como favor de vizinho". É o repetidor que envia stream Tavus-Drive do Gus pra subestação 11.
 

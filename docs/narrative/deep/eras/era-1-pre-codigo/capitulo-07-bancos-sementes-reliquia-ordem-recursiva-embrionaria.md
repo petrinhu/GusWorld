@@ -350,7 +350,7 @@ A continuidade do Garça-Preta em sua configuração originária é precedente c
 
 A descendência direta do Conselheiro Régulo Penkin preservou-se em forma operacionalmente contínua até a Era 3 do presente em linhagem familiar transmitida em sucessão canônica. A sequência genealógica é registrada pela Ordem Recursiva em arquivo institucional restrito.
 
-A descendência contemporânea manifesta-se na figura canônica de Bartolo Penkin, auditor do Underground do Silêncio em exercício atual na Era 3, cuja função cotidiana é matéria de documentação canônica autônoma. A conexão direta com o exercício originário de Régulo Penkin no Vanguarda constitui registro fiel da continuidade institucional de uma das mais antigas linhagens voluntárias da civilização Neo-Sylvania.
+A descendência contemporânea manifesta-se na figura canônica de Bartolo Penkin, auditor do Underground do Silêncio desaparecido em -12, cuja função cotidiana é matéria de documentação canônica autônoma. A conexão direta com o exercício originário de Régulo Penkin no Vanguarda constitui registro fiel da continuidade institucional de uma das mais antigas linhagens voluntárias da civilização Neo-Sylvania.
 
 > **Fragmento do Voto Familiar preservado em placa relacional (mestre-cultivador anônimo do Vilarejo Vanguarda, registrado em assembleia regular sob a presidência do Conselheiro Régulo Penkin, datação aproximada -930, tradução parcial)**
 >

@@ -106,7 +106,9 @@ Player decide. Três opções (detalhes em `arco-principal.md`):
 |---|---|
 | **Executar** | Rápido, melancólico. Dante cai. |
 | **Capturar** | Incapacitado. Sterling sabotará à distância (morte off-screen ato 3 ou sobrevida em B.8 hook 3). |
-| **Oferecer redenção forçada** | Mini-puzzle hacking. Sucesso = Dante volta como aliado pra fase 2 Sterling. Falha = morre. **Único caminho que destrava Ouro requer Knowledge alta + sucesso aqui.** |
+| **Oferecer redenção forçada** | Mini-puzzle hacking. Sucesso = Dante volta como aliado até a Caverna dos Perdidos, antes da fase 2 Sterling. Falha = morre. **Único caminho que destrava Ouro requer Knowledge alta + sucesso aqui.** |
+
+**Edilma Alencar em todos os ramos:** no Ato 3 ela é levada à Caverna dos Perdidos. Na redenção com sucesso, ela sai da Caverna com o Gus, antes da fase 2 (cena em `deep/characters/dante-grid.md` §6). Na execução e na captura, a party a liberta depois do clímax com a chave da cela que o Dante deixou na bancada da oficina antes do reveal, e quem conta a ela o que houve com o filho é o Gus. A chave prova que ele planejava soltá-la, em qualquer ramo.
 
 ---
 
