@@ -78,7 +78,7 @@ Cor institucional, na medida em que a expressão se aplica a uma cultura sem dep
 >
 > *Anotei a hipótese há duas luas e não a publiquei porque hipótese sem prova é fofoca, e fofoca contra gente grande mata aldeia. Mas a hipótese cresce. Cresce em silêncio, como cresce raiz de acaceiro nos primeiros sete anos, e no oitavo ela já não cabe mais no canteiro e quebra o vaso. A minha está perto do oitavo ano.*
 >
-> *Pensei em Lia hoje. Pensei nela porque a raposa olhou na minha direção do mesmo jeito que a Lia olhou, naquele último dia, quando entrou em casa com a pele já fora de cor e disse mãe não estou bem. A raposa não diz nada. Mas o silêncio dela é parecido.*
+> *Pensei em Lia hoje. Pensei nela porque a raposa olhou na minha direção do mesmo jeito que a Lia olhou, naquele último dia que eu não vi e que de tanto me contarem já lembro como se tivesse visto, quando entrou em casa com a pele já fora de cor e disse mãe não estou bem. A raposa não diz nada. Mas o silêncio dela é parecido.*
 >
 > *Vou esperar mais oito dias. Se na próxima lua minguante o padrão se repetir, mando o mensageiro para a cidade. A Ordem Recursiva vai ouvir; a Ordem Recursiva sempre ouve, devagar, e devagar é o nosso jeito também. Talvez chegue a tempo. Talvez não. Boa raiz.*
 
