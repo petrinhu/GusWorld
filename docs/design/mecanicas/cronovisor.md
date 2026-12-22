@@ -2,7 +2,7 @@
 
 > **Status:** FECHADO em 11/10/2026, com as decisões do líder aplicadas: o Cronovisor é a metade que vê do rádio e é **opcional**; a fabricação é do Joaquim Bartolomeu, com a cadeia de encomenda que segue; a visita acontece **depois** do rádio montado; a interface é uma placa de Lemon-Gama, que pertence a uma família; e o espelhamento da imagem é **defeito do aparelho**. Seis pontas continuam abertas e estão em §12. Documento novo, público (a partição está em §11).
 >
-> **Cross-ref:** `docs/design/mecanicas/radio-padre-landell.md` (peça irmã, mesma regra de acesso e mesma trava), `docs/design/technomagik.md` (seção Tavus-Eco, cena de encontro), `docs/design/mundo-topologia.md` §2 (grafo de 13 áreas e dificuldade), `CHARS.md` (Padrinho Tiago, linha 84; Joaquim Bartolomeu, linha 88; Gargi Vance e Pyotor na §4), `PLACES.md` (Edifício Vance, linha 83; Subsolo do Edifício Vance, linha 84; Zona do Silêncio), `GODS_LAWS.md` GW-38 (o jogador resolve o enigma), GW-29 (cortes C-02, C-04 e C-15), `docs/narrative/comic-reliefs/easter-eggs-educacionais.md` (EE-25).
+> **Cross-ref:** `docs/design/mecanicas/radio-padre-landell.md` (peça irmã, mesma regra de acesso e mesma trava), `docs/design/technomagik.md` (seção Tavus-Eco, cena de encontro), `docs/design/mundo-topologia.md` §2 (grafo de 13 áreas e dificuldade), `CHARS.md` (Padrinho Tiago, linha 86; Joaquim Bartolomeu, linha 90, revisão 22/12/2026; Gargi Vance e Pyotor na §4), `PLACES.md` (Edifício Vance, linha 83; Subsolo do Edifício Vance, linha 84; Zona do Silêncio), `GODS_LAWS.md` GW-38 (o jogador resolve o enigma), GW-29 (cortes C-02, C-04 e C-15), `docs/narrative/comic-reliefs/easter-eggs-educacionais.md` (EE-25).
 
 ---
 
@@ -92,7 +92,7 @@ A cadeia segue a ordem que o líder ditou. Ela faz o Joaquim entregar a placa s�
 
 Decisão do líder (11/10/2026): **a visita acontece depois de o rádio estar montado e ligado.** O jogador já tem o rádio funcionando e já ouviu um mestre quando o Joaquim chega. A razão é que a cena ganha peso porque o jogador sabe o que está sendo ampliado, e o circuito faz sentido físico, já que liga duas coisas que existem.
 
-1. **Referência.** O Padrinho Tiago, que atravessa entre o Núcleo Metropolitano e a Zona do Silêncio, diz ao Gus que o Joaquim aceita encomendas. **Onde:** no Núcleo Metropolitano, numa das travessias de Tiago (`CHARS.md`, linha 84).
+1. **Referência.** O Padrinho Tiago, que atravessa entre o Núcleo Metropolitano e a Zona do Silêncio, diz ao Gus que o Joaquim aceita encomendas. **Onde:** no Núcleo Metropolitano, numa das travessias de Tiago (`CHARS.md`, linha 86; revisão 22/12/2026).
 2. **Esquema.** O Gus desenha o esquema completo do rádio e do Cronovisor, com as cinco peças do rádio nomeadas como no blueprint (`radio-padre-landell.md` §6) e a Lemon-Gama ligada aos dois. **Onde:** no apartamento Vance, sexto andar, lado leste do Núcleo (`PLACES.md`, linha 83).
 3. **Envio por email com fotos.** O Gus manda ao Joaquim o esquema e as fotos das peças que já tiver. **Onde:** no apartamento Vance.
 4. **Visita e ajuste ao vivo.** O Joaquim vai à casa do Gus, com o rádio já montado e ligado. Ele tenta conectar o Cronovisor pela primeira vez. A imagem sai espelhada (§4.2), e o ajuste ao vivo corrige a inversão. A conexão funciona em parte, mas a placa final não sai dessa visita. **Onde:** no apartamento Vance, na bancada ativa da Gargi (§8).
@@ -129,7 +129,7 @@ Efeito que o jogador observa: o Joaquim não é comprado com moeda. Ele entrega 
 
 ## 7. Quem referencia o Joaquim: Padrinho Tiago
 
-Quem diz ao Gus que o Joaquim aceita encomendas é o **Padrinho Tiago**, personagem existente e canônico (`CHARS.md`, linha 84): coordenador Underground do Silêncio, que atravessa o Núcleo e a Zona, e que tem vínculo com a Linda e com a família Bento. Ele já é o elo natural entre a cidade e a Zona, então a referência não cria personagem novo.
+Quem diz ao Gus que o Joaquim aceita encomendas é o **Padrinho Tiago**, personagem existente e canônico (`CHARS.md`, linha 86): coordenador Underground do Silêncio, que atravessa o Núcleo e a Zona, e que tem vínculo com a Linda e com a família Neumann (Brígida) (revisão 22/12/2026). Ele já é o elo natural entre a cidade e a Zona, então a referência não cria personagem novo.
 
 O Joaquim já tem uma relação prévia com o jogador, pelo easter egg público EE-25 (`docs/narrative/comic-reliefs/easter-eggs-educacionais.md`, linhas 57 a 72). Ali ele dá um nome e não entrega o caminho de bandeja, e recusa repetir: "Não vou repetir de outro jeito só porque você quer mais fácil." A postura que o Cronovisor herda é a mesma. O aparelho recebe, e quem decide é o jogador.
 
@@ -142,11 +142,11 @@ Nenhuma personagem nova entra neste documento. Não há proposta pendente de pes
 **A bancada é a ativa da Gargi, e não a do subsolo do Edifício Vance.** A família tem duas bancadas, e o canon as fixa assim:
 
 - **Bancada ativa da Gargi:** na sala do apartamento Vance. A Gargi é técnica de bancada eletrônica e conserta placa-mãe à noite nessa sala (`sinopse.md`, seção de família; `CHARS.md`, §4).
-- **Bancada herdada do Pyotor:** no subsolo do Edifício Vance, sobre um piso coberto de carpete, com um alçapão sob o carpete cujo conteúdo o canon não define (`PLACES.md`, linha 84).
+- **Bancada herdada do Pyotor:** no subsolo do Edifício Vance, sobre um piso coberto de carpete, com um alçapão sob o carpete cujo conteúdo o canon não define (`PLACES.md`, linha 84). (PLACES.md:84 registra uso atual pelo Gus; a conciliação fica para o líder) (revisão 22/12/2026)
 
 A escolha da bancada da Gargi tem três razões:
 
-1. Ela é a bancada em uso. Um ajuste ao vivo pede ferramenta espalhada, energia e alguém trabalhando ao lado, e a sala da Gargi é o lugar onde isso acontece todas as noites.
+1. Ela é a bancada em uso. Um ajuste ao vivo pede ferramenta espalhada, energia e alguém trabalhando ao lado, e a sala da Gargi é o lugar onde isso acontece todas as noites. (PLACES.md:84 registra uso atual pelo Gus; a conciliação fica para o líder) (revisão 22/12/2026)
 2. Ela fica no apartamento, que é a safe base do Gus. A cena de ajuste fica no lugar que o jogador já conhece.
 3. A bancada do subsolo deixa em aberto o que há sob o alçapão. Usá-la para o ajuste traria uma pergunta de canon que este documento não pode decidir.
 

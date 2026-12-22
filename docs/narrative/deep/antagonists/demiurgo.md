@@ -1,11 +1,11 @@
 # Yaldabaoth gnóstico: presença difusa nas Catedrais Neo-Sylvania
 
-> **Status:** PROPOSTA. Não é canon até o líder decidir as pontas da seção 13. As decisões do líder de 11/10/2026 já estão no texto, e as pontas que ele fechou saíram dele.
+> **Status:** PROPOSTA. Não é canon até o líder decidir as pontas da seção 13. As decisões do líder de 11/10/2026 já estão no texto, e as pontas que ele fechou saíram dele. P1b e P7 também estão fechadas pelo log do líder de 11/10/2026 (`docs/decisoes-do-lider.md:161` e `:160`) e ficam na seção 13 marcadas como fechadas (revisão 22/12/2026).
 > **Data:** 11/10/2026.
 > **Origem:** decisão do líder de 11/10/2026: Yaldabaoth vaga por perto das Catedrais Neo-Sylvania, com encontro opcional. Ordens de 11/10/2026: *"circulando = vagando por perto"*; *"o demiurgo se chama yaldabaoth. No jogo ele é cego, por isso é mini-boss."*; *"quero que coloque os pneumatics, psychics e hylics também. Veja onde cabem."*
 > **Companheiro:** `docs/narrative/deep/antagonists/pleroma-setiano.md`, com os seres que ficam acima dele na escada. Este arquivo aponta para lá e não os absorve.
 > **Camada de rigor:** N4 (documento).
-> **Leis que governam este texto:** GW-13 (canon desatualizado bloqueia), GW-14 (nada declarado morto por agente), GW-16 (o filho do líder só como "Gus Dragon"), GW-29 (cortes; nenhum atravessado), GW-38 (nenhum enigma cede pelo Yaldabaoth), GW-02 (sem arte nem pipeline visual), GW-30 (sem checklist de estado próprio), GW-33 (unidade com fronteira própria), L-76 (falas em intent, não prosa final).
+> **Leis que governam este texto:** GW-13 (canon desatualizado bloqueia), GW-14 (nada declarado morto por agente), GW-16 (o filho do líder só como "Gus Dragon" ou "Dragon-Drv", revisão 22/12/2026), GW-29 (cortes; nenhum atravessado), GW-38 (nenhum enigma cede pelo Yaldabaoth), GW-02 (sem arte nem pipeline visual), GW-30 (sem checklist de estado próprio), GW-33 (unidade com fronteira própria), L-76 (falas em intent, não prosa final).
 > **Tema:** Certeza.
 
 ---
@@ -68,6 +68,7 @@ Ele vaga **pelas redondezas** das catedrais da área Catedrais Neo-Sylvania (`do
 - **Poeira assentada em pavimento que ninguém pisou:** a marca de quem esteve ali e saiu, sem rastro de passos.
 - **Objeto deslocado em uma fração:** uma peça de altar, uma lamparina, um pedestal, fora do lugar que a Ordem lhe dá, sem explicação.
 - **Silêncio local:** a nave, que é reverberante (`docs/narrative/environments/03-catedrais-neo-sylvania.md` §4), perde o eco nas proximidades dele.
+- **Nota (revisão 22/12/2026):** o log do líder de 11/10/2026 registra diálogo sorteado; ver decisoes-do-lider.md:159. O sorteio ali é do diálogo da party (um desconfia, outro menospreza), não da presença, e por isso esta nota não fecha a P1a.
 
 Ponta P1: a presença se estabelece **ao entrar no nó** (estado, sem sorteio e sem horário), ou **por sorteio** a cada visita. Recomendo o primeiro, porque é o que a palavra "presença" sugere e porque evita que o jogador leia o acaso como intenção.
 
@@ -81,6 +82,8 @@ Ponta P1: a presença se estabelece **ao entrar no nó** (estado, sem sorteio e 
 | **São Vargas** (saqueada, Sterling) | Ele repete, sem semente, o gesto da sementeira. | Vazio de banco. Sem placa nova. |
 | **São Camilo** (saqueada, acervo evacuado) | Ele passa pela câmara acústica. | Vitrines vazias. O acervo está no anexo-retaguarda do Núcleo (`PLACES.md` §2), fora da área. Nada dele é acessível aqui. |
 
+**Divergência a registrar (revisão 22/12/2026):** esta tabela trata a Atelaiá como saqueada, e `docs/decisoes-do-lider.md:409` põe o eco do Newton na "Catedral Atelaiá reaberta", em decisão do C-level ainda a ratificar pelo líder (`:406`). A conciliação fica para o líder.
+
 **Catedral-Mãe:** fora das redondezas, por decisão do líder de 11/10/2026. Está lendária e de localização desconhecida (`PLACES.md` §2).
 
 **Ponto de encaixe, frases de presságio:** [ENCAIXE-PRESSAGIO]. As dez frases de diálogo de presságio são escritas em arquivo próprio, por outro agente. Este documento não as redige.
@@ -92,6 +95,7 @@ Ponta P1: a presença se estabelece **ao entrar no nó** (estado, sem sorteio e 
 - **Gatilho:** o jogador percebe um sinal de presença e escolhe, ou não, se aproximar. Nenhum caminho depende de vencê-lo nem de conversar com ele.
 - **Sem gate de progressão:** nenhuma chave, área ou final depende do encontro. A origem do mundo não é revelada por ele, e o encontro não é o único lugar onde o assunto aparece.
 - **Pode ir embora:** o jogador pode se afastar. Ele também pode simplesmente não estar mais no nó na próxima visita, sem anúncio.
+- **Nota (revisão 22/12/2026):** o log do líder de 11/10/2026 registra diálogo sorteado; ver decisoes-do-lider.md:159. A mecânica de encontro acima não muda por esta nota.
 
 **Árvore de diálogo (stub, formato de intent):**
 
@@ -163,7 +167,7 @@ Valores, dano, AP por ação e fraqueza ficam com `lead-game-designer`.
 
 Decisão do líder de 11/10/2026: a recompensa são **dois itens raros de craft de poção**, com quantidade por dificuldade.
 
-- **Leitura adotada, a confirmar (P3):** os itens valem na primeira vitória. Da segunda vitória em diante ele solta **no máximo uma moeda**, para o encontro não virar farm.
+- **Leitura adotada, a confirmar (P3):** os itens valem na primeira vitória. Da segunda vitória em diante ele solta **no máximo uma moeda**, para o encontro não virar farm. Parcial (revisão 22/12/2026): `docs/decisoes-do-lider.md:159` registra que da segunda vitória em diante ele solta no máximo uma moeda; nomes e quantidades seguem abertos.
 - **Derrotado, ele volta a vagar** pelas redondezas (decisão do líder de 11/10/2026).
 - Nomes e quantidades exatas dos itens: ponta P3.
 - Recompensa é recompensa, não requisito: nenhuma progressão depende dos itens.
@@ -174,7 +178,7 @@ Decisão do líder de 11/10/2026: a recompensa são **dois itens raros de craft 
 
 Decisão do líder de 11/10/2026: Yaldabaoth **cria arcontes como magia dele**, com probabilidade de invocação por dificuldade, e **age também por conta própria** (seção 6).
 
-- O corpus do GusWorld não usa a palavra "arconte" (busca por palavra inteira em `docs/`, `CHARS.md` e `PLACES.md`, feita em 11/10/2026). Nome e forma dos arcontes são campo livre do líder, e a arte deles é do líder (GW-02).
+- O corpus usa a palavra arconte com o sentido fixado em `docs/narrative/deep/antagonists/arcontes.md` (revisão 22/12/2026). Nome e forma dos arcontes são campo livre do líder, e a arte deles é do líder (GW-02).
 - **Servos anônimos, não arcontes nomeados.** Os seres que o Yaldabaoth invoca como magia são os servos anônimos e descartáveis de `docs/narrative/deep/antagonists/arcontes.md` §6.2: sem nome, sem fala, sem ficha e sem lugar fixo. Os arcontes nomeados daquele documento (as três tradições) são outra coisa: vivem no mundo por conta própria e não são invocados por ele.
 - Como magia, o arconte não tem fala de lore. Recomendação deste documento: nenhuma linha de diálogo para arcontes.
 - Cada invocação consome o orçamento de conteúdo da área (GW-29, C-15). A probabilidade por dificuldade é valor de `lead-game-designer`.
@@ -212,7 +216,7 @@ Há duas leituras de Valentino, e o documento não escolhe entre elas:
 O líder decidiu: **a tríade afeta como Yaldabaoth ataca cada membro da party.** Essa é a única via mecânica, e tem fronteira estreita:
 
 - **Vale só para o ataque dele.** Nenhum outro inimigo recebe classe pela tríade. Os inimigos continuam por tier (`combat.md` §13), e isso protege o que o líder vetou: a tríade virar taxonomia do mundo.
-- **Não altera ficha, atributo nem número do jogador.** A tríade não entra no sistema de personagem. Ponta P9 confirma se o alcance é só esse.
+- **Não altera ficha, atributo nem número do jogador.** A tríade não entra no sistema de personagem. Ponta P9 confirma se o alcance é só esse. Parcial (revisão 22/12/2026): `docs/decisoes-do-lider.md:160` confirma que a tríade afeta como ele ataca cada membro da party; o resto do alcance segue aberto.
 - **Valores ficam com `lead-game-designer`.**
 
 **Atribuição por membro da party (proposta, P2b).** A decisão do líder pede a classificação de cada membro, e as atribuições abaixo são de partida. Cada uma é fala dele, não fato do mundo:
@@ -273,7 +277,7 @@ A refutação não pode ser uma frase do narrador ("ele estava errado"): isso se
 
 **Relação entre os dois:** decisão do líder de 11/10/2026: o Yaldabaoth **nega a existência** do Patch-Zero. A relação é assimétrica. O `patch-zero.md` não muda: ele ignora o substrato, e a negação do Yaldabaoth não o alcança. Se o Patch-Zero deve reagir, é a ponta P5.
 
-**Colisão de vocabulário, a decidir (P7):** o canal ecológico do Patch-Zero já usa "psíquico humano" (`docs/narrative/characters/patch-zero.md:84`, e `docs/narrative/deep/antagonists/patch-zero-deep.md` §3). O Yaldabaoth também fala "psíquico". Não é a mesma coisa, mas o leitor pode juntar as duas. Recomendação: manter o termo nas duas falas, sem tentar resolver, porque a colisão é leve e a tríade precisa do vocabulário valentiniano.
+**Colisão de vocabulário (P7, fechada em 11/10/2026: "psíquico" se mantém nos dois sentidos, `docs/decisoes-do-lider.md:160`; revisão 22/12/2026):** o canal ecológico do Patch-Zero já usa "psíquico humano" (`docs/narrative/characters/patch-zero.md:84`, e `docs/narrative/deep/antagonists/patch-zero-deep.md` §3). O Yaldabaoth também fala "psíquico". Não é a mesma coisa, mas o leitor pode juntar as duas. Recomendação: manter o termo nas duas falas, sem tentar resolver, porque a colisão é leve e a tríade precisa do vocabulário valentiniano.
 
 **Tentação a evitar:** o Patch-Zero chama Sterling de "o que tentou nos enjaular". Gnósticos falam de almas presas na matéria. A ressonância existe, mas não há vínculo no canon. Nenhum texto desta proposta a explora.
 
@@ -313,13 +317,13 @@ Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção re
 
 - **P1. Presença e conflito de canon.**
   - **P1a. Presença: ao entrar no nó ou por sorteio?** Recomendado: ao entrar no nó, como estado sem horário e sem sorteio (seção 4).
-  - **P1b. Intent caótico em mini-boss.** Conflito entre `docs/design/gdd.md` §98 (Gambito falha contra "intent caótico (mini-bosses específicos)") e `docs/design/mecanicas/combat.md`. A evidência favorece o `combat.md`: a linha 689 diz que a falha é "exclusivamente de Patch-Zero" e que "Mini-bosses têm UtilityBrain sem ruído", com a marca "N.2 R3, one-way door 2026-06-03"; a linha 712 diz que o "Gambito-Prever funciona normalmente" contra mini-boss; a linha 713 diz que o caos é "reservado EXCLUSIVAMENTE para Patch-Zero". O `gdd.md` §98 é uma frase de passagem, sem data e sem marca de decisão. **Recomendação: seguir o `combat.md`.** A correção do `gdd.md` não cabe a agente (GW-14): o líder decide.
+  - **P1b. Intent caótico em mini-boss.** Fechada em 11/10/2026: vence o combat.md; a correção do gdd.md §98 segue pendente (`docs/decisoes-do-lider.md:161`; revisão 22/12/2026). Registro original: Conflito entre `docs/design/gdd.md` §98 (Gambito falha contra "intent caótico (mini-bosses específicos)") e `docs/design/mecanicas/combat.md`. A evidência favorece o `combat.md`: a linha 689 diz que a falha é "exclusivamente de Patch-Zero" e que "Mini-bosses têm UtilityBrain sem ruído", com a marca "N.2 R3, one-way door 2026-06-03"; a linha 712 diz que o "Gambito-Prever funciona normalmente" contra mini-boss; a linha 713 diz que o caos é "reservado EXCLUSIVAMENTE para Patch-Zero". O `gdd.md` §98 é uma frase de passagem, sem data e sem marca de decisão. **Recomendação: seguir o `combat.md`.** A correção do `gdd.md` não cabe a agente (GW-14): o líder decide.
 - **P2b. Atribuição de classe aos membros da party.** A tabela da seção 9.4 é proposta de partida. Pergunta: aprovar a tabela, ajustar membro a membro, ou deixar a classificação só para o jogador (Gus).
-- **P3. Itens da recompensa.** Confirmar a leitura de que os itens valem só na primeira vitória e que, da segunda em diante, sai no máximo uma moeda (seção 7). Definir nomes e quantidade por dificuldade.
+- **P3. Itens da recompensa.** Confirmar a leitura de que os itens valem só na primeira vitória e que, da segunda em diante, sai no máximo uma moeda (seção 7). Definir nomes e quantidade por dificuldade. Parcial (revisão 22/12/2026): `docs/decisoes-do-lider.md:159` registra que da segunda vitória em diante ele solta no máximo uma moeda; nomes e quantidades seguem abertos.
 - **P5. Relação com o Patch-Zero, lado dele.** Recomendado: o Patch-Zero não reage à negação (seção 10). Alternativa: ele reage, o que exige texto novo no `patch-zero.md`, que não posso alterar sem decisão.
-- **P7. Colisão de "psíquico".** Recomendado: manter o termo nas duas falas (seção 10).
-- **P9. Alcance da tríade.** A decisão do líder põe a tríade no ataque dele. Pergunta: o alcance é só o ataque (recomendado, seção 9.4), ou ela também altera a fala ou o que o jogo mostra ao jogador?
-- **P11. Forma da fala "Eu sou Deus e não há outro Deus além de mim" em jogo.** Recomendado: usar a ideia, não a citação literal, porque a redação exata das fontes ainda não foi conferida (seção 14).
+- **P7. Colisão de "psíquico".** Fechada em 11/10/2026: "psíquico" se mantém nos dois sentidos (`docs/decisoes-do-lider.md:160`; revisão 22/12/2026).
+- **P9. Alcance da tríade.** A decisão do líder põe a tríade no ataque dele. Pergunta: o alcance é só o ataque (recomendado, seção 9.4), ou ela também altera a fala ou o que o jogo mostra ao jogador? Parcial (revisão 22/12/2026): `docs/decisoes-do-lider.md:160` confirma que a tríade afeta como ele ataca cada membro da party; o resto do alcance segue aberto.
+- **P11. Forma da fala "Eu sou Deus e não há outro Deus além de mim" em jogo.** Recomendado: usar a ideia, não a citação literal, porque a redação exata das fontes ainda não foi conferida (seção 14). Nota (revisão 22/12/2026): `docs/decisoes-do-lider.md:156` registra a decisão do líder de usar a vanglória na "forma literal"; a ponta segue aqui para o líder.
 - **P12. Tier dos seres do Pleroma.** Pergunta de tier, tratada em `pleroma-setiano.md`, seção 2.1.
 
 ---
@@ -334,4 +338,4 @@ Iconografia de cabeça de leão e corpo de serpente, se houver, é referência d
 
 ---
 
-**Última revisão:** 2026-10-11. Proposta N4, com decisões do líder de 11/10/2026 incorporadas. Aguarda o líder nas pontas P1a, P1b, P2b, P3, P5, P7, P9, P11 e P12.
+**Última revisão:** 2026-10-11. Proposta N4, com decisões do líder de 11/10/2026 incorporadas. Aguarda o líder nas pontas P1a, P2b, P3 (parcial), P5, P9 (parcial), P11 e P12, e na divergência da Atelaiá (seção 4). Revisão 22/12/2026: P1b fechada em 11/10/2026: vence o combat.md; a correção do gdd.md §98 segue pendente (`docs/decisoes-do-lider.md:161`). P7 fechada em 11/10/2026: "psíquico" se mantém nos dois sentidos (`docs/decisoes-do-lider.md:160`).
