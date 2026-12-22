@@ -1,12 +1,12 @@
 # SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
-# Gate de camadas (GW-17) no CI. Workflow proprio, separado do lei-zero.yml:
-# os itens C4a e C4b (matriz de build) e o C5 tambem mexem em CI, e um arquivo so
-# faria os quatro brigarem pela mesma linha. Este nao compila nem executa nada do
-# jogo: o compilador so roda o pre-processador, em modo de dependencia (-M), uma vez
-# por raiz (cada unidade e cada header das camadas puras). Include para cima entre
-# as camadas puras reprova (C10).
+# Layer gate (GW-17) in CI. Its own workflow, separate from lei-zero.yml:
+# items C4a and C4b (build matrix) and C5 also touch CI, and a single file would
+# make all four fight over the same line. This one compiles and runs nothing from
+# the game: the compiler only runs the preprocessor, in dependency mode (-M), once
+# per root (each unit and each header of the pure layers). An upward include between
+# the pure layers is rejected (C10).
 name: Camadas
 
 on:
@@ -22,16 +22,16 @@ jobs:
     name: As camadas puras nao incluem o GlintFx
     runs-on: ubuntu-latest
     env:
-      # Versao exata, nunca etiqueta movel. O projeto exige CMake 4.1 ou mais
-      # (cmake_minimum_required), e o ubuntu-latest traz 3.31.6 (medido no log).
+      # Exact version, never a moving tag. The project requires CMake 4.1 or newer
+      # (cmake_minimum_required), and ubuntu-latest ships 3.31.6 (measured in the log).
       CMAKE_VERSION: "4.2.8"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Instala CMake pinado, conferindo o SHA-256 fixado neste arquivo
-        # O hash abaixo foi lido do arquivo oficial da release (cmake-4.2.8-SHA-256.txt),
-        # por requisicao direta. Trocar este valor e mudanca visivel em diff.
-        # O tarball so entra no PATH se o hash bater; sem bater, o passo falha.
+        # The hash below was read from the official release file (cmake-4.2.8-SHA-256.txt),
+        # by direct request. Changing this value is a visible change in the diff.
+        # The tarball only joins PATH if the hash matches; if it does not, the step fails.
         env:
           CMAKE_SHA256: "fdc99bf2cc077f3a7dc783bc1a064fcb3d1deb806add09a355814ccff6e40914"
         run: |
@@ -52,8 +52,8 @@ jobs:
         run: python3 tools/ci/check_layers.py --selftest
 
       - name: Configura o CMake so para gerar compile_commands.json
-        # O gate pergunta ao compilador, e o compilador precisa da linha de
-        # compilacao exata que o CMake gera. Nada e compilado nem executado.
+        # The gate asks the compiler, and the compiler needs the exact build line
+        # that CMake generates. Nothing is compiled or executed.
         run: cmake -S . -B "$RUNNER_TEMP/layers-build" -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
 
       - name: Arvore inteira, pelo compilador (contencao e direcao entre as camadas)
