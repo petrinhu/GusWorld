@@ -59,7 +59,7 @@ Sterling Corp comprou o evento principal há 8 anos. Mudanças:
 ### Reação das facções
 
 - **Ordem Recursiva:** participa formalmente, mas mestres mais velhos vão à versão "antiga" no átrio da Universidade. Bento foi como criança; hoje rejeita versão Sterling.
-- **Underground do Silêncio:** boicota oficialmente. Realiza versão pequena em quintal privado (família Neumann tradicionalmente; com Brígida ainda como anfitriã apesar da idade).
+- **Underground do Silêncio:** boicota oficialmente. Realiza versão pequena no quintal de trás do prédio dos Neumann (família Neumann tradicionalmente; com Brígida ainda como anfitriã apesar da idade).
 - **FIR:** financia versão Sterling. Distribui brindes corporativos.
 - **Cult Mirage:** sobrepõe propaganda Atualização Sensorial.
 - **Pelicano Branco:** ignora. Festeja Dia das Sementes em junho; escala diferente.
@@ -140,7 +140,7 @@ Festividade do vilarejo do Pelicano Branco e aldeias-fronteira Selve. Pré-Era 2
 
 ### Tradições
 
-- **Seleção das sementes:** Anciã do vilarejo (atualmente Mariana Vanderbist) escolhe pessoalmente 12 sementes-relíquia de seu acervo. Cada uma escolhida representa um habitante do vilarejo nascido no ano anterior (simbólico: vilarejo cresce com a colheita).
+- **Seleção das sementes:** Anciã do vilarejo (atualmente Mariana Vanderbist) escolhe pessoalmente as sementes-relíquia do ano entre as treze principais de seu acervo, e a décima terceira nunca sai do cesto; só a anciã sabe por quê. Cada uma escolhida representa um habitante do vilarejo nascido no ano anterior (simbólico: vilarejo cresce com a colheita).
 - **Plantio coletivo:** sementes são plantadas em canteiros comunitários ao pôr-do-sol. Crianças plantam; idosos guiam. Sem cerimônia formal; gestos silenciosos.
 - **Sopa do solstício:** **sopa-de-7-raízes** (mandioca, cará, batata-doce, beterraba, nabo, gengibre, cenoura). Cada raiz simboliza um ano de espera. Cozida em panela única partilhada.
 - **Vigília das mães:** mães de crianças nascidas no ano passam a noite junto às sementes plantadas. Não dormem (ou dormem em turnos). Acompanham a primeira noite das sementes em terra.
@@ -188,7 +188,7 @@ Underground do Silêncio, ~ano -50, informal. Marca aniversário de bater corpor
 
 ### No jogo
 
-- Sub-quest obrigatória arco Linda: Gus participa de Noite Calada inteira (1 hora real de jogo contemplativa com áudio mínimo; tem skip pós-1ª). Cena chave: Padrinho Tiago entrega doc 6 ao final.
+- Sub-quest obrigatória arco Linda: Gus participa de Noite Calada inteira (1 hora real de jogo contemplativa com áudio mínimo; tem skip pós-1ª). Cena chave: ao final, Padrinho Tiago pergunta à Linda, só com o gesto, se ela já abriu o envelope que ele lhe entregou na Noite Calada de -1.
 - Trigger ambient: se cronologia do jogo cruza 8 agosto, Zona do Silêncio entra automaticamente em modo "Noite Calada": drones Sterling Corp evitam a zona naquela noite específica (programados pra não atritar; cálculo cínico de PR).
 - Possível variação ending Ouro: pós-jogo, Noite Calada do ano seguinte é maior: Underground sai da clandestinidade parcialmente.
 
@@ -259,7 +259,7 @@ Marca pessoal de cada novo membro Underground. Não é data fixa coletiva; cada 
 ### No jogo
 
 - Linda passou pela inicialização aos 9 anos. Música dela: nunca revelada in-game. Sub-quest opcional pós-arco Linda permite a Gus testemunhar inicialização de novo membro (sem ouvir a música; ele fica do lado de fora). Recompensa: confiança Underground +1.
-- Padrinho Tiago: única pessoa que sabe todas as músicas escolhidas (coordenador atual). Carga emocional implícita.
+- Padrinho Tiago: única pessoa que sabe todas as músicas escolhidas, porque continuou a escolhê-las mesmo nos anos fora do posto de coordenação (de -20 a -2), quando os coordenadores rotativos lhe pediam a música de cada novo membro. Carga emocional implícita.
 
 ---
 
@@ -379,7 +379,7 @@ Underground recusa crédito Sterling sempre que possível. Não-Underground acei
 - **Periferia Industrial:** metal industrial + brega periférico (paradoxo cultural autêntico). Cauã ouve ambos. Festivais ocasionais.
 - **Catedrais Neo-Sylvania:** canto coral em dialeto pré-Asmódico (raro, anual). Tradição litúrgica fechada.
 - **Pelicano Branco:** música acústica com flauta de bambu, viola caipira, percussão de cabaça. Cantigas de roda em rodas comunitárias. Jaci canta.
-- **Zona do Silêncio:** silêncio. Quando há música: vinil tradicional, jazz acústico, blues lo-fi. Sem eletrônico (anti-Sterling). Brígida Neumann era tocadora de violão.
+- **Zona do Silêncio:** silêncio. Quando há música: vinil tradicional, jazz acústico, blues lo-fi. Sem eletrônico (anti-Sterling). Brígida Neumann é tocadora de violão.
 - **Setor Mirage:** pop hipersaturado, ritmo programado, vocais filtrados (auto-tune extremo). Trilha de espetáculos Cult Mirage. Iara dança bem (treinada cedo); odeia.
 - **Cúpula Sterling:** silêncio funcional. Quando Sterling escuta algo (raríssimo): minimalismo orquestral europeu de séculos passados (referência diegética: "música pré-Era 2"). Sinal de elitismo.
 

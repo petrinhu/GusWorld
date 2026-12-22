@@ -311,7 +311,7 @@ Cada mapa segue padrão fixo:
 - "caminhão FIR Distrito V estacionado fora do horário na rua adjacente. Mateus Penkin verbaliza. Padim Tércio Almagre sente; não verbaliza. (Padim é a tragédia silenciosa. ele sabe.)" (Knowledge média, retroativa pós-reveal)
 - "Mestre Hilário Murch: ex-Apex-Data. colega de Bartolo Penkin (audit doc 5 redator anônimo). não é Penkin família imediata Dante; sobrenome comum em Periferia." (Knowledge alta)
 - "Dante configura meu Tavus-Drive às 2h dia 47. 'manutenção preventiva, mano.' histórico apagado. (eu lembro. eu lembro de ter pedido pra olhar. ele tinha apagado.)" (foreshadow F-104, sticky-note pós-reveal)
-- "Padrinho Tiago e Hilário Murch foram colegas Apex-Data até -19. Tiago saiu pra Underground; Hilário voltou pra oficina. conversam ocasionalmente rádio analógica curta distância." (Knowledge alta cross-arco Linda)
+- "Padrinho Tiago e Hilário Murch foram colegas Apex-Data até a falência de -19. Tiago ficou só com o Underground; Hilário voltou pra oficina. conversam ocasionalmente rádio analógica curta distância." (Knowledge alta cross-arco Linda)
 
 **Cross-ref Bloco I:**
 
@@ -378,7 +378,7 @@ Cada mapa segue padrão fixo:
 | Pin | Landmark | Localização | Era | Cross-ref |
 |---|---|---|---|---|
 | azul | **Vilarejo do Pelicano Branco (praça central)** | Centro setting | cross-eras (Era 1 fundação implícita via Êxodo, Era 2 formal -45, Era 3 atual) | [[08-selve-profunda|§2]] · Anciã Mariana |
-| azul | **Casa da Anciã Mariana** | Lado norte praça vilarejo | Era 2/3 | [[08-selve-profunda|§2]] · biblioteca farmacopeia |
+| azul | **Casa da Anciã Mariana** | Lado oeste da praça (casa-grande, a sexta da rua principal); cabana na ponta sul | Era 2/3 | [[08-selve-profunda|§2]] · biblioteca farmacopeia |
 | azul | **Bancada de farmácia de Jaci (herdada da mãe Lia)** | Centro vilarejo | Era 2/3 | [[08-selve-profunda|§2]] · antídotos comunitários |
 | azul | **Câmara Neo-Sylvania (coleta de DNA, sementes-relíquia)** | 1 km ao norte vilarejo | Era 1 (estrutura) + Era 2 (catalogação) | [[08-selve-profunda|§2]] · Hugo Tirol decifrou 19 de 47 símbolos |
 | cinza | **Estação retransmissora drone Sterling Corp camuflada como pedra** | 2 km ao sul vilarejo, oculta | Era 3 | [[08-selve-profunda|§2]] · Sterling -1 instalou; Mariana descobriu -0.5 |
@@ -537,7 +537,7 @@ Datas in-world (calendário Era 2, 12 meses 30-31 dias; ano 0 = presente do jogo
 | 56 | -0.5 | **Aldebrando Chevalier (pai Bento) morre** na Catedral Menor de Atelaiá, durante Vigília restrita de 12 mestres (Felippe Garante e três ou quatro mestres pró-Sterling também não voltam; os demais sobrevivem). Causa oficial: queda em ruína. Causa real (entregue a Bento via Velhusto + diário): eliminado pela Sterling Corp, que introduziu interferência ressonante calibrada para silenciá-lo depois que ele descobriu, nos cripto-glifos Era 1 profundos que copiava, o rastro precoce da própria Sterling. Diário pessoal preservado por Velhusto, entregue a Bento três meses antes do início do jogo. | Doc 9 ([[entries-docs-descobriveis|diário Aldebrando]]) destrava arco Bento. | Wound recente Bento. Pai-figura ausente substituído por Velhusto. | Mapa 3 (Catedral Menor de Atelaiá Knowledge Ouro; diário decodificado mais tarde revela a catedral perdida da expedição). |
 | 57 | -0.25 (3 meses antes) | **Patch-Zero escapa do laboratório central Sterling**, o segundo escape, depois de Polis-Vermelha. Vetor 4 ([[lore-bible]] §8.2). Patch-Zero começa a propagar livremente em GusWorld City e fronteira-Selve. | Doc 14 confirma escape. Glitch tipográfico no Diário ato 1. | **Catalyst macro do jogo.** | Mapa 1 + Mapa 2 + Mapa 8. |
 | 58 | -0.1 (1 mês antes) | Gus instala upgrade próprio na Matriz Ortodôntica que aumenta alcance significativamente. Começa a captar sinais anômalos sem entender. | Manuscrito Gus pós tutorial. | Antecede catalyst pessoal. | Mapa 1 (Edifício Vance). |
-| 59 | -0.02 (1 semana antes) | Anciã Mariana percebe primeiro sinal claro de infecção Selve e envia a GusWorld City o mensageiro que decidira mandar três meses antes, alertando Ordem Recursiva. Mensagem entregue mas Velhusto ainda processa. | Anciã Mariana narra arco Jaci. | Setup ato 1. | Mapas 8 + 3. |
+| 59 | -0.02 (1 semana antes) | Anciã Mariana confirma o sinal de infecção Selve que vigiava desde -2 e envia a GusWorld City o mensageiro que decidira mandar três meses antes, alertando Ordem Recursiva. Mensagem entregue mas Velhusto ainda processa. | Anciã Mariana narra arco Jaci. | Setup ato 1. | Mapas 8 + 3. |
 
 ---
 

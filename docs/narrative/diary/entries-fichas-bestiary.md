@@ -68,7 +68,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 
 ### 1.2 Cauã "Volt" Berenger: Striker
 
-> *Visual stub (Knowledge baixa, pré-recrutamento):* esboço rápido, silhueta angular alta, ponto-faísca em pulso. Cabelo curto. Bullet em margem: "fala alto. dorme nos Dutos. parece a Inácia (mãe). por quê?"
+> *Visual stub (Knowledge baixa, pré-recrutamento):* esboço rápido, silhueta angular alta, ponto-faísca em pulso. Cabelo curto. Bullet em margem: "fala alto. dorme nos Dutos. fala da mãe, a Inácia, sem eu perguntar. por quê?"
 
 **Knowledge média (pós-recrutamento, ~30% campanha):**
 
@@ -89,7 +89,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 
 - Wound canônico: Davi (irmão 16 anos) morto em -5 em "acidente" da Subestação 7 (Cauã tinha 8). Causa real (ending Ouro): alvo deliberado FIR; Davi documentava irregularidades. Bilhete final preservado por Inácia ([[entries-docs-descobriveis|doc 13]]).
 - Mãe **Inácia Berenger** (45), técnica QA ex-Apex-Data. Guarda materiais comprometedores. Vive contida.
-- Cooperativa juvenil dos Dutos formada após Davi (Cauã desceu aos 9 anos pra processar).
+- Cooperativa juvenil dos Dutos formada após Davi (Cauã desceu aos 8 anos pra processar).
 - Sticky-note Bloco I: "lê 'cooperação' antes de 'liderança'; pillar Cauã canônico."
 
 **Pulled quote (Gus em margem):** "ele estala o dedo quando processa. parece um while-loop esperando input. fica calmo se compila."
@@ -260,7 +260,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 **Knowledge alta:**
 
 - Wound canônico: pais **Lia Vanderbist** (farmacêutica do Pelicano Branco) + **Solano Vanderbist** (plantador de origem flamenga) mortos em -8 em "surto silencioso" do vilarejo. Causa oficial: anomalia botânica desconhecida. Causa real (ending Ouro): vetor experimental Sterling, testagem clandestina de bio-script DRE em vilarejo periférico. Jaci (3 anos) sobreviveu por estar em viagem com a avó Mariana.
-- Avó: **Anciã Mariana Vanderbist** (89), líder informal Pelicano Branco. Mentora. Suspeita Sterling desde -8; nunca prova.
+- Avó: **Anciã Mariana Vanderbist** (89), líder informal Pelicano Branco. Mentora. Desconfia de causa externa desde -8 e só aponta a Sterling em -2; nunca prova.
 - Linhagem direta: Anhuera Vanderbist (~-95, co-autora Pythia com Iremar Berenger) → Soraia (avó de Mariana) → Mariana → Lia → Jaci.
 - Sticky-note Bloco I: foreshadow F-029 (Jaci nota cor errada em folha biolúmen 3 settings antes da chegada ao vilarejo → escalation Patch-Zero), F-118 (rivalidade amigável com Vivendel Berenger, 14, [[08-selve-profunda|Selve Profunda §6]]).
 - NPCs satélite: **Helena Sirinhaém** (50, herborista júnior aliada). **Bito Caldeira** (60, prefeito informal). **Tatauín Branca** (22, caçadora-coletora). **Vivendel Berenger** (14, bio-hacker Pythia rival amigável).
@@ -416,7 +416,7 @@ Tabela operacional canônica. Cada NPC tem entry-stub no Diário após **convers
 | **Joaquim Bartolomeu** | 32 | [[07-zona-do-silencio|Zona do Silêncio]] | técnico analógico; reconstrói toca-discos artesanalmente; filho de luthiers | Mistura peças Era 2 + impressas em casa. Som "ligeiramente errado. funciona." | Sub-quest cross-arco Iara (extrai áudio fita Sonja). |
 | **Mara Bento** | 28 | [[07-zona-do-silencio|Zona do Silêncio]] | operadora rádio analógica sub-célula Norte | Guarda vinil "Última Frequência" partido em 3 pedaços | Tem dois filhos pequenos. Conhece transmissões Cidades-Gêmeas. |
 | **Helga Riza** | 45 | [[07-zona-do-silencio|Zona do Silêncio]] | escritora subterrânea; compila pichações Polis-Vermelha | Arquivo Underground | Cross-ref [[entries-docs-descobriveis|doc 11]]. |
-| **Anciã Mariana Vanderbist** | 89 | [[08-selve-profunda|Pelicano Branco]] | avó Jaci; líder informal vilarejo; lê Selve | Sabe ler Selve há décadas | Mentora cautelosa (não toma protagonismo). Suspeita Sterling desde -8. |
+| **Anciã Mariana Vanderbist** | 89 | [[08-selve-profunda|Pelicano Branco]] | avó Jaci; líder informal vilarejo; lê Selve | Sabe ler Selve há décadas | Mentora cautelosa (não toma protagonismo). Desconfia de causa externa desde -8; aponta a Sterling só em -2. |
 | **Bito Caldeira** | 60 | [[08-selve-profunda|Pelicano Branco]] | prefeito informal vilarejo ([[comic-reliefs/homenagens-diegeticas|comic-reliefs EE-14]]) | Decisões coletivas passam por ele formalmente; substância vem da Anciã | NPC pacífico. |
 | **Tatauín Branca** | 22 | [[08-selve-profunda|Pelicano Branco]] | caçadora-coletora veterana; conhece Selve Profunda | "se você ver a copa parar de respirar, você não estava na floresta. estava no que ela não é." | Aliada útil. Sub-quest navegação Pântano. |
 | **Vivendel Berenger** | 14 | [[08-selve-profunda|Pelicano Branco]] | bio-hacker Pythia rival/aliado de Jaci | Competição amigável síntese antídoto | Jaci comenta "Pythia perdoa o erro. Mas Pythia também pede pra você recontar." ([[vozes-party]], guia da Jaci). Recompensa token Pythia composto. |
