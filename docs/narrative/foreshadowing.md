@@ -48,7 +48,7 @@ Ratio de leitura: ~70 entradas. ID formato F### sequencial. Categoria abreviada 
 | F022 | Mestre Almagre acolheu Dante aos 9 e acredita genuinamente nele | Vítima moral central da traição na Periferia (representa a comunidade da Periferia) | DAN | Dante / Almagre | n/a (ambient ato 2) | GRAVADO | `environments/06-periferia.md:177-185` + suporte documental `in-world-docs.md` §16 (DD-016 Almagre comparece página 7) |
 | F023 | Hilário Murch (vizinho cético): "qualquer hora que precisar de segunda opinião, eu tô aqui" | Sub-quest pós-reveal confirma desconfiança contemporânea | DAN | Dante / Murch | Knowledge média | GRAVADO | `environments/06-periferia.md:172` |
 | F024 | Patch-Zero entry no Diário (~75%): "alguém perto de você não compila. interpretam por você." | Reveal direto da identidade do traidor via canal 1 | DAN | Dante / Patch-Zero | n/a (auto-trigger) | GRAVADO | `arco-principal.md:220`, `characters/patch-zero.md:111-116` |
-| F025 | Memorando interno FIR (doc 8 in-world): Vorto → Dante "protocolo 0xVR-23-K", payload em 3 ondas | Confirmação documental retroativa da operação rootkit completa | DAN | Dante / Vorto | Ouro OU sub-quest pós-reveal | GRAVADO | `in-world-docs.md:309-353` |
+| F025 | Memorando interno FIR (doc 8 in-world): Vorto → Dante "protocolo 0xVR-23-K", payload em 3 ondas | Confirmação documental retroativa da operação rootkit completa | DAN | Dante / Vorto | Auditoria Cruzada (F125) antes do clímax, ou pós-reveal; no gate Ouro só conta pela F125 | GRAVADO | `in-world-docs.md:309-353` |
 | F026 | Cena de funeral Salviano: Vorto apareceu e ofereceu "ensinar como funciona justiça" a Dante (5) | Aliciamento começou no funeral, não dois anos e meio depois: Dante mente sobre cronograma | DAN | Dante / Vorto | sub-quest knowledge alta (memória formativa revelada) | GRAVADO | `characters/dante-grid.md:166-167` + suporte documental retroativo `in-world-docs.md` §16 (DD-016 página 22: Salviano viu Vorto chegando antes da morte) |
 | F027 | Aos 10 Dante encontrou Sterling pessoalmente em escritório FIR, ouviu "seu pai era ruim no sentido técnico" | Dante aceitou olhando nos olhos do destruidor: não foi enganado | DAN | Dante / Sterling | sub-quest knowledge alta | GRAVADO | `characters/dante-grid.md:170-171` |
 | F028 | Dante "olha o saudação Periferia 'tá no fio' mas ele sorri largo" (vinheta A, segunda passada) | Sorriso permanece exato, olhos não acompanham: performance | DAN | Dante | Knowledge alta | GRAVADO | `environments/06-periferia.md:257-260` |
@@ -181,9 +181,9 @@ Bronze paga o foreshadow de Polis-Vermelha caída como espelho: GusWorld City be
 
 Prata paga o foreshadow como vitória limpa mas melancólica. Patch-Zero selado controlado. Polis-Vermelha começa recuperação lenta. Vilarejo seguro com 60% das sementes (recuperação parcial via sub-quest base Sterling abandonada). Dante: por branching #5. Hook 1 pulsa moderado. Diário entry F104 igual.
 
-Ouro paga o foreshadow ancestral inteiro. Doc 15 (F064) confirma linhagem Neo-Sylvania → Verônica → Gus: "selar, não erradicar". Cidades-irmãs cooperam pós-jogo. Bonus epilogue 3 cenas: vilarejo em festival (F101, F063 cena de replantio); Bento em catedral aberta ensinando criança; Cauã + Linda fundando oficina mista nos Dutos (eco F088). Dante: redenção forçada com Knowledge alta requer sucesso em branching #5; caso contrário, Ouro alcançável mas Dante morto. Hook 1 pulsa menos. F104 ainda toca (Patch-Zero **nunca** destruído; coerência Pillar 2).
+Ouro paga o foreshadow ancestral inteiro. Doc 15 (F064) confirma linhagem Neo-Sylvania → Verônica → Gus: "selar, não erradicar". Cidades-irmãs cooperam pós-jogo. Bonus epilogue: vilarejo em festival (F101, F063 cena de replantio); Bento em catedral aberta ensinando criança; Cauã + Linda fundando oficina mista nos Dutos (eco F088); Beatriz Pólvora abrindo a Escola de Asmódico (F128). Dante: o Ouro depende só da Knowledge, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso, ele morre na Caverna dos Perdidos salvando o Gus. Hook 1 pulsa menos. F104 ainda toca (Patch-Zero **nunca** destruído; coerência Pillar 2).
 
-Plants knowledge-gated críticos para Ouro: doc 11 (F057, pichações Polis-Vermelha), doc 13 (F077, bilhete Davi), doc 15 (F064, cripto-glifo Catedral-Mãe), doc 8 (F025, memorando FIR), branching #4 = alertar Cidades-Gêmeas, e F099 negociação Patch-Zero pela terceira opção. Player que perdeu qualquer um destes ainda alcança Prata. Sem cataclismo se faltar um.
+Plants knowledge-gated críticos para Ouro: doc 11 (F057, pichações Polis-Vermelha), doc 13 (F077, bilhete Davi), doc 15 (F064, cripto-glifo Catedral-Mãe), doc 8 (F025, memorando FIR, pela Auditoria Cruzada F125), as duas caixas de zinco (F021 e F074), branching #4 = alertar Cidades-Gêmeas, e F099 negociação Patch-Zero pela terceira opção. O gate Ouro só conta os colhidos antes da escolha da rota na Selve Profunda e pede no mínimo três entre F021, F074, F077 e F125 (`diary/knowledge-gates.md` §4.3). Os outros não barram o Ouro: o F099 destrava, já na rota Ouro, o quebra-cabeça da Fase 2, e os demais enriquecem a vitória. Sem cataclismo se faltar um.
 
 ---
 
@@ -439,7 +439,7 @@ Distribuição por Knowledge gate:
 | n/a (visível Knowledge baixa) | ~55 |
 | Knowledge média | ~37 |
 | Knowledge alta | ~21 |
-| Ouro (branching + Knowledge alta) | ~12 (incluindo F021, F025, F026, F027, F057, F063, F064, F077, F080, F084, F094, F099, F125) |
+| Ouro (branching + Knowledge alta) | ~12 (incluindo F021, F025, F026, F027, F057, F063, F064, F074, F077, F080, F084, F094, F099, F125) |
 
 ---
 

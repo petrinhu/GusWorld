@@ -223,7 +223,7 @@ Os três se opõem mutuamente, com configurações cambiantes:
 - **Gus vs Patch-Zero:** existencial (Manutenção vs Caos irredutível).
 - **Sterling vs Patch-Zero:** instrumental (Sterling perdeu controle; Patch-Zero quer vingança).
 
-No clímax, Gus enfrenta Sterling com Patch-Zero **interferindo na arena**. Triangulação cria opção tática (Patch-Zero "ajuda" se Gus concorda em comprometer ending).
+No clímax, Gus enfrenta Sterling com Patch-Zero **interferindo na arena**. Triangulação cria opção tática: Patch-Zero "ajuda" se Gus deixa uma janela aberta na Cúpula; Sterling cai mais rápido na Fase 1, e fica a dúvida sobre quem restaurou o Sterling. O ending continua decidido só pela Knowledge.
 
 ---
 
