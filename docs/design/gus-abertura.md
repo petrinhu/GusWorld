@@ -49,7 +49,7 @@ Estabelecer o Gus como tinkerer analítico (Pillar 4) e o pilar "magia = sistema
 - **Ensino orgânico sugerido** (ligar aos verbos de `gdd.md` §6, sem fixar sequência exata):
   - Scan (§6.1, Sintonização Ortodôntica) ensinado ao Gus escanear os próprios objetos do quarto (peças de reposição, deck de cartas guardado, foto da família) em vez de um inimigo. Reforça o pilar antes do combate existir na sessão.
   - Compilação (§6.2) pode aparecer em miniatura: Gus testa uma carta-token sozinho, no ar do próprio quarto, sem alvo (efeito cosmético/diagnóstico, não combate).
-  - Controles de movimento e câmera ensinados andando pelo apartamento, não por prompt de texto.
+  - Controles de movimento ensinados andando pelo apartamento, não por prompt de texto; a câmera é 3/4 fixa e não se ensina (GW-26; decisão do líder de 07/12/2026).
 - **Environmental storytelling (mostrar, não contar):** o quarto/bancada carrega a caracterização sem monólogo:
   - Peças de Tavus-Drive espalhadas, ferramentas de solda (ecoa o "Opening Image" preexistente em `arco-principal.md`, ver §10).
   - Jogo de xadrez visível (tio Yakov, sinopse §4).

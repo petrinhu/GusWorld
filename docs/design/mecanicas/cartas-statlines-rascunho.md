@@ -17,7 +17,7 @@
 | 9 | Euler | — | N/A | revela grafo/mapa da sala | N/A | **fora-de-combate** | grafos, não arma |
 | 10 | Gödel | Criptográfico | 0 | 1×/batalha: cancela checagem de imunidade/resistência da próxima carta | **SIM** | passiva | o trunfo-fora-da-roda canônico |
 | 11 | Ada Lovelace | Utilitário | 0 | ~20% de repetir última ação de aliado no fim do turno | Não | passiva | chave leve |
-| 12 | Turing | Criptográfico | 0 | revela cifras + acelera puzzles de decodificação | N/A | passiva (expl.) | chave de exploração |
+| 12 | Turing | Criptográfico | 0 | revela cifras e destrava cadeados tipo cifra; o puzzle segue do jogador (GW-38) | N/A | passiva (expl.) | chave de exploração |
 | 13 | von Neumann | Utilitário | 6 | clona 1 aliado 3 turnos a 50% stats; passiva: 1º token consumido reaparece 1×/combate | herda | ativa | unidade extra temporária |
 | 14 | Giordano Bruno | Utilitário | 6 | eco do Gus 3 turnos a 50%, repete última ação | herda | ativa | idem von Neumann, restrito a Gus |
 | 15 | John Dee | Criptográfico | 6 | revela intent de TODOS por 3 turnos (Prever estendido) | N/A | ativa | Prever de party inteira sustentado |

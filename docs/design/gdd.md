@@ -37,7 +37,7 @@ Secundárias toleradas (não decisórias): Narrative, Fantasy. Ignoradas: Sensat
 ## 4. Core loop (30s-2min)
 
 ```
-SCAN (óculos) → IDENTIFICAR padrão/inimigo/puzzle
+SCAN (óculos) → VER o que existe (objeto interativo, estado, silhueta); o padrão, quem deduz é o jogador
    ↓
 PLANEJAR (matriz amplifica info: range, fraqueza, próximo movimento)
    ↓
@@ -69,9 +69,9 @@ Sem grind: progressão é linear-narrativa, não farmável. Replay opcional via 
 
 **Verb:** scanear. **Vértice:** Matriz Ortodôntica amplifica os Óculos.
 
-Em **combate turn-based**, gastar 1 ponto de ação ativa scan: revela HP, fraqueza elemental, próximo movimento telegrafado, e — com upgrades — buffs/debuffs ativos do inimigo. Sem scan, o jogador joga às cegas; com scan, jogo vira xadrez de info completa parcial. Trade-off: ação gasta em scan é ação não gasta em ataque.
+Em **combate turn-based**, o jogador já vê de graça, sobre cada inimigo, o tipo da próxima ação, o alvo e o dano aproximado. Gastar 1 ponto de ação ativa o scan pago: o número exato, a área, se o golpe é rápido ou forte, quanto falta para ele agir, a sequência do turno no inimigo de várias ações, o HP e a fraqueza elemental e, com upgrades, os buffs e debuffs ativos (decisão do líder de 07/12/2026). Trade-off: ação gasta em scan é ação não gasta em ataque.
 
-Em **puzzle/aventura**, scan revela padrão matemático do bioma (sequência numérica recorrente nos galhos das árvores, função recursiva no pulso bioluminescente, harmônica no canto de criatura). Decifrar o padrão abre passagem, identifica caminho seguro, ou expõe "bug" (inimigo-vírus) escondido.
+Em **puzzle/aventura**, o scan mostra só o que existe: que um objeto é interativo, o estado dele e a silhueta, nunca a regra, a fórmula nem o método (GW-38; decisão do líder de 07/12/2026). O padrão do bioma (a sequência nos galhos das árvores, o pulso bioluminescente, o canto de criatura) está no mundo para o jogador observar e deduzir; decifrá-lo é trabalho dele, e é isso que abre passagem, identifica caminho seguro ou expõe o "bug" (inimigo-vírus) escondido. O efeito visual de ver o ruído por trás do caos fica como enfeite, sem passagem que dependa dele.
 
 Upgrade-tree no vértice Matriz: ganho de range (escuta ecolocalização de longe), filtros (ignora ruído eletromagnético da cidade), e modo "sonar maxilar" passivo que destaca anomalias no minimapa. Pillar servido: 1, 2, 3.
 
@@ -142,7 +142,7 @@ Plano de medição: `docs/qa/playtest_plan_vs.md`.
 - Romance / morality system / múltiplos finais (1 final + variantes mínimas).
 - Voice acting (apenas texto).
 - Mocap / cutscenes pré-renderizadas (usar in-engine).
-- Dynamic difficulty adjustment (oferecer 2 modos fixos: Padrão + Analítico-hard).
+- Dynamic difficulty adjustment (a dificuldade é um dos quatro modos fixos por save de `mecanicas/modos-morte.md`, decisão do líder de 25/08/2026, G3; o modo sem pressa é opção à parte e não muda a dificuldade).
 - **Companions com afinidade:** banidos apenas simulador de namoro e medidor de afeto romântico. Afinidade de NPC como estado de reação social está fora da cerca: decisão do líder de 04/08/2026, em `docs/narrative/characters/gus.md`, manda o NPC que insiste em assunto induzido perder afinidade e mudar de estado de diálogo.
 - Mais de 2 macro-biomas.
 - DLC / season pass / live-service.
@@ -151,6 +151,6 @@ Plano de medição: `docs/qa/playtest_plan_vs.md`.
 - Mod support / in-game editor.
 - **Achievements:** o jogo tem conquistas internas; **placar e ranking entre jogadores continuam cortados** (`C-08`, `GODS_LAWS.md`) — o jogo é single-player e offline (`C-01`), um ranking não teria com quem comparar. **O que continua de fora, por ora:** integração com a Steam, por depender do SDK proprietário do Steamworks, incompatível com a AGPL-3.0 herdada do GlintFx; decidida quando a distribuição for real.
 - Tutorial wall-of-text / cinemática de abertura > 90s.
-- Mais de 8h de campanha (escopo G1 mata).
+- Número de horas fixado para a campanha: o escopo se fecha por conteúdo, no orçamento de cada área e de cada dungeon, e a campanha é longa por desenho, na ordem de meses de jogo (corte C-15 do GW-29).
 
 Crafting não é corte, mas carta não se fabrica, só se copia (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 42): as estações do grupo fazem só poções, cartuchos, calibrações e implantes (`mecanicas/economia.md` §7), carta vem de loja, saque e achado (`mecanicas/deck-mao-sistema.md` §6.1), e a cópia caseira ou pirata de carta fica na bancada do mercado negro (`mecanicas/cartas-hardware-pirataria-energia.md` §15; `mecanicas/cartas-technomagik.md` §2.2 a §2.4). Economia de cidade também não é corte, mas é conteúdo a especificar, não prometido no escopo (`economia.md` §0.3).

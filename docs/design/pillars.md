@@ -16,7 +16,7 @@ Toda feature do jogo responde: "qual pillar serve?". Não serve = corta.
 - Não é multiplayer. Single-player puro, sem cooperativo ou competitivo.
 - Não é dark gratuito. **Toda escuridão serve a propósito narrativo claro** — sem edgy pra ser edgy, sem grimdark sem esperança, sem body horror, sem exploração de trauma infantil pra impacto barato.
 - Não é grind-fest com level cap 99. **Knowledge Progression** (ver §Sistemas-âncora) substitui grind — repetir inimigo reduz XP e aumenta conhecimento.
-- Não é "Magic: The Gathering completo" — colecionável **ENXUTO**, não TCG expansível infinito. **Modelo de DUAS CAMADAS (evolução consciente de pillar, líder 2026-07-16 — a distinção comum×especial virou o eixo de design):** as **ESPECIAIS** (20 dos mestres + a SUPER de Tusk) são **únicas, curadas, adquiridas SÓ in-game por progresso narrativo** (Tavus-Eco, condicionado ao rádio do padre Landell sintonizado / forja; nunca compra/craft/drop) e formam uma **classe PROTEGIDA** (não podem ir pro deck morto). As **COMUNS** são um **pool FINITO e curado** (template de arquétipos × 5 famílias) que o jogador **MONTA e ADQUIRE** via loja (compra/venda), craft, loot de missão/luta (garantido E aleatório) e achados na exploração. Deck em campo + mão como loadout, mestria por uso. Ver `docs/design/mecanicas/deck-mao-sistema.md`.
+- Não é "Magic: The Gathering completo" — colecionável **ENXUTO**, não TCG expansível infinito. **Modelo de DUAS CAMADAS (evolução consciente de pillar, líder 2026-07-16 — a distinção comum×especial virou o eixo de design):** as **ESPECIAIS** (20 dos mestres + a SUPER de Tusk) são **únicas, curadas, adquiridas SÓ in-game por progresso narrativo** (Tavus-Eco, condicionado ao rádio do padre Landell sintonizado / forja; nunca compra/craft/drop) e formam uma **classe PROTEGIDA** (não podem ir pro deck morto). As **COMUNS** são um **pool FINITO e curado** (template de arquétipos × 5 famílias) que o jogador **MONTA e ADQUIRE** via loja (compra/venda), loot de missão/luta (garantido E aleatório) e achados na exploração; carta não se fabrica nas estações do grupo, só se copia, na cópia caseira ou pirata da bancada do mercado negro (decisão do líder de 07/12/2026). Deck em campo + mão como loadout, mestria por uso. Ver `docs/design/mecanicas/deck-mao-sistema.md`.
 
 ### Boundaries de gênero/forma
 
@@ -44,7 +44,7 @@ Toda feature do jogo responde: "qual pillar serve?". Não serve = corta.
 - **Active turn-based** sem timer no turno do jogador; **timed inputs opcionais** dão bônus (skipável sem punição).
 - **Modo sem pressa** (acessibilidade; decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 33): com o modo ligado, toda escolha com tempo espera o jogador, inclusive a escolha da carta do Volta entre mana e vida (`TODO.md` P5; `roster-analogos/_EFEITOS-ESCOLHIDOS.md`, linha 14) e o relógio de missão na batalha (`TODO.md` G5 e F4; `mecanicas/missoes-cronometradas.md`); o resto da dificuldade continua igual. O jogador liga e desliga o modo; o estado padrão num jogo novo, se ele muda a qualquer momento ou fica fixo por save (corte `C-06`), e se os timed inputs opcionais da linha acima contam como escolha com tempo são decisões pendentes do líder.
 - **Compilação do Codex** em duas camadas (evolução de pillar 2026-07-16): especiais únicas curadas (só narrativa, protegidas) + comuns num pool bounded que o jogador monta/adquire; deck em campo + mão-loadout, mestria por uso.
-- **Telegrafia condicional**: 1º encontro com inimigo = surpresa. 2º+ = óculos táticos revelam próximo ataque **consumindo recurso** (energia/AP/turno parcial). Vetor do Gambito complementa.
+- **Telegrafia em duas camadas** (decisão do líder de 07/12/2026): de graça, sobre cada inimigo, o tipo da próxima ação, o alvo e o dano aproximado; pela leitura dos óculos, que custa uma ação, o número exato, a área, se o golpe é rápido ou forte, quanto falta para ele agir e a sequência do turno. Vetor do Gambito complementa.
 - **RNG calibrado**: hit/dodge/crit com % visível; Gambito permite forçar re-roll ou cancelar; RNG **decai com knowledge** (Knowledge Progression).
 - **Puzzles ambientais** que ensinam o sistema.
 
@@ -273,4 +273,4 @@ D híbrido (P3 / narrative):
 - **Anti-pillars são checklist de rejeição** em design review.
 - **Sistemas-âncora** ganham doc próprio assim que entrarem em produção; este aqui é o índice de referência.
 
-**Última revisão:** 2026-05-15. Próxima revisão prevista: após vertical slice (5 playtests externos + dados de perf).
+**Última revisão:** 2026-05-15. Próxima revisão prevista: após vertical slice (três testadores da família, sem ajuda, pela decisão do líder de 07/12/2026 sobre a primeira fatia, + dados de perf).

@@ -63,7 +63,7 @@ Design anti-confusão: vocabulário de UI distinto ("rota" / "ronda" / "passos",
 
 ## 8. Layout jogável de referência (blockout)
 
-Grid 7×5. `G`=Gus entrada, `X`=saída, `#`=parede, `.`=livre, `P1/P2`=patrulhas, `→/↓`=sentido inicial do ciclo. Ciclos: P1 vai-e-volta horizontal (cols 2-4, row 2); P2 vai-e-volta vertical (col 5, rows 1-3). Cone de visão = 1 célula à frente no sentido atual.
+Grid 7×5. `G`=Gus entrada, `X`=saída, `#`=parede, `.`=livre, `P1/P2`=patrulhas, `→/↓`=sentido inicial do ciclo. Ciclos: P1 vai-e-volta horizontal (cols 2-4, row 2); P2 vai-e-volta vertical (col 5, rows 1-3). Cone de visão em leque: a casa à frente e as diagonais à frente, apontando para onde o desenho do guarda olha, numa das quatro direções; o alcance se ajusta no playtest (decisão do líder de 07/12/2026).
 
 ```
 col→  0   1   2   3   4   5   6
