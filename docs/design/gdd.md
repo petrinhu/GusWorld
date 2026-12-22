@@ -79,9 +79,9 @@ Upgrade-tree no vértice Matriz: ganho de range (escuta ecolocalização de long
 
 **Verb:** compilar/jogar. **Vértice:** Tavus-Drive executa.
 
-Em **combate turn-based**, Gus tem deck de 40-60 cartas-token totais, 15 em campo. Cada carta = `tipo + modificador + alvo` (sintaxe diegética legível: ex. `RAIZ.elétrica → área-3x3`). Por turno: saca 3, joga 1-2 dependendo de mana (recurso de compilação). Cartas combinam: `Código de Raiz` + `Pulso Elétrico` = armadilha elétrica em área; combos são receitas determinísticas, não RNG.
+Em **combate turn-based**, o Gus leva para a luta uma mão-loadout montada fora do combate: **cinco cartas comuns e um espaço único de especial**, que aceita uma especial ativa, passiva ou mista (híbrida), uma por luta (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 41; detalhe em `mecanicas/deck-mao-sistema.md` §4 e §8c). A coleção fica na bolsa, com capacidade que cresce com o hardware (`deck-mao-sistema.md` §8c). Cada carta = `tipo + modificador + alvo` (sintaxe diegética legível: ex. `RAIZ.elétrica → área-3x3`). Não há compra nem sorteio de carta em combate: a mão inteira fica disponível a luta toda, e por turno o jogador joga o que a mana (recurso de compilação) e a recarga permitem (`deck-mao-sistema.md` §2). O playtest mede se alguém equipa especial passiva no espaço único. Cartas combinam: `Código de Raiz` + `Pulso Elétrico` = armadilha elétrica em área; combos são receitas determinísticas, não RNG.
 
-Deck é construído fora de combate. Cartas obtidas por progresso narrativo (não loot drop aleatório). Trade-off: deck especializado (4 cópias da mesma carta) vs versátil (variedade).
+A mão é montada fora de combate, na bancada (`deck-mao-sistema.md` §5). Carta não se fabrica, só se copia (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 42): a especial vem só por progresso narrativo, a comum vem de loja, saque e achado (`deck-mao-sistema.md` §6.1), e a cópia caseira ou pirata fica na bancada do mercado negro, com os riscos dela (`mecanicas/cartas-hardware-pirataria-energia.md` §15). Trade-off: deck especializado (4 cópias da mesma carta) vs versátil (variedade).
 
 Em **puzzle/aventura**, cartas têm uso ambiental: `Código de Raiz` abre caminho em parede orgânica, `Pulso Elétrico` ativa terminal corrompido. Mesma carta resolve combate e puzzle — recompensa duplo-uso.
 
@@ -153,4 +153,4 @@ Plano de medição: `docs/qa/playtest_plan_vs.md`.
 - Tutorial wall-of-text / cinemática de abertura > 90s.
 - Mais de 8h de campanha (escopo G1 mata).
 
-Crafting (profundo e de cartas) não é corte: ver "Crafting de cartas" em `cartas-technomagik.md` §2.2-2.4 e `deck-mao-sistema.md`. Economia de cidade também não é corte, mas é conteúdo a especificar, não prometido no escopo (`economia.md` §0.3).
+Crafting não é corte, mas carta não se fabrica, só se copia (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 42): as estações do grupo fazem só poções, cartuchos, calibrações e implantes (`mecanicas/economia.md` §7), carta vem de loja, saque e achado (`mecanicas/deck-mao-sistema.md` §6.1), e a cópia caseira ou pirata de carta fica na bancada do mercado negro (`mecanicas/cartas-hardware-pirataria-energia.md` §15; `mecanicas/cartas-technomagik.md` §2.2 a §2.4). Economia de cidade também não é corte, mas é conteúdo a especificar, não prometido no escopo (`economia.md` §0.3).

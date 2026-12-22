@@ -324,6 +324,8 @@ Craft = **compilação de componentes via hardware de Gus** (Pillar 2: magia=sis
 2. **Forja de Firmware** (Gus, terminal DRE hackeado) → Implantes + upgrades de stat ("armas")
 3. **Patch/Recompilação** (Gus, save-point) → Consertos narrativos + melhorias de tier
 
+**Nenhuma estação do grupo fabrica carta** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 42): as estações fazem só poções, cartuchos, calibrações e implantes; carta vem de loja, saque e achado (`deck-mao-sistema.md` §6.1), e a cópia caseira ou pirata continua na bancada do mercado negro, com os riscos dela (`cartas-hardware-pirataria-energia.md` §15). Os consertos e as melhorias de tier da Patch/Recompilação ficam fora da lista dessa decisão; se a estação continua com eles: decisão pendente do líder.
+
 ### 7.2 Poções (5 receitas, Bancada de Compilação / Jaci)
 
 | # | Nome | Tier | Ingredientes | Efeito mecânico |
@@ -336,7 +338,7 @@ Craft = **compilação de componentes via hardware de Gus** (Pillar 2: magia=sis
 
 ### 7.3 "Armas" = Cartuchos Tavus-Drive + upgrades de stat (Forja de Firmware / Gus)
 
-**Cartuchos passivos** (modulam resolução de cartas sem criar carta nova — GDD §9 proíbe craft de cartas):
+**Cartuchos passivos** (modulam resolução de cartas sem criar carta nova, porque carta não se fabrica: GDD §9 e `docs/decisoes-do-lider.md`, linha 42):
 
 | Nome | Efeito |
 |---|---|

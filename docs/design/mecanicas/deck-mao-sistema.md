@@ -27,7 +27,7 @@ O efeito de cada carta é ortogonal a este sistema: o motor techMagic (ADR-016) 
 
 ## 3. Tamanho da mão (decisão: base-por-personagem + stat)
 
-Limite de mão = **base por personagem** (identidade; ex.: Gus prodígio segura mais, um tanque menos) **que cresce com progressão/upgrade de hardware** (óculos, Tavus-Drive, matriz — casa com o pillar "loop acoplado ao hardware") **+ um componente de STAT mental/foco**. Piso por personagem, modulado por stat, subindo com o rig. Números = `//PLAYTEST`.
+Limite de mão = **base por personagem** (identidade; ex.: Gus prodígio segura mais, um tanque menos) **que cresce com progressão/upgrade de hardware** (óculos, Tavus-Drive, matriz — casa com o pillar "loop acoplado ao hardware") **+ um componente de STAT mental/foco**. Piso por personagem, modulado por stat, subindo com o rig. Números = `//PLAYTEST`. A decisão do líder de 07/12/2026 fala em cinco comuns para o Gus (`docs/decisoes-do-lider.md`, linha 41); se esse cinco é a base que cresce por este parágrafo e por §8c, ou um número fixo: decisão pendente do líder.
 
 ---
 
@@ -36,14 +36,14 @@ Limite de mão = **base por personagem** (identidade; ex.: Gus prodígio segura 
 - **DECK/BOLSA = a coleção do personagem** (tudo que ele possui), num **slot de inventário**, com **capacidade upgradável** (cresce com upgrade de bolsa/hardware).
 - **MÃO = uma SELEÇÃO (loadout) do deck ativo** para a batalha. **A mão NÃO é um container — é uma lista de IDs que aponta pro deck ativo** (invariante anti-dup, §7).
 - Sem nível intermediário de "deck curado": a única escolha significativa é a MÃO.
-- **Gus:** mão comum normal (como todos) **+ 1 slot DEDICADO só pra especial** (decisão do líder 2026-07-16; garante a identidade de compilador sem competir com comuns nem torná-lo dominante). `//PLAYTEST`.
+- **Gus:** mão comum normal, como todos (no Gus, cinco comuns, a base de §8c) **+ 1 espaço DEDICADO só pra especial** (decisão do líder 2026-07-16; garante a identidade de compilador sem competir com comuns nem torná-lo dominante). **O espaço é único e aceita especial ativa, passiva ou híbrida (mista), uma por luta** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 41; categorias em `cartas-technomagik.md` §2.3). **O playtest mede se alguém equipa passiva.** `//PLAYTEST`.
 
 ---
 
 ## 5. Montagem da mão — quando (decisão: bancada + swap de emergência)
 
 - **Default: na BANCADA, fora do combate** (menu de deck em pontos seguros: cidade, save points, entre batalhas). O combate SEMPRE abre com a mão pronta → **zero tela no meio do fluxo** (preserva o ritmo). Como equipar antes de sair.
-- **Válvula tática:** dá pra reconfigurar a mão **no meio da batalha gastando 1 ação/turno** (raro, para emergências).
+- **Válvula tática:** dá pra reconfigurar a mão **no meio da batalha gastando 1 ação/turno** (raro, para emergências). A troca mexe só nas comuns: o espaço de especial fica com a mesma especial a luta inteira, porque a especial é uma por luta (`docs/decisoes-do-lider.md`, linha 41).
 
 ---
 
@@ -54,10 +54,10 @@ Limite de mão = **base por personagem** (identidade; ex.: Gus prodígio segura 
 - **Comuns — espinha determinística (você sempre consegue o que precisa, sem grind):**
   - **Loja "app store" (crédito):** compra o que quer. Casa com "faz-se dinheiro com trabalho" + a metáfora de app. **Lojas compram E vendem** cartas.
   - **Loot de repositórios/missão/luta:** GARANTIDO (recompensa fixa de arco/beat) **E ALEATÓRIO** (drop de missão/combate — variância de COLEÇÃO, não de combate; ok com o pillar anti-sorte porque não decide batalha, só engorda a coleção). Decisão do líder 2026-07-16.
-  - **Craft (compilar)** via F3-Alpha (material/código → carta).
+  - **Carta não se fabrica, só se copia** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 42): nenhuma estação do grupo transforma material em carta, porque as estações fazem só poções, cartuchos, calibrações e implantes (`economia.md` §7). A cópia caseira ou pirata fica na bancada do mercado negro, com os riscos dela (`cartas-hardware-pirataria-energia.md` §15).
 - **Achados na exploração — camada BÔNUS (nunca gate de progressão):** modelo **híbrido**:
   - **Maioria VISÍVEL/colocada** (brilho no chão, baú, drop) — determinístico, você vê e pega, zero grind.
-  - **Zonas de grama especiais com encontro-surpresa OCASIONAL** — probabilístico, mas com **pity/anti-streak** e **seed CONTÁVEL** (o motor conta o RNG). Diegético: *não é sorte, é a função recursiva da Selve produzindo a carta* (pillar "natureza é matemática rígida; anomalias = bugs"). Taxa baixa; caem **comuns/duplicatas** (pra craft/venda), nunca especiais.
+  - **Zonas de grama especiais com encontro-surpresa OCASIONAL** — probabilístico, mas com **pity/anti-streak** e **seed CONTÁVEL** (o motor conta o RNG). Diegético: *não é sorte, é a função recursiva da Selve produzindo a carta* (pillar "natureza é matemática rígida; anomalias = bugs"). Taxa baixa; caem **comuns/duplicatas** (pra venda e upload), nunca especiais.
 
 ### 6.2 Descartar — deck ativo × deck morto (decisão: pen persistente + saídas)
 - **Deck MORTO = pilha PERSISTENTE, INERTE, ONE-WAY.** Carta movida pro deck morto **NÃO volta ao deck ativo — nunca** (regra dura do criador). Limite **por contagem** (não peso — peso é micromanagement chato pra 11+).
@@ -110,7 +110,7 @@ Ancorado no canon (`combat.md §6`): as 5 famílias = especialidades dos compani
   5. **Utilidade de classe** (o não-dano da cor: Bio=cura leve/regen, Cripto=scan+, Sônico=silence, Cinético=escudo/reposição, Elétrico=recarga/overclock).
   6. **Finalizador-sinérgico** (mana 3, bônus se o alvo JÁ tem o status da família — sinergia intra-família).
   7. (opcional por família.) Total ≈ 5×7 = **~35 comuns**.
-- **Gus (universal):** a coleção dele pode cruzar famílias (companions ficam travados na sua), adquirida como todos (compra/loot/acha, compete por crédito); a MÃO é do mesmo tamanho (5 comuns + 1-2 especiais) → **vantagem = versatilidade de coleção, não mais slots**. Flag `IsUniversalCompiler` (canon F2-E.10, `combat.md §6`).
+- **Gus (universal):** a coleção dele pode cruzar famílias (companions ficam travados na sua), adquirida como todos (compra/loot/acha, compete por crédito); a MÃO é do mesmo tamanho (5 comuns + 1 espaço único de especial, este só do Gus) → **vantagem = versatilidade de coleção, não mais slots**. Flag `IsUniversalCompiler` (canon F2-E.10, `combat.md §6`).
 
 RESTA: **números `//PLAYTEST`** (em parecer com o `economy-designer`, 2026-07-16) + o **conteúdo real** de cada arquétipo × família (statlines) + playtest N=3.
 
@@ -126,7 +126,7 @@ Todos afináveis no playtest N=3. O parecer completo (faucets×sinks, riscos-mes
 | Mão comum (base) | **5** | 71% do toolkit ~7 = escolha real de loadout |
 | Delta Bento (tanque) | **−1 (mão 4)** | trava de identidade; compensar em Def/HP (medir TTK com/sem Bento no N=3) |
 | Stat mental | +1 por patamar de foco/INT, **COM TETO** (mão máx ≤ toolkit−1, ~**6**) | sem cap a mão iguala o toolkit e mata a escolha no late-game (anti-snowball) |
-| Slots especiais do Gus | **1** dedicado | decisão do líder (conservador; não competir com comuns, não abrir com 2 especiais fortes) |
+| Slots especiais do Gus | **1** dedicado | decisão do líder (conservador; não competir com comuns, não abrir com 2 especiais fortes); aceita ativa, passiva ou híbrida, uma por luta (decisão do líder de 07/12/2026) |
 | Deck/bolsa (capacidade) | **34 → 55 → 89** (progressão explícita, upgradável) | comporta 20 especiais + comuns no late-game |
 | Deck morto (limite) | **8** + **auto-upload FIFO** ao encher | one-way; ESPECIAL/SUPER nunca entram (§7 inv. 9) |
 | Upload ao commons (base) | **2-3 cr/carta** | a 1cr virava "carta = lixo"; 2-3 preserva hierarquia |
@@ -143,12 +143,12 @@ A estrutura bolsa→mão (§4) define o deck em campo: a **mão-loadout (~5)** �
 ## 9. Faseamento + frentes abertas (execução)
 
 **Contra-argumento anti-OE (dev solo):** o loadout funciona SEM o mercado de NPC. Fasear:
-- **MVP:** deck ativo + mão (loadout) + bancada + aquisição por loja/loot/craft + achados visíveis + **descarte por upload-em-crédito**. Já torna as cartas jogáveis.
+- **MVP:** deck ativo + mão (loadout) + bancada + aquisição por loja/loot + achados visíveis + **descarte por upload-em-crédito**. Já torna as cartas jogáveis.
 - **Onda 2:** deck morto persistente completo + **NPC-trade / menu de diálogo {Conversar, Comerciar}** + mercado de loja (compra/venda) + grama-surpresa com pity.
 
 **Frentes abertas (decisão/execução futura):**
 - **TELA de montar a mão (bancada)** — brainstorm próprio, via **mockup HTML** (regra de UI); reflete o cockpit "Tático" + estética terminal. (`docs/design/mockups/`)
-- **Números** (`//PLAYTEST`): base de mão por personagem + curva por hardware + peso da stat; slots especiais do Gus (1-2); capacidade do deck ativo; limite do deck morto; taxa-base de upload (1cr) e preço de NPC/loja; taxa/pity dos achados de grama.
+- **Números** (`//PLAYTEST`): base de mão por personagem + curva por hardware + peso da stat; capacidade do deck ativo; limite do deck morto; taxa-base de upload (1cr) e preço de NPC/loja; taxa/pity dos achados de grama.
 - **Catálogo das comuns** — o conjunto real de "apps" por personagem, como se relaciona com as 5 famílias (frente de design + `economy-designer`/`lead-game-designer`).
 - **NPC-trade:** menu de diálogo extra + fluxo de venda de carta (encosta → {Conversar, Comerciar, ...}).
 
