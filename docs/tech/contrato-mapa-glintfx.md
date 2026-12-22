@@ -7,6 +7,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 > **Status:** espelho do contrato que o **GlintFx** fechou e congelou em 22/08/2026 no bus. Item
 > `B10` da tabela de pendências, sem pré-requisito, servindo `D10`, `D11`, `E1` e `E3`.
+> A seção 7 registra o caminho do mapa e dos objetos interativos (`D72`); a ratificação é decisão pendente do líder.
 >
 > **Postura deste documento, e ela é a coisa mais importante nele:** o GlintFx é **dono** do
 > formato de mapa (`L-30` do `GODS_LAWS.md` deles). O GusWorld é **consumidor, não coautor**.
@@ -253,3 +254,49 @@ Não é assunto deste documento, e não deve ser confundido com ele: o desenho d
 (`E7`, já respondido em `inbox/gusworld/archive/20260825-1300-glintfx-resposta-cripto-envelope.md`),
 e qualquer decisão de conteúdo (o que vai dentro do payload opaco de cada objeto — isso é nosso,
 mas é assunto de `D10`/`D17`/catálogo, não deste contrato de formato).
+
+---
+
+## 7. Caminho do mapa e dos objetos interativos (`D72`)
+
+> **Status:** registro do lado consumidor da decisão técnica do CTO de 07/12/2026 (`docs/decisoes-do-lider.md`, linhas 88 e 91). **Ratificação: decisão pendente do líder.** Esta seção não é código. Ela aponta cada ponto para a seção congelada do GlintFx que o sustenta, e não reabre nenhuma delas.
+
+### 7.1 Por onde o mapa entra no jogo
+
+- O leitor de `.gw.map` é do GlintFx. A chamada a ele mora em `present/`, a camada que pode incluir GlintFx, com a única exceção do cabeçalho do gerador de números (GW-17). Só nasce quando o GlintFx existir.
+- `present/` traduz o mapa uma vez, no carregamento, num POCO de domínio. A regra enxerga só esse POCO, nunca um tipo do GlintFx.
+- Os testes de regra montam esse POCO à mão. Isso não é dublê de plataforma (GW-05): nada imita o leitor do GlintFx. Nenhum campo do POCO precisa casar byte a byte com tipo do GlintFx.
+- Colisão e passo são resolvidos pelo GlintFx, e a regra recebe o comando já resolvido. O jogo não calcula colisão, visibilidade nem caminho. Se faltar função no GlintFx, o pedido vai ao bus e o trabalho espera (LEI ZERO).
+
+### 7.2 Objeto interativo
+
+- **Identidade.** O objeto leva no canal de propriedades do mapa (§2.4) uma chave de tipo e um id estável, único dentro do mapa. O canal existe em mapa, objeto e marcador, nunca em célula.
+- **Quem nomeia.** O contrato do GlintFx diz que a lib guarda e devolve os bytes sem interpretar (§2.4). Os nomes das chaves e o conteúdo dos bytes são nossos. O contrato não fixa nome de chave.
+- **Gatilho.** O volume com `sensor` notifica a sobreposição sem bloquear (§2.1). O comando tipado de interagir recebe o alvo pelo id. Como o evento de sobreposição chega de GlintFx até `present/` não está especificado no contrato: `em aberto no contrato do GlintFx`, e vira pedido ao GlintFx se for preciso.
+- **Estado.** O estado do objeto mora no save, chaveado pelo UUID do mapa (§2.3) e pelo id do objeto. O arquivo de mapa não guarda estado de jogador.
+- **Encadeamento.** Uma alavanca que abre uma porta é dado, sem script. A decisão do CTO não diz em qual campo esse vínculo mora: a definir em `D10`.
+- **Realce.** O realce de interativo é uniforme para todo elemento de um enigma. Ele nunca é filtrado pelo acerto e não aponta a resposta (GW-38). Tem teste permanente. O realce é apresentação, portanto vive em `present/`.
+
+### 7.3 Spawn e inimigo derrotado
+
+- O spawn é marcador (§2.4) cujo valor aponta para o id do inimigo.
+- Inimigo derrotado é estado do save, chaveado pelo UUID do mapa e pelo id, a mesma chave da seção 7.2.
+
+### 7.4 Teleporte e ponto de save
+
+- As conexões do grafo de áreas são destinos de teleporte `{uuid do mapa, posição}` (§2.3), endereço direto e não símbolo resolvido em runtime.
+- O ponto de save é marcador nomeado de porta, mais a intensidade do campo. A intensidade mora no mapa e não é duplicada no save (§5, linha de `D11`).
+- O nome do marcador vai como propriedade, pelo canal da seção 2.4. Se o GlintFx oferecer campo de nome próprio, é `em aberto no contrato do GlintFx`, e não premissa deste documento.
+
+### 7.5 Pontos abertos
+
+- Forma do evento de sobreposição até `present/`: `em aberto no contrato do GlintFx`.
+- Campo de nome de marcador: `em aberto no contrato do GlintFx`.
+- Onde mora o encadeamento de alavanca e porta: a definir em `D10`.
+- Ratificação de toda a seção 7: decisão pendente do líder.
+
+### 7.6 Conflitos registrados, não resolvidos
+
+- **Mapa no envelope selado (GW-25 x §1 e §2.7 deste contrato).** A GW-25 põe o mapa, junto com save, configuração e catálogo, no envelope binário com selo criptográfico. Este contrato dá ao mapa um selo aberto, sem chave, e diz que o mapa não entra no envelope selado do mesmo jeito que o save (§5, linha de `E1`). Os dois não se conciliam sem decisão do líder: decisão pendente do líder.
+- **Texto ou binário (GW-18).** A GW-18 proíbe texto na distribuição. O contrato não diz se o `.gw.map` é binário ou texto: `em aberto no contrato do GlintFx`.
+- **Modelagem de colisão no domínio (§5, linha de `D10`).** A linha descreve o domínio modelando `blocks_path`, `blocks_move`, máscara de travessia e volumes `sensor`/`enabled`. A decisão do CTO (linha 91) diz que colisão e passo são resolvidos pelo GlintFx, e a regra recebe o comando resolvido. A linha de §5 não foi alterada aqui. O conflito fica para `D10`, que precisa escolher entre modelar esses campos como dado recebido do leitor ou não os modelar.

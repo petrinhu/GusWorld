@@ -131,6 +131,20 @@ A régua é o invariante 1: **container é onde a coisa MORA, com exclusividade*
 
 ⚠️ **O motivo é técnico e é decisivo:** a GW-17 exige a regra como `aplica(estado, comando) → (estado novo, eventos)`, e o `D13` exige que *"mesma semente mais mesma lista de comandos reproduz o estado final byte a byte"*. **Se a bateria descarregasse por tempo de parede, o replay nunca fecharia** — recarregar o save num dia diferente daria estado diferente, sem bug nenhum. O que o jogador percebe sobrevive intacto: ele abre a mochila e vê a bateria mais fraca. A causa é o uso dele, não o calendário — e isso é auditável.
 
+### Objeto interativo do mapa tem duas naturezas, e elas não moram juntas
+
+Decisão técnica do CTO, 07/12/2026 (`docs/decisoes-do-lider.md`, linha 88), com ratificação pendente do líder. O corte é o mesmo do baú do `D17` e da conquista: o que o objeto é e o que aconteceu com ele.
+
+| | O que é | Onde mora |
+|---|---|---|
+| **o que o objeto É** | *"este interruptor, nesta sala, tem o id X e o tipo Y"* | dado autorado, dentro do `.gw.map`, no canal de propriedades (contrato, §2.4 e seção 7.2) |
+| **o que aconteceu com ele** | *"este interruptor já foi acionado"*, *"este inimigo já foi derrotado"* | estado do jogador, no save, chaveado pelo UUID do mapa e pelo id (GW-25) |
+
+- **Não abre tipo novo.** O objeto vive dentro do `.gw.map`, que é o formato do GlintFx. Não há extensão `.gw.` nova para ele.
+- **Spawn de inimigo** é marcador que aponta o id do inimigo, cujo catálogo é o `.gw.foe`.
+- **Encadeamento** (alavanca que abre porta) é dado, sem script. Em qual campo do mapa ele mora não está na decisão do CTO: a definir em `D10`.
+- **Leitura:** o leitor do `.gw.map` é do GlintFx e fica em `present/`, que traduz o mapa uma vez num POCO de domínio. Detalhe e pontos abertos em `docs/tech/contrato-mapa-glintfx.md`, seção 7.
+
 ## Consequência para tipos futuros
 
 Ao criar qualquer formato novo, o nome segue `.gw.<tipo>` — **e a pergunta de quem é dono do conteúdo é feita separadamente**, antes de escrever a primeira linha. Se o conteúdo for do GlintFx (LEI ZERO), somos consumidores e a extensão é só nossa etiqueta; se for nosso, o formato precisa de especificação escrita, como o `B9` está fazendo para o `.gw.text`.
