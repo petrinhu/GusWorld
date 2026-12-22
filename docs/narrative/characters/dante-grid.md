@@ -60,7 +60,7 @@ Dante segue **a estrutura aparente**, mas cada beat é cobertura para a operaç�
 
 ## Mini-quest pré-recrutamento
 
-Gus + Dante neutralizam patrulha FIR. Dante demonstra habilidade técnica. Cena 4 `comic-reliefs/cena-04-force-push.md` ("Force Push") NÃO dispara ainda (auto-trigger após 3 arcos completos = 50%, ato 2 mid).
+Gus + Dante neutralizam patrulha FIR. Dante demonstra habilidade técnica. Cena 4 `comic-reliefs/cena-04-force-push.md` ("Force Push") NÃO dispara ainda (auto-trigger após 3 recrutamentos completos do ato 2, ~60%; o retorno do Cauã não conta).
 
 ## Mini-quest pós-recrutamento (crise + reflexão)
 
@@ -120,8 +120,8 @@ Rootkit progride em ondas:
 |---|---|
 | Pré-recrutamento manutenção | ~5% (instalação básica) |
 | Pós-recrutamento manutenção | ~50% (instalação intermediária) |
-| Cena 4 `comic-reliefs/cena-04-force-push.md` (auto após 3 arcos = 50% jogo) | ~80% (instalação avançada) |
-| Pós-arco 4 (~50% jogo) | 100% (instalação completa). **Stats começam a degradar visivelmente.** |
+| Cena 4 `comic-reliefs/cena-04-force-push.md` (auto após 3 recrutamentos, ~60%) | ~80% (instalação avançada) |
+| Pós-arco 4 | 100% (instalação completa). **Stats começam a degradar visivelmente.** |
 | Pós-reveal climax | Removido durante combate mini-boss (puzzle in-combat) |
 
 ---
@@ -165,7 +165,7 @@ FIR aparece com "auditoria fiscal". Em 3 horas, fecham a oficina. Salviano não 
 
 #### Aos 5 anos (reinterpretação), no enterro de Salviano
 
-Cena que Dante apaga da memória aparente. Edilma soluçando. Dante quieto. Mas no fim da cerimônia, **Vorto** aparece (Dante não esperava). Vorto fica afastado, vestido formal. Quando todos saem, Vorto se aproxima e diz a Dante (5 anos): "se você quiser justiça, eu posso ensinar como funciona." Dante olha. Não responde naquele momento. *Importa porque:* primeira aproximação Vorto-Dante foi no funeral, não 1 ano depois como Dante conta. Vorto já estava de olho. Aliciamento começou enquanto a sepultura ainda estava fresca. Dante sabe disso; mente sobre o cronograma porque doa demais admitir. (Doc 8 [[in-world-docs]] sugere Vorto coordenou patrulha pra "ser salvo" pelo Gus; o padrão é antigo: Vorto orquestra encontros.)
+Cena que Dante apaga da memória aparente. Edilma soluçando. Dante quieto. Mas no fim da cerimônia, **Vorto** aparece (Dante não esperava). Vorto fica afastado, vestido formal. Quando todos saem, Vorto se aproxima e diz a Dante (5 anos): "se você quiser justiça, eu posso ensinar como funciona." Dante olha. Não responde naquele momento. *Importa porque:* primeira aproximação Vorto-Dante foi no funeral, não dois anos e meio depois como Dante conta. Vorto já estava de olho. Aliciamento começou enquanto a sepultura ainda estava fresca. Dante sabe disso; mente sobre o cronograma porque doa demais admitir. (Doc 8 [[in-world-docs]] sugere Vorto coordenou patrulha pra "ser salvo" pelo Gus; o padrão é antigo: Vorto orquestra encontros.)
 
 #### Aos 10 anos (reinterpretação), primeira "promoção" oferecida por Sterling pessoalmente
 

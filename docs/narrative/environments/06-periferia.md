@@ -3,7 +3,7 @@
 > **Status:** Canônico (Bloco F, environmental storytelling).
 > **Era predominante:** Era 2 (auge cooperativo C-Arcane, oficinas independentes) com **colapso Era 3 visível** (FIR vassala Sterling, propaganda Janelarum em telas públicas travando).
 > **Ato narrativo:** Ato 2 (arco [[dante-grid]]; transitável em ato 1 como ambient).
-> **Companion home:** [[dante-grid]] (C-Arcane, FIR, **TRAIDOR canônico**).
+> **Companion home:** [[dante-grid]] (Asmódico em público, C-Arcane no late game, FIR, **TRAIDOR canônico**).
 
 > **Cross-ref imutáveis:** [[lore-bible]] §5.1 (distrito 2 Ferrovelhos), [[factions]] §3 (FIR), [[timeline]] (-8 cooperativa Alencar destruída, -5 Dante recrutado por Vorto, -0.5 memorando interno FIR), [[in-world-docs]] doc 8 (memorando Vorto-Dante), [[tradicoes-cultura]] §7 (Festival do Reaproveitamento).
 
@@ -29,7 +29,7 @@ A regra cultural: aqui se trabalha com a mão. Quem terceiriza para Sterling é 
 
 ### 2.1 Oficina Alencar (Dante)
 
-Galpão pequeno na Rua dos Tornos, esquina com Travessa do Compilador Velho. Fachada de chapa galvanizada com placa pintada à mão: **"ALENCAR, Manutenção C-Arcane Honesta"**. Sob a placa atual, riscado mal, ainda visível: a placa anterior, **"ALENCAR & FILHOS, Cooperativa de Mecânica Justa"**. Riscada por Dante aos 9 (Knowledge média percebe a sobreposição).
+Galpão pequeno na Rua dos Tornos, esquina com Travessa do Compilador Velho. Fachada de chapa galvanizada com placa pintada à mão: **"ALENCAR, Manutenção Honesta"**. Sob a placa atual, riscado mal, ainda visível: a placa anterior, **"ALENCAR & FILHOS, Cooperativa de Mecânica Justa"**. Riscada por Dante aos 9 (Knowledge média percebe a sobreposição).
 
 Interior: bancada principal de madeira, ferramentas organizadas por uso (mais usadas perto da mão dominante), terminal C-Arcane funcionando bem, **um segundo terminal a leste**, mais novo, **com porta ofuscada e cabo que sai pelo teto** (foreshadow visível §3). Cadeira giratória do Salviano (pai morto) ainda no canto, vazia. Dante deixou de propósito.
 
@@ -41,7 +41,7 @@ Na bancada principal: caderno C-Arcane aberto em uma página com loop de força 
 
 Três quarteirões a leste da oficina atual. Galpão maior, vazio, parcialmente coberto por grafite e cartazes Festival do Reaproveitamento (FIR cínico, [[tradicoes-cultura]] §7). Portão de aço com cadeado novo. Por dentro, sucata empilhada Sterling-Corp-padrão.
 
-Aqui era a **cooperativa familiar Alencar** destruída em -8 ([[timeline]]). Hoje, FIR usa como depósito de reaproveitamento (ironia direta). Dante não passa em frente. Faz desvio. NPCs do bairro respeitam o desvio.
+Aqui ficava o galpão lateral da **cooperativa familiar Alencar** destruída em -8 ([[timeline]]); a oficina da família é a da Rua dos Tornos (§2.1), reaberta em -3 como oficina do Dante. Hoje, FIR usa este galpão como depósito de reaproveitamento (ironia direta). Dante não passa em frente. Faz desvio. NPCs do bairro respeitam o desvio.
 
 Acesso: portão lacrado oficialmente; cadeado violável com hack rápido (sub-quest Knowledge média). Interior: prateleiras quase vazias, restos de bancadas Era 2 cortados pela metade, marca de óleo no piso onde ficava a bancada principal de Salviano (marca permanente, óleo penetrou no cimento). Em arco Dante setup (cena 4, `comic-reliefs/cena-04-force-push.md`, contexto), Gus pode visitar a sós. Encontra: caixa de zinco escondida atrás de prateleira, **idêntica à da Inácia Berenger** (mesmo modelo Era 2, mesma fabricante). Vazia. Subtexto: Edilma escondeu papéis aqui em algum momento; alguém retirou. (Knowledge alta + sub-quest cruzada: Edilma confirma silenciosamente; Vorto retirou pessoalmente em -5.)
 
@@ -51,7 +51,7 @@ Pequena praça quadrada com chafariz seco no centro. Chafariz Era 2 com placa de
 
 Hub social informal. Veteranos C-Arcane se reúnem ao fim do dia. Aprendizes circulam. Mãos sujas de graxa. Café-de-neurônio passado em garrafa térmica de boca em boca.
 
-Aqui acontece a cena diurna de oficina-em-pé descrita em §8 vinheta A: mestre ensinando C-Arcane a aprendizes ao ar livre, FIR passa de caminhão, Dante cumprimenta naturalmente, leitor 2ª-passada vê desconforto.
+Aqui acontece a cena diurna de oficina-em-pé descrita em §8 vinheta A: mestre ensinando conjuro a aprendizes ao ar livre, FIR passa de caminhão, Dante cumprimenta naturalmente, leitor 2ª-passada vê desconforto.
 
 **Cross-ref:** uma das cinco peças do Rádio do Padre Landell, o par de esferas de faísca, é achada na Periferia residencial, guardada por um dos refugiados Tesla/Einstein (`docs/design/mecanicas/radio-padre-landell.md` §6).
 
@@ -65,7 +65,7 @@ Visualmente: também é o ponto físico onde **termina o cabo Óxido coaxial** q
 
 ### 2.5 Quintal dos Penkin (foreshadow Dante, §3 e §8)
 
-Casinha térrea geminada três quadras ao norte da oficina Dante. Quintal pequeno, varal e horta minúscula. Família Penkin (vizinhos imediatos de Dante; **não confundir com Bartolo Penkin** desaparecido em -12; sobrenome comum em Periferia, descendentes distantes ou homônimos). Senhor Mateus Penkin (~62) é o vizinho fofoqueiro nomeado §6.
+Casinha térrea geminada três quadras ao norte da oficina Dante. Quintal pequeno, varal e horta minúscula. Família Penkin (vizinhos imediatos de Dante; Mateus é sobrinho de **Bartolo Penkin**, desaparecido em -12). Senhor Mateus Penkin é o vizinho fofoqueiro nomeado §6.
 
 **O quintal tem uma antena local** improvisada no telhado (UHF/VHF; padrão Underground original Era 2). Por trás dela, **uma segunda antena pequena, mais nova, montada à noite**, em banda suspeita (visível com óculos táticos do Gus em segunda passagem). Mateus diz que "instalei pra pegar futebol da Cidade-Gêmea melhor". Banda real: telemetria curta. Knowledge alta cruza retroativamente: foi instalada por Dante em -1, "como favor de vizinho". É o repetidor que envia stream Tavus-Drive do Gus pra subestação 11.
 
@@ -176,25 +176,25 @@ Pré-jogo: trabalhou na Apex-Data com Inácia Berenger até -19. Demitido junto.
 - **Hook (pós-reveal Dante, ato 3, se Gus volta):** "Eu vi o Vorto chegar aqui há cinco anos. Pra ele, três da manhã. Eu fingia dormir na bancada. Eu vi o que vi. Eu nunca contei pro garoto, e eu devia ter contado. Não sou conselheiro. Sou só velho." (Pillar 4: emoção contida, sem catarse explícita.)
 - **Sub-quest opcional:** se Gus traz prop-evidência (memorando interno FIR, doc 8, ou caixa de zinco vazia do Galpão Cooperativo), Hilário corrobora silenciosamente. Recompensa: testemunho útil em branching #5 redenção forçada Dante.
 
-#### Padim Tércio Almagre, 58, mestre confiante em Dante (a tragédia silenciosa)
+#### Padim Tércio Almagre, 58, religioso confiante em Dante (a tragédia silenciosa)
 
-O **mentor de Dante**, pós-morte de Salviano. Almagre acolheu o garoto aos 9. Ensinou C-Arcane intermediário. **Acredita genuinamente** que Dante é a esperança da nova geração C-Arcane. **Não desconfia de nada.**
+O **mentor de Dante**, pós-morte de Salviano: religioso da comunidade tradicional do setor sul, sem vínculo de sangue com os Alencar. Almagre acolheu o garoto aos 9. Ensinou linguagem cerimonial básica. **Acredita genuinamente** que Dante é a esperança da nova geração da Periferia. **Não desconfia de nada.**
 
-- **Onde:** oficina maior na Avenida do Engrenagem, duas quadras ao sul da oficina Dante. Placa: "ALMAGRE, Oficina Mestra C-Arcane".
-- **Visual:** alto, ombros pesados, cabelo grisalho cortado curto, barba branca aparada. Tem dois dedos da mão esquerda perdidos em acidente Era 2 (-22); usa dedos modulares simples Era 2 (sem cibernética avançada, contraste deliberado com os de Dante). Veste jaqueta de couro marrom, sempre.
+- **Onde:** casa da comunidade tradicional do setor sul, na Avenida do Engrenagem, duas quadras ao sul da oficina Dante, com uma oficina pequena nos fundos.
+- **Visual:** alto, ombros pesados, cabelo grisalho cortado curto, barba branca aparada. Tem dois dedos da mão esquerda perdidos em acidente Era 2 (-22); usa dedos modulares simples Era 2 (sem cibernética avançada, contraste deliberado com os de Dante). Veste a roupa escura e simples de religioso da comunidade, sempre.
 - **Hook de diálogo (primeira passagem, sem Dante na party):** "Você procura o Dante? Garoto é bom. Tem mão. Tem cabeça. Vai ser grande se a gente conseguir proteger." (Tom de pai-figura sincero.)
 - **Hook (Dante na party, ato 2 mid):** ilumina-se ao ver Dante. Abraço de meio-segundo no ombro do garoto. "Já tá ensinando o Vance? Boa. Você ensina bem quando quer." Dante: tic do olhar de lado por 1 segundo. Almagre não percebe. **Player atento percebe.**
 - **Hook (pós-reveal, ato 3, se Gus volta com a notícia):** Gus tem opção de contar ou silenciar. Se contar: Almagre cala-se por 8 segundos. Senta no banquinho. Cumprimenta Gus, e diz "obrigado por vir falar pra mim primeiro". Depois fecha a porta da oficina. Não chora. Não esbraveja. **Some por uma semana in-game.** Volta como se nada. NPCs comentam: "Almagre ficou velho de repente." Pillar 4 absoluto.
-- **Função narrativa crítica:** Almagre é **a vítima moral central** da traição Dante na Periferia. Não Edilma (que é mãe; é wound canônico). Não Gus (que é alvo). Almagre é quem **acreditou** profissionalmente, paternalmente, comunitariamente. A traição custa **a fé dele em julgar caráter**. Player que olha bem, percebe: Almagre representa a comunidade C-Arcane inteira que apostou em Dante como continuidade da Era 2.
+- **Função narrativa crítica:** Almagre é **a vítima moral central** da traição Dante na Periferia. Não Edilma (que é mãe; é wound canônico). Não Gus (que é alvo). Almagre é quem **acreditou** profissionalmente, paternalmente, comunitariamente. A traição custa **a fé dele em julgar caráter**. Player que olha bem, percebe: Almagre representa a comunidade inteira da Periferia que apostou em Dante como continuidade da Era 2.
 
-#### Senhor Mateus Penkin, 62, vizinho fofoqueiro do quintal §2.5
+#### Senhor Mateus Penkin, sobrinho de Bartolo Penkin, vizinho fofoqueiro do quintal §2.5
 
 Aposentado da Era 2 (era operário em armazém de cabos coaxiais). Hoje, mantém horta minúscula, antena de rádio improvisada, e ouvido encostado em todas as conversas da rua. Conhece o cronograma de todo mundo. Não desconfia de nada estrategicamente; apenas relata o que vê.
 
 - **Onde:** casa térrea geminada com quintal (§2.5), três quadras ao norte da oficina Dante. Quase sempre na varanda, bebendo café, observando.
 - **Visual:** baixo, barriga arredondada, cabelo branco esparso, óculos quadrados grossos, chinelo eternamente. Camisa polo cinza desbotada. Tem terno marrom guardado no armário só pra funerais (já usou 5 vezes nos últimos 8 anos).
 - **Hook de diálogo (primeira passagem):** "Garoto, você é da Vance? Cuidado com o carro às quinta às 4 da manhã. Caminhão FIR sempre encosta lá no canto. Tá entregando coisa pro Alencar. Eu tô velho, mas não sou cego." (**FORESHADOW CRÍTICO PLANTED.** Tom: comentário casual de vizinho fofoqueiro. Sem ênfase dramática. Player primeira passada provavelmente ignora. Player segunda passada: trava nesta linha.)
-- **Hook (refração da fala, ato 2 mid):** "Dante? Garoto bom. Some na quinta de manhã. Eu acho que ele tem outra namorada na Cidade-Gêmea, sabe como é. Cada um com cada um." (Cobertura involuntária; Mateus genuinamente acredita na narrativa romântica.)
+- **Hook (refração da fala, ato 2 mid):** "Dante? Garoto bom. Sempre some no horário da manutenção da Sterling. Eu acho que ele tem outra namorada na Cidade-Gêmea, sabe como é. Cada um com cada um." (Cobertura involuntária; Mateus genuinamente acredita na narrativa romântica.)
 - **Hook (pós-reveal, se Gus pergunta retrospectivamente):** "Você quer saber sobre o Dante? Eu já contei. Quinta às 4 da manhã. Caminhão FIR sempre. Eu disse pra você no primeiro dia, Vance. Eu te disse." (Levanta um dedo. Olha pro chão. Sub-texto: ele se sente culpado por não ter insistido. Não chora. Olha pro próprio dedo levantado.)
 - **Função:** **portador da pista canônica de foreshadow Dante.** A frase "Dante sempre some no horário da manutenção da Sterling Corp" da tarefa original é dita por Mateus, em variação ambient. Player com knowledge gate Ouro lê o padrão; player normal não lê.
 
@@ -223,7 +223,7 @@ Cinco aprendizes em volta. Caderno aberto. Dante, recém-
 recrutado, encostado no muro, mãos no bolso da jaqueta
 industrial amarela.
 
-Almagre: "olha aqui. C-Arcane respeita o ferro. Você
+Almagre: "olha aqui. Conjuro bom respeita o ferro. Você
 manda, ele obedece, mas com TROCO. Se você pede demais,
 ele queima. Loop aberto, dedo perdido."
 
@@ -302,7 +302,7 @@ Mateus: (pra si mesmo, alto demais, costume de quem
 
  Mateus não percebe. Mateus nunca percebeu.
 
- Mateus tem 62 anos e mora aqui há 40. Conhece todo
+ Mateus mora aqui há 40 anos. Conhece todo
  mundo. Sabe quem some quinta de manhã. Não sabe
  que o sumiço já entrou na casa dele.)
 
@@ -316,10 +316,10 @@ Mateus: (pra si mesmo, alto demais, costume de quem
 
 - **Setor Mirage (setting 05):** o cabo Óxido coaxial do Mirage (§3 setting 05) termina na **subestação industrial 11 da Periferia** (§2.4). Telemetria de adeptos Cult Mirage flui pra cá; daqui flui pra mainframe Sterling. Player que percorre os dois settings com Knowledge média junta o circuito mentalmente. Iara, se cruzar arco Dante, identifica padrão Óxido nos cabos da subestação: "isto é do Caleidoscópio. Eu projetei a interface de um deles, com 8 anos. Achei que era pra holografia." Foreshadow indireto: Iara, sem saber, ajudou Sterling. Iara, agora sabendo, fica em silêncio.
 - **Catedrais Neo-Sylvania (setting 03):** Bento, se cruzar arco Dante, identifica padrão de pintura cooperativista Era 2 e óleo de bancada cooperativa (§3 props). Sub-quest cross-arco opcional: Bento visita Hilário Murch e troca conhecimento sobre engrenagem mecânica cooperativa. Vínculo técnico nasce; afinidade média sobe. Reforça núcleo anti-Sterling Bento-veteranos-Periferia.
-- **Dutos Infernais (setting 04):** Cauã conhece **rotas de telhado** entre oficinas Era 2 e dutos subterrâneos. Mestre Almagre (§6) conheceu Davi Berenger (irmão morto Cauã) antes da morte; Davi era aprendiz dele por 4 meses em -6 a -5. Sub-quest cross-arco emocional contida: Almagre confirma a Cauã que Davi "era dos mais cuidadosos. Não foi descuido. Eu sei."
+- **Dutos Infernais (setting 04):** Cauã conhece **rotas de telhado** entre oficinas Era 2 e dutos subterrâneos. Mestre Almagre (§6) conheceu Davi Berenger (irmão morto Cauã) antes da morte; Davi frequentou a casa da comunidade dele por 4 meses em -6 a -5. Sub-quest cross-arco emocional contida: Almagre confirma a Cauã que Davi "era dos mais cuidadosos. Não foi descuido. Eu sei."
 - **Zona do Silêncio (setting 07):** Padrinho Tiago e Hilário Murch foram colegas na Apex-Data até -19. Tiago saiu pra Underground; Hilário voltou pra oficina. Conversam ocasionalmente em rádio analógica de curta distância. Sub-quest cross-arco: Tiago entrega a Gus pista sobre comportamento de Dante via Hilário (sem expor Hilário publicamente). Knowledge alta destrava.
 - **Selve Profunda (setting 08):** vínculo indireto. Salviano Alencar (pai Dante) chegou a fazer mochila pra Pelicano Branco em -9 (planejava asilo pra família caso a cooperativa caísse formalmente). Mariana Vanderbist, se confrontada via sub-quest cruzada Knowledge Ouro, confirma: Salviano enviou mensageiro discreto. Mariana ofereceu acolhimento. Salviano não conseguiu ir (morreu antes). Edilma soube; nunca contou pra Dante. Subtexto pesado: Dante poderia ter crescido em Pelicano Branco. **Não cresceu.**
-- **Cidade ciber-gótica / Núcleo (setting 01):** trama Festa da Compilação ([[tradicoes-cultura]] §1) tem cooptação Sterling em ambos. Na Periferia, a versão "verdadeira" no quintal da família Neumann (Zona do Silêncio adjacente) co-existe com a versão oficial na Universidade. Periferia tem versão própria pequena: oficinas locais abrem bancada coletiva uma noite por ano em Praça do Compilador. Almagre lidera. Dante comparece sempre. Sorri.
+- **Cidade ciber-gótica / Núcleo (setting 01):** trama Festa da Compilação ([[tradicoes-cultura]] §1) tem cooptação Sterling em ambos. Na Periferia, a versão "verdadeira" no quintal da família Neumann (Zona do Silêncio adjacente) co-existe com a versão oficial na Universidade. Periferia tem versão própria pequena: oficinas locais abrem bancada coletiva uma noite por ano em Praça do Compilador. Almagre abençoa a bancada. Dante comparece sempre. Sorri.
 
 ---
 
@@ -336,7 +336,7 @@ Mateus: (pra si mesmo, alto demais, costume de quem
 - **[[tradicoes-cultura]] §1** (Festa da Compilação, versão cooperativa local no Praça do Compilador).
 - **[[tradicoes-cultura]] §7** (Festival do Reaproveitamento, cínico cobrindo a Periferia em novembro).
 - **[[tradicoes-cultura]] cumprimentos Periferia** ("tá no fio", "tá no volt"; "e aí, mano"). **Saudação Sterling Corp interna** ("Runtime estável") só ouvida em uniforme FIR raramente, e em **uma fala** lá pelas tantas do Dante (Knowledge alta percebe).
-- **[[dante-grid]] memórias formativas** (5 anos na oficina do pai; 8 anos da destruição da cooperativa; 10 anos da reunião com Sterling pessoalmente, andar superior FIR). A FIR e o Galpão §2.2 são cenários canônicos físicos dessas memórias.
+- **[[dante-grid]] memórias formativas** (5 anos na oficina do pai; 5 anos da destruição da cooperativa; 10 anos da reunião com Sterling pessoalmente, andar superior FIR). A FIR e o Galpão §2.2 são cenários canônicos físicos dessas memórias.
 - **[[dante-grid]] camada double-layer:** todos os foreshadows §3 e §8 vinheta A sustentam a leitura retroativa pós-reveal. NÃO há revelação aqui ainda; o setting **planta**, o climax **paga**.
 - **[[lore-bible]] §5.1 distrito 2** (Periferia Industrial canônica). §10 facção FIR (vassalagem comercial Sterling).
 - **[[pillars]] §Pillar 3** (triângulo de hardware: Tavus-Drive / Matriz Ortodôntica / óculos táticos; Dante manipula o hardware do Gus via "manutenção rotineira"; setting hospeda o terminal e antena que tornam a manipulação possível).

@@ -86,7 +86,7 @@ Detalhes em `characters/patch-zero.md`. Resumo:
 
 Ver `characters/party.md` para spec completa. Resumo:
 
-- **Companion funcional do ato 1 até o reveal.**
+- **Companion funcional do ato 2 até o reveal.**
 - **Sterling o aliciou** anos antes do jogo (Renfield-like; sedução pragmática + admiração pela capacidade do vilão de dobrar a infraestrutura).
 - **Acesso de root nos implantes do Gus** (única pessoa autorizada a fazer manutenção da Matriz Ortodôntica). Instala rootkit gradual. Telemetria do Gus espelhada para o mainframe Sterling.
 - **Foreshadow narrativo + mecânico** (B.7 e D.1). Stats do Gus degradam visivelmente no late game.
@@ -129,7 +129,7 @@ Total de sub-beats internos: 6 slots × 4 (Kishōtenketsu) = **24 sub-beats** + 
 
 ### Estado inicial do mundo
 
-GusWorld City funciona aparentemente. Janelarum trava periodicamente, mas as pessoas convivem (`comic-reliefs/cena-11-janelarum-travou-de-novo.md`). Holografia Sterling Corp está em todo poste no Setor Mirage. Anel Verde tem checkpoints federais. A Selve está aparentemente calma. Gus tem 11 anos e mora num apartamento modesto no Núcleo Metropolitano.
+GusWorld City funciona aparentemente. Janelarum trava periodicamente, mas as pessoas convivem. Holografia Sterling Corp está em todo poste no Setor Mirage. Anel Verde tem checkpoints federais. A Selve está aparentemente calma. Gus tem 11 anos e mora num apartamento modesto no Núcleo Metropolitano.
 
 ### Setup (1-1.5h gameplay)
 
@@ -193,7 +193,7 @@ Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + 
 
 #### Arco Dante (Periferia Industrial): arco do traidor
 
-- **Ki:** Dante mantém oficina independente na Periferia Industrial. Vive em rivalidade com FIR (publicamente). Aceita fazer manutenção da Matriz Ortodôntica do Gus de graça ("você me ajudou na contagem semana passada"). Gus confia.
+- **Ki:** Dante mantém oficina independente na Periferia Industrial (cena cômica de ambiente: `comic-reliefs/cena-11-janelarum-travou-de-novo.md`). Vive em rivalidade com FIR (publicamente). Aceita fazer manutenção da Matriz Ortodôntica do Gus de graça ("senta aí, não vou cobrar"). Gus confia.
 - **Sho:** Mini-quest pré-recrutamento: Gus + Dante neutralizam patrulha FIR. Dante mostra habilidade técnica excepcional (instalação rápida de torres modulares). Cena cômica plant: `comic-reliefs/cena-04-force-push.md` NÃO dispara ainda. Foreshadow visual: expressão de Dante já tem 1-2 micro-momentos frios.
 - **Ten:** Reveal aparente: FIR é vassala Sterling. Dante "descobre" isso junto com Gus (encenação; ele sempre soube). Indignação fingida. Cena Sterling: holograma diz que "talentos individuais da Periferia merecem reconhecimento corporativo".
 - **Ketsu:** Combate contra unidade FIR-Sterling. Dante se junta. Conjuro novo (técnico): **Torre Modular Anti-Aérea** (suporte tático). **A partir deste arco, telemetria do Gus começa a ser espelhada para Sterling Corp.** Sem que jogador saiba ainda.
@@ -388,7 +388,7 @@ Toda decisão narrativa deve ter expressão mecânica.
 | # | Setup | Payoff | Tipo | Quando setup | Quando payoff |
 |---|---|---|---|---|---|
 | 1 | Holograma Sterling em todo poste Setor Mirage | Sterling antagonista revelado em arco Iara | Visual | Ato 2 (1ª visita ao Setor Mirage; adiado do Ato 1) | Ato 2 (Arco Iara) |
-| 2 | Janelarum trava (`comic-reliefs/cena-11-janelarum-travou-de-novo.md`) | Apex-Data Systems caiu de modo similar; reveal Sterling backstory | Diálogo | Ato 1 | Ato 2 (qualquer arco) |
+| 2 | Janelarum trava (`comic-reliefs/cena-11-janelarum-travou-de-novo.md`) | Apex-Data Systems caiu de modo similar; reveal Sterling backstory | Diálogo | Ato 2 (Arco Dante) | Ato 2 (qualquer arco) |
 | 3 | Dante manutenção gratuita | Rootkit Sterling instalado | Mecânico + diálogo | Ato 2 (Arco Dante) | Ato 3 (reveal) |
 | 4 | Stats Gus degradam após 3 recrutamentos | Comprovação rootkit ativo | Mecânico (UI Diário) | Ato 2 mid | Ato 3 (reveal) |
 | 5 | `comic-reliefs/cena-04-force-push.md` "Force Push" | Dante despreza histórico = traidor | Diálogo cômico | Auto-trigger (3 recrutamentos) | Ato 3 (reveal) |

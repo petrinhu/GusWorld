@@ -549,7 +549,7 @@ Cada beat de [[arco-principal]] = 1 entry timeline obrigatório. Auto-fill confo
 | 60 | Dia 1 (1º setembro, mês do Compilador) | **B.1, Ki (起): Apresentação** | Gus solo no Núcleo Metropolitano. Catalyst: anomalia massiva detectada via Matriz Ortodôntica. Ato 1 começa. | Mapa 1 + manuscrito tutorial. |
 | 61 | Dia ~7 | **B.2, Recrutamento companion #1** | Player escolhe primeiro setting (mini-quest pré-recrutamento). | Mapa correspondente. |
 | 62 | Dia ~30-50 | **B.3, Shō (承): Desenvolvimento (arcos companion 1-3)** | Três arcos completos. Knowledge cresce ~30%. Cidade visivelmente esfria. | Mapas dos 3 settings escolhidos. |
-| 63 | Dia ~60-90 | **B.4, Foreshadow Dante dispara** | Após 3 arcos completos (~50% campanha). Patch-Zero Canal 3 encontro 1. | Mapa 6 + Mapa cross. |
+| 63 | Dia ~60-90 | **B.4, Foreshadow Dante dispara** | Após 3 recrutamentos completos (~60%; o retorno do Cauã não conta). Patch-Zero Canal 3 encontro 1. | Mapa 6 + Mapa cross. |
 | 64 | Dia ~100-130 | **B.5, Ten (転): Reviravolta (arcos companion 4-6)** | Três arcos restantes. Knowledge ~70%. Patch-Zero Canal 3 encontro 2. Catedral Menor de Atelaiá contaminada novamente; Bento enfrenta o eco dos mestres pró-Sterling mortos em -0.5. | Mapas restantes. |
 | 65 | Dia ~135 | **B.6, Catalyst Dante (reveal traidor ato 3 entrada)** | Convergência companions. Dante reveal + mini-boss. Stats Gus degradados. | Mapa 6 (oficina Alencar, confronto). |
 | 66 | Dia ~140 | **B.7, Ketsu (結): Conclusão Fase 1 climax (Rede Distribuída Sterling)** | Boss Sterling Fase 1. Patch-Zero Canal 3 encontro 3. | Mapa 1 (Cúpula Sterling). |

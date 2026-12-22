@@ -2,7 +2,7 @@
 
 > Parte de [Alívios Cômicos](../comic-reliefs.md). Convenções de nomes diegéticos (Janelarum, Pinguium, Comutador, Tocador-Trono): [convenções diegéticas](convencoes-diegeticas-guerra-de-plataforma.md).
 
-**Contexto:** Periferia Industrial. Dante consertando terminal de um aliado mecânico.
+**Contexto:** Ato 2, arco do Dante, Periferia Industrial. Dante consertando terminal de um aliado mecânico.
 
 ```
 [OFICINA DE DANTE, terminal antigo de aliado piscando azul.]

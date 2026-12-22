@@ -41,7 +41,7 @@ Convenções de colunas:
 
 | F### | Cat. | Plant (resumo curto) | Tipo Diário | Entry ID Diário | Knowledge gate 2ª-passada | Sticky note | Notas |
 |---|---|---|---|---|---|---|---|
-| F001 | DAN | Cena 4 `comic-reliefs/cena-04-force-push.md` "Force Push" (desprezo histórico) | Manuscrito + Ficha | M-018 + F-DAN-04 | Auto-trigger 50% campanha | **Vermelha** (pós-reveal) | Manuscrito curto de Gus pós-cena registra estranhamento sem nomear. Ficha Dante double-layer atualiza após reveal climax Etapa 1. |
+| F001 | DAN | Cena 4 `comic-reliefs/cena-04-force-push.md` "Force Push" (desprezo histórico) | Manuscrito + Ficha | M-018 + F-DAN-04 | Auto-trigger após 3 recrutamentos (~60%) | **Vermelha** (pós-reveal) | Manuscrito curto de Gus pós-cena registra estranhamento sem nomear. Ficha Dante double-layer atualiza após reveal climax Etapa 1. |
 | F002 | DAN | Terminal extra leste Oficina Alencar, porta ofuscada, cabo subindo teto | Manuscrito + Mapa | M-031 + MAP-06-04 | Knowledge média (visual) / alta (decifragem cabo Óxido) | **Vermelha** | Gus marca local em mapa Periferia (scan óculos). Manuscrito pós-investigação Knowledge alta. |
 | F003 | DAN | Antena clandestina segunda quintal Penkin (banda telemetria) | Manuscrito + Mapa | M-031 + MAP-06-05 | Knowledge média (óculos táticos) | **Vermelha** | Gus registra anomalia de transmissão; cross-link com F002 destrava sticky note. |
 | F004 | DAN | Mateus Penkin: "caminhão FIR quinta às 4 da manhã encosta no Alencar" | Manuscrito | M-022 | n/a (dito explicitamente) | **Vermelha** (Knowledge média) | Entry curta voice Gus + transcrição direta NPC fofoqueiro. |

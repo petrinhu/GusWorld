@@ -689,7 +689,7 @@ comprar a cooperativa era 18% abaixo do valor justo. Eu disse
 que não. Recusa registrada por escrito como obriga o estatuto.
 
 [página 19 — fragmento]
-... Dante terminou o segundo motor sozinho hoje. Tem 7 anos.
+... Dante terminou o segundo motor sozinho hoje. Tem 5 anos.
 Já solda melhor que metade dos meus aprendizes adultos. A
 Edilma viu e ficou em silêncio um minuto. Depois disse: 'ele
 é do pai. tem que ser do pai mesmo. não deixa pra outro.'
@@ -703,7 +703,7 @@ ainda não pediu, ele já te deve algum favor que você não
 conhece.' Dante não entendeu. Vai entender depois.
 ```
 
-**Subtexto:** Salviano formulou a tese anti-FIR em linguagem técnica de oficina — "favor que você não conhece" é o que Vorto cobrou de Dante 1 ano depois no funeral. Página 22 é a última anotação legível porque foi escrita semanas antes da morte de Salviano; o restante do caderno está em branco ou queimado. Sub-quest culmina em momento opcional de mostrar trecho relevante a Dante (cena emocional contida, Pillar 4): Dante toca a página com um dedo, depois fecha o caderno e devolve. Não fala. Sem alavancagem de stats, só textura.
+**Subtexto:** Salviano formulou a tese anti-FIR em linguagem técnica de oficina — "favor que você não conhece" é o que Vorto começou a cobrar de Dante no funeral e formalizou aos oito. Página 22 é a última anotação legível porque foi escrita semanas antes da morte de Salviano; o restante do caderno está em branco ou queimado. Sub-quest culmina em momento opcional de mostrar trecho relevante a Dante (cena emocional contida, Pillar 4): Dante toca a página com um dedo, depois fecha o caderno e devolve. Não fala. Sem alavancagem de stats, só textura.
 
 ---
 

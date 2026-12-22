@@ -263,7 +263,7 @@ Sticky note aparece quando Knowledge categoria-correspondente atinge gate espec�
 
 ### 6.3 Indicador "esta entry tem mais a oferecer"
 
-Em entries cujo conteúdo cresce quando Knowledge total ou categoria sobe, indicador discreto (pequeno ◐ canto superior direito da página) sinaliza disponibilidade de nova revelação ao reabrir. Ex: ficha Dante pré-reveal mostra ◐ assim que stats Gus começam a degradar (F013 em ~50%); ao reabrir, parágrafo novo aparece com voice de Gus marcando estranhamento.
+Em entries cujo conteúdo cresce quando Knowledge total ou categoria sobe, indicador discreto (pequeno ◐ canto superior direito da página) sinaliza disponibilidade de nova revelação ao reabrir. Ex: ficha Dante pré-reveal mostra ◐ assim que stats Gus começam a degradar (F013, após o gatilho de 3 recrutamentos, ~60%); ao reabrir, parágrafo novo aparece com voice de Gus marcando estranhamento.
 
 Este indicador casa com o sistema de **"texto borrado/incompleto em entries com Knowledge baixa"**: não é magia escondida, é leitura de Gus refinando progressivamente.
 

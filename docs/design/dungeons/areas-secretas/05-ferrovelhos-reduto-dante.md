@@ -33,6 +33,6 @@ obrigatória da dungeon.
 produção.
 
 **O que conta:** dentro, o espaço é mais organizado e mais escondido do que o resto do reduto do
-Dante, um canto que ele mesmo não deixa a própria gangue ver. O jogo não precisa dizer que o
+Dante, um canto que ele mesmo não deixa os próprios aprendizes verem. O jogo não precisa dizer que o
 Dante guarda segredos; o próprio reduto dele já mostra, antes de qualquer cena, que uma parte
 dele é reservada e trancada mesmo dos seus.

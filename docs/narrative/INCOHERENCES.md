@@ -121,16 +121,14 @@ Mapeamento sistemático de conflitos canon detectados via cross-validation deep-
 
 ---
 
-### C10. Edilma Alencar: viva reclusa vs presa Caverna dos Perdidos [RESOLVIDO 2026-05-30]
+### C10. Edilma Alencar: viva reclusa vs presa Caverna dos Perdidos [RESOLVIDO 2026-12-22]
 
 - `lore-bible.md:521` + `factions.md` §1 (-8): Edilma "sobrevive, hoje vive **reclusa em apartamento subsidiado**".
 - `PLACES.md:76` Caverna dos Perdidos (Dragon Victory canon): "Família Dante (mãe **Edilma Alencar) presa lá** pra chantagear Dante (canon arco Dante, Etapa 1 mini-boss Dante, reveal)."
 
 **Conflito:** estado canônico atual da Edilma.
 
-**Cascata fix:** distinguir aparência pública (reclusa em apartamento) vs estado real (sequestrada por Sterling brass na Caverna).
-
-**RESOLVIDO (cascata F1-DL.REFAC):** canonizado modelo **dual-state** (aparência pública vs estado real). Aparência pública: reclusa em apartamento subsidiado, fachada FIR rotacionando indicadores de habitação ativa. Estado real (revelação arco Dante, Etapa 1 mini-boss Dante, + Dragon Victory): sequestrada em -8 por Cassiano Vorto sob ordem Sterling, mantida em cela da Caverna dos Perdidos (nordeste Pântano Markov, Selve Sombria profunda), chantagem psicológica permanente sobre Dante. Canonizado em `lore-bible.md:525` §14 + `factions.md:305` §3 FIR (entry Edilma completa, cross-ref "INCOHERENCES C10 resolvido") + `timeline.md:124` (-8 retrofit dual-state). Cross-ref `PLACES.md:76` (Caverna dos Perdidos) + `characters/dante-grid.md:117`.
+**RESOLVIDO (decisão do líder, 22/12/2026):** a Edilma está presente e isolada no apartamento subsidiado, sem sequestro; a chantagem sobre Dante é ameaça de fundo, não cativeiro. Pendente do líder: `PLACES.md:91` ("presa lá pra chantagear Dante") e a cela da Caverna dos Perdidos no ramo de redenção (`deep/characters/dante-grid.md` §6).
 
 ---
 
@@ -149,7 +147,7 @@ Mapeamento sistemático de conflitos canon detectados via cross-validation deep-
 
 > Os quatro padrões abaixo foram o diagnóstico original (2026-05-20). Verificação 2026-05-30 confirma que a cascata F1-DL.REFAC retrofitou o canon central; os padrões estão SANADOS para C1-C15 (ver veredito por incoerência acima). Mantido como registro histórico do drift detectado.
 
-1. **Deep-lore R4/R5/R6/R7/R8/R9 não retrofitted em canon central.** Decisões posteriores (Pyotor Vance, Salvador Berenger, Atelaiana mãe Bento, Yakov tio, Edilma sequestrada, idades Sterling) ficaram só em CHARS+PLACES+memos. **[SANADO: retrofit aplicado em lore-bible §14 + timeline + factions + in-world-docs.]**
+1. **Deep-lore R4/R5/R6/R7/R8/R9 não retrofitted em canon central.** Decisões posteriores (Pyotor Vance, Salvador Berenger, Atelaiana mãe Bento, Yakov tio, idades Sterling) ficaram só em CHARS+PLACES+memos. **[SANADO: retrofit aplicado em lore-bible §14 + timeline + factions + in-world-docs.]**
 2. **Idades NPCs divergem** entre lore-bible (canon original) e CHARS (atualizado deep-lore). 3+ casos confirmados. **[SANADO: trio Sterling (Octávia 55 / Theodoro 52 / Solange 46) + Verônica (-35/43) alinhados lore-bible vs CHARS, ver C7 + C13.]**
 3. **In-world-docs DD-003, DD-013, DD-017** contêm datas/relações que não casam com timeline. Pode ser unreliable narrator deliberado OU drift genuíno. **[SANADO: DD-003 = unreliable narrator canonizado (C2); DD-013/DD-005 = Davi morre -5, Cauã 8 coerente (C3); DD-017 = Bartolo eliminado -12 + índice documental, não clarividência (C4+C5).]**
 4. **Cronologia secundária Berenger/Penkin** com inconsistências internas visíveis em cross-reading. **[SANADO: linhagem Berenger canonizada timeline:199 (Salvador morto -13, Davi -5, Cauã -13); Penkin tio/sobrinho fixado.]**
