@@ -90,7 +90,7 @@ Nível 5, profundidade 80m. Pilar de pedra escura, dois metros de diâmetro, cra
 - **Vapor escapando por válvulas em padrão pulsante:** chiados rítmicos a cada 3-7 segundos por válvula; várias válvulas operando dessincronizadas produzem padrão denso. Os runners conseguem ouvir pessoa nova caminhando porque o passo não-treinado pisa fora do ritmo do vapor.
 - **Scripts Pythia compilando ao vivo:** terminais industriais emitem chirps eletrônicos curtos durante compilação. Ciclos de meio segundo. Quando vários terminais compilam simultaneamente, vira coro de pequenos beeps. Cauã reconhece status de execução só pelo timbre.
 - **Sirenes baixas de turno de noite (22h a 06h):** alarme amarelo contínuo em volume baixo nos níveis 1-2, indica "operação noturna FIR oficial". Não é emergência; é protocolo administrativo. Runners aprendem a ignorar. Cena §8.A.
-- **Eco metálico de passos:** ferro batendo em ferro. Cada nível tem reverberação diferente; runners experientes localizam quem está caminhando só pelo som. Cauã sabe quem está pelo passo do Tao Berisi (mais leve) ou "passo do Bel" (mais firme).
+- **Eco metálico de passos:** ferro batendo em ferro. Cada nível tem reverberação diferente; runners experientes localizam quem está caminhando só pelo som. Cauã sabe quem está pelo passo do Tao Berisi (mais leve) ou pelo passo da Bel (mais firme).
 - **Carne-de-rato-cinético sendo grelhada no fogareiro:** chiado de gordura caindo na resistência elétrica. Cheiro descrito como "frango defumado com nota metálica" ([[tradicoes-cultura]] §Comidas). Sustento principal dos runners.
 
 Spec sonora detalhada (Hz exatos, layers, mixagem turbinas vs Pythia chirps) delegada a Fase 2 com `audio-designer-composer`.

@@ -425,7 +425,7 @@ Tabela operacional canônica. Cada NPC tem entry-stub no Diário após **convers
 
 - Adultos como mentores (Velhusto, Mariana, Tiago) **NÃO** ofuscam companions (Pillar 4). Aparecem, dão contexto, saem. Resolução fica com peers 11-14.
 - Hugo Tirol é único NPC adulto cross-setting (Catedrais → Selve → Zona do Silêncio → Selve Profunda). Função: nó de continuidade Era 1 ↔ Era 2. Pillar 4 respeitado por **não** entrar em combate party em ato algum.
-- Crianças órfãs (Pirilampo, Tao Berisi, Inês, Tata) ficam na comunidade Cauã, não viram companions. Pillar 4 + escopo G1.
+- Crianças da comunidade (Pirilampo, Tao Berisi, Inês, Tata) ficam na comunidade Cauã, não viram companions. Pillar 4 + escopo G1.
 
 ---
 

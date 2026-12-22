@@ -66,7 +66,7 @@ A interação com o Vetor do Gambito (Gus) ocorre principalmente em modo de comp
 
 Gus Vector Tavus Vance opera como irmão-figura no plano emocional, embora a articulação dessa função jamais aconteça em voz alta. Cauã reconhece em Gus a inteligência analítica que Davi exibia em vida e que ainda ecoa nos cadernos técnicos deixados, e o reconhecimento foi imediato no primeiro encontro do arco. A relação se estabeleceu por atrito superficial nos primeiros dias (Cauã desconfiando do forasteiro, Gus calculando a melhor abordagem) e se consolidou após o incidente do laboratório oculto, quando Gus salvou a vida de Cauã via cálculo de cabo no momento em que a impulsividade quase produziu dano irreparável. Lição aceita. Aliança fechada. Cauã não confunde Gus com Davi, e a distinção é central: Davi é vulto preservado, Gus é presença operante. Não competem.
 
-Tao Berisi, doze anos, é o segundo no comando informal, embora ninguém articule hierarquia. Ele navega os ramais verticais com instinto que dispensa instrumento, e mantém o comutador antigo de jogos portáteis que aciona sinais de chamada entre câmaras separadas. Cozinha pra comunidade. Cauã não cozinha. A divisão é antiga e funciona. Ele foi recrutado por Cauã no ciclo -3, depois de aparecer sozinho na entrada Norte com mochila pequena e olhar firme. Cauã não perguntou origem. Apresentou aos outros. O menino ficou.
+Tao Berisi, doze anos, é o segundo no comando informal, embora ninguém articule hierarquia. Ele navega os ramais verticais com instinto que dispensa instrumento, e mantém o comutador antigo de jogos portáteis que aciona sinais de chamada entre câmaras separadas. Cozinha pra comunidade. Cauã não cozinha. A divisão é antiga e funciona. Ele foi recrutado por Cauã no ciclo -3, depois de aparecer sozinho na entrada Norte com mochila pequena e olhar firme. Cauã não perguntou origem. Apresentou aos outros. O menino ficou. Tem mãe e irmã do lado de fora, que estão na lista dele; por que saiu de casa, nunca disse.
 
 Inês Marçal, onze anos, deve a vida a Cauã desde o resgate vertical do ciclo -3, episódio canônico registrado nas memórias formativas. Inês opera nos Dutos profundos com agilidade superior à média do grupo, conhece os ramais do nível 4 ao 6 com precisão milimétrica, e exibe lealdade absoluta a Cauã. A lealdade é técnica e emocional simultaneamente. Inês jamais permitiu que Cauã pagasse refeição em comum. Inês corrige quem critica Cauã em voz alta. Inês olha quando Cauã sai pra missão externa, conta os minutos até o retorno, finge não contar quando Cauã volta.
 
@@ -106,7 +106,7 @@ Caderno operacional surrado, capa cinza arranhada, encadernação plástica cola
 >
 > turbina setor-3 caiu pra 1145 rpm hoje as 4h13. hosvaldo viu. não relatou. hosvaldo nunca relata. carga acumulada nos meus nós antebraço subiu pra 5 unidades só de andar nivel 2 ao 3. sensor sterling teto não detecta. acho.
 >
-> tao avisou que ines achou placa sucata era 2 marca apex-data lote 89. mãe gostou. peças 3 5 7 13 ok. peça 8 queimada. peça 21 não confere. inácia disse pra trazer.
+> tao berisi avisou que ines achou placa sucata era 2 marca apex-data lote 89. mãe gostou. peças 3 5 7 13 ok. peça 8 queimada. peça 21 não confere. inácia disse pra trazer.
 >
 > bel treinou tata bruno em queda controlada. tata caiu certo na segunda tentativa. orgulho técnico. não falei nada. estalei dedo curto. tata entendeu.
 >
