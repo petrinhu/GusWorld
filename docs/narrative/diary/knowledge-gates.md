@@ -147,7 +147,7 @@ A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Sel
 - Duração ~120 segundos. Composta + sequência de puzzle Knowledge-driven.
 - Sterling cai sem fala dramática. Cessa de operar. Cúpula apaga.
 - Patch-Zero selado em laboratório controlado pós-jogo (não solto). Cooperação internacional ativa (Cidades-Gêmeas + Heliópolis-Nova).
-- Dante: redenção forçada só destrava Ouro se branching #5 = redenção AND sucesso no mini-puzzle de re-hacking. Caso contrário, Ouro alcançável estruturalmente mas Dante morto (linha narrativa contida; não destrava bonus epilogue Cena 4 sobre Beatriz?? Sim destrava, F128 não depende de Dante).
+- Dante: o Ouro depende só da Knowledge, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso ele morre na Caverna dos Perdidos salvando o Gus, e, com o perdão, o epílogo ganha a Oficina Alencar reaberta com o Almagre; a Cena 4 (F128) não depende do Dante.
 
 **Estado do mundo:**
 - Cidades-irmãs salvas em cascata pós-jogo (Cidades-Gêmeas + Heliópolis-Nova libertam-se de Sterling Corp).

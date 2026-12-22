@@ -56,7 +56,7 @@ Formação mista em arquitetura de sistemas e psicometria forense, contratada em
 
 ### Diretor Theodoro Calveri (Aquisições, cinquenta e dois anos)
 
-Ex-advogado de recuperação judicial, contratado em ano nove negativo. Arquiteto operacional do canibalismo corporativo continuado. Executou pessoalmente, ou por equipes que dirigiu, a engenharia financeira que destruiu a cooperativa Alencar em ano oito negativo, evento cuja consequência indireta foi a morte de Salviano Alencar seis meses depois e a semeadura, anos depois, da trajetória de Dante Alencar como operativo encoberto recrutado pelo Diretor Vorto da FIR. Calveri também coordenou a batida da casa Neumann em ano oito negativo, operação na qual o toca-discos histórico da família foi confiscado sob alegação contratual de "patrimônio cultural não-licenciado". Linda tinha quatro anos. Calveri assinou o auto de apreensão. Aparece em comunicações internas, em assinaturas de contrato, em emails confiscados pelo Underground do Silêncio e republicados em redes clandestinas. Nunca em campo. A frase corporativa que assina é "deprecação eficiente, sem overhead emocional".
+Ex-advogado de recuperação judicial, consultor externo desde ano doze negativo e contratado como diretor em ano nove negativo. Arquiteto operacional do canibalismo corporativo continuado. Executou pessoalmente, ou por equipes que dirigiu, a engenharia financeira que destruiu a cooperativa Alencar em ano oito negativo, evento cuja consequência indireta foi a morte de Salviano Alencar seis meses depois e a semeadura, anos depois, da trajetória de Dante Alencar como operativo encoberto recrutado pelo Diretor Vorto da FIR. Aparece em comunicações internas, em assinaturas de contrato, em emails confiscados pelo Underground do Silêncio e republicados em redes clandestinas. Nunca em campo. A frase corporativa que assina é "deprecação eficiente, sem overhead emocional".
 
 ### Diretora Solange Vix (Imagem Pública, quarenta e seis anos)
 
@@ -82,7 +82,7 @@ Ano doze negativo. Falência forçada da Core-Synth Bio-Tech. Liquidação patri
 
 Ano oito negativo. Engenharia financeira destrói cooperativa Alencar. Salviano Alencar perde a oficina. Morre seis meses depois, causa registrada como insuficiência cardíaca, causa real disputada por testemunhas que não foram ouvidas. Dante tem cinco anos. A semente do trauma é plantada. Sterling Corp ainda não sabe que Dante existe.
 
-Ano oito negativo, mesmo trimestre. Batida casa Neumann. Toca-discos histórico Era 2 confiscado. Linda tem quatro anos. Calveri assina o auto.
+Ano oito negativo, mesmo trimestre. Batida casa Neumann. Toca-discos histórico Era 2 confiscado. Linda tem quatro anos. A FIR assina o auto.
 
 Ano oito negativo, mesmo trimestre. Surto silencioso no vilarejo Pelicano Branco. Lia e Solano Vanderbist morrem. Origem do surto rastreável, em audit Underground recuperado, a contaminação cruzada de aquífero por descarte experimental Core-Synth resgatado por Sterling Corp e disposto em zona de fronteira não-monitorada: o material dos testes clandestinos de bio-script DRE na fronteira da Selve. O audit acerta o descarte e erra só o mecanismo, porque não sabe que o teste cutucou um fragmento dormente, e a verdade inteira só aparece no Ouro do arco de Jaci. Sterling Corp registra o evento como "comportamento emergente inesperado de variável biótica externa"; Mariana Vanderbist anota "origem desconhecida"; o Underground, em voz alta, culpa o Patch-Zero. Jaci tem três anos.
 

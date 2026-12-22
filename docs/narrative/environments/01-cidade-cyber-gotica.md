@@ -7,7 +7,7 @@
 
 ## 1. Identidade
 
-Cidade ciber-gótica de baixa estatura comparada ao que se imagina por "megacidade": ela é **densa**, não alta. Prédios de 8 a 14 andares predominam, encostando uns nos outros, escadarias externas de ferro fundido subindo por fachadas que misturam pedra Era 1 reaproveitada, latão Era 2 oxidado e painéis Janelarum Era 3 rachados. Neon ciano risca o céu noturno em letreiros que travam três segundos a cada quatro. A grid das ruas é ortogonal no Núcleo Metropolitano (herança dos engenheiros de C-Arcane que projetaram o Hub) e quebra em ângulos estranhos nos distritos periféricos, onde a cidade nova teve que contornar fundações Neo-Sylvania que ninguém ousou demolir.
+Cidade ciber-gótica de baixa estatura comparada ao que se imagina por "megacidade": ela é **densa**, não alta. Prédios de 8 a 14 andares predominam, encostando uns nos outros, escadarias externas de ferro fundido subindo por fachadas que misturam pedra Era 1 reaproveitada, latão Era 2 oxidado e painéis Janelarum Era 3 rachados. Neon ciano risca o céu noturno em letreiros que travam três segundos a cada cinco. A grid das ruas é ortogonal no Núcleo Metropolitano (herança dos engenheiros de C-Arcane que projetaram o Hub) e quebra em ângulos estranhos nos distritos periféricos, onde a cidade nova teve que contornar fundações Neo-Sylvania que ninguém ousou demolir.
 
 A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O trem suspenso passa pontual. A fonte central da Praça da Compilação ainda gira em mecanismo de latão de 700 anos. E a propaganda holográfica cromada da Sterling Corp aparece em cada esquina, dizendo "continue", mês após mês, com a voz neutra de quem está convencido de que ninguém vai parar. No Ato 1, o holograma é só corporativo, sem o rosto de Sterling Locke; o rosto dele só entra nos hologramas a partir da primeira visita ao Setor Mirage, no Ato 2.
 
@@ -51,7 +51,7 @@ A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O
 | Antena de rádio caseira improvisada no telhado do Edifício Vance | Edifício Vance, vista de fora | Pyotor (pai Gus, médico-cyber itinerante) operou daqui antes de ir pra rotação na fronteira. Gus herdou know-how. |
 | Bancada de trabalho no subsolo, deixada pelo pai e hoje usada pelo Gus | Subsolo do Edifício Vance | Espaço de Pyotor herdado pelo Gus. Distinta da bancada ativa de Gargi, visível da rua no 6º andar. |
 | Piso do subsolo inteiramente coberto por carpete, alçapão escondido sob ele | Subsolo do Edifício Vance | Explica por que o Gus, que usa o espaço, nunca viu o alçapão. O que fica embaixo dele não é canônico. |
-| Janelarum infantil esquecido em banco de praça | Praça da Compilação | Distribuição gratuita da Festa Sterling. Tela travada em mesma imagem. Criança que ganhou perdeu interesse em 20 minutos. |
+| Janelarum infantil esquecido em banco de praça | Praça da Compilação | Distribuição gratuita da Festa Sterling. Tela travada em mesma imagem. Criança que ganhou perdeu interesse em 21 minutos. |
 | Cabo de fibra ótica saindo de buraco no asfalto, sem cobertura | Núcleo Metropolitano | Manutenção pendente FIR. Ninguém cobre. Acidente esperando. |
 | Folha biolúmen Selve grudada no para-choque de caminhão FIR | Periferia (chegando ao Mercado) | Caminhão veio do Anel Verde. Selve se infiltra carregada inadvertidamente. |
 | Pequena estátua Era 2 de Atelaiá Chevalier (engenheira fictícia esquecida) | Praça lateral do Núcleo, esquina | Mestre Asmódico não confundir com Mestre-mãe ([[timeline]] -115). Placa identifica. Ninguém limpa. |
@@ -60,7 +60,7 @@ A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O
 ## 4. Áudio diegético (ganchos)
 
 - Tique sincronizado do cronômetro de latão da fonte Engrenagem-Mestra, em loop perpétuo de fundo (1 tique por segundo, exato).
-- Voz cromada da propaganda Sterling Corp repetindo "continue" em loop a cada 4 minutos no Setor Mirage-adjacente (ouvido distante do Núcleo).
+- Locução sintética cromada da propaganda Sterling Corp repetindo "continue" no loop de cinco minutos dos postes, ouvida ao longe; depois da primeira visita ao Setor Mirage, a voz passa a ser a de Sterling Locke.
 - Chuva de drone metálica passando alto sobre Anel Verde (cresce em frequência conforme jogo progride, indicador ambient de pressão Sterling).
 - Pulso elétrico de transformador FIR mal ajustado no Mercado da Sucata (zumbido de 60Hz baixinho, perto da bancada de Inácia).
 - Buzina distante de trem suspenso Era 2 atravessando a cidade ao amanhecer e ao crepúsculo (pontual; população programa rotina por ela).
