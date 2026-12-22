@@ -182,7 +182,7 @@ O adepto autoriza captação de:
 **Tipo:** relatório técnico assinado, formato corporativo, ~80 linhas. Versão em pdf interceptada.
 **Autor:** Engenheiro anônimo Apex-Data Systems (identidade redatada). Comunidade Underground atribui a **Bartolo Penkin** (engenheiro QA sênior, vazou audit em -16, desaparecido em -12; ver [[timeline]]).
 **Data:** ano -16.
-**Onde se encontra:** servidor analógico da Zona do Silêncio. Linda entrega a Gus nos dois ramos do branching #4: se alertar Cidades-Gêmeas, durante arco Linda; se sigilo, no Retorno, quando já confia no Gus o bastante.
+**Onde se encontra:** servidor analógico da Zona do Silêncio. Linda entrega a Gus nos dois ramos do branching #4: se alertar Cidades-Gêmeas, durante arco Linda; se sigilo, no Retorno do arco dela, a aliança formal que a põe na party, quando já confia no Gus o bastante.
 **Função:** reveal histórico Sterling (Chapter 11 forçado); foreshadow operacional GRE.
 
 ```
@@ -575,7 +575,7 @@ Eu vou tentar voltar.
 
 **Tipo:** transcrição de comunicação interna interceptada. Formato corporativo.
 **Autores:** Diretora Octávia Penedo + Sterling Locke (resposta).
-**Data:** ano -0.25 (semanas após escape Patch-Zero do laboratório central).
+**Data:** ano -0.25 (dia seguinte ao escape do Patch-Zero da contenção K-7; resposta três horas depois do relatório).
 **Onde se encontra:** servidor da Cúpula Sterling, recuperado em incursão ato 3. Knowledge média.
 **Função:** confirmação canônica de que Sterling perdeu controle; raríssimo momento Sterling beirando emoção.
 
@@ -627,7 +627,7 @@ Reporte às 06:00 amanhã.
                                                       Locke
 ```
 
-**Subtexto:** Sterling reconhece privadamente que Patch-Zero pensa. Único momento em todo material disponível em que Sterling se aproxima de admitir limite de conhecimento — e mesmo assim, contém. "Reveja seus pressupostos" é o mais perto de admissão pública que ele faz. Player atento percebe: Sterling sabia há 3 meses. Esperou para conter sozinho. Falhou de novo. As "sucursais Polis-Vermelha" da recomendação de Penedo são os escritórios residuais que a Sterling Corp mantém na cidade em quarentena desde -2.
+**Subtexto:** Sterling reconhece privadamente que Patch-Zero pensa. Único momento em todo material disponível em que Sterling se aproxima de admitir limite de conhecimento — e mesmo assim, contém. "Reveja seus pressupostos" é o mais perto de admissão pública que ele faz. Player atento percebe: Sterling sabia desde três meses antes do Dia 1. Esperou para conter sozinho. Falhou de novo. As "sucursais Polis-Vermelha" da recomendação de Penedo são os escritórios residuais que a Sterling Corp mantém na cidade em quarentena desde -2.
 
 ---
 
