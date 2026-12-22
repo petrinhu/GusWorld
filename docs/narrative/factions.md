@@ -252,7 +252,7 @@ O discurso pró-ambiental é cínico. A FIR fala em "preservação do legado tec
 
 **Diretor Cassiano Vorto** (NPC adulto, antagonista secundário; cabeça da FIR em GusWorld City). Cerca de 50 anos. Fala doce, postura empresarial, frieza mafiosa por baixo. Aliado direto de Sterling Locke. Não é vilão filosófico (não tem tese, só interesse). Vilão funcional.
 
-Dante entrou na FIR aos 8 anos como aprendiz técnico subsidiado e passou à operação encoberta aos 10. Saiu em "rivalidade pública": encenação. Vorto continua sendo handler de Dante remotamente.
+Dante entrou na FIR aos 8 anos como aprendiz técnico subsidiado e passou à operação encoberta aos 10, com as primeiras missões aos 11. Saiu em "rivalidade pública": encenação. Vorto continua sendo handler de Dante remotamente.
 
 ### Objetivo
 
@@ -325,7 +325,7 @@ Cor institucional: amarelo-industrial + preto-fuligem.
 ### Não fazer
 
 - FIR **não é vilão filosófico**. Vilão funcional + cínico. Foco filosófico é Sterling.
-- Diretor Vorto **não tem cena de duelo final**. Mini-boss possível em arco Cauã ou Dante; depois sai do palco. Climax é Sterling.
+- Diretor Vorto **não tem cena de duelo final**. O mini-boss da FIR é o Heitor Cravo; o Vorto aparece em pessoa no bunker do Distrito V, no Ato 2, e na Caverna, no Ato 3, e não duela em nenhuma das duas. Climax é Sterling.
 
 ---
 
@@ -503,7 +503,7 @@ Cor institucional: gradient violeta-magenta-cyan saturado.
 
 - **Performador Sérgio Brimber** (24): holografista jovem talentoso. Trabalha para Adila por necessidade; suporta a facção artista clandestinamente. Conhecedor pessoal de Iara desde a infância.
 - **Adepta Filomena Garda** (28): adepta de longa data. "Acidente sensorial" durante festival anterior; sequela neurológica leve. Hoje vive marginalizada; pode dar pista sub-quest.
-- **Sonja Murmúrio** (**morta em -34**, ~33 quando morreu): co-fundadora original Cult Mirage. Mãe biológica Adila. Morta em circunstâncias nunca esclarecidas no mesmo ano em que Adila (6 anos na época) assumiu nominalmente a liderança da facção pró-Sterling sob tutela administrativa transitória. Adila guarda rancor paradoxal (não menciona, evita o nome).
+- **Sonja Murmúrio** (**morta em -34**, ~33 quando morreu): co-fundadora original Cult Mirage. Mãe biológica Adila. Morta em circunstâncias nunca esclarecidas no mesmo ano em que Adila (6 anos na época) assumiu nominalmente a liderança da Companhia, sob tutela administrativa transitória, pela ala pró-modernização, a que a partir de -8 vira pró-Sterling. Adila guarda rancor paradoxal (não menciona, evita o nome).
 
 ### Tradições internas
 
@@ -516,7 +516,7 @@ Cor institucional: gradient violeta-magenta-cyan saturado.
 ### Eventos históricos onde a facção atuou
 
 - **-35**: Fundação como movimento artístico genuíno. Sonja Murmúrio co-funda.
-- **-34**: Sonja morre em circunstâncias nunca esclarecidas. Adila (6 anos) assume formalmente liderança facção pró-Sterling sob tutela transitória. Cult dual canon desde então.
+- **-34**: Sonja morre em circunstâncias nunca esclarecidas. Adila (6 anos) assume nominalmente a liderança da Companhia sob tutela transitória, pela ala pró-modernização. Cult dual canon desde então; a ala modernizadora vira pró-Sterling a partir de -8.
 - **-6**: Adila consolida tutela operacional plena. Iara adotada formalmente aos 6 anos.
 - **-1**: Iara deserta aos 11.
 - **-1**: Operação Atualização Sensorial planejada para ano 0.

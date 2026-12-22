@@ -230,7 +230,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 - "Saída pública em rivalidade com a FIR" foi encenação. Dante continua reportando.
 - Mestor de Periferia: **Padim Tércio Almagre** (58, "tragédia silenciosa"; sente algo mas não verbaliza, [[06-periferia|Periferia §6]]). Vizinhos: **Mestre Hilário Murch** (64, cético) + **Senhor Mateus Penkin** (fofoqueiro).
 - Sticky-note Bloco I: foreshadow F-014 (Gus: "histórico é como a gente sabe pra onde a coisa vai"; payoff direto), F-076 (caminhão FIR Distrito V estacionado fora do horário, [[06-periferia|Periferia §3]]), F-093 (terminal extra a leste da oficina, lacrado), F-104 (Dante configura Tavus-Drive de Gus às 2h, "manutenção preventiva").
-- Memória formativa double-layer (Knowledge Ouro): aos 8, Vorto leva Dante pra ver demolição da oficina Alencar. Dante chora. Vorto diz "agora você é técnico do Distrito V. você não precisa mais perder nada." Dante para de chorar. Dois anos antes do recrutamento que ele aceita "oficialmente" aos 10.
+- Memória formativa double-layer (Knowledge Ouro): aos 8, na semana entre o café e o pacto, Vorto leva Dante pra ver a demolição da oficina Alencar. Dante chora. Vorto diz "agora você é técnico do Distrito V. você não precisa mais perder nada." Dante para de chorar e, dias depois, assina. Aos 10 passa à operação encoberta; aos 11 vêm as primeiras missões.
 
 **Pulled quote (Gus em margem, pós-reveal):** "ele riu da minha piada de ponto-e-vírgula no segundo arco. eu lembro. eu não rio fácil. ele fez eu rir. (ele estava reportando aquilo também?)"
 
@@ -367,12 +367,12 @@ não sou seu inimigo. ainda.
 |---|---|
 | Nome canônico | Adila Murmúrio |
 | Idade | 40 |
-| Linguagem | Pythia + DRE (formação Cult); pró-Sterling |
+| Linguagem | Pythia + DRE (formação Cult); não entende Óxido; pró-Sterling |
 | Facção | Cult Mirage (líder facção pró-Sterling) |
 | Setting | [[05-setor-mirage|Setor Mirage]] (Catacumbas Cult, Praça do Olho em festivais) |
 | Role | Mini-boss arco Iara |
 | Pulled quote (Gus margem) | "ela manipulou a Iara desde os 6. 'você tem dom para tornar mentiras belas.' (a Iara repetiu pra mim e tremeu na frase. eu anotei.)" |
-| Sticky-note Bloco I | F-058 (foto de Sonja em altar interno Cult, [[in-world-docs]] doc 6); F-082 (Adila evita pronunciar nome "Sonja") |
+| Sticky-note Bloco I | F-058 (foto de Sonja num altar escondido nas Catacumbas, que não é da Adila: quem o mantém é a Filomena Garda, afastada por perguntar pela Sonja); F-082 (Adila evita pronunciar nome "Sonja") |
 
 **Lideranças menores pró-Sterling (Knowledge alta):**
 
@@ -386,7 +386,7 @@ não sou seu inimigo. ainda.
 - **Hierofante Marlena Aurora** (35), detida em "reabilitação sensorial"; resgatável em sub-quest pós-recrutamento Iara.
 - **Hierofante Patrício Velô** (42), quieto, observador. Knowledge alta destrava informação.
 
-**Sonja Murmúrio (morta em -34):** co-fundadora original Cult Mirage. Mãe biológica Adila. Morta em -34 em circunstâncias nunca esclarecidas, no mesmo ano em que Adila (6 anos) assumiu liderança formal facção pró-Sterling sob tutela transitória. Adila guarda rancor paradoxal (não menciona, mas evita o nome). Ficha-fantasma: Gus catalogou via fita cassete que Sérgio Brimber entrega ([[05-setor-mirage|Mirage §6 sub-quest]]).
+**Sonja Murmúrio (morta em -34):** co-fundadora original Cult Mirage. Mãe biológica Adila. Morta em -34 em circunstâncias nunca esclarecidas, no mesmo ano em que Adila (6 anos) assumiu a liderança nominal da Companhia sob tutela transitória, pela ala pró-modernização, que a partir de -8 vira pró-Sterling. Adila guarda rancor paradoxal (não menciona, mas evita o nome). Ficha-fantasma: Gus catalogou via fita cassete que Sérgio Brimber entrega ([[05-setor-mirage|Mirage §6 sub-quest]]).
 
 ---
 
@@ -533,7 +533,7 @@ Cada facção tem ficha visual + texto. Knowledge cresce em 3 estados como nos c
 | Setting | [[05-setor-mirage|Setor Mirage]] inteiro |
 | Knowledge baixa | "cor saturada. holografia em loop. adeptos parecem todos iguais." |
 | Knowledge média | "facção pró + facção artista. Adila manipula Iara desde 6. -1 Atualização Sensorial planejada como extração massiva." |
-| Knowledge alta | "Sonja Murmúrio (mãe Adila, co-fundadora original) morta em -34 em circunstâncias nunca esclarecidas; Adila (6 anos) assume liderança facção pró-Sterling sob tutela transitória no mesmo ano. Pacto Sensorial = cessão de dados ([[entries-docs-descobriveis|doc 4]])." |
+| Knowledge alta | "Sonja Murmúrio (mãe Adila, co-fundadora original) morta em -34 em circunstâncias nunca esclarecidas; Adila (6 anos) assume a liderança nominal da Companhia sob tutela transitória no mesmo ano, pela ala pró-modernização, que a partir de -8 vira pró-Sterling. Pacto Sensorial = cessão de dados ([[entries-docs-descobriveis|doc 4]])." |
 
 ### 4.6 Underground do Silêncio
 
@@ -697,7 +697,7 @@ Devolvo a escolha entre as duas para o líder.
 
 - Sterling Locke **NÃO** tem cena de "humanização" pré-batalha. Anti-paternalismo declarado ([[factions]] §1 "não fazer").
 - Patch-Zero **NÃO** é destruído. Selado. Stinger pós-créditos canônico ([[arco-principal]] B.8).
-- Diretor Cassiano Vorto (FIR) **NÃO** tem cena de duelo final. Mini-boss possível arco Cauã ou Dante; depois sai do palco.
+- Diretor Cassiano Vorto (FIR) **NÃO** tem cena de duelo final. O mini-boss da FIR é o Heitor Cravo; o Vorto aparece em pessoa no bunker, no Ato 2, e na Caverna, no Ato 3, sem duelar.
 - Adila Murmúrio **NÃO** tem cena de duelo final. Mini-boss arco Iara; afasta-se do foco.
 
 ### 5.5 Inimigo das cavernas (1)
@@ -734,7 +734,7 @@ Ideia conjunta do criador supremo e do Gus Dragon, registrada em 06/09/2026.
   - Surto Pelicano Branco -8 (Jaci)
   - Cooperativa Alencar destruída -8 (Dante)
   - Contaminação Catedral Atelaiá -7 (Bento, Hilário Tepenkov morto)
-  - Adila assume Cult pró-Sterling (tutela transitória -34, consolidação plena -6, Iara)
+  - Adila assume a Cult (tutela transitória -34, consolidação plena pró-Sterling -6, Iara)
   - Iara deserta -1
   - Aldebrando morto -0.5 (Bento)
   - Patch-Zero escapa -0.25 (catalyst macro)

@@ -494,7 +494,7 @@ Hospital cobra crédito por cura rápida (Pillar 4 / hospital + economia). Cura 
 - **-45**: Tratado anônimo *Sobre o Comportamento Emergente dos Padrões Fechados* publicado em rede acadêmica clandestina. Atribuído hipoteticamente à **Verônica Atelaiá** (descendente Atelaiá Chevalier; última grande pensadora pré-Sterling). Teorizou Patch-Zero 42 anos antes da localização Sterling em -3 (ver [[in-world-docs]] doc 10). Ignorada na época.
 - **-40**: Underground do Silêncio surge informalmente.
 - **-35**: Cult Mirage surge como movimento artístico genuíno. Co-fundadora **Sonja Murmúrio** (mãe biológica da futura hierofante manipuladora Adila).
-- **-34**: **Sonja Murmúrio morre** em circunstâncias nunca esclarecidas. Adila Murmúrio assume formalmente liderança facção pró-Sterling do Cult Mirage no mesmo ano sob tutela transitória; facção dual artista + pró-Sterling consolidada desde então. Versão pública oficial Adila: "afastamento por saúde, retiro contemplativo".
+- **-34**: **Sonja Murmúrio morre** em circunstâncias nunca esclarecidas. Adila Murmúrio assume nominalmente a liderança da Companhia no mesmo ano, sob tutela transitória, pela ala pró-modernização; facção dual artista + modernizadora consolidada desde então, e a ala modernizadora vira pró-Sterling a partir de -8. Versão pública oficial Adila: "afastamento por saúde, retiro contemplativo".
 
 ### Era 3 (Sterling)
 
@@ -540,7 +540,7 @@ Personagens secundários canônicos com peso narrativo no arco principal ou side
 
 ### Antagonistas secundários e tenentes Sterling
 
-- **Diretor Cassiano Vorto** (50), cabeça FIR em GusWorld City. Vassalo direto Sterling. Handler de Dante. Fala doce, frieza mafiosa. Vilão funcional (sem tese filosófica; só interesse). Mini-boss possível arco Cauã ou Dante.
+- **Diretor Cassiano Vorto** (50), cabeça FIR em GusWorld City. Vassalo direto Sterling. Handler de Dante. Fala doce, frieza mafiosa. Vilão funcional (sem tese filosófica; só interesse). Não duela: o mini-boss da FIR é o Heitor Cravo.
 - **Hierofante Adila Murmúrio** (40), líder facção pró-Sterling Cult Mirage. Manipuladora canônica Iara. Carismática, sedutora. Mini-boss arco Iara.
 - **Octávia Penedo** (55), Diretora Departamento de Contenção Sterling Corp. Subordinada direta Sterling. Falha operacional com Patch-Zero ([[in-world-docs]] doc 14). Não aparece pessoalmente em combate; aparece por holograma em arco Bento ou ato 3.
 - **Theodoro Calveri** (52), Diretor de Aquisições Sterling Corp. Autor canônico da engenharia financeira que destruiu cooperativa Alencar em -8, mais 12 operações similares. Assinatura "deprecação eficiente, sem overhead emocional" (ver [[in-world-docs]] DD-016).

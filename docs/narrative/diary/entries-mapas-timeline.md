@@ -251,7 +251,7 @@ Cada mapa segue padrão fixo:
 
 | Pin | Landmark | Trigger | Cross-ref |
 |---|---|---|---|
-| "?" laranja | **Altar interno Cult com foto de Sonja Murmúrio** | Knowledge média + arco Iara avançado | foreshadow F-058 + F-082 · [[entries-docs-descobriveis|doc 6]] |
+| "?" laranja | **Altar escondido nas Catacumbas com foto de Sonja Murmúrio, mantido pela Filomena Garda** | Knowledge média + arco Iara avançado | foreshadow F-058 + F-082 |
 | "?" laranja | **Sala de "reabilitação sensorial" onde Marlena Aurora está detida** | Knowledge alta + sub-quest pós-recrutamento Iara | resgate Marlena · facção artista libertada |
 
 **Rotas Gus:**
@@ -271,7 +271,7 @@ Cada mapa segue padrão fixo:
 **Cross-ref Bloco I:**
 
 - F-038 (Iara aceita "Brilhe bem" só de artistas)
-- F-058 (foto Sonja em altar interno Cult)
+- F-058 (foto Sonja no altar escondido da Filomena)
 - F-082 (Adila evita pronunciar nome "Sonja")
 
 ---
@@ -496,7 +496,7 @@ Datas in-world (calendário Era 2, 12 meses 30-31 dias; ano 0 = presente do jogo
 | 22 | -45 | Fundação vilarejo Pelicano Branco entidade comunitária formal. Anciã anterior: **Soraia Vanderbist** (avó Mariana, trisavó Jaci). | Anciã Mariana narra arco Jaci. | Linhagem materna Pelicano Branco consolidada. | Mapa 8. |
 | 23 | -45 | Tratado anônimo *Sobre o Comportamento Emergente dos Padrões Fechados* publicado. Atribuído hipoteticamente à **Verônica Atelaiá** (descendente Atelaiá Chevalier; última grande pensadora pré-Sterling). Teorizou Patch-Zero 40 anos antes. Ignorada. | Doc 10 ([[entries-docs-descobriveis|tratado anônimo]]) destrava arco Bento. | Sticky-note F-099 retroativo. | Mapa 3 (biblioteca Ordem). |
 | 24 | -40 | Underground do Silêncio surge informalmente como movimento de proteção de antenas analógicas. Nome não cunhado ainda. | Padrinho Tiago contexto histórico arco Linda. | Pré-história Underground. | Mapa 7. |
-| 25 | -35 | Cult Mirage surge como movimento artístico genuíno. Co-fundadora: **Sonja Murmúrio** (mãe biológica Adila). | Sub-quest Sérgio Brimber fita cassete arco Iara. | Cult nasce ético. Degrada décadas depois. | Mapa 5 (altar interno Cult, Knowledge alta: foto Sonja). |
+| 25 | -35 | Cult Mirage surge como movimento artístico genuíno. Co-fundadora: **Sonja Murmúrio** (mãe biológica Adila). | Sub-quest Sérgio Brimber fita cassete arco Iara. | Cult nasce ético. Degrada décadas depois. | Mapa 5 (altar escondido da Filomena, Knowledge alta: foto Sonja). |
 | 26 | -30 | Janelarum lançado v1.0 (sistema operacional comercial, ainda independente, não Sterling Corp; absorvido depois). | Terminal público da Tetra-Torre Janelarum. | Plataforma frágil que vira meme ([[comic-reliefs/cena-11-janelarum-travou-de-novo|comic-reliefs cena 11]] / [[comic-reliefs/cena-12-atualizacao-obrigatoria|cena 12]]). | Mapa 1 (Tetra-Torre). |
 
 ---
@@ -522,7 +522,7 @@ Datas in-world (calendário Era 2, 12 meses 30-31 dias; ano 0 = presente do jogo
 | 41 | -8 | **Batida Sterling Corp + FIR em casa da família Neumann.** Toca-discos histórico apreendido como "equipamento clandestino não-licenciado". Linda (4 anos) vê. Otmar salva agulha intacta; entrega à filha. | Linda narra arco Linda (Knowledge média). | Wound canônico Linda. Agulha vira pingente. | Mapa 7 (Apartamento Neumann). |
 | 42 | -8 | **Mãe e pai da Jaci morrem em surto silencioso no Pelicano Branco.** Causa registrada in-world: "anomalia botânica de origem desconhecida". Jaci (3 anos) sobrevive (em viagem com avó Mariana). | Anciã Mariana narra arco Jaci. Causa real (Ouro): vetor experimental Sterling (doc 14). | Wound canônico Jaci. Mariana suspeita; nunca prova até Knowledge Ouro. | Mapa 8 (vilarejo Pelicano Branco). |
 | 43 | -7 | **Acidente Patch-Zero off-screen na Catedral Menor de Atelaiá** (catedral nomeada em homenagem ao mestre fundador linhagem Bento), a primeira manifestação registrada oficialmente. Mestre-Aprendiz **Hilário Tepenkov** (14 anos) morre. Bento (7) sobrevive (perto escudo Velhusto). | Velhusto narra arco Bento. Doc 9 cruza dado. | Wound canônico Bento. Patch-Zero pré-existente confirmado. | Mapa 3 (Catedral Menor de Atelaiá visível ao longe). |
-| 44 | -6 | **Adila Murmúrio** consolida a liderança plena da facção pró-Sterling Cult Mirage, que exercia sob tutela transitória desde -34, ano em que Sonja Murmúrio (mãe biológica) foi forçada a "retiro espiritual" fronteira-Selve e morreu. | Sub-quest Sérgio Brimber fita cassete arco Iara. | Cult Mirage corrompe definitivamente. Adila guarda rancor paradoxal. | Mapa 5 (altar interno Cult Knowledge alta). |
+| 44 | -6 | **Adila Murmúrio** consolida a liderança plena da Cult Mirage, que exercia nominalmente sob tutela transitória desde -34, e a ala dela já é pró-Sterling, ano em que Sonja Murmúrio (mãe biológica) foi forçada a "retiro espiritual" fronteira-Selve e morreu. | Sub-quest Sérgio Brimber fita cassete arco Iara. | Cult Mirage corrompe definitivamente. Adila guarda rancor paradoxal. | Mapa 5 (altar escondido da Filomena, Knowledge alta). |
 | 45 | -6 | Iara (idade 6) adotada formalmente por Cult Mirage. Adila a treina. | Iara narra arco Iara. | Início manipulação canônica Iara. | Mapa 5 (Catacumbas Cult). |
 | 46 | -5 | **Dante (8 anos) recrutado por Diretor Cassiano Vorto da FIR.** Inicialmente "aprendizado técnico subsidiado". Sterling supervisiona à distância. | Knowledge Ouro pós-catalyst Dante destrava memória double-layer. | Aliciamento canônico Dante. Mantido oculto. | Mapa 6 (Oficina Alencar). |
 | 47 | -4 | **Cauã (9 anos) começa liderar grupo informal de runners juvenis Dutos Infernais.** | Hosvaldo Pinhão contextualiza arco Cauã. | Comunidade canônica Dutos consolida. | Mapa 4 (QG Runners). |
@@ -617,7 +617,7 @@ Cada wound canônico de companion = entry timeline + entry de ficha ([[entries-f
 - Surto Pelicano Branco -8 (entry 42) ↔ Jaci ficha wound
 - Cooperativa Alencar destruída -8 (entry 40) ↔ Dante ficha wound
 - Contaminação Catedral Atelaiá -7 (entry 43) ↔ Bento ficha wound
-- Adila assume Cult pró-Sterling (tutela transitória -34, consolidação plena -6, entry 44) ↔ Iara ficha wound
+- Adila assume a Cult (tutela transitória -34, consolidação plena pró-Sterling -6, entry 44) ↔ Iara ficha wound
 - Iara deserta -1 (entry 55) ↔ Iara ficha estado canônico pré-arco
 - Aldebrando morto -0.5 (entry 56) ↔ Bento ficha wound recente
 - Patch-Zero escapa -0.25 (entry 57) ↔ Patch-Zero ficha catalyst macro
