@@ -229,7 +229,7 @@ Cor institucional: latão oxidado + preto-titânio + branco-osso.
 ### Não fazer
 
 - Ordem **não é místico-religiosa fanática**. Sem fé cega, sem sacrifícios, sem profecias. Tradição com base técnica.
-- Mestre-Hierofante **não vira deus-ex-machina** no clímax. Aparece em uma cena ato 2, talvez uma fala curta ato 3. Resto é Bento e Gus.
+- Mestre-Hierofante **não vira deus-ex-machina** no clímax. Aparece pouco e sempre em cena curta, por exemplo: na semana da chegada do Gus e na sessão fechada do recrutamento do Bento, no Ato 2; em conversas privadas com o Bento; quando o Gus lhe faz uma pergunta, no Ato 3; na crise de saúde e na confirmação do sucessor, no meio do Ato 3; e num cameo pós-créditos Ouro. Nunca decide o clímax. Resto é Bento e Gus.
 
 ---
 
@@ -685,19 +685,19 @@ Sobrevivência cooperativa em terreno hostil. Sem manifesto. Lealdade horizontal
 
 ---
 
-## 8. Ordem Sevra (facção menor, litúrgica paralela)
+## 8. "Ordem Sevra" (círculo litúrgico dentro da Ordem Recursiva)
 
 ### Ideologia
 
-Ordem litúrgica paralela ao Asmódico canon, fundada por **Mestre Lavínia Sevra** (canon CHARS §6). Estrutura ritualística diferenciada: 8 catedrais separam Sevra do Asmódico em geografia litúrgica canon Era 2-3.
+Não é ordem à parte. "Ordem Sevra" é o apelido que se dá, dentro e fora das catedrais, ao círculo de liturgia acústica que a **Mestre Lavínia Sevra** rege dentro da própria Ordem Recursiva, como mestre tradicionalista aliada do Velhusto (CHARS §7). O círculo segue o calendário litúrgico das oito catedrais derivadas da Era 1, das quais a Ordem perdeu o rastro de três depois da Era 2; onde ficam essas três, ninguém do círculo diz.
 
 ### Função canônica
 
-Ordem complementar não-adversária ao Asmódico, foco em meditação silenciosa, escrita ritual, e preservação cripto-glífica menor. Atelaiana de Sevra Chevalier (mãe biológica Bento, canon CHARS §5) desertou da Sevra para o Asmódico após o parto, atravessando as 8 catedrais (canon R9 conto 4 Bento Requiem). Liderada por Lavínia Sevra desde ~-3.
+Círculo complementar, não adversário, com foco em meditação silenciosa, escrita ritual e preservação cripto-glífica menor. Atelaiana de Sevra Chevalier, irmã consanguínea da Lavínia e mãe biológica do Bento (CHARS §5), não desertou: casou com o Aldebrando dentro da Ordem, por compatibilidade litúrgica e por amor, e partiu da Catedral três meses depois do parto para morar na Zona do Silêncio (conto 4 da antologia do Bento). O apelido pegou em -3, quando a Lavínia passou a reger o círculo; o que ela pensou da partida da irmã, nenhuma fonte diz.
 
 ### Cross-ref
 
-- `CHARS.md` §6 Mestre Lavínia Sevra
+- `CHARS.md` §7 Mestre Lavínia Sevra
 - `CHARS.md` §5 Atelaiana de Sevra Chevalier
 - `docs/narrative/deep/antologia/04-bento-requiem.md` R9 conto 4
 - `docs/narrative/characters/bento-requiem.md` deep R4

@@ -548,11 +548,11 @@ Personagens secundários canônicos com peso narrativo no arco principal ou side
 - **Sub-Diretor de Distrito FIR (3 outros)**, coronéis regionais FIR. Não nomeados in-game canonicamente; podem ser introduzidos em sidequest ato 2.
 - **Hierofantes Cult Mirage subordinados (3 menores):** **Cleomir Vasta**, **Tâmela Brida**, **Otoniel Rens**. Pró-Sterling. Subordinados Adila. Aparecem em cena coletiva festival Mirage.
 
-### Aliados internos das facções inimigas
+### Aliados internos de outras facções
 
 - **Hierofante Florín Estopa** (38), Cult Mirage, facção artista genuína. Aliado potencial pós-arco Iara. Mantém ala artista resistente.
 - **Hierofante Marlena Aurora** (35), Cult Mirage, facção artista. Detida por Adila; resgatável em sub-quest pós-recrutamento Iara.
-- **Mestre Lavínia Sevra** (62), Ordem Recursiva. Mestre tradicionalista aliada Velhusto. Aparece em cerimônias.
+- **Mestre Lavínia Sevra** (62), Ordem Recursiva. Mestre tradicionalista aliada Velhusto. Primeira aparição na sessão de decifragem do Ato 2, no scriptorium de São Camilo, como supervisora acústica do Bento; depois, em cerimônias.
 - **Mestre Hugo Tirol** (55), Ordem Recursiva. Outro tradicionalista; participa expedição catedral perdida arco Bento.
 
 ### Companions Underground (célula GusWorld City)
