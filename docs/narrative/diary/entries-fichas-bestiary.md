@@ -192,7 +192,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 - Mãe **Brígida Neumann** (49), musicista (violão). Saúde frágil pós-batida. Hospeda versão antiga da Festa da Compilação ([[tradicoes-cultura]] §1).
 - Mentor: Padrinho Tiago Sevroski (55, coordenador atual Underground GusWorld City; mentor dela desde a infância; voltou ao posto de coordenação pós-queda Polis-Vermelha em -2).
 - Operadora intermediária: Mara Bento (28, sub-célula norte, [[07-zona-do-silencio|Diário Linda]]) tem cópia partida em 3 pedaços do vinil "Última Frequência".
-- Sticky-note Bloco I: foreshadow F-051 (Linda toca agulha do pingente quando precisa de coragem), F-088 (sussurros de Polis-Vermelha na rádio analógica → escalation Patch-Zero).
+- Sticky-note Bloco I: foreshadow F-051 (Linda toca agulha do pingente quando precisa de coragem), F-052 (sussurros de Polis-Vermelha na rádio analógica → escalation Patch-Zero).
 
 **Pulled quote (Gus em margem):** "ela fala baixo. todo mundo se inclina. é controle por economia de volume. tenho que estudar isso."
 
@@ -464,7 +464,7 @@ Cada facção tem ficha visual + texto. Knowledge cresce em 3 estados como nos c
 | Cor | latão oxidado + preto-titânio + branco-osso |
 | Origem | Era 2 (~-148; reorganização pós-Hiato dos mestres-Asmódicos sobreviventes) |
 | Filosofia | Continuidade analógica; preservação técnico-cultural Neo-Sylvania; "se C-Arcane é eficiente, Asmódico é durável." |
-| Líderes | Mestre-Hierofante Velhusto (70) + Lavínia Sevra (62) + Hugo Tirol (55) |
+| Líderes | Mestre-Hierofante Velhusto (70), com os aliados tradicionalistas Lavínia Sevra (62) e Hugo Tirol (55) |
 | Aliados | Selve Sombria, Underground, Gus + party (pós-arco Bento) |
 | Inimigos | Sterling Corp (pós-arco Bento), facção pró-modernização interna (purgada off-screen) |
 | Setting | [[03-catedrais-neo-sylvania|Catedrais Neo-Sylvania]] (5 conhecidas, 3 ativas) |

@@ -120,7 +120,7 @@ Cerimônia da Ordem Recursiva (~ano -148). Catedrais ativas abrem ao público um
 - **Ordem Recursiva:** sede da celebração.
 - **Underground:** comparece em silêncio. Afinidade tradicionalista.
 - **Pelicano Branco:** delegação envia sementes-relíquia como tributo.
-- **Sterling Corp:** historicamente tentou patrocinar; rejeitada por Velhusto cada vez. Sterling parou de tentar há 3 anos.
+- **Sterling Corp:** historicamente tentou patrocinar; rejeitada por Velhusto cada vez. Sterling parou de oferecer patrocínio há 3 anos, no ano do saque de São Vargas, e trocou o patrocínio pela "parceria de preservação digitalizada", recusada em -2, que voltou em -1 pela boca da facção pró-modernização e de novo no Ano 0, por emissário formal.
 - **Cult Mirage:** considera "tedioso"; nunca comparece.
 - **FIR:** delegação pequena por protocolo civil.
 
@@ -172,7 +172,7 @@ Underground do Silêncio, ~ano -50, informal. Marca aniversário de bater corpor
 ### Tradições
 
 - **Hora do silêncio total:** das 23h às 00h, Zona do Silêncio fica em escuridão completa e silêncio absoluto. Toda atividade cessa. Membros se sentam em qualquer lugar (rua, banco, dentro de antena morta). Não falam. Não escutam música. Não usam dispositivo.
-- **Rádio acesa às 00h01:** simultaneamente, todas as rádios analógicas Underground tocam a mesma música por 1 minuto. Música canônica: **"Última Frequência"** (composta pelos 8 técnicos desaparecidos antes da batida; partitura preservada em latão na sede principal). 1 minuto exato. Depois: silêncio de novo até amanhã.
+- **Rádio acesa às 00h01:** simultaneamente, todas as rádios analógicas Underground tocam a mesma música por 1 minuto. Música canônica: **"Última Frequência"** (composta pelos 8 técnicos desaparecidos antes da batida; partitura que a rede crê preservada num tubo de latão na sede principal; desde -3, o tubo guarda uma cópia, e o original está na Câmara do Equinócio Acústico, segredo dos nove). 1 minuto exato. Depois: silêncio de novo até amanhã.
 - **Acendimento de agulhas:** membros que carregam agulha de toca-discos (como Linda) acendem-na com isqueiro brevemente. Faísca breve. Reverência sem palavra.
 - **Comida cerimonial:** **pão-sem-fermento** (pão simples, achatado, partilhado em silêncio). Café preto, sem açúcar.
 
