@@ -74,7 +74,7 @@ QTE; real-time twitch; HP-sponge boss; dano inflacionado por level; "spam habili
 
 ### Antagonista coerente
 
-**Sterling Locke** opera em arco A→B: começa como **exploit** (joga dentro do sistema buscando bugs) → evolui pra **reescritor de compilador** (reescreve regras). Libera **Patch-Zero** (caos genuíno) na rede internacional como arma corporativa vazada.
+**Sterling Locke** opera em arco A→B: começa como **exploit** (joga dentro do sistema buscando bugs) → evolui pra **reescritor de compilador** (reescreve regras). Perde o controle de **Patch-Zero** (caos genuíno), que achou e tentou domar, e ele escapa para a rede internacional.
 
 ### Anti-mecânicas
 

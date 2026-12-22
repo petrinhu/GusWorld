@@ -710,7 +710,7 @@ interface IEnemyBrain {
 | **Trash** | `ScriptedBrain` | determinístico, roteiro fixo. Intent 100% legível. |
 | **Elite** | `UtilityBrain` | pontuação de utilidade por ação (escolhe melhor jogada por heurística). Intent legível. |
 | **Mini-boss** | `UtilityBrain` | utility sem ruído Perlin; intent legível porém complexo. Gambito-Prever funciona normalmente. |
-| **Boss (Patch-Zero)** | `UtilityBrain` + **ruído Perlin exclusivo** | caos irredutível reservado EXCLUSIVAMENTE para Patch-Zero; Gambito-Prever retorna ruído. N.2 R3, one-way door 2026-06-03. |
+| **Boss do Patch-Zero (tier exclusivo)** | `UtilityBrain` + **ruído Perlin exclusivo** | caos irredutível reservado EXCLUSIVAMENTE para Patch-Zero; Gambito-Prever retorna ruído. N.2 R3, one-way door 2026-06-03. |
 
 **Vertical slice F2-E.5 entrega apenas `ScriptedBrain` + a interface `IEnemyBrain`** (com `IntentPreview`). `UtilityBrain` e a camada de ruído ficam para jogo posterior, mas a interface já contempla os três níveis.
 
@@ -752,7 +752,7 @@ Cada item abaixo é uma trava de design contra estratégia dominante ou jogo "re
 | **Fraqueza força variar** | roda de fraqueza recompensa trocar de família; spam de uma família perde eficiência |
 | **Sem grind (Knowledge)** | farmar reduz XP e aumenta conhecimento; não há power-creep por nível |
 | **RNG visível** | porcentagem mostrada + seedável + Gambito re-roll/cancela; variância nunca pune skill às cegas |
-| **Intent caótico** | Patch-Zero resiste a predição total (boss final exclusivo; mini-bosses têm intent legível porém complexo. N.2 R3.) |
+| **Intent caótico** | Patch-Zero resiste a predição total (tier Boss exclusivo do Patch-Zero; mini-bosses têm intent legível porém complexo. N.2 R3.) |
 | **Sem combo gigante via estoque** | a VAZÃO do turno (`chargeDrawMax`) não acumula e reseta a cada `TurnStart` (isso não mudou); o ESTOQUE da bateria, ao contrário, persiste e pode crescer — mas o teto de vazão por turno, que depende da saúde da bateria em uso (CCA efetivo), segue capando quanto se pode sacar numa tacada só, não importa quanto estoque a bateria tenha acumulado (`cartas-hardware-pirataria-energia.md` §5, "Estoque e vazão") |
 | **Roda fechada** | relação de fraqueza é determinística e completa; sem família "sempre melhor" |
 | **Clamp dano mínimo 1** | impede build de Def infinita que zera dano (exceto imunidade telegrafa) |
@@ -841,7 +841,7 @@ Subconjunto mínimo implementável via TDD. Tudo abaixo é entregável no slice;
 
 - Alimentação real de `KnowledgeKills` pelo SaveSystem (curva de decaimento de variância já implementada no engine; no slice o valor vem fixo até a integração de persistência).
 - `UtilityBrain` para mini-bosses e Elite.
-- Ruído Perlin exclusivo de Patch-Zero (boss final; N.2 R3).
+- Ruído Perlin do tier Boss exclusivo do Patch-Zero (N.2 R3).
 - Tabela completa de ~200 combos (slice usa 1-2 mockups; formato §10 já definido).
 - Upgrades de Scan/Gambito (multi-turno, buffs/posição).
 - Skill tree que cresce AP e Scan-passivo (campos parametrizáveis já existem).

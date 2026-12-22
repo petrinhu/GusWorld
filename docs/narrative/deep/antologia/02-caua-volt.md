@@ -110,7 +110,7 @@ Eu olho pro nó. Olho pra ela.
 
 "Seu irmão me defendeu uma vez. Eu nunca tive como pagar. Hoje pago no irmão dele."
 
-Davi Berenger. Meu irmão mais velho, morto faz exatamente cinco anos. Subestação 7. Sterling. A Subestação 7 era alvo de um teste de carga ilegal que o Sterling Locke estava conduzindo (na época ele ainda era subdiretor de alguma coisa, antes de virar o que virou); a subestação foi sobrecarregada de propósito, "acidente industrial" virou o nome oficial, e o Davi estava lá dentro porque o Davi sempre estava onde precisavam dele. Davi tinha dezesseis anos. Eu tinha oito. Caçamba de pouca idade pra perder um irmão que já era a metade do que eu sabia do mundo.
+Davi Berenger. Meu irmão mais velho, morto faz exatamente cinco anos. Subestação 7. Sterling. A Subestação 7 era alvo de um teste de carga ilegal que o Sterling Locke estava conduzindo; a subestação foi sobrecarregada de propósito, "acidente industrial" virou o nome oficial, e o Davi estava lá dentro porque o Davi sempre estava onde precisavam dele. Davi tinha dezesseis anos. Eu tinha oito. Caçamba de pouca idade pra perder um irmão que já era a metade do que eu sabia do mundo.
 
 Pego o nó. Pesa quase nada. Pesa tudo.
 
