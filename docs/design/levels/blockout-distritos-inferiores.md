@@ -66,7 +66,7 @@ Eixo X para a direita (0..89), Y para baixo (0..59). Bordas do mapa (x=0, x=89, 
 | R13 | Choke da escadaria | x42..47, y30..33 | Descida à arena. Estreita para 4 células em y32 (o "degrau" central) e reabre. Único acesso frontal ao combate. |
 | R14 | Pátio de Sucata | x1..14, y34..43 | Branch oeste com retorno: 2 cover boxes e espaço de manobra. Sem saída para a arena, de propósito (senão o choke perderia a função). |
 | **R15** | **Arena rebaixada** | **x34..56, y34..45** | **Encontro.** 23x12 células. Entrada norte (choke), flanco leste (rota do explorador), saída sul única. 4 cover boxes, 1 pilar central 2x2, 2 postes. |
-| R16 | Travessa Leste e flanco | x53..88, y36..38 | Coleta as **três** ruas do bairro leste e as despeja no flanco da arena. Entrada alternativa no combate, com ângulo de aproximação diferente. Canteiro em (72,37)/(73,37) para não virar reta limpa. **Toda descida pelo leste termina aqui**, ou seja, dentro da arena: não existe rota que pule o combate. |
+| R16 | Travessa Leste e flanco | x53..88, y36..38 | Coleta as **três** ruas do bairro leste e as despeja no flanco da arena. Entrada alternativa no combate, com ângulo de aproximação diferente. Canteiro em (72,37)/(73,37) para não virar reta limpa. **Toda descida pelo leste termina aqui**, ou seja, dentro da arena. Esta arena é luta posterior à abertura (volta pelos Dutos); o primeiro combate, em dupla, fica na saída dos Dutos (`docs/design/gus-abertura.md`, passo 8). |
 | R17 | Corredor-Puzzle | x42..48, y47..51 | 7x5 células exatas do board do Gambito. Bloqueio lógico da progressão. |
 | R18 | Beco da Pichação | x4..20, y47..51 | Branch sudoeste: lore de parede ("Compila com a gente", canon). |
 | R19 | Pátio da FIR | x65..85, y47..51 | Branch sudeste: espaço de patrulha em rota fixa, 2 cover boxes, 1 poste. |
@@ -330,5 +330,5 @@ Limite conhecido da métrica: a grade é fixa e a câmera real segue o jogador, 
 |---|---|---|
 | **DA-1** | Topônimo "Distritos Inferiores" | **Canonizado como sub-local novo** em PLACES.md (borda baixa do Núcleo descendo à charneira da Periferia, engloba a Praça da Compilação e a descida sul). |
 | **DA-2** | Save points | **Entrada (S0) + portão sul.** No traçado novo: spawn (44,3) e vestíbulo (44,57). |
-| **DA-3** | Daemon-Guard (HP144) | **Spawn na arena, ativado pós-Sentinela.** A arena de 23x12 comporta o segundo encontro sem inflar o tutorial. |
+| **DA-3** | Daemon-Guard (HP144) | **Spawn na arena, ativado pós-Sentinela, na volta pelos Dutos (luta posterior à abertura).** A arena de 23x12 comporta o segundo encontro sem inflar o tutorial. |
 

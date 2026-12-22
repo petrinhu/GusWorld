@@ -177,7 +177,7 @@ A página do Cronovisor trata a confissão como suposta, sem detalhar o conteúd
 
 - **C-04 (sem voz):** o Cronovisor mostra imagem, como o visor da própria lenda, que era mudo (§9). Qualquer fala de mestre ou do Joaquim continua em texto. Nenhuma dublagem entra por este caminho.
 - **C-02 (sem gating por barreira dura):** o Cronovisor é opcional, por decisão do líder de 11/10/2026. Ele não barra o caminho principal, e a carta do eco não depende dele (§1).
-- **C-15 (duração e orçamento):** o Cronovisor é mecânica nova, e só entra se couber no orçamento de conteúdo da área onde vive. A missão de pagamento vive na Periferia, e sua execução precisa caber no orçamento dessa área.
+- **C-15 (duração e orçamento):** o Cronovisor é mecânica nova, e só entra se couber no orçamento de conteúdo da área onde vive. A missão de pagamento vive na dungeon das vielas (linha 4 do D66); busca de item não consome coluna (decisão 9).
 
 ## 11. Partição público e cifrado
 

@@ -134,7 +134,7 @@ O que o Yaldabaoth invoca em combate, como magia, são **servos anônimos e desc
 
 ### 6.3 Limite de nomeados por área
 
-Cada nomeado consome conteúdo da área onde vive (GW-29, corte C-15: orçamento de conteúdo por área). Por isso, a proposta é **no máximo dois nomeados por área**, somando combate e presença. A seção 8 respeita esse limite. A Catedrais Neo-Sylvania, por exemplo, tem o Yaldabaoth (que já vaga lá por `demiurgo.md` §4) e um segundo nomeado (SE-6). A área faraday fica sem nomeado, por desenho (seção 8).
+Cada nomeado consome conteúdo da área onde vive (GW-29, corte C-15: orçamento de conteúdo por área). Cada combate nomeado consome 1 encontro da linha da área no D66; o limite de 2 encaixes é regra de desenho deste documento, sem coluna no D66. A seção 8 respeita esse limite. A Catedrais Neo-Sylvania, por exemplo, tem o Yaldabaoth (que já vaga lá por `demiurgo.md` §4) e um segundo nomeado (SE-6). A área faraday fica sem nomeado, por desenho (seção 8).
 
 **Exceção de contagem para o par de irmãos.** Caim e Abel são dois seres, mas um único conjunto de ambiente (seção 8.1). O limite conta **encaixes de ambiente**, e o par ocupa um. Em Distritos Inferiores ficam então dois encaixes: o par de irmãos e SE-3. Esta exceção é de desenho e vai à ratificação do líder junto com a seção 8.1.
 
