@@ -2,9 +2,9 @@
 
 > Parte de [Era 1: Pré-Código (Neo-Sylvania)](../era-1-pre-codigo.md).
 
-O Mestre-Hierofante em exercício Yuri Vyrcátrix-Boroshova validou, em ata vespertina recente, a inclusão deste trecho cronístico no corpo do presente capítulo, sob designação convencional canônica de **Testamento Cronístico da Cronista Terminal**. A designação obedece ao protocolo de transmissão de §9.4 e à linhagem feminina ininterrupta de oito gerações iniciada por Atelaiá Chevalier em -115.
+O Mestre-Hierofante Yuri Vyrcátrix-Boroshova, em exercício na presidência rotativa do conselho de Mestre-Hierofantes, validou, em ata vespertina recente, a inclusão deste trecho cronístico no corpo do presente capítulo, sob designação convencional canônica de **Testamento Cronístico da Cronista Terminal**. A designação obedece ao protocolo de transmissão de §9.4 e à linhagem feminina ininterrupta de oito gerações iniciada por Atelaiá Chevalier em -115.
 
-A observação pedagógica é de Velhusto, predecessor de Yuri em ata anterior: o testamento, composto em três tempos da vida da cronista, condensa em uma única placa a continuidade feminina cronística de oito séculos posteriores ao Êxodo de -720. Vale como peça didática inaugural. Os princípios de §7.3 atravessam o trecho inteiro; quem souber lê-los, lê.
+A observação pedagógica é de Velhusto, que presidiu o conselho na ata anterior à de Yuri: o testamento, composto em três tempos da vida da cronista, condensa em uma única placa a continuidade feminina cronística de oito séculos posteriores ao Êxodo de -720. Vale como peça didática inaugural. Os princípios de §7.3 atravessam o trecho inteiro; quem souber lê-los, lê.
 
 > "A propriedade individual é a configuração originária a partir da qual toda outra propriedade legítima se articula em horizonte temporal cumulativo. O indivíduo, em registro de auto-propriedade, é o ponto de partida do qual derivam por contrato voluntário todas as configurações cooperativas posteriores; é a célula primária que a tradição comparativa preserva como princípio inegociável; é, em formulação reduzida, o que sobrevive depois que os sistemas caem."
 >

@@ -42,9 +42,9 @@
 
 | Sub-beat | Conteúdo |
 |---|---|
-| **Chamado** | Facção pró-modernização da Ordem aceita parceria Sterling. Mestre-Hierofante apoia Bento contra ela. |
+| **Chamado** | Os mestres que restaram da facção pró-modernização, que só existe no papel desde -0.5, aceitam a parceria Sterling, que voltou em forma nova. Mestre-Hierofante apoia Bento contra eles. |
 | **Recusa** | Bento hesita: brigar contra mestres mais velhos viola tradição. Conflito interno. |
-| **Mentor** | [[gus]] aparece como aliado externo improvável. Os dois discutem. Mestre-Hierofante intervém calmamente: "tradição que não admite o novo morre velha." |
+| **Mentor** | [[gus]] aparece como aliado externo improvável. Os dois discutem. Mestre-Hierofante intervém calmamente, com a forma curta da frase que disse ao Bento numa tarde de novembro, no jardim externo da São Camilo: "tradição que não admite o novo morre velha." |
 | **Prova** | Eco dos mortos na catedral menor: contaminação residual do Mestre Garante e dos mestres pró-Sterling, mortos off-screen em -0.5 (P4) pela interferência ressonante da Sterling Corp, que agitou o resíduo dormente do Patch-Zero na Catedral Menor; o registro oficial diz queda em ruína. Bento confronta Patch-Zero canal 3 ("limite do conhecimento"). Cripto-glifos lidos. |
 | **Retorno do arco** | Bento junta-se à party. Conjuro novo: **Cronômetro Ressonante**. Ordem Recursiva oficialmente toma posição anti-Sterling. |
 
@@ -52,7 +52,7 @@
 
 ## Mini-quest pré-recrutamento (disputa de facção home)
 
-Disputa interna da Ordem: facção pró-modernização (3 mestres + adeptos) vs facção tradicionalista (Mestre-Hierofante + Bento + 2 mestres). Bento precisa **provar tecnicamente** que parceria Sterling corrompe o Asmódico em vez de modernizá-lo. Gus ajuda fornecendo análise C-Arcane comparativa.
+Disputa interna da Ordem: o que restou da facção pró-modernização (3 mestres + adeptos), até a plenária que a encerra em ata, vs facção tradicionalista (Mestre-Hierofante + Bento + 2 mestres). Bento precisa **provar tecnicamente** que parceria Sterling corrompe o Asmódico em vez de modernizá-lo. Gus ajuda fornecendo análise C-Arcane comparativa.
 
 ## Mini-quest pós-recrutamento (crise + reflexão)
 

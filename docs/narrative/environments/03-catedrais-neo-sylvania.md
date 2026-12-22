@@ -28,7 +28,7 @@ Cinquenta metros de pé direito, doze pilares de pedra escura cravejados de crip
 
 ### 2.2 Biblioteca Privada do Mestre-Hierofante Velhusto
 
-Sala fechada atrás da nave, dois lances de escada subindo. Estantes de madeira-de-lei encerada. Arcas de cedro lacradas com mecanismos Asmódicos simples. Aqui Velhusto guarda o diário pessoal de Atelaiá Chevalier ([[in-world-docs]] doc 3) e o diário recente de Aldebrando Chevalier (entregue a Bento três meses antes do início do jogo).
+Sala fechada atrás da nave, dois lances de escada subindo. Estantes de madeira-de-lei encerada. Arcas de cedro lacradas com mecanismos Asmódicos simples. Aqui Velhusto guarda o diário pessoal de Atelaiá Chevalier ([[in-world-docs]] doc 3) e a cópia de arquivo do diário recente de Aldebrando Chevalier, feita antes da entrega do original a Bento, três meses antes do início do jogo.
 
 **Função narrativa:** descoberta-chave do arco Bento. Lore-expansão Patch-Zero séculos antes de Sterling.
 **Primeira impressão:** poeira fina suspensa visível em raio de luz oblíquo. Cheiro forte de cedro envelhecido (sugerido por VO Bento: "minha avó cheirava a isto").
@@ -69,7 +69,7 @@ Atrás da nave principal, conjunto de três edifícios baixos em pedra-aparelhad
 | **Vitral em arco-quente (vermelho-vinho)** | Nave principal, ala leste | Reage à temperatura. Cor mais saturada nas horas quentes. Aviso silencioso: vermelho profundo + relojoaria desacelerando = anomalia. |
 | **Tapete cerimonial bordado em latim litúrgico** | Diante do altar | Contém os 40 nomes recitados na Vigília Neo-Sylvania ([[tradicoes-cultura]] §3). Pisar com sapato sujo = ofensa séria. |
 | **Diário de Atelaiá Chevalier (arca de cedro)** | Biblioteca Velhusto | [[in-world-docs]] doc 3. Lacre Asmódico. Bento autoriza abertura. |
-| **Diário de Aldebrando Chevalier (cópia em mãos de Bento)** | Inventário de Bento | Tributo paterno. Bento começou a lê-lo três meses antes do jogo e termina quando o Gus chega à Catedral, no ato 2. Não compartilha conteúdo, mesmo com Gus, sem decisão branching específica. |
+| **Diário de Aldebrando Chevalier (o original, em mãos de Bento)** | Inventário de Bento | Tributo paterno. Bento começou a lê-lo três meses antes do jogo e termina quando o Gus chega à Catedral, no ato 2. Não compartilha conteúdo, mesmo com Gus, sem decisão branching específica. |
 | **Cronômetro de Mestre Ardenia Falke (intacto)** | Vitrine no canto da biblioteca privada | Ardenia desapareceu em -3 quando opôs-se ao saque de São Vargas. Velhusto guarda. Cronômetro continua marcando segundo correto. Quando Gus pergunta sobre isso: "Ela está adiantada de nós em algum lugar." |
 | **Sino mecânico Asmódico (bronze de 2m)** | Capela lateral | Ver landmark 2.3. Computação acústica ao vivo. |
 | **Sementes-relíquia em câmara hermética** | Cripta lateral norte | Banco genético Era 1. Acervo cooperativo Pelicano Branco / Ordem Recursiva. Jaci sabe do banco; visita opcional cross-arc. |
