@@ -125,9 +125,13 @@ Cross-ref: seed `MUNDO-TOPOLOGIA-AREAS` #7 (`docs/design/brainstorm-backlog.md`,
 
 ## 8. Métrica de sucesso
 
-**Time-to-fun ≤ 5 minutos.** Em playtest interno N=3 (Petrus + Gus Dragon + [Iagows](https://github.com/iagows) — time familiar), jogador novo precisa ter executado o core loop completo (scan → compilar → prever → resolver 1 encontro) em até 5 minutos de gameplay real. Se falhar, onboarding é refeito.
+**Meta principal: time-to-fun ≤ 5 minutos, até a primeira dedução que funciona, ainda em casa** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 48). Em playtest interno com os três testadores da família (Petrus, Gus Dragon e [Iagows](https://github.com/iagows)), o jogador novo, sem briefing, precisa chegar em até 5 minutos de gameplay real à primeira dedução que funciona, no quarto do Gus, com o scan nos objetos do quarto e o teste da carta que a abertura já prevê (`gus-abertura.md` §2). A dedução é do jogador: o scan mostra só o que existe, o estado e a silhueta, e o jogo confere só a resposta certa (GW-38). Qual é essa dedução segue em aberto no desenho do beat 1 (`gus-abertura.md` §2, "A BRAINSTORMAR"). Se a meta falhar, o onboarding é refeito (`onboarding-vs.md` §8).
 
-Secundárias (não bloqueantes): "would play again" ≥70%, taxa de conclusão da campanha ≥40% em primeira run.
+**Meta secundária, medida à parte: o primeiro combate.** O tempo até a primeira vitória em combate se registra separado da meta principal e não decide sozinho o refazer do onboarding. Alvo de tempo para o combate: decisão pendente do líder; até lá, só se mede.
+
+Outras secundárias (não bloqueantes): "would play again" ≥70%, taxa de conclusão da campanha ≥40% em primeira run.
+
+Plano de medição: `docs/qa/playtest_plan_vs.md`.
 
 ---
 

@@ -42,7 +42,7 @@ Toda feature do jogo responde: "qual pillar serve?". Não serve = corta.
 ### Mecânicas que servem
 
 - **Active turn-based** sem timer no turno do jogador; **timed inputs opcionais** dão bônus (skipável sem punição).
-- **Wait-mode toggle** (acessibilidade): user pode ligar/desligar pressão temporal.
+- **Modo sem pressa** (acessibilidade; decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 33): com o modo ligado, toda escolha com tempo espera o jogador, inclusive a escolha da carta do Volta entre mana e vida (`TODO.md` P5; `roster-analogos/_EFEITOS-ESCOLHIDOS.md`, linha 14) e o relógio de missão na batalha (`TODO.md` G5 e F4; `mecanicas/missoes-cronometradas.md`); o resto da dificuldade continua igual. O jogador liga e desliga o modo; o estado padrão num jogo novo, se ele muda a qualquer momento ou fica fixo por save (corte `C-06`), e se os timed inputs opcionais da linha acima contam como escolha com tempo são decisões pendentes do líder.
 - **Compilação do Codex** em duas camadas (evolução de pillar 2026-07-16): especiais únicas curadas (só narrativa, protegidas) + comuns num pool bounded que o jogador monta/adquire; deck em campo + mão-loadout, mestria por uso.
 - **Telegrafia condicional**: 1º encontro com inimigo = surpresa. 2º+ = óculos táticos revelam próximo ataque **consumindo recurso** (energia/AP/turno parcial). Vetor do Gambito complementa.
 - **RNG calibrado**: hit/dodge/crit com % visível; Gambito permite forçar re-roll ou cancelar; RNG **decai com knowledge** (Knowledge Progression).

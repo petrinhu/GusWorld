@@ -22,6 +22,10 @@ Uma missão de **aventura/exploração** (fora do core de combate): o player tem
   Fora da batalha o relógio corre em **todos** os modos — a missão é cronometrada nos quatro. O que muda é só o que acontece quando o combate começa.
 
   **Custo assumido, nomeado em vez de silenciado:** no Fácil e no Médio, "encarar um inimigo custa tempo real" deixa de valer, e com ele o incentivo de desviar das lutas. A intenção original do Gus Dragon sobrevive nos dois modos superiores. Foi troca consciente: o Pilar 1 protege o jogador default, e o desafio de rota continua existindo pela distância e pelos atalhos, que não dependem do relógio correr na batalha.
+
+- **Modo sem pressa** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 33; regra geral em `docs/design/pillars.md`, Pilar 1): com o modo ligado, o relógio de missão na batalha espera o jogador em qualquer dificuldade, e o resto da dificuldade continua igual. Na tabela acima, isso só muda o Difícil e o Hardcore, porque o Fácil e o Médio já congelam o relógio na batalha. Fora da batalha o relógio corre como na tabela, nos quatro modos, com ou sem o modo ligado, porque a decisão nomeia só o relógio na batalha; a consequência de falhar e o prazo de cada dificuldade também não mudam.
+
+  **Custo assumido:** no Difícil e no Hardcore com o modo ligado, "encarar um inimigo custa tempo real" deixa de valer, como já acontece no Fácil e no Médio; o desafio de rota continua pela distância e pelos atalhos.
 - **Desafio central = planejar a ROTA** (não reflexo). Há atalhos e caminhos a descobrir; o mérito é **achar a rota eficiente** (e talvez usar itens/cartas de mobilidade), não ter só dedo rápido. **Alinha o Pillar 4** (o Gus vence pensando). O relógio-corre-sempre reforça isso: a rota ótima desvia das lutas.
 - **Consequência de falhar (tempo esgotado) por dificuldade:**
   - **Fácil:** igual ao Médio (só perde o bônus, completa).
@@ -34,4 +38,8 @@ Uma missão de **aventura/exploração** (fora do core de combate): o player tem
 - Números: X minutos, margem de folga, tamanho da rota → `economy-designer`/balance.
 - Se há missões cronometradas recorrentes ou é um tipo pontual; onde a primeira aparece.
 
-Ponteiro (GW-30): `TODO.md` item `F4` (o item que governa este documento inteiro; aceite final ainda não fechado).
+Ponteiro (GW-30): `TODO.md` item `F4` (o item que governa este documento inteiro; aceite final ainda não fechado); o modo sem pressa, `TODO.md` item `D71`.
+
+---
+
+**Última revisão:** 22/12/2026, item `D71`: o relógio de missão na batalha espera o jogador com o modo sem pressa ligado, pela decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 33).
