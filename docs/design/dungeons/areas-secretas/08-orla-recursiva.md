@@ -12,8 +12,9 @@
 
 Verbo: ler a regra recursiva do espaço para não se perder, o labirinto mais "matemático" do
 jogo. As 5 áreas exploram a MESMA ideia (repetição em escala) em pontos diferentes: quebra de
-padrão, simetria espelhada, e alcance de Scan em escala maior; o tipo de leitura espacial que só
-um labirinto pode pedir sem soar arbitrário.
+padrão, simetria espelhada, e a repetição em escala maior que entra no alcance de Scan a partir
+de onde a party está; o tipo de leitura espacial que só um labirinto pode pedir sem soar
+arbitrário.
 
 ## Área secreta A: A sala pequena demais
 
@@ -60,9 +61,12 @@ o tema de que padrão perfeito é ilusão, mesmo aqui.
 **Pista:** um trecho do labirinto se dobra sobre si mesmo, a mesma auto-similaridade que rege toda
 a Orla: um ponto do caminho já andado fica, na grade, à distância mínima de um braço do labirinto
 que o jogador ainda NÃO percorreu, embora a rota a pé até esse braço exija um desvio longo,
-contornando a dobra inteira. Dali, o alcance de Scan que o jogador já tem (Óculos Táticos
-captando, Matriz Ortodôntica amplificando — o mesmo raio de sempre, upgradável como em qualquer
-outro lugar do jogo) já cobre esse braço distante, e os ícones de nó revelados no HUD, um a um,
+contornando a dobra inteira. Parada nesse ponto, no mesmo plano do resto da grade, a party já
+tem o braço distante dentro do alcance de Scan que o jogador já tem (Óculos Táticos captando,
+Matriz Ortodôntica ampliando o raio; o mesmo raio de sempre, upgradável como em qualquer outro
+lugar do jogo). A revelação acontece porque a party entrou nesse alcance a partir de onde está,
+a mesma revelação por alcance do aparelho que vale no resto do jogo, sem câmera elevada, sem
+vista de cima e sem sistema novo; e os ícones de nó revelados no HUD, um a um,
 caem na mesma disposição de ramificação já vista no trecho percorrido até ali: a Orla se
 repetindo em escala maior, à frente e não atrás.
 
