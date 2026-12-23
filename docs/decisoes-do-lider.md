@@ -3056,3 +3056,19 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - As seis falas do Seu Bertoldo em inglês **aprovadas** (provisórias até o polimento de voz).
 - As cinco chaves na voz do Gus seguem vazias para o líder.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:45 -0300 | Revisão geral antes do código
+- Ordem: revisar a economia (todos os valores, **sem simulação**, com busca na web se preciso) e a arquitetura, os paradigmas e a parte técnica, com o modelo fable, e trazer o que precisa ser decidido em linguagem simples, sem códigos.
+- Stack **fixado**: C++23, GlintFx e o fazedor de mapas, ainda em elaboração.
+- Nada do que existe nem do planejamento fica **sem revisão** antes do código.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:47 -0300 | Como revisar antes do código
+- As revisões restantes rodam **sempre no modelo fable**, com o agente bigtech mais adequado a cada tema, **nunca agente genérico**.
+- Decidiu: o líder.
