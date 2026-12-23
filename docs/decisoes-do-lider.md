@@ -4019,3 +4019,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Licença dos assets: uma frase sobre a licença aberta do que foi publicado até 31/07/2026.
 - Quatro imagens de extensão de terceiro: **ficam**, com origem e licença verdadeiras declaradas.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 18:53 -0300 | Aviso de ficção e idiomas, itens 1 a 3
+- Aviso de ficção: atualizar os dois trechos (sem nome real e sem foto).
+- Texto por área, com o inglês logo após o português de cada cena; a área só fecha com os dois.
+- Falas do Gus em inglês: redator propõe, líder aprova em lotes por cena (assinatura uma a uma); sem aprovação, aparece o português.
+- Primeira fatia: **o redator propõe também as falas novas do Gus**, e o líder aprova.
+- Decidiu: o líder.
