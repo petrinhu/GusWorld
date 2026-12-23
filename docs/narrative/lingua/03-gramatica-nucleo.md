@@ -79,7 +79,6 @@ Posposto ao nome (como em portugues e Sindarin) e sofre lenicao. Ex.: *dragna vy
 Para possuidor explicito, usa-se o genitivo com *en*: *sylva en Gus* (a floresta do Gus).
 
 ## Itens abertos (proxima etapa)
-- ~~Colisao de lenicao (cale->gala vs raiz gala): fechar regra de desambiguacao.~~ RESOLVIDA 2026-07-12: a raiz 11 foi trocada de *gala-* para *eryn-* (vogal-inicial, correcao canonica por conflito com palavrao pt-br); como raizes vogal-iniciais nao sofrem lenicao de consoante inicial, a colisao cale->gala vs raiz gala deixou de existir.
 - Tabelas completas das mutacoes nasal e mista.
 - Pronomes pessoais e possessivos.
 - Deriva historica Era 1 -> Era 3 (como o Sylvarin puro virou substrato no portugues do jogo).

@@ -44,13 +44,3 @@ o código do GusWorld nasce do zero, sempre assentado sobre o GlintFx (LEI ZERO,
   próprio líder do `gusworld_legacy` em 25/08/2026, verbatim, ainda sem reconferência contra as leis
   vigentes. Cita arquivo de código do projeto anterior que não existe aqui (GW-01).
 - `adr/` — **13 ADRs vivos**, numerados `001` a `025` com **doze números aposentados** que não se reaproveitam; a lista dos aposentados está em `adr/_INDEX.md`.
-
-## Varredura de 25/08/2026, resolvida em `G21` (28/08/2026)
-
-A varredura de 25/08/2026 achou quatro ADRs (`ADR-004`, `ADR-006`, `ADR-007`, `ADR-021`) com
-decisão que uma lei posterior já tinha revogado, sem marcador de superação no próprio documento.
-O líder decidiu (verbatim: *"edite e deixe apenas as partes vivas. O que não tiver mais nada vivo,
-apague"*) e cada um foi tratado pelo que tinha: `ADR-004` e `ADR-006` foram editados, mantendo só
-o que segue vigente; `ADR-007` foi editado, mantendo só as camadas do save que não dependiam do
-JSON banido pela GW-18; `ADR-021` não tinha nada vivo fora do que a GW-08 já cobre e foi apagado
-(listado em `adr/_INDEX.md`, seção "Não presentes"). Detalhe por ADR em `adr/_INDEX.md`.

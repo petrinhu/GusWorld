@@ -843,7 +843,7 @@ Duas camadas que se combinam:
 
 ## 15. Pirataria alcança ESPECIAL e SUPER (decisão do líder, 25/08/2026)
 
-> **Revoga o que bloqueava isto:** os cortes **C-03** e **C-13** da GW-29 (`GODS_LAWS.md`) foram revogados nesta data. O GusWorld TEM crafting, e ele alcança as cartas — inclusive ESPECIAL e SUPER, sob a forma de **cópia pirata**. As ORIGINAIS continuam fora de alcance de qualquer bancada: só progresso narrativo (`cartas-technomagik.md` §2.3-2.4).
+> O GusWorld TEM crafting, e ele alcança as cartas — inclusive ESPECIAL e SUPER, sob a forma de **cópia pirata**. As ORIGINAIS continuam fora de alcance de qualquer bancada: só progresso narrativo (`cartas-technomagik.md` §2.3-2.4).
 
 ### 15.1 O que pode ser craftado, e o que nunca pode
 

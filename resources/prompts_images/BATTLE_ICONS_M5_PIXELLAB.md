@@ -6,7 +6,7 @@
 
 **Cross-ref canon:** `docs/art/vfx-combate-familias.md` (cores e assinaturas por familia, decisao do criador 2026-06-24), `docs/art/style-guide.md` (leitura pixel-art, cel-shading, paleta), `docs/design/mecanicas/battle-screen.md` (HUD de combate), `docs/design/mecanicas/combat.md` paragrafo 6 (as 5 familias).
 
-**Nota de cor (importante):** estes icones seguem o canon NOVO. Os prompts antigos em `runic_cards/` usavam violeta para o Sonico; foi SUPERADO. Cores travadas: Eletrico cyan, Bioquimico verde, Sonico AZUL-COBALTO (nao violeta), Cinetico latao, Criptografico violeta.
+**Nota de cor (importante):** estes icones seguem o canon NOVO. Cores travadas: Eletrico cyan, Bioquimico verde, Sonico AZUL-COBALTO (nao violeta), Cinetico latao, Criptografico violeta.
 
 **Convencao de escrita:** prompts em ingles (lingua do gerador). Notas em pt-br. ZERO em-dash e en-dash neste arquivo: usa hifen, virgula, parenteses, dois-pontos.
 

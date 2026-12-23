@@ -579,10 +579,10 @@ on_cast_precondition_passed(card_instance, ctx):
 | AMB-04 | Logic Bomb: inverte o efeito (dano no caster) ou anula (carta falha)? | §4.1.1 |
 | AMB-05 | Zip-bomb: qual dos 3 desfechos do doc-fonte é o real (memória/deck/bateria)? Proposta = memória (Silence-like) | §4.1.3 |
 | AMB-06 | Magnitude do viés de targeting do Backdoor na IA; se também vaza o Gambito-Prever do jogador pro inimigo | §4.2 |
-| AMB-07 | ~~Distribuição de probabilidade ENTRE os tipos de payload dado que infectou~~ **RESOLVIDA 2026-07-20: ponderado por classe, `economy-designer`, ver §5.1 / `cartas-numeros` §3a** | §5.1 |
+| AMB-07 | **RESOLVIDA 2026-07-20: ponderado por classe, `economy-designer`, ver §5.1 / `cartas-numeros` §3a** | §5.1 |
 | AMB-08 | Conteúdo exato do "efeito ruim" do backfire do urandom pirata | §7.2 |
 | AMB-09 | Pool vazio no urandom (sorteou faixa sem carta correspondente na coleção): dissipa ou cai pra faixa vizinha? | §7.2 |
-| AMB-10 | ~~urandom: o lado do alvo é sorteado independente do efeito, ou segue o alvo natural?~~ **RESOLVIDA 2026-07-18 (líder): independente do efeito, caótico, ver §7.2** | §7.2 |
+| AMB-10 | **RESOLVIDA 2026-07-18 (líder): independente do efeito, caótico, ver §7.2** | §7.2 |
 | AMB-11 | Skip do adware após 3ª exposição na sessão: adotar? Onde mora o contador? | §9 |
 | AMB-12 | Jogador pode cancelar durante a sequência de adware? | §9 |
 | AMB-T1 | **RESOLVIDA 2026-07-19 (líder): a falha de cura vira SUCATA, ver §6** | §6 |

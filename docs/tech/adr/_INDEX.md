@@ -9,8 +9,7 @@ Os ADRs do `gusworld_legacy`, trazidos verbatim. O código que eles descrevem n�
 (GW-01: código nasce do zero). O que cada bullet registra é **o que sobrevive** — decisão, padrão ou
 lição — e não a stack morta em que cada um foi escrito.
 
-- `ADR-001` — pausa do deep-lore como gating de engenharia. Morto: a instalação da engine antiga
-  que o ADR desbloqueava. O princípio "lore não bloqueia código, puxe sob demanda" foi trazido
+- `ADR-001` — pausa do deep-lore como gating de engenharia. O princípio "lore não bloqueia código, puxe sob demanda" foi trazido
   para outro lugar em 01/09/2026, por decisão do líder: é a `GW-36` de `../../../GODS_LAWS.md`.
 - `ADR-004` — contrato do `EnvironmentModifier` (ambientes de combate: terreno×clima×período,
   `multAmbiente`). A implementação antiga morreu; o conteúdo de fórmula já vive, atualizado, em
