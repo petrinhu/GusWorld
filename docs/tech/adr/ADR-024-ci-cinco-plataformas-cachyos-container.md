@@ -186,8 +186,10 @@ o custo de o CI ficar vermelho por mudança da distro é o que a GW-09 aceita.
 **Negativas / aceitas como custo:**
 - Toda imagem da matriz é tag móvel (`:latest`): uma falha de CI pode vir de
   mudança upstream da distro, não do GusWorld. Mesmo custo que o GlintFx já
-  paga hoje; mitigado por `fail-fast: false` na matriz, para que uma falha
-  numa entrada não esconda o resultado das outras.
+  paga hoje. A matriz usa `fail-fast: true` (L-35, 23/12/2026: parar na
+  primeira falha), então uma entrada vermelha cancela as outras; depois de
+  confirmar no log que a falha é de ambiente, `gh run rerun --failed <id>`
+  roda de novo só as entradas que falharam.
 - Container Linux não cobre teste de superfície gráfica real (janela,
   input): irrelevante hoje, porque a camada `present/` ainda não nasceu; ela
   tem só o marcador da espinha, desligado por padrão (GW-06, GW-27). Fica

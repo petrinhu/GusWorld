@@ -1,0 +1,40 @@
+# SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Privacy gate of TODO item C15 (GW-25): a clean clone, with no git-crypt key and no
+# git-crypt filter config, must receive every encrypted area as ciphertext. The logic
+# lives in tools/ci/git_crypt/ (selftest.sh, check.sh); this file only orchestrates.
+# The self-test runs first, so a check that cannot go red fails before it can pass.
+#
+# L-35: this workflow has NO path filter and runs on every push, text included, because
+# a plaintext leak into an encrypted area is a text change. It used to be a step of
+# build.yml, which is now filtered to code, build and CI. No concurrency block on
+# purpose: a later push must never cancel a privacy run.
+#
+# The runner is bare ubuntu-latest: the check needs only bash and git, and
+# actions/checkout makes a real git clone there.
+name: Áreas cifradas
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  git-crypt:
+    name: As areas cifradas chegam como texto cifrado num clone limpo
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: git-crypt areas arrive as ciphertext (C15)
+        run: |
+          set -eu -o pipefail
+          bash tools/ci/git_crypt/selftest.sh
+          bash tools/ci/git_crypt/check.sh "$GITHUB_WORKSPACE"

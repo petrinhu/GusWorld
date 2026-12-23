@@ -149,12 +149,8 @@ on:
 permissions:
   contents: read
 
-# L-35: a new push on the same branch cancels the old run of THIS workflow.
-# The group carries the workflow name, so the workflows of one push never cancel
-# each other. No deploy runs here, so nothing in progress is lost.
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+# No concurrency block on purpose: a later push must never cancel a secret or
+# privacy run, so every pushed commit keeps its own verdict.
 
 jobs:
   gitleaks:
