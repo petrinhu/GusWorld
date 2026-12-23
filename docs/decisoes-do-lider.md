@@ -3437,3 +3437,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Dois públicos nomeados, nunca "para crianças".
 - Lançamento por duas portas: Steam e download direto.
 - Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 15:08 -0300 | Regras da casa e idade 14
+- Emendar a lei das perguntas com a delegação aos diretores (texto mostrado e argumento contrário dado).
+- Antes da ratificação, só conserto simples vale (linha, contagem, ortografia); história, números, regras e leis esperam o líder. Entra na mesma emenda.
+- Morte do Dante volta para a cena, calada: câmera na mãe no tiro, ele entrega o cordão, sem ferida (substitui o "fora de cena" das 12h09; "executar" continua fora).
+- Decidiu: o líder.
+- Página da loja: só abre quando a missão de abertura for aceita pelos três testadores, com capturas reais; marca antes. Decidiu: o líder.
