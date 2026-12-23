@@ -3841,3 +3841,15 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 16:58 -0300 | Ratificação J2-06 a J2-11, J3-01 a J3-08 e J3-10
 - Todos aprovados.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 17:14 -0300 | Ratificação J3-09, J3-11 a J3-14
+- J3-09, J3-11, J3-13, J3-14: aprovados.
+- J3-12, item a item: aceitos os descartes de datas, nota de julho, frases que não saem (viram pergunta própria), três faces do Dee e textos sem acentos.
+- Reaberto, Ferrovelhos: o texto passa a dizer que o mercado negro fica em outro lugar.
+- Reaberto, datas: um só formato nos documentos, AAAA-MM-DD.
+- Reaberto, passivas: números provisórios 1 (ficar ligada) e 3 (agir), ajustados na medição.
+- Reaberto, Óxido (ideia de Gus Dragon): demora a compilar, sobras de build, muitas libs e a zoeira do coletor de lixo, com correção. Diálogo aprovado: Iara: "Travou. Deve ser o coletor de lixo." Linda: "Rust não tem coletor. Cada coisa tem um dono; o dono saiu, a coisa vai pro lixo na hora. Quem confere é o compilador, por isso ele demora."
+- Decidiu: o líder.
