@@ -1258,6 +1258,8 @@ Com alguma reserva, e em tom contemplativo, falo do **rigor formal diante da org
 
 **Iremar Berenger-Velho, ancião da Família Berenger, remetente, com respeito.**
 
+*[Anotação editorial Verônica, -45]: Minha avó escreveu à Família Berenger pelo nome do pioneiro de -720, como se escreve a uma casa. Quem respondeu assinou com o mesmo nome, mas a letra não é de ancião: é a do Iremar Berenger que, cinco anos depois, assinaria a Pythia, então aprendiz no Conservatório, e a promessa de que a carta fala é o trabalho do próprio moço. Minha avó não registra se percebeu.*
+
 **Carta VI, -95. De Atelaiá Chevalier para Anhuera Vanderbist. No ano canônico da publicação da Pythia. Idade canon Atelaiá: 52 anos.**
 
 Escrevo à pena, em pergaminho canon, hoje, terceiro dia do oitavo mês do ano canônico -95, a Anhuera Vanderbist, co-autora da Pythia ao lado de Iremar Berenger, o outro co-autor.
