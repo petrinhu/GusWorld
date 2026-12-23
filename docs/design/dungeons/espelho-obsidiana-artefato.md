@@ -118,8 +118,7 @@ público). Ele não cobre, porque pertence à metade cifrada:
   jogador. **Não é DDA. Cabe.**
 - **C-15** (cerca de escopo no orçamento da área ou da dungeon onde a coisa vive): o artefato é
   item, consome zero coluna (§7 regra 4, `docs/design/orcamento-de-conteudo.md`), linha 12, a Kola-SG3-12262
-  (`D21`), cujo teto segue pendente
-  (triagem D66 de 22/12/2026, a ratificar).
+  (`D21`), cujos tetos foram fixados em 23/12/2026.
 - Nenhum outro corte é tocado por este documento.
 
 ## 6. Handoff

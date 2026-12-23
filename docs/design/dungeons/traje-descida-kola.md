@@ -149,7 +149,7 @@ tem item próprio na tabela de pendências, `D30` — editar os três agora seri
   por performance do jogador. **Cabe.**
 - **C-15** (cerca de escopo no orçamento da área ou da dungeon onde a coisa vive): o traje é
   item, consome zero coluna (§7 regra 4, `docs/design/orcamento-de-conteudo.md`), linha 12, a Kola-SG3-12262,
-  cujo teto segue pendente (triagem D66 de 22/12/2026, a ratificar).
+  cujos tetos foram fixados em 23/12/2026.
 - Nenhum outro corte é tocado.
 
 ## 9. Handoff

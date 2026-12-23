@@ -95,7 +95,7 @@ Eu te amo. Cuida do Cauã onde tu tá.
 ## Documento 3 — Diário pessoal de Atelaiá Chevalier (fragmento)
 
 **Tipo:** entrada de diário pessoal manuscrito. Latim litúrgico misturado a português arcaico.
-**Autor:** Atelaiá Chevalier (ancestral direto de [[bento-requiem]], 6 gerações antes; mestre-codificador formal do Asmódico).
+**Autor:** Atelaiá Chevalier (ancestral direto de [[bento-requiem]], 6 gerações antes no registro da Ordem; mestre-codificador formal do Asmódico).
 **Data:** ano -80.
 **Onde se encontra:** arca de cedro na biblioteca privada do Mestre-Hierofante Velhusto, Catedral Principal de Neo-Sylvania. Bento entrega a Gus durante arco Bento (sub-beat Sho).
 **Função:** confirmação canônica de que Patch-Zero (ou ancestral dele) existe há séculos. Foreshadow do "limite do conhecimento" (Pillar 2).

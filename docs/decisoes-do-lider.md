@@ -2925,3 +2925,33 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - T3: **defesa 5**.
 - T4: **velocidade 8**.
 - Tudo como ponto de partida PLAYTEST. Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:13 -0300 | Torre do Dante, T5 a T8
+- T5: entra no relógio **como quem acabou de agir**.
+- T6: a vez da torre **não conta** para fechar a rodada.
+- T7: a vez é **automática**, no alvo escolhido ao plantar.
+- T8: o inimigo a mira **pelo perfil de cada tipo**.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:18 -0300 | Torre do Dante, T9 a T12
+- T9: plantar a torre **não refaz** a mira já mostrada.
+- T10: cartas de aliado **não** alcançam a torre.
+- T11: a torre **não conta** na regra do Firewall em todos.
+- T12: dos efeitos, **apenas a lentidão** pega na torre (verbatim: "apenas lentidão").
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:24 -0300 | Torre do Dante, T13 a T15 e dano do tiro (ideias do Gus Dragon)
+- T13, verbatim: "se tornam explosão local de força proporcional aos tiros que faltavam, causando dano aos dois lados da batalha, mas com força de 0,5 sobre esse dano ou o que for melhor. Calcular a economia disso (Gus Dragon)".
+- T14, verbatim: "Gus dragon: se ele morreu antes da torre atirar ela atira no turno. Mas se ele morreu depois da torre ter atirado no turno, ela cai."
+- T15: **uma torre por vez** no lado da party; a nova substitui a anterior.
+- Dano do tiro, verbatim: "Dano fixo se for baixo ou dano normal se for proporcional (gus dragon)".
+- Decidiu: o líder.

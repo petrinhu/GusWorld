@@ -315,10 +315,10 @@ Camada distinta das 13 dungeons (§4) e dos lugares secretos (§5): eventos ou e
 
 **Membros conhecidos desta categoria, hoje:**
 
-1. Os **19 interiores dos mestres do Codex** (§6, cada um com 1 puzzle + diálogo do Tavus-Eco); o vigésimo mestre, o Euler, não tem interior, porque a missão dele é a dungeon das vielas da Periferia.
+1. Os **20 interiores dos mestres do Codex** (§6, cada um com 1 puzzle + diálogo do Tavus-Eco).
 2. O **ritual do Núcleo Mandelbrot**, clímax do arco Jaci na Selve Profunda (`docs/narrative/deep/settings/08-selve-profunda.md` §4, "Climax na penetração ritual do Núcleo Mandelbrot"; sequência com a Kola-SG3-12262 fixada pelo líder em 05/09/2026, ver `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` §7). É um evento (a decisão de ending entre três rotas, Bronze/Prata/Ouro), não uma dungeon navegável: cabe no critério acima.
 3. A **Caverna dos Perdidos** (Selve Sombria, reveal do Dante; `PLACES.md:91`) (triagem D66 de 22/12/2026, ratificada pelo líder em 22/12/2026).
-4. A **Biblioteca Cintilante** (Selve Profunda, parada de um beat só da cadeia da Kola, onde o disco de ouro é autenticado; só o primeiro dos 3 níveis abre ao jogador, e os dois de baixo seguem selados; `PLACES.md:127`) (decisão do C-level de 22/12/2026, a ratificar).
+4. A **Biblioteca Cintilante** (Selve Profunda, parada de um beat só da cadeia da Kola, onde o disco de ouro é autenticado; só o primeiro dos 3 níveis abre ao jogador, e os dois de baixo seguem selados; `PLACES.md:127`) (decisão do C-level de 22/12/2026, ratificada pelo líder em 23/12/2026).
 
 **Efeito no orçamento:** nenhum membro desta categoria consome slot do total fechado de 13 dungeons do §4. A Selve Profunda mantém o orçamento de 1 dungeon (a Kola-SG3-12262) intacto mesmo hospedando também o ritual do Núcleo Mandelbrot: as duas coisas grandes da área não competem pelo mesmo slot porque só uma delas é dungeon.
 
@@ -351,10 +351,10 @@ Hubs populados (cheias) têm poucos/zero; os ermos concentram (Zona do Silêncio
 
 ## 6. Interiores dos 20 mestres do Codex (superfície, não-bloqueantes)
 
-**Decisão do criador (2026-07-12):** cada um dos **20 mestres do Codex** (as 20 figuras históricas; Tusk é o capstone à parte) tem sua **área especial própria** (todos menos o Euler, cuja missão é a dungeon das vielas da Periferia, decisão do líder de 12/09/2026) — mas na **SUPERFÍCIE**, como **interior de casa / prédio / construção**, **NÃO bloqueante de passagem** (coerente com gdd §7.1). O jogador entra, resolve a missão/puzzle do mestre e, com o rádio do padre Landell já sintonizado no artefato, encontra o **Tavus-Eco** (o self compilado do mestre) e **ganha a carta** dele (cross-ref `technomagik.md` Tavus-Eco + AMB-24 + `MESTRES-TAVUS-ECO-ENCONTRO` + cartas especiais `cartas-technomagik.md`).
+**Decisão do criador (2026-07-12):** cada um dos **20 mestres do Codex** (as 20 figuras históricas; Tusk é o capstone à parte) tem sua **área especial própria** (o Euler também, decisão do líder de 23/12/2026; a carta dele segue saindo da dungeon das vielas da Periferia, decisão do líder de 12/09/2026) — mas na **SUPERFÍCIE**, como **interior de casa / prédio / construção**, **NÃO bloqueante de passagem** (coerente com gdd §7.1). O jogador entra, resolve a missão/puzzle do mestre e, com o rádio do padre Landell já sintonizado no artefato, encontra o **Tavus-Eco** (o self compilado do mestre) e **ganha a carta** dele (cross-ref `technomagik.md` Tavus-Eco + AMB-24 + `MESTRES-TAVUS-ECO-ENCONTRO` + cartas especiais `cartas-technomagik.md`).
 
 - Camada **distinta** das 13 dungeons e dos lugares secretos: são espaços-interiores de missão, não dungeons de exploração — critério completo e segundo membro da categoria (o ritual do Núcleo Mandelbrot) em §4.2.
-- **Custo:** MÉDIO no agregado (19 interiores), mas cada um é barato (interior + 1 puzzle + diálogo do Tavus-Eco); reusa moldura de puzzle e o mecanismo Tavus-Eco. Escala com o roster já desenhado.
+- **Custo:** MÉDIO no agregado (20 interiores), mas cada um é barato (interior + 1 puzzle + diálogo do Tavus-Eco); reusa moldura de puzzle e o mecanismo Tavus-Eco. Escala com o roster já desenhado.
 
 **Mapeamento TEMÁTICO POR CAMPO (criador, 2026-07-12):** cada área vira um "campus" de um campo — coerente, memorável e diegeticamente didático (o jogador aprende o campo pelo lugar). Os 10 mestres com lugar canônico seguem o canon; os 10 sem-lugar foram agrupados por campo. (Fonte da pesquisa de lugar: leitura do roster, 2026-07-12.)
 
@@ -367,7 +367,7 @@ Hubs populados (cheias) têm poucos/zero; os ermos concentram (Zona do Silêncio
 | **Catedrais Neo-Sylvania** — ciência sagrada da Era 1 | Giordano Bruno · John Dee · Pythagoras · Newton | Bruno/Dee canon Era 1; Pythagoras Era 1; Newton = eco Catedral Atelaiá |
 | **Orla Recursiva** — geometria fractal | Mandelbrot | canon (borda da Orla, Rio Verdor; eco Núcleo Mandelbrot na Selve Profunda) |
 
-Notas: (a) 6 das 13 áreas hospedam os interiores (as demais não têm mestre — concentração temática, ok); (b) **flag de canon a resolver:** o roster trata "Periferia Industrial" = "Ferrovelhos" (glossário lore-bible), mas o mapa atual os separa — decidir depois se Ferrovelhos é sub-distrito da Periferia ou área própria; (c) o Núcleo (5), as Catedrais e os Ferrovelhos (4), e os Dutos (3) e a Periferia (2, mais o Euler nas vielas) são densos de interiores, coerente com serem campi.
+Notas: (a) 6 das 13 áreas hospedam os interiores (as demais não têm mestre — concentração temática, ok); (b) **flag de canon a resolver:** o roster trata "Periferia Industrial" = "Ferrovelhos" (glossário lore-bible), mas o mapa atual os separa — decidir depois se Ferrovelhos é sub-distrito da Periferia ou área própria; (c) o Núcleo (5), as Catedrais e os Ferrovelhos (4), e os Dutos e a Periferia (3) são densos de interiores, coerente com serem campi.
 
 ## 7. Ecossistemas por área + contraste Pillar 5 (criador, 2026-07-12)
 

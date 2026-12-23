@@ -287,8 +287,8 @@ Nenhum corte é contradito por esta dungeon; um consome orçamento, sem violar:
   início, consistente com `mundo-topologia.md:13`. **Cabe.**
 - **C-15 (cerca de escopo no orçamento de cada área e de cada dungeon, sem duração em horas):** a
   cadeia (duas dungeons, uma missão de fabricação de item, uma parada obrigatória de biblioteca)
-  consome as linhas 2 e 12 do D66 (`docs/design/orcamento-de-conteudo.md` §3), com o teto da
-  linha 12 ainda pendente (triagem D66 de 22/12/2026, a ratificar). **Consome orçamento, não
+  consome as linhas 2 e 12 do D66 (`docs/design/orcamento-de-conteudo.md` §3), com os tetos da
+  linha 12 fixados em 23/12/2026. **Consome orçamento, não
   contradiz.**
 - Nenhum outro corte é tocado.
 

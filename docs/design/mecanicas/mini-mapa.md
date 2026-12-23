@@ -79,7 +79,7 @@ O fog distante **não é nuvem**: é **ruído de imagem corrompida** — pixels 
 
 Depois de compilar o repositório (missão 2), aparecem no mapa:
 - **Sempre:** party; entradas/saídas entre áreas; objetivo atual; **save points / zonas PEM-Faraday**.
-- **Pontos de interesse JÁ descobertos:** dungeons, os 19 interiores de mestre, atalhos (pontes do Euler).
+- **Pontos de interesse JÁ descobertos:** dungeons, os 20 interiores de mestre, atalhos (pontes do Euler).
 - **Segredos "?" — EARNED:** um "?" só aparece num local quando **uma carta/poder/NPC avisa** que há algo ali (ex.: cartas-lente Turing/Dee/Bastiat). NÃO há "?" de todos os segredos por padrão. Ao descobrir, o "?" some. Sinergia com as cartas-lente.
 - **Missões (principal/paralela):** **glow neon** ao redor da **área próxima** do objetivo, **sem** o local exato.
 - **Config:** o jogador escolhe o que aparece no mini-mapa, mas **NUNCA** há opção de ligar TODOS os segredos (sem cheat "revelar tudo").
@@ -116,7 +116,7 @@ O **efeito PEM das dungeons** (que já bloqueia save, `save-por-local.md`) **TAM
 
 Fios VISUAIS resolvidos 2026-07-14: mapa-TAB dois níveis (§1); mini-mapa de canto norte-fixo (§1); transição do glitch = de-glitch "compilar" ~0.5s (§3); ícones = glífos tech minimalistas (§4); persistência no save (§7.5).
 
-Fios das 3 MISSÕES resolvidos 2026-07-14: lotação (M1 Ferrovelhos / M2 Zona do Silêncio / M3 Montadora, §0) + coração de cada (§0.2) + **reconciliação 13-vs-14 dungeons** (RESOLVIDA — missões do mini-mapa = repositórios leves fora das 13 principais, ver §0). Resta: puzzle fino de cada, NPCs envolvidos, blocking.
+Fios das 3 MISSÕES resolvidos 2026-07-14: lotação (M1 Ferrovelhos / M2 Zona do Silêncio / M3 filial da Montadora nos Ferrovelhos, §0) + coração de cada (§0.2) + **reconciliação 13-vs-14 dungeons** (RESOLVIDA — missões do mini-mapa = repositórios leves fora das 13 principais, ver §0). Resta: puzzle fino de cada, NPCs envolvidos, blocking.
 
 Restam:
 - O **repositório perdido** + **loot** como mecânica geral (o que é, como se compila; tipos+valores de hardware; inventário de códigos/algoritmos: quantos, quais, nomes, efeitos).
