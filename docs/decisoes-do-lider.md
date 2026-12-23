@@ -558,3 +558,9 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Verbatim: "Clevel decide as incongruências: dele pelo melhor plot twist, mais mistério e diversão. Nunca pelo mais simples!"
 - Regra: o C-level do tema decide cada incongruência pela saída de melhor plot twist, mais mistério e mais diversão. A saída mais simples, de só trocar um número ou um nome para os textos baterem, não é critério.
 - Decidiu: líder
+
+### 22/12/2026 23:01 -0300 | Quem decide o quê nas incongruências: Gus, Pyotor e Yakov são do líder | ordem do líder
+- Data: 22/12/2026 23:01 -0300
+- Verbatim: "Se o clevel não conseguir, pode me perguntar. Tudo que envolva Gus, Pyotor e Yakov me pergunte diretamente!"
+- Regra: o C-level decide as demais incongruências e, quando não conseguir, a pergunta sobe ao líder. Tudo que envolva Gus, Pyotor ou Yakov vai direto ao líder, sem decisão de C-level.
+- Decidiu: líder
