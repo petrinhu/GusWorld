@@ -3501,3 +3501,23 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Depois da traição o humor some e volta por um companheiro.
 - Falas suavizadas dos códigos continuam.
 - Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 15:20 -0300 | Telas e controles, itens 1 a 4
+- Setas, uma tecla de ação e uma de voltar; o resto pelo menu; atalhos opcionais.
+- Lista escrita das telas da primeira fatia já.
+- Scan: os óculos destacam e a ação lê.
+- Pistas numa página do Diário; a dedução se entrega agindo.
+- Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 15:23 -0300 | Telas e controles, itens 7 a 10
+- Saves: **perfil de jogador separado, cada um com um automático e 5 manuais**.
+- Salva sozinho por acontecimento, com sinal.
+- A saída diz onde e há quanto tempo foi o último save.
+- As teclas moram na máquina; o aviso some.
+- Decidiu: o líder.
