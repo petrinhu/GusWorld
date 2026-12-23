@@ -3989,3 +3989,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Pedido enviado ao GlintFx: o que ele oferece de cada camada e o que fica com o jogo.
 - A frase sobre conquista de loja como prêmio deixa de ser necessária.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 18:48 -0300 | Regras da casa, itens 14 a 17
+- Modelo para texto longo: verbatim "manter fixo, exceto se eu pedir outro. Aceito suas sugestões caso o modelo não seja suficiente". Emenda: a frase ganha "salvo ordem do líder"; o agente pode sugerir outro quando o fixo não bastar.
+- Emenda aprovada, texto mostrado: desenho de tela guardado na documentação, que nunca vai ao jogador nem vira código, fica fora da proibição de marcação.
+- Régua de pontuação das pendências: **trocar o 20 por 21** na próxima reordenação.
+- Etapa de sabotagem na revisão: morreu; sai o trecho da linha de data da lei dos testes e as duas linhas do índice.
+- Decidiu: o líder.
