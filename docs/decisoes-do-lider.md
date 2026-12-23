@@ -3297,3 +3297,16 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 16: **só o fôlego**, um medidor, onde a fase pedir.
 - 17: esperar a conta do item 1 e levar ao Gus Dragon com as perguntas da torre.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:59 -0300 | Conquistas, decisões de base 1 a 6
+- 1: as conquistas usam os cinco metais; os selos do Bestiário trocam de nome (visto, conhecido, dominado).
+- 2: platina é **uma só**, a de quem ganhou todas as outras; diamante fica para feitos extremos.
+- 3: **144** conquistas no total.
+- 4: só o selo, sem prêmio.
+- 5: a conquista é guardada **no álbum da máquina, no jogo salvo e na Steam**.
+- 6: "achar todos" diz "todas", sem número nem contador.
+- 7: as regras gerais serão aprovadas uma a uma.
+- Decidiu: o líder.
