@@ -3900,3 +3900,16 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Luz: quem ilumina é o GlintFx; não há segundo desenho (mapa de relevo) por imagem.
 - O GlintFx avisou que teclado e mouse já existem desde a versão 0.14.0.0; texto e mapa seguem pendentes, sem data.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 18:00 -0300 | Som, itens 1 a 4; resposta ao GlintFx; esclarecimentos do registro
+- Sem voz humana no jogo, regra inteira.
+- Música final: **gerador (Suno)**.
+- Ambiente primeiro, música só nos momentos que contam.
+- Primeira fatia: as **duas músicas provisórias** que já existem.
+- Decidiu: o líder (itens de som).
+- Enviada ao GlintFx a resposta sobre o mapa (só a camada de apresentação consulta; aplica LEI ZERO, GW-05 e GW-17, sem decisão nova), a luz sem mapa de relevo, os pedidos de desenhos de letra e de digitação de nome, e as perguntas de foco e de erro sem janela.
+- Esclarecimento: a recusa de 23/12 12:28, ponto 10 ("nao contorne glintfx nem o editor de mapas"), trata das consultas de mapa fora da camada de apresentação.
+- Correção de ponteiro: a decisão do GlintFx sobre os campos de bloqueio está em inbox/gusworld/archive/ no barramento.
