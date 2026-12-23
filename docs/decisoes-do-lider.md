@@ -3129,3 +3129,23 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 3: o Dante **morre fora de cena**, de forma estilizada, e a palavra "executar" sai.
 - 2: a Vitória do Dragão é ajustada e ecoa: o fogo sai quando o Gus decifra a fechadura, o grupo fica em cena, a expressão é de decisão; nos outros caminhos o dragão olha e não vem.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:11 -0300 | Revisão da história, pontos 5 a 8
+- 5: o Brunus está sempre um passo à frente: rastros em cada região no segundo ato, o motivo revelado na masmorra final, reaparece no terceiro ato em todos os caminhos.
+- 6: o conhecimento abre os caminhos, o jogador escolhe, e o ouro exige resolver o padrão.
+- 7: o Dante em três camadas: parece vítima, depois cínico ("eu escolhi"), e só na Caverna se descobre a ameaça à mãe que ele escondia; o gesto final segue calado.
+- 8: na emboscada encenada uma peça do aparelho se quebra de propósito e o conserto pede os dedos do Dante; o alarme conta três recrutamentos depois da entrada dele.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:13 -0300 | Revisão da história, pontos 9 a 12
+- 9: as decisões de agente à espera de aprovação são vistas **uma a uma** pelo líder, por pergunta.
+- 10: a camada gnóstica fica amarrada por um fio só: o Seu Bertoldo planta que os arcontes são ladrões de nomes, e a camada entra na sinopse e nas promessas plantadas.
+- 11: o Dante passa a copiar o Gus, com as manias dele; o Bento nota que a letra não é a do Dante.
+- 12: o avô é o nome que a família esconde.
+- Decidiu: o líder.
