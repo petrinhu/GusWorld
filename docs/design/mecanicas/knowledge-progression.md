@@ -7,7 +7,7 @@
 ## 1. O que esta spec faz (e o que NÃO faz)
 
 A fórmula em combat.md §11 JÁ está implementada e é canônica. Esta spec NÃO a altera: alimenta-a.
-Ela define **os valores que o engine ainda não tem**: N-aparições por tier, o que conta como kill,
+Ela define **os valores que o engine ainda não tem**: o que conta como kill,
 o threshold do Scan passivo, e o gating do Diário de Campo. Serve Pillar 1 (lógica vence força:
 conhecer o inimigo remove a incerteza, anti-grind GDD §5) e Pillar 4 (Diário com voz analítica de 11 anos).
 
@@ -25,23 +25,21 @@ O modelo de progressão do bestiary (5 estágios de documentação por espécie,
 líder de 30/08/2026) é canônico em entries-fichas-bestiary.md §5; esta spec NÃO o toca. O que falta e é definido
 aqui = a curva do Eixo A + o Scan passivo + a ponte entre os dois.
 
-## 2. N-aparições por tier (Eixo A — proposta para ratificação)
+## 2. Kills por tier (Eixo A — proposta para ratificação)
 
 `varianceFactor = max(0.05, 0.30 × e^(-knowledgeKills × 0.10))` (combat.md §11, canônica). Crossover natural ~18 kills.
-N-aparições = quantos encontros designados daquele tipo existem no jogo inteiro (teto de farm orgânico, sem grind).
+A trava contra o farm é o teto de vitórias por tipo e dificuldade (economia.md §2.2), que vale para inimigo comum,
+elite e mini-chefe e é a única, também para o conhecimento (decisões do líder de 23/12/2026).
 
-| Tier | N-aparições designadas | Kills p/ dominar (variância ±5%, "Vector mode") | Kills p/ Scan passivo | Brain (combat.md §13) |
-|---|---|---|---|---|
-| **Trash comum** | ~20 | 30 (piso ±5% só assintótico; ver §5) | **8** (canon DA-1) | ScriptedBrain |
-| **Elite** | ~8 | atinge ±~8% no teto de 8 | **6** (canon DA-1) | UtilityBrain |
-| **Mini-boss** | ~4 | atinge ±~17% no teto de 4 | **3** (canon DA-1) | UtilityBrain |
-| **Boss** | 1 | sempre ±30% (kill único) | nunca (1 encontro) | UtilityBrain (+Perlin = Patch-Zero) |
+| Tier | Kills p/ dominar (variância ±5%, "Vector mode") | Kills p/ Scan passivo | Brain (combat.md §13) |
+|---|---|---|---|
+| **Trash comum** | 30 (piso ±5% só assintótico; ver §5) | **8** (canon DA-1) | ScriptedBrain |
+| **Elite** | para no teto de vitórias do tipo (economia.md §2.2) | **6** (canon DA-1) | UtilityBrain |
+| **Mini-boss** | para no teto de vitórias do tipo (economia.md §2.2) | **3** (canon DA-1) | UtilityBrain |
+| **Boss** | sempre ±30% (kill único) | nunca (1 encontro) | UtilityBrain (+Perlin = Patch-Zero) |
 
-Leitura de design: só o Trash comum (~20 aparições) chega perto do determinismo total. Elite/Mini-boss/Boss
-mantêm tensão residual POR DESIGN: você nunca "resolve" um mini-boss à base de repetição, porque ele não
-reaparece o suficiente. Isto protege Pillar 1 (a curva não vira power-creep) sem catch-up artificial.
-A referência do TODO ("comum ~20 / mestre 4 / boss 1") casa com o crossover ~18 da fórmula: aos ~20 encontros
-de Trash o jogador está em variância quase-determinística, o sinal narrativo de "dominei este tipo".
+Leitura de design: nenhum tipo se "resolve" à base de repetição além do teto, porque depois dele o encontro
+se resolve sozinho, sem tela de luta. Isto protege Pillar 1 (a curva não vira power-creep) sem catch-up artificial.
 
 ## 3. O que conta como "kill" para KnowledgeKills (proposta)
 
@@ -52,17 +50,15 @@ de Trash o jogador está em variância quase-determinística, o sinal narrativo 
 | Derrotar o inimigo em combate | **+1** | observação completa do padrão do início ao fim |
 | Fugir do combate (Flee, combat.md §14) | **0** | não observou o ciclo completo; sem aprendizado |
 | Scan do tipo (1 AP, combat.md §12) | **0** (DA-2 canon) | Scan revela dado; kill = ciclo completo em combate. KnowledgeKills continua int. |
-| Vitória contra o mesmo tipo comum acima do teto por dificuldade (economia.md §2.2) | **0 Knowledge categorial** (Eixo B); o encontro segue e rende só o básico | knowledge-gates.md §8 (anti-grind: bestiary cap dá zero); decisão do líder 07/12/2026 |
+| Vitória contra o mesmo tipo acima do teto por dificuldade (economia.md §2.2) | **0 Knowledge categorial** (Eixo B); o encontro se resolve sozinho e rende só o básico | knowledge-gates.md §8 (anti-grind: bestiary cap dá zero); decisões do líder de 07/12/2026 e de 23/12/2026 |
 
-Nota: a variância (Eixo A) continua a decair com kills mesmo além do bestiary cap, mas como o tipo
-não reaparece (N-aparições esgotado) o ponto é teórico. Esta frase vale só para encontros designados.
-Os encontros aleatórios (encontros-aleatorios.md §2) não têm fim, então a contenção do farm passa a ser o
-teto por tipo e dificuldade (economia.md §2.2). Conflito aberto: N-aparições continua como teto de spawn
-ou sai? Decisão pendente do líder (P-KP1).
+Nota: a variância (Eixo A) continua a decair com kills mesmo além do bestiary cap, mas depois do teto por
+tipo e dificuldade (economia.md §2.2) o encontro se resolve sozinho, sem tela de luta, e o ponto é teórico.
+Os encontros aleatórios (encontros-aleatorios.md §2) não têm fim, e o teto é a única trava contra o farm.
 
 ## 4. XP diferencial por zona × Knowledge (dois sinais convergentes anti-grind)
 
-**Teto do líder (07/12/2026):** o teto de vitórias por tipo comum (economia.md §2.2) também limita a XP. Depois do teto, o encontro rende só o básico. O diferencial por zona abaixo segue como está. Os valores do básico são decisão pendente do líder (P1 em economia.md §2.2).
+**Teto do líder (07/12/2026 e 23/12/2026):** o teto de vitórias por tipo (economia.md §2.2) também limita a XP. Depois do teto, o encontro rende só o básico: 3 créditos mais a experiência básica. O diferencial por zona abaixo segue como está.
 
 `xp = base_xp × max(0, 1 - (player_zone - enemy_zone) × 0.15)` (combat.md §11, canônica; vive em game/, F2-G.8).
 
@@ -93,7 +89,7 @@ progressão, canônico em entries-fichas-bestiary.md §5, e não é indexado por
 | 30+ | 0.050 (piso) | ±5.0% | sim |
 
 Observação numérica: o piso ±5% só é atingido formalmente por volta de kills≈18 (`0.30 × e^(-1.8) ≈ 0.0496` -> clamp 0.05).
-Para Trash (~20 aparições) isto é alcançável; para Elite (~8) o jogador para em ~±8%, para Mini-boss (~4) em ~±17%.
+Até onde cada tipo chega depende do teto de vitórias do tipo na dificuldade (economia.md §2.2).
 A tabela acima é a fonte-de-verdade para os testes de balance (F2-D.1) e para o tuning do threshold de Scan passivo.
 
 ## 6. O Diário de Campo (Bestiário leve) — ponte Eixo A↔B
@@ -109,7 +105,7 @@ alinhada à curva §5, e confirma o tom (Pillar 4).
   nunca alcançar o estágio 5; lista completa em entries-fichas-bestiary.md §5), canonizado em
   entries-fichas-bestiary.md §5. Decisão do líder em 05/09/2026:
   a profundidade de documentação NÃO varia por tier, os 5 estágios valem igual para Trash/Elite/Mini-boss/Boss;
-  o que varia entre tiers é só a capacidade de cada espécie de alcançá-los (N-aparições finito por tier, §2 acima;
+  o que varia entre tiers é só a capacidade de cada espécie de alcançá-los (o teto de vitórias por tipo e dificuldade, economia.md §2.2;
   encontro único de missão ou clímax trava mais cedo por estrutura de reencontro, não por desenho de documentação
   menor).
 - **Tom (DA-4 canon 2026-06-03):** híbrido. Stats técnicos (HP/fraqueza/counter) SEMPRE; lore/origem só na
@@ -125,8 +121,8 @@ alinhada à curva §5, e confirma o tom (Pillar 4).
 
 | Risco de degeneração | Trava nesta spec |
 |---|---|
-| Grind por repetição | Teto de vitórias por tipo e dificuldade (economia.md §2.2) limita crédito, XP e Knowledge do tipo comum; N-aparições (§2) limita só o spawn designado. Os encontros aleatórios não têm fim (encontros-aleatorios.md §2), então o teto é o que segura o farm. XP↓ + variância↓ + Knowledge-cap convergem (§4). Conflito de fonte em aberto (P-KP1). |
-| Hiper-especialista trivializa TODOS de um tipo cedo demais | Só Trash chega a ±5%; Elite/Mini-boss/Boss param em ±8/±17/±30% pelo teto de aparições. Boss SEMPRE ±30%. |
+| Grind por repetição | Teto de vitórias por tipo e dificuldade (economia.md §2.2), a única trava, limita crédito, XP e Knowledge de inimigo comum, elite e mini-chefe. Os encontros aleatórios não têm fim (encontros-aleatorios.md §2), então o teto é o que segura o farm. XP↓ + variância↓ + Knowledge-cap convergem (§4). |
+| Hiper-especialista trivializa TODOS de um tipo cedo demais | Cada tipo para no teto de vitórias por tipo e dificuldade (economia.md §2.2). Boss SEMPRE ±30% (kill único). |
 | Scan passivo vira "Scan grátis pra tudo" | Threshold POR TIPO (não global): cada novo tipo recomeça em "Scan custa 1 AP". Conhecimento não transfere. |
 | Catch-up / pity artificial | NENHUM. A curva é monotônica e determinística; não há rubber-band. Pillar 1 (sem aleatoriedade punitiva, mas também sem muleta). |
 | Fugir pra farmar variância sem risco | Flee = 0 kills (§3): não há atalho sem enfrentar o ciclo completo. |
@@ -149,7 +145,7 @@ ambos tipo Cinético / fraqueza Elétrica (Cauã é o DPS natural).
 
 ## 9. Notas de implementação (delegado Fase 2, não-bloqueante do VS)
 
-- N-aparições e thresholds = data-driven (tabela por tipo, não hardcoded), para tuning em playtest sem recompilar.
+- Thresholds = data-driven (tabela por tipo, não hardcoded), para tuning em playtest sem recompilar.
 - Scan passivo: quando `KnowledgeKills >= scanPassiveThreshold[tipo]`, o custo de AP do Scan daquele tipo = 0
   (combat.md §12 já prevê o passivo permanente; falta só o número, fixado aqui como proposta §2).
 - A ponte para o Diário (Eixo B) é via `PlayerBus.CombatResultReceived` (combat.md §16); o engine POCO de combate

@@ -77,7 +77,7 @@ tier de periculosidade, e seeds de entrega narrativa: ver `proposta-economia-com
 
 | Source | Valor | Anti-grind |
 |---|---|---|
-| Encontro vencido (inimigo comum) | **8 cr fixos por luta**, do começo ao fim do jogo (renda fixa, §2.2; sem `mult(zona)`) | teto de vitórias por tipo e dificuldade (§2.2); depois do teto o encontro segue e rende só o básico |
+| Encontro vencido (inimigo comum) | **8 cr fixos por luta**, do começo ao fim do jogo (renda fixa, §2.2; sem `mult(zona)`) | teto de vitórias por tipo e dificuldade (§2.2); depois do teto o encontro se resolve sozinho e rende só o básico |
 | Baú / terminal hackeado | **13–34 cr** (fixo por achado) | curatorado, não farmável |
 | Marco narrativo (beat de capítulo) | **55 / 89 / 144 cr** | sequência recorrente; determinístico; não repetível |
 
@@ -98,13 +98,13 @@ A missão-capstone do Helion Tusk (a carta 21, "A Carta Perdida de Tusk") paga u
 - **Hardcore RESETA** (save isolado, canon `project_morte_dificuldade_canon` / `reference_save_crypto_v2`): os 144 cr não são rede de segurança, são troféu de uma corrida que pode terminar em permadeath.
 - **Precedente restrito:** é o 1º valor de crédito do jogo que varia por MODO de dificuldade em vez de por zona (a tabela acima varia por modo; o encontro comum deixou de variar por `mult(zona)` pela renda fixa de §2.2). Escopo travado à recompensa desta missão-capstone. NÃO gera ripple pra outros faucets (encontro, baú e marco narrativo não variam por modo).
 
-### §2.2 Renda fixa por luta e teto por tipo de inimigo comum (decisão do líder, 07/12/2026)
+### §2.2 Renda fixa por luta e teto por tipo de inimigo (decisões do líder, 07/12/2026 e 23/12/2026)
 
-**Status:** decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md` linhas 38 e 40). Os números por dificuldade são `//PLAYTEST`, saem da simulação (D14) e do playtest.
+**Status:** decisões do líder de 07/12/2026 (`docs/decisoes-do-lider.md` linhas 38 e 40) e de 23/12/2026. Os números por dificuldade são `//PLAYTEST`, saem da simulação (D14) e do playtest.
 
 - **Renda fixa:** a vitória contra inimigo comum rende **8 cr** do começo ao fim do jogo, sem `mult(zona)`. O crédito poupado cedo mantém o valor (doutrina do comedimento, §0). A renda cresce só pelos prêmios de marco da história (§2) e pelos baús; as lutas do fim compensam em experiência e material, não em crédito. Os preços da loja não precisam inflar.
-- **Teto por tipo:** cada tipo de inimigo comum tem um teto de vitórias que rendem crédito, experiência e conhecimento. O teto fica menor quanto maior a dificuldade. Contagem de vitórias = Fibonacci, pela régua numérica do projeto.
-- **Depois do teto:** o encontro ainda acontece, é resolvido pelo selo e rende só o básico. Avançar rende; repetir não.
+- **Teto por tipo:** cada tipo de inimigo comum, elite e mini-chefe tem um teto de vitórias que rendem crédito, experiência e conhecimento (elite e mini-chefe por decisão do líder de 23/12/2026). O teto fica menor quanto maior a dificuldade. Contagem de vitórias = Fibonacci, pela régua numérica do projeto. O teto por tipo e por dificuldade é a única trava contra a repetição, também para o conhecimento (decisão do líder de 23/12/2026).
+- **Depois do teto:** o encontro ainda acontece e se resolve sozinho, sem abrir a tela de luta, como a vitória automática do selo Ouro, e rende só o básico: 3 cr mais a experiência básica (decisões do líder de 23/12/2026). A simulação (D14) confere se isso vira repetição lucrativa. Avançar rende; repetir não.
 
 | Dificuldade | Teto de vitórias por tipo comum | Status |
 |---|---|---|
@@ -113,12 +113,7 @@ A missão-capstone do Helion Tusk (a carta 21, "A Carta Perdida de Tusk") paga u
 | Difícil | `//PLAYTEST` | candidato de partida 8 (Fibonacci), a confirmar pela simulação |
 | Hardcore | `//PLAYTEST` | candidato de partida 5 (Fibonacci), a confirmar pela simulação |
 
-**Conflito de fonte (aberto):** `knowledge-progression.md` §2 e §3 usam N-aparições (~20 para trash) como teto de Knowledge, e a frase "não há spawn infinito" não vale para os encontros aleatórios de `encontros-aleatorios.md` §2 (rampa com platô de 8% sem fim). O teto por dificuldade deste parágrafo é o que contém o farm; a reconciliação fica com o líder.
-
-**Decisão pendente do líder:**
-- P1: o valor do "básico" depois do teto (zero, fração dos 8 cr, ou só XP básica).
-- P2: o encontro depois do teto é resolvido pelo selo automaticamente (como o auto-kill do Ouro) ou o jogador ainda escolhe encarar? O texto do líder diz só "resolvido pelo selo".
-- P3: o teto vale só para inimigo comum (leitura literal de "inimigo comum") ou também para elite e mini-boss.
+Elite e mini-chefe: teto `//PLAYTEST`, sem candidato de partida.
 
 ---
 
@@ -324,7 +319,7 @@ Craft = **compilação de componentes via hardware de Gus** (Pillar 2: magia=sis
 2. **Forja de Firmware** (Gus, terminal DRE hackeado) → Implantes + upgrades de stat ("armas")
 3. **Patch/Recompilação** (Gus, save-point) → Consertos narrativos + melhorias de tier
 
-**Nenhuma estação do grupo fabrica carta** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 42): as estações fazem só poções, cartuchos, calibrações e implantes; carta vem de loja, saque e achado (`deck-mao-sistema.md` §6.1), e a cópia caseira ou pirata continua na bancada do mercado negro, com os riscos dela (`cartas-hardware-pirataria-energia.md` §15). Os consertos e as melhorias de tier da Patch/Recompilação ficam fora da lista dessa decisão; se a estação continua com eles: decisão pendente do líder.
+**Nenhuma estação do grupo fabrica carta** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 42): as estações fazem só poções, cartuchos, calibrações e implantes; carta vem de loja, saque e achado (`deck-mao-sistema.md` §6.1), e a cópia caseira ou pirata continua na bancada do mercado negro, com os riscos dela (`cartas-hardware-pirataria-energia.md` §15). A Patch/Recompilação continua com os consertos e as melhorias de tier, que não fabricam carta (decisão do líder de 23/12/2026).
 
 ### 7.2 Poções (5 receitas, Bancada de Compilação / Jaci)
 
@@ -446,7 +441,7 @@ Anti-grind: ingredientes raros/épicos vêm de Knowledge-gated drops (inimigos-m
 
 ---
 
-**Última revisão:** 2026-08-25, mesma data, mais uma rodada (§5.5 extraída inteira para
+**Última revisão:** 23/12/2026: §2, §2.2 e §7.1 pelas decisões do líder de 23/12/2026. Revisão anterior: 2026-08-25, mesma data, mais uma rodada (§5.5 extraída inteira para
 `comidas-ingredientes-craft.md`, GW-33: economia de crédito e sistema de comida mudam por razão
 diferente; decisão do líder sobre a forma da extração, verbatim: "opcao um e deixe o ponteiro no
 economia.md para o novo arquivo". Nenhuma outra seção deste documento foi renumerada ou tocada;

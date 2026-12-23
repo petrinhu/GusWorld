@@ -27,7 +27,7 @@ O efeito de cada carta é ortogonal a este sistema: o motor techMagic (ADR-016) 
 
 ## 3. Tamanho da mão (decisão: base-por-personagem + stat)
 
-Limite de mão = **base por personagem** (identidade; ex.: Gus prodígio segura mais, um tanque menos) **que cresce com progressão/upgrade de hardware** (óculos, Tavus-Drive, matriz — casa com o pillar "loop acoplado ao hardware") **+ um componente de STAT mental/foco**. Piso por personagem, modulado por stat, subindo com o rig. Números = `//PLAYTEST`. A decisão do líder de 07/12/2026 fala em cinco comuns para o Gus (`docs/decisoes-do-lider.md`, linha 41); se esse cinco é a base que cresce por este parágrafo e por §8c, ou um número fixo: decisão pendente do líder.
+Limite de mão = **base por personagem** (identidade; ex.: Gus prodígio segura mais, um tanque menos) **que cresce com progressão/upgrade de hardware** (óculos, Tavus-Drive, matriz — casa com o pillar "loop acoplado ao hardware") **+ um componente de STAT mental/foco**. Piso por personagem, modulado por stat, subindo com o rig. Números = `//PLAYTEST`. As cinco comuns do Gus, da decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 41), são o ponto de partida dessa base, que cresce pela árvore de habilidade e pelo equipamento, como os óculos e o Tavus-Drive (decisão do líder de 23/12/2026).
 
 ---
 
@@ -36,7 +36,7 @@ Limite de mão = **base por personagem** (identidade; ex.: Gus prodígio segura 
 - **DECK/BOLSA = a coleção do personagem** (tudo que ele possui), num **slot de inventário**, com **capacidade upgradável** (cresce com upgrade de bolsa/hardware).
 - **MÃO = uma SELEÇÃO (loadout) do deck ativo** para a batalha. **A mão NÃO é um container — é uma lista de IDs que aponta pro deck ativo** (invariante anti-dup, §7).
 - Sem nível intermediário de "deck curado": a única escolha significativa é a MÃO.
-- **Gus:** mão comum normal, como todos (no Gus, cinco comuns, a base de §8c) **+ 1 espaço DEDICADO só pra especial** (decisão do líder 2026-07-16; garante a identidade de compilador sem competir com comuns nem torná-lo dominante). **O espaço é único e aceita especial ativa, passiva ou híbrida (mista), uma por luta** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 41; categorias em `cartas-technomagik.md` §2.3). **O playtest mede se alguém equipa passiva.** `//PLAYTEST`.
+- **Gus:** mão comum normal, como todos (no Gus, cinco comuns, a base de §8c) **+ 1 espaço DEDICADO só pra especial** (decisão do líder 2026-07-16; garante a identidade de compilador sem competir com comuns nem torná-lo dominante). **O espaço é único e aceita especial ativa, passiva ou híbrida (mista), uma por luta** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 41; categorias em `cartas-technomagik.md` §2.3). **O playtest mede se alguém equipa passiva.** `//PLAYTEST`. A SUPER tem slot próprio, fora das cinco comuns e do espaço de especial (decisão do líder de 23/12/2026; `cartas-technomagik.md` §2.4).
 
 ---
 

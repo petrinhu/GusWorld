@@ -1,6 +1,6 @@
 # Onboarding do Vertical Slice: Spec de Design
 **Status:** Canônico. Ratificado Sprint 3 W2 2026-06-03. F2-D.6. Meta dos cinco minutos e roteiro alinhados à decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 48).
-**Cross-ref:** GDD §4 (core loop), §6 (mecânicas-âncora), §8 (time-to-fun ≤5min N=3, até a primeira dedução em casa); `gus-abertura.md` §2 (beat 1, o quarto do Gus); `primeira-fatia-jogavel.md` (recorte da fatia, pendências 1 e 5); combat.md §3/§5/§10/§12/§13/§17; core-loop-exploracao.md §3/§4/§5; puzzle-gambito.md §7/§8; knowledge-progression.md §8; pillars.md (P1, P4, anti-pillar wall-of-text); `GODS_LAWS.md` GW-26 e GW-38.
+**Cross-ref:** GDD §4 (core loop), §6 (mecânicas-âncora), §8 (time-to-fun ≤5min N=3, até a primeira dedução em casa); `gus-abertura.md` §2 (beat 1, o quarto do Gus); `primeira-fatia-jogavel.md` (recorte da fatia); combat.md §3/§5/§10/§12/§13/§17; core-loop-exploracao.md §3/§4/§5; puzzle-gambito.md §7/§8; knowledge-progression.md §8; pillars.md (P1, P4, anti-pillar wall-of-text); `GODS_LAWS.md` GW-26 e GW-38.
 
 **Convenção:** pt-br. Termos de game-dev no original (onboarding, just-in-time, time-to-fun, affordance, telegraph, gating, sandbox). Sem em-dash; usa vírgula, parênteses, dois-pontos.
 
@@ -34,7 +34,7 @@ Sequência por carga cognitiva crescente. Cada degrau só abre quando o anterior
 
 **Racional da ordem:** mover primeiro porque é a base motora. Scanear em seguida porque é leitura passiva (menor carga, e é o verb-raiz do qual os outros dependem). Testar a carta antes de deduzir porque o resultado do teste é um dos dados da dedução. A dedução fecha a meta principal porque é o momento prazeroso que o Pillar 1 pede. No combate, compilar antes de scanear-em-combate porque "jogar uma carta e ver dano" é o feedback mais imediato e gratificante (engata o jogador antes de pedir que ele gaste AP em informação). Scan-combate vem logo após para ensinar o trade-off de AP enquanto o engajamento está alto. Prever depois porque exige já entender que o inimigo tem intent. Combo por último no combate porque compõe os anteriores.
 
-**O inimigo do primeiro combate:** na primeira fatia é o autômato corrompido da saída dos Dutos, com statline em aberto (`primeira-fatia-jogavel.md`, pendência 5). A §4 descreve o roteiro de tutorial com o Sentinela-Bit, cujos números vivem em combat.md.
+**O inimigo do primeiro combate:** na primeira fatia é o Sentinela-Bit, com a aparência e a história do autômato corrompido da saída dos Dutos, partindo dos números de combat.md e medido de novo para a dupla (decisão do líder de 23/12/2026). A §4 descreve o roteiro de tutorial com ele.
 
 ## 3. Gating diegético (corredor suave, não muro)
 
@@ -44,7 +44,7 @@ O jogo guia sem travar. Nunca um modal "você precisa fazer X"; sempre o espaço
 - **Gate de scan-combate (degrau 6):** o inimigo aparece com a silhueta **visualmente borrada/glitchada** e a barra de fraqueza marcada `???`. Atacar funciona (dano subtrativo básico sempre disponível, combat.md §11), mas o feedback visual de "alvo ilegível" convida ao Scan. O jogador PODE atacar às cegas, só não otimiza. Corredor, não muro (Pillar 1: info, não obrigação).
 - **Gate de combo (degrau 8):** a pipeline (combat.md §10) fica visível e vazia; ao soltar a 1ª carta num slot, a UI destaca o 2º slot disponível. Affordance, não instrução.
 - **Puzzle de patrulha:** não está na primeira fatia (`primeira-fatia-jogavel.md` §5.3). O gate dele vale onde a patrulha aparece na campanha (puzzle-gambito §7 e §8).
-- **Anti-skip sem trava:** nenhum degrau exige um botão secreto. Todos são a ação mais natural dado o que o espaço apresenta. Acessibilidade: com o modo sem pressa ligado, toda escolha com tempo espera o jogador (pillars.md, Pillar 1); o onboarding não tem escolha com tempo. O estado padrão do modo sem pressa (ligado ou desligado num jogo novo) é decisão pendente do líder.
+- **Anti-skip sem trava:** nenhum degrau exige um botão secreto. Todos são a ação mais natural dado o que o espaço apresenta. Acessibilidade: com o modo sem pressa ligado, toda escolha com tempo espera o jogador (pillars.md, Pillar 1); o onboarding não tem escolha com tempo. Num jogo novo, o jogo pergunta pelo modo sem pressa ao começar, e a escolha muda depois nas opções (decisão do líder de 23/12/2026).
 
 ## 4. O 1º encontro como tutorial (luva-de-pelica)
 
@@ -86,13 +86,12 @@ Timeline-alvo do jogador novato (N=3 familiar), do primeiro input até a primeir
 | 2:24 a 3:19 | teste da carta na bancada, sem alvo | testar uma carta | 3:19 |
 | 3:19 a 4:48 | cruzar as leituras e o teste até a primeira dedução que funciona | deduzir | **4:48** (dentro do limite de 5:00) |
 
-**Meta secundária, medida à parte:** o tempo do início do primeiro combate até a vitória, com os degraus 5 a 8, se registra sem alvo de tempo; o alvo é decisão pendente do líder (GDD §8).
+**Meta secundária, medida à parte:** o tempo do início do primeiro combate até a vitória, com os degraus 5 a 8, tem alvo provisório de 3 a 5 minutos, com teto de 8, conferido no playtest (decisão do líder de 23/12/2026; GDD §8).
 
 **Onde estão os riscos de estourar:**
 - **R1 (alto):** o beat 1 tem duração alvo de 4 a 7 minutos (`gus-abertura.md` §1), e a dedução precisa caber antes do quinto minuto. Mitigação: o blocking do beat 1 precisa fechar a dedução antes do quinto minuto; a ordem das cenas dentro do beat segue em aberto (`gus-abertura.md` §2, "A BRAINSTORMAR").
 - **R2 (médio):** o jogador explora o quarto sem escanear. Mitigação: poucos objetos interativos, no caminho óbvio (level-designer F2-G.1), com o realce igual para todos (§3).
 - **R3 (médio):** o jogador trava na dedução. Mitigação: só pelo espaço (dados próximos, leitura clara do estado), nunca por dica, fala ou marcação que aponte a resposta (GW-38).
-- **R4 (alto, de escopo):** a primeira fatia começa depois de o Gus sair de casa, e sem a casa o primeiro teste com a família não mede esta meta (`primeira-fatia-jogavel.md`, pendência 1, decisão pendente do líder).
 
 ## 8. Hipótese falseável de playtest (N=3 familiar, GDD §8)
 
@@ -131,7 +130,7 @@ One-way doors ratificados pelo criador supremo.
 | **DA-3** | Ordem scan-combate vs compilar | **Compilar primeiro, scan-combate logo após.** Feedback de dano engata o jogador antes de pedir investimento de AP em informação. |
 | **DA-4** | Fala do Gus: texto on-screen ou mudo? | **1-2 linhas curtas do Gus em barra diegética não-bloqueante** (STUB; prose final = narrative-writer). Disambigua sem virar wall-of-text; dá voz ao Gus (Pillar 4). |
 
-**DA-1 diante da meta vigente:** a justificativa de DA-1 liga o combate à meta dos cinco minutos, e a meta vigente conta até a primeira dedução em casa (GDD §8). A primeira fatia tem uma luta só, em dupla, contra o autômato corrompido. Se DA-1 continua valendo para essa luta, e com qual inimigo, é decisão pendente do líder (`primeira-fatia-jogavel.md`, pendência 5).
+**DA-1 diante da meta vigente:** a justificativa de DA-1 liga o combate à meta dos cinco minutos, e a meta vigente conta até a primeira dedução em casa (GDD §8). A primeira fatia tem uma luta só, em dupla, e DA-1 continua valendo para ela: o inimigo é o Sentinela-Bit, medido de novo para a dupla (decisão do líder de 23/12/2026).
 
 ---
 

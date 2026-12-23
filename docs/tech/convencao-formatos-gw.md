@@ -133,7 +133,7 @@ A régua é o invariante 1: **container é onde a coisa MORA, com exclusividade*
 
 ### Objeto interativo do mapa tem duas naturezas, e elas não moram juntas
 
-Decisão técnica do CTO, 07/12/2026 (`docs/decisoes-do-lider.md`, linha 88), com ratificação pendente do líder. O corte é o mesmo do baú do `D17` e da conquista: o que o objeto é e o que aconteceu com ele.
+Decisão técnica do CTO, 07/12/2026 (`docs/decisoes-do-lider.md`, linha 88), ratificada pelo líder em 23/12/2026. O corte é o mesmo do baú do `D17` e da conquista: o que o objeto é e o que aconteceu com ele.
 
 | | O que é | Onde mora |
 |---|---|---|

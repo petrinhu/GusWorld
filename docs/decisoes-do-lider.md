@@ -3157,3 +3157,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 13: a revelação do segredo do Brunus é do Yakov e dos companheiros; para Pyotor e Gus a surpresa é a ampola que o Brunus disse ter destruído.
 - 14: o nome do menino dos túneis é completado nas três notas do Diário, mudando só o nome.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:17 -0300 | Revisão técnica, pontos 1 a 4
+- 1: o GlintFx passa a ser pedido a entregar **primeiro o gerador de sorteio**, na ordem sorteio, teclado, texto, mapa, telas, som, selo. Nada de gerador provisório.
+- 2: o plano de código é **recortado pela missão de abertura**, em fatias que atravessam as camadas; nenhuma trava ou ferramenta nova até a primeira luta passar nos testes (segurança e privacidade fora).
+- 3: uma **página de exceções** no alto dos manuais de código e de testes, citada em toda ordem de código.
+- 4: a proteção do save da versão 1.0 é **só a fase 1**; as fases 2 e 3 saem do plano. É emenda de lei (GW-25), dada pelo líder; a amarra do Hardcore à máquina fica.
+- Decidiu: o líder.

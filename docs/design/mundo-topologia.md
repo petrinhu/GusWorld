@@ -351,7 +351,7 @@ Hubs populados (cheias) têm poucos/zero; os ermos concentram (Zona do Silêncio
 
 ## 6. Interiores dos 20 mestres do Codex (superfície, não-bloqueantes)
 
-**Decisão do criador (2026-07-12):** cada um dos **20 mestres do Codex** (as 20 figuras históricas; Tusk é o capstone à parte) tem sua **área especial própria** (o Euler também, decisão do líder de 23/12/2026; a carta dele segue saindo da dungeon das vielas da Periferia, decisão do líder de 12/09/2026) — mas na **SUPERFÍCIE**, como **interior de casa / prédio / construção**, **NÃO bloqueante de passagem** (coerente com gdd §7.1). O jogador entra, resolve a missão/puzzle do mestre e, com o rádio do padre Landell já sintonizado no artefato, encontra o **Tavus-Eco** (o self compilado do mestre) e **ganha a carta** dele (cross-ref `technomagik.md` Tavus-Eco + AMB-24 + `MESTRES-TAVUS-ECO-ENCONTRO` + cartas especiais `cartas-technomagik.md`).
+**Decisão do criador (2026-07-12):** cada um dos **20 mestres do Codex** (as 20 figuras históricas; Tusk é o capstone à parte) tem sua **área especial própria** (o Euler também, numa casa vazia de propósito, com um enigma e o eco, decisões do líder de 23/12/2026; a carta dele segue saindo da dungeon das vielas da Periferia, decisões do líder de 12/09/2026 e de 23/12/2026) — mas na **SUPERFÍCIE**, como **interior de casa / prédio / construção**, **NÃO bloqueante de passagem** (coerente com gdd §7.1). O jogador entra, resolve a missão/puzzle do mestre e, com o rádio do padre Landell já sintonizado no artefato, encontra o **Tavus-Eco** (o self compilado do mestre) e **ganha a carta** dele (cross-ref `technomagik.md` Tavus-Eco + AMB-24 + `MESTRES-TAVUS-ECO-ENCONTRO` + cartas especiais `cartas-technomagik.md`).
 
 - Camada **distinta** das 13 dungeons e dos lugares secretos: são espaços-interiores de missão, não dungeons de exploração — critério completo e segundo membro da categoria (o ritual do Núcleo Mandelbrot) em §4.2.
 - **Custo:** MÉDIO no agregado (20 interiores), mas cada um é barato (interior + 1 puzzle + diálogo do Tavus-Eco); reusa moldura de puzzle e o mecanismo Tavus-Eco. Escala com o roster já desenhado.
@@ -371,7 +371,7 @@ Notas: (a) 6 das 13 áreas hospedam os interiores (as demais não têm mestre �
 
 ## 7. Ecossistemas por área + contraste Pillar 5 (criador, 2026-07-12)
 
-Cada área tem **UMA paleta clara** (barato: uma paleta por área, sem híbridos espalhados), agrupada numa das oito famílias de cenário (ver abaixo). O eixo Pillar 5 (megacidade ciber-gótica × Selve) usa **contraste DURO** entre as famílias da cidade e as da Selve. A fronteira mostra a mistura sempre, e a fusão plena fica no clímax final (decisão de 07/12/2026, `docs/decisoes-do-lider.md` linha 29, "Regra do mapa vence").
+Cada área tem **UMA paleta clara** (barato: uma paleta por área, sem híbridos espalhados), agrupada numa das oito famílias de cenário (ver abaixo). O eixo Pillar 5 (megacidade ciber-gótica × Selve) usa **contraste DURO** entre as famílias da cidade e as da Selve. A fronteira mostra a mistura sempre, e a fusão plena fica no clímax final (decisão de 07/12/2026, `docs/decisoes-do-lider.md` linha 29, "Regra do mapa vence"), na Selve Profunda (decisão do líder de 23/12/2026).
 
 | Área | Ecossistema (look) |
 |---|---|
@@ -400,15 +400,15 @@ Cada área tem **UMA paleta clara** (barato: uma paleta por área, sem híbridos
 | 1 | GusWorld City | Distritos Inferiores; Núcleo Metropolitano |
 | 2 | Catedrais de Neo-Sylvania | Catedrais Neo-Sylvania |
 | 3 | Dutos Infernais | Dutos Infernais |
-| 4 | Periferia Industrial | Periferia; Ferrovelhos |
+| 4 | Periferia Industrial | Periferia; Ferrovelhos; Montadora Confluência |
 | 5 | Setor Mirage | Setor Mirage |
-| 6 | Zona do Silêncio | Zona do Silêncio |
-| 7 | Selve Sombria | Selve Sombria; Selve Profunda (a confirmar) |
-| 8 | Catedrais de Silício + Cúpula Sterling | nenhuma das 13 áreas (conflito, ver abaixo) |
+| 6 | Zona do Silêncio | Zona do Silêncio; Área faraday |
+| 7 | Selve Sombria | Selve Sombria; Selve Profunda |
+| 8 | Catedrais de Silício + Cúpula Sterling | Núcleo Metropolitano, na Cúpula Sterling e nas torres em volta |
 
-Sem família definida: Orla Recursiva (transição entre 1 e 7, a confirmar), Montadora Confluência e Área faraday. Decisão pendente do líder.
+São decisões do líder de 23/12/2026: a Orla Recursiva não tem família própria e é a mistura das famílias 1 e 7; a Montadora Confluência entra na família 4, a Área faraday na 6 e a Selve Profunda na 7; e a família 8 mora no Núcleo, que fica com duas paletas.
 
-**Conflitos abertos (não resolvidos aqui):** (a) o clímax final é a Selve Profunda nesta seção, e o ato 3 é as Catedrais de Silício em `docs/design/pillars.md` Pillar 5; (b) a família 8 não tem área nesta lista de 13; (c) as paletas das famílias 2 a 6 e 8 são decisão pendente do líder.
+As paletas saem de amostras do diretor de arte, aprovadas uma a uma pelo líder (decisão do líder de 23/12/2026; `docs/art/style-guide.md` §4.5).
 
 ## 8. Companions: lares e ordem de recrutamento (criador, 2026-07-12)
 

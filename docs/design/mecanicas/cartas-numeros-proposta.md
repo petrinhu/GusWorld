@@ -233,7 +233,7 @@ Escada 13/21/34/55, todos dentro da faixa "pequeno investimento" já usada em `e
 Com a decisão do líder, o arco Bastiat passa a ter **dois eixos independentes**, nenhum deles exigindo um sistema de preço dinâmico caro de manter (dev solo, escopo barato):
 
 1. **Eixo INTER-dificuldade (novo, fixo por modo, decisão do líder §8.4):** o desconto-base do modo escolhido no início da campanha (30/50/70%, tabela acima) — reflete "em qual dificuldade o jogador está jogando" e fica constante a campanha inteira naquele modo.
-2. **Eixo INTRA-campanha (CAIU com a renda fixa, decisão do líder de 07/12/2026, `economia.md` §2.2):** a renda por luta deixou de crescer com a zona (era `8cr × mult(zona)`), então o desconto ABSOLUTO em crédito (ex.: ~4-5cr no Difícil) não encolhe frente à renda sozinho. A tentação deixa de se dissolver de graça ao longo do arco. Decisão pendente do líder: manter a tentação constante (o eixo INTER segura o ensino sozinho) ou compensar com preço de loja ou outra regra de pirata. Nenhuma das duas está decidida aqui.
+2. **Eixo INTRA-campanha (CAIU com a renda fixa, decisão do líder de 07/12/2026, `economia.md` §2.2):** a renda por luta deixou de crescer com a zona (era `8cr × mult(zona)`), então o desconto ABSOLUTO em crédito (ex.: ~4-5cr no Difícil) não encolhe frente à renda sozinho. A tentação deixa de se dissolver de graça ao longo do arco e fica constante: o eixo INTER segura o ensino sozinho, sem regra nova (decisão do líder de 23/12/2026).
 
 **Por que "mais difícil = desconto maior" reforça o Bastiat em vez de quebrá-lo (racional do líder, registrado):** no Difícil/Hardcore, três coisas acontecem ao MESMO TEMPO, todas apontando pra mesma lição:
 

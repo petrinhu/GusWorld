@@ -1,6 +1,6 @@
 # Primeira fatia jogável: a missão de abertura
 
-**Status:** escopo decidido pelo líder em 07/12/2026, com oito pendências dele na §11. Página escrita pelo item `D69`.
+**Status:** escopo decidido pelo líder em 07/12/2026 e em 23/12/2026, com seis pendências dele na §11. Página escrita pelo item `D69`.
 
 **O que esta página é:** a página única do recorte da primeira fatia jogável. O plano de playtest, a revisão do guia de arte e as ondas de código jogável apontam para ela. A regra de cada sistema continua no documento dele; aqui ficam o que entra, o que fica fora e como a fatia se aceita.
 
@@ -31,7 +31,7 @@ Acreditamos que a missão de abertura, jogada do começo ao fim em qualidade fin
 
 ## 5. Escopo
 
-A fatia começa na rua dos Distritos Inferiores, logo depois de o Gus sair de casa (fim do passo 1), e termina quando a dupla vence o primeiro combate e sai dos Dutos (fim do passo 8). Se a casa entra, é a pendência 1.
+A fatia começa no quarto do Gus, ligado à descida dos Distritos Inferiores por uma passagem curta (decisão do líder de 23/12/2026), e termina quando a dupla vence o primeiro combate e sai dos Dutos (fim do passo 8).
 
 ### 5.1 Dentro, por decisão do líder
 
@@ -41,11 +41,13 @@ A fatia começa na rua dos Distritos Inferiores, logo depois de o Gus sair de ca
 
 3. **O enigma de energia em três circuitos com o Cauã.** Nos Dutos, um aparato da Era 1 ainda ligado é a fonte, com um ruído sutil e sem nome dentro dele. O Cauã aparece hostil, achando que o Gus causou o defeito, e os dois desligam o aparato juntos: o jogador lê o circuito com o scan e decide a ordem dos nós, e o Cauã conduz a corrente nessa ordem. São três sub-circuitos em sequência, cada um com uma regra nova: ordem, evitar o nó corrompido e redirecionar (passos 6 e 7). Desenho: `gus-abertura.md` §13.5, §13.5b e §13.6; `mundo-topologia.md` §4 (Dutos, aparato da abertura). O desenho de cada sub-circuito segue aberto em `gus-abertura.md` §13.7.
 
-4. **O primeiro combate em dupla.** Na saída dos Dutos, um autômato corrompido pelo mesmo sinal bloqueia um corredor estreito, e o Gus e o Cauã lutam juntos (passo 8). Valem as decisões de 07/12 sobre a luta: cada um faz até três ações na sua vez, e a espera até a próxima vez é a soma do custo delas; o inimigo escolhe o alvo por sorteio com pesos, feito quando a intenção aparece e gravado, e o que a tela mostra é o que acontece; de graça, o jogador vê o tipo da próxima ação, o alvo e o dano aproximado, e o detalhe sai da leitura paga dos óculos; o golpe recebido toca só efeito sonoro, nunca voz; o Gus leva cinco comuns e um espaço de especial. Desenho: `combat.md`, `battle-screen.md` e `deck-mao-sistema.md`; `docs/decisoes-do-lider.md`, linhas 26 a 28, 34 e 41. Itens: `D79`, `D80`, `D73`, `D77`. O inimigo e os números dele são a pendência 5.
+4. **O primeiro combate em dupla.** Na saída dos Dutos, um autômato corrompido pelo mesmo sinal bloqueia um corredor estreito, e o Gus e o Cauã lutam juntos (passo 8). Valem as decisões de 07/12 sobre a luta: cada um faz até três ações na sua vez, e a espera até a próxima vez é a soma do custo delas; o inimigo escolhe o alvo por sorteio com pesos, feito quando a intenção aparece e gravado, e o que a tela mostra é o que acontece; de graça, o jogador vê o tipo da próxima ação, o alvo e o dano aproximado, e o detalhe sai da leitura paga dos óculos; o golpe recebido toca só efeito sonoro, nunca voz; o Gus leva cinco comuns e um espaço de especial. Desenho: `combat.md`, `battle-screen.md` e `deck-mao-sistema.md`; `docs/decisoes-do-lider.md`, linhas 26 a 28, 34 e 41. Itens: `D79`, `D80`, `D73`, `D77`. O inimigo é o Sentinela-Bit, com a aparência e a história do autômato da missão, partindo dos números que ele já tem e medido de novo para a dupla, e segue valendo a regra de só um inimigo fraco no tutorial (`onboarding-vs.md`, DA-1) (decisão do líder de 23/12/2026).
 
 5. **Um ponto de save.** Leitura recomendada, a confirmar na pendência 4: o único ponto de save é a porta de entrada dos Dutos, a dungeon de abertura, a única de intensidade fraca. Lá dentro não há autosave, o save manual vale em qualquer ponto, e carregar devolve o Gus à entrada. Fechar o jogo no meio da luta não guarda nada dela, e ao reabrir o jogador volta ao último save feito antes da luta. Desenho: `save-por-local.md` §1.2 e §1.3. Itens: `D70`, `D72`, `D11`.
 
 6. **Morte só no modo Médio.** O jogo novo nasce em Médio, a dificuldade padrão, que é a única da fatia; por isso a fatia não tem a tela de escolha de dificuldade. Quando a morte dispara, o Gus acorda no Hospital com a perda do Médio; o gatilho é a pendência 2, e o que esse hospital mínimo tem e onde ele fica é a pendência 3. Fechar o jogo não é morrer. Desenho: `modos-morte.md` §1 e §2.1; `economia.md` §3.3; `pillars.md`, seção "Game over"; `save-por-local.md` §1.3. Itens: `D70`, `D75`.
+
+7. **O quarto do Gus.** Só o quarto, o beat 1 da abertura, com o scan nos objetos e o teste da carta, ligado à descida por uma passagem curta (decisão do líder de 23/12/2026). É onde o primeiro teste mede a meta dos cinco minutos. Desenho: `gus-abertura.md` §2; `onboarding-vs.md` §2. Item: `D71`.
 
 ### 5.2 Fora, por decisão do líder
 
@@ -59,7 +61,7 @@ A fatia começa na rua dos Distritos Inferiores, logo depois de o Gus sair de ca
 
 Nada nesta lista foi cortado por esta página: são partes que a missão de abertura não tem (`gus-abertura.md` §13.3) e que a decisão não pôs dentro. Entrar com qualquer uma é decisão do líder.
 
-- A abertura antes da missão: o quarto do Gus, a botica do Brunus, o recado e a partida (`gus-abertura.md` §1 a §6). Ver a pendência 1.
+- A abertura antes da missão, fora o quarto do Gus (§5.1, item 7): a botica do Brunus, o recado e a partida (`gus-abertura.md` §1 a §6).
 - O puzzle de patrulha do Gambito e qualquer patrulha com cone de visão.
 - Encontros aleatórios e qualquer luta além da primeira.
 - Os outros companheiros: na fatia, só o Cauã entra na party.
@@ -71,11 +73,11 @@ Nada nesta lista foi cortado por esta página: são partes que a missão de aber
 
 ### 5.4 O que vale em toda a fatia
 
-- **Enigma e investigação (GW-38):** *"qualquer solução em que o jogo aponte a resposta contradiz esta decisão"*. O scan mostra só que o objeto é interativo, o estado dele e a silhueta, nunca a regra, a fórmula nem o método (decisão de 07/12, linha 30). O realce de interativo é igual para todo elemento de um enigma, nunca filtrado pelo acerto (decisão técnica do CTO de 07/12, a ratificar). Nem o Cauã, nem a Doralice, nem os vizinhos anunciam o padrão numa fala; nenhuma passagem cede à insistência nem à tentativa exaustiva confortável; o jogo confere só a resposta certa.
+- **Enigma e investigação (GW-38):** *"qualquer solução em que o jogo aponte a resposta contradiz esta decisão"*. O scan mostra só que o objeto é interativo, o estado dele e a silhueta, nunca a regra, a fórmula nem o método (decisão de 07/12, linha 30). O realce de interativo é igual para todo elemento de um enigma, nunca filtrado pelo acerto (decisão técnica do CTO de 07/12, ratificada pelo líder em 23/12/2026). Nem o Cauã, nem a Doralice, nem os vizinhos anunciam o padrão numa fala; nenhuma passagem cede à insistência nem à tentativa exaustiva confortável; o jogo confere só a resposta certa.
 - **Câmera e locomoção (GW-26):** câmera fixa, e nada na fatia ensina a girá-la; o Gus anda em oito direções e é desenhado nas cardeais.
 - **Texto e voz:** nenhum tutorial em parede de texto e nenhuma abertura cinematográfica com mais de noventa segundos (corte C-16); nenhuma voz (corte C-04).
 - **Desempenho:** nenhum número de quadros, entidades ou partículas fixado antes de medir, com instrumento de medida desde a primeira cena, e o número medido alimenta a revisão do guia de arte (decisão técnica do CTO de 07/12, a ratificar).
-- **Arte:** qualidade final nas duas áreas e em todo o elenco da missão, com uma paleta por área (decisão de 07/12, linha 29) e a sombra de sprite vinda do motor, em tempo de execução, nunca desenhada (`docs/art/style-guide.md` §13). Gerar e corrigir asset visual é trabalho do líder (`ART-2`).
+- **Arte:** qualidade final nas duas áreas, no quarto do Gus e em todo o elenco da missão, com uma paleta por área (decisão de 07/12, linha 29) e a sombra de sprite vinda do motor, em tempo de execução, nunca desenhada (`docs/art/style-guide.md` §13). Gerar e corrigir asset visual é trabalho do líder (`ART-2`).
 
 ## 6. Critérios de aceite
 
@@ -128,8 +130,7 @@ Cada pedido com o uso real da fatia vai pelo bus quando o código esbarrar na fa
 ## 9. Riscos
 
 1. **A fatia depende de três faltas do GlintFx sem data:** a tela, o sorteio e a cifra. Mitigação: escrever já as regras puras da fatia, mandar cada pedido com o uso real quando o código esbarrar e nunca contornar.
-2. **Os testadores só jogam uma vez sem conhecer o jogo.** Mitigação: decidir a pendência 1 antes de fechar o plano de playtest.
-3. **A contradição sobre o gatilho da morte no Médio e a falta do Hospital no `PLACES.md` travam a regra de morte (GW-13).** Mitigação: levar as pendências 2 e 3 ao líder antes da onda que escreve essa regra.
+2. **A contradição sobre o gatilho da morte no Médio e a falta do Hospital no `PLACES.md` travam a regra de morte (GW-13).** Mitigação: levar as pendências 2 e 3 ao líder antes da onda que escreve essa regra.
 
 ## 10. Porte por etapa
 
@@ -138,12 +139,6 @@ Descoberta e alinhamento dos documentos: M · Regras puras sem GlintFx (deduçã
 ## 11. Decisões pendentes do líder
 
 Cada uma com a opção recomendada primeiro.
-
-**Pendência 1. Onde a fatia começa, e a meta dos cinco minutos.** A decisão põe o começo na descida (linha 32 do índice), e a meta dos cinco minutos, decidida no mesmo dia, conta até a primeira dedução que funciona ainda em casa, com o scan nos objetos do quarto e o teste da carta (linha 48). Com a casa fora, o primeiro teste com a família não mede essa meta, e um teste seguinte já não terá jogadores novatos.
-
-1. **Recomendada:** acrescentar só o beat 1 da abertura (`gus-abertura.md` §2), o quarto do Gus com o scan nos objetos e o teste da carta, ligado à descida por uma passagem curta. Ganho: o primeiro teste mede a meta principal do jogo com jogadores novatos de verdade. Custo: mais um lugar em qualidade final (o apartamento, que `gus-abertura.md` §13.2 dá como já em produção) e o teste da carta.
-2. Manter a fatia como está e medir a meta dos cinco minutos numa fatia seguinte. Custo: a meta passa a ser medida com testadores que já conhecem o jogo, ou com testadores novos.
-3. Medir nesta fatia, no lugar da meta de 07/12, o tempo até a primeira dedução que funciona nos Distritos Inferiores. Custo: muda a meta que o líder fixou.
 
 **Pendência 2. O gatilho da morte no Médio.** `modos-morte.md` §1 (linha 22) e `pillars.md` (linha 140) disparam a morte quando o Gus chega a 0 de HP; `economia.md` §3.3.1 (linha 128) diz do modo seguro: *"Só ofertado em wipe REAL (party toda incapacitada)"*. Na luta em dupla, as leituras se separam quando o Gus cai e o Cauã fica de pé, e pela GW-13 a regra de morte da fatia não avança antes da decisão.
 
@@ -159,11 +154,6 @@ Cada uma com a opção recomendada primeiro.
 
 1. **Recomendada:** só a porta de entrada dos Dutos, com a regra de intensidade fraca (`save-por-local.md` §1.2), e nenhum save na rua dos Distritos Inferiores. Ganho: um só lugar para onde se volta, e o teste da regra que só a dungeon de abertura tem. Custo: quem fecha o jogo antes de chegar aos Dutos recomeça a fatia.
 2. A porta dos Dutos mais o save livre da rua (`save-por-local.md` §1.1). Custo: mais um caminho de save a provar, e a fatia passa a ter mais de um ponto de save.
-
-**Pendência 5. O inimigo do primeiro combate.** O passo 8 fala num autômato corrompido, *"reusando o inimigo-autômato"*, sem statline. O único inimigo com HP e ataque medidos é o Sentinela-Bit (`combat.md`, linha 1130), medido numa party de três, e a fatia luta em dupla. Pelo procedimento do CPO de 07/12 (linha 87 do índice), o `lead-game-designer` propõe os números como marcadores de playtest, o `data-scientist` mede por simulação e o líder ratifica cada statline.
-
-1. **Recomendada:** o autômato corrompido é o Sentinela-Bit com a ficção da missão, partindo dos números medidos e remedido para a dupla. Ganho: um inimigo só, com número já medido, e o Cauã (Elétrico) como dano natural contra ele (Cinético). Custo: reconciliar o nome e a ficção do Sentinela-Bit com os do autômato.
-2. Um inimigo novo, com statline própria proposta, medida e ratificada. Custo: mais um ciclo de medição antes da fatia.
 
 **Pendência 6. O catálogo de ambientes de combate.** `combat.md` §17, item 15 (linha 968), traz decisão do criador para o slice daquela seção: o catálogo completo, *"todos os ~15"* terrenos, mais climas e períodos, como dados. A decisão de 07/12 não fala de ambientes.
 
@@ -194,8 +184,7 @@ O alinhamento de cada documento é trabalho do `TODO.md`; esta tabela só regist
 | `docs/design/gus-abertura.md:290` | o título fala em sete passos | a tabela logo abaixo tem oito |
 | `docs/design/gus-abertura.md:171` | "o mundo aberto responde por dificuldade" | corte C-02 |
 | `docs/qa/playtest_plan_vs.md:97` | o teste não exige arte final | a decisão pede qualidade final |
-| `docs/qa/playtest_plan_vs.md:11`, `:31`, `:34`, `:57` | a métrica para no Sentinela-Bit e na primeira patrulha | a fatia não tem patrulha, e a meta dos cinco minutos de 07/12 conta até a primeira dedução em casa (`D71`; pendência 1) |
-| `docs/design/mecanicas/onboarding-vs.md:51`, `:129`; `docs/design/mecanicas/combat.md:1101` a `:1131` | luta-tutorial só com o Sentinela-Bit, o Daemon-Guard logo depois, e o encontro de referência com party de três | a fatia tem uma luta só, em dupla, contra o autômato corrompido (pendência 5) |
+| `docs/design/mecanicas/combat.md:1101` a `:1131` | o encontro de referência, com party de três | a fatia luta em dupla, e o Sentinela-Bit se mede de novo para a dupla (decisão do líder de 23/12/2026) |
 | `docs/design/mecanicas/core-loop-exploracao.md:27`, `docs/design/mecanicas/puzzle-gambito.md:38` | a área-cidade do VS tem um nó de cada tipo, com a patrulha do Gambito | a missão põe a luta nos Dutos e não tem patrulha |
 | `docs/design/mecanicas/stamina.md:15`, `:67` | a estamina entra no vertical slice | a decisão de 07/12 não traz estamina nem corrida |
 | `docs/design/mecanicas/economia.md:4` | economia mínima ativa no VS | a fatia não tem loja, e o crédito depende da pendência 3 |

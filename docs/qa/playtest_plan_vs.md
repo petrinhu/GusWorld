@@ -1,6 +1,6 @@
 # Plano de Playtest: Vertical Slice
 **Status:** Proposta para ratificação. Sprint solo 2026-06-04. F2-QA.4/F2-D.7.
-**Cross-ref:** gdd.md §8, onboarding-vs.md §2/§7/§8, `docs/design/primeira-fatia-jogavel.md` (pendências 1 e 5), `docs/decisoes-do-lider.md` (linhas 32 e 48).
+**Cross-ref:** gdd.md §8, onboarding-vs.md §2/§7/§8, `docs/design/primeira-fatia-jogavel.md` (§5), `docs/decisoes-do-lider.md` (linhas 32 e 48).
 
 **Convenção:** pt-br. Termos de game-dev no original (time-to-fun, telemetria, facilitador, gargalo, gate, telegraph). Sem em-dash.
 
@@ -10,9 +10,7 @@
 
 **Objetivo:** validar a métrica primária do GDD §8: **time-to-fun ≤ 5min, até a primeira dedução que funciona, ainda em casa** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 48). Provar que um jogador novato, com o scan nos objetos do quarto e o teste da carta, chega sozinho à primeira dedução certa, sem briefing e sem nenhum modal de texto (anti-pillar wall-of-text). O primeiro combate é meta secundária, medida à parte (§3).
 
-**Dependência de escopo:** a fatia definida abaixo começa depois de o Gus sair de casa. A métrica primária só se mede neste teste se a casa entrar na fatia, o que é decisão pendente do líder (`primeira-fatia-jogavel.md`, pendência 1). Sem a casa, este teste mede só a meta secundária e os critérios de aceite da fatia.
-
-**Escopo (o VS):** a primeira fatia jogável, definida em `docs/design/primeira-fatia-jogavel.md`: a missão de abertura em qualidade final, da descida dos Distritos Inferiores até os Dutos, com investigação pelo scan, o enigma de energia em três circuitos com o Cauã, o primeiro combate em dupla, um ponto de save e morte só no modo Médio; ficam fora a floresta, o hospital completo, a loja, as outras dificuldades e a música final. Build de release exportado (M.4), não editor.
+**Escopo (o VS):** a primeira fatia jogável, definida em `docs/design/primeira-fatia-jogavel.md`: o quarto do Gus, ligado à descida por uma passagem curta (decisão do líder de 23/12/2026), e a missão de abertura em qualidade final, da descida dos Distritos Inferiores até os Dutos, com investigação pelo scan, o enigma de energia em três circuitos com o Cauã, o primeiro combate em dupla, um ponto de save e morte só no modo Médio; ficam fora a floresta, o hospital completo, a loja, as outras dificuldades e a música final. Build de release exportado (M.4), não editor.
 
 **O que NÃO é:** não é teste de bug nem QA funcional (zero crash já é exit-criterion do M.1, fora daqui). Não é teste de balance numérico (D.1) nem de perf (M.2). Este é teste de **fun e onboarding**: o objeto medido é o tempo e o ponto de fricção do aprendizado, não a corretude do código.
 
@@ -33,7 +31,7 @@ Ordem sugerida: Gus Dragon e [Iagows](https://github.com/iagows) primeiro (frios
 **time-to-fun** = tempo do `SESSION_START` até `FIRST_DEDUCTION_RESOLVED`, **tendo escaneado ao menos um objeto do quarto e testado a carta** (`FIRST_SCAN_ROOM`, `FIRST_CARD_TEST`). Cronômetro de **gameplay real** (exclui pausas, menus, leitura fora de fluxo).
 
 - **Alvo primário:** ≤ **5:00** (GDD §8, onboarding §7, timeline de 0:00 a 5:00).
-- **Meta secundária, medida à parte:** o tempo de `COMBAT_STARTED` até `FIRST_COMBAT_WON` no primeiro combate da fatia, com os verbs de combate executados (compilar, scan-combate, prever, combo). Sem alvo de tempo: o alvo é decisão pendente do líder, e até lá só se registra. O inimigo é o autômato corrompido da saída dos Dutos (`primeira-fatia-jogavel.md`, pendência 5).
+- **Meta secundária, medida à parte:** o tempo de `COMBAT_STARTED` até `FIRST_COMBAT_WON` no primeiro combate da fatia, com os verbs de combate executados (compilar, scan-combate, prever, combo). Alvo provisório de 3 a 5 minutos, com teto de 8, conferido neste teste. O inimigo é o Sentinela-Bit, com a aparência e a história do autômato corrompido da saída dos Dutos, medido de novo para a dupla. Os dois pontos são decisões do líder de 23/12/2026.
 
 Secundárias não bloqueantes (GDD §8): "would play again" ≥ 70% (2/3 já satisfaz).
 
@@ -59,8 +57,6 @@ Formato: **1 CSV por sessão** (`docs/qa/runs/<testador>_<data>.csv`), 1 linha p
 | `COMPILE_ERROR` | cada `ERRO DE COMPILAÇÃO` (combat.md §10) | `CombatBus.ActionResolved` (rejeitada) | payload = tipo do erro; conta repetição |
 | `FIRST_COMBAT_WON` | o primeiro combate da fatia termina em vitória | `CombatBus.CombatEnded` (outcome=Victory) | stop da meta secundária, medida à parte |
 | `SESSION_END` | save manual ou fim da sessão | save/load (G.8) / `PlayerBus` | encerra log |
-
-Sem a casa na fatia (pendência 1), `SESSION_START` dispara no 1º input na rua dos Distritos Inferiores, e os três eventos do quarto não disparam.
 
 **Regras do contrato:** (a) todo evento carrega `timestamp_ms_gameplay` que NÃO avança durante pausa/menu; (b) eventos `FIRST_*` disparam **uma única vez** por sessão (o 1º contato é o que mede aprendizado); (c) `COMPILE_ERROR` é o único repetível e seu payload distingue o tipo (mana/AP/alvo/Null-sem-Scan/pipeline-cheia, §10) para detectar "regra não ensinada pelo erro" (onboarding §8); (d) os nomes de `action` no payload (`UseCard`/`Scan`/`Predict`/`Reorder`) seguem a §12/§16 do combat.md, não inventar.
 
@@ -117,4 +113,4 @@ Só DEPOIS de encerrada a run (nunca durante):
 
 ---
 
-**Última revisão:** 22/12/2026, item `D71`: métrica primária até a primeira dedução em casa, primeiro combate como meta secundária medida à parte e qualidade final no gate de disparo, pelas decisões do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linhas 32 e 48).
+**Última revisão:** 23/12/2026, item `D71`: quarto do Gus na fatia, alvo da meta secundária e inimigo da luta, pelas decisões do líder de 23/12/2026. Revisão anterior: 22/12/2026, item `D71`: métrica primária até a primeira dedução em casa, primeiro combate como meta secundária medida à parte e qualidade final no gate de disparo, pelas decisões do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linhas 32 e 48).
