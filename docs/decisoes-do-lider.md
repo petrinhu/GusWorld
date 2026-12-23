@@ -3387,3 +3387,43 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - H1-04: origem em camadas, nada se confirma.
 - H1-05: três versões do surto, verdade no melhor final da Jaci.
 - Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 14:56 -0300 | Ratificação H1-06 a H1-09
+- H1-06: a paz secular é a versão oficial.
+- H1-07: nove morreram e oito corpos já estavam lá; o nome de mestre se herda.
+- H1-08: o vilão se engana sobre o protocolo.
+- H1-09: o acidente nunca é confirmado.
+- Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 14:58 -0300 | Ratificação H1-11 a H1-14
+- H1-11: o clone da menina de nove anos fica aceso, sem comentário.
+- H1-12: duas organizações com as mesmas iniciais, de propósito.
+- H1-13: o atraso é a hesitação do Dante.
+- H1-14: duas letras na profecia, dúvida aberta.
+- Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 14:59 -0300 | Ratificação H1-15 a H1-18
+- H1-15: fita nunca enviada; o documento sai nos dois caminhos.
+- H1-16: a mesma mesa, só sugerido.
+- H1-17: nós fixos.
+- H1-18: os três anos ficam vazios, como gancho.
+- Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 15:03 -0300 | Ratificação H1-19 a H1-22
+- H1-19: culpa dividida.
+- H1-20: a dinastia do vilão é **real** (contra o que o agente tinha escrito).
+- H1-21: medalha e coleira.
+- H1-22: **fechar as três lacunas** (um agente propõe as respostas e o líder aprova).
+- Decidiu: o líder.
