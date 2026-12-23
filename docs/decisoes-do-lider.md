@@ -3234,3 +3234,17 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 6: a irmandade mais velha que todas as facções é o **segundo grande mistério**.
 - 7a: o Gus viu e ouviu o Vorto anos antes, sem ligar.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:37 -0300 | História, segunda rodada, itens 7b a 14
+- 7b e 7c: três leituras da morte do pai do Dante (oficial, engano de remédio, suspeita da empresa); o tema proibido sai; o Dante acha que escolheu, mas o caminho foi montado.
+- 8: a Faculdade descende de quem tentou enjaular a anomalia e esconde isso; as duas Octávias são a mesma pessoa.
+- 9: são dois livros, o público e o verdadeiro, escondido.
+- 10: "Adila" é cargo herdado; o culto existia antes da fundação oficial.
+- 11: o Helíaco recebeu em sonho uma escrita esquecida.
+- 12: o jogo vai de 21 de fevereiro ao equinócio de setembro; o pai chega em outubro; estações do sul.
+- 13: o nome "Patch-Zero" é do Gus; a empresa usa só um código.
+- 14: pacote de pontas aceito (língua do conto da Linda ligada à escrita; "Asmódicos" como polícia é o olhar do Cauã; na aldeia o homem toma o sobrenome da mulher; Praça do Compilador aprovada; a carta sem dono é segredo; a cifra é intencional).
+- Decidiu: o líder.
