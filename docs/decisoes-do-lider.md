@@ -4066,3 +4066,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Caixa de texto com limite de letras e linhas conferido por máquina, com idioma falso 40% mais longo.
 - Nomes internos: os atuais congelam; daqui em diante, em inglês, e fala de cena por cena e número.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 19:14 -0300 | Mundo, itens 1 a 4 (canon)
+- Clímax: os dois valem. A Selve Profunda é o fim da viagem (última masmorra); a Cúpula é a última luta, na arena que vira floresta, e ganha texto de ambiente.
+- Duas lutas seguidas (Sterling em chão de cidade, Patch-Zero em chão de floresta), com ponto de retomada entre elas.
+- Volta da floresta pelas drenagens, que depois viram atalho.
+- Os finais são escolhidos na arena, depois da luta.
+- Decidiu: o líder.
