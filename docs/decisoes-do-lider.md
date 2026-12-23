@@ -3187,3 +3187,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 9: o GlintFx vai **dentro do executável** do jogo (revoga a decisão de 25/08 de arquivo separado).
 - 6: o líder perguntou quais imagens antes de decidir.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:28 -0300 | Revisão técnica, pontos 6, 10, 11 e 12
+- 6: **sim** à bancada de arte, programa pequeno sem regra de jogo que nunca vai ao jogador (exceção nomeada na GW-06). O líder avisa que ainda vai refazer várias imagens.
+- 10: **sem exceção**: "nao contorne glintfx nem o editor de mapas".
+- 11: o guarda de testes passa a rodar os testes das regras **direto na máquina**, pela fila de trabalho pesado; a caixa fica para testes com janela.
+- 12: o save guarda **o resumo da tela de saves e valores calculados das regras** (estes descartados e recalculados quando a versão do jogo muda); as regras nunca leem o resumo.
+- Decidiu: o líder.
