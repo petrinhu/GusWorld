@@ -6,7 +6,7 @@ DOM: ELM eletromag `#22D3EE` · FIS física `#A78BFA` · MAT matemática `#34D39
 
 | ID | Figura | Carta | Domínio | Rarid. (prov.) |
 | :--- | :--- | :--- | :--- | :--- |
-| **ELM-01-C_v1.0** | Faraday | Gaiola de Faraday | eletromag | C ✅ (canonizada) |
+| **ELM-01-C_v1.0** | Faraday | Gaiola de Faraday | eletromag | C (confirmada) |
 | ELM-02-R_v1.0 | Maxwell | Onda Unificada | eletromag | R |
 | ELM-03-R_v1.0 | Tesla | Ressonância de Tesla | eletromag | R |
 | ELM-04-C_v1.0 | Volta | Volt-Leech | eletromag | C |
