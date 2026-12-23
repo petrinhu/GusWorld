@@ -2975,3 +2975,21 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 27: o clímax final fica na **Selve Profunda**.
 - 28: a família de cenário 8 mora **no Núcleo Metropolitano**, na Cúpula Sterling e torres.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:26 -0300 | Design 29 a 32 (D77)
+- 29: a Orla Recursiva é **mistura das famílias 1 e 7**, sem família própria.
+- 30: a Montadora Confluência é da **família 4**.
+- 31: a Área faraday é da **família 6**.
+- 32: cores das famílias saem por **amostras do diretor de arte**, aprovadas uma a uma.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:27 -0300 | Combate 19, 21, 22 e 23 (D80)
+- 19: **uma regra só**: Torre-Autômata e Drone-Vigia também são personagens.
+- 21, 22 e 23: `dante_jab`, `dante_torre` e `dante_torre_pesada` são **rápidas**, com os números como ponto de partida PLAYTEST.
+- Decidiu: o líder.
