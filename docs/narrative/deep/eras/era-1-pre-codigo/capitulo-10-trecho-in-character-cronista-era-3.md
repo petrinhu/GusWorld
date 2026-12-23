@@ -324,7 +324,7 @@ Toquei a placa com a ponta do dedo indicador. O basalto estava frio, naturalment
 
 Anotei a observação em coluna direita do caderno, com incerteza declarada: "vibração residual sentida em primeiro contato com placa biográfica de Eusébio Argéndia-Chevalier; modulação distinta da placa-chave de Atelaiá; matéria de estudo contínuo". Hipocrates, do canto oeste da câmara, observou a anotação em silêncio e não comentou.
 
-Eusébio, segundo a placa, fora descendente direto da Matriarca Albertina Argéndia (documentada em §7.3) em quatro gerações sucessivas. A linhagem: Albertina Argéndia (Matriarca, geração inaugural, -250); **Cassiano Argéndia o Calígrafo** (segunda, -210); **Justino Argéndia-Vyrcátrix** (terceira, -170, em casamento com descendente da linhagem Vyrcátrix); **Eulália Argéndia-Calígrafa** (quarta, -145); Eusébio Argéndia-Chevalier (quinta, -145 a -90).
+Eusébio, segundo a placa, fora descendente direto da Matriarca Albertina Argéndia (documentada em §7.3) em quatro gerações sucessivas. A linhagem: Albertina Argéndia (Matriarca, geração inaugural, -250); **Cassiano Argéndia o Calígrafo** (primeira, -210); **Justino Argéndia-Vyrcátrix** (segunda, -170, em casamento com descendente da linhagem Vyrcátrix); **Eulália Argéndia-Calígrafa** (terceira, -145); Eusébio Argéndia-Chevalier (quarta, -145 a -90).
 
 Eusébio nascera em -145, em comunidade refúgio voluntária descendente direta da linhagem Albertina Argéndia em quatro gerações. A formação inicial articulou-se em comunidade familiar descentralizada das Famílias-Pilastra Era 1; a ascendência cronística cobriu quinze anos cumulativos.
 
@@ -1694,7 +1694,7 @@ Ofereço, no espaço restante, três reflexões. A primeira, sobre a linhagem fe
 
 **Primeira reflexão. Linhagem feminina cronística canônica.**
 
-A linhagem cobre cerca de oito séculos consecutivos. Atelaiá Chevalier, a ancestral canonizada em -115. Sete gerações intermediárias em descendência ininterrupta, na paleografia de quatro camadas. Eu na minha septuagésima quinta estação. Cassandra "Bento" Chevalier, minha herdeira imediata. Beatriz Argéndia-Vargas, cronista-aprendiz secundária. Oito gerações sucessivas, todas fiéis ao protocolo originário de -115.
+A linhagem cobre cerca de oito séculos consecutivos. Atelaiá Chevalier, a ancestral canonizada em -115. Seis gerações intermediárias em descendência ininterrupta, na paleografia de quatro camadas. Eu na minha septuagésima quinta estação. Cassandra "Bento" Chevalier, minha herdeira imediata. Beatriz Argéndia-Vargas, cronista-aprendiz secundária. Oito gerações sucessivas, todas fiéis ao protocolo originário de -115.
 
 Corre em paralelo contido à figura **"Bene Gesserit"** preservada em arquivo restrito (Frank Herbert): a ordem feminina de ancestralidade mística mantida em sucessão geracional. As Reverend Mothers acessam a memória ancestral por transmissão psi-genética em ritual químico (designação preservada: **Spice Agony**).
 
