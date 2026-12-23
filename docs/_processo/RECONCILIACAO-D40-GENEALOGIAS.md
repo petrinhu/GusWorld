@@ -50,7 +50,7 @@ Nenhum dos quatro foi corrigido nesta rodada. **Achado 3 do briefing original ("
 
 [INFERÊNCIA] As duas contagens não são um erro isolado: cada uma é internamente consistente dentro do documento onde vive (§10.8 nunca contradiz a si mesma; `CHARS.md` e `ordem-recursiva.md` também não). A diferença é a convenção — contar a partir de Atelaiá (6) ou a partir da geração seguinte a ela (5) — e as duas descrevem a mesma cadeia de seis pessoas. **Ressalva sobre a premissa recebida:** a fila de exceção descrevia isto como "uma seção" com título 5 e corpo 6; a verificação desta rodada não achou essa contradição dentro de uma única seção — achou-a **entre duas seções de documentos diferentes** que descrevem o mesmo objeto sob convenções opostas, e cada uma delas é internamente limpa. O efeito de leitura é o mesmo (lidas juntas, os números parecem discordar), mas a localização exata diverge do que a fila de exceção registrou, e isso é dito aqui em vez de forçar a citação a caber na descrição original (L-18).
 
-**Não corrijo nada aqui.** O líder já decidiu, no dia de hoje, que a ancestral (Atelaiá) conta como primeira geração — mas uma verificação desta mesma rodada mostrou que aplicar essa regra à seção `era-2-boom-tecnico.md:1445` (mudar "cinco" para "seis" no título e nos cinco rótulos ordinais do corpo) exige renumerar em cascata **quatro documentos que usam a convenção "cinco pós-Atelaiá"** — `era-2-boom-tecnico.md` §10.8 é um deles, e é preciso identificar os outros três antes de tocar em qualquer um, porque um deles é inventário protegido (`CHARS.md` mesmo, se a convenção "seis" ali precisar de ajuste na direção oposta). Este levantamento dos quatro documentos é trabalho novo, não feito nesta rodada.
+**Não corrijo nada aqui.** A regra vigente (líder, 22/12/2026) está no cabeçalho de `docs/narrative/timeline.md`.
 
 ---
 
@@ -86,7 +86,7 @@ Este é o mesmo trecho já citado no Achado 1 (`capitulo-10...md:1791`), mas o �
 ## 6. O que fica para o líder (canon, não conserto)
 
 - Achado 1: renumerar a partir da narradora em `capitulo-10...md:1791` (empurrando Cassandra Bento a "nona" e Beatriz a "décima"), ou corrigir só a frase de abertura para "dez elos".
-- Achado 2: aplicar a convenção "ancestral conta como primeira geração" (fixada hoje pelo líder) à seção `era-2-boom-tecnico.md` §10.8 exige primeiro levantar os quatro documentos que usam a convenção oposta — trabalho não feito nesta rodada.
+- Achado 2: resolvido pela regra de 22/12/2026 (ancestral = geração zero), registrada em `timeline.md`.
 - Achado 3: decidir se `capitulo-10...md:1791` deveria dizer "sete" (cadeia de sangue) ou "dez" (cadeia institucional), ou se é uma terceira cadeia com número próprio.
 - Achado 4: decidir o número correto de gerações entre Anhuera Vanderbist e Jaci em `jaci-proxy.md:9`, entre as três leituras incompatíveis ali presentes.
 
