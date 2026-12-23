@@ -3834,3 +3834,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Chefes variam dentro da fase: mesmas fases e golpes, ordem sorteada; a carta de prever continua valendo.
 - Demais itens: aprovados.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 16:58 -0300 | Ratificação J2-06 a J2-11, J3-01 a J3-08 e J3-10
+- Todos aprovados.
+- Decidiu: o líder.
