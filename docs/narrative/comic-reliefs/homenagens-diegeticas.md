@@ -83,7 +83,7 @@ Loop infinito. Gus eventualmente sai. NPC continua falando.
 **EE-8: O Olho Esculpido**
 
 Mini-boss opcional na fronteira-Selve. Olho gigante voador, vermelho. Drop: **Token-da-Vísion-Antiga** (revela toda telegrafia inimiga por 3 turnos). Diary:
-> *"Algumas culturas honram olhos como demônios. Aqui ele é caaçável."*
+> *"Algumas culturas honram olhos como demônios. Aqui ele é caçável."*
 
 ---
 

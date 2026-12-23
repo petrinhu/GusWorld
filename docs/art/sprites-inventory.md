@@ -15,7 +15,9 @@ Duas partes, deliberadamente separadas:
   reconfira num comando só. Ela descreve o disco em **31/08/2026, 21:11
   (America/Recife)** — divergência entre esta parte e o disco é erro DESTE
   documento, nunca do disco. **Rode o comando; não cite o número daqui de cabeça**
-  depois que o disco tiver mudado.
+  depois que o disco tiver mudado. Contagem de pastas e de arquivos fica só no
+  inventário automático, que `python3 tools/art/sprites_inventory_gen.py` regenera
+  do disco; o texto escrito à mão aponta para ele.
 - **PARTE DE JULGAMENTO** — o que não se mede: qual pasta é a ativa e por quê, o que
   foi decidido pelo líder e quando, o que aguarda decisão, papel de cada
   personagem. Escrita à mão, como antes.
@@ -39,10 +41,10 @@ Verificação:
 
 - `/usr/bin/grep -i sprite .gitignore` → **zero linhas**. Não existe regra
   `resources/sprites/*` no `.gitignore`.
-- `find resources/sprites -type f | wc -l` → **898**.
-- `git ls-files resources/sprites | wc -l` → **898**.
-- `comm -3` entre as duas listas ordenadas → **0 linhas de diferença**: os 898
-  arquivos do disco são exatamente os 898 rastreados, sem arquivo fora do git nem
+- `find resources/sprites -type f | wc -l` e `git ls-files resources/sprites | wc -l`
+  dão o mesmo número.
+- `comm -3` entre as duas listas ordenadas → **0 linhas de diferença**: os
+  arquivos do disco são exatamente os rastreados, sem arquivo fora do git nem
   entrada fantasma no git.
 
 Não existe hoje nenhuma "exceção seletiva por arquivo" (nem `vanda_do_cafe/south.png`
@@ -51,48 +53,41 @@ incondicional sobre todo PNG de `resources/`, sem lista de exceções.
 
 ### Estrutura de topo
 
-- `find resources/sprites -mindepth 1 -maxdepth 1 -type d | wc -l` → **87 pastas de
-  nível 1**.
-- Pastas que **não** são personagem 1:1 (5): `icons-m5`, `personagens_inspirados`,
-  `world`, `models_frente`, `prospero_vance`.
-- **Personagens = 87 − 5 = 82.**
-- Varredura pasta a pasta dos 82 (`find "resources/sprites/<slug>" -maxdepth 1
-  -type d -name walk`): **6 têm `walk/`** — `caua_volt`, `iara_lumen`,
-  `bento_requiem`, `linda_siren`, `dante_grid`, `jaci_proxy`. **76 não têm.**
-- **Estáticos sem walk = 82 − 6 = 76.**
-- Dos 76, contagem item a item de `find "resources/sprites/<slug>" -maxdepth 1
-  -iname '*.png' | wc -l` mostra que **67 têm exatamente 4 arquivos**
-  (`south/north/east/west.png`) e **9 divergem**: 7 têm só `_concept_front.png` (1
-  arquivo — aguardando geração, ver parte de julgamento), `otelo_pancha` tem 5
-  (`_concept_front.png` + as 4 direções) e `patch_zero` tem 8 (4 direções cardeais +
-  4 diagonais).
+- `find resources/sprites -mindepth 1 -maxdepth 1 -type d | wc -l` conta as pastas
+  de nível 1; o resultado está na linha "Varredura" do inventário automático abaixo.
+- Pastas que **não** são personagem 1:1: `icons-m5`, `personagens_inspirados`,
+  `world`, `models_frente`.
+- **Personagens = pastas de nível 1 menos as que não são personagem 1:1.**
+- A coluna `walk/` do inventário automático mostra quem tem `walk/` (a mesma busca
+  de `find "resources/sprites/<slug>" -maxdepth 1 -type d -name walk`):
+  `caua_volt`, `iara_lumen`, `bento_requiem`, `linda_siren`, `dante_grid`,
+  `jaci_proxy`. Os demais personagens são **estáticos sem walk**.
+- Entre os estáticos, a coluna "arquivos no topo" do inventário automático mostra
+  quem tem exatamente os 4 arquivos de direção (`south/north/east/west.png`) e quem
+  diverge: os que têm só `_concept_front.png` (aguardando geração, ver parte de
+  julgamento), `otelo_pancha` (`_concept_front.png` + as 4 direções) e `patch_zero`
+  (4 direções cardeais + 4 diagonais).
 
 ### `models_frente/`
 
-`find resources/sprites/models_frente -type f` → **9 arquivos**, todos rastreados
-(`git ls-files resources/sprites/models_frente | wc -l` também dá 9):
+`find resources/sprites/models_frente -type f` → os arquivos abaixo, todos
+rastreados (`git ls-files resources/sprites/models_frente` dá a mesma lista; a
+contagem está no inventário automático):
 `androide_inimigo.png`, `bento.png`, `bertoldo_caim.png`, `caua.png`, `dante.png`,
 `iara.png`, `jaci.png`, `linda.png`, `sterling.png`.
 
 ### `personagens_inspirados/`
 
-`find resources/sprites/personagens_inspirados -type f | wc -l` → **183 arquivos**.
-Por subpasta:
-
-| subpasta | arquivos |
-|---|---|
-| `gus` | 173 |
-| `pyotor_vance` | 4 |
-| `yakov` | 3 |
-| `brunus_vetorial` | 3 |
-
-173 + 4 + 3 + 3 = **183**.
+`find resources/sprites/personagens_inspirados -type f | wc -l` dá o total, que o
+inventário automático abaixo mostra na coluna "total recursivo". As subpastas são
+`gus`, `pyotor_vance`, `yakov` e `brunus_vetorial`; a contagem de cada uma sai de
+`find resources/sprites/personagens_inspirados/<subpasta> -type f | wc -l`.
 
 ### Gus — `anims/breathing_idle/`
 
-`find .../gus/anims/breathing_idle -type f` → **20 arquivos**, 5 em cada uma das 4
-subpastas (`south`, `north`, `east`, `west`). `md5sum` dos 20 arquivos: **hashes
-todos distintos**, nenhuma repetição. Datas (`find -printf '%T+'`): `south/` em
+`find .../gus/anims/breathing_idle -type f` → o mesmo número de quadros em cada uma
+das 4 subpastas (`south`, `north`, `east`, `west`). `md5sum` de todos os quadros:
+**hashes todos distintos**, nenhuma repetição. Datas (`find -printf '%T+'`): `south/` em
 23/06/2026; `north/`, `east/` e `west/` em 23/07/2026 (lote posterior).
 
 A convenção `_breathing_idle_dirs_STAGING_2026-07-23/` **não existe**:
@@ -115,81 +110,66 @@ quatro estão em **256×256**, mas **não** na mesma técnica —
 | `west` | PaletteAlpha | 57 | 23/07/2026 |
 
 `south` é cor plena; `north`/`east`/`west` caem na faixa de paleta enxuta do
-resto do elenco (67 personagens estáticos de 4 direções ficam em 34 a 58 cores,
+resto do elenco (os personagens estáticos de 4 direções ficam em 34 a 58 cores,
 ver seção "Cauã Volt" na PARTE DE JULGAMENTO para um exemplo medido). As três
 foram geradas numa técnica diferente da do `south`, apesar de estarem, desde
 23/07/2026, na mesma pasta final que ele (ver julgamento do líder logo abaixo).
 
 ### `bento_requiem/` — pasta mista de tamanho
 
-- Direções (`south/north/east/west.png`, 4 arquivos no topo da pasta): `identify`
+- Direções (`south/north/east/west.png`, no topo da pasta): `identify`
   → **256×256** cada.
-- `anims/` (14 subpastas; `find resources/sprites/bento_requiem/anims -type f |
-  wc -l`): **181 arquivos**, todos **256×256** (amostrado por `identify`).
-- `walk/` (`find resources/sprites/bento_requiem/walk -type f | wc -l`): **24
-  arquivos**, todos **180×180** (`walk_<dir>_<n>.png`, plano, sem subpasta por
-  direção).
+- `anims/` (com subpastas; `find resources/sprites/bento_requiem/anims -type f |
+  wc -l` dá a contagem, que o inventário automático mostra na coluna `anims/`):
+  todos **256×256** (amostrado por `identify`).
+- `walk/` (`find resources/sprites/bento_requiem/walk -type f | wc -l` dá a
+  contagem, que o inventário automático mostra na coluna `walk/`): todos
+  **180×180** (`walk_<dir>_<n>.png`, plano, sem subpasta por direção).
 
 ### Anims dos companheiros (party)
 
-`find resources/sprites/<slug>/anims -type f | wc -l` para cada um dos 6 com
-`walk/`:
-
-| slug | arquivos em `anims/` |
-|---|---|
-| `caua_volt` | 0 |
-| `iara_lumen` | 0 |
-| `linda_siren` | 0 |
-| `dante_grid` | 0 |
-| `jaci_proxy` | 0 |
-| `bento_requiem` | 181 |
-
-Só `bento_requiem` tem `anims/` preenchido; nos outros 5 a pasta existe (`find`
-confirma o diretório) e está vazia.
+A coluna `anims/` do inventário automático abaixo dá, para cada um dos que têm
+`walk/`, o que `find resources/sprites/<slug>/anims -type f | wc -l` conta. Só
+`bento_requiem` tem `anims/` preenchido.
 
 ### `aleatorio.png`
 
 Não existe. `find . -iname 'aleatorio.png'` (projeto inteiro) → **0 resultados** no
 disco. `git log --all --diff-filter=A --name-only | grep -i aleatorio` só acha
 `docs/design/mecanicas/encontros-aleatorios.md` — falso-positivo do substring
-"aleatorio" num nome de arquivo de design, nunca uma imagem. `resources/images/`
-(raiz) tem **1 arquivo direto** (`find resources/images -maxdepth 1 -type f`):
-`vance_dragon_glyph.png` (244.826 bytes), mais 12 subpastas.
+"aleatorio" num nome de arquivo de design, nunca uma imagem. Na raiz de
+`resources/images/` (`find resources/images -maxdepth 1 -type f`) também não há
+`aleatorio.png`.
 
 ### `icons-m5/`
 
-`find resources/sprites/icons-m5 -type f | wc -l` (recursivo, com subpastas
-`familias/intent/modificador/retratos/status/`) → **50 arquivos**: **49
-PNGs** (`-iname '*.png'`) + **1 `REVISAO.html`** — não mencionado em versões
-anteriores deste documento.
+`find resources/sprites/icons-m5 -type f` (recursivo, com subpastas
+`familias/intent/modificador/retratos/status/`) → PNGs (`-iname '*.png'`) mais o
+`REVISAO.html`; a contagem está no inventário automático abaixo.
 
 ### `prospero_vance/`
 
-`find resources/sprites/prospero_vance -type f | wc -l` → **0**. A pasta **existe e
-está vazia** (`ls -la` mostra só `.` e `..`). O personagem é **canônico**:
-`CHARS.md` linha 179 o registra como "Comerciante-Itinerante Próspero Vance"
+Se a pasta existe e quantos arquivos tem, diz o inventário automático abaixo (pasta
+ausente não aparece na tabela). O personagem é **canônico**:
+`CHARS.md` o registra como "Comerciante-Itinerante Próspero Vance"
 ("Próspero"), **ancestral direto da família Vance** (Belinor → ... → Pyotor →
 Gargi → Gus), histórico da Era 1 (💀) — morto há muito tempo, não é NPC que anda
 pelo mundo, o que por si só explica a ausência de sprite de caminhada. O nome
-aparece em **14 arquivos** do corpus rastreado, com **43 menções** só em
+aparece em vários arquivos do corpus rastreado, com muitas menções em
 `docs/narrative/deep/eras/era-1-pre-codigo/capitulo-07-bancos-sementes-reliquia-ordem-recursiva-embrionaria.md` §7.7
-(`git ls-files -z | xargs -0 /usr/bin/grep -c "Pr[óo]spero"`), e `CHARS.md` linha
-226 descreve ainda a linhagem institucional inteira derivada dele (11 títulos da
+(conte com `git ls-files -z | xargs -0 /usr/bin/grep -c "Pr[óo]spero"`), e `CHARS.md`
+descreve ainda a linhagem institucional inteira derivada dele (11 títulos da
 Casa Comercial Vance, transmitidos ao longo de ~720 anos, cada portador com
 numeral romano e cognome).
 
 O prompt de imagem dele já existe
 (`resources/prompts_images/feitos/PROSPERO_VANCE_IMAGEPROMPT.md`), e ele é um dos
-**87 prompts de `resources/prompts_images/feitos/` (168 arquivos
-`*IMAGEPROMPT.md` no total) sem sprite de personagem gerado** — não é caso
-isolado. Medido agora, slug a slug, comparando cada prompt à árvore
-`resources/sprites/`: 86 desses 87 não têm pasta nenhuma em `resources/sprites/`;
-`prospero_vance` é o único com pasta já criada, e vazia. Essa é a peculiaridade
-real, registrada aqui como fato — sem conclusão sobre a causa.
+**prompts de `resources/prompts_images/feitos/` sem sprite de personagem gerado** — não é caso
+isolado.
 
 ### `seu_bertoldo_caim/`
 
-`find resources/sprites/seu_bertoldo_caim -type f` → 4 arquivos:
+`find resources/sprites/seu_bertoldo_caim -type f` →
 `east.png`, `north.png`, `south.png`, `west.png` (as 4 direções estáticas,
 sem `walk/`).
 
@@ -301,8 +281,8 @@ Varredura: pastas de nivel 1: 86 encontrados, 86 analisados, 0 falharam. imagens
 **O tamanho CANÔNICO e lógico do sprite de personagem é 180×180 para TODO o elenco**,
 decisão do líder por `AskUserQuestion` em 30/08/2026 (conteúdo completo em
 `docs/art/style-guide.md` §8). Isto **não é** o mesmo que o tamanho do arquivo no
-disco hoje: a maior parte do elenco já nasceu em 180×180, mas dois personagens
-estão em **256×256** — o **Gus** (protagonista, ver bloco ⭐ abaixo) e o
+disco hoje: a maior parte do elenco já nasceu em 180×180, mas há personagens
+em **256×256** — o **Gus** (protagonista, ver bloco ⭐ abaixo) e o
 **`bento_requiem`** (a parte medida acima confirma: direções + `anims/` em
 256×256, só `walk/` já em 180×180). **Esses arquivos NÃO são regerados** para
 bater com o canônico; o ajuste de 256 para 180 é feito **em tempo de execução,
@@ -341,11 +321,11 @@ Retratos/bustos de combate ficam à parte em `resources/sprites/icons-m5/retrato
 O jogo é **4-direcional sem flip** por design (Pillar 3); ver a memória
 `project_locomotion_animacao`.
 
-## Estado atual (82 pastas de personagem)
+## Estado atual (pastas de personagem)
 
 **`seu_bertoldo_caim` É PERSONAGEM** (decisão do líder, 30/08/2026): sai da lista de
-pastas especiais e conta no total. A contagem de personagens, antes 81, passa a
-**82** (ver aritmética completa na PARTE MEDIDA, seção "Estrutura de topo").
+pastas especiais e conta no total de personagens (aritmética na PARTE MEDIDA, seção
+"Estrutura de topo").
 
 ### `personagens_inspirados/` = os HOMENAGEADOS (inspirados em pessoas reais)
 
@@ -371,12 +351,12 @@ feito em tempo de execução pelo motor gráfico do GlintFx.
 
 ```
 personagens_inspirados/gus/
-├── rotations/            # 8 direções estáticas: 0_south 1_south-west 2_west
+├── rotations/            # direções estáticas: 0_south 1_south-west 2_west
 │                         #   3_north-west 4_north 5_north-east 6_east 7_south-east
-├── walk/{south,north,east,west}/   # 7 frames cada (locomoção 4-dir), mais
+├── walk/{south,north,east,west}/   # frames por direção (locomoção 4-dir), mais
 │                                    #   _south_strip.png solto no topo de walk/
-├── anims/                # estados de combate + idle (frames por estado):
-│   ├── breathing_idle/{south,north,east,west}/ (5 cada, 20 total)
+├── anims/                # estados de combate + idle, uma pasta por estado:
+│   ├── breathing_idle/{south,north,east,west}/
 │   │        ← a "RESPIRAÇÃO"/cansado. Sul gerado 23/06/2026; Norte/Leste/Oeste
 │   │          gerados 23/07/2026 via API HTTP direta (/animate-with-text-v3,
 │   │          first_frame = a rotação real de cada dir, animação
@@ -400,10 +380,10 @@ personagens_inspirados/gus/
 │   │          existiu no `TODO.md` nem em nenhum outro lugar do repositório**
 │   │          — só existia dentro deste próprio arquivo. Não procurar por ele
 │   │          de novo; o item real é `ART-2`.
-│   ├── battle_idle/ (7)  cast/ (7)  attack_melee/ (7)  attack_melee_east/ (9)
-│   ├── defend/ (5)  hurt_magic/ (5)  hurt_physical/ (5)  ko/ (7)  revive/ (7)
-│   ├── run/ (7)  run_east/ (9)  run_west/ (9)  victory/ (7)  dragon_victory/ (9)
-│   └── attack_melee_east_OLD_leftfacing/ (9)  ← LEGADO, não usar
+│   ├── battle_idle/  cast/  attack_melee/  attack_melee_east/
+│   ├── defend/  hurt_magic/  hurt_physical/  ko/  revive/
+│   ├── run/  run_east/  run_west/  victory/  dragon_victory/
+│   └── attack_melee_east_OLD_leftfacing/  ← LEGADO, não usar
 └── (raiz) gus_conceito.png (HD 1844×2304, NÃO-sprite) · gus_front_pixel.png ·
           gus_front_pixel_quant.png · retrato_gus_3q.png
 ```
@@ -418,17 +398,18 @@ mas é crítico no Gus.
 Estes 6 têm ciclo de caminhada pronto no top-level de `resources/sprites/`
 (o Gus, à parte, também tem — ver bloco ⭐ acima):
 
-| slug | dim (arquivo no disco) | walk frames | nota |
-|---|---|---|---|
-| `caua_volt` | 180×180 | 24 | **ATIVA — o Cauã do jogo**, desde a reversão do líder em 08/08/2026 — leia a nota abaixo |
-| `iara_lumen` | 180×180 | 24 | Infiltradora |
-| `bento_requiem` | **256×256 nas direções e em `anims/`; 180×180 em `walk/`** | 24 | Tanque. ⚠️ **Pasta mista** (ver PARTE MEDIDA) — o `walk/` já está no canônico, o resto não. Não regerar: o ajuste do resto é do motor gráfico do GlintFx em tempo de execução. |
-| `linda_siren` | 180×180 | 24 | Crowd Control |
-| `dante_grid` | 180×180 | 24 | TRAIDOR |
-| `jaci_proxy` | 180×180 | 24 | Healer |
+| slug | dim (arquivo no disco) | nota |
+|---|---|---|
+| `caua_volt` | 180×180 | **ATIVA — o Cauã do jogo**, desde a reversão do líder em 08/08/2026 — leia a nota abaixo |
+| `iara_lumen` | 180×180 | Infiltradora |
+| `bento_requiem` | **256×256 nas direções e em `anims/`; 180×180 em `walk/`** | Tanque. ⚠️ **Pasta mista** (ver PARTE MEDIDA) — o `walk/` já está no canônico, o resto não. Não regerar: o ajuste do resto é do motor gráfico do GlintFx em tempo de execução. |
+| `linda_siren` | 180×180 | Crowd Control |
+| `dante_grid` | 180×180 | TRAIDOR |
+| `jaci_proxy` | 180×180 | Healer |
 
-Nenhum dos 6 tem `anims/` preenchido hoje, exceto `bento_requiem` (181 arquivos —
-ver PARTE MEDIDA, "Anims dos companheiros").
+Nenhum dos 6 tem `anims/` preenchido hoje, exceto `bento_requiem`; a contagem de
+quadros de `walk/` e de `anims/` de cada um está no inventário automático da PARTE
+MEDIDA.
 
 ### Cauã Volt — reversão de 08/08/2026 (decisão do líder)
 
@@ -457,8 +438,9 @@ repositório.
   (`walk_<dir>_<f>.png`, sem subpasta por direção — export direto do gerador),
   suportado pelo campo de dado `SpriteLayout::walk_dir_subfolder` (não um `if` por
   personagem — lei do átomo, ADR-020).
-- **`caua_volt/` é a pasta ATIVA**: os 28 arquivos no disco (4 direções soltas + 24
-  quadros de `walk/`) são os recuperados pelo líder em 08/08/2026, medidos por
+- **`caua_volt/` é a pasta ATIVA**: os arquivos no disco (as 4 direções soltas e os
+  quadros de `walk/`, contados no inventário automático da PARTE MEDIDA) são os
+  recuperados pelo líder em 08/08/2026, medidos por
   `identify` em 180×180, `PaletteAlpha`, 34 a 53 cores conforme o quadro — já
   satisfazem o tamanho canônico de 180×180 (decisão do líder, 30/08/2026) **sem
   nenhuma regeração**.
@@ -468,43 +450,44 @@ repositório.
 Os 6 companheiros **deveriam** ganhar o conjunto de anims do Gus via API HTTP
 direta (`animate-with-text-v3`, `no_background`, referência = o sprite direcional
 real de cada um) — mas **a parte medida confirma que só o `bento_requiem` recebeu
-o lote** (181 arquivos); `caua_volt`, `iara_lumen`, `linda_siren`, `dante_grid` e
+o lote**; `caua_volt`, `iara_lumen`, `linda_siren`, `dante_grid` e
 `jaci_proxy` têm `anims/` vazio. **Não existe** a pasta de staging
 `_<anim>_STAGING_2026-07-23/` — nem para o Bento, nem para nenhum outro. O Gus
 recebeu, no mesmo período, o
 `breathing_idle` de Norte/Leste/Oeste (ver bloco ⭐ acima), já na pasta final.
 
 O **Gus protagonista** tem a árvore mais completa de todas (ver bloco ⭐ acima:
-8 rotações + walk 4-dir + 16 estados de anim, incluindo agora `breathing_idle` nas
+rotações + walk 4-dir + estados de anim, incluindo agora `breathing_idle` nas
 4 direções). O que falta nele hoje é o resto do elenco: os 6 companheiros ainda não
 receberam o pacote de `anims/` que essa geração pretendia entregar, exceto o
 Bento.
 
 ### `models_frente/`
 
-Existe com 9 arquivos rastreados (ver PARTE MEDIDA). **O papel dela não está
+Existe, com arquivos rastreados (ver PARTE MEDIDA). **O papel dela não está
 decidido aqui** — só o conteúdo é descrito.
 
-### Personagens com 4 direções estáticas, SEM walk (76)
+### Personagens com 4 direções estáticas, SEM walk
 
 A maioria do elenco de mundo/NPCs: 180×180, `south/north/east/west.png`, zero
-walk. 67 deles têm exatamente esses 4 arquivos. Os outros 9 divergem (ver PARTE
-MEDIDA, "Estrutura de topo"): 7 aguardando geração (só `_concept_front.png`),
-`otelo_pancha` (5 arquivos) e `patch_zero` (8 arquivos, com diagonais). Ex.:
+walk. A maior parte deles tem exatamente esses 4 arquivos; os que divergem estão
+na PARTE MEDIDA, "Estrutura de topo": os que aguardam geração (só
+`_concept_front.png`), `otelo_pancha` (conceito + 4 direções) e `patch_zero` (com
+diagonais). Ex.:
 `seu_bertoldo_caim` (o NPC do M7), a família Chevalier, os Ferraz, `patch_zero`,
 `sterling`/antagonistas, etc. Lista completa: `ls -d resources/sprites/*/`.
 
 ### Pastas especiais (não são um personagem 1:1)
 
-- `icons-m5/`: retratos de combate + ícones (50 arquivos: 49 PNGs, inclui
+- `icons-m5/`: retratos de combate + ícones (PNGs, inclui
   `retratos/retrato_gus_*`, mais `REVISAO.html`).
-- `personagens_inspirados/` — arte-conceito HD de referência (183 arquivos; ex.
+- `personagens_inspirados/` — arte-conceito HD de referência (ex.
   `gus/gus_conceito.png` 1844×2304 — HD, NÃO é sprite de jogo).
 - `world/` — cenário dos Distritos Inferiores.
-- `models_frente/` — 9 arquivos, papel ainda não documentado (ver acima).
-- `prospero_vance/`: não há pasta em `resources/sprites/` (medido em 23/12/2026). Personagem canônico (`CHARS.md` linha 179,
+- `models_frente/` — papel ainda não documentado (ver acima).
+- `prospero_vance/`: não há pasta em `resources/sprites/` (medido em 23/12/2026). Personagem canônico (`CHARS.md`,
   ancestral direto da família Vance, histórico da Era 1 — ver `### prospero_vance/`
-  acima). Um dos 87 prompts de `resources/prompts_images/feitos/` ainda
+  acima). Um dos prompts de `resources/prompts_images/feitos/` ainda
   sem sprite gerado.
 
 ## Como gerar o que falta (PixelLab, pipeline canônica)
@@ -542,15 +525,13 @@ próprio: [`props-inventory.md`](props-inventory.md). Aqui é só personagem-spr
 
 ## Conceitos de personagem aguardando geração
 
-**7 personagens** com pasta criada e só o conceito HD dentro, como
+**Personagens** com pasta criada e só o conceito HD dentro, como
 `sprites/<slug>/_concept_front.png` (a referência de geração), confirmado pela
-varredura da PARTE MEDIDA (os 7 folders com exatamente 1 arquivo, esse arquivo).
+varredura da PARTE MEDIDA (as pastas com exatamente 1 arquivo, esse arquivo).
 Falta GERAR os sprites de jogo a partir dele (`generate-8-rotations-v3` +
 `no_background` → 4 direções; anims depois conforme o papel). Fila atrás da
 geração da party (limite de taxa):
 
 `anaximandro_vyrcatrix`, `anhuera_vanderbist`, `cassiano_vorto`, `yara_ducourt`,
-`anselmo_boroshova_vance`, `mariana_vanderbist`, **`heliaco_vyr`** — cada um com
-`_concept_front.png`, zero sprite ainda. ⚠️ **`heliaco_vyr` é achado desta
-reforma**: casa exatamente no mesmo padrão dos outros 6 (só `_concept_front.png`
-no disco) mas não estava listado nesta seção em versões anteriores do documento.
+`anselmo_boroshova_vance`, `mariana_vanderbist`, `heliaco_vyr` — cada um com
+`_concept_front.png`, zero sprite ainda.
