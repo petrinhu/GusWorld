@@ -3959,3 +3959,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Porte máximo: constelação inteira **disponível**; chama o diretor cujo assunto aparece e, na dúvida, chama. Emenda da lei aprovada com o texto mostrado.
 - Liderança: uma tabela só, no manual de organização; o manual de teoria de liderança é declarado morto e sai, com as citações dele.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 18:39 -0300 | Canon, manual de método, ordem a agentes e código de fora
+- **Canon é sempre decisão do líder.** Revoga a ordem de 22/12 pela qual os diretores decidiam as incongruências: o diretor recomenda e o líder decide antes de o canon mudar. O que já foi ratificado continua valendo.
+- Manual de método de trabalho: o corpo vira uma página com o método real.
+- Emenda aprovada, texto mostrado: a ordem a agente **nomeia** as leis e manda lê-las por inteiro antes, listando no relato; cola só se o agente não puder ler.
+- Lei da licença ganha a frase do código de fora: só com termo assinado (menor, pelo responsável); sem o texto do termo, entra só como ideia, com crédito. Pedir o mesmo ao GlintFx.
+- Decidiu: o líder.
