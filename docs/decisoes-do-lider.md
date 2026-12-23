@@ -3248,3 +3248,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 13: o nome "Patch-Zero" é do Gus; a empresa usa só um código.
 - 14: pacote de pontas aceito (língua do conto da Linda ligada à escrita; "Asmódicos" como polícia é o olhar do Cauã; na aldeia o homem toma o sobrenome da mulher; Praça do Compilador aprovada; a carta sem dono é segredo; a cifra é intencional).
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:39 -0300 | Ratificação uma a uma, G1-01 a G1-04
+- G1-01: a Jaci descobre que o médico é o pai do Gus **no capítulo dela**, no meio da história (não no final).
+- G1-02: ratificado: o jogador junta os papéis antes; o chefe do Dante só no terceiro ato.
+- G1-03: ratificadas as duas pistas (olho errado e foto com os Vance).
+- G1-04: ratificado: o aparelho grava desde o primeiro dia e o sinal da abertura vem de força mais antiga.
+- Decidiu: o líder.
