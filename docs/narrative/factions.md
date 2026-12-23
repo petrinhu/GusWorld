@@ -116,12 +116,12 @@ Cor institucional: branco-estéril + cromo + acento vermelho-laser.
 - **-19**: Falência forçada Apex-Data Systems. **Inácia Berenger** entre demitidos.
 - **-16**: Vazamento do audit interno (autor desapareceu).
 - **-15**: Falência forçada Nexus-Cloud.
-- **-5**: Subestação 7. **Davi Berenger** morre aos 16 (FIR direta; Sterling indireta). Cauã tinha 8 anos.
 - **-12**: Falência forçada Core-Synth. Consolidação Sterling Corp.
 - **-8**: Engenharia financeira destrói cooperativa Alencar. Salviano Alencar morre 6 meses depois.
 - **-8**: Batida casa Neumann (toca-discos).
 - **-8**: Surto silencioso Pelicano Branco. **Lia e Solano Vanderbist** morrem.
 - **-7**: Catedral Menor de Atelaiá contaminada. Hilário Tepenkov morre.
+- **-5**: Subestação 7. **Davi Berenger** morre aos 16 (FIR direta; Sterling indireta). Cauã tinha 8 anos.
 - **-3**: Catedral de São Vargas saqueada.
 - **-3**: Captura tentada Patch-Zero. Falha parcial.
 - **-2**: Cross-contamination Polis-Vermelha. Cidade-irmã cai.
@@ -218,7 +218,7 @@ Cor institucional: latão oxidado + preto-titânio + branco-osso.
 
 - **-148**: Fundação informal pós-Hiato. Reorganização.
 - **-115**: Codificação formal Asmódico por **Atelaiá Chevalier**.
-- **-80**: *Tragédia da Catedral Menor de São Camilo.* 17 mestres mortos por anomalia. Trauma fundador. Diário Atelaiá preservado ([[in-world-docs]] doc 3).
+- **-80**: *Tragédia da Catedral Menor de São Camilo.* 17 corpos por anomalia, 9 deles do grupo de 13 mestres; os outros 8 já estavam na câmara. Trauma fundador. Diário Atelaiá preservado ([[in-world-docs]] doc 3).
 - **-78**: Protocolo Selagem Asmódica decretado.
 - **-7**: *Contaminação da Catedral Menor de Atelaiá.* Hilário Tepenkov morre. Bento (7) sobrevive.
 - **-3**: *Saque da Catedral de São Vargas* por Sterling Corp. Ardenia Falke e Cândido Rui desaparecem. Velhusto cala publicamente para proteger restante.
@@ -316,9 +316,9 @@ Cor institucional: amarelo-industrial + preto-fuligem.
 
 - **-50**: Fundação como cooperativa de boa-fé. Inicialmente útil.
 - **-25**: Captura corporativa começa. Sterling consolida via Vorto.
-- **-5**: Subcontratada FIR responsável pela "manutenção" na Subestação 7. Davi Berenger morre aos 16. FIR paga indenização irrisória; silencia família.
 - **-8**: Engenharia financeira contra cooperativa Alencar. Salviano morre 6 meses depois.
 - **-8**: Participa da batida na casa Neumann (toca-discos apreendido).
+- **-5**: Subcontratada FIR responsável pela "manutenção" na Subestação 7. Davi Berenger morre aos 16. FIR paga indenização irrisória; silencia família.
 - **-5**: Vorto recruta Dante (8 anos). Aliciamento canônico.
 - **Ano 0 (durante jogo)**: Pressão sobre Dutos Infernais (arco Cauã). Operação extração Pelicano Branco (arco Jaci). Dissensão Vitória Marquês começa.
 

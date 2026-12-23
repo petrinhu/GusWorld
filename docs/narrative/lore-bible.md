@@ -502,7 +502,6 @@ Hospital cobra crédito por cura rápida (Pillar 4 / hospital + economia). Cura 
 - **-19**: Apex-Data Systems entra em Chapter 11. **Inácia Berenger** (mãe Cauã) demitida; trauma família.
 - **-16**: Audit interno Apex-Data vazado por engenheiro anônimo (provavelmente **Bartolo Penkin**, desaparecido em -12; ver [[in-world-docs]] doc 5). Underground preserva.
 - **-15**: Nexus-Cloud colapsa.
-- **-5**: *Acidente da Subestação 7.* **Davi Berenger** (16, irmão Cauã) morre. Causa oficial: acidente operacional, pelo laudo assinado pela FIR; a carta que a FIR mandou à Inácia culpa a negligência do menor, e os dois papéis oficiais não contam a mesma morte. Causa real (ending Ouro): alvo deliberado por documentar irregularidades FIR. Bilhete final preservado por Inácia ([[in-world-docs]] doc 13). Cauã tinha 8 anos.
 - **-12**: Core-Synth liquidada. Sterling consolida Sterling Corp. Construção da Cúpula começa.
 - **-10**: Operação GRE iniciada (projeto interno classificado "Projeto Continente").
 - **-8**: Cooperativa familiar **Alencar destruída** por engenharia financeira FIR-Sterling. **Salviano Alencar** (pai Dante) morre 6 meses depois. Wound canônico Dante.
@@ -510,6 +509,7 @@ Hospital cobra crédito por cura rápida (Pillar 4 / hospital + economia). Cura 
 - **-8**: *Surto silencioso no Pelicano Branco.* **Lia e Solano Vanderbist** (pais Jaci) morrem. Causa oficial: anomalia botânica. Causa real (ending Ouro): vetor experimental Sterling. Mariana suspeita; nunca prova.
 - **-7**: *Contaminação da Catedral Menor de Atelaiá.* Mestre-Aprendiz **Hilário Tepenkov** (companheiro estudos Bento) morre. Bento (7) presente; sobrevive por estar perto do escudo Velhusto. Patch-Zero pré-existente confirmado.
 - **-6**: **Adila Murmúrio** consolida tutela administrativa plena Cult Mirage pró-Sterling (passa de Hierofante nominal a operacional plena). Sonja Murmúrio, morta em -34 aos 33 anos (canon timeline:86 + CHARS:82 + factions:505), deixa o vínculo materno operando há vinte e oito anos como ausência calibrada.
+- **-5**: *Acidente da Subestação 7.* **Davi Berenger** (16, irmão Cauã) morre. Causa oficial: acidente operacional, pelo laudo assinado pela FIR; a carta que a FIR mandou à Inácia culpa a negligência do menor, e os dois papéis oficiais não contam a mesma morte. Causa real (ending Ouro): alvo deliberado por documentar irregularidades FIR. Bilhete final preservado por Inácia ([[in-world-docs]] doc 13). Cauã tinha 8 anos.
 - **-5**: **Dante (8 anos) recrutado por Diretor Cassiano Vorto da FIR.** Aliciamento canônico começa.
 - **-3**: Sterling Corp localiza bug primordial Patch-Zero. Tentativa de captura. Falha parcial. **Catedral Menor de São Vargas saqueada** por Sterling Corp. Mestres **Ardenia Falke** e **Cândido Rui** desaparecem. Wound institucional Ordem Recursiva.
 - **-2**: Cross-contamination via amostra Polis-Vermelha. **Polis-Vermelha cai.** **Padrinho Tiago** volta ao posto de coordenação do Underground.
