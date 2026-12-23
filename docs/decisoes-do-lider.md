@@ -3099,3 +3099,23 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 7: a explosão continua em todos os vivos dos dois lados; a **vida da torre sobe de 13 para 21**.
 - 8: achado é **sempre objeto para vender**; 13 a 34 vira preço de venda dos pequenos; os grandes de masmorra valem 55, 89 e 144, preço igual em qualquer loja.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:04 -0300 | Revisão da economia, itens 9 a 12, e autoria da torre
+- 9: em qualquer modo, a carta pirata sai **em média mais cara** que a original.
+- 10: carta especial custa **5**.
+- 11: as cinco cartas comuns da primeira fatia **entram nas trinta**, na mesma curva (custo 2, força 5).
+- 12: acordar de graça por falta de crédito conta como dívida; cada mecanismo do comedimento é aprovado ou cortado antes do código.
+- O líder avisou: a decisão da torre **foi de Gus Dragon**.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:06 -0300 | Revisão da economia, itens 13 e 14, e a torre
+- A vida **21** da torre foi decisão de **Gus Dragon**, assim como a explosão em todos.
+- 13: a **recarga fica mais cara**, 8 créditos de base, depois da folha de orçamento.
+- 14: a ordem das ondas fica; a folha fica pronta antes do código da economia, os números moram em tabela e o que se congela são as regras.
+- Decidiu: o líder (torre: Gus Dragon).
