@@ -3447,3 +3447,23 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Morte do Dante volta para a cena, calada: câmera na mãe no tiro, ele entrega o cordão, sem ferida (substitui o "fora de cena" das 12h09; "executar" continua fora).
 - Decidiu: o líder.
 - Página da loja: só abre quando a missão de abertura for aceita pelos três testadores, com capturas reais; marca antes. Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:10 -0300 | Dinheiro e lançamento, itens 6 a 9
+- A missão de abertura vira demonstração pública grátis; é quando abrem página, site e imprensa.
+- Inteligência artificial: dizer primeiro e com clareza.
+- Botão de doação só com a demonstração; até lá sai do README; nunca na loja nem no jogo.
+- Criar folha de custos de uma página, com teto anual do líder.
+- Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 15:11 -0300 | Dinheiro e lançamento, itens 10 a 13
+- Ordem de portões segura, sem datas.
+- Aceitos os percentuais públicos e a falsificação de conquistas na Steam.
+- Portátil: não pedir avaliação nem prometer.
+- Três canais de divulgação.
+- Decidiu: o líder (todas as recomendadas).
