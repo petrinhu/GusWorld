@@ -3427,3 +3427,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - H1-21: medalha e coleira.
 - H1-22: **fechar as três lacunas** (um agente propõe as respostas e o líder aprova).
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:05 -0300 | Dinheiro e lançamento, itens 1 a 4
+- O jogo é **grátis sempre**, em todo lugar.
+- Na divulgação, o filho aparece só no crédito, pelo apelido.
+- Dois públicos nomeados, nunca "para crianças".
+- Lançamento por duas portas: Steam e download direto.
+- Decidiu: o líder (todas as recomendadas).
