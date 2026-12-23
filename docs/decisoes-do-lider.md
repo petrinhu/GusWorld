@@ -3029,3 +3029,20 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 24: **sem atalho** para a bancada.
 - 33: o designer de áudio **propõe** os oito ambientes sonoros e o líder aprova.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:33 -0300 | Explosão da torre e dano do tiro (D80)
+- Força da explosão: **metade** dos tiros que faltavam, igual nos dois lados, na régua.
+- Tiro: **dano fixo até 8**; fórmula normal só de 13 para cima.
+- Torre que cai porque o Dante caiu: **também explode**, se sobrarem tiros.
+- Quem a explosão atinge: **em aberto**; o líder perguntou de que lado a torre fica.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:34 -0300 | Explosão da torre, quem é atingido (D80)
+- A explosão atinge **todos os vivos dos dois lados**.
+- Decidiu: o líder.
