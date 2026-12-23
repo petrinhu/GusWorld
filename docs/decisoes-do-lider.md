@@ -2993,3 +2993,39 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 19: **uma regra só**: Torre-Autômata e Drone-Vigia também são personagens.
 - 21, 22 e 23: `dante_jab`, `dante_torre` e `dante_torre_pesada` são **rápidas**, com os números como ponto de partida PLAYTEST.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:27 -0300 | Combate 24 a 27 (D80)
+- 24, 25 e 26: `dante_firewall`, `dante_cobertura` e `dante_desmonte` são **rápidas**, como ponto de partida PLAYTEST.
+- 27: Iara com vida 55, ataque 8, defesa 5, velocidade 8, como ponto de partida.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:28 -0300 | Combate 28 a 31 (D80)
+- 28 e 29: Linda e Dante **ficam sem número** até a simulação.
+- 30: ataque do elite **21**, com 13 medido ao lado.
+- 31: velocidade do elite **8**, com 13 medido ao lado.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:29 -0300 | Combate 32 e 33, Euler e Periferia
+- 32: velocidade do inimigo comum **8**.
+- 33: na fase futura do save, o convertido ganha **ponto de conferência novo**.
+- Euler: o interior é uma casa vazia de propósito, com **um enigma e o eco**, e a carta continua nas vielas.
+- Periferia: **teto 3** em câmaras e enigmas.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:29 -0300 | Design 21, 24 e 33 (D76 e D77)
+- 21: a página de combo **não tem limite** além do número de combos.
+- 24: **sem atalho** para a bancada.
+- 33: o designer de áudio **propõe** os oito ambientes sonoros e o líder aprova.
+- Decidiu: o líder.
