@@ -8,7 +8,7 @@
 
 ## §1. Mundo
 
-GusWorld é um mundo de **reconstrução tecnológica sobre ruínas litúrgicas**. A civilização presente (Era 3, dita Era Sterling) ergue-se sobre os destroços de duas anteriores: a Era Pré-Código (Neo-Sylvania, civilização arcano-cerimonial colapsada por volta de -820 e parcialmente lacrada em -750) e a Era do Compilador (-115 a -50, período de codificação técnica que produziu as quatro linguagens diegéticas e ergueu as quatro cidades canônicas).
+GusWorld é um mundo de **reconstrução tecnológica sobre ruínas litúrgicas**. A civilização presente (Era 3, dita Era Sterling) ergue-se sobre os destroços de duas anteriores: a Era Pré-Código (Neo-Sylvania, civilização arcano-cerimonial que entrou em queda depois da Anomalia Primeira de -820, foi parcialmente lacrada em -750 e colapsou em -700) e a Era do Compilador (-150 a -25, período de codificação técnica que produziu as quatro linguagens diegéticas e ergueu as quatro cidades canônicas).
 
 Antes das duas, uma pré-história sem eventos hoje documentados: a **Era Lendária** (nome público, canon 29/08/2026), cujo colapso fecha a era e abre o intervalo que leva à Era Pré-Código. Data exata do colapso, deslocamento entre as duas contagens de calendário e o que a dungeon final da Selve Profunda revela sobre essa era ficam em área cifrada; o esqueleto histórico público está em `docs/narrative/timeline.md`.
 
@@ -102,7 +102,7 @@ A traição de Dante segue arquitetura canon. Abordado por Vorto aos cinco anos 
 
 ### Sterling Locke (antagonista adulto único)
 
-Acadêmico dissidente que se tornou predador corporativo. Em -25, sua tese sobre DRE (Dynamic Runtime Evaluation, paradigma de envelopamento computacional da Selve) foi rejeitada por consenso institucional; em -22, assumiu CTO da Apex-Data; em -19, articulou o Chapter 11 da Apex e a aquisição predatória de Nexus-Cloud e Core-Synth Bio-Tech; em -12, fundou formalmente a Sterling Corp. Objetivo atual: **GRE (Global Runtime Environment)**, envelopar a Selve Sombria inteira em VM interpretada sob controle proprietário.
+Acadêmico dissidente que se tornou predador corporativo. Em -25, sua tese sobre DRE (Dynamic Runtime Evaluation, paradigma de envelopamento computacional da Selve) foi rejeitada por consenso institucional; em -22, assumiu CTO da Apex-Data; em -19, articulou o Chapter 11 da Apex e saiu dela já com o plano das duas tomadas seguintes, a da Nexus-Cloud, em -18, e a da Core-Synth Bio-Tech, em -14, que executou como se fossem acaso; em -12, fundou formalmente a Sterling Corp. Objetivo atual: **GRE (Global Runtime Environment)**, envelopar a Selve Sombria inteira em VM interpretada sob controle proprietário.
 
 Sterling NÃO é capitalismo livre. É **capitalismo de compadrio** (canon axiológico): mau não por ser empresarial, mas por distorcer o livre mercado via captura regulatória (FIR como vassalo institucional), engenharia financeira coercitiva (destruição de cooperativa Alencar em -8, mais doze operações similares documentadas), e aparato legal predatório. Hardware proprietário canônico: **Locke Core** (implante neural cortical) mais **Rede Distribuída** (drones e proxies), quarto vértice que Gus não possui e contra o qual precisa engenhar resposta.
 
@@ -224,7 +224,7 @@ Cronologia compacta do antagonismo central. Datas em ano relativo ao presente do
 | **-5** | Davi Berenger (16) morto na Subestação 7 dos Dutos Infernais, alvo Sterling. Cauã (8) perde irmão. Dante (8) recrutado formalmente por Diretor Cassiano Vorto (FIR), que o abordara no funeral do pai. Pyotor e Gargi Vance separam-se amigavelmente (Gus tem 6). |
 | **-3** | Saques coordenados Sterling à Catedral Atelaiá e à Catedral São Vargas. Joaquim Bartolomeu decifra a Câmara do Equinócio Acústico (Zona do Silêncio). |
 | **-2** | Polis-Vermelha cai após 128 anos de deriva institucional coletivista. Refugiados em diáspora esparsa. |
-| **-1** | Iara Koslov (12) deserta do Cult Mirage. Anciã Mariana Vanderbist levanta sementes-relíquia em Pelicano Branco. |
+| **-1** | Iara Koslov (11) deserta do Cult Mirage. Anciã Mariana Vanderbist levanta sementes-relíquia em Pelicano Branco. |
 | **-0.5** | Aldebrando Chevalier (pai de Bento) morre. Felippe (figura paralela canon) morre. |
 | **-0.25** | Patch-Zero escapa por acidente da contenção Sterling na Cúpula, operada por equipe herdada da Core-Synth. |
 | **0** | Presente do jogo. Gus tem 11 anos. |

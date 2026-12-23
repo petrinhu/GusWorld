@@ -3,7 +3,7 @@
 > Parte de [Vestígios que sobreviveram](capitulo-09-vestigios-que-sobreviveram.md), em [Era 1: Pré-Código (Neo-Sylvania)](../era-1-pre-codigo.md).
 
 
-O capítulo abre o gancho cros-era entre o fim de Neo-Sylvania (§2.8) e a fundação institucional Era 2 em torno de -500, segundo o protocolo originário preservado em arquivo restrito da Catedral de São Camilo.
+O capítulo abre o gancho cros-era entre o fim de Neo-Sylvania (§2.8) e a fundação institucional Era 2 em torno de -500, segundo o protocolo originário preservado em arquivo restrito da Catedral de São Camilo. A Ordem guarda dois relógios. O civil abre a Era 2 no Boom de -150 e a Era 3 em -25. O da Ordem abre a Era 2 no Êxodo de -720, chama de período obscuro os duzentos e vinte anos sem cronista nomeado até -500, e abre a Era 3 em -50, na Batida da Casa das Antenas, vinte e cinco anos antes do mundo. As datas desta seção seguem o relógio da Ordem, salvo aviso. A fórmula de fecho "cento e quarenta e quatro anos posteriores à fundação" é litúrgica: o número é o da vida de um par ressonante afinado (§9.1), e os cronistas o repetem como quem diz amém, não como quem mede. Nenhuma ata explica por que a Ordem viu o fim da Era 2 antes de todos.
 
 Quatro categorias. Esse é o ponto. Quatro tipos distintos de vestígio sobreviveram em horizontes desiguais, cada um com substrato próprio, modalidade de transmissão própria, taxa de degradação própria, protocolo de recuperação próprio. Cada um exige do cronista contemporâneo metodologia adaptada à natureza específica do material sob análise.
 

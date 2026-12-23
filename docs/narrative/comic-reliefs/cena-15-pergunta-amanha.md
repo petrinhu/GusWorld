@@ -2,7 +2,7 @@
 
 > Parte de [Alívios Cômicos](../comic-reliefs.md).
 
-**Origem:** decisão do criador em 2026-07-26. Nasce da tensão X-01 do inventário de disputas de linguagem: o bordão do Cauã é "compila e roda" (`vozes-party.md:145-152`) e o Bento diz na Cena 2 que Pythia **nem vira máquina**. Duas peças canônicas que se chocam de frente, e o criador decidiu que o Cauã **descobre**. _(A fala do Bento foi ajustada em 2026-07-26, decisão X-06: era "PYTHIA SEQUER COMPILA". Esta cena depende da substância, não da redação, e por isso sobreviveu ao ajuste sem retrabalho.)_
+**Origem:** decisão do criador em 2026-07-26. Nasce da tensão X-01 do inventário de disputas de linguagem: o bordão do Cauã é "compila e roda" (`vozes-party.md:145-152`) e o Bento diz na Cena 2 que Pythia **sequer compila**. Duas peças canônicas que se chocam de frente, e o criador decidiu que o Cauã **descobre**. _(Em 2026-07-26 a fala do Bento chegou a ser trocada por "PYTHIA NEM VIRA MÁQUINA", decisão X-06, e o criador reverteu no mesmo dia: vale "PYTHIA SEQUER COMPILA", erro deliberado do Bento, ver as notas da Cena 2. Esta cena depende da substância, não da redação, e sobreviveu ao ajuste e à reversão sem retrabalho.)_
 
 **Contexto:** Ato 2, dentro da mini-quest posterior do Cauã (`characters/caua-volt.md:65-67`), depois que a facção radical foi destruída e ele volta aos Dutos pra reconstruir a comunidade desmoralizada. É o momento em que ele volta a **ensinar**, e é por isso que a pergunta chega.
 

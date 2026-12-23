@@ -91,7 +91,7 @@ Cada mapa segue padrão fixo:
 
 **Cross-ref Bloco I:**
 
-- F-001 (pausa de 1 segundo antes de falar; origem aula -7 anos, Diretora liga pra Gargi)
+- F-001 (pausa de 1 segundo antes de falar; origem aula aos 7 anos, Diretora liga pra Gargi)
 - F-002 (logo Sterling em todo poste, propaganda saturada ato 1)
 - F-014 ("histórico é como a gente sabe pra onde a coisa vai")
 - F-018 (cripto-glifo Era 1 sob asfalto Praça da Compilação)

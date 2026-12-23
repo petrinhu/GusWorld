@@ -5,7 +5,7 @@
 
 A primeira observação foi registrada pela cronista Era 2 que se aproximou da câmara hermética de catedral menor preservada em torno de -450. Continuidade biológica verificável entre o auge cooperativo (§2.3, ~-870) e o horizonte de descoberta logo após a fundação institucional Era 2. A câmara hermética opera como continuação técnica do protocolo originário dos mestres-engenheiros de Neo-Sylvania em horizonte imediatamente anterior ao Êxodo.
 
-A regularidade técnica consolida as sementes-relíquia preservadas em ampolas herméticas como continuidade biológica verificável conforme protocolo originário (§2.3). A contagem segue verificável em sucessão canônica até a Anciã Mariana Vanderbist (canon §2.3, contagem em ano -1: oitocentas e oitenta espécies viáveis em ampolas herméticas). Oitocentos anos consecutivos posteriores à fundação institucional Era 2 atestam a continuidade.
+A regularidade técnica consolida as sementes-relíquia preservadas em ampolas herméticas como continuidade biológica verificável conforme protocolo originário (§2.3). A contagem segue verificável em sucessão canônica até a Anciã Mariana Vanderbist (canon §2.3, contagem em ano -1: oitocentas e oitenta espécies viáveis em ampolas herméticas). Oitocentos anos consecutivos posteriores ao Êxodo de -720 atestam a continuidade.
 
 Cinco vilarejos-fronteira em sucessão geográfica canônica, preservados em arquivo institucional contínuo, organizam a propagação descentralizada conforme o protocolo originário dos Pioneiros-Fundadores. Cada um traz linhagem vegetal sinalizadora própria.
 

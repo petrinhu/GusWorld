@@ -139,7 +139,7 @@ Tom autoral por origem:
 
 - **Tipo:** folheto impresso em papel simples, dobrado em 4. Carimbo da Universidade Pública. ~40 linhas.
 - **Autor:** **Lin Tórun** (uma dos 4 engenheiros da equipe original da Primeira Compilação, -150; aqui já idoso, ~73 anos).
-- **Data:** ano -98 (50 anos após primeira compilação; aniversário simbólico da Pilha Sobrecarregada).
+- **Data:** ano -98 (o folheto comemora "meio século da primeira linha", e a conta não fecha com a placa de -150: o Lin Tórun, que estava lá, conta a partir de outra data e não diz qual; aniversário simbólico da Pilha Sobrecarregada).
 - **Onde encontra:** sebo aberto na Praça do Compilador, Periferia Industrial. Encartado dentro de um exemplar antigo do Tomo (edição com capa azul desbotada).
 - **Trigger:** pickup livre durante 1ª visita à Praça (ato 1 ou ato 2 médio). Vendedor (NPC ambient) diz: "leva o folheto também, é grátis. ninguém leva mais."
 - **Gate:** n/a (livre).

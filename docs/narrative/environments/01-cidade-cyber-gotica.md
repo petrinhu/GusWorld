@@ -54,7 +54,7 @@ A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O
 | Janelarum infantil esquecido em banco de praça | Praça da Compilação | Distribuição gratuita da Festa Sterling. Tela travada em mesma imagem. Criança que ganhou perdeu interesse em 21 minutos. |
 | Cabo de fibra ótica saindo de buraco no asfalto, sem cobertura | Núcleo Metropolitano | Manutenção pendente FIR. Ninguém cobre. Acidente esperando. |
 | Folha biolúmen Selve grudada no para-choque de caminhão FIR | Periferia (chegando ao Mercado) | Caminhão veio do Anel Verde. Selve se infiltra carregada inadvertidamente. |
-| Pequena estátua Era 2 de Atelaiá Chevalier (engenheira fictícia esquecida) | Praça lateral do Núcleo, esquina | Mestre Asmódico não confundir com Mestre-mãe ([[timeline]] -115). Placa identifica. Ninguém limpa. |
+| Pequena estátua Era 2 com a placa "Atelaiá Chevalier" (esquecida) | Praça lateral do Núcleo, esquina | A placa dá o nome da codificadora de -115 ([[timeline]]), mas a base é posterior à Selagem de -78, e o rosto não bate com o retrato dela no arquivo da Ordem: é de outra mulher, que o jogo não identifica. Ninguém limpa. |
 | Cartão de visita do Diretor Cassiano Vorto da FIR caído ao lado de banca de café | Núcleo Metropolitano, café da esquina | Vorto frequenta este café. Quem nota: ele negocia aqui em horário comercial. No Ato 1, na passagem do Gus, há um homem de cinza à mesa cinco, de costas para a rua; o jogo não o nomeia, e só depois do reveal, com Knowledge alta, o Diário liga a silhueta ao Vorto. Foreshadow [[dante-grid]] handler. |
 
 ## 4. Áudio diegético (ganchos)

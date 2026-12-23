@@ -566,13 +566,13 @@ Cada facção tem ficha visual + texto. Knowledge cresce em 3 estados como nos c
 | Cor | cinza-aço + cyan-faísca + verde-LED-spray |
 | Origem | Era 1 (infra) + Era 2 (reuso) + Era 3 (reconfig Sterling/FIR); comunidade juvenil consolida -4 a 0 (Cauã desce após morte Davi) |
 | Filosofia | sobrevivência cooperativa em terreno hostil; lealdade horizontal; desconfiança ampla |
-| Líderes | sem hierarquia; Cauã líder informal. Segundo: Tao Berisi (12). Outros: Bel Galvão (14), Inês Marçal (11), Pirilampo (13), Tata Bruno (10). Facção radical interna: Calixto Rivaz (15, expulso/morto pós-arco Cauã sub-quest) |
+| Líderes | sem hierarquia; Cauã líder informal. Segundo: Tao Berisi (12). Outros: Bel Galvão (14), Inês Marçal (11), Pirilampo (13), Tata Bruno (10). Facção radical interna: a fração curta de Calixto Rivaz, expulso e morto em -2 na primeira detonação, que destruiu a fração; a sub-quest pós-arco Cauã reabsorve os sobreviventes que escaparam, e alguém ainda risca a marca dele em duto novo |
 | Aliados | Underground (pós-arco Linda); Selve indireta |
 | Inimigos | FIR (frontal); Sterling Corp (indireto) |
 | Setting | [[04-dutos-infernais|Dutos Infernais]] |
 | Cumprimento canônico | "Tá no fio." / "Tá no volt." |
 | Knowledge baixa | "garotada nos Dutos. corre rápido. carne-de-rato-cinético." |
-| Knowledge média | "Cauã lidera. Tao segundo. cooperativa post-Davi. ataque suicida Calixto destruiu ala radical." |
+| Knowledge média | "Cauã lidera. Tao Berisi segundo. cooperativa post-Davi. ataque suicida Calixto destruiu ala radical." |
 | Knowledge alta | "Hosvaldo Pinhão (técnico-chefe) respeita pós-incidente fluxo. Vespa Calderón pichador 'while alive: roda' aliado periférico." |
 
 ---

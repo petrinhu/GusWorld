@@ -754,7 +754,7 @@ Você sabe quem ela é.
 
 **Tipo:** folheto impresso em papel simples, dobrado em 4. Carimbo da Universidade Pública. ~40 linhas.
 **Autor:** Lin Tórun (uma dos 4 engenheiros da equipe original da Primeira Compilação, -150; aqui já idoso, ~73 anos).
-**Data:** ano -98 (50 anos após primeira compilação; aniversário simbólico da Pilha Sobrecarregada).
+**Data:** ano -98 (o folheto comemora "meio século da primeira linha", e a conta não fecha com a placa de -150: o Lin Tórun, que estava lá, conta a partir de outra data e não diz qual; aniversário simbólico da Pilha Sobrecarregada).
 **Onde se encontra:** sebo aberto na Praça do Compilador, Periferia Industrial. Encartado dentro de um exemplar antigo do Tomo (edição com capa azul desbotada).
 **Trigger:** pickup livre durante 1ª visita à Praça (ato 1 ou ato 2 médio). Vendedor (NPC ambient) diz: "leva o folheto também, é grátis. ninguém leva mais." Gate: n/a.
 **Função:** fundamenta tom Era 2 (cooperativo, código aberto, comunidade técnica) em voz humana específica; serve como contraste explícito ao tom corporativo Sterling Corp (docs 1, 12); última frase "compilando bem" reforça cumprimento canon "Compila bem" ([[lore-bible]] §11.4); cria substrato afetivo para o Gus (que lê isso aos 11 e absorve a tese antes de saber argumentar contra DRE). Cross-link: F067, F068.

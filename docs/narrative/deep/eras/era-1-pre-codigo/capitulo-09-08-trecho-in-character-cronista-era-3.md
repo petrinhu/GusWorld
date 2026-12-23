@@ -5,7 +5,7 @@
 
 > UM FRAGMENTO DE PLACA, NATURALMENTE.
 >
-> Eu, descendente matrilinear em quinto grau da codificadora Atelaiá Chevalier (que articulou, em cento e quinze anos antes da Era 3 do presente, a transcrição canônica do Asmódico moderno), registro nestas páginas uma circunstância fortuita. Em horizonte de cinquenta anos posteriores ao início da Era 3, cheguei a sustentar nas mãos um pedaço substancial de basalto entalhado. A datação, conforme protocolo paleográfico herdado de minha ancestral, remete a horizonte anterior a setecentos e vinte anos antes do presente. Isto é, horizonte imediatamente anterior ao Êxodo, conforme registro preservado em arquivo restrito da Catedral de São Camilo.
+> Eu, descendente matrilinear em quinto grau da codificadora Atelaiá Chevalier (que articulou, em cento e quinze anos antes do presente, a transcrição canônica do Asmódico moderno), registro nestas páginas uma circunstância fortuita. Em horizonte de cinquenta anos posteriores ao início da Era 3, pelo relógio da Ordem, que a abre em -50 (§9.0), cheguei a sustentar nas mãos um pedaço substancial de basalto entalhado. A datação, conforme protocolo paleográfico herdado de minha ancestral, remete a horizonte anterior a setecentos e vinte anos antes do presente. Isto é, horizonte imediatamente anterior ao Êxodo, conforme registro preservado em arquivo restrito da Catedral de São Camilo.
 >
 > O fragmento veio até as minhas mãos. Veio sem que eu o tivesse procurado especificamente. Veio em circunstância fortuita, que descrevo agora em registro contido, conforme protocolo cronístico herdado de minha ancestral. Tento articulá-la com a humildade que cabe a quem só herda o que não inventou.
 >
@@ -13,7 +13,7 @@
 >
 > A equipe compunha-se de cinco cronistas e três aprendizes. Fui designada coordenadora seis meses antes da descoberta aqui registrada. O despacho saiu conforme protocolo articulado pelo Mestre-Hierofante Velhusto em ata anual da Vigília Neo-Sylvania de cinco anos antes do presente.
 >
-> O objetivo era específico. Localizar, em horizonte de fronteira remota documentado em fragmentos cartográficos do arquivo restrito de São Camilo, sítio arqueológico de catedral menor cuja existência fora articulada por cronistas Era 2 em ata preservada havia oito séculos consecutivos. A localização precisa nunca houvera sido registrada após a observação inicial.
+> O objetivo era específico. Localizar, em horizonte de fronteira remota documentado em fragmentos cartográficos do arquivo restrito de São Camilo, sítio arqueológico de catedral menor cuja existência fora articulada por cronistas Era 2 em ata preservada havia oito séculos consecutivos, escrita perto do Êxodo por mão que não assina, dois séculos antes de qualquer cronista de nome conhecido. A localização precisa nunca houvera sido registrada após a observação inicial.
 >
 > A composição da equipe seguiu o protocolo de Vesperina Boroshova-Vance em ata cartográfica do arquivo restrito. Três cronistas em medição cartográfica nas sete partituras-mapa preservadas em descendência ininterrupta. Dois cronistas em escuta sísmica preservada em descendência ininterrupta. Três aprendizes em transcrição paleográfica preservada em descendência ininterrupta.
 >
@@ -32,14 +32,14 @@
 > A preparação em câmara fria reservada de São Camilo decompôs-se em três fases:
 >
 > - **Verificação do arquivo.** Verificação dos fragmentos cartográficos do arquivo restrito conforme protocolo cartográfico de Vesperina Boroshova-Vance (§8.4).
-> - **Seleção da equipe.** Oito membros em proporção recorrente canônica: cinco cronistas e três aprendizes.
+> - **Seleção da equipe.** Oito membros em proporção recorrente canônica: cinco cronistas e três aprendizes. A coordenadora não entra na conta, porque a proporção não a admite; fomos nove, e a ata registra oito.
 > - **Preparação dos instrumentos.** Quatro instrumentos: sete partituras-mapa em descendência ininterrupta no protocolo de Vesperina; instrumentos de escuta sísmica no mesmo protocolo; cadernos de campo conforme protocolo dos primeiros cronistas Era 2; câmara fria portátil conforme protocolo dos mestres-engenheiros de Neo-Sylvania.
 >
 > Em registro contido, articulei a reflexão sobre a preparação. Era preparação canônica conforme protocolo dos primeiros cronistas Era 2, em descendência ininterrupta de oitocentos anos cumulativos posteriores ao Êxodo de -720.
 
 > Caminhamos vinte e um dias consecutivos em direção noroeste a partir do vilarejo do Pelicano Branco, conforme protocolo de caminhada da Vigília Neo-Sylvania. O vilarejo consta em arquivo institucional canônico, em documentação preservada em descendência ininterrupta da Anciã Mariana Vanderbist.
 >
-> A Anciã Mariana nos recebeu. Sua descendência direta articula a continuidade verificável conforme protocolo originário de Jacira Vanderbist em §7.3 do capítulo cronístico precedente do arquivo restrito de São Camilo. Pão preto, manteiga de cabra, chá morno de erva-doce na mesa baixa. A Anciã sugeriu seguir a noroeste pela Trilha do Pelicano, preservada em oitocentos anos cumulativos, conforme protocolo dos Pioneiros-Fundadores posterior ao Êxodo de -720.
+> A Anciã Mariana nos recebeu. Sua descendência direta articula a continuidade verificável conforme protocolo originário de Jacira Vanderbist em §7.3 do capítulo cronístico precedente do arquivo restrito de São Camilo. Pão preto, manteiga de cabra, chá morno de erva-doce na mesa baixa. A Anciã sugeriu seguir a noroeste pela Trilha do Pelicano, no trecho além do Vilarejo que os mapas da Ordem dão por terminado (§9.6) e que a família dela preservou em oitocentos anos cumulativos, conforme protocolo dos Pioneiros-Fundadores posterior ao Êxodo de -720.
 >
 > O Vilarejo do Pelicano Branco na Era 3 do presente está em descendência direta de Famílias-Pilastra refugiadas após o Êxodo, conforme princípio dos Pioneiros-Fundadores. A Anciã Mariana, em descendência ininterrupta direta, articulou a Trilha do Pelicano em sucessão preservada por oitocentos anos.
 >
@@ -51,7 +51,7 @@
 >
 > A paisagem articulou continuidade biológica conforme protocolo dos mestres-engenheiros, em oitocentos anos cumulativos posteriores ao Êxodo de -720.
 >
-> No décimo terceiro dia, a equipe articulou a primeira aproximação à região conforme protocolo de medição cartográfica das sete partituras-mapa da Linhagem Boroshova-Vance, e em referência a fragmento cartográfico do arquivo restrito de São Camilo. Os dois cronistas em escuta sísmica realizaram a primeira sondagem conforme protocolo originário de Vesperina Boroshova-Vance (§8.4) e observação de Velhusto em §8.7.
+> No décimo terceiro dia, num ponto que nenhum marco da trilha assinala, a equipe articulou a primeira aproximação à região conforme protocolo de medição cartográfica das sete partituras-mapa da Linhagem Boroshova-Vance, e em referência a fragmento cartográfico do arquivo restrito de São Camilo. Os dois cronistas em escuta sísmica realizaram a primeira sondagem conforme protocolo originário de Vesperina Boroshova-Vance (§8.4) e observação de Velhusto em §8.7.
 >
 > A sondagem articulou matéria específica da resposta sísmica conforme protocolo de Vesperina. A decomposição operacional articula presença subterrânea verificável de câmara fria em conservação significativa em horizonte cumulativo.
 >

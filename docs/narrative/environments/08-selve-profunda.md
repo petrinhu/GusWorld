@@ -108,7 +108,7 @@ A Selve Profunda é onde a Era 1 deixou os vestígios **mais densos** do mundo. 
 - **Estação retransmissora drone Sterling Corp camuflada** (prop). Instalada em -1.
 - **Fauna mutante com sintaxe quebrada** (prop e ambient). Aparece intermitentemente. Não-curável.
 - **Trilha de Latão -8 a -3 com 23 placas extraídas** por Sterling Corp. Sterling levou para análise de propriedade intelectual antiga.
-- **Câmara K-7 de contenção Sterling** (off-screen, nunca visitável; mencionada em [[in-world-docs]] doc 14). Onde Patch-Zero foi contido entre -3 e -0.25 antes de escapar. Localização original aproximadamente cinco quilômetros a leste do Núcleo Mandelbrot Interno.
+- **Câmara K-7 da Selve Profunda** (off-screen, nunca visitável; mencionada em [[in-world-docs]] doc 14). Afloramento do vetor quatro, aproximadamente cinco quilômetros a leste do Núcleo Mandelbrot Interno, que a Contenção cercou com o mesmo código da contenção K-7 dos andares menos três e menos cinco da Cúpula, onde o Patch-Zero foi estudado entre -3 e -0.25 antes de escapar pelas drenagens até o micélio. Quem lê o Documento 14 sem saber disso procura a amostra no lugar errado.
 - **Cúpula Sterling no horizonte** (visível em alguns pontos altos do Núcleo). Próxima fisicamente em coordenada de mundo, distante em distância de marcha.
 
 Toda essa densidade significa que a Selve Profunda é o lugar do jogo onde **a leitura cross-era do player é mais recompensada**. Caminhar na Trilha dos Pioneiros e identificar placa Era 2 sobre cripto-glifo Era 1 ao mesmo tempo em que se vê clareira cinza Era 3 à distância destrava entendimento camada-por-camada que nenhum outro setting oferece em paralelo igual.
@@ -191,7 +191,7 @@ Trilha de aproximação ao Núcleo Mandelbrot Interno, três quilômetros a sul 
 ## 10. Cross-refs Bloco G
 
 - **Lore das três eras + cosmovisão Selve não-encantada:** [[lore-bible]] §3 (eras), §4 (cosmovisão), §6 (Selve Sombria).
-- **Hiato e Êxodo Neo-Sylvania (-700 a -720), formalização do Pelicano Branco (-45), surto silencioso (-8), captura Patch-Zero (-3), cross-contamination (-2), escape Patch-Zero (-0.25):** [[timeline]] Era 1, Era 2, Era 3.
+- **Êxodo e colapso final de Neo-Sylvania, que abre o Hiato (-720 e -700), formalização do Pelicano Branco (-45), surto silencioso (-8), captura Patch-Zero (-3), cross-contamination (-2), escape Patch-Zero (-0.25):** [[timeline]] Era 1, Era 2, Era 3.
 - **Selve Sombria como facção natural + NPCs Pelicano Branco + linhagem Vanderbist:** [[factions]] §4.
 - **Tradição Dia das Sementes (22 junho), antídotos comunitários, bordado da espiral, cumprimentos Pelicano:** [[tradicoes-cultura]] §4, §Costumes universais.
 - **Documentos in-world descobertos no setting:** [[in-world-docs]] doc 7 (Fragmentos do Antigo Diário da Selve, Mariana entrega via Jaci), doc 14 (comunicação interna Sterling sobre escape Patch-Zero, refere câmara K-7 off-screen aqui), doc 15 (cripto-glifo Neo-Sylvania Catedral-Mãe, gate Ouro; pista cruzada de Hugo Tirol no painel norte da Câmara de Coleta de DNA).

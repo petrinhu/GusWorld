@@ -37,7 +37,7 @@ Vinte e sete logogramas primários emergem das nove células multiplicadas pelos
 
 O X-frame de quatro quadrantes auxiliares organiza os sub-radicais auxiliares conforme protocolo originário. Designações em arquivo institucional restrito da Catedral de São Camilo: **quadrante nordeste**, sub-radical canônico da composição temporal; **noroeste**, composição espacial; **sudeste**, composição modal; **sudoeste**, composição quantitativa.
 
-O ponto central opera como **ponto articulado em integração modal**, conforme princípio canônico preservado em câmara reservada da Catedral de São Camilo. Os pontos diacríticos vêm em três níveis: zero, neutro, ausência de marcador; um, primário, um marcador; dois, secundário, dois marcadores em proximidade verificável; três, terciário, três marcadores em proximidade verificável.
+O ponto central opera como **ponto articulado em integração modal**, conforme princípio canônico preservado em câmara reservada da Catedral de São Camilo. Os pontos diacríticos vêm em três níveis marcados, e a Ordem não conta o quarto: zero, neutro, ausência de marcador, que daria mais nove logogramas que ninguém sabe escrever, porque não têm marca; um, primário, um marcador; dois, secundário, dois marcadores em proximidade verificável; três, terciário, três marcadores em proximidade verificável.
 
 A placa metodológica em câmara fria reservada da Catedral de São Camilo formula em tradução literal: **o cripto-glifo primário Era 1 inscreve em registro contínuo a escrita articulada entre os nove radicais base em grade três por três e o X-frame de quatro quadrantes, conforme protocolo originário dos mestres-engenheiros de Neo-Sylvania**. A configuração sustenta a continuidade linguística verificável entre o cripto-glifo primário Era 1 e o Asmódico canônico Era 2 conforme protocolo de codificação articulado por Atelaiá Chevalier em -115.
 
@@ -123,7 +123,7 @@ Atelaiá Chevalier em -115 opera como **codificadora-mãe** do Asmódico canôni
 
 Atelaiá Chevalier articula descendência ininterrupta em sucessão canônica de pelo menos cinco gerações até a figura contemporânea de Cassandra "Bento" Chevalier, herdeira contemporânea registrada em arquivo institucional canônico da Ordem Recursiva moderna. Cronistas Era 3 (notadamente Verônica Atelaiá em monografia preservada em arquivo restrito da Catedral de São Camilo) confirmam: a herdeira contemporânea articula continuidade institucional verificável conforme protocolo de Atelaiá Chevalier em -115.
 
-A biografia da codificadora-mãe Asmódico organiza-se entre -160 e -90. Quatro fases cumulativas sucessivas.
+O arco da codificação, que não coincide com a vida da codificadora-mãe Asmódico (-150 a -78), organiza-se entre -160 e -90: começa dez anos antes de ela nascer, num caderno de outra mão que ela herdou e nunca assinou como seu. Quatro fases cumulativas sucessivas.
 
 **Fase de formação** (-160 a -140). Conforme protocolo das cantadeiras-anciãs das Famílias-Pilastra refugiadas em vilarejos-fronteira da região da futura Catedral Menor de Atelaiá.
 
