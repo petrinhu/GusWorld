@@ -50,7 +50,7 @@ um é seu próprio átomo) — apontar, não copiar:
 |---|---|
 | Especificação técnica do traje térmico com tubos de oxigênio | `D27`? não — **`D25`** (item da tabela) |
 | Especificação da dungeon de 8 níveis sob o subsolo do Edifício Vance | `D27` |
-| Especificação do artefato-espelho (pareamento por RF, ganho de 30%, camada de tradução) | `D28` |
+| Especificação do artefato-espelho (forma física e pareamento por RF; o efeito é área cifrada) | `D28` |
 | Propagação das consequências ao `CHARS.md`, `sinopse.md`, `docs/design/technomagik.md` e `docs/narrative/arco-principal.md` (este, desde 06/09/2026, no `D51`) | `D30` |
 | Entrada da Era Lendária e do sistema de dois calendários em `docs/narrative/timeline.md` | `D22` |
 | Expansão mínima do Sylvarin e o texto da inscrição da porta | `D23` (depende de `D22`) |
@@ -180,7 +180,7 @@ causal circular entre carta e espelho.
    poucos centímetros/um metro, ver `docs/_secret/dungeons/pesquisa-espelho-obsidiana.md` secão 5):
    o desenho apoiado em indução de curto alcance é fisicamente consistente; alcance maior exigiria
    backscatter UHF ou bateria própria no espelho, o que a cena não descreve precisar. Especificação
-   mecânica completa do artefato (o ganho de 30%, a camada de tradução/kernel, o pareamento):
+   mecânica completa do artefato (a forma física e o pareamento; o efeito é área cifrada):
    `D28`.
 9-12. **O desfecho da dungeon (revelação central e confronto final) é área cifrada.** Continuação
    direta do beat 8, incluindo o que o espelho revela sobre a natureza do mundo, o efeito de equipar
@@ -190,7 +190,7 @@ causal circular entre carta e espelho.
 
 ---
 
-## 4. O calendário da Era Lendária, e o Espelho como kernel: área cifrada
+## 4. O calendário da Era Lendária e o que o Espelho é: área cifrada
 
 O nome da Era Lendária é público (seção 0 e handoff apontam para ela por nome). O que fica cifrado
 é o conteúdo desta seção e da antiga seção 5, que saiu daqui junto com ela: a notação do calendário antigo, o deslocamento entre as duas
@@ -225,7 +225,7 @@ líder já registradas, e a 1 fechou em 06/09 (triagem D66 de 22/12/2026, a rati
 4. **Nome in-world em Sylvarin do conceito TechnoMagik.** Segue "A DEFINIR"
    (`docs/design/technomagik.md:18,73`); só relevante se a inscrição da porta (`D23`) precisar do
    termo em Sylvarin, não em português/meta.
-5. **Calibração/simulação da redução de dificuldade do confronto final.** Detalhe completo em área
+5. **Calibração/simulação do confronto final.** Detalhe completo em área
    cifrada (`docs/_secret/dungeons/kola-sg3-12262-desfecho.md` secão 4), por nomear o alvo do
    confronto final e o mecanismo exato da revelação. Resumo sem spoiler: nenhum número de
    calibração existe ainda; a disciplina de simulação já praticada no projeto (critério

@@ -6,8 +6,8 @@ código, sob o mesmo regime de `narrative/`, `specs/`, `CHARS.md`, `PLACES.md`, 
 
 # Especificação do artefato Espelho de Obsidiana (`D28`, metade física/pública)
 
-> **Metade PÚBLICA desta especificação.** A metade que revela o EFEITO do artefato (o ganho de
-> combate, a camada de tradução/kernel que ele liga, e o que isso significa para o mundo) é a
+> **Metade PÚBLICA desta especificação.** A metade que revela o EFEITO do artefato (o que ele
+> faz quando equipado, e o que isso significa para o mundo) é a
 > própria revelação central do fim da dungeon Kola-SG3-12262 — fica cifrada, em
 > `docs/_secret/dungeons/espelho-obsidiana-mecanica.md`, e este documento aponta pra lá pelo
 > caminho, sem citar conteúdo. **Critério da fronteira, o mesmo já em vigor para o hub da dungeon**
@@ -45,9 +45,9 @@ público). Ele não cobre, porque pertence à metade cifrada:
 
 | O que fica de fora daqui | Onde vive |
 |---|---|
-| O que a camada de tradução (o "kernel") realmente é e faz | `docs/_secret/dungeons/espelho-obsidiana-mecanica.md` |
-| O número de ganho de eficiência em combate e a mudança de mundo (democratização) | `docs/_secret/dungeons/espelho-obsidiana-mecanica.md` |
-| A revelação sobre a Era Lendária e a natureza do mundo que o espelho carrega na memória ROM | `docs/_secret/dungeons/kola-sg3-12262-desfecho.md` secão 3 |
+| O que o artefato faz quando equipado | `docs/_secret/dungeons/espelho-obsidiana-mecanica.md` |
+| O tamanho desse efeito e as consequências dele | `docs/_secret/dungeons/espelho-obsidiana-mecanica.md` |
+| A revelação sobre a Era Lendária e a natureza do mundo ligada ao espelho | `docs/_secret/dungeons/kola-sg3-12262-desfecho.md` secão 3 |
 
 ## 2. Identidade do objeto
 

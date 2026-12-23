@@ -149,7 +149,7 @@ Hook de diálogo: encrespado com Sterling especificamente. Hugo perdeu Mestre Ar
 
 ## 7. Ganchos mecânicos
 
-- **Sub-beat Sho do arco Jaci: colheita de sementes-relíquia na Orla Recursiva** (subseção da Selve Profunda mais próxima ao vilarejo). Tutorial de Selve para Gus: bestiário, padrões fractais, scan via óculos. Player aprende a ler ruído coerente em flora. Recompensa mestria. [[arco-principal]] §Arco Jaci.
+- **Sub-beat Sho do arco Jaci: colheita de sementes-relíquia na Orla Recursiva** (a área-dobradiça entre a cidade e a Selve, tier 3 do grafo de `docs/design/mundo-topologia.md`; a Selve Profunda repete a Orla em escala menor perto do vilarejo, e quem fez a colheita reconhece a cópia ali). Tutorial de Selve para Gus: bestiário, padrões fractais, scan via óculos. Player aprende a ler ruído coerente em flora. Recompensa mestria. [[arco-principal]] §Arco Jaci.
 - **Sub-beat Ten do arco Jaci: boss arena dialogável Patch-Zero canal 3**. Patch-Zero oferece a Jaci: "eu paro o surto se você me deixar passar pelo vilarejo". Jaci recusa horrorizada. Combate Patch-Zero localizado em instância pequena. Token novo: Antídoto Sintético + Bio-Sutura Rápida destravados.
 - **Sub-quest opcional: plantio coletivo do Dia das Sementes** ([[tradicoes-cultura]] §4). Gus participa. Cena emocional contida: Jaci e Mariana plantam semente em nome de Lia. Recompensa: Cristal-de-Colheita (token raro de cura).
 - **Sub-quest opcional: recuperação de subset de sementes-relíquia roubadas em base Sterling abandonada**. Sub-beat pós-recrutamento Jaci. Recupera-se 60%, perde-se 40%. Aceitar perda parcial.

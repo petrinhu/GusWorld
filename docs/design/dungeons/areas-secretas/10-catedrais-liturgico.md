@@ -30,7 +30,7 @@ que precisa de atenção deliberada, contra o instinto de "ignorar o que já fun
 
 ## Área secreta B: O mosaico que não fecha a conta
 
-**Onde vive:** no Pátio do Cronômetro-Hilário.
+**Onde vive:** no Pátio do Cronômetro-Hilário, o adro da própria Catedrais #1, aberto ao céu: o pátio já é o primeiro espaço da dungeon, e quem pisa no mosaico entrou nela sem saber. Como é espaço aberto, não conta câmara no orçamento. Por isso esta área conta entre as 3 da dungeon, e não no lugar secreto que o §5 de `mundo-topologia.md` dá à área das Catedrais, que é outro espaço, ainda por escrever.
 
 **Pista:** o piso tesselado do pátio (padrão geométrico repetido) tem uma seção que não fecha a
 conta do resto do desenho, um encaixe visivelmente errado numa mosaico normalmente perfeito.
