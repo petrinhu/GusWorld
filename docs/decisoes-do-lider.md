@@ -3969,3 +3969,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Emenda aprovada, texto mostrado: a ordem a agente **nomeia** as leis e manda lê-las por inteiro antes, listando no relato; cola só se o agente não puder ler.
 - Lei da licença ganha a frase do código de fora: só com termo assinado (menor, pelo responsável); sem o texto do termo, entra só como ideia, com crédito. Pedir o mesmo ao GlintFx.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 18:44 -0300 | Regras da casa, itens 10 a 13
+- Emenda aprovada, texto mostrado: a lei das homenagens ganha a redução dos dados do filho do líder (só "filho do líder"; de 23/12 em diante, sem idade, ligação de aparência nem gosto real dele).
+- Conta na plataforma de código: **não mudar nada**, nem lei nem cópia.
+- Emenda aprovada, texto mostrado: a lei da peça falsa ganha a proibição de contornar o editor de mapas, com a ressalva do teste de regra.
+- Proteção do save: o líder não entendeu a pergunta e repetiu, verbatim: "já falei que quero os saves maximamente protegidos". Emenda do save suspensa até conferir o que foi decidido antes.
+- Decidiu: o líder.
