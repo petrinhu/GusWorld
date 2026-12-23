@@ -216,7 +216,7 @@ Até a assinatura, isto não é pré-registro. A regra é do próprio protocolo 
 
 ## NOMES + frases pedagógicas (aprovado pelo líder 2026-07-16; SUPERA os provisórios das tabelas acima)
 
-Cada carta = **sintaxe real da linguagem-âncora do dono** + uma frase que ensina um conceito de programação de leve (público 11+). Voz consistente por família. (`narrative-writer`; sem latim bíblico no Bento, compliance religião real.)
+Cada carta = **sintaxe real da linguagem-âncora do dono** + uma frase que ensina um conceito de programação de leve (público a partir de 14 anos). Voz consistente por família. (`narrative-writer`; sem latim bíblico no Bento, compliance religião real.)
 
 **⚡ Elétrico / Cauã (Pythia):** `zap()` · `except Choque:` · `import fulgor` · `sleep(1)` · `yield mais()` · `finally: fulmina()`
 **🧪 Bioquímico / Jaci (Pythia):** `self.picar()` · `for tick in praga:` · `class Epidemia:` · `self.def -= 4` · `self.hp += cura` · `if infectado: dano *= 1.4`

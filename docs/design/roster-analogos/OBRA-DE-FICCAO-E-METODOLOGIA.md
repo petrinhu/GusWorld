@@ -172,7 +172,7 @@ Because that inspiration is a living person, GusWorld treats this entry with add
 
 ## A note of respect
 
-Every figure in this roster is included because their real, documented work changed how humanity understands electricity, motion, computation, uncertainty, or the way free exchange coordinates strangers who never meet. GusWorld's goal in fictionalizing them is celebratory: to give players, most of them kids solving problems the same way an eleven-year-old protagonist does, in the game's own words, a playful reason to go look up who Faraday, Gödel or Hayek actually were and what they actually did. If a single player closes the game and opens a real biography or a real paper because a card made them curious, the roster has done its job.
+Every figure in this roster is included because their real, documented work changed how humanity understands electricity, motion, computation, uncertainty, or the way free exchange coordinates strangers who never meet. GusWorld's goal in fictionalizing them is celebratory: to give players, aged 14 and up, who solve problems the same way an eleven-year-old protagonist does, in the game's own words, a playful reason to go look up who Faraday, Gödel or Hayek actually were and what they actually did. If a single player closes the game and opens a real biography or a real paper because a card made them curious, the roster has done its job.
 
 ## Questions or concerns
 
@@ -334,7 +334,7 @@ Como essa inspiração é uma pessoa viva, GusWorld trata esta entrada com cuida
 
 ## Uma nota de respeito
 
-Cada figura deste roster está incluída porque seu trabalho real e documentado mudou como a humanidade entende eletricidade, movimento, computação, incerteza, ou o jeito como a troca livre coordena estranhos que nunca se encontram. O objetivo do GusWorld ao ficcionalizá-los é celebratório: dar aos jogadores, muitos deles crianças resolvendo problemas do mesmo jeito que um protagonista de onze anos, nas próprias palavras do jogo, um motivo lúdico para ir procurar quem foram de fato Faraday, Gödel ou Hayek e o que de fato fizeram. Se um único jogador fecha o jogo e abre uma biografia real ou um artigo real porque uma carta despertou sua curiosidade, o roster cumpriu seu papel.
+Cada figura deste roster está incluída porque seu trabalho real e documentado mudou como a humanidade entende eletricidade, movimento, computação, incerteza, ou o jeito como a troca livre coordena estranhos que nunca se encontram. O objetivo do GusWorld ao ficcionalizá-los é celebratório: dar aos jogadores, a partir de 14 anos, que resolvem problemas do mesmo jeito que um protagonista de onze anos, nas próprias palavras do jogo, um motivo lúdico para ir procurar quem foram de fato Faraday, Gödel ou Hayek e o que de fato fizeram. Se um único jogador fecha o jogo e abre uma biografia real ou um artigo real porque uma carta despertou sua curiosidade, o roster cumpriu seu papel.
 
 ## Dúvidas ou preocupações
 

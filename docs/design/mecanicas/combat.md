@@ -891,7 +891,7 @@ Alvo de sensação por tier (rodadas; conversão informal ~25-30s/rodada, cai co
 
 | Tier | Rodadas-alvo | ~Minutos | Perfil |
 |---|---|---|---|
-| **Inimigo normal (trash/elite)** | **3-5** | ~1,5-2,5 min | **Ágil clássico** (Pokémon/SNES): trash rápido, não cansa o público 11+ |
+| **Inimigo normal (trash/elite)** | **3-5** | ~1,5-2,5 min | **Ágil clássico** (Pokémon/SNES): trash rápido, não cansa o público a partir de 14 anos |
 | **Boss** | **12-18** | ~6-9 min | **Tático/pesado** — respira. **Bosses são estilo Zelda** (mecânica/puzzle, não esponja de HP): aguardam BRAINSTORM DEDICADO (ver INBOX `BOSSES-ZELDA-BRAINSTORM`); os números aqui são o envelope de duração, o DESIGN da luta vem depois |
 | **Boss final (Sterling, 2 fases / Dragon Victory)** | **~30** (somando fases) | ~15-18 min | **Tático/pesado — TAMBÉM estilo Zelda** (mecânica/puzzle no clímax, não só troca de dano): entra no mesmo `BOSSES-ZELDA-BRAINSTORM`. Evento clímax |
 
@@ -1394,7 +1394,7 @@ Como a IA não otimiza, a simulação naturalmente: tarda mais turnos (compile t
 
 Antes de confirmar o pulo, o aviso de consequências (§19.4) mostra a **chance de derrota como rótulo qualitativo: baixa / média / alta**, derivada do Knowledge e do poder relativo party × inimigo (mesma simulação do §19.6). Tematizado no registro terminal: `risk assessment: LOW / MEDIUM / HIGH`.
 
-- **Por que rótulo e não porcentagem exata:** legível para o público-alvo (prodígio de 11 anos, Pillar 4), sem convidar o min-max frio; e uma % exata de uma simulação com variância sugere uma precisão que não existe.
+- **Por que rótulo e não porcentagem exata:** legível para o público-alvo (a partir de 14 anos), sem convidar o min-max frio; e uma % exata de uma simulação com variância sugere uma precisão que não existe.
 - **Risco ALTO = aviso explícito de Hospital** (canon 2026-06-25): se a chance for alta, o aviso adverte que pular pode mandar a party para o Hospital (`HIGH risk: pode mandar a party pro Hospital`) e exige confirmação consciente.
 - **Hospital ao pular** usa o MESMO fluxo do §3.1 da battle-screen (safe mode grátis OU cura a crédito); nada novo na economia. A tensão é legítima porque o jogador escolheu pular um inimigo de risco alto e confirmou ciente; o que NUNCA pode acontecer é o auto-resolve mandar ao Hospital um inimigo classificado "risco baixo" (garantido pelo cálculo único, §19.6).
 

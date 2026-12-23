@@ -21,7 +21,7 @@
 Uma coisa precisa ficar declarada antes de qualquer número: **o objetivo NÃO é achar a
 política de mira que faz o inimigo vencer mais.** Um inimigo maximamente letal pode ser um
 produto pior. "Melhor método" aqui significa **melhor experiência para o nosso público**
-(criança 11+ e adulto nostálgico de SNES), medida por proxies que a simulação alcança:
+(jogador a partir de 14 anos e adulto nostálgico de SNES), medida por proxies que a simulação alcança:
 
 1. Luta de trash dentro da janela canônica de **3 a 5 rodadas** (§15.1 do combat.md).
 2. Fogo **espalhado** o bastante para ninguém virar saco de pancadas (a queixa de origem),
@@ -210,7 +210,7 @@ experiência, não só o resultado.
 | **E5** | **Previsibilidade da mira** | % de turnos inimigos em que o alvo REPETIU o da rodada anterior (taxa de repetição) | Legibilidade (Pillar 1): 100% de repetição = decoreba (o status quo A); repetição no nível da moeda (~33% em party de 3) = ruído ilegível (B). Queremos um meio: o inimigo persegue uma lógica, mas reage. Informa se o sorteio ponderado precisa de "inércia de alvo" (bônus por manter o alvo) ou de mais temperatura. |
 | **E6** | **Eficiência da parede** | % do dano bruto inimigo absorvido por Shield; dano inimigo "desperdiçado" em pool que expirou cheio | **A pergunta-mãe em termos do motor.** Se sob o braço E (quebrar cedo) a maior parte do dano morre em pool renovável, quebrar cedo é objetivamente queimar força à toa (H1 confirmada). Se o overflow passa quase tudo (L6), a parede é fina e F4 perde importância (H3). |
 | **E7** | **Exploit de defesa** (L2/L3) | Taxa de vitória e HP final médio da party quando 1 ou 3 membros só defendem; % de lutas em L3 que batem no cap de 30 rodadas | Se defender para sempre VENCE com folga sob F4 forte (D), criamos estratégia dominante degenerada (anti-pillar §15). Informa o piso do peso F4 (nunca zerar) e se precisa regra de fallback quando todos defendem. |
-| **E8** | **Rodada da primeira queda** | média e mediana da rodada em que o primeiro herói cai (nas lutas em que alguém cai) | Pacing de tensão: queda na rodada 1-2 = paulada injusta (público 11+); queda só no fim = tensão bem construída. Complementa E2. |
+| **E8** | **Rodada da primeira queda** | média e mediana da rodada em que o primeiro herói cai (nas lutas em que alguém cai) | Pacing de tensão: queda na rodada 1-2 = paulada injusta (público a partir de 14 anos); queda só no fim = tensão bem construída. Complementa E2. |
 
 Leitura cruzada pré-declarada (para não escolher a métrica depois de ver os dados): a
 decisão principal usa **E3 + E5 + E6** (espalhamento, legibilidade, física da parede), com
@@ -252,7 +252,7 @@ Ela não mede:
 2. **Legibilidade percebida.** E5 mede repetição de alvo; não mede se o jogador ENTENDE por
    que foi alvo. Isso depende do telegraph na tela (ícone de intenção, canon não
    construído) e da frase de vendeta: pura apresentação, invisível ao headless.
-3. **Sensação de justiça de uma criança de 11 anos.** "O inimigo veio em cima de mim de
+3. **Sensação de justiça de um jogador de 14 anos.** "O inimigo veio em cima de mim de
    novo" pode ser tensão deliciosa ou choro na mesa: a diferença é apresentação, ritmo e
    volume, não estatística.
 4. **O drama de ser focado.** A vendeta (F7) e o momento narrativo ficaram fora por

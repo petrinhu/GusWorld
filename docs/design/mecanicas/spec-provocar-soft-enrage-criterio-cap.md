@@ -719,7 +719,7 @@ mais forte mas exige um campo de personagem novo e tira do Gus a jogada de se sa
 um aliado (que é decisão interessante, e cara: a queda dele encerra o combate).
 
 **Q4. Nome do comando em pt-br.** Proposta: **"Provocar"**, porque é imediatamente legível
-para o público 11+ (a interface não pode exigir vocabulário de rede), com a diegese de
+para o público a partir de 14 anos (a interface não pode exigir vocabulário de rede), com a diegese de
 honeypot vivendo no LOG e não no rótulo do botão. Alternativas levantadas: "Isca" (mais
 diegética, menos óbvia), "Desafiar" (mais épica, menos técnica), "Chamar Atenção" (mais
 literal, longa demais para botão). O nome da CARTA continua pendente do `narrative-writer`

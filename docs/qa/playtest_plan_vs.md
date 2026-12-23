@@ -20,7 +20,7 @@ Time fixo canônico (memória project_inspiracoes_pessoais). **Sem briefing pré
 
 | Testador | Papel | Por que importa |
 |---|---|---|
-| **Gus Dragon** (filho, 11 anos) | jogador-alvo | idade canônica do Gus; referência de tom e de skill-floor real (Pillar 4) |
+| **Gus Dragon** (filho) | jogador-alvo | referência de tom e de skill-floor real |
 | **[Iagows](https://github.com/iagows)** (irmão, eng. sênior) | jogador analítico | testa se o sistema "lê" para quem decompõe rápido; risco oposto (otimiza cedo demais) |
 | **Petrus** (criador) | jogador + facilitador | conhece o design; roda por último para não enviesar; útil como baseline de teto |
 
@@ -94,7 +94,7 @@ Só DEPOIS de encerrada a run (nunca durante):
 - 1 pergunta aberta: **"O que você achou que precisava fazer e não conseguiu?"** (revela o modelo mental do jogador vs o pretendido).
 - **"Would play again?"** (sim/não) -> alimenta a secundária ≥70%.
 
-**Consentimento:** Gus Dragon é menor de idade (11) -> consentimento do responsável, que é o próprio Petrus (criador e pai). Registrar uma linha de consentimento no log da sessão de Gus Dragon. Sem gravação de rosto; captura de tela do gameplay (OBS) e CSV bastam.
+**Consentimento:** Gus Dragon é menor de idade -> consentimento do responsável, que é o próprio Petrus (criador e pai). Registrar uma linha de consentimento no log da sessão de Gus Dragon. Sem gravação de rosto; captura de tela do gameplay (OBS) e CSV bastam.
 
 ## 8. Cadência e registro
 

@@ -330,7 +330,7 @@ pastas especiais e conta no total de personagens (aritmética na PARTE MEDIDA, s
 ### `personagens_inspirados/` = os HOMENAGEADOS (inspirados em pessoas reais)
 
 Pasta canônica dos personagens **inspirados em pessoas reais** (homenagens):
-- `gus` — o protagonista (o filho, "Gus Dragon")
+- `gus` — o protagonista
 - `pyotor_vance` — o pai · `yakov` — o tio
 - `brunus_vetorial` — ← amigo real Bruno Vettore (só estes 4 são pessoas reais)
 

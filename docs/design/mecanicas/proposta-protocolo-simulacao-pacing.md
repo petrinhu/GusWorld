@@ -479,10 +479,10 @@ Sendo duro, como pedido, porque neste estudo a tentação de acreditar no númer
    agora ou poupar: isso é a simulação de campanha do `economy-designer`, alimentada
    pela nossa E10. Prometer que este estudo "valida a doutrina" seria mentira de
    escopo.
-6. **Bot não é criança.** O `AutoResolveBrain` não entra em pânico, não repete a carta
+6. **Bot não é jogador humano.** O `AutoResolveBrain` não entra em pânico, não repete a carta
    favorita por amor, não turtleia por medo. Os padrões degenerados humanos que o
    playtest do líder revelou (defesa total) entram como cenário FIXO (P6), mas o
-   espaço de comportamentos reais de uma criança de 11 anos é maior que os nossos 6
+   espaço de comportamentos reais de um jogador de 14 anos é maior que os nossos 6
    cenários.
 7. **Variância percebida.** O canal FALHA/CRIT (25/50/25 com kills = 0) faz lutas
    irmãs divergirem. O p10-p90 mede a dispersão aritmética, não a sensação de "esse

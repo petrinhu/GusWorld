@@ -5,7 +5,7 @@
 `GODS_LAWS.md`: economia de crédito muda quando preço, fonte e sumidouro mudam; comida muda
 quando o catálogo e o craft mudam. As duas viviam juntas em `economia.md` só porque foi ali que a
 conversa começou, não porque compartilham razão de mudar.
-**Escopo:** canon pessoal do Gus Dragon (GW-16): doze comidas, oito ingredientes de craft, a
+**Escopo:** doze comidas, oito ingredientes de craft, a
 cozinha do apartamento Vance como local de craft (caderneta de Gargi Vance, `in-world-docs.md`
 Documento 19), e as duas decisões novas de 25/08/2026 sobre como cozinhar se amarra a essa
 caderneta.
@@ -16,18 +16,18 @@ partir de duas destas comidas continua em
 
 ---
 
-## §5.5. Lanches e ingredientes de craft (canon do Gus Dragon)
+## §5.5. Lanches e ingredientes de craft
 
-> **Canon pessoal (GW-16 de `GODS_LAWS.md`).** Os itens abaixo são as comidas e os ingredientes de
-> craft favoritos reais do Gus Dragon, filho do líder e colaborador humano do projeto,
-> transformados em item de cura e em insumo de craft do jogo com aceite dele. Decisão original em
-> 2026-07-17 (chocolate, suco de uva; suco de limão e água com gás ficaram com efeito aberto);
-> fechada pelo líder em 2026-08-25 (efeito de suco de limão e água com gás) e **expandida pelo
-> líder no mesmo dia, por ditado direto**, de quatro para **doze comidas** mais **oito ingredientes
-> de craft** (ditado preservado em `DITADO-COMIDAS.md`, scratchpad de trabalho). **Não confundir
-> com o PERSONAGEM Gus** (Gustaf VII Tavus Vance), canon público e distinto. Fora do apelido "Gus
-> Dragon" (ou `Dragon-Drv`), o nome de batismo dele não é citado, aqui nem em nenhum outro lugar do
-> projeto.
+> **Catálogo decidido pelo líder.** Os itens abaixo são
+> as comidas (itens de cura) e os ingredientes de craft
+> do jogo. Decisão original em 2026-07-17 (chocolate,
+> suco de uva; suco de limão e água com gás ficaram com
+> efeito aberto); fechada pelo líder em 2026-08-25
+> (efeito de suco de limão e água com gás) e **expandida
+> pelo líder no mesmo dia, por ditado direto**, de quatro
+> para **doze comidas** mais **oito ingredientes de
+> craft** (ditado preservado em `DITADO-COMIDAS.md`,
+> scratchpad de trabalho).
 
 ### 5.5.1 Comidas (12)
 
@@ -40,7 +40,7 @@ efeito em aberto (GW-11: quem decide é o líder, não o agente).
 
 | # | Item | Efeito | Craft / refino | Decisão |
 |---|---|---|---|---|
-| 1 | **Chocolate** | cura de HP, a MAIOR do catálogo (é o favorito real do Gus Dragon) | nenhum; consumível simples | líder, 2026-07-17 |
+| 1 | **Chocolate** | cura de HP, a MAIOR do catálogo | nenhum; consumível simples | líder, 2026-07-17 |
 | 2 | **Suco de uva** | cura de HP, média | nenhum; consumível simples | líder, 2026-07-17 |
 | 3 | **Suco de limão** | limpa efeito negativo (debuff) da party | refina em **suco puro de limão** (insumo de bateria de baixa qualidade, `cartas-hardware-pirataria-energia.md` §5) | líder, 2026-08-25 |
 | 4 | **Água com gás** | restaura **fôlego do corpo** (`core::player::WindedTimer`, `stamina.md`) — **não** é energia de ação/AP; lacuna anterior FECHADA nesta rodada, ver §5.5.3 | refina em **água destilada** (mesmo papel de insumo de bateria) | líder, 2026-08-25 |

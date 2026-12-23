@@ -270,9 +270,9 @@ A derrota (§3.3) NUNCA anula os ganhos de vitórias anteriores — o wipe é um
 
 ---
 
-## §5.5. Lanches e ingredientes de craft (canon do Gus Dragon), conteúdo movido
+## §5.5. Lanches e ingredientes de craft, conteúdo movido
 
-**O que morava aqui:** o canon pessoal do Gus Dragon (GW-16): as doze comidas, os oito
+**O que morava aqui:** as doze comidas, os oito
 ingredientes de craft, a cozinha do apartamento Vance como local de craft (caderneta de Gargi
 Vance, `in-world-docs.md` Documento 19), e as duas decisões de 2026-08-25 sobre como cozinhar se
 amarra a essa caderneta (a trava de três retornos herdada, e cada receita nova sendo uma página
@@ -481,8 +481,7 @@ onde o nome já diz — pão de alho/Alho+Manteiga, pizza de atum/Atum em lata+O
 alho e óleo/Alho; seis comidas citadas sem efeito ficam marcadas ⚠️, nenhum efeito sugerido no
 canon; `cartas-hardware-pirataria-energia.md` §5 fecha em paralelo se a bateria craftada herda os
 riscos da pirata comprada). Revisão anterior, mesmo dia: 2026-08-25 (adição §5.5, catálogo dos
-quatro lanches favoritos reais do Gus Dragon como itens de cura, canon pessoal sob GW-16 de
-`GODS_LAWS.md`; suco de limão e água com gás ganham efeito e viram matéria-prima de craft de
+quatro lanches como itens de cura; suco de limão e água com gás ganham efeito e viram matéria-prima de craft de
 bateria de baixa qualidade, canonizado em `cartas-hardware-pirataria-energia.md` §5). Revisão
 anterior: 2026-08-01 (adição §0, doutrina do
 comedimento: "quem é comedido sofre menos

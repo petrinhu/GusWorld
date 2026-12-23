@@ -2,7 +2,7 @@
 
 > **Atualização 2026-08-25 (líder, revogação de C-03/C-13 na GW-29 de `GODS_LAWS.md`):** o craft de cópia pirata deixa de ser exclusivo da COMUM e passa a alcançar **ESPECIAL e SUPER**, sempre em qualidade inferior ao original — ver §15, seção nova. A SUPER também deixa de ser descrita como "forjada" em `cartas-technomagik.md` (ela é carta original; reflexo já aplicado lá, §2.4).
 >
-> **Atualização 2026-08-25 (líder, canon pessoal do Gus Dragon, GW-16 de `GODS_LAWS.md`):** o líder dita, no mesmo dia, a expansão de quatro para **doze comidas** favoritas reais dele como itens de cura do jogo, mais **oito ingredientes de craft** (catálogo completo em `comidas-ingredientes-craft.md` §5.5 (catálogo movido de `economia.md` em 25/08/2026, GW-33)). Duas das doze, suco de limão e água com gás, continuam alimentando craft de **bateria de baixa qualidade**, via refino em suco puro de limão / água destilada: ver §5, subseção "Bateria de baixa qualidade (craftada)", que nesta rodada também fecha se a bateria craftada herda os riscos da pirata comprada (herda, sim).
+> **Atualização 2026-08-25 (líder):** o líder dita, no mesmo dia, a expansão de quatro para **doze comidas** como itens de cura do jogo, mais **oito ingredientes de craft** (catálogo completo em `comidas-ingredientes-craft.md` §5.5 (catálogo movido de `economia.md` em 25/08/2026, GW-33)). Duas das doze, suco de limão e água com gás, continuam alimentando craft de **bateria de baixa qualidade**, via refino em suco puro de limão / água destilada: ver §5, subseção "Bateria de baixa qualidade (craftada)", que nesta rodada também fecha se a bateria craftada herda os riscos da pirata comprada (herda, sim).
 >
 > **Status:** ✅ **CANON FECHADO (líder, 2026-07-28).** Os **números** vivem em `cartas-numeros-proposta.md`, a **spec de implementação** em `cartas-spec-dados.md` e `cartas-spec-logica.md`, e os **efeitos do vírus** e o **mercado negro** estão fixados aqui e nos docs de números. Reflexo pendente em `cartas-technomagik.md` e na terminologia, que é passo de escrita, não decisão. Decisões fechadas via AskUserQuestion capturadas fielmente.
 >
@@ -532,9 +532,9 @@ da capacidade de face, e a bateria continua exibindo a de face como se fosse a r
 descobre medindo (mesa de craft ou multímetro, acima neste §5), o que dá razão de existir ao
 multímetro. O sorteio é por exemplar: duas piratas do mesmo lote podem sair diferentes.
 
-### Bateria de baixa qualidade (craftada, canon do Gus Dragon, decisão do líder 2026-08-25)
+### Bateria de baixa qualidade (craftada, decisão do líder 2026-08-25)
 
-> **Canon pessoal (GW-16 de `GODS_LAWS.md`), amarrado ao mesmo eixo do §12 (Bastiat: "o que se vê e
+> **Amarrado ao mesmo eixo do §12 (Bastiat: "o que se vê e
 > o que não se vê") e à Doutrina do Comedimento (`economia.md` §0).** O líder, verbatim, sobre o
 > suco de limão: *"Com o tempo, o personagem aprende a filtrar o suco de limão (craft) e obtem
 > 'suco puro de limão', item obrigatório para craft de baterias de baixa qualidade mas que são
@@ -545,7 +545,7 @@ multímetro. O sorteio é por exemplar: duas piratas do mesmo lote podem sair di
 > energia de ação]. E pode ser usada em craft de bateria, após refinada para 'agua destilada'.
 > Mesma logica do suco de limao."*
 
-**Três degraus por insumo, dos doze itens de comida do Gus Dragon (`comidas-ingredientes-craft.md`
+**Três degraus por insumo, dos doze itens de comida (`comidas-ingredientes-craft.md`
 §5.5.1, catálogo movido de `economia.md` §5.5 em 2026-08-25, GW-33), e o que cada combinação produz
 (decisões do líder, 03/09/2026, a primeira verbatim, a segunda por `AskUserQuestion`).** Cada um dos
 dois insumos desta subseção tem TRÊS níveis de refino, não dois. **Os nomes já canônicos não são

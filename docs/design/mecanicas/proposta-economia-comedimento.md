@@ -52,8 +52,8 @@ a Opção A sem apelação, e por dois motivos que não têm nada a ver com difi
    técnicos** (30 rodadas, zero queda, zero dano em qualquer direção) contra a Opção A. Isso não é
    "desafio baixo", é o jogo não terminar. Foi literalmente a queixa que abriu este estudo inteiro
    (o líder ficou 30 rodadas "só defendendo" e nada acontecia).
-2. **Ela é decoreba, não burrice simpática.** 92% de repetição de alvo é reconhecida pela criança
-   de 11 anos já na segunda luta (Pillar 1: "vencer lendo o sistema" não tem o que ler ali, é
+2. **Ela é decoreba, não burrice simpática.** 92% de repetição de alvo é reconhecida pelo jogador
+   de 14 anos já na segunda luta (Pillar 1: "vencer lendo o sistema" não tem o que ler ali, é
    sempre a mesma leitura) e pelo adulto nostálgico como "o inimigo burro de RPG de 1988", no mau
    sentido.
 
@@ -139,7 +139,7 @@ e a escolha entre elas é dele (pergunta 1 na seção 4):
 
 A dívida do Hospital (§3.3.2/§3.3.3) é, com razão, capada e anti-composta: nenhuma dívida singular
 pode virar espiral (~72cr no pior caso, quitável em ~18 encontros). Isso é correto do ponto de
-vista ético (anti-dark-pattern, protege a criança de 11 anos de um loop de punição sem saída) e eu
+vista ético (anti-dark-pattern, protege o jogador de 14 anos de um loop de punição sem saída) e eu
 não recomendo tocar nisso. Mas tem uma consequência que tensiona a doutrina: **um jogador que
 esbanja e entra em dívida repetidas vezes ao longo do jogo inteiro, mas sempre quita cada episódio
 antes do próximo, chega no boss final financeiramente parecido com quem nunca esbanjou.** Não há

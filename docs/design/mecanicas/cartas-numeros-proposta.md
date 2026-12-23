@@ -194,7 +194,7 @@ A simetria (Comum ↔ Homebrew espelhados; Pirata especial ↔ Pirata comum espe
 
 ## 5. Adware Sterling: timing
 
-**5 segundos** de propaganda intransponível, então o **X** aparece (pequeno, canto superior direito, quase invisível — já descrito no doc-fonte), clica, efeito da carta dispara. 5 é da mesma escada numérica e curto o bastante pra não roubar o tempo real do jogador (dev solo, respeito ao público 11+) mas longo o bastante pra ser genuinamente irritante — a piada É a irritação, sátira do adware real. **Refinamento opcional (não obrigatório agora):** depois da 3ª exposição na mesma sessão, o X já aparece desde o início (skip imediato) — reduz fadiga de repetição sem remover o incômodo na primeira vez. Fica registrado como ideia, não como escopo fechado.
+**5 segundos** de propaganda intransponível, então o **X** aparece (pequeno, canto superior direito, quase invisível — já descrito no doc-fonte), clica, efeito da carta dispara. 5 é da mesma escada numérica e curto o bastante pra não roubar o tempo real do jogador (dev solo, respeito ao público a partir de 14 anos) mas longo o bastante pra ser genuinamente irritante — a piada É a irritação, sátira do adware real. **Refinamento opcional (não obrigatório agora):** depois da 3ª exposição na mesma sessão, o X já aparece desde o início (skip imediato) — reduz fadiga de repetição sem remover o incômodo na primeira vez. Fica registrado como ideia, não como escopo fechado.
 
 ---
 
@@ -327,7 +327,7 @@ Cobre `cartas-hardware-pirataria-energia.md` §15 (craft de cópia pirata de ESP
 
 ## 11. Bateria caseira: capacidade, refino e riscos (PROPOSTA, PENDENTE DE MEDIÇÃO, adicionada 2026-09-05)
 
-Cobre `cartas-hardware-pirataria-energia.md` §5, subseção "Bateria de baixa qualidade (craftada, canon do Gus Dragon)" (mecanismo, herança de risco e a escada de três degraus por insumo já fechados pelo líder; a exigência dos dois insumos juntos e o mentor que ensina a filtrar fecharam em 05/09/2026), e o item `D43` do `TODO.md`.
+Cobre `cartas-hardware-pirataria-energia.md` §5, subseção "Bateria de baixa qualidade (craftada)" (mecanismo, herança de risco e a escada de três degraus por insumo já fechados pelo líder; a exigência dos dois insumos juntos e o mentor que ensina a filtrar fecharam em 05/09/2026), e o item `D43` do `TODO.md`.
 
 - **Capacidade (igual em todos os modos, como a do §1a):** muito ruim 3; ruim ou aceitável, por sorteio, 5; boa 8.
 - **Refino:** degrau do meio 13; degrau bom 21; taxa de sucesso do refino 89%.

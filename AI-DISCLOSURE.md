@@ -29,7 +29,7 @@ All prompts used for image and sprite generation were derived from the game's lo
 
 Alongside the AI tools, several people shaped this project directly:
 
-- **Gus Dragon (my son):** inspiration for the protagonist's look and tastes, my partner in game decisions, and lead tester.
+- **Gus Dragon (my son):** my partner in game decisions and lead tester.
 - **El [Iagows](https://github.com/iagows) (my brother):** a computer engineer and a personal inspiration to me in IT, whose training shaped how I think about tech; he gave me plenty of architecture and stack advice, and guided me on using the rendering pipeline and spritesheets for movement.
 - **Od Fuinha Minduim, Thiago MadDog and Thiago Arcanjo:** IT professionals who gave countless tips on testing, architecture, QA, security, CI and RAG.
 - **The #metaleiros-PE crew:** a longstanding friendship and a source of ongoing feedback and camaraderie.
@@ -55,7 +55,7 @@ The highest-value way I used AI on this project was a **layered, multi-model arc
 
 The gain was not a "smarter" model but the **separation of roles with cross-checking**: I decide and approve at the top, the coordination layer re-verifies, and whoever executes is never the one who reviews.
 
-And this direction **only works because I have enough grounding in IT and AI** to make the technical decisions that matter: choosing the stack, designing the architecture, and judging what the AI delivers, accepting what fits and rejecting what doesn't. That grounding comes from my (unfinished) **electronic engineering** studies, where I studied algorithms, programming logic and the principles of programming languages, plus years of **self-teaching in IT and AI**, which today lead me to teach AI and technology to physicians. And, in all honesty: many of my C and C++ questions I cleared up with **Gus** himself, my 11-year-old son, who already programs better than I do, and who inspired this game's protagonist. The AI amplifies competent human judgment; it does not replace it. Without that grounding, coordinating models this way would not work.
+And this direction **only works because I have enough grounding in IT and AI** to make the technical decisions that matter: choosing the stack, designing the architecture, and judging what the AI delivers, accepting what fits and rejecting what doesn't. That grounding comes from my (unfinished) **electronic engineering** studies, where I studied algorithms, programming logic and the principles of programming languages, plus years of **self-teaching in IT and AI**, which today lead me to teach AI and technology to physicians. And, in all honesty: many of my C and C++ questions I cleared up with **Gus Dragon** himself, my son, who already programs better than I do. The AI amplifies competent human judgment; it does not replace it. Without that grounding, coordinating models this way would not work.
 
 ### In short
 
@@ -88,7 +88,7 @@ Todos os prompts usados na geração de imagem e sprite foram derivados da lore 
 
 Além das ferramentas de IA, várias pessoas moldaram este projeto diretamente:
 
-- **Gus Dragon (meu filho):** inspiração da aparência e dos gostos do protagonista, parceiro nas decisões sobre o jogo, e meu tester principal.
+- **Gus Dragon (meu filho):** parceiro nas decisões sobre o jogo e meu tester principal.
 - **El [Iagows](https://github.com/iagows) (meu irmão):** engenheiro de computação e uma inspiração pessoal minha em TI, cuja formação moldou meu jeito de pensar tecnologia; me deu várias dicas de arquitetura e stack, e me orientou no uso do pipeline de renderização e de spritesheets para o movimento.
 - **Od Fuinha Minduim, Thiago MadDog e Thiago Arcanjo:** profissionais de TI que deram inúmeras dicas de testes, arquitetura, QA, segurança, CI e RAG.
 - **A galera do #metaleiros-PE:** uma amizade antiga e uma fonte constante de feedback e parceria.
@@ -114,7 +114,7 @@ A adoção de IA de maior valor neste projeto foi uma **arquitetura em camadas, 
 
 O ganho não foi um modelo "mais inteligente", e sim a **separação de papéis com verificação cruzada**: eu decido e aprovo no topo, a coordenação re-verifica, e quem executa nunca é quem revisa.
 
-E essa direção **só funciona porque tenho base suficiente de TI e de IA** para tomar as decisões técnicas que importam: escolher a stack, desenhar a arquitetura e julgar o que a IA entrega, aceitando o que serve e recusando o que não serve. Essa base vem da minha formação em **engenharia eletrônica** (não concluída), na qual estudei algoritmos, lógica de programação e princípios de linguagens de programação, somada a anos de **autodidatismo em TI e IA**, que hoje me levam a dar aulas de IA e tecnologia para médicos. E, com toda a sinceridade: muitas das minhas dúvidas de C e C++ eu tirei com o próprio **Gus**, meu filho de 11 anos, que já programa melhor do que eu, e que inspirou o protagonista deste jogo. A IA amplifica um julgamento humano competente, não o substitui; sem essa base, coordenar modelos dessa forma não daria certo.
+E essa direção **só funciona porque tenho base suficiente de TI e de IA** para tomar as decisões técnicas que importam: escolher a stack, desenhar a arquitetura e julgar o que a IA entrega, aceitando o que serve e recusando o que não serve. Essa base vem da minha formação em **engenharia eletrônica** (não concluída), na qual estudei algoritmos, lógica de programação e princípios de linguagens de programação, somada a anos de **autodidatismo em TI e IA**, que hoje me levam a dar aulas de IA e tecnologia para médicos. E, com toda a sinceridade: muitas das minhas dúvidas de C e C++ eu tirei com o próprio **Gus Dragon**, meu filho, que já programa melhor do que eu. A IA amplifica um julgamento humano competente, não o substitui; sem essa base, coordenar modelos dessa forma não daria certo.
 
 ### Em resumo
 
@@ -122,4 +122,4 @@ O autor e diretor deste jogo é humano. A IA é uma ferramenta: uma digitadora r
 
 ---
 
-*Last updated / última atualização: 2026-07-14.*
+*Last updated / última atualização: 2026-12-23.*

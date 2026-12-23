@@ -60,7 +60,7 @@ Limite de mão = **base por personagem** (identidade; ex.: Gus prodígio segura 
   - **Zonas de grama especiais com encontro-surpresa OCASIONAL** — probabilístico, mas com **pity/anti-streak** e **seed CONTÁVEL** (o motor conta o RNG). Diegético: *não é sorte, é a função recursiva da Selve produzindo a carta* (pillar "natureza é matemática rígida; anomalias = bugs"). Taxa baixa; caem **comuns/duplicatas** (pra venda e upload), nunca especiais.
 
 ### 6.2 Descartar — deck ativo × deck morto (decisão: pen persistente + saídas)
-- **Deck MORTO = pilha PERSISTENTE, INERTE, ONE-WAY.** Carta movida pro deck morto **NÃO volta ao deck ativo — nunca** (regra dura do criador). Limite **por contagem** (não peso — peso é micromanagement chato pra 11+).
+- **Deck MORTO = pilha PERSISTENTE, INERTE, ONE-WAY.** Carta movida pro deck morto **NÃO volta ao deck ativo — nunca** (regra dura do criador). Limite **por contagem** (não peso — peso é micromanagement chato para o público a partir de 14 anos).
 - **Saídas do deck morto:**
   - **Upload/reciclagem (base):** vira crédito à taxa-base (**1 crédito/carta**), com mensagem diegética: *"seu código foi enviado ao repositório-commons e será reusado por devs precisando de ideia — você recebeu N créditos por essa doação."* (Carta = código: não some do nada, faz **upload**.) Pode ser automático com o tempo/ao salvar.
   - **Vender a NPCs do caminho:** NPCs errantes **compram** (só compra, paga possivelmente mais que a base). Encostar no NPC → menu {1-Conversar, 2-Comerciar, ...}.

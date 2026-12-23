@@ -141,8 +141,8 @@ fixa (A) e a moeda (B) não têm algoritmo nenhum para ler.
 
 ### Opção A: manter a mira de hoje (sempre o primeiro da fila)
 
-**Como o jogo se sente:** o inimigo bate no mesmo alvo em 92% dos turnos. A criança de
-11 anos percebe o padrão na segunda luta e ele nunca mais surpreende: vira decoreba, não
+**Como o jogo se sente:** o inimigo bate no mesmo alvo em 92% dos turnos. O jogador de
+14 anos percebe o padrão na segunda luta e ele nunca mais surpreende: vira decoreba, não
 leitura. O adulto nostálgico reconhece na hora o "inimigo burro de RPG de 1988" e não no
 bom sentido: os clássicos que ele ama (Chrono Trigger à frente) já variavam alvo. E o
 pior: é a opção que produz o empate eterno do turtling (100% das lutas de defesa total
@@ -216,8 +216,8 @@ o Cauã. A jogada que toda criança aprende como "cuidar dos amigos" vira, na pr
 "entregar os amigos". No número: o Gus cai em **46,3% das lutas de trash com parede**.
 Quase metade das brigas de esquina termina com o menino de 11 anos no chão. Isso não é
 tensão, é surra, e fura o Pillar 4 de forma frontal. O adulto hardcore talvez respeite a
-crueldade; o nosso público de 11 anos vai sentir o jogo como injusto, e injustiça
-percebida é a emoção que mais rápido faz uma criança largar o controle.
+crueldade; o nosso público, a partir de 14 anos, vai sentir o jogo como injusto, e injustiça
+percebida é a emoção que mais rápido faz um jogador largar o controle.
 
 **O que ganha:** a IA mais impressionante, o melhor telegraph, a melhor punição de
 turtle, e (ironia registrada na seção 2) a melhor janela 3-5 do estudo (32%).
@@ -314,7 +314,7 @@ só adicionar F4 se o playtest pedir, F é uma escolha defensável e barata de e
 | A hoje | 100% | 0% | **100% (empate eterno)** | 92% | Inimigo decoreba, luta-fotografia |
 | B moeda | 89,7% | 10,3% | 21% | 31% | Roleta sem porquê |
 | **C suave** | **69,5%** | **30,5% (0,4% com cartas)** | **0,1%** | **36%** | **Programa com instinto que respeita a guarda** |
-| D forte | 53,7% | 46,3% | 0% | 44% | Predador cirúrgico, cruel demais para 11 anos |
+| D forte | 53,7% | 46,3% | 0% | 44% | Predador cirúrgico, cruel demais para o público a partir de 14 anos |
 | E invertido | 94,1% | 5,9% | 31% | 33% | Escudo-ímã, jogo fácil, IA com cara de defeito |
 | F sem F4 | 82,6% | 17,4% | 2,9% | 32% | Elegante e emergente, mas sutil demais |
 

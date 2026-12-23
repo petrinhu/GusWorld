@@ -95,7 +95,7 @@ Timeline-alvo do jogador novato (N=3 familiar), do primeiro input até a primeir
 
 ## 8. Hipótese falseável de playtest (N=3 familiar, GDD §8)
 
-**Hipótese primária (falseável):** "Um jogador novato (Gus Dragon 11 / [Iagows](https://github.com/iagows) / Petrus, sem briefing prévio) chega à primeira dedução que funciona, ainda em casa, com o scan nos objetos do quarto e o teste da carta, em ≤5:00 de gameplay real, sem que nenhum modal de texto seja necessário e sem ajuda."
+**Hipótese primária (falseável):** "Um jogador novato (Gus Dragon / [Iagows](https://github.com/iagows) / Petrus, sem briefing prévio) chega à primeira dedução que funciona, ainda em casa, com o scan nos objetos do quarto e o teste da carta, em ≤5:00 de gameplay real, sem que nenhum modal de texto seja necessário e sem ajuda."
 
 **Métrica primária:** time-to-fun = tempo do start até o jogo conferir a primeira dedução certa do jogador, tendo ele escaneado ao menos um objeto do quarto e testado a carta. Cronômetro de gameplay (exclui pausas).
 

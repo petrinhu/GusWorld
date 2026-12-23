@@ -3521,3 +3521,80 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - A saída diz onde e há quanto tempo foi o último save.
 - As teclas moram na máquina; o aviso some.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:24 -0300 | Telas e controles, itens 11 a 14
+- Menu de luta em dois andares, até sete à vista.
+- Três medidores fixos.
+- Escolha de quem age só quando existe; inimigos iguais ganham letra.
+- Resultado em frase clara, com a mensagem de programador menor.
+- Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 15:27 -0300 | Telas e controles, itens 15 a 18
+- Registro de luta com linha limpa.
+- 960x540 com múltiplo inteiro e opção de esticar.
+- Um mapa em duas camadas (substitui a regra de 14/07 de não haver mapa no Médio).
+- **Tudo à vista na tela ao andar, com opção de esconder** (contra a recomendada).
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:28 -0300 | Perfis, Diário e crédito
+- Crédito do colaborador fica só pelo apelido nos textos vivos.
+- Diário na luta: inverter (ficha ao mirar; aberto na vez do jogador).
+- Diário com contagens em todas as abas.
+- Cinco perfis de jogador.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:30 -0300 | Acessibilidade, itens 1 a 4
+- Clarões: só opção de reduzir e aviso; efeitos como estão por padrão.
+- Modo sem pressa: nenhuma pressa reprova nem tira prêmio.
+- Todo som que informa tem par na tela, sempre ligado.
+- Vitral com textura gravada no vidro; nenhuma peça se distingue só pela cor.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:31 -0300 | Acessibilidade, itens 1 (confirmação), 6 a 8
+- Clarões mantidos só com opção e aviso, depois do alerta de risco.
+- Texto no tamanho natural da fonte ou no dobro, nunca menor.
+- Promessas de controle ficam para quando o teclado chegar.
+- No Fácil, após três derrotas o jogo oferece seguir sem prêmio; a luta final fica fora.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:36 -0300 | Acessibilidade, itens 10 a 13
+- Tela curta de proteções antes do logo, valendo para todos os saves.
+- Sem voz: resposta do líder *"Página de limites"* (publicar os limites; a consulta ao GlintFx sobre leitor de tela não foi confirmada).
+- Régua pública de acessibilidade em jogos e teste com uma mão e sem som.
+- O líder leva ao GlintFx a lista de cinco propriedades, sem pedir função nem prazo.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:40 -0300 | Arte, itens 1, 2 e 7
+- Tamanho: o líder escolheu *"Tela 1920x1080"*; conflita com 960x540 (telas, item 16), a confirmar.
+- Modelo oficial: resposta *"Vou refazer vários"*.
+- Uma técnica só para todo o elenco; o Gus se destaca pela cor.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:43 -0300 | Arte, itens 3 e 1 (confirmação)
+- Animação na escada enxuta.
+- Tela-base 1920x1080 (substitui o 960x540 das telas, item 16).
+- Decidiu: o líder.

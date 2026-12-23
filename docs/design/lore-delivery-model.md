@@ -10,7 +10,7 @@
 | **Profunda** | Facções, eras, tradições, o acidente multiversal, os mestres do Codex, história do reino | **Opcional**: documentos descobríveis (`in-world-docs.md`, os 23 documentos DD-001 a DD-023, parte deles com gate Ouro) + **sidequests** + **RunaDex/codex** (coleção estilo Pokédex) | NÃO — recompensa explorar |
 | **Completa** | Os segredos mais fundos, a cosmologia inteira, o "porquê" final | Destravada só com **100% de conclusão** | NÃO — prêmio do completionista |
 
-Princípio: premiar quem explora **sem punir** quem só quer a história principal (alvo 11+; nunca deixar a criança perdida na trama base).
+Princípio: premiar quem explora **sem punir** quem só quer a história principal (alvo a partir de 14 anos; nunca deixar o jogador perdido na trama base).
 
 ## Prêmio do 100% = FINAL VERDADEIRO / cena extra jogável
 

@@ -1,6 +1,6 @@
 # O Menino que Recompila o Mundo
 
-*Para Gus Dragon, que inspirou este menino.*
+*Para Gus Dragon.*
 
 ---
 
