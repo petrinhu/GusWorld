@@ -3346,3 +3346,14 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Desconto da carta pirata **continua por modo** (exceção ao "um botão só").
 - Luta marcada no mapa paga **uma vez só**.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 14:29 -0300 | Mundo (itens 1, 2 e 9), ratificação H1-01 e portão lei-zero
+- Última luta: a floresta é o fim da viagem e a Cúpula é a última luta.
+- São duas lutas seguidas (Sterling, chão de cidade; Patch-Zero, chão de floresta) com ponto de retomada entre elas.
+- A boca dos Dutos fica no Pátio de Sucata.
+- H1-01: ratificado o envio anônimo, com o selo da Ordem no melhor final do Bento.
+- Decidiu: o líder.
+- Classe R (CI): o portão lei-zero continua em todo push. Decidiu: a main, pela recomendação do especialista (a ratificar).
