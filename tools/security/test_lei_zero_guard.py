@@ -173,5 +173,46 @@ class TestGateNaoFalhaAberta(unittest.TestCase):
             self.assertNotIn("0 violacao", saida)
 
 
+class TestIsencaoEhDeArquivoExato(unittest.TestCase):
+    """The exemption covers the exact file, not the whole directory."""
+
+    def _staged_com_violacao(self, caminho: str) -> subprocess.CompletedProcess:
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            repo_git_novo(repo)
+            commitar(repo, "base.txt", "arquivo base, sem nada de errado\n")
+            alvo = repo / caminho
+            alvo.parent.mkdir(parents=True, exist_ok=True)
+            alvo.write_text(
+                "linkamos contra a SDL para abrir a janela\n", encoding="utf-8"
+            )
+            git(repo, "add", "--", caminho)
+            return rodar_guard(repo, "--staged")
+
+    def test_arquivo_novo_no_diretorio_isento_e_varrido(self):
+        resultado = self._staged_com_violacao("tools/security/new_tool.py")
+        self.assertEqual(
+            resultado.returncode, 2,
+            f"arquivo novo em tools/security/ tem de ser varrido; "
+            f"stdout={resultado.stdout!r} stderr={resultado.stderr!r}",
+        )
+
+    def test_copia_do_guard_nao_herda_a_isencao(self):
+        resultado = self._staged_com_violacao("tools/security/lei_zero_guard.py.bak")
+        self.assertEqual(
+            resultado.returncode, 2,
+            f"a isencao e do arquivo exato, nao do prefixo; "
+            f"stdout={resultado.stdout!r} stderr={resultado.stderr!r}",
+        )
+
+    def test_arquivo_listado_continua_isento(self):
+        resultado = self._staged_com_violacao("tools/security/termos_proibidos.txt")
+        self.assertEqual(
+            resultado.returncode, 0,
+            f"a lista do outro portao tem de continuar isenta; "
+            f"stdout={resultado.stdout!r} stderr={resultado.stderr!r}",
+        )
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

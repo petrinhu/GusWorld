@@ -1,11 +1,9 @@
 # Silence by EXACT FINGERPRINT, never by rule or term.
 # Loosening a gitleaks rule is forbidden: it would blind the gate to a real leak.
-# Two forms, one per gitleaks mode:
-# - with a commit prefix (commit:path:rule:line): takes effect in git mode (history).
-# - without a commit prefix (path:rule:line): takes effect in dir mode, with a RELATIVE path.
-# The line number is an anchor that moves when the file above it is edited. A move shows
-# up as a non-zero count in the dir-mode diagnostic (Diagnostic 2), which expects zero.
-# Do not unify the two forms: each covers one gitleaks mode, and removing either blinds that mode.
+# Every entry carries a commit prefix (commit:path:rule:line): it takes effect in git mode
+# (history) only. Dir mode reads no entry.
+# The line number is an anchor that moves when the file above it is edited. A move makes the
+# entry match nothing, and the history gate then reports the finding and turns red.
 
 # CONTRACT.md:459 - didactic example from the manual itself; the line above says "INCORRECT - NEVER commit this", and the key is an invented sk-... value.
 7df5998648184906b1290793afbb74ade9be372b:CONTRACT.md:generic-api-key:459
@@ -15,9 +13,3 @@
 
 # ADR-017:62 - list of card effect names (ApplyStatus, Leech, ...); a long CamelCase identifier mistaken for a high-entropy key.
 7df5998648184906b1290793afbb74ade9be372b:docs/tech/adr/ADR-017-action-clock-combat-unificado.md:generic-api-key:62
-
-# The same three findings, in dir-scan format (no commit prefix).
-# Same granularity: exact file, rule and line.
-CONTRACT.md:generic-api-key:459
-docs/_processo/dossie-pixellab.md:curl-auth-header:45
-docs/tech/adr/ADR-017-action-clock-combat-unificado.md:generic-api-key:62

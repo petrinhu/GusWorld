@@ -152,11 +152,17 @@ class TestDeteccao(unittest.TestCase):
         self.assertTrue(any(c == "TECNICO_MAQUINA" for c, _ in achados))
 
     def test_nao_barra_termo_dentro_de_palavra_comum_real(self):
-        # "qzx" (classe DADOS_PESSOAIS) embutido dentro de uma palavra
-        # portuguesa plausivel formada com o aumentativo "-zinho"; mesma
-        # familia de erro do "grep -i 'eu '" que casava dentro de "seu"/
-        # "meu", e do "rml" raspado de dentro de "Stormlight"/"firmly".
-        msg = "cria dadoficticiozinho de teste pra fixture da suite"
+        # Two fixture terms, each glued to a real Portuguese word on one side
+        # only: "ainda compila" (SPOILER_ENREDO) inside the verb "compilava",
+        # and "ovo sintetico" (SEGREDO_JOGO) inside the word "novo". Each one
+        # needs a different lookaround of construir_padroes, the same error
+        # family as "eu" inside "seu"/"meu" and "rml" inside "firmly".
+        msg = "corrige o teste que ainda compilava com o novo sintetico"
+        normalized = commit_gate.normalize(msg)
+        # The premise: both terms are in the message as raw text, so the case
+        # exercises the word boundary and cannot pass on an absent term.
+        self.assertIn("ainda compila", normalized)
+        self.assertIn("ovo sintetico", normalized)
         achados = commit_gate.encontrar_violacoes(msg, self.padroes)
         self.assertEqual(achados, [], f"falso positivo: {achados}")
 
@@ -164,6 +170,7 @@ class TestDeteccao(unittest.TestCase):
         # Prova adicional, sintetica: "qzx" dentro de um identificador maior
         # nao pode disparar o gate.
         msg = "renomeia variavel microqzxzao para nome_descritivo"
+        self.assertIn("qzx", commit_gate.normalize(msg))  # the premise
         achados = commit_gate.encontrar_violacoes(msg, self.padroes)
         self.assertEqual(achados, [], f"falso positivo: {achados}")
 

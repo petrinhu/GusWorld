@@ -82,21 +82,16 @@
 #
 # DECLARED LIMITS (a limit not declared is a false sense of coverage):
 # - Rules are the built-in set of gitleaks 8.30.1. There is no .gitleaks.toml. The
-#   allowlist is .gitleaksignore, tracked, with 6 entries matched by exact fingerprint.
-#   The entries come in two forms, and each form takes effect in one mode of gitleaks:
-#   - 3 entries with a commit prefix (commit, path, rule, line): they take effect in git
-#     mode, the history gate.
-#   - 3 entries without a commit prefix (path, rule, line): they take effect in dir mode,
-#     and only when the path given to gitleaks is RELATIVE to the repository root. Measured
-#     in run 38321628636 with the same 6 entries: relative path gives 0 findings, absolute
-#     path gives 3.
+#   allowlist is .gitleaksignore, tracked, with 3 entries matched by exact fingerprint.
+#   Each entry has a commit prefix (commit, path, rule, line), so it matches only the finding
+#   of that commit and takes effect in git mode, the history gate. Dir mode reads no entry.
 #   They cover 3 documentation files: CONTRACT.md (rule generic-api-key),
 #   docs/_processo/dossie-pixellab.md (rule curl-auth-header) and
 #   docs/tech/adr/ADR-017-action-clock-combat-unificado.md (rule generic-api-key). Each one
 #   is an example or a placeholder in documentation, as the reason written beside it in the
 #   file says. The allowlist was confirmed by the leader on 12/10/2026. Any new entry is a
 #   leader decision. The allowlist gate below checks that the count of entries equals
-#   GITLEAKS_ALLOWLIST_ENTRIES (6). An exact fingerprint is the narrow target that the
+#   GITLEAKS_ALLOWLIST_ENTRIES (3). An exact fingerprint is the narrow target that the
 #   global L-02 requires.
 #   The history gate passes the ABSOLUTE path $GITHUB_WORKSPACE to gitleaks git, on purpose:
 #   measured as working in that mode with the commit-prefixed entries, so it stays as it is.
@@ -107,6 +102,29 @@
 # - Git LFS objects are not downloaded by checkout, so binary payloads are scanned only
 #   as LFS pointers.
 # - The sweep floor is "above zero". Completeness of the sweep is not proved.
+# - Rewriting a silenced line cannot pass unseen in the history gate: every entry carries a
+#   commit prefix, so a new commit that puts a real secret of the same rule on that line has
+#   a new hash and is reported. Measured on 22/12/2026 with gitleaks 8.30.1 on a disposable
+#   repository, where a synthetic key rewritten on a silenced line was caught, and on this
+#   history (830 commits), where the 3 entries alone give 0 findings. Dir mode is outside
+#   this gate, and it reports the three documentation examples: measured on 22/12/2026 with
+#   a commit-prefixed entry against a dir scan.
+# - The real scan is the check that the entries still match. With no entry the history
+#   gives exactly the 3 findings in the three files above, so an entry that stops matching,
+#   for example after an upgrade changes the fingerprint format, turns the gate red with a
+#   leak verdict in one of those files. The scan cannot see an entry that matches nothing,
+#   and such an entry silences nothing, so it is harmless. The allowlist gate checks only
+#   the count.
+# - An upgrade of gitleaks can turn the gate red with no real defect. guard.sh reads four
+#   texts of the log: the commit count line, "no leaks found", "leaks found: N" and
+#   "stderr is not empty". A reworded count line gives unreadable, a reworded "no leaks
+#   found" gives format-unknown and a reworded "leaks found: N" gives tool-error, all
+#   three rejects. A reworded "stderr is not empty" loses the escalate verdict: the log is
+#   then judged by the exit code and the count alone, and the reason printed no longer
+#   names the abort. That the verdict still rejects then is not measured. The 18 verdict
+#   cases judge fabricated text and cannot catch a rewording; the red proofs and the real
+#   scan catch it on the first run with the new pin, which is always a visible diff of
+#   GITLEAKS_VERSION and of its SHA-256.
 # - The commit-message gate is not run here (item C5a), and the hook is not checked here
 #   (item C7).
 # - No Windows, no macOS, no other platform.
@@ -116,8 +134,8 @@
 #   commit with a hunk not yet identified, so the sweep is not complete.
 # - In dir mode the path must be RELATIVE to the repository root: an absolute path makes
 #   gitleaks ignore the allowlist.
-# - The two allowlist forms do not unify: each covers one gitleaks mode, and removing
-#   either one blinds that mode.
+# - Dir mode reads no allowlist entry. The entries take effect in git mode only, so the
+#   dir-mode scan reports the three documentation examples outside the history gate.
 
 name: Segredo no histórico
 
@@ -137,7 +155,7 @@ jobs:
       # Exact version, never a moving label. The hash of this version is in the install step.
       GITLEAKS_VERSION: "8.30.1"
       # Declared count of entries in .gitleaksignore. The allowlist gate rejects any other count.
-      GITLEAKS_ALLOWLIST_ENTRIES: "6"
+      GITLEAKS_ALLOWLIST_ENTRIES: "3"
     steps:
       - name: Checkout with the full history
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

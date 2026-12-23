@@ -80,7 +80,9 @@ ISENTOS = (
     "TODO.md",                 # o backlog registra a ordem que a proibe
     "CLAUDE.md",               # indice de leis
     "docs/_processo/",         # relatorio datado: registro do que foi minerado
-    "tools/security/",         # este guard e a lista do outro portao
+    "tools/security/termos_proibidos.txt",    # a lista cifrada do outro portao
+    "tools/security/lei_zero_guard.py",       # este guard: PROIBIDOS nomeia a stack banida
+    "tools/security/test_lei_zero_guard.py",  # o teste planta a violacao de proposito
 )
 
 
@@ -110,8 +112,9 @@ def rastreados() -> list[str]:
     return [p for p in out.stdout.split("\0") if p]
 
 def isento(caminho: str) -> bool:
+    # Entrada terminada em "/" isenta o diretorio; as outras, so o arquivo exato.
     c = caminho.replace("\\", "/")
-    return any(c.startswith(p) for p in ISENTOS)
+    return any(c.startswith(p) if p.endswith("/") else c == p for p in ISENTOS)
 
 
 class GitDiffError(RuntimeError):
