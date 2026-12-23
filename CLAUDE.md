@@ -28,7 +28,7 @@ These decisions are the leader's and have their body in `GODS_LAWS.md`; take any
 - a long campaign by design, on the order of months of play, with no fixed number of hours (`C-15`, raised by Gus Dragon in issue 11 of the bus); the complete fence of what the game is **not** (14 cuts, `C-01` to `C-16`, without reusing `C-03` and `C-13`) is in GW-29;
 - five platforms in CI from the first commit (GW-09, GW-20), a five-layer spine `core/ → content/ → domain/ → app/ → present/` with a CI gate (GW-17), data in a sealed binary envelope and never in text (GW-18, GW-25), and the rule core in TDD before the `present/` layer (GW-06);
 - code under AGPL-3.0-or-later; assets and lore with all rights reserved to Petrus Alves da Silva Costa, with a carve-out for trademark and non-commercial fan content (GW-08);
-- **FULL** bigtech size tier: the 12-phase pipeline and the whole C-level constellation active, with no phase dormant on an agent's presumption (GW-10).
+- the **largest** bigtech size tier: the 12-phase pipeline with the whole C-level constellation available, calling the C-level whose subject appears and, in doubt, calling it (GW-10).
 
 ## Document authority
 
@@ -42,7 +42,7 @@ Read the relevant manual BEFORE deciding. The root manuals override any preferen
 | `AGILE.md` | planning cadence, waves, prioritization and backlog |
 | `DEPLOY_CHECKLIST.md` | any irreversible operation: tag, public release, save-compatibility break (GW-23) |
 | `TOOLING.md` | improvising in the shell: which canonical FOSS tool to use per domain |
-| `ORG.md`, `pipeline_release_1.0.md`, `lideranca_pipeline_release.md` | deciding who leads what in the bigtech constellation, which C-level to activate and in which of the 12 phases (GW-10) |
+| `ORG.md`, `pipeline_release_1.0.md` | deciding who leads what in the bigtech constellation, which C-level to call and in which of the 12 phases (GW-10) |
 | `ASSETS-LICENSE.md` | versioning, licensing or redistributing an asset (art, music, sound, sprite, flavor text, in-game prose), at the boundary between code and asset (GW-08, GW-25) |
 | `CHARS.md` | creating, editing or citing a game character: canonical inventory, immutable without the leader's approval |
 | `PLACES.md` | creating, editing or citing a game place: canonical inventory, immutable without the leader's approval |

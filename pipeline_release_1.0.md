@@ -1,6 +1,6 @@
 # Pipeline: Da Ideia ao Release 1.0 do GusWorld
 
-> Fases do pipeline aplicáveis a um **jogo FOSS single-player offline** (LEI ZERO do `GODS_LAWS.md`: liga só em GlintFx e no sistema operacional). Sem backend, sem API, sem mobile, sem conta de usuário, sem monetização. Ancorado na **GW-10**: `main` só orquestra; C-level audita e arquiteta sempre com modelo `fable`; agente operacional implementa sempre com `sonnet`. Hub: `Standards.md`.
+> Fases do pipeline aplicáveis a um **jogo FOSS single-player offline** (LEI ZERO do `GODS_LAWS.md`: liga só em GlintFx e no sistema operacional). Sem backend, sem API, sem mobile, sem conta de usuário, sem monetização. Quem lidera cada fase está na tabela única do `ORG.md`, seção 4. Hub: `Standards.md`.
 
 ---
 
@@ -19,26 +19,6 @@ flowchart TD
 ```
 
 Cada fase tem loop interno (uma descoberta volta ao Discovery, um bug volta ao Dev). O pipeline é iterativo dentro de cada fase, sequencial entre macro-fases.
-
-### Mapa fase, C-level e agent
-
-| Fase | C-level (`fable`) | Agents operacionais (`sonnet`) |
-|---|---|---|
-| 0. Ideação | Celso (CEO) | - (resolvida: `inicial.md` + `GODS_LAWS.md`) |
-| 1. Discovery | Caetano (CTO) | `software-architect` (canon já existe em `docs/narrative/`) |
-| 2. Definição | Caetano (CTO) | `software-architect` |
-| 3. Design | Caetano (CTO) | - (interface só nasce com o GlintFx, GW-27) |
-| 4. Arquitetura | Caetano (CTO) | `software-architect`, `security-engineer` |
-| 5. Setup Eng | Caetano (CTO) | `devops-sre`, `tech-lead` |
-| 6. Desenvolvimento | Caetano (CTO) | `backend-engineer` (C++23) |
-| 7. QA | Caetano (CTO) | `qa-engineer` |
-| 8. Proteção de dado e licença | Narciso (CISO) + Cláudio (CLO) | `security-engineer`, `compliance-legal` |
-| 9. Beta | Caetano (CTO) | `qa-engineer`, `technical-writer` |
-| 10. Comunidade | Celso (CEO) | `technical-writer` (comunicação via bus, GW-07) |
-| 11. Release 1.0 | Celso (CEO) coordena | `devops-sre`, `tech-lead`, `qa-engineer` |
-| 12. Pós | Caetano (CTO) | `qa-engineer`, `technical-writer` |
-
-Antes de iniciar uma fase nova, o Cósimo (Chief of Staff) confirma que toda fase tem C-level nomeado e que nenhum C-level fica dormente por presunção de agente: o porte é COMPLETO e a constelação inteira tem mandato neste projeto (ver `ORG.md` secao 2). A tabela acima lista o C-level tecnicamente responsável por cada fase; os demais C-levels (Capitolino, Cosmo, Camilo, Cândido, Caio, Confúcio, Cícero) têm mandato próprio, descrito no `ORG.md` secao 2, mesmo quando não lideram uma fase específica. Quando uma fase ou um mandato parecer não se aplicar, o caso vai ao líder por `AskUserQuestion`, nunca vira corte silencioso.
 
 ---
 
@@ -78,7 +58,7 @@ Design de sistema de jogo (combate, deck, mapa, progressão) deriva da prosa do 
 
 **Modelagem de dado:** POCOs de domínio, serializados em envelope binário próprio, nunca texto (GW-18, GW-25).
 
-**Segurança by design:** Narciso (CISO) desenha a proteção de save/config/mapa/catálogo (GW-25); primitivas criptográficas vêm só do GlintFx.
+**Segurança by design:** a proteção de save/config/mapa/catálogo nasce junto com a arquitetura (GW-25); primitivas criptográficas vêm só do GlintFx.
 
 **ADRs:** decisão de arquitetura registrada como lei no `GODS_LAWS.md` quando vem do líder; documento técnico de suporte fica em `docs/design/`.
 
@@ -100,8 +80,6 @@ Sem trilhas frontend/backend/mobile: **uma trilha só**, organizada pelas cinco 
 
 **Consequência assumida (GW-06):** enquanto isso, o jogo não roda, não tem tela, não tem demo. O que existe é suíte de teste verde e núcleo provado. Relatar progresso visual inexistente é falta grave.
 
-**Agent:** `backend-engineer` (C++23), sempre `sonnet`, sob orquestração de Caetano (CTO, `fable`).
-
 ---
 
 ## Fase 7: QA e Testes
@@ -118,8 +96,6 @@ Substitui "Segurança e Compliance" genérico: não há LGPD/GDPR/HIPAA aplicáv
 
 - **Proteção de save/config/mapa/catálogo** (GW-18, GW-25): envelope binário, cifra autenticada, validador semântico, sem prometer "impossível editar".
 - **Licenciamento** (GW-08): código AGPL-3.0-or-later com ressalva de uso offline; assets e lore com todos os direitos reservados; marcação REUSE/SPDX desde o primeiro commit.
-
-**Liderança:** Narciso (CISO) na proteção de dado, Cláudio (CLO) no licenciamento, os dois sempre `fable`.
 
 ---
 
@@ -143,8 +119,6 @@ Substitui GTM comercial: sem pricing, sem funil pago, sem ASO. O que existe é c
 
 Detalhe completo do checklist de release irreversível em `DEPLOY_CHECKLIST.md`.
 
-**Liderança:** Celso (CEO) coordena o go/no-go; Caetano (CTO) confirma que os portões da GW-19 estão fechados antes da tag, e o `internal-auditor` confirma o dossiê de auditoria (`AUDITORIAS.md`) só quando a release toca segurança, privacidade ou deploy irreversível (L-35 global).
-
 ---
 
 ## Fase 12: Pós-Lançamento
@@ -160,4 +134,4 @@ Estabilização por bug reportado (via bus com Gus Dragon ou issue pública), se
 3. Meta numérica de cobertura de teste (GW-19).
 4. Prometer "impossível editar" em comunicação pública (GW-25).
 5. Aplicar pipeline comercial (GTM pago, LGPD, mobile store) a um jogo FOSS single-player sem esses domínios.
-6. Deixar C-level dormente por presunção de agente: o porte é COMPLETO (`ORG.md` secao 2) e a constelação inteira tem mandato aqui; quando uma fase parecer não se aplicar a um C-level, o caso vai ao líder por `AskUserQuestion`, nunca vira corte silencioso.
+6. Tirar um C-level de assunto que é dele por presunção de agente: o porte é o máximo, com a constelação inteira disponível; entra o C-level cujo assunto aparece e, na dúvida, entra (GW-10; `ORG.md`, seções 2 e 4).
