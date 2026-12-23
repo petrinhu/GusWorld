@@ -51,8 +51,7 @@ um é seu próprio átomo) — apontar, não copiar:
 | Especificação técnica do traje térmico com tubos de oxigênio | `D27`? não — **`D25`** (item da tabela) |
 | Especificação da dungeon de 8 níveis sob o subsolo do Edifício Vance | `D27` |
 | Especificação do artefato-espelho (pareamento por RF, ganho de 30%, camada de tradução) | `D28` |
-| Propagação das consequências ao `CHARS.md`, `sinopse.md`, `docs/design/technomagik.md` e
-> `docs/narrative/arco-principal.md` (este, desde 06/09/2026, no `D51`) | `D30` |
+| Propagação das consequências ao `CHARS.md`, `sinopse.md`, `docs/design/technomagik.md` e `docs/narrative/arco-principal.md` (este, desde 06/09/2026, no `D51`) | `D30` |
 | Entrada da Era Lendária e do sistema de dois calendários em `docs/narrative/timeline.md` | `D22` |
 | Expansão mínima do Sylvarin e o texto da inscrição da porta | `D23` (depende de `D22`) |
 | Dicionário de Sylvarin em PDF | `D24` (depende de `D23`) |
@@ -194,7 +193,7 @@ causal circular entre carta e espelho.
 ## 4. O calendário da Era Lendária, e o Espelho como kernel: área cifrada
 
 O nome da Era Lendária é público (seção 0 e handoff apontam para ela por nome). O que fica cifrado
-é o conteúdo desta seção e da seção 5: a notação do calendário antigo, o deslocamento entre as duas
+é o conteúdo desta seção e da antiga seção 5, que saiu daqui junto com ela: a notação do calendário antigo, o deslocamento entre as duas
 contagens, o ano em que a era termina, e a explicação de o que o espelho é e faz. Esse conteúdo foi
 movido em 05/09/2026 para
 `docs/_secret/dungeons/kola-sg3-12262-desfecho.md` secões 2 e 3, por revelar a mesma descoberta

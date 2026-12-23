@@ -140,7 +140,7 @@ material físico daquilo que essa pessoa deixou inacabado.
 ## 9. Âncora de lore, não encontro novo
 
 As Catedrais Neo-Sylvania já hospedam, no campus temático de "ciência sagrada da Era 1"
-(`mundo-topologia.md` §6), os interiores de Giordano Bruno, John Dee, Pitágoras e Newton. O
+(`mundo-topologia.md` §6), os interiores de Giordano Bruno, John Dee e Pythagoras, da Era 1, e o de Newton, o único mestre da Era 2 no campus, que deixou o eco na Catedral Atelaiá porque o segundo caderno dele apostava que a notação da Era 1 e a física da Era 2 são a mesma gramática. O
 vitral não presta homenagem a nenhum deles em particular: o teorema real por trás dele é matemática
 do século XX, sem par nenhum no roster atual dos 20 mestres do Codex, e este documento **não
 acrescenta mestre novo**. A âncora de lore é o lugar e o vocabulário, não uma pessoa: "vitral-tech"

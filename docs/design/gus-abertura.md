@@ -284,8 +284,8 @@ Encaixa **imediatamente após o Beat 5** (§6): o Gus sai do apartamento Vance, 
 | Casa do Gus | **Edifício Vance**, apartamento Vance, 6º andar lado leste, Núcleo Metropolitano | `PLACES.md` §5 (linha "Edifício Vance"); `sinopse.md` §4 | 100% dos assets já em produção |
 | Bairro do mistério (vizinhança da Doralice) | **Distritos Inferiores** (área-âncora do Vertical Slice; engloba a Praça da Compilação e a descida sul) | `PLACES.md` §5 (linha "Distritos Inferiores"); `blockout-distritos-inferiores.md`; `environments/01-cidade-cyber-gotica.md` | 100% dos assets já em produção |
 | A descida | Descida sul dos Distritos Inferiores → **Dutos Infernais** (subterrâneo industrial-arcano) | `PLACES.md` L26; `environments/04-dutos-infernais.md` | topologia cidade-em-cima → subterrâneo já canônica |
-| A fonte (aparato Era 1) | Sub-local **"Pilar Era 1 (canal esculpido)"** nos Dutos (vestígio Era 1 já canônico) | `PLACES.md` L96 | cenário-vestígio já previsto |
-| Peso temático do Cauã | **Subestação 7** (destruída pelo Sterling, morte de Davi Berenger, Cauã tinha 8) fica nos Dutos | `PLACES.md` L86; `characters/caua-volt.md` | encontrar o Cauã no lar-ferido dele carrega sentido de graça |
+| A fonte (aparato Era 1) | Sub-local **"Pilar Era 1 (canal esculpido)"** nos Dutos (vestígio Era 1 já canônico) | `PLACES.md` §5 (linha "Pilar Era 1 (canal esculpido)") | cenário-vestígio já previsto |
+| Peso temático do Cauã | **Subestação 7** (destruída pelo Sterling, morte de Davi Berenger, Cauã tinha 8) fica nos Dutos | `PLACES.md` §5 (linha "Subestação 7"); `characters/caua-volt.md` | encontrar o Cauã no lar-ferido dele carrega sentido de graça |
 
 ### 13.3. Espinha da missão (7 passos)
 
@@ -335,7 +335,7 @@ Encaixa **imediatamente após o Beat 5** (§6): o Gus sai do apartamento Vance, 
 - **Primeiro contato hostil:** o Cauã vê um forasteiro dos setores de cima mexendo no território/lar dele (os Dutos são da Pythia) e presume que o Gus **causou** o defeito. Começam em atrito.
 - **Virada:** o respeito nasce de **resolverem o aparato juntos** (o puzzle de §13.5). Nenhum resgate — o Cauã não é passivo; ele é metade da solução.
 - **Contra-argumento considerado e descartado:** "Gus resgata o Cauã" foi rejeitado por pôr um Striker durão em posição passiva logo na entrada, contradizendo o caráter dele.
-- **Subestação 7 (tragédia do Cauã): velada, só no ambiente.** O jogador **passa pelos destroços** da Subestação 7 nos Dutos (environmental storytelling) e o Cauã **reage mal ao lugar** — mas **nada é explicado** no 1º encontro. Planta a semente do backstory sem gastar o payoff cedo e respeita o pacing rivais→amigos (não é hora de intimidade). Custo BARATO: cenário (destroços já são canon, `PLACES.md` L86) + 1 reação de diálogo. Foreshadow que paga depois, quando a relação com o Cauã amadurecer.
+- **Subestação 7 (tragédia do Cauã): velada, só no ambiente.** O jogador **passa pelos destroços** da Subestação 7 nos Dutos (environmental storytelling) e o Cauã **reage mal ao lugar** — mas **nada é explicado** no 1º encontro. Planta a semente do backstory sem gastar o payoff cedo e respeita o pacing rivais→amigos (não é hora de intimidade). Custo BARATO: cenário (destroços já são canon, `PLACES.md` §5, linha "Subestação 7") + 1 reação de diálogo. Foreshadow que paga depois, quando a relação com o Cauã amadurecer.
 
 ### 13.7. Fios abertos desta seção (consolidado)
 

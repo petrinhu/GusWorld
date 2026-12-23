@@ -5,7 +5,7 @@
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 10 (vertical: nave + campanário;
 > engrenagens/carrilhões sincronizados; a sequência abre a cripta). Sub-local canônico
 > (`PLACES.md`): **Catedral do Cronômetro-Hilário (Pátio)**, marcado como local do ferimento
-> ambiental do Bento. Companion: **Bento "Requiem"**, Ordem Recursiva, lar desta dungeon
+> ambiental do Bento: é o memorial do Hilário Tepenkov, que morreu em -7 na Catedral Menor de Atelaiá, longe deste adro; a placa diz que ele segurou a engrenagem até o fim, e o Bento diz que ele caiu carregando-o (`docs/narrative/vozes-party.md`). Companion: **Bento "Requiem"**, Ordem Recursiva, lar desta dungeon
 > (`CHARS.md`). `docs/design/mecanicas/save-por-local.md` §1.2: intensidade **total**.
 
 ## Por que 3, e por que todas jogam com sincronização

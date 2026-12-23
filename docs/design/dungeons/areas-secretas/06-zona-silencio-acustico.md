@@ -5,7 +5,7 @@
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 6 (câmaras ressonantes; Matriz Ortodôntica
 > UHF/vibração). Sub-locais canônicos (`PLACES.md`): **Câmara do Equinócio Acústico**, **Praça Sem
 > Eco**, **Torre Mater**, **Casa Neumann**. Companion: **Linda "Siren"**, toca-discos histórico
-> destruído por Sterling+FIR aos 8 anos (`CHARS.md`), lar desta dungeon. `docs/design/mecanicas/save-por-local.md`
+> apreendido por Sterling+FIR quando ela tinha 4 anos (`CHARS.md`, decisão do líder de 22/12/2026), sem que a família saiba para onde ele foi depois do termo de apreensão; lar desta dungeon. `docs/design/mecanicas/save-por-local.md`
 > §1.2: intensidade **total**.
 
 ## Por que 3, e por que todas jogam com o silêncio
@@ -42,7 +42,7 @@ distância, crescente), só que aplicado a este cômodo.
 aproxima, através da parede até um compartimento oculto.
 
 **O que guarda:** categoria: um pequeno objeto pessoal associado ao passado musical da família
-de Linda (o toca-discos destruído já é canon; o objeto aqui é um eco menor daquilo, não uma
+de Linda (o toca-discos apreendido já é canon; o objeto aqui é um eco menor daquilo, não uma
 revelação nova). Conteúdo exato: produção.
 
 **O que conta:** o único lugar da Zona do Silêncio que "ainda soa" é justamente a casa de quem

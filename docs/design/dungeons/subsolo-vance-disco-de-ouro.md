@@ -98,7 +98,7 @@ pular o corpo da dungeon (N3-N8) e ir direto ao disco de ouro. Quem entra pelos 
 **Decisão do líder, verbatim: "opcao 1. Quando Cauã acabar esse arco, ele vai achar a porta para a
 outra dungeon."** O laboratório FIR continua existindo, inteiro, na metade que se entra pelos Dutos
 Infernais — ondas de guardas, terminais hackeáveis, o payoff da Subestação 7 (`PLACES.md:88`), onde
-sempre esteve. **Canon novo:** é o próprio Cauã quem acha a porta, ao terminar aquele arco — a
+sempre esteve: a explosão de -5 derrubou a subestação e deixou o laboratório inteiro sob os escombros, e o laudo da FIR fala de acidente operacional e não fala de porta nenhuma. **Canon novo:** é o próprio Cauã quem acha a porta, ao terminar aquele arco — a
 descoberta da passagem é o prêmio narrativo de fechar o arco dele, não um achado solto de
 exploração. Isto amarra os três estados da porta a um evento de história, não só a uma regra de
 mecânica: ela fica invisível do lado do Edifício Vance e só existe do lado dos Dutos até esse

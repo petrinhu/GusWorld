@@ -130,7 +130,7 @@ Busca literal ("traje", "roupa térmica", "traje térmico"): **encontrados 6 arq
 falharam 0** em achar o texto — mas **3 já divergem** do canon fixado hoje, porque descrevem o item
 como vestimenta física:
 
-- `CHARS.md:86` (entrada de Brunus Vetorial): "o traje térmico que resolve as impossibilidades de
+- `CHARS.md` §6 (entrada de Brunus Vetorial): "o traje térmico que resolve as impossibilidades de
   calor e respiração".
 - `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` (linhas 111, 151, 286): "roupa térmica
   com tubos de oxigênio", "traje térmico".
