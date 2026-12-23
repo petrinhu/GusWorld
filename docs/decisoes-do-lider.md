@@ -2895,3 +2895,33 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 11: a estação Patch/Recompilação segue consertando e subindo nível.
 - 12: só os combos secretos ganham página escrita pelo Gus.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:10 -0300 | Design 7 e 13 a 15
+- 7: primeira luta com alvo provisório de **3 a 5 minutos, teto de 8**, conferido no playtest.
+- 13: ganham página os combos **de qualquer membro** do grupo.
+- 14: o limite de vitórias que rendem prêmio vale **também para elite e mini-chefe** (não a recomendada).
+- 15: depois do limite, o encontro se resolve **sozinho**.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:11 -0300 | Design 16 a 19 (D75 e D76)
+- 16: depois do limite, o básico rende **3 créditos mais a experiência**.
+- 17: a regra das "umas 20 aparições" **sai**.
+- 18: o desconto da carta pirata **fica como está**.
+- 19: a página de combo fica na aba **Manuscrito**.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:12 -0300 | Torre do Dante como personagem, T1 a T4
+- T1: a torre tem **vida e 3 tiros**; sai no que acabar primeiro.
+- T2: **13 de vida** nas duas torres.
+- T3: **defesa 5**.
+- T4: **velocidade 8**.
+- Tudo como ponto de partida PLAYTEST. Decidiu: o líder.
