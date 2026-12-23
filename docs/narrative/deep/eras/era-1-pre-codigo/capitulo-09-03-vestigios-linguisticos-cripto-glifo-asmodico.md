@@ -91,7 +91,7 @@ Segunda: **transmissão geracional canônica em sessões noturnas cerimoniais**.
 
 Terceira: **inquirição institucional por cronistas-fundadores Era 2**, conforme protocolo dos primeiros cronistas Era 2 (~-500). Consulta institucional conforme protocolo metodológico de §9.0. Cinco cantadeiras-anciãs canonizadas em arquivo institucional restrito da Catedral de São Camilo.
 
-Cantadeira primeira: **Vesperina Boroshova-Vance** (§8.4 canon), Vilarejo do Vale Boroshova, biografia entre -724 e -650. Inaugural.
+Cantadeira primeira: **Vesperina Boroshova-Vance** (§8.4 canon), Vilarejo do Vale Boroshova, biografia entre -724 e -650. Inaugural. A datação conta o nascimento de nome, não o de berço: em -724, Vesperina e a mãe, Talita Boroshova, entraram com nomes novos na Sociedade do Pelicano Branco, ainda clandestina (§7.8), e por isso a Genealogia Boroshova-Vance (§9.5) dá às duas o mesmo ano. A idade verdadeira de ambas ficou em segredo.
 
 Cantadeira segunda: **Yvanova Argéndia a Memoriosa**, Vilarejo do Acaceiro Antigo, biografia entre -680 e -610.
 
