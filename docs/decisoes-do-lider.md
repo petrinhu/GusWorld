@@ -340,7 +340,7 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
   - SL-20 (B), SL-23 (B), SL-28 (B): o Locke Core é só dele, e executivos e operativos usam interfaces derivadas dele, sem implante cortical; "Doutor Locke" é tratamento cínico do Vorto, com o título que a banca negou, e a convocação do Dante à Faculdade é papel de fachada que ele nunca cumpre, porque passa o dia na oficina; o combate final tem restauração entre as fases: a fase 1 na Rede Distribuída, o apagão e a restauração de causa ambígua, entre as três hipóteses do deep, e a fase 2 com o Locke Core exposto e contaminado pelo halo.
   - PZ-1 (C), PZ-22 (B): ele tem vontade e plano, e "não tem agenda, só distorce" é a leitura da Mariana e da Ordem, que o subestimam: a primeira prova de que ele pensa está no Documento 14, e o jogador a confirma no meio do Ato 2, quando ele é nomeado e começa a barganhar; ele fala em "nós" quando diz a verdade e escorrega para "eu" quando barganha, mente ou pede pena, quase não pergunta, e quando pergunta é porque não sabe a resposta, de modo que o jogador atento aprende a ler o "eu" como sinal.
   - PZ-3 (B), PZ-23 (A): no clímax a party sela por completo a instância local, os fragmentos dispersos seguem adormecidos na rede, contível e não destrutível, a Sterling cessa de operar e some, sem sobrevivência confirmada, e o fragmento no Locke Core fica como uma das três hipóteses do deep; no `combat.md`, o tier Boss é exclusivo do Patch-Zero, o chefe final é a Sterling em duas fases, e a regra do caos novo por tentativa, de 07/12, fica.
-  - PZ-4 (B), PZ-13 (B), PZ-17 (A): a origem tem camadas, porque ele nasceu do substrato, o Segundo Tema da Primeira Compilação, mas a consciência é alheia e não segue a gramática dele, por isso opera fora e o ignora, e o "alien" do `CHARS.md` se lê como alheio; a origem fica como hipótese, o registro de -820 são três linhas em cripto-glifo na margem de um manuscrito da catedral perdida, cada uma terminando num caractere que não pertence a alfabeto nenhum, achável na expedição do arco Bento, e os treze fólios dos cinco Cronistas registram a selagem, que teve três mãos: as Famílias-Pilastra organizaram o protocolo em cinco camadas, os mestres asmódicos lavraram os cinco anéis de granito e as anciãs Voronoi guardam a borda desde então; a DRE é a superfície mais fértil dele, não a única, e ele existe desde -820 e anda pelo micélio.
+  - PZ-4 (B), PZ-13 (B), PZ-17 (A): a origem tem camadas, porque ele nasceu do substrato, o Segundo Tema da Primeira Compilação, mas a consciência é alheia e não segue a gramática dele, por isso opera fora e o ignora, e o "alien" do `CHARS.md` se lê como alheio; a origem fica como hipótese, o registro de -820 são três linhas em cripto-glifo na margem de um manuscrito da catedral perdida, cada uma terminando num caractere que não pertence a alfabeto nenhum, achável na expedição do arco Bento, e os treze fólios dos cinco Cronistas registram a selagem, que teve três mãos: as Famílias-Pilastra organizaram o protocolo de contenção, os mestres asmódicos lavraram os cinco anéis de granito e as anciãs Voronoi guardam a borda desde então; a DRE é a superfície mais fértil dele, não a única, e ele existe desde -820 e anda pelo micélio.
   - PZ-5 (C), PZ-10 (C): a primeira aparição é a da missão de abertura, como ruído dentro do autômato, com uma entrada glitch sem nome no Diário no Ato 1 e o nome só no meio do Ato 2; a Matriz Ortodôntica grava o sussurro desde o Dia 1 sem o Gus perceber, a Linda é a primeira a ouvi-lo e reconhecê-lo, e quando o Gus revisa os registros da Matriz descobre que ele estava lá desde o começo; o sinal que possui os aparatos e o autômato da abertura vem da fonte de baixo, a força antiga, e o Patch-Zero só pega carona como ruído, enquanto o jogador e o Diário o culpam até o gancho da força antiga ser pago.
   - PZ-7 (C), PZ-8 (C), PZ-16 (B): o surto de -8 no Pelicano Branco veio dos testes clandestinos de bio-script DRE, que cutucaram um fragmento dormente, o Underground culpa o Patch-Zero, a Mariana escreve "origem desconhecida", e a verdade aparece no Ouro do arco Jaci como a primeira pista do que levou a Sterling a procurá-lo e achá-lo em -3; a dormência não é silêncio, porque ele se agita toda vez que alguém escava (-80, -28, -8 e -7), a "Era 2 em paz" é a versão dos registros oficiais, porque a Ordem enterrou o Documento 3, a primeira manifestação registrada oficialmente é a de -7, e o jogador conhece a noite de -80 ao achar o Documento 3; os sinais de -1 e -0,5 na Selve vêm da presença nativa dormente, agitada pelo mapeamento e pelas escavações da Sterling na fronteira, e não do vetor quatro, que segue no laboratório até o escape de -0,25, a onda que chega em quarenta e oito horas, e o relato do Tatauín é de antes do Dia 1.
   - PZ-9 (B), PZ-21 (C): o Hilário Tepenkov morre em -7, o irmão-aprendiz do Bento morre antes de -7, sem nome, e o Hilário de -80 do Documento 3 é a origem do nome, porque a Ordem dá aos aprendizes o nome de mestres que caíram; na noite de -80, na Catedral Menor de São Camilo, treze entraram e quatro saíram, nove mestres morreram e os outros oito corpos já estavam na câmara quando o grupo chegou, por isso o autor conta dezessete, e quem eram os oito é pista Ouro de que alguém escavou ali antes de -80.
@@ -2470,7 +2470,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Fontes: sem URL, canon interno (OBRA:481, `mestre-fis-01-einstein.md:35`).
 
 ### 2026-12-23 00:35 -0300 | D-02: o teorema do Gödel não diz de quem fala | a ratificar
-- Pergunta: `10-godel.md:28-29` diz que a instância concreta do teorema "é a própria Patch-Zero", data a Anomalia em -820 e cita o protocolo de cinco camadas e oitenta e nove anos. O AMB-16 do líder pôs essa amarração no Nível 2 e vetou nomear a Patch-Zero.
+- Pergunta: `10-godel.md:28-29` diz que a instância concreta do teorema "é a própria Patch-Zero", data a Anomalia em -820 e cita o protocolo de contenção. O AMB-16 do líder pôs essa amarração no Nível 2 e vetou nomear a Patch-Zero.
 - Opções: (1) as duas linhas recuam ao Nível 2, com a frase que o deep já usa (contida por fora, nunca apagada por dentro), a :27 perde o parêntese do "vetor central", e a opção C da carta perde o "gancho Patch-Zero deste doc"; (2) só trocar o "cf. §6" por um caminho de arquivo; (3) deixar como está.
 - Escolha: (1), sem rótulo de nível e sem aviso de que há algo escondido. A Anomalia e a Patch-Zero como tipo de inimigo da opção C (:37 e :39) ficam, porque são design público de combate (`combat.md` as cita 15 vezes) e não a amarração do teorema.
 - Gancho: o mesmo da D-01, no outro cluster, e os dois docs juntos não confirmam nada (anti-triangulação).
@@ -2720,4 +2720,22 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Notas sobre texto já apagado: **apagar todas**, inclusive em `combat.md` e em `modos-morte.md` §5 (vale como ratificação).
 - 54 achados de voz sem âncora (D86): **reabrir os dez mais densos usando o bloco como âncora**.
 - Fatia que só formata código: **vira regra geral** rodar o guard de testes uma vez sobre o arquivo final.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 09:19 -0300 | Duas respostas do líder
+- Resíduo dos dez achados de voz (D86): **enxugar** só os usos que são muleta; o termo técnico do mundo fica.
+- Item C14 (portão de camadas não enxerga importação de módulo): **cancelado**.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 09:59 -0300 | Quatro contradições respondidas pelo líder
+- Aldebrando: **são dois**, nome repetido na família; a carta de -79 não muda e a cadeia do `CHARS.md` ganha um elo.
+- Baú de viagem em -89: **o trabalho de -89 é de Belinor**, atribuído pela família a Gustaf IV, que fica com o baú de -55.
+- Eusébio: **nasce em -145 e morre em -82**; o -90 é o registro falso da Ordem, e a idade do documento da Era 2 é cópia da Ordem.
+- Atelaiá em -115: **morte encenada** (é o registro que o cronista conhece); o casamento passa a -116.
 - Decidiu: o líder.
