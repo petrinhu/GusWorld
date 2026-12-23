@@ -3197,3 +3197,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 11: o guarda de testes passa a rodar os testes das regras **direto na máquina**, pela fila de trabalho pesado; a caixa fica para testes com janela.
 - 12: o save guarda **o resumo da tela de saves e valores calculados das regras** (estes descartados e recalculados quando a versão do jogo muda); as regras nunca leem o resumo.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:29 -0300 | História, segunda rodada, itens 1 e 2a a 2c
+- 1: o calendário é **contagem regressiva real** até "o silêncio"; grande mistério de fundo, o jogo se passa quando a conta acaba. O manual de menos 1 fica como pista.
+- 2a: os Vance são **fundadores caídos**: a cidade leva o nome e ninguém repara; a empresa repara.
+- 2b: Gus e Bento são **primos distantes**, nenhum sabe; só no caminho de ouro.
+- 2c: havia **gente dentro da Catedral-Mãe**; os Vance são os que saíram.
+- Decidiu: o líder.
