@@ -997,48 +997,6 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Regra: CHARS:197, :175/:222/:69, :172/:173, :164 e PLACES:40 e :39.
 - Decidiu: líder
 
-### 22/12/2026 23:40 -0300 | Talita e Vesperina: -724 é o nascimento de nome | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Nome novo (Recomendado)"
-- Regra: As duas entraram com nomes novos em -724; a idade real fica em segredo.
-- Decidiu: líder
-
-### 22/12/2026 23:40 -0300 | As duas linhas de Vesperina a Pyotor e Yakov valem | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Os dois (Recomendado)"
-- Regra: Uma é a linha do nome, outra a do sangue.
-- Decidiu: líder
-
-### 22/12/2026 23:40 -0300 | A vida de Próspero atravessa o Êxodo | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Atravessa (Recomendado)"
-- Regra: As datas tardias contam a vida sob o nome novo.
-- Decidiu: líder
-
-### 22/12/2026 23:40 -0300 | Próspera XI está viva no presente do jogo | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Viva hoje (Recomendado)"
-- Regra: Nenhum texto muda.
-- Decidiu: líder
-
-### 22/12/2026 23:40 -0300 | O "século" dos textos antigos é unidade litúrgica | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Século litúrgico (Recomendado)"
-- Regra: Quem lê como anos erra.
-- Decidiu: líder
-
-### 22/12/2026 23:40 -0300 | Helíaco é nome de cargo, e o cargo cega | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Cargo que cega (Recomendado)"
-- Regra: Houve três portadores.
-- Decidiu: líder
-
-### 22/12/2026 23:40 -0300 | CHARS.md e PLACES.md ganham as seis notas da folha 22 | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Acrescentar as seis (Recomendado)"
-- Regra: CHARS:197, :175/:222/:69, :172/:173, :164 e PLACES:40 e :39.
-- Decidiu: líder
-
 ### 2026-12-22 23:40 -0300 | Colisão 3, resto: "as duas áreas secretas" no subsolo | a ratificar
 - Pergunta: subsolo `:132` diz "as duas áreas secretas", e a D27 tem 3. Quais são as duas?
 - Opções: (1) as duas pendentes do `D61`, com a A já escrita, dito na própria linha; (2) trocar por "as três áreas secretas"; (3) plantar ali um gancho de conteúdo para as duas pendentes.
@@ -2742,4 +2700,14 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Manifesto duplicado em `era-2-boom-tecnico.md`: **apagar a duplicata**, fica a primeira cópia.
 - Carta Descarga, disparos que sobram quando o alvo morre: **passam ao próximo inimigo**.
 - `homenagens-diegeticas.md`, "corônica": é erro, **"crônica"**.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 07:25 -0300 | Quatro respostas do líder
+- Q-25a da folha 25, pontos de frase dos companheiros por área: **34** (21 frases mais 13 frases-segredo).
+- Aviso ao Gus Dragon sobre a mudança no item da unha: **publicar no bus**.
+- Sterling e Dante no ano -3: **valem as duas versões**. A supervisão à distância é o registro oficial; o encontro pessoal é o que ninguém registrou.
+- Cópia repetida das sete decisões de 22/12/2026 23:40 neste log: **apagar**, fica o original.
 - Decidiu: o líder.
