@@ -2705,3 +2705,11 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 
 ---
 
+
+### 2026-12-23 01:05 -0300 | Edição por Bash e o guard de TDD (C21) | a ratificar
+- Pergunta: o projeto passa a ter um guard para edição por Bash, ou o escape continua como limite declarado?
+- Opções: (1) manter o limite declarado; (2) hook que só detecta, comparando o diff de produção antes e depois de cada Bash, sem bloquear.
+- Escolha: (1).
+- Por quê: ler o comando de shell não cobre todas as formas de gravar; seguram hoje as ordens de serviço, a revisão e o CI. A opção (2) exige mudar a configuração do projeto, que só o líder muda.
+- Porta: mão dupla. Custo de reverter: um script e uma entrada de hook.
+- Decidiu: Caetano (CTO). Fontes: sem URL (ADR-026).
