@@ -553,14 +553,14 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 
 ### 22/12/2026 23:00 -0300 | Critério para decidir incongruências do canon | ordem do líder
 - Data: 22/12/2026 23:00 -0300
-- Verbatim: "Clevel decide as incongruências: dele pelo melhor plot twist, mais mistério e diversão. Nunca pelo mais simples!"
-- Regra: o C-level do tema decide cada incongruência pela saída de melhor plot twist, mais mistério e mais diversão. A saída mais simples, de só trocar um número ou um nome para os textos baterem, não é critério.
+- Verbatim: "[…] pelo melhor plot twist, mais mistério e diversão. Nunca pelo mais simples!"
+- Regra: a incongruência de canon se resolve pela saída de melhor plot twist, mais mistério e mais diversão. A saída mais simples, de só trocar um número ou um nome para os textos baterem, não é critério.
 - Decidiu: líder
 
 ### 22/12/2026 23:01 -0300 | Quem decide o quê nas incongruências: Gus, Pyotor e Yakov são do líder | ordem do líder
 - Data: 22/12/2026 23:01 -0300
-- Verbatim: "Se o clevel não conseguir, pode me perguntar. Tudo que envolva Gus, Pyotor e Yakov me pergunte diretamente!"
-- Regra: o C-level decide as demais incongruências e, quando não conseguir, a pergunta sobe ao líder. Tudo que envolva Gus, Pyotor ou Yakov vai direto ao líder, sem decisão de C-level.
+- Verbatim: "[…] Tudo que envolva Gus, Pyotor e Yakov me pergunte diretamente!"
+- Regra: tudo que envolva Gus, Pyotor ou Yakov vai direto ao líder, sem decisão de C-level.
 - Decidiu: líder
 
 ### 22/12/2026 23:19 -0300 | Unha do Fibortorrinco: a explicação por Zeckendorf vira mistério | decisão do líder
@@ -3953,7 +3953,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 
 ### 2026-12-23 18:37 -0300 | Regras da casa, itens 3 a 6
 - Fila de decisões de diretor: **sem mexer na lei**; cada folha vira linha da tabela de pendências e as entradas perdem a marca de "a ratificar".
-- Canon, verbatim: "o canon deve ser decisao minha sempre". A lei do canon contraditório segue com "com o líder"; o alcance sobre a ordem de 22/12 (incongruências com os diretores) está em confirmação.
+- Canon, verbatim: "o canon deve ser decisao minha sempre". A lei do canon contraditório segue com "com o líder"; o alcance sobre a ordem de 22/12 (incongruências com os diretores) foi decidido às 18:39.
 - Porte máximo: constelação inteira **disponível**; chama o diretor cujo assunto aparece e, na dúvida, chama. Emenda da lei aprovada com o texto mostrado.
 - Liderança: uma tabela só, no manual de organização; o manual de teoria de liderança é declarado morto e sai, com as citações dele.
 - Decidiu: o líder.
