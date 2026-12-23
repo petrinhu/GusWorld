@@ -364,19 +364,16 @@ A revisão que auditou §9-§11 encontrou nove defeitos, cada um registrado abai
 
 ---
 
-## 13. SigKill: custo base e agravamento do modificador Stream (PROPOSTA, PENDENTE DE MEDIÇÃO, adicionada 06/09/2026)
+## 13. SigKill: agravamento do modificador Stream (PROPOSTA, PENDENTE DE MEDIÇÃO)
 
-Cobre `cartas-technomagik.md` §5.7 (o efeito `SigKill`, carta comum "Eco de Encerramento", único jeito de manter caído o zumbi do Pântano de Markov) e o item `G28` do `TODO.md`.
+Cobre `cartas-technomagik.md` §5.7 (o efeito `SigKill`, carta comum "Eco de Encerramento", atalho que mantém caído o zumbi do Pântano de Markov antes do teto de 2 reanimações) e o item `G28` do `TODO.md`.
 
 | Eixo | Estado fechado hoje | Proposta (pendente de medição) |
 |---|---|---|
-| Custo base (`ChargeCost`) | 3, ancorado no teto da faixa COMUM (`cartas-technomagik.md` §2.2) | descer para o chão da faixa (1-2) |
+| Custo base (`ChargeCost`) | 3, ancorado no teto da faixa COMUM (`cartas-technomagik.md` §2.2) | mantido em 3 |
 | Modificador Stream (versão em área) | aceito nesta carta, sem exceção de elegibilidade (decisão do líder, `AskUserQuestion`) | incremento acima do `+2` padrão; total proposto de 6, patamar já usado para "gasta quase todo o pool do turno" |
 
-**Racional da proposta (`lead-game-designer`, 05/09/2026):** a reanimação ilimitada dos zumbis do Pântano de Markov (`02-selve-sombria.md` §11) faz do `SigKill` a única saída de combate da área, repetida a cada zumbi. Cobrar o teto da faixa comum de um efeito de progresso obrigatório e repetível tensiona contra o princípio que justifica esse teto ("sem estratégia obrigatória, sem vala da morte" vale também para custo de mana, não só para presença de carta). **Essa tensão não fecha sozinha o valor do custo:** quanto o teto pesa de fato depende de quantas vezes por combate o jogador precisa pagá-lo, e isso depende da vida do zumbi — número que não existe em lugar nenhum do projeto (o líder mandou adiar todo balanceamento numérico até haver combate jogável para medir). O mesmo vale para o modificador Stream: acertar vários zumbis de uma vez só pesa mais que a versão padrão se aparecerem vários por combate com frequência que justifique o incremento — outro dado que só a medição traz.
-
-**Verificação que derruba o argumento de baixar o custo, registrada para quem for calibrar não repetir o raciocínio:** pela vazão de mana já fixada em `combat.md` §5 (`chargeDrawMax = 2 + contagemPropriaDeTurnos`, sem carry-over, crescendo a cada turno do próprio ator), a diferença entre custar 1-2 e custar 3 muda o turno em que a carta fica jogável por, no máximo, um turno do próprio ator: com custo até 2 a carta já é jogável no primeiro turno do ator, com custo 3 só no segundo. Dentro de um combate que dura vários turnos contra um inimigo que reanima até levar o `SigKill`, essa diferença de um turno quase não move o resultado. As alavancas reais sobre quando a carta resolve o zumbi são ter conseguido a carta (progressão, loot) e a vida do inimigo (quantos turnos de combate precedem a queda), não o custo de mana da carta em si.
-
+**Custo base mantido em 3 até a medição contra combate jogável:** com o teto de 2 reanimações (`02-selve-sombria.md` §11), o dano sozinho limpa o Pântano de Markov, e o `SigKill` é atalho opcional, a condição em que o custo foi ancorado em `cartas-technomagik.md` §5.7. O agravamento do Stream segue pendente de medição contra combate jogável.
 ---
 
 ## Ambiguidades registradas
