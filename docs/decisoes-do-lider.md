@@ -3939,3 +3939,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Conquistas presas a data ficam fora da conta da platina.
 - GlintFx aceitou o pedido de som (efeitos ao vivo, básico, WAV e Ogg), antes da 1.0, sem data; no Linux o som exige PipeWire.
 - Decidiu: o líder (itens de som e de conquista).
+
+---
+
+
+### 2026-12-23 18:33 -0300 | Fala, desenhos de luta e novo caminho dos desenhos de personagem
+- Som da fala escrita: instrumento de cada personagem, sem voz humana.
+- Desenhos de luta: **de lado**, como a tela aprovada.
+- Novo caminho, verbatim: "Sequencia: você vai gerar prompts extensos para eu gerar um modelo 3D no tripo3d para usar como colecionável e colocar no livro e gerar na impressora 3d. Depois giro ele nas 4 pireções, salvo o print das 4 direcoes em pasta do cwd e você manda para o pixellab modificar para pixelado. Os prompts atuais que tem nas pastas sao inválidos pois são para enviar diretamente ao pixellab, sem passar pelo 3d antes. Depois vou apagar grande parte dos já gerados, pois tem muitas imagens erradas do projeto deprecado".
+- A emenda proposta à GW-26 ficou sem resposta: a lei continua como está.
+- Decidiu: o líder.
