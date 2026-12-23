@@ -2613,3 +2613,95 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 
 ---
 
+
+
+### 2026-12-23 00:37 -0300 | Código e estado do projeto anterior nos ADRs 016, 017, 019 e 020 | a ratificar
+- Pergunta: os ADRs 016, 017, 019 e 020 descrevem código, commits, caminhos, testes e ondas (`AC-E11`, `ATOM-1`, `ATOM-2`, cutover pós-M7) que não existem neste repositório. Como deixar isso legível sem reescrever o registro?
+- Opções: (1) nota de superação no topo de cada um, dizendo o que vale e apontando a GW-01; (2) reescrever as seções mortas; (3) nada, porque o `adr/_INDEX.md` já explica.
+- Escolha: (1). No ADR-017, a nota fica antes da seção Migração, porque o resto do ADR foi emendado em 22/12/2026 e está vivo; e o `adr/_INDEX.md` deixa de chamar o ADR-017 de registro histórico.
+- Por quê: quem abre o ADR direto não passa pelo índice; a nota diz o que vale, sem narrar o que estava errado (GW-24).
+- Porta: mão dupla. Custo de reverter: apagar quatro notas.
+- Decidiu: Caetano (CTO). Fontes: sem URL, decisão técnica interna (GW-01, `adr/_INDEX.md:8`).
+
+### 2026-12-23 00:37 -0300 | Imagens do CI, submódulo do GlintFx e a camada present/ nos ADRs 022 a 024 | a ratificar
+- Pergunta: o ADR-024 fixa `fedora:44` e `ubuntu:24.04` e diz que `present/` não existe; o ADR-023 põe o submódulo no presente; o workflow usa `:latest`, e `present/` tem arquivos.
+- Opções: (1) vale a GW-09 de 11/10/2026 (todo alvo em `:latest`) e a decisão do líder de 11/10/2026 (submódulo entra quando `present/` nascer); `present/` hoje é só o marcador da espinha, desligado por padrão, e por isso a camada não nasceu; (2) considerar que `present/` já nasceu e puxar o submódulo agora.
+- Escolha: (1). Nota no ADR-023 e no ADR-024; as linhas do ADR-024 que ainda afirmam o pino como regra dependem da Q-1.
+- Por quê: a opção (2) contraria a GW-06, a GW-17 ("present/ só nasce quando o GlintFx existe") e a decisão de 11/10/2026.
+- Porta: mão dupla. Custo de reverter: duas notas.
+- Decidiu: Caetano (CTO). Fontes: sem URL (GW-09, GW-17, `docs/decisoes-do-lider.md:165,168`).
+
+### 2026-12-23 00:37 -0300 | Formato de mapa no ADR-019 | a ratificar
+- Pergunta: o ADR-019 descreve mapas `.gmap` com formato próprio; a decisão do líder de 24/08/2026 diz "extensão nossa, formato do GlintFx".
+- Opções: (1) vale a decisão de 24/08/2026; nota no ADR-019; (2) manter `.gmap` como formato próprio.
+- Escolha: (1). A linha que ainda afirma `.gmap` como regra depende da Q-1.
+- Por quê: a (2) contraria a LEI ZERO e a decisão de 24/08/2026; `mapas-formato-legado.md` já registra a troca.
+- Porta: mão dupla. Custo de reverter: uma nota.
+- Decidiu: Caetano (CTO). Fontes: sem URL (`docs/decisoes-do-lider.md:246`, `docs/tech/convencao-formatos-gw.md`).
+
+### 2026-12-23 00:37 -0300 | Onde vive a ordem dos fatores da cadeia divisiva | a ratificar
+- Pergunta: ADR-004 diz que `multAmbiente` é o último fator; ADR-016 diz que `mult_hayek` e depois `mult_mises` são o último; `combat.md:466` e `:647` dizem que é o `multExpose`; a linha `danoBase` de `combat.md:582` termina em `multAmbiente`.
+- Opções: (1) a linha `danoBase` de `combat.md` §11 é o único lugar que dá a ordem; sai a palavra "último" de `combat.md:466` e `:647`; fator novo entra no fim dessa linha, na fatia que o cria; ADR-004 e ADR-016 ganham nota que aponta para lá; (2) fixar agora a lista completa com Hayek, Mises, estilo e Disrupt.
+- Escolha: (1). Hayek e Mises ficam fora desta decisão por causa da Q-4.
+- Por quê: a decisão do CTO de 07/12/2026 já manda "razões inteiras na ordem fixa do §11"; a ordem precisa de uma fonte só para o replay byte a byte ser o mesmo nas cinco plataformas. A (2) decidiria por cima da Q-4.
+- Porta: mão dupla enquanto não houver código de dano. Custo de reverter: três trocas de texto e duas notas.
+- Decidiu: Caetano (CTO). Fontes: sem URL (`docs/decisoes-do-lider.md:75`).
+
+### 2026-12-23 00:37 -0300 | A urandom no código novo | a ratificar
+- Pergunta: o ADR-019 deixou ao líder, em 01/08/2026, escolher entre (a) manter a urandom como `if` por id e (b) dar-lhe um `EffectKind` com acesso ao catálogo e à coleção. O código citado não existe mais.
+- Opções: (1) no código novo, a urandom é um `EffectKind` comum, sem `if` por id; (2) manter a exceção por id.
+- Escolha: (1).
+- Por quê: o motivo da exceção era o contexto sem catálogo nem coleção. No contrato de hoje, a transição recebe o estado inteiro, com a coleção (o save guarda a coleção), e o catálogo por referência const (decisões do CTO de 07/12/2026, `ADR-028` ponto 4); a GW-04 e o addendum de 01/08/2026 pedem dado, não caminho especial. O comportamento do jogo é o mesmo nas duas opções.
+- Porta: mão dupla até a fatia de cartas. Custo de reverter: uma nota.
+- Decidiu: Caetano (CTO), pela delegação de 20/11/2026 ("Vale, inclusive as pendentes"). Fontes: sem URL.
+
+### 2026-12-23 00:37 -0300 | Dono do catálogo de diálogo | a ratificar
+- Pergunta: `spec-catalogo-dialogo-binario.md:133` põe o catálogo carregado no boot em `content/`; o ADR-028 ponto 4 diz que `app/` carrega e é a única dona.
+- Opções: (1) `content/` define o formato e o leitor das tabelas `E8a` e `E8b`; a instância carregada é de `app/`, e o domínio a recebe por referência const; (2) a instância fica em `content/`.
+- Escolha: (1).
+- Por quê: a espinha da GW-17 deixa `content/` dar o tipo e o leitor, e o dono único evita global e cópia por combate.
+- Porta: mão dupla. Custo de reverter: uma frase.
+- Decidiu: Caetano (CTO). Fontes: sem URL.
+
+### 2026-12-23 00:37 -0300 | Contraste e direções de sprite no guia de arte | a ratificar
+- Pergunta: `style-guide.md:62,79` declara 9,8:1, 6,2:1 e 7,1:1, e a medida dá 10,65, 5,53 e 3,91; `style-guide.md:145,237` lista como pendente o número de direções de sprite; `sprites-inventory.md:527` cita um item `ARTE-DIAGONAL-8DIR` que não existe no `TODO.md`.
+- Opções: (1) trocar os números pela medida, dizer que o vermelho de anomalia sobre o meio da Selve passa só para texto grande e ícone (3:1) e não para texto comum (4,5:1), com o fundo profundo da Selve (5,09:1) para texto comum; fechar a pendência de direções pela GW-26; dizer que as diagonais do PixelLab não entram no jogo sem decisão do líder; (2) só trocar os números.
+- Escolha: (1).
+- Por quê: o número declarado é usado em revisão de acessibilidade; a GW-26 já decidiu as direções, e proposta de sprite diagonal sem o líder é vetada por ela.
+- Porta: mão dupla. Custo de reverter: cinco trocas de texto.
+- Decidiu: Caetano (CTO), com aviso ao Capitolino (CPO), dono do guia. Fontes: https://www.w3.org/TR/WCAG21/#contrast-minimum
+
+### 2026-12-23 00:37 -0300 | Textos de estado vencido e ponteiros errados | a ratificar
+- Pergunta: vários documentos dizem "nenhum código existe", citam um número de "hoje" de agosto ou apontam um caminho que mudou.
+- Opções: (1) corrigir só a frase de estado e o ponteiro, para arquivo que existe; anotar, sem apagar, o ponteiro para arquivo que não existe (GW-24, GW-14); (2) reescrever as seções.
+- Escolha: (1): `technomagik.md:7`, `spec-gw-text.md:251`, `contrato-i18n.md:100,116,211,365`, `ai-assets-provenance.md:6,14,22` (aplica a GW-08, sem decisão jurídica nova), `algoritmos-combate-rpg-turnos.md` (só o banner), `ui-kit-claude-design.md:34`, `gus.md:3`, `style-guide.md:11`, `sprites-inventory.md:499,505,507,508`, `props-inventory.md:7-8`, `tech/_INDEX.md:46`, `adr/_INDEX.md` (ADR-017 e ADR-027), ADR-001 e ADR-028 (nome da fase 2).
+- Por quê: frase de estado errada engana a próxima decisão; o menor conserto basta.
+- Porta: mão dupla. Custo de reverter: reverter os commits.
+- Decidiu: Caetano (CTO). Fontes: sem URL.
+
+### 2026-12-23 00:37 -0300 | Campos de bloqueio no domínio (D10) | a ratificar
+- Pergunta: `contrato-mapa-glintfx.md` §7.6 deixou ao `D10` modelar ou não `blocks_path`, `blocks_move`, máscara e volumes no domínio, diante da decisão do CTO de 07/12/2026 (colisão e passo são do GlintFx).
+- Opções: (1) o domínio recebe esses campos do leitor como dado só de leitura e os usa para montar a máscara e para o cone; (2) o domínio não modela os campos de bloqueio do mapa, que o GlintFx lê do próprio mapa e aplica no passo, na varredura e na visão; o domínio modela só as categorias de bloqueio dos próprios atores e monta, a cada consulta, a lista de bloqueadores (categorias e máscara) que o jogo informa.
+- Escolha: (2).
+- Por quê: pela decisão do GlintFx de 22/12/2026 (barramento, `inbox/mapeditor/20261222-1851-glintfx-decisao-visibilidade-e-bloqueio.md`), a consulta de visão já devolve as células com a oclusão e a máscara de travessia aplicadas, o passo resolvido já enxerga os volumes `enabled` e `sensor`, e a lista de bloqueadores por consulta é de atores, não de células do mapa. A opção (1) duplicaria no domínio o que o framework já resolve, contra a decisão do CTO de 07/12/2026 e a LEI ZERO.
+- Porta: mão dupla até o `D10`. Custo de reverter: uma frase.
+- Decidiu: Caetano (CTO). Fontes: sem URL (`docs/decisoes-do-lider.md:91,424`).
+
+### 2026-12-23 00:37 -0300 | Fechamento do AUD2-01 e contagem do AUD-2 | a ratificar
+- Pergunta: `auditoria-aud-2-plataforma.md` marca AUD2-01 aberto na tabela e no veredito, e fechado no adendo; o AUD2-02 espera o líder para trocar "cinco entradas" por nove no item AUD-2 do `TODO.md`.
+- Opções: (1) a troca do item AUD-2 sai já pela skill da tabela (OS-21); depois dela, tabela, recomendações, veredito e adendo da auditoria passam ao estado de hoje, com AUD2-01 e AUD2-02 fechados, e saem a seção 9 e as frases que narram a leitura anterior (GW-24) (OS-20); (2) deixar como está até o líder.
+- Escolha: (1). As citações de linha do `TODO.md` viram citação do ID AUD-2, que não muda de lugar (GW-30). Se o AUD-2 inteiro fecha no `TODO.md` não é desta decisão.
+- Por quê: a troca é fato da GW-09 (nove entradas em cinco plataformas), sem escolha a fazer; a GW-24 proíbe relatório que narra reprovação anterior.
+- Porta: mão dupla. Custo de reverter: reverter o commit.
+- Decidiu: Caetano (CTO). Fontes: sem URL.
+
+### 2026-12-23 00:37 -0300 | Ponto de aplicação do soft enrage (ordem 3.14 da folha 29) | a ratificar
+- Pergunta: a ordem 3.14 da folha 29 põe o bônus do enrage "no passo dos efeitos que avançam com a rodada" do fechamento de `combat.md` §4.2 e deixa ao CTO o passo e o `roundIndex` lido. Ela fica, muda ou cai?
+- Opções: (1) fica como está; (2) muda: o bônus não é passo do fechamento nem estado guardado; é derivado do `roundIndex` em cada leitura de Atk, pela função pura da §3.6, nos quatro canais (ataque básico, carta e os dois previews); o fechamento só entra pelo passo (3), que incrementa o `roundIndex`, e o `r` da §3.1 é o `roundIndex` da rodada em andamento (vale 1 na primeira); os avisos da §3.7 saem como evento de domínio da mesma transição, num passo nomeado depois do (3), que entra no §4.2 na fatia que cria o enrage; (3) cai, e o item 6 fica como está até o código existir.
+- Escolha: (2). A ordem 3.14 muda; o texto exato é a OS-22.
+- Por quê: no passo (2) o `roundIndex` ainda não andou, e o bônus sairia uma rodada atrasado; a tabela da §3.3 (rodada 8, k = 1) só fecha com o `roundIndex` da rodada em andamento. A §3.6 já diz que o bônus é derivado do `roundIndex` e que nada novo entra no save, e o §4.2 não aceita passo sem necessidade; derivar na leitura garante que o preview e a resolução usam o mesmo número. A (3) deixaria no documento o código do projeto anterior como ponto de aplicação.
+- Porta: mão dupla até a fatia do enrage. Custo de reverter: um parágrafo.
+- Decidiu: Caetano (CTO). Fontes: sem URL (`combat.md:231-232`; `spec-provocar-soft-enrage-criterio-cap.md` §3.1, §3.3, §3.6, §3.7).
+
+---
+
