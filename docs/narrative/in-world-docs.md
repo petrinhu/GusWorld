@@ -27,7 +27,7 @@
 **Tipo:** capítulo introdutório de tese acadêmica.
 **Autor:** Sterling Locke.
 **Data:** ano -25.
-**Onde se encontra:** terminal público no átrio externo da Cúpula Sterling (Ato 3, fragmento liberado para "esclarecimento educativo" — propaganda). Versão completa só em interior Cúpula, late game.
+**Onde se encontra:** terminal público no átrio externo da Cúpula Sterling (desde o Ato 1, fragmento liberado para "esclarecimento educativo" — propaganda). Versão completa só em interior Cúpula, late game; o que o fragmento corta só se vê quando o player lê as duas.
 **Capa original (gate Ouro, interior da Cúpula):** o sobrenome paterno do autor aparece riscado a ponto de não se ler. "Locke" é o nome que ele adotou em -24, um ano depois da tese, e é o que a história guardou.
 **Função:** lore-expansão (cosmovisão DRE explícita); foreshadow filosófico do confronto final.
 
@@ -88,7 +88,7 @@ Eu te amo. Cuida do Cauã onde tu tá.
                                     Mãe
 ```
 
-**Subtexto:** Inácia sabe que Davi não morreu por acidente. Tem prova. Não age — sabe que ela e Cauã morreriam também. Preserva o material para um dia que talvez chegue. Player descobre que existem "anotações". Doc 13 contém um fragmento delas.
+**Subtexto:** Inácia sabe que Davi não morreu por acidente. Tem prova. Não age — sabe que ela e Cauã morreriam também. Preserva o material para um dia que talvez chegue. Player descobre que existem "anotações". Doc 13 não as reproduz: diz onde estão, o armário da escola, e o player nunca sabe se a Inácia já foi lá.
 
 ---
 
@@ -314,7 +314,7 @@ Que a próxima geração escute o fungo melhor que a minha.
 
 **Tipo:** memorando criptografado em código profissional FIR (fácil decifrar por Gus se ele scaneia o terminal do Dante).
 **Autor:** Diretor Cassiano Vorto.
-**Data:** ano -0.5 (semanas antes do início do jogo).
+**Data:** ano -0.5 (seis meses antes do início do jogo).
 **Onde se encontra:** terminal pessoal de Dante. Gus consegue acessar SE branching #5 = redenção forçada + sucesso, OU em playthrough Knowledge alta (sidequest opcional pós-reveal).
 **Função:** confirmação retroativa da traição (player que duvidou recebe prova); profundidade da operação Sterling.
 
@@ -397,7 +397,7 @@ Se algum d[QUEIMADO]
 
 **Tipo:** monografia técnica anônima, 12 páginas. Distribuída em rede acadêmica clandestina.
 **Autor:** anônimo. Comunidade C-Arcane atribui hipoteticamente a engenheira-mãe Asmódica **Verônica Atelaiá** (descendente direta de Atelaiá Chevalier; última grande pensadora pré-Sterling).
-**Data:** ano -45 (40 anos antes do jogo).
+**Data:** ano -45 (45 anos antes do jogo).
 **Onde se encontra:** biblioteca pública do Núcleo Metropolitano (seção restrita "Lógica Aplicada"). Gus pode ler em pausa entre arcos. Knowledge baixa.
 **Função:** teorização décadas antes de Patch-Zero, validando que o fenômeno NÃO é novo. Pillar 2 reforçado.
 
@@ -635,8 +635,8 @@ Reporte às 06:00 amanhã.
 
 **Tipo:** placa de pedra fragmentada, ~40 cm. Cripto-glifo gravado em superfície interna.
 **Autor:** anônimo Neo-Sylvania (linhagem dos mestres da Catedral-Mãe).
-**Data:** ano ~-770 (estimativa carbônica).
-**Onde se encontra:** ⚠️ **GATE OURO.** Catedral perdida (terceira; descoberta apenas se branching arco Bento concluiu expedição conjunta com sucesso E Knowledge total > 80%). No altar central da catedral, embaixo de tampa de latão antiga.
+**Data:** ano ~-770 pela estimativa carbônica do suporte; a inscrição é de ~-750, gravada numa placa que já tinha vinte anos quando alguém a escolheu.
+**Onde se encontra:** ⚠️ **GATE OURO.** Catedral perdida (a terceira, a que só o círculo da Mestre Lavínia Sevra conta; descoberta apenas se branching arco Bento concluiu expedição conjunta com sucesso E Knowledge total > 80%). No altar central da catedral, embaixo de tampa de latão antiga.
 **Função:** revelação final lore-profunda (coordenadas da Catedral-Mãe); semente para sequel (não resolvido em G1).
 
 **Texto original (em cripto-glifo, transcrição visual):**

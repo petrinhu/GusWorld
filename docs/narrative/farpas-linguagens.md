@@ -269,7 +269,7 @@ Mesma pergunta da F04, sem o Gus: com ele ela sussurrou uma preferência, com o 
 
 **Eixo do par:** as duas contam o tempo inteiro, por motivos opostos. A **Linda conta pra frente**, para sincronizar (o compasso). A **Jaci conta pra trás**, para conferir (a recontagem). **Nenhuma percebeu que a outra também é uma contadora.** Elas não brigam, se desencontram.
 
-**Cuidados de voz herdados:** a Jaci nunca grita, a Linda nunca ornamenta, e **nenhuma farpa tira os fones dela** (o ritmo da Linda só para em dor real, e a F22 é a exceção que confirma). O tic de off-by-one da Jaci pode ser tocado de leve, **nunca como punchline**: a Cena 9 já gastou essa piada.
+**Cuidados de voz herdados:** a Jaci nunca grita, a Linda nunca ornamenta, e **nenhuma farpa tira os dois fones dela** (o ritmo da Linda só para em dor real; um fone só ela tira para ouvir alguém de perto, como na F22, e isso é meia parada, não dor). O tic de off-by-one da Jaci pode ser tocado de leve, **nunca como punchline**: a Cena 9 já gastou essa piada.
 
 ### F17 · gatilho: início de combate, ou preparação de investida · **ECO PÓS-CENA 17**
 
@@ -333,7 +333,7 @@ Argumento mais forte da Linda, e não é sobre linguagem: é sobre **decidir ant
 >
 > **JACI:** "Ninguém." *(confere de novo)* "Agora ninguém."
 
-Fecha o eixo do par sem explicar nada: a Linda **tira o fone**, gesto reservado para quando o ritmo dela para de verdade, e a Jaci **reconta** antes de confirmar. O "agora ninguém" não é correção: ela recontou e a resposta continuou verdadeira. As duas contadoras finalmente contando a mesma coisa, sem nunca nomear isso.
+Fecha o eixo do par sem explicar nada: a Linda **tira um fone**, a meia parada que ela reserva para ouvir alguém de perto (os dois fones só saem na dor real), e a Jaci **reconta** antes de confirmar. O "agora ninguém" não é correção: ela recontou e a resposta continuou verdadeira. As duas contadoras finalmente contando a mesma coisa, sem nunca nomear isso.
 
 **Janela:** a partir de Jaci e Linda ambas recrutadas + Gus fora do grupo ativo. Livre desde o começo, sem trava de eco. Sem fim.
 

@@ -146,7 +146,7 @@ A Ordem **não é culto místico**. É uma sociedade erudita conservadora que re
 ### Estrutura
 
 - **Hierárquica meritocrática** (mestres → aprendizes → noviços).
-- **Sede:** Catedrais de Neo-Sylvania mais bem preservadas (5 conhecidas, 3 em uso ativo).
+- **Sede:** Catedrais de Neo-Sylvania mais bem preservadas (5 conhecidas: 2 em uso ativo, a Quarta e a Quinta, e a sede de São Camilo, que segue viva no exílio, num anexo do Núcleo).
 - **Cerimonial moderado:** Vigília Neo-Sylvania anual (equinócio de outono); canto coral preservado; cronômetros de latão sincronizados ritualmente.
 - **Rachadura interna no início do jogo:** facção pró-modernização aceitou parceria comercial com Sterling Corp; facção tradicionalista (Bento) rejeita. Conflito aberto durante o arco Bento.
 
@@ -339,7 +339,7 @@ Não tem porta-voz oficial. Tem aldeias humanas na fronteira (vilarejo do Pelica
 
 ### Estrutura
 
-- **Aldeias-fronteira:** 4 aldeias humanas conhecidas na borda Selve. Vilarejo do Pelicano Branco é a mais próxima de GusWorld City.
+- **Aldeias-fronteira:** 4 aldeias humanas conhecidas na borda Selve, o Pelicano Branco e as três dos clãs; os outros vilarejos pós-Êxodo ficam mais para dentro, e a cidade não os conta. Vilarejo do Pelicano Branco é a mais próxima de GusWorld City.
 - **Anciões-tradutores:** humanos idosos das aldeias que sabem ler Selve.
 - **Sem hierarquia formal.** Reputação ganha por contribuição prática.
 - **Conhecimento herdado:** sementes-relíquia preservadas em bancos clandestinos (cooperação parcial com Ordem Recursiva; alguns bancos são em catedrais Neo-Sylvania).
@@ -419,7 +419,7 @@ Cor institucional: verde-ciano biolúmen + marrom-húmus + branco-fungo.
 - **-8**: Surto silencioso. **Lia e Solano Vanderbist** + **Mestre Loanis Penãoso** + 2 outros não nomeados morrem. Jaci órfã. Mariana assume guarda.
 - **-2 a -1**: Mariana percebe sinais Selve. Suspeita Sterling. Não consegue provar; mantém vigilância.
 - **-0.02 (1 semana antes do jogo)**: Mariana envia a GusWorld City o mensageiro que decidira mandar três meses antes, alertando Ordem Recursiva.
-- **Ano 0 (durante jogo)**: Surto causado por escape Patch-Zero. Arco Jaci. Vilarejo salvo; das sementes-relíquia roubadas, cerca de 60% voltam na sidequest pós-recrutamento e 40% se perdem para sempre.
+- **Ano 0 (durante jogo)**: Surto causado por escape Patch-Zero. Arco Jaci. Vilarejo salvo; das sementes-relíquia roubadas, quantas voltam depende do final: nenhuma no Bronze, cerca de 60% na Prata, pela sidequest pós-recrutamento na base Sterling abandonada, e todas no Ouro, inclusive os 40% que o vilarejo já dava por perdidos para sempre.
 
 ### Não fazer
 
@@ -447,7 +447,7 @@ Cult Mirage não é uniforme. Tem facção artista genuína (frágil, encolhendo
 
 **Hierofante Adila Murmúrio** (NPC adulta, antagonista intermediária do arco Iara). Cerca de 40 anos. Carismática, sedutora. Manipulou Iara desde criança ("você tem dom para tornar mentiras belas"). Iara saiu da Cult aos 11 quando entendeu o que Adila estava fazendo. Adila ainda guarda rancor controlado.
 
-Há também hierofantes artistas genuínos (1-2 NPCs aliados potenciais; sidequest opcional para libertar a ala artística do controle Sterling).
+Há também hierofantes artistas genuínos (3 NPCs aliados potenciais; sidequest opcional para libertar a ala artística do controle Sterling).
 
 ### Objetivo
 
@@ -515,7 +515,7 @@ Cor institucional: gradient violeta-magenta-cyan saturado.
 
 ### Eventos históricos onde a facção atuou
 
-- **-35**: Fundação como movimento artístico genuíno. Sonja Murmúrio co-funda.
+- **-35**: Fundação como movimento artístico genuíno. Sonja Murmúrio se atribui a co-fundação; o primeiro hierofante se perdeu do registro.
 - **-34**: Sonja morre em circunstâncias nunca esclarecidas. Adila (6 anos) assume nominalmente a liderança da Companhia sob tutela transitória, pela ala pró-modernização. Cult dual canon desde então; a ala modernizadora vira pró-Sterling a partir de -8.
 - **-6**: Adila consolida tutela operacional plena. Iara adotada formalmente aos 6 anos.
 - **-1**: Iara deserta aos 11.
@@ -674,7 +674,7 @@ Sobrevivência cooperativa em terreno hostil. Sem manifesto. Lealdade horizontal
 ### Eventos históricos
 
 - **-4 a 0**: Comunidade canônica consolida após morte Davi (Cauã desce). Crescimento gradual.
-- **Ano 0 (durante jogo)**: Pressão FIR (eflufluente industrial). Arco Cauã. Sub-quest pós-recrutamento: facção radical destruída.
+- **Ano 0 (durante jogo)**: Pressão FIR (efluente industrial). Arco Cauã. Sub-quest pós-recrutamento: facção radical destruída.
 
 ### Relações
 

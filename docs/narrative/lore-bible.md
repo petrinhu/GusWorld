@@ -70,7 +70,7 @@ A reconstrução. Há cerca de 150 anos antes do jogo, a civilização atual eme
   - **Óxido** (Iara, Linda): linguagem de baixo nível voltada a segurança e precisão; quase ilegível para iniciantes mas indestrutível em runtime.
   - **Pythia** (Cauã, Jaci): linguagem rápida de escrever, interpretada, ideal para protótipos e bio-hacking. Compila menos, escreve mais (escreve rápido, roda devagar: o trade honesto).
 - A **Federação Industrial de Reciclagem** (FIR) emergiu nesse período como esforço cooperativo de aproveitamento de hardware antigo. Vermelha de boa-fé no começo. Capturada por interesses corporativos depois.
-- Cidades cresceram em torno dos sítios Neo-Sylvania melhor preservados. **GusWorld City** é a maior dessas cidades; outras três grandes existem nesta região do mundo (ver §10).
+- Cidades cresceram em torno dos sítios Neo-Sylvania melhor preservados. **GusWorld City** é a maior dessas cidades; outras três grandes existem nesta região do mundo (ver §9).
 - Tom geral da Era 2: pragmatismo cooperativo, código aberto, conhecimento compartilhado. O **Tomo da Pilha Sobrecarregada** (referenciado em `comic-reliefs/cena-07-tomo-da-pilha-sobrecarregada.md`) data dessa era: documentação coletiva de soluções, mantida por séculos.
 
 **A Era 2 era estável.** Não perfeita, mas estável. O Sistema funcionava.
@@ -160,7 +160,7 @@ Jaci nasceu numa aldeia da fronteira-Selve (vilarejo do Pelicano Branco, EE-14 e
 
 ### 6.3 Catedrais Neo-Sylvania dentro da Selve
 
-Pelo menos cinco catedrais Neo-Sylvania sobreviventes estão dentro da Selve Sombria, não na cidade. Duas estão dominadas pela Ordem Recursiva (a Ordem de Bento controla acesso). Uma foi saqueada por Sterling Corp três anos antes do jogo (vazio agora; expedição secundária revisita as ruínas). Duas continuam perdidas: ninguém vivo sabe a localização exata; os cripto-glifos sugerem coordenadas mas codificadas.
+Pelo menos cinco catedrais Neo-Sylvania sobreviventes estão dentro da Selve Sombria, não na cidade. Duas estão dominadas pela Ordem Recursiva (a Ordem de Bento controla acesso). Três foram saqueadas pela Sterling Corp, a Atelaiá e a São Vargas três anos antes do jogo e a São Camilo oito anos antes (vazias agora; expedição secundária revisita as ruínas). Duas continuam perdidas pela conta oficial da Ordem, três pela conta do círculo da Mestre Lavínia Sevra, e ninguém diz por que as contas diferem: ninguém vivo sabe a localização exata; os cripto-glifos sugerem coordenadas mas codificadas.
 
 ---
 
@@ -277,7 +277,7 @@ Asmódico é **a linguagem analógica de Neo-Sylvania**. Roda em relojoaria de l
 
 **Diferença mecânica:**
 
-- Não usa Tavus-Drive nem tokens digitais.
+- Não usa Tavus-Drive nem tokens digitais; o Cronômetro Ressonante da tabela de tokens é de latão, analógico, a exceção dentro da exceção, e quem o cunhou, ninguém na Ordem diz.
 - Tem **slots fixos**: 5-6 habilidades em rotação mecânica, ativadas por engrenagens do escudo-catedral.
 - Cada habilidade tem ciclo próprio (cronômetro físico no peitoral; ver spec Bento).
 - Não é flexível como C-Arcane. É **previsível, rígido e firme**.
@@ -327,7 +327,7 @@ Patch-Zero não foi criado por uma fonte só. Quatro vetores convergiram:
 
 1. **Bug primordial do Sistema**: emergiu na Selve Sombria sozinho, antes de Sterling. Era pequeno, contido em uma região do Núcleo Mandelbrot Interno. Pré-existente.
 2. **Captura corporativa**: Sterling Corp localizou o bug e **tentou domesticar** em laboratório. Quis transformá-lo em arma proprietária, para soltar em redes inimigas e derrubar a concorrência. Falhou em conter.
-3. **Amostra importada**: laboratórios Sterling Corp em uma cidade-irmã (ver §10) capturaram amostra adicional e enviaram para a sede. Cross-contamination.
+3. **Amostra importada**: laboratórios Sterling Corp em uma cidade-irmã (ver §9) capturaram amostra adicional e enviaram para a sede. Cross-contamination.
 4. **Escape**: Patch-Zero escapou do laboratório central três meses antes do jogo. Agora se propaga sozinho. Foge do controle de Sterling e do controle de qualquer um.
 
 ### 8.3 Manifestação multi-canal
@@ -488,7 +488,7 @@ Hospital cobra crédito por cura rápida (Pillar 4 / hospital + economia). Cura 
 - **-110**: Óxido desenvolvido. **Engenheira-mãe Tamara Neumann** (ancestral direta da Linda, pelo lado do pai).
 - **-100**: Tomo da Pilha Sobrecarregada nasce. Documentação coletiva canônica.
 - **-95**: Pythia desenvolvida em parceria **Iremar Berenger + Anhuera Vanderbist** (ancestrais de Cauã e Jaci).
-- **-80**: *Tragédia da Catedral Menor de São Camilo.* 17 corpos em uma noite por contaminação anomalia, 9 deles do grupo de 13 mestres; os outros 8 já estavam na câmara quando o grupo chegou. Atelaiá Chevalier registra em diário pessoal (preservado até hoje; ver [[in-world-docs]] doc 3). Protocolo "Selagem Asmódica" criado em resposta. Trauma fundador Ordem Recursiva.
+- **-80**: *Tragédia da Catedral Menor de São Camilo.* 17 corpos em uma noite por contaminação anomalia, 9 deles do grupo de 13 mestres; os outros 8 já estavam na câmara quando o grupo chegou. Atelaiá Chevalier registra em diário pessoal (preservado até hoje; ver [[in-world-docs]] doc 3). Protocolo "Selagem Asmódica" criado em resposta e executado pela primeira vez em -78. Trauma fundador Ordem Recursiva.
 - **-50**: Federação Industrial de Reciclagem (FIR) fundada como cooperativa de boa-fé.
 - **-45**: Vilarejo do Pelicano Branco formalizado. **Anciã Soraia Vanderbist** (trisavó Jaci) lidera.
 - **-45**: Tratado anônimo *Sobre o Comportamento Emergente dos Padrões Fechados* publicado em rede acadêmica clandestina. Atribuído hipoteticamente à **Verônica Atelaiá** (descendente Atelaiá Chevalier; última grande pensadora pré-Sterling). Teorizou Patch-Zero 42 anos antes da localização Sterling em -3 (ver [[in-world-docs]] doc 10). Ignorada na época.
@@ -502,7 +502,7 @@ Hospital cobra crédito por cura rápida (Pillar 4 / hospital + economia). Cura 
 - **-19**: Apex-Data Systems entra em Chapter 11. **Inácia Berenger** (mãe Cauã) demitida; trauma família.
 - **-16**: Audit interno Apex-Data vazado por engenheiro anônimo (provavelmente **Bartolo Penkin**, desaparecido em -12; ver [[in-world-docs]] doc 5). Underground preserva.
 - **-15**: Nexus-Cloud colapsa.
-- **-5**: *Acidente da Subestação 7.* **Davi Berenger** (16, irmão Cauã) morre. Causa oficial: negligência. Causa real (ending Ouro): alvo deliberado por documentar irregularidades FIR. Bilhete final preservado por Inácia ([[in-world-docs]] doc 13). Cauã tinha 8 anos.
+- **-5**: *Acidente da Subestação 7.* **Davi Berenger** (16, irmão Cauã) morre. Causa oficial: acidente operacional, pelo laudo assinado pela FIR; a carta que a FIR mandou à Inácia culpa a negligência do menor, e os dois papéis oficiais não contam a mesma morte. Causa real (ending Ouro): alvo deliberado por documentar irregularidades FIR. Bilhete final preservado por Inácia ([[in-world-docs]] doc 13). Cauã tinha 8 anos.
 - **-12**: Core-Synth liquidada. Sterling consolida Sterling Corp. Construção da Cúpula começa.
 - **-10**: Operação GRE iniciada (projeto interno classificado "Projeto Continente").
 - **-8**: Cooperativa familiar **Alencar destruída** por engenharia financeira FIR-Sterling. **Salviano Alencar** (pai Dante) morre 6 meses depois. Wound canônico Dante.
@@ -526,7 +526,7 @@ Personagens secundários canônicos com peso narrativo no arco principal ou side
 ### Aliados e mentores
 
 - **Anciã Mariana Vanderbist** (89), avó da Jaci. Líder informal Pelicano Branco. Lê Selve. Mentora cautelosa (não toma protagonismo).
-- **Mestre-Hierofante Velhusto** (70), líder Ordem Recursiva. Mentor distante Bento. Apoia tradicionalistas contra Sterling. Perdeu 3 aliados próximos no processo.
+- **Mestre-Hierofante Velhusto** (70), líder Ordem Recursiva. Mentor distante Bento. Apoia tradicionalistas contra Sterling. Perdeu 3 aliados próximos no processo: a Ardenia e o Cândido, que a [[timeline]] registra, e um terceiro que ele nunca nomeia em voz alta.
 - **Padrinho Tiago** (55), coordenador atual Underground em GusWorld City. Mentor da Linda desde a infância dela. Engenheiro telecom; aposentado só do posto de coordenação, ao qual voltou em -2.
 - **Inácia Berenger** (45), mãe Cauã. Técnica QA ex-Apex-Data. Vive contida. Sabe mais do que conta. Guarda documentos comprometedores de Davi.
 - **Gargi Vance** (43), mãe Gus. Técnica de bancada eletrônica. Trabalha em casa. Safe-base canônica Gus. Personagem âncora emocional, ofuscada deliberadamente (não toma protagonismo).
@@ -545,7 +545,7 @@ Personagens secundários canônicos com peso narrativo no arco principal ou side
 - **Octávia Penedo** (55), Diretora Departamento de Contenção Sterling Corp. Subordinada direta Sterling. Falha operacional com Patch-Zero ([[in-world-docs]] doc 14). Não aparece pessoalmente em combate; aparece por holograma nos arcos Bento e Jaci e, no Ato 3, na incursão à Cúpula.
 - **Theodoro Calveri** (52), Diretor de Aquisições Sterling Corp. Autor canônico da engenharia financeira que destruiu cooperativa Alencar em -8, mais 12 operações similares. Assinatura "deprecação eficiente, sem overhead emocional" (ver [[in-world-docs]] DD-016).
 - **Solange Vix** (46), Diretora de Imagem Pública Sterling Corp. Roteirista da holografia corporativa. Autora canônica de 14 campanhas Sterling em 13 anos (inclui "Sustento Eficiente, Cidadania Tranquila"). Nunca aparece em pessoa, em holograma ou em voz.
-- **Sub-Diretor de Distrito FIR (3 outros)**, coronéis regionais FIR. Não nomeados in-game canonicamente; podem ser introduzidos em sidequest ato 2.
+- **Sub-Diretor de Distrito FIR (3 outros)**, coronéis regionais FIR: Vitória Marquês (Distrito 3), Otelo Pancha (Distrito 4) e Floriana Etti (Distrito 5), nomeados em CHARS.md; entram em cena em sidequest ato 2.
 - **Hierofantes Cult Mirage subordinados (3 menores):** **Cleomir Vasta**, **Tâmela Brida**, **Otoniel Rens**. Pró-Sterling. Subordinados Adila. Aparecem em cena coletiva festival Mirage.
 
 ### Aliados internos de outras facções
