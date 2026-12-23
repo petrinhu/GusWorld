@@ -4111,3 +4111,11 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Verbatim: "lembre se reorganizar TODO.md após todas as decisoes da auditoria".
 - Cumprir quando a última pergunta das revisões for respondida: reordenar a tabela com os itens novos, o INBOX e os portões.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 20:00 -0300 | Nomes dos três mestres e homenagens
+- Nomes parecidos: Einstein vira **Zweistein**, Mandelbrot vira **Kernbrot**, Hayek vira **Haineck**. Ainda não aplicados.
+- Homenagens que ferem as três regras: adaptar agora, com aprovação do líder, antes de nascer arte delas.
+- Decidiu: o líder.
