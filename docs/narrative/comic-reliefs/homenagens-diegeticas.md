@@ -67,7 +67,7 @@ Token: **Espada-Vetor** (causa dano em onda em linha reta). Visualmente, lembra 
 Em ruína profunda na Selve, há pedestal vazio com três marcas triangulares (sabedoria, poder, coragem). Gus interage:
 > *"Vazio. Os três pedestais foram preenchidos por alguém antes."*
 
-Diary recebe entry oculto: *"Três heranças. Três portadores. Um deles ainda dorme."* Som de corônica curta toca (tchá-na-na-na-an) quando lido.
+Diary recebe entry oculto: *"Três heranças. Três portadores. Um deles ainda dorme."* Som de crônica curta toca (tchá-na-na-na-an) quando lido.
 
 ---
 

@@ -2733,3 +2733,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Q-3, nascimento de GusWorld City: **valem as duas datas**, a cidade nasce em -150 e recebe a carta em -140.
 - Q-5, prefácio de -100: **duas mãos** (OS-11).
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 07:20 -0300 | Quatro respostas do líder
+- Q-4 da folha 32, "Iremar Berenger-Velho" em -100: **nome emprestado**. Responde o moço, assinando com o nome do pioneiro; `CHARS.md` não muda.
+- Manifesto duplicado em `era-2-boom-tecnico.md`: **apagar a duplicata**, fica a primeira cópia.
+- Carta Descarga, disparos que sobram quando o alvo morre: **passam ao próximo inimigo**.
+- `homenagens-diegeticas.md`, "corônica": é erro, **"crônica"**.
+- Decidiu: o líder.
