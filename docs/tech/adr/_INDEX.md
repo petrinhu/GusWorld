@@ -59,10 +59,9 @@ serviço.
   git, pinado num commit específico, em **`framework/GlintFx`** (nome escolhido pelo líder: nem
   `external/`, nem `vendor/` — `vendor` sugeriria fornecedor de terceiro, e o GlintFx é projeto
   irmão dele; `framework` diz o que a pasta é e mantém legível a fronteira da LEI ZERO); atualizar
-  o ponteiro é ato deliberado, nunca automático. Vínculo **compartilhado** (`.so`), espelhando o
-  próprio GlintFx — decisão consciente do líder, contra a recomendação técnica (estático);
-  consequência de ABI entre compiladores declarada explicitamente, com o que o submódulo pinado
-  protege e o que não protege fora do nosso CI.
+  o ponteiro é ato deliberado, nunca automático. O GlintFx vai **dentro do executável do jogo**,
+  como biblioteca estática (decisão do líder de 23/12/2026): o selo e a cifra do save moram nele,
+  e um arquivo à parte seria o ponto mais fácil de trocar; o jogo sai como um arquivo só.
 - [`ADR-024`](ADR-024-ci-cinco-plataformas-cachyos-container.md) — CachyOS entra na matriz de CI
   como container da imagem oficial `cachyos/cachyos:latest` (confirmada por precedente já em
   produção no próprio GlintFx), nunca como Arch reconfigurado. Linux compila com GCC **e** Clang,
@@ -77,6 +76,6 @@ serviço.
 
 ## ADR de processo (20/11/2026)
 
-- [`ADR-026`](ADR-026-tdd-guard-em-conteiner.md): guard de TDD roda a suíte em contêiner, sem volume de host, e falha de infraestrutura avisa o agente. Corrige o falso vermelho medido no guard, que liberava produção. Status Proposed até a ratificação das decisões técnicas listadas no ADR.
-- [`ADR-027`](ADR-027-core-tipos-basicos.md): tipos básicos do `core/` (identificador tipado, erro e resultado). Status Proposed, com as decisões técnicas do CTO a ratificar pelo líder.
-- [`ADR-028`](ADR-028-contrato-tecnico-das-regras.md): contrato técnico das regras (saída por eventos como valor, estado por valor, dono único do catálogo, o que o save guarda, três classes de falha, evolução de enum, id e save, comparação por bytes, depuração fora do release). Status Proposed, a ratificar pelo líder; aceite de `D3`, `D5`, `D11`, `E2`, `E6`, `D13` e `D14`.
+- [`ADR-026`](ADR-026-tdd-guard-em-conteiner.md): guard de TDD roda a suíte em contêiner, sem volume de host, e falha de infraestrutura avisa o agente. Corrige o falso vermelho medido no guard, que liberava produção. Status Proposed; pela decisão do líder de 23/12/2026, o guard passa a rodar os testes das regras direto na máquina, pela fila de trabalho pesado, e a caixa fica para teste com janela, troca ainda não feita.
+- [`ADR-027`](ADR-027-core-tipos-basicos.md): tipos básicos do `core/` (identificador tipado, erro e resultado). Status Proposed, com as decisões técnicas do CTO a ratificar pelo líder, e código já apoiado nelas.
+- [`ADR-028`](ADR-028-contrato-tecnico-das-regras.md): contrato técnico das regras (saída por eventos como valor, estado por valor, dono único do catálogo, o que o save guarda, três classes de falha, evolução de enum, id e save, comparação por bytes, depuração fora do release). Status Accepted, ratificado pelo líder em 23/12/2026; aceite de `D3`, `D5`, `D11`, `E2`, `E6`, `D13` e `D14`.

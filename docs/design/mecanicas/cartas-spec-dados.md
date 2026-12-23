@@ -5,7 +5,7 @@
 **Cross-ref (leia antes, este doc não duplica):**
 
 - [`cartas-hardware-pirataria-energia.md`](cartas-hardware-pirataria-energia.md) — o SISTEMA (14 seções): tipos de carta, memória Runa, bateria CR2032, integridade/vírus, conector RSB, mercado negro. Fonte de VERDADE do design; este doc só traduz em structs.
-- [`cartas-numeros-proposta.md`](cartas-numeros-proposta.md) — os NÚMEROS (capacidade de bateria por dificuldade, memória kR/MR, % de contaminação etc.). Este doc referencia constantes por nome, não recopia valores.
+- [`cartas-numeros-proposta.md`](cartas-numeros-proposta.md): os NÚMEROS (capacidade de bateria, igual em todos os modos, memória kR/MR, % de contaminação etc.). Este doc referencia constantes por nome, não recopia valores.
 - [`cartas-technomagik.md`](cartas-technomagik.md) — os 3 tiers canônicos (COMUM/ESPECIAL/SUPER), `ChargeCost`, `CardTier`/`CardCategory`, taxonomia da carta-catálogo.
 - [`deck-mao-sistema.md`](deck-mao-sistema.md) — deck ativo/morto, `CardInstance`, invariantes anti-exploit (§7), classe PROTEGIDA (inv.9).
 - Forma-alvo referenciada por este doc (descrição de intenção, código ainda não escrito — ver GW-01 em `GODS_LAWS.md`):
@@ -127,7 +127,7 @@ enum class RsbConnector : std::uint32_t {
     InternalHidden  = 2,
 };
 
-// Classe de hardware para lookup de config (capacidade de bateria por dificuldade,
+// Classe de hardware para lookup de config (capacidade de bateria, igual em todo modo,
 // % de contaminação — cartas-numeros-proposta.md §1a/§3). NÃO é um campo armazenado:
 // é a CHAVE derivada de (CardTier do catálogo, CardOrigin, mimics_special_id da
 // carta) — ver hardware_class_of() em §5.3. 5 classes porque "pirata especial"
@@ -164,8 +164,8 @@ struct CardPhysicalState {
     std::uint16_t battery_recharge_cycles = 0;
 
     // Déficit de carga em relação à capacidade ATUAL (não a carga absoluta!). 0 =
-    // bateria CHEIA. Carga restante utilizável = capacidade(hardware_class,
-    // dificuldade) − battery_charge_deficit, clamp >= 0 (nunca negativo mesmo se a
+    // bateria CHEIA. Carga restante utilizável = capacidade(hardware_class)
+    // − battery_charge_deficit, clamp >= 0 (nunca negativo mesmo se a
     // capacidade cair por algum motivo futuro). Cada cast consome
     // += Card::charge_cost (cartas-numeros-proposta.md §1a: "recurso Y" = ChargeCost da
     // carta, já canônico — nenhum eixo novo). Modelado como DÉFICIT, não como
@@ -227,7 +227,7 @@ namespace gus::domain::deck {
 
 // Carga restante = capacidade_atual − battery_charge_deficit, clamp >= 0. Recebe a
 // capacidade já resolvida (chamador calcula via battery_capacity_for, abaixo) — esta
-// função NÃO conhece dificuldade/classe, só faz a subtração/clamp.
+// função NÃO conhece a classe, só faz a subtração/clamp.
 [[nodiscard]] std::uint32_t battery_charge_remaining(const CardPhysicalState&,
                                                       std::uint32_t capacity) noexcept;
 
@@ -247,7 +247,7 @@ namespace gus::domain::deck {
 }  // namespace gus::domain::deck
 ```
 
-`battery_capacity_for(HardwareClass, DifficultyLevel)` e a tabela de `%` de contaminação por `HardwareClass` (ambas config-driven, não código de decisão) ficam em `card_hardware_constants.hpp` novo — ver §9.
+`battery_capacity_for(HardwareClass)` (capacidade igual em todos os modos, decisão do líder de 23/12/2026) e a tabela de `%` de contaminação por `HardwareClass` (ambas config-driven, não código de decisão) ficam em `card_hardware_constants.hpp` novo (ver §9).
 
 ---
 
@@ -278,7 +278,7 @@ Resolvido inteiramente por modelagem, sem NENHUM caso especial em `CardCollectio
 ## 8. Ambiguidades registradas (decisão do líder, não técnica)
 
 - **AMB-DADOS-01 — capacidade de bateria de `HardwareClass::PirataEspecialFalso`:** a tabela de `cartas-numeros-proposta.md` §1a lista capacidade para Homebrew/Pirata-comum/Comum-original/Especial-selada, mas **não** para "pirata especial" (clone-falso). Falta uma 5ª coluna ou uma regra de derivação (ex.: "mesma capacidade do Pirata comum, já que o hardware por baixo é igual, só o disfarce muda"). Não decidido aqui — sinalizado pro `economy-designer`/líder na próxima rodada de números.
-  - **RESOLVIDO (líder autorizou fechar via `economy-designer`, 2026-07-19): Fácil 68 · Médio 34 · Difícil 17 · Hardcore 17.** A hipótese "mesma capacidade do Pirata comum" foi CONTESTADA e substituída: `PirataEspecialFalso` fica um degrau ACIMA do Pirata comum (não igual), espelhando a própria tabela de contaminação (§3, já fechada) que trata o clone-falso como hardware de qualidade intermediária (8% de risco, entre Comum original 1% e Pirata comum 21% — o vendedor que fabrica um disfarce convincente usa componentes melhores que o pirata genérico). O valor cai de graça na escada Fibonacci já em uso no §1a: no Médio, 34 é o degrau que faltava entre 21 (Pirata comum) e 55 (Comum original) na sequência 8,13,21,**34**,55,89,144 — nenhum número novo inventado. Fácil/Difícil/Hardcore seguem a mesma regra ×2/÷2 das outras 4 classes (34 é par, então Difícil/Hardcore fecha exato em 17). Ordem monotônica preservada: Homebrew < Pirata comum < Pirata especial falso < Comum original < Especial. Ver `cartas-numeros-proposta.md` §1a/§0 para a tabela completa e o racional.
+  - **RESOLVIDO (líder autorizou fechar via `economy-designer`, 2026-07-19): 34, igual em todos os modos (decisão do líder de 23/12/2026).** A hipótese "mesma capacidade do Pirata comum" foi CONTESTADA e substituída: `PirataEspecialFalso` fica um degrau ACIMA do Pirata comum (não igual), espelhando a própria tabela de contaminação (§3, já fechada) que trata o clone-falso como hardware de qualidade intermediária (8% de risco, entre Comum original 1% e Pirata comum 21%: o vendedor que fabrica um disfarce convincente usa componentes melhores que o pirata genérico). O valor cai de graça na escada Fibonacci já em uso no §1a: 34 é o degrau que faltava entre 21 (Pirata comum) e 55 (Comum original) na sequência 8,13,21,**34**,55,89,144, sem nenhum número novo inventado. Ordem monotônica preservada: Homebrew < Pirata comum < Pirata especial falso < Comum original < Especial. Ver `cartas-numeros-proposta.md` §1a/§0 para a tabela completa e o racional.
 - **AMB-DADOS-02 — exato `VirusKind` + mecanismo de disparo da arma do Dante/Sterling contra a Faraday:** o doc-fonte (§9) descreve a arma como "fabricada sob medida para furar e neutralizar" a Faraday especificamente, mas não fixa qual dos 6 `VirusKind` ela usa (provavelmente `LogicBomb`, mas pode ser um 7º kind exclusivo de arma-industrial, fora da lista de vírus "civis" do mercado negro). Também não fixa SE o resultado da arma é `is_infected=true` (recuperável por Turing) ou direto `is_burned_out=true` (a carta simplesmente morre no clímax, permanente — ler o §9 do doc-fonte como "a carta-companheira morre" sugere ISTO, não uma infecção curável). Esta é a decisão de maior peso dramático deste documento — recomendo o líder revisar antes de qualquer implementação, porque muda o final do arco Faraday.
   - **RESOLVIDO (líder, 2026-07-18): HÍBRIDO.** A arma **QUEIMA** a carta (`is_burned_out=true`, NÃO `is_infected` curável comum). Destino **permanente EXCETO** pelo branch de **redenção do Dante**, que é a ÚNICA forma de restaurá-la (ele remove o vírus que plantou → a carta volta). Modele o disparo da arma como um `VirusKind` próprio de arma-industrial (fora da lista de vírus "civis" do mercado negro) OU um flag dedicado; o efeito final é **queima**, e a recuperação é um evento scriptado do branch de redenção, não a cura genérica do Turing.
 - **AMB-DADOS-03 — se `is_burned_out` (falha de cura OU arma-Sterling) EXCLUI a carta do `CardCollection` ativo automaticamente, ou fica "presente mas inutilizável" até o jogador a descartar manualmente:** o doc-fonte (§11) diz "conviver, arriscar remoção, ou descartar no ferro-velho" — sugere que fica no inventário, inerte, até ação do jogador. Assumido como default de leitura, mas vale confirmação (afeta se `is_burned_out=true` numa `CardTier::Especial` viola inv.9 "nunca sai por descarte" — se a carta morre sozinha por queima, isso NÃO é "sair por descarte" no sentido do inv.9, que é sobre a AÇÃO do jogador de descartar; recomendo tratar como estados ortogonais, mas é o líder quem fecha).
@@ -292,7 +292,7 @@ Resolvido inteiramente por modelagem, sem NENHUM caso especial em `CardCollectio
 
 Novo arquivo `gus/domain/deck/card_hardware_constants.hpp`, mesmo padrão de `deck_constants.hpp` (todas as constantes marcadas `//PLAYTEST`, nenhum consumidor deve hardcodar valor solto):
 
-- `battery_capacity_for(HardwareClass, DifficultyLevel) -> uint32_t` — tabela de `cartas-numeros-proposta.md` §1a (Homebrew/Pirata comum/Pirata especial falso/Comum original/Especial: Fácil 16/42/68/110/288 · Médio 8/21/34/55/144 · Difícil 4/10/17/27/72 · Hardcore 4/10/17/27/72), 5 classes completas (AMB-DADOS-01 RESOLVIDO, §8).
+- `battery_capacity_for(HardwareClass) -> uint32_t`: tabela de `cartas-numeros-proposta.md` §1a (Homebrew/Pirata comum/Pirata especial falso/Comum original/Especial: 8/21/34/55/144, iguais em todos os modos, decisão do líder de 23/12/2026), 5 classes completas (AMB-DADOS-01 RESOLVIDO, §8).
 - `kBatteryDegradationPerRechargeCyclePp = 13`, `kBatteryDeadSohFloorPercent = 21` (§1b, FECHADO, não escala por dificuldade).
 - `contamination_percent_for(HardwareClass) -> uint8_t` — tabela de `cartas-numeros-proposta.md` §3 (1/8/21/55%, Especial=0 fixo canônico), **não** parametrizada por dificuldade (FECHADO pelo líder — homebrew 55% é fixo em todo modo).
 - `kWormPropagationChancePercent = 13` (§3, propagação secundária por cast de carta já infectada).

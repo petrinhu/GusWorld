@@ -1,6 +1,6 @@
 # Cartas: hardware, energia e pirataria — PROPOSTA DE NÚMEROS
 
-**Status:** os 4 pontos estruturais (§8) foram **FECHADOS PELO LÍDER em 2026-07-18** (bateria escala por dificuldade; vírus homebrew 55% fixo; `urandom` pirata backfire = 1/3 exato, crédito Gus Dragon; desconto pirata×original escala por dificuldade). O restante do documento (números de fundo/derivação) segue **PROPOSTA `//PLAYTEST`** do `economy-designer`, preenchendo os `[calcular]` de [`cartas-hardware-pirataria-energia.md`](cartas-hardware-pirataria-energia.md). Todo número não marcado como FECHADO é **FRAMEWORK**: a PROPORÇÃO/lógica de derivação é o que se fixa agora; o valor exato pode mexer ±10-20% no playtest N=3, sem quebrar a estrutura.
+**Status:** os 4 pontos estruturais (§8) estão **FECHADOS PELO LÍDER** (capacidade da bateria igual em todos os modos, decisão de 23/12/2026; vírus homebrew 55% fixo, `urandom` pirata backfire = 1/3 exato, crédito Gus Dragon, e desconto pirata×original escala por dificuldade, decisões de 2026-07-18). O restante do documento (números de fundo/derivação) segue **PROPOSTA `//PLAYTEST`** do `economy-designer`, preenchendo os `[calcular]` de [`cartas-hardware-pirataria-energia.md`](cartas-hardware-pirataria-energia.md). Todo número não marcado como FECHADO é **FRAMEWORK**: a PROPORÇÃO/lógica de derivação é o que se fixa agora; o valor exato pode mexer ±10-20% no playtest N=3, sem quebrar a estrutura.
 
 **Atualização 2026-09-05 (decisão do líder):** os três blocos de números acrescentados nesta data (§9, §10 e §11), e a revisão adversarial que os auditou (§12), NÃO avançam para canon, nem por playtest N=3. Verbatim do líder: *"sobre os valores de cartas, baterias etc, guarde e deixe pendente para quando tivermos batalhas no jogo para poder fazer medicoes."* A partir de hoje, a fonte de verdade sobre estes três blocos é a MEDIÇÃO contra combate jogável, nunca a proposta escrita a seguir: o que está registrado em §9-§11 é ponto de partida para calibrar contra dado real quando houver batalha para medir, não valor a copiar direto para o jogo. A revisão do §12 encontrou nove defeitos estruturais nas três propostas, razão adicional, e não a única, para o adiamento. O §13 (SigKill), acrescentado depois, segue a mesma regra: proposta pendente de medição.
 
@@ -14,11 +14,11 @@
 
 | # | Número | Valor proposto | Deriva de |
 |---|---|---|---|
-| 1a | **Capacidade de bateria — FECHADO PELO LÍDER: escala por dificuldade** (ver §1a e §8.1). **5ª classe `PirataEspecialFalso` fechada pelo `economy-designer` em 2026-07-19 (AMB-DADOS-01).** | Fácil 16/42/68/110/288 · Médio 8/21/34/55/144 · Difícil 4/10/17/27/72 · Hardcore 4/10/17/27/72 (Homebrew/Pirata comum/**Pirata especial falso**/Comum original/Especial) | escada numérica (Médio = original recomendado; Fácil = ×2; Difícil/Hardcore = ÷2). PirataEspecialFalso = 34 no Médio, o degrau que já faltava entre 21 e 55 |
-| 1a | Drain por uso ("recurso Y") | **= ChargeCost da carta** (1/2/3/6), não escala por dificuldade | ChargeCost canônico (cartas-technomagik §2.2-2.3) |
+| 1a | **Capacidade de bateria: FECHADO PELO LÍDER, igual em todos os modos** (decisão de 23/12/2026; ver §1a e §8.1). **5ª classe `PirataEspecialFalso` fechada pelo `economy-designer` em 2026-07-19 (AMB-DADOS-01).** | 8/21/34/55/144 em todos os modos, os números do perfil Médio (Homebrew/Pirata comum/**Pirata especial falso**/Comum original/Especial) | escada numérica. PirataEspecialFalso = 34, o degrau que já faltava entre 21 e 55 |
+| 1a | Drain por uso ("recurso Y") | **= ChargeCost da carta** (1/2/3 nas comuns, 5 nas especiais, este por decisão do líder de 23/12/2026), não escala por dificuldade | ChargeCost canônico (cartas-technomagik §2.2-2.3) |
 | 1b | Degradação por ciclo de recarga | **−13 p.p. de SoH por recarga** | escada numérica |
 | 1b | Piso de descarte (SoH mínimo) | **21% SoH** | escada numérica |
-| 1b | Preço de recarga (base) | **3 cr** | venda NPC de comum (economia.md §8c, 3-5cr) |
+| 1b | Preço de recarga (base) | **8 cr** (decisão do líder de 23/12/2026; entra pela folha de orçamento, `economia.md` §2.3) | decisão do líder: a recarga fica mais cara para a bateria pesar no bolso |
 | 1b | Multiplicador de recarga (degradação) | **1,2×–2,0×** linear com SoH entregue | já fixado no doc-fonte |
 | 1c | Troca de bateria IN-BATTLE | **2 AP** | Gambito-Reordenar (combat.md, 2 AP) |
 | 2 | Memória — Comum original | **5 MR** | 1 MR por Token-fonte (3 Tokens) arredondado |
@@ -35,56 +35,56 @@
 | 4 | `urandom` original — pesos (fraco/médio/forte/especial) | **21 / 34 / 21 / 8** (inalterado) | escada numérica |
 | 4 | **`urandom` pirata — pesos — FECHADO PELO LÍDER: backfire = 1/3 exato** (§8.3, crédito **Gus Dragon**) | **7 / 2 / 1 / 0 / 5** (fraco/médio/forte/jackpot/backfire, base 15) = 46,7% / 13,3% / 6,7% / 0% / **33,3%** | reponderação exata pra backfire = 1/3 |
 | 5 | Adware Sterling — tempo até o X | **5 segundos** | escada numérica |
-| 6 | Cura do Turing — sucesso / queima | **62% / 38%** | split φ já usado em economia.md §2.1/§3.3.2 |
+| 6 | Cura do Turing: sucesso / queima | **62% / 38%** | split φ já usado em economia.md §3.3.2 |
 | 7 | Carregador solar | **55 cr** | escada numérica |
 | 7 | Powerbank c/ visor LED | **34 cr** | escada numérica |
 | 7 | Carregador rápido | **21 cr** | escada numérica |
 | 7 | Multímetro | **13 cr** (ou grátis, missão do Volta) | escada numérica |
-| 7 | Pirata comum (preço) | escala com o desconto por dificuldade (linha abaixo) | comum original 12-18cr (economia.md §8c) |
+| 7 | Pirata comum (preço) | escala com o desconto por dificuldade (linha abaixo); em qualquer modo, sai em média mais cara que a original, somado o vírus (decisão do líder de 23/12/2026, §7.2) | comum original 12-18cr (`deck-mao-sistema.md` §8c) |
 | 7 | **Desconto mercado negro — FECHADO PELO LÍDER: escala por dificuldade** (§8.4) | Fácil 30% · Médio 50% · Difícil 70% · Hardcore 70% | ver §7.3 — quanto mais difícil, maior o desconto (mais tentador) |
 
 ---
 
 ## 1. Bateria CR2032
 
-### 1a. Capacidade e "recurso Y" (drain premium) — FECHADO PELO LÍDER (2026-07-18): ESCALA POR DIFICULDADE
+### 1a. Capacidade e "recurso Y" (drain premium): FECHADO PELO LÍDER (23/12/2026), IGUAL EM TODOS OS MODOS
 
-**Modelo proposto (mantido):** a bateria não guarda "N usos" genéricos — guarda **unidades de carga**, e cada cast consome carga **igual ao `ChargeCost` da carta** (1/2/3 para COMUM, ~6 para ESPECIAL, já fixados em `cartas-technomagik.md` §2.2-2.3). Isso implementa "recurso Y drena mais rápido" **sem inventar um eixo novo**: o "efeito premium" já É o ChargeCost mais alto. **`ChargeCost` não escala por dificuldade** (mantido intacto do canon combat); só a CAPACIDADE da bateria escala. Para as **Híbridas** (Faraday/Maxwell/Newton/von Neumann/John Dee, cartas-technomagik §2.3): a face **passiva** (ChargeCost 0, sempre ligada) **não drena carga** — só a face **ativa**, quando disparada, consome as ~6 unidades.
+**Modelo proposto (mantido):** a bateria não guarda "N usos" genéricos: guarda **unidades de carga**, e cada cast consome carga **igual ao `ChargeCost` da carta** (1/2/3 para COMUM, 5 para ESPECIAL, este por decisão do líder de 23/12/2026, `cartas-technomagik.md` §2.2-2.3). Isso implementa "recurso Y drena mais rápido" **sem inventar um eixo novo**: o "efeito premium" já É o ChargeCost mais alto. **Nem o `ChargeCost` nem a capacidade da bateria escalam por dificuldade** (decisão do líder de 23/12/2026). Para as **Híbridas** (Faraday/Maxwell/Newton/von Neumann/John Dee, cartas-technomagik §2.3): a face **passiva** (ChargeCost 0, sempre ligada) **não drena carga**; só a face **ativa**, quando disparada, consome as 5 unidades.
 
-**Decisão do líder (§8.1): a bateria NÃO é um valor único — escala por dificuldade**, usando as 3 réguas já mapeadas nas opções A/B/C originais (§8.1):
+**Decisão do líder de 23/12/2026 (§8.1): a capacidade da bateria é igual em todos os modos**, com os números do perfil Médio (opção A); na economia de crédito, a dificuldade mexe no teto de vitórias pagas (`economia.md` §2.2):
 
 | Dificuldade | Perfil | Homebrew | Pirata comum | **Pirata especial (clone-falso)** | Comum original | Especial (selada) |
 |---|---|---|---|---|---|---|
-| **Fácil** | RELAXADA (opção B, ×2) | 16 | 42 | **68** | 110 | 288 |
-| **Médio** | TENSA (opção A, baseline) | 8 | 21 | **34** | 55 | 144 |
-| **Difícil** | APERTADA (opção C, ÷2) | 4 | 10 | **17** | 27 | 72 |
-| **Hardcore** | APERTADA (igual ao Difícil) | 4 | 10 | **17** | 27 | 72 |
+| **Fácil** | igual em todos os modos (opção A) | 8 | 21 | **34** | 55 | 144 |
+| **Médio** | igual em todos os modos (opção A) | 8 | 21 | **34** | 55 | 144 |
+| **Difícil** | igual em todos os modos (opção A) | 8 | 21 | **34** | 55 | 144 |
+| **Hardcore** | igual em todos os modos (opção A) | 8 | 21 | **34** | 55 | 144 |
 
-**Racional específico do `PirataEspecialFalso` (AMB-DADOS-01, fechado pelo `economy-designer` em 2026-07-19):** a hipótese de partida da spec era "mesma capacidade do Pirata comum" (só o disfarge muda, o hardware por baixo é igual). Contra-argumento aceito: a própria tabela de contaminação (§3, já fechada) já trata o clone-falso como hardware de **qualidade intermediária**, não igual ao pirata genérico — 8% de risco, entre o Comum original (1%) e o Pirata comum (21%), porque o vendedor que fabrica um clone convincente o bastante pra enganar o display/scanner do jogador precisa de componentes/blindagem melhores que o pirata de fundo de quintal. Aplicando a MESMA lógica à bateria: o clone-falso fica um degrau ACIMA do Pirata comum, não igual a ele. Isso cai de graça na escada numérica já em uso — o Médio das outras 4 classes é 8/21/55/144, saltando o **34** que fica exatamente entre 21 e 55; nenhum número novo foi inventado, só o degrau que já estava faltando na sequência 8,13,21,**34**,55,89,144. Fácil/Difícil/Hardcore seguem a mesma regra ×2/÷2 (floor) das outras 4 linhas — 34 é par, então Difícil/Hardcore fecha exato em 17, sem arredondamento. Ordem monotônica preservada em toda dificuldade: Homebrew < Pirata comum < Pirata especial falso < Comum original < Especial.
+**Racional específico do `PirataEspecialFalso` (AMB-DADOS-01, fechado pelo `economy-designer` em 2026-07-19):** a hipótese de partida da spec era "mesma capacidade do Pirata comum" (só o disfarge muda, o hardware por baixo é igual). Contra-argumento aceito: a própria tabela de contaminação (§3, já fechada) já trata o clone-falso como hardware de **qualidade intermediária**, não igual ao pirata genérico: 8% de risco, entre o Comum original (1%) e o Pirata comum (21%), porque o vendedor que fabrica um clone convincente o bastante pra enganar o display/scanner do jogador precisa de componentes/blindagem melhores que o pirata de fundo de quintal. Aplicando a MESMA lógica à bateria: o clone-falso fica um degrau ACIMA do Pirata comum, não igual a ele. Isso cai de graça na escada numérica já em uso: as outras 4 classes são 8/21/55/144, saltando o **34** que fica exatamente entre 21 e 55; nenhum número novo foi inventado, só o degrau que já estava faltando na sequência 8,13,21,**34**,55,89,144. Ordem monotônica preservada: Homebrew < Pirata comum < Pirata especial falso < Comum original < Especial.
 
-**Racional:** a mesma escada numérica (8/21/55/144) vira o eixo **Médio**; Fácil dobra (relaxa o gerenciamento pro público casual/kids), Difícil corta pela metade (aperta pro público que já busca desafio). **Hardcore usa o mesmo valor do Difícil** (não aperta ainda mais) — o Hardcore já pune por outros vetores (permadeath, save isolado, machine-bind); duplicar o aperto de bateria em cima disso seria punição composta desnecessária.
+**Racional:** na economia de crédito, a dificuldade mexe no teto de vitórias pagas (`economia.md` §2.2), e a capacidade da bateria fica igual em todos os modos (decisão do líder de 23/12/2026). A bateria pesa no bolso pelo preço da recarga (§1b), igual em todo modo, não pela capacidade.
 
-**Sink de crédito por dificuldade (recalculado):** mesma metodologia do sanity check original — ~180 casts por carta comum ativa ao longo da campanha inteira (ChargeCost médio ~2), ~5 comuns ativos na mão, preço médio de recarga **~4,8cr** (meio da faixa 3,6-6cr, §1b, que NÃO escala por dificuldade).
+**Sink de crédito (recalculado; consequência da base 8 da §1b, não decisão):** mesma metodologia do sanity check original: ~180 casts por carta comum ativa ao longo da campanha inteira (ChargeCost médio ~2), ~5 comuns ativos na mão, preço médio de recarga **~12,8 cr** (meio da faixa 9,6 a 16 cr, §1b).
 
-| Dificuldade | Capacidade comum | Casts/carga (÷ChargeCost médio 2) | Trocas por carta (÷180 casts) | Trocas totais (×5 comuns) | **Sink de crédito total (× ~4,8cr)** |
+| Dificuldade | Capacidade comum | Casts/carga (÷ChargeCost médio 2) | Trocas por carta (÷180 casts) | Trocas totais (×5 comuns) | **Sink de crédito total (× ~12,8 cr)** |
 |---|---|---|---|---|---|
-| Fácil | 110 | 55 | ~3,3 | ~16 | **~77 cr** |
-| Médio | 55 | 27,5 | ~6,5 | ~33 | **~158 cr** |
-| Difícil | 27 | 13,5 | ~13,3 | ~67 | **~322 cr** |
-| Hardcore | 27 | 13,5 | ~13,3 | ~67 | **~322 cr** (mas correndo o risco do permadeath — o crédito gasto pode nunca "compensar" se a run acaba antes) |
+| Fácil | 55 | 27,5 | ~6,5 | ~33 | **~420 cr** |
+| Médio | 55 | 27,5 | ~6,5 | ~33 | **~420 cr** |
+| Difícil | 55 | 27,5 | ~6,5 | ~33 | **~420 cr** |
+| Hardcore | 55 | 27,5 | ~6,5 | ~33 | **~420 cr** |
 
-O sink de bateria no Difícil/Hardcore é **~4,2× maior** que no Fácil — quase o mesmo fator (110÷27≈4,1) da própria razão de capacidades, como esperado (a matemática é linear por construção). Isso **soma-se** ao efeito já canônico de "a economia geral é mais magra no Difícil/Hardcore" (economia.md §2.1, Tusk 610→144cr, razão ~4,2× também) — os dois eixos reforçam a mesma mensagem: **dificuldade alta = cada crédito pesa mais, e a bateria cobra mais dele.** Nenhum dos dois eixo domina o outro (mesma ordem de grandeza), evitando que o Difícil vire punitivo-sozinho.
+O sink de bateria de **~420 cr** fica perto do preço de uma subida de tier T2→T3 (~400 cr, `economia.md` §7.6). É teto, não média: recarregar você mesmo com o Carregador (§1b, §7.1) troca crédito por tempo, e quem usa o Carregador gasta menos. O número entra pela folha de orçamento da campanha (`economia.md` §2.3).
 
-**Nota sobre a ESPECIAL em dificuldades altas:** capacidade/`ChargeCost`(~6) = batalhas até esgotar: Fácil 48 batalhas · Médio 24 · Difícil/Hardcore **12 batalhas**. Numa campanha com ~30-40 encontros elite/boss, 12 batalhas é o primeiro perfil em que uma especial MUITO usada (ex.: a Gaiola de Faraday, primeira especial obtida, usada o jogo inteiro — canon §9 do doc-fonte) pode plausivelmente precisar de **1-2 trocas de bateria no Difícil/Hardcore**, reforçando organicamente a nota já canônica ("[a bateria selada] ainda exige cuidado no endgame") exatamente nos modos onde isso deveria doer mais.
+**Nota sobre a ESPECIAL:** capacidade/`ChargeCost` (144 ÷ 5) ≈ **~28 batalhas** até esgotar, em qualquer modo. Numa campanha com ~30-40 encontros elite/boss, uma especial MUITO usada (ex.: a Gaiola de Faraday, primeira especial obtida, usada o jogo inteiro, canon §9 do doc-fonte) pode precisar de **cerca de 1 troca de bateria**, reforçando a nota já canônica ("[a bateria selada] ainda exige cuidado no endgame").
 
 ### 1b. Degradação por ciclo de recarga + preço de recarga
 
-**Não escala por dificuldade** (só a capacidade da §1a escala — decisão do líder foi específica sobre capacidade, degradação/preço de recarga seguem o mesmo valor em todo modo, mantendo o cálculo do sink acima consistente/comparável entre dificuldades).
+**Não escala por dificuldade**, como a capacidade da §1a: degradação e preço de recarga seguem o mesmo valor em todo modo (decisão do líder de 23/12/2026).
 
 - **Degradação:** cada recarga tira **13 pontos percentuais de State-of-Health (SoH)** da bateria (começa em 100%). Bateria abaixo de **21% SoH** é considerada morta — não seve mais pra recarregar (só vender/reciclar no ferro-velho, mesma regra de descarte-obrigatório do canon §5). Isso dá **6 recargas com a bateria saudável e uma 7ª, a última, que a deixa abaixo do piso**: depois de gastar essa carga, ela só serve pro ferro-velho, e a estação avisa antes de fazer a 7ª (100 → 87 → 74 → 61 → 48 → 35 → 22 → abaixo do piso).
-- **Preço de recarga na estação:** base **3 cr** (ancorado no preço de venda NPC de uma comum, economia.md §8c: "3-5 cr"), multiplicado por **1,2× a 2,0×** conforme o SoH da bateria que você entrega na troca (já fixado no doc-fonte, aqui só a fórmula):
-  - `preço = 3 × (1,2 + 0,8 × (1 − SoH_normalizado))`, onde `SoH_normalizado = (SoH_entregue − 21%) / (100% − 21%)`, clamp [0,1].
-  - Bateria quase nova entregue (SoH ~95%) → ~3,6cr. Bateria quase morta (SoH ~25%) → ~5,9cr.
+- **Preço de recarga na estação:** base **8 cr** (decisão do líder de 23/12/2026: a recarga fica mais cara; entra pela folha de orçamento, `economia.md` §2.3), multiplicado por **1,2× a 2,0×** conforme o SoH da bateria que você entrega na troca (já fixado no doc-fonte, aqui só a fórmula):
+  - `preço = 8 × (1,2 + 0,8 × (1 − SoH_normalizado))`, onde `SoH_normalizado = (SoH_entregue − 21%) / (100% − 21%)`, clamp [0,1].
+  - Bateria quase nova entregue (SoH ~95%) → ~10 cr. Bateria quase morta (SoH ~25%) → ~15,7 cr.
 - **Recarregar você mesmo** (fora da estação, com item Carregador — §7): grátis, mas custa **tempo de espera diegético** (já fixado no doc-fonte como trade-off; proponho: 1 beat narrativo de espera passiva, mesmo padrão da cura grátis do Hospital §3.2 — sem inventar um relógio novo).
 
 ### 1c. Troca IN-BATTLE
@@ -112,7 +112,7 @@ O sink de bateria no Difícil/Hardcore é **~4,2× maior** que no Fácil — qua
 
 ## 3. Contaminação por vírus (%) — FECHADO PELO LÍDER (2026-07-18): 55% FIXO, NÃO ESCALA POR DIFICULDADE
 
-**Decisão do líder (§8.2, opção A):** o risco de contaminação da homebrew fica em **55% fixo em todos os modos de dificuldade** (Fácil/Médio/Difícil/Hardcore) — ao contrário da bateria (§1a) e do desconto (§7.3), este número **não** ganhou um eixo de escala. O vírus morde igual em qualquer modo; é o desconto (§7.3) e a economia geral (mais magra no Difícil) que fazem a MESMA mordida doer mais forte quando o modo é mais difícil — reforça exatamente o racional do líder para o §8.4 ("como o vírus morde igual, a lição bate mais forte no hard").
+**Decisão do líder (§8.2, opção A):** o risco de contaminação da homebrew fica em **55% fixo em todos os modos de dificuldade** (Fácil/Médio/Difícil/Hardcore); ao contrário do desconto (§7.3), este número **não** ganhou um eixo de escala. O vírus morde igual em qualquer modo; é o desconto (§7.3) e a economia geral (mais magra no Difícil) que fazem a MESMA mordida doer mais forte quando o modo é mais difícil, o que reforça exatamente o racional do líder para o §8.4 ("como o vírus morde igual, a lição bate mais forte no hard").
 
 Tabela respeitando a ordem canônica **especial(0) < comum < pirata especial < pirata comum ≪ homebrew** (doc-fonte §9):
 
@@ -200,7 +200,7 @@ A simetria (Comum ↔ Homebrew espelhados; Pirata especial ↔ Pirata comum espe
 
 ## 6. Cura do Turing
 
-**62% de sucesso / 38% de queima do chipset** (a carta vira sucata: fica na coleção, inutilizável, e vende no ferro-velho; AMB-T1, `cartas-spec-logica.md` §6). Escolhi reusar literalmente o split **φ (62%/38%)** que já é canon em `economia.md` §2.1 (crédito Tusk, razão ~62% entre dificuldades) e §3.3.2 (planos de quitação 62/50/38%) — não é número novo, é o MESMO padrão numérico do projeto reaproveitado num contexto novo (o binário sucesso/queima soma 100%, sem 3º resultado neutro: **é aposta real**, sem espaço pra "tentar de novo de graça" — evita grind degenerado de retry infinito).
+**62% de sucesso / 38% de queima do chipset** (a carta vira sucata: fica na coleção, inutilizável, e vende no ferro-velho; AMB-T1, `cartas-spec-logica.md` §6). Escolhi reusar literalmente o split **φ (62%/38%)** que já é canon em `economia.md` §3.3.2 (planos de quitação 62/50/38%): não é número novo, é o MESMO padrão numérico do projeto reaproveitado num contexto novo (o binário sucesso/queima soma 100%, sem 3º resultado neutro: **é aposta real**, sem espaço pra "tentar de novo de graça", o que evita grind degenerado de retry infinito).
 
 ---
 
@@ -210,16 +210,16 @@ A simetria (Comum ↔ Homebrew espelhados; Pirata especial ↔ Pirata comum espe
 
 | Item | Preço | Racional |
 |---|---|---|
-| **Carregador solar** (recarga passiva) | **55 cr** | maior investimento, payback em ~11 recargas evitadas (55 ÷ ~4,8 cr médio, §1a) |
+| **Carregador solar** (recarga passiva) | **55 cr** | maior investimento, payback em ~4 recargas evitadas (55 ÷ ~12,8 cr médio, §1a) |
 | **Powerbank c/ visor LED** | **34 cr** | conveniência+informação, sem economia direta de crédito |
 | **Carregador rápido** | **21 cr** | só reduz o tempo de espera do autorrecarregamento |
 | **Multímetro** | **13 cr** (ou grátis via missão do Volta, já canônico) | ferramenta de diagnóstico simples, preço-de-entrada baixo |
 
-Escada 13/21/34/55, todos dentro da faixa "pequeno investimento" já usada em `economia.md` §8c (comum 12-18cr) e §2 (baú 13-34cr) — nenhum desses itens compete de preço com craft de tier 2/3 (~150-400cr).
+Escada 13/21/34/55, todos dentro da faixa "pequeno investimento" já usada em `deck-mao-sistema.md` §8c (comum 12-18cr) e em `economia.md` §2 (achado pequeno vendido por 13 a 34 cr): nenhum desses itens compete de preço com craft de tier 2/3 (~150-400cr).
 
 ### 7.2 Pirata × original (preço direto) — desconto FECHADO PELO LÍDER (2026-07-18): ESCALA POR DIFICULDADE
 
-**Decisão do líder (§8.4):** ao contrário da minha proposta original (50% flat em todo modo), o desconto **escala por dificuldade, na direção "mais difícil = MAIOR desconto"** — o oposto do que se faria "pra facilitar o modo fácil": aqui é o **modo difícil que fica mais tentador**, de propósito.
+**Decisão do líder (§8.4):** ao contrário da minha proposta original (50% flat em todo modo), o desconto **escala por dificuldade, na direção "mais difícil = MAIOR desconto"**, o oposto do que se faria "pra facilitar o modo fácil": aqui é o **modo difícil que fica mais tentador**, de propósito. **Regra (decisão do líder de 23/12/2026):** em qualquer modo, a carta pirata sai **em média mais cara** que a original, somado o custo do vírus; os números do vírus são acertados à mão para cumprir a regra, antes do código da economia. No modo de desconto maior, a pirata comum poupa uns 10 cr e vem contaminada 21% das vezes (§3), então cada infecção tem de custar mais de ~48 cr (10 ÷ 0,21).
 
 | Dificuldade | Desconto | Comum original | **Comum pirata** |
 |---|---|---|---|
@@ -237,31 +237,31 @@ Com a decisão do líder, o arco Bastiat passa a ter **dois eixos independentes*
 
 **Por que "mais difícil = desconto maior" reforça o Bastiat em vez de quebrá-lo (racional do líder, registrado):** no Difícil/Hardcore, três coisas acontecem ao MESMO TEMPO, todas apontando pra mesma lição:
 
-- A economia geral já é mais magra (Tusk 610→144cr, economia.md §2.1) — o jogador tem menos crédito sobrando.
+- A renda é mais magra: o teto de vitórias pagas é menor (`economia.md` §2.2), e o jogador tem menos crédito sobrando.
 - O desconto pirata é o MAIOR de todos os modos (70%) — a tentação de comprar pirata é a mais forte justamente quando o jogador está mais apertado.
 - O vírus da homebrew **morde igual em todo modo** (55% fixo, §3/§8.2) — **não afrouxa** pra compensar o aperto.
 
-A combinação é deliberadamente dura: é precisamente no modo onde o jogador MAIS precisa economizar que a pirataria fica MAIS tentadora e o risco continua o MESMO — reforça o ensino Bastiat com mais força justamente pro público que já busca desafio (Difícil/Hardcore), sem punir o público casual do modo Fácil (desconto menor, 30%, junto com bateria relaxada §1a — o modo Fácil é coerentemente mais gentil em TODOS os eixos deste sistema, não só num).
+A combinação é deliberadamente dura: é precisamente no modo onde o jogador MAIS precisa economizar que a pirataria fica MAIS tentadora e o risco continua o MESMO, o que reforça o ensino Bastiat com mais força justamente pro público que já busca desafio (Difícil/Hardcore), sem punir o público casual do modo Fácil (desconto menor, 30%).
 
 ---
 
-## 8. PONTOS-CHAVE — DECISÃO DO LÍDER: **FECHADOS EM 2026-07-18**
+## 8. PONTOS-CHAVE: DECISÃO DO LÍDER, **FECHADOS EM 2026-07-18** (o 8.1 em 23/12/2026)
 
 Os 4 pontos abaixo mudam a SENSAÇÃO do sistema inteiro, não só um número. Abaixo: a decisão FINAL do líder primeiro, depois a tabela de opções original (mantida como registro do raciocínio/contraste).
 
-### 8.1 Quão punitiva é a gestão de bateria — **DECISÃO FINAL: ESCALA POR DIFICULDADE** (nenhuma das 3 opções sozinha — as 3 combinadas, uma por modo)
+### 8.1 Quão punitiva é a gestão de bateria: **DECISÃO FINAL (23/12/2026): opção A, IGUAL EM TODOS OS MODOS**
 
-O líder não escolheu uma opção única: escolheu as **3** ao mesmo tempo, uma por dificuldade — Fácil=B(relaxada), Médio=A(tensa, minha recomendação original), Difícil=C(apertada), Hardcore=C(igual ao Difícil). Números finais e sink recalculado por modo: **ver §1a**.
+A capacidade da bateria é a da opção A em todos os modos (decisão do líder de 23/12/2026); na economia de crédito, a dificuldade mexe no teto de vitórias pagas (`economia.md` §2.2). Números finais e sink recalculado: **ver §1a**.
 
-| Opção (registro) | Descrição | Efeito | Onde caiu |
+| Opção (registro) | Descrição | Efeito | Decisão |
 |---|---|---|---|
-| A — Tensa | capacidades 8/21/55/144, drain = ChargeCost | ~30-35 trocas na campanha, ~150-175cr de sink total (era minha recomendação single-valor) | **virou o perfil Médio** |
-| B — Relaxada | dobrar (16/42/110/288) | bateria quase nunca é gargalo | **virou o perfil Fácil** |
-| C — Apertada | metade (4/10/27/72) | trocas ~2× mais frequentes | **virou o perfil Difícil e Hardcore** |
+| **A (Tensa): ESCOLHIDA** | capacidades 8/21/55/144, drain = ChargeCost | ~33 trocas na campanha, ~420 cr de sink total com a recarga de base 8 (§1a) | todo modo |
+| B (Relaxada) | dobrar (16/42/110/288) | bateria quase nunca é gargalo | não escolhida |
+| C (Apertada) | metade (4/10/27/72) | trocas ~2× mais frequentes | não escolhida |
 
 ### 8.2 Quão perigoso é o vírus (contaminação da homebrew) — **DECISÃO FINAL: opção A, 55%, FIXO EM TODO MODO**
 
-Diferente da bateria e do desconto, o líder confirmou a opção A **sem escalar por dificuldade** — o vírus morde igual em todo modo (ver racional cruzado em §7.3: é o desconto+economia magra que fazem a MESMA mordida doer mais no Difícil, não o vírus ficando mais perigoso).
+Diferente do desconto, o líder confirmou a opção A **sem escalar por dificuldade**: o vírus morde igual em todo modo (ver racional cruzado em §7.3: é o desconto+economia magra que fazem a MESMA mordida doer mais no Difícil, não o vírus ficando mais perigoso).
 
 | Opção (registro) | Descrição | Efeito | Decisão |
 |---|---|---|---|
@@ -323,13 +323,13 @@ Cobre `cartas-hardware-pirataria-energia.md` §15 (craft de cópia pirata de ESP
 | Craft na bancada | 150 cr + 1 componente raro | 400 cr + 1 componente de chefe |
 | Comprada pronta no mercado negro | 233 cr | 610 cr |
 
-**Racional declarado da proposta:** os três graus de falha usam a mesma distribuição para os dois níveis; o preço de mercado negro seria "uma vez e meia" o custo de craft. Ver §12, achado 1: a conta não fecha, e a origem real dos dois preços de mercado negro é outra.
+**Racional declarado da proposta:** os três graus de falha usam a mesma distribuição para os dois níveis; o preço de mercado negro é o degrau da régua numérica logo acima de uma vez e meia o custo de craft (150 × 1,5 = 225, que sobe para 233; 400 × 1,5 = 600, que sobe para 610).
 
 ## 11. Bateria caseira: capacidade, refino e riscos (PROPOSTA, PENDENTE DE MEDIÇÃO, adicionada 2026-09-05)
 
 Cobre `cartas-hardware-pirataria-energia.md` §5, subseção "Bateria de baixa qualidade (craftada, canon do Gus Dragon)" (mecanismo, herança de risco e a escada de três degraus por insumo já fechados pelo líder; a exigência dos dois insumos juntos e o mentor que ensina a filtrar fecharam em 05/09/2026), e o item `D43` do `TODO.md`.
 
-- **Capacidade, no perfil Médio (mesma régua de dificuldade do §1a):** muito ruim 3; ruim ou aceitável, por sorteio, 5; boa 8.
+- **Capacidade (igual em todos os modos, como a do §1a):** muito ruim 3; ruim ou aceitável, por sorteio, 5; boa 8.
 - **Refino:** degrau do meio 13; degrau bom 21; taxa de sucesso do refino 89%.
 - **Riscos herdados da bateria pirata comprada (subseção "Bateria pirata / genérica", já fechada):** perda de 21 pontos de saúde do personagem por recarga malsucedida; 13% de chance de estrago na bateria pirata comprada contra 8% na bateria caseira.
 - **Matriz das nove combinações** dos três degraus por insumo (suco de limão x água, cada um em comum, refinado ou bom): a proposta preenche a matriz a partir dos três cantos que o próprio líder fixou (os dois insumos no degrau comum = muito ruim; um bom e o outro não = ruim ou aceitável por sorteio; os dois no degrau bom = boa).
@@ -340,7 +340,7 @@ Cobre `cartas-hardware-pirataria-energia.md` §5, subseção "Bateria de baixa q
 
 A revisão que auditou §9-§11 encontrou nove defeitos, cada um registrado abaixo como propriedade da PROPOSTA, não como correção a aplicar agora (a correção espera medição, ver o aviso no topo deste documento). Nenhum destes achados revoga o que o líder já fechou (as três decisões estruturais da bateria caseira, os três graus de falha do §15.3, o mecanismo dos dois gastos da passiva): eles atacam só os NÚMEROS que o `economy-designer` anexou por cima desse canon já fechado.
 
-1. **O multiplicador declarado não gera os números publicados (§10).** A proposta diz que o preço de mercado negro é "uma vez e meia" o custo de craft: 150 x 1,5 = 225 e 400 x 1,5 = 600, não 233 e 610. Os dois valores publicados (233 e 610) são degraus da escada de recompensa por dificuldade que já é canon em outro lugar do jogo (`docs/design/roster-analogos/21-helion-tusk.md:193`, "Fácil 610 / Médio 377 / Difícil 233 / Hardcore 144 cr"), não o resultado da fórmula anunciada.
+1. **O multiplicador sozinho não gera os números publicados (§10).** Uma vez e meia o custo de craft dá 150 x 1,5 = 225 e 400 x 1,5 = 600, não 233 e 610; os dois valores publicados são os degraus da régua numérica logo acima do resultado da fórmula, como o §10 declara.
 
 2. **O piso de comparação da bateria caseira não existe mais.** O valor usado, na proposta, como referência da capacidade do pior tipo comprado remonta à tabela de capacidade de bateria do §1a deste mesmo documento, indexada por CLASSE DE CARTA (Homebrew, Pirata comum, Pirata especial falso, Comum original, Especial). O líder separou os dois eixos em 02/09/2026 (`cartas-hardware-pirataria-energia.md:359`: "capacidade é propriedade da BATERIA, nunca da classe da carta"), e nenhuma tabela nova de capacidade por TIPO DE BATERIA foi fechada depois disso. A régua contra a qual a bateria caseira se compara está, portanto, vencida.
 
@@ -371,7 +371,7 @@ Cobre `cartas-technomagik.md` §5.7 (o efeito `SigKill`, carta comum "Eco de Enc
 | Eixo | Estado fechado hoje | Proposta (pendente de medição) |
 |---|---|---|
 | Custo base (`ChargeCost`) | 3, ancorado no teto da faixa COMUM (`cartas-technomagik.md` §2.2) | mantido em 3 |
-| Modificador Stream (versão em área) | aceito nesta carta, sem exceção de elegibilidade (decisão do líder, `AskUserQuestion`) | incremento acima do `+2` padrão; total proposto de 6, patamar já usado para "gasta quase todo o pool do turno" |
+| Modificador Stream (versão em área) | aceito nesta carta, sem exceção de elegibilidade (decisão do líder, `AskUserQuestion`) | incremento acima do `+2` padrão; total proposto de 6, um acima do custo da carta especial (5, `cartas-technomagik.md` §2.3) |
 
 **Custo base mantido em 3 até a medição contra combate jogável:** com o teto de 2 reanimações (`02-selve-sombria.md` §11), o dano sozinho limpa o Pântano de Markov, e o `SigKill` é atalho opcional, a condição em que o custo foi ancorado em `cartas-technomagik.md` §5.7. O agravamento do Stream segue pendente de medição contra combate jogável.
 ---
@@ -385,8 +385,8 @@ Cobre `cartas-technomagik.md` §5.7 (o efeito `SigKill`, carta comum "Eco de Enc
 
 ---
 
-**Rodada 2, 2026-07-18: os 4 pontos estruturais do §8 fechados pelo líder** (bateria e desconto pirata×original agora escalam por dificuldade; vírus homebrew confirmado 55% fixo; `urandom` pirata reponderada pro backfire = 1/3 exato, decisão/crédito do Gus Dragon). Revisão anterior (rodada 1, mesma data): proposta inicial completa do `economy-designer`, preenchendo todos os `[calcular]` de `cartas-hardware-pirataria-energia.md`.
+**Rodada 2, 2026-07-18: os 4 pontos estruturais do §8 fechados pelo líder** (desconto pirata×original agora escala por dificuldade; vírus homebrew confirmado 55% fixo; `urandom` pirata reponderada pro backfire = 1/3 exato, decisão/crédito do Gus Dragon). Revisão anterior (rodada 1, mesma data): proposta inicial completa do `economy-designer`, preenchendo todos os `[calcular]` de `cartas-hardware-pirataria-energia.md`.
 
 **Rodada 3, 2026-09-05: três propostas novas registradas (§9 gastos de standby/disparo das dez passivas, §10 craft e mercado negro da pirataria de ESPECIAL/SUPER, §11 bateria caseira), a revisão adversarial que auditou as três e achou nove defeitos (§12), e a decisão do líder de adiar todo o balanceamento numérico deste documento para depois de existir combate jogável para medir.** Os itens `D41`, `D42` e `D43` do `TODO.md` seguem bloqueados por essa decisão, apontando para cá. Nenhum número desta rodada, nem os das rodadas anteriores, vira canon nem é copiado para o jogo antes da medição. Próximo passo: nenhum, até existir combate jogável; quando existir, a calibração parte do dado medido, usando §1-§11 como hipótese de forma, nunca como valor pronto.
 
-**Última revisão:** 2026-12-23: a nota do topo cobre também o §13; ponteiros do §12 realinhados; explicações da escada de contaminação, do payback e da vida da bateria corrigidas, sem mudar valor.
+**Última revisão:** 2026-12-23: capacidade da bateria igual em todos os modos (§1a, §8.1, §11), recarga de base 8 cr (§1b, com o sink e o payback do §1a e do §7.1), carta especial a 5 de carga (§1a), a carta pirata em média mais cara que a original em qualquer modo (§7.2), pelas decisões do líder de 23/12/2026; derivação dos preços de mercado negro (§10, §12, achado 1); a nota do topo cobre também o §13; ponteiros do §12 realinhados; explicações da escada de contaminação, do payback e da vida da bateria corrigidas, sem mudar valor.

@@ -37,7 +37,7 @@
 
 Baús/tesouros clássicos não existem. Detalhamento canônico (nesta seção, §0.1):
 - **TODAS as dungeons SÃO repositórios perdidos / corrompidos** (as 13 de `mundo-topologia.md`).
-- **O loot nunca é dinheiro/joia.** É **peça de hardware**, **código compilável** (mais barato) ou **algoritmo** (mais caro), **gravado no SSD da party** até ser **vendido** (vira Crédito) ou **usado**.
+- **O loot nunca é dinheiro/joia.** É **peça de hardware**, **código compilável** (mais barato) ou **algoritmo** (mais caro), **gravado no SSD da party** até ser **vendido** (vira Crédito) ou **usado**. Preço de venda (decisão do líder de 23/12/2026): o achado pequeno vale **13 a 34 cr**; o objeto grande de masmorra, **55, 89 ou 144 cr**; o preço é o mesmo em qualquer loja (`economia.md` §2).
 - **Dois pools distintos de drop (decisão do criador 2026-07-14, achado PS-R3):** não confundir os dois sistemas canônicos:
   - **Pool A — loot de repositório/dungeon:** hardware/código/algoritmo grande, **só-pra-vender** (Pillar "faz-se dinheiro com trabalho"), exceto os 3 do mini-mapa. É o que este doc descreve.
   - **Pool B — insumos de craft:** os **18 ingredientes** dropáveis de `economia.md` (§ craft F3-Alpha) que **entram em receita** e são **usáveis via compilação**. Não são "loot de repositório vendável"; são matéria-prima de craft.

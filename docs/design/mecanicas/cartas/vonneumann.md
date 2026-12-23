@@ -5,13 +5,13 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Fork (`vonneumann`)
 
-**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 25/08/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
+**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 23/12/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
 
 Dado completo em [`resources/cards/vonneumann.gw.card`](../../../../resources/cards/vonneumann.gw.card).
 
 ## Ficha rápida
 
-Família **Universal** · categoria **Híbrida** · especial · mana 6 · 1×/batalha · face passiva com dois gastos de mana/bateria (standby + disparo, números pendentes; decisão do líder, 03/09/2026, ver `cartas-hardware-pirataria-energia.md` §5).
+Família **Universal** · categoria **Híbrida** · especial · mana 5 (decisão do líder de 23/12/2026) · 1×/batalha · face passiva com dois gastos de mana/bateria (standby + disparo, números pendentes; decisão do líder, 03/09/2026, ver `cartas-hardware-pirataria-energia.md` §5).
 
 ## Como funciona
 

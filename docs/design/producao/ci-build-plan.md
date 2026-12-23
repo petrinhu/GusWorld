@@ -28,7 +28,7 @@ e GW-20):
 
 | Plataforma | Papel | Observação |
 |---|---|---|
-| Fedora 44 | Alvo primário | Imagem pinada em `fedora:44`, nunca `:latest`: é o sistema do líder, e o CI tem de falhar quando a máquina dele falharia. |
+| Fedora | Alvo primário | Imagem `fedora:latest`, como as das outras distros (GW-09): é o sistema do líder, e o CI tem de falhar quando a máquina dele falharia. |
 | Ubuntu | Alvo próprio | Entrada própria na matriz, não confirmação secundária do Fedora. |
 | Arch | Alvo próprio | Entrada própria. |
 | CachyOS | Alvo próprio | **Não é Arch renomeado.** Job, imagem e toolchain próprios; verde no Arch não autoriza declarar CachyOS suportado. |
@@ -57,7 +57,7 @@ plataforma da matriz:
 
 | Critério (mensurável) | Método |
 |---|---|
-| O artefato instala ou extrai e abre em ambiente limpo daquela plataforma | Ambiente limpo (VM ou container) da distro/SO → instalar ou extrair → chegar à tela inicial, sem passo manual e sem dependência faltante |
+| O artefato instala ou extrai e abre em ambiente limpo daquela plataforma | Ambiente limpo (VM ou container) da distro/SO → instalar ou extrair → chegar à tela inicial, sem passo manual e sem dependência faltante. O GlintFx vai dentro do executável do jogo (`docs/tech/adr/ADR-023-glintfx-submodulo-git-pinado.md`), então não há biblioteca à parte para faltar |
 | Reprodutível pelo wrapper da Fase 1, não por passo manual | Rerrodar o script do zero produz artefatos equivalentes |
 
 **Nenhuma das cinco plataformas é dispensada ou tratada como confirmação não
@@ -84,10 +84,15 @@ Fase 0 de forma incremental, plugados um de cada vez, não como decisão em aber
 - Sistema de empacotamento concreto (o gerador de build já está decidido: CMake com
   `VERSION 4.1` fixado, Ninja nas cinco plataformas, ver `docs/tech/adr/ADR-022-cmake-versao-minima-fixada.md`,
   Accepted, e `TODO.md` item G6, ✅ Concluído).
-- Formato final do artefato distribuível por plataforma (ex.: pacote nativo Linux,
-  arquivo compactado universal, instalador Windows) e limiar de tamanho que aciona
-  alerta de inchaço.
-- Assinatura de binário (Linux/Windows).
+- Formato final do artefato distribuível por plataforma para o lançamento público (ex.:
+  pacote nativo Linux, arquivo compactado universal, instalador Windows) e limiar de
+  tamanho que aciona alerta de inchaço.
+- Assinatura de binário (Linux/Windows) no lançamento público.
+
+**Decidido para os testadores da primeira fatia** (decisão do líder de 23/12/2026, itens
+`DIST-1` a `DIST-3` do `TODO.md`): um arquivo compactado por sistema, sem instalador nem
+assinatura, o save na pasta padrão do sistema e um relato gravado quando o jogo fecha por
+defeito.
 
 ---
 *Este plano deriva o portão e a matriz de GODS_LAWS.md (GW-09, GW-19, GW-20); não decide

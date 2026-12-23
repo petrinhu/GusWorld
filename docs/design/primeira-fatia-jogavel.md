@@ -94,31 +94,34 @@ Quem confere: o `qa-engineer`, que não implementou a fatia, em ambiente isolado
 
 ### 6.2 Repetição determinística provada
 
-- Dados a semente e a lista de comandos de uma partida que atravessa a fatia inteira, inclusive um caminho com morte no Médio, quando a partida é reexecutada sem janela, então o estado final sai igual, byte a byte, nas cinco plataformas do CI (GW-09, GW-17). É o teste permanente do `D13`. Comparar estados pelos bytes da serialização do save é decisão técnica do CTO de 07/12, a ratificar.
+- Dados a semente e a lista de comandos de uma partida que atravessa a fatia inteira, inclusive um caminho com morte no Médio, quando a partida é reexecutada sem janela, então o estado final sai igual, byte a byte, nas cinco plataformas do CI (GW-09, GW-17). É o teste permanente do `D13`. Comparar estados pelos bytes da serialização do save é decisão técnica do CTO de 07/12, ratificada pelo líder em 23/12/2026 (`ADR-028`, ponto 8).
+- Dadas a semente e os comandos da luta da fatia, quando a luta é reexecutada sem janela, então a lista completa de acontecimentos (quem agiu, em que ordem, quanto de dano, que estado entrou) sai igual à lista esperada, guardada no próprio teste, nas nove combinações de sistema e compilador do CI. A luta não entra no save, por isso se compara pela lista. Esse teste nasce com a primeira regra que sorteia, no `MA3`, e não no fim do plano (decisão do líder de 23/12/2026).
 - Dado um save, quando o jogador carrega e repete as mesmas escolhas, então o resultado se repete. A única exceção do jogo, o caos do Patch-Zero, não está na fatia.
 
 ### 6.3 Três testadores sem ajuda
 
 - Dado cada um dos três testadores, jogando sozinho, quando joga a fatia do começo ao fim, então termina sem nenhuma ajuda. Intervenção verbal do facilitador conta como ajuda (`docs/qa/playtest_plan_vs.md` §5). Pela letra da decisão, o aceite pede os três.
 
+Como o jogo chega a eles: um arquivo compactado por sistema, sem instalador nem assinatura, com o save na pasta padrão do sistema e um relato gravado quando o jogo fecha por defeito (decisão do líder de 23/12/2026, itens `DIST-1` a `DIST-3` do `TODO.md`).
+
 ## 7. A fronteira com o GlintFx (LEI ZERO)
 
-A janela, o laço principal, a entrada, o som e o desenho são do GlintFx, e a fatia escreve só a lógica do jogo, sem contorno, sem dublê e sem modo que simule o framework (LEI ZERO, GW-05). Pelas mensagens do GlintFx no bus, faltam:
+A janela, o laço principal, a entrada, o som e o desenho são do GlintFx, e a fatia escreve só a lógica do jogo, sem contorno, sem dublê e sem modo que simule o framework (LEI ZERO, GW-05). Em 23/12/2026 o líder fixou a ordem que o GlintFx é pedido a seguir: sorteio, teclado, texto, mapa, telas, som e selo, sem gerador provisório no jogo. Pelas mensagens do GlintFx no bus, faltam:
 
 | A fatia precisa de | Situação no GlintFx | Anotação |
 |---|---|---|
-| Teclado | fora da biblioteca em 10/12/2026; é o próximo passo da ordem dele, que avisa pelo bus quando entrar no `main` com uma marca | pedido ao GlintFx: falta que ele já conhece |
-| Mapa, passo e colisão | fora da biblioteca em 10/12/2026, depois do teclado na ordem dele; o formato e o leitor de mapa são dele | pedido ao GlintFx: falta que ele já conhece |
+| Teclado | fora da biblioteca; segue na trilha principal dele, a porta de entrada, que o sorteio em paralelo não para (resposta do GlintFx de 23/12/2026), e ele avisa pelo bus quando entrar no `main` com uma marca | pedido ao GlintFx: falta que ele já conhece |
+| Mapa, passo e colisão | fora da biblioteca; vale a onda W11a dele, depois dos controles da janela e da entrada, sem data. O leitor de mapa recebe os bytes já na memória, e o jogo abre o pacote selado. As consultas de passo, visão e caminho ainda não existem, só planejadas como núcleo puro (respostas do GlintFx de 23/12/2026). Os mapas da fatia esperam o editor de mapas completo, com janela (decisão do líder de 23/12/2026) | pedido ao GlintFx: respondido; sem contorno do GlintFx nem do editor de mapas |
 | Texto na tela | fora da biblioteca em 10/12/2026, sem ordem | pedido ao GlintFx: falta que ele já conhece |
-| Som, para os efeitos e o ambiente | fora da biblioteca em 10/12/2026, sem ordem | pedido ao GlintFx: falta que ele já conhece |
+| Som, para os efeitos e o ambiente | fora da biblioteca; não há leitor de som, e o dele (`AUD-DECODE`, onda W11d) está pendente de desenho, sem formato decidido nem entrada na memória (resposta do GlintFx de 23/12/2026) | pedido ao GlintFx: falta que ele já conhece; decidir a entrada na memória antes de o pacote selado contar com som |
 | Tradução de marcação de tela, para a tela de luta, o registro de pistas e o menu de save | ainda não existe, e até lá nenhuma interface se escreve (GW-27) | pedido ao GlintFx: vai com o uso real quando a fatia esbarrar |
-| Gerador de sorteio, para a mira, a variância e o replay | ainda não existe e vem numa onda futura dele (`docs/decisoes-do-lider.md`, linha 44) | pedido ao GlintFx: respondido |
+| Gerador de sorteio, para a mira, a variância e o replay | ainda não existe, sem cabeçalho nem código; começou em 23/12/2026 como trilha paralela dele (onda W9-D), sem data (resposta do GlintFx de 23/12/2026) | pedido ao GlintFx: respondido; primeiro da ordem |
 | Selo do envelope do save | sem data (`E1`) | pedido ao GlintFx: respondido |
 | Luz com volume sobre o sprite, para a arte final (a sombra no chão já existe na v0.12.0.2, resposta do GlintFx de 22/12/2026) | pedida em 01/09/2026, aceita lá como `R2D-SPRITE-SHADE`, sem data (`P6`) | pedido ao GlintFx: aceito |
 
 Cada pedido com o uso real da fatia vai pelo bus quando o código esbarrar na falta, nunca por antecipação (GW-07), e sem classificar prioridade.
 
-**O que se escreve antes do GlintFx:** as regras puras, em TDD estrito, sem cabeçalho do framework (GW-05, GW-06). A dedução da investigação e o enigma dos três circuitos não precisam de sorteio, de cifra nem de tela. A parte da luta que sorteia espera o gerador (GW-17), o save em disco espera o selo (GW-25), e a fatia jogável espera a tela. A ordem de execução vive no `TODO.md`.
+**O que se escreve antes do GlintFx:** as regras puras, em TDD estrito, sem cabeçalho do framework (GW-05, GW-06). A dedução da investigação e o enigma dos três circuitos não precisam de sorteio, de cifra nem de tela. A parte da luta que sorteia espera o gerador (GW-17), o save em disco espera o selo (GW-25), e a fatia jogável espera a tela. A ordem de execução vive no `TODO.md`, recortada pela missão de abertura nos itens `MA1` a `MA6` (decisão do líder de 23/12/2026).
 
 ## 8. Trade-offs aceitos
 
@@ -131,6 +134,7 @@ Cada pedido com o uso real da fatia vai pelo bus quando o código esbarrar na fa
 
 1. **A fatia depende de três faltas do GlintFx sem data:** a tela, o sorteio e a cifra. Mitigação: escrever já as regras puras da fatia, mandar cada pedido com o uso real quando o código esbarrar e nunca contornar.
 2. **A contradição sobre o gatilho da morte no Médio e a falta do Hospital no `PLACES.md` travam a regra de morte (GW-13).** Mitigação: levar as pendências 2 e 3 ao líder antes da onda que escreve essa regra.
+3. **Os mapas da fatia dependem de dois projetos sem data, um depois do outro:** o editor de mapas, que ainda não existe como programa, e o leitor de mapa do GlintFx. O líder decidiu em 23/12/2026 que os mapas esperam o editor completo, com janela, e que o repositório do editor de mapas fecha. Mitigação: escrever já a regra de exploração sobre o mapa montado à mão nos testes (`MA4`), sem contornar o GlintFx nem o editor de mapas.
 
 ## 10. Porte por etapa
 
@@ -176,7 +180,7 @@ O alinhamento de cada documento é trabalho do `TODO.md`; esta tabela só regist
 
 | Onde | O que diz | Contra |
 |---|---|---|
-| `docs/design/mecanicas/modos-morte.md:22` (§1), `docs/design/pillars.md:141` | a morte do Médio dispara com o Gus a 0 de HP | `docs/design/mecanicas/economia.md:128`: o modo seguro só em wipe real, com a party toda incapacitada (pendência 2) |
+| `docs/design/mecanicas/modos-morte.md:22` (§1), `docs/design/pillars.md:141` | a morte do Médio dispara com o Gus a 0 de HP | `docs/design/mecanicas/economia.md:144`: o modo seguro só em wipe real, com a party toda incapacitada (pendência 2) |
 | `PLACES.md` | não tem entrada para o Hospital | `docs/design/mecanicas/modos-morte.md:22` e `docs/design/mecanicas/economia.md` §3.3 acordam o Gus no Hospital (pendência 3) |
 | `docs/design/mecanicas/combat.md:968` | o slice leva o catálogo inteiro de ambientes, por decisão do criador | a decisão de 07/12 não traz ambientes (pendência 6) |
 | `PLACES.md:79` | a descida sul dos Distritos Inferiores vai ao portão da Periferia | `docs/design/gus-abertura.md:286`: a descida sul vai aos Dutos Infernais; a conferir se é a mesma descida |
@@ -193,4 +197,4 @@ O alinhamento de cada documento é trabalho do `TODO.md`; esta tabela só regist
 
 ---
 
-**Última revisão:** 23/12/2026. Página criada pelo item `D69`, a partir da decisão do líder de 07/12/2026 sobre a primeira fatia jogável.
+**Última revisão:** 23/12/2026: ponteiro do modo seguro em `economia.md` realinhado. Página criada pelo item `D69`, a partir da decisão do líder de 07/12/2026 sobre a primeira fatia jogável.

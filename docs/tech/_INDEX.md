@@ -43,4 +43,4 @@ o código do GusWorld nasce do zero, sempre assentado sobre o GlintFx (LEI ZERO,
   dificuldade, IA de aliados, autobattle, e o bloco inteiro de anti-degeneração); trazida pelo
   próprio líder do `gusworld_legacy` em 25/08/2026, verbatim, ainda sem reconferência contra as leis
   vigentes. Cita arquivo de código do projeto anterior que não existe aqui (GW-01).
-- `adr/` — **13 ADRs vivos**, numerados `001` a `025` com **doze números aposentados** que não se reaproveitam; a lista dos aposentados está em `adr/_INDEX.md`.
+- `adr/` — **16 ADRs vivos**, numerados `001` a `028` com **doze números aposentados** que não se reaproveitam; a lista dos aposentados está em `adr/_INDEX.md`.

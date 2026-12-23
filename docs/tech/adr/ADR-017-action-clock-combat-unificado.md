@@ -25,11 +25,10 @@ Cada personagem exibe, **sobre a cabeça**, uma **barra de carga** (fração = q
 - **CARREGANDO:** LED **verde escuro** (apagado) + um **pontinho branco** de brilho especular (parece LED físico desligado pegando luz ambiente).
 É a leitura "quem posso escolher AGORA" por-personagem; complementa a fila/clock visível (`battle-screen.md D4`). Entra no **cutover/battle-screen** (o build isolado do ActionClock é só lógica).
 
-**Ancoragem = HOST-DRAWN (render2d), decisão do líder 2026-07-16 pós-parecer do glintfx (bus, thread `combate-action-clock`):**
-- **Host-drawn, não glintfx.** O host é dono da câmera/projeção/posição do sprite na arena; ancorar via glintfx só adicionaria um round-trip `set_property` por-frame (lookup por string ~1.3µs/chamada × N atores) sem eliminar o world→screen. Quad com fill proporcional + LED de 2 estados é arte trivial no pipeline de sprite que já existe. **Não precisa de nada do glintfx pra isso.**
-- **SEMPRE VISÍVEL (always-on-top, ignora depth-test) [decisão do líder].** A função é gameplay-legibilidade ("quem posso escolher AGORA"); não pode sumir atrás de geometria/personagem no meio da luta (convenção de health-bar). _(Rejeitado: LED world-space que oclui como sprite — mais imersivo, mas arrisca perder a leitura num momento ruim.)_
-- **Brilho = pontinho especular MANUAL host-drawn [decisão do líder], não glow RCSS.** Mantém o "verde vivo aceso / verde escuro apagado + pontinho branco especular" já especificado. _(Rejeitado: glow real via `filter: drop-shadow` do glintfx — obrigaria o LED a X-ray e criaria dependência cross-camada; se um dia quiser mais brilho, um quad pré-blurado no render2d resolve host-drawn, preservando oclusão e sem depender da lib.)_
-Viável: confirmado (glintfx mediu perf e oclusão antes de recomendar).
+**Quem desenha: o GlintFx**, chamado de `present/`, que lhe entrega a fração lida do relógio e o estado de pronto; o jogo não desenha nada por conta própria (LEI ZERO, GW-05). Valem as decisões de produto do líder de 16/07/2026:
+- **SEMPRE VISÍVEL (por cima de tudo, sem teste de profundidade) [decisão do líder].** A função é legibilidade de jogo ("quem posso escolher AGORA"); não pode sumir atrás de geometria ou de personagem no meio da luta (convenção de barra de vida). _(Rejeitado: LED no espaço do mundo, que se esconde como sprite; mais imersivo, mas arrisca perder a leitura num momento ruim.)_
+- **Brilho = pontinho especular feito à mão [decisão do líder], não brilho por filtro.** Mantém o "verde vivo aceso / verde escuro apagado + pontinho branco especular" já especificado. _(Rejeitado: brilho real por filtro do GlintFx.)_
+O que faltar no GlintFx para isso vai pelo bus quando `present/` esbarrar na falta (GW-07). Ancoragem alinhada à LEI ZERO em 23/12/2026 (revisão técnica do CTO, parte 2, B.6).
 
 ## Alinhamento de 22/12/2026 (emenda do software-architect)
 

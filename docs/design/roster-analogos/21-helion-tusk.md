@@ -190,7 +190,7 @@ Um único fragmento velado liga o sítio (a Montadora Confluência, e por extens
 
 ### Rewards (economy-designer, já aprovado; referência, detalhe completo vai pra `economia.md` §7.9 em etapa à parte)
 
-Dinheiro por dificuldade em escada numérica canônica, mesmo peso relativo: **Fácil 610 / Médio 377 / Difícil 233 / Hardcore 144 cr** (Hardcore reseta, save isolado). Bancada de terceiro: pedágio de **13cr fixo** (as 3 estações da party seguem grátis). A **rede de 5 bancadas do Tusk** (1 Montadora Confluência + 4 frentes do consórcio) é **grátis pra sempre**, com 2 menções plantadas cedo no jogo.
+Dinheiro: **377 cr**, igual em todos os modos de dificuldade (decisão do líder de 23/12/2026, `economia.md` §2.1; Hardcore reseta, save isolado). Bancada de terceiro: pedágio de **13cr fixo** (as 3 estações da party seguem grátis). A **rede de 5 bancadas do Tusk** (1 Montadora Confluência + 4 frentes do consórcio) é **grátis pra sempre**, com 2 menções plantadas cedo no jogo.
 
 ### Nomes pendentes de aprovação (RESOLVIDO 2026-07-12)
 

@@ -10,6 +10,28 @@
 
 ---
 
+## Exceções do GusWorld: leia antes do resto
+
+Decisão do líder de 23/12/2026 (revisão técnica do CTO, ponto 3): esta página diz o que deste manual não vale no GusWorld e qual lei ou registro de decisão manda no lugar; o corpo do manual não muda. Toda ordem de serviço de código cita esta página. Onde uma seção diverge do [GODS_LAWS.md](GODS_LAWS.md), vale a lei, mesmo fora desta lista.
+
+| Onde no manual | O que não vale no GusWorld | O que manda no lugar |
+|---|---|---|
+| Cabeçalho, T15.1, T15.3 e T15.4 | Python, Rust e Node/TypeScript | o jogo é só C++23 (GW-03); ferramenta de apoio ao build que não vai ao jogador fica fora dessa proibição |
+| T1 | Google Test | harness de teste próprio e mínimo, sem framework de terceiro (`docs/tech/adr/ADR-025-harness-teste-proprio-minimo.md`), em TDD estrito, vermelho e depois verde (GW-19) |
+| T8 | `trufflehog` | a busca de segredo do CI é o `gitleaks`, sobre o histórico inteiro (GW-19, portão 4) |
+| T10 | SQL injection | o jogo não tem banco de dados |
+| T12 | o conjunto de ferramentas e a consulta direta a NVD e OSV | a varredura de CVE do CI (`.github/workflows/cve.yml`), com `grype` e `trivy`; a conferência do OSV é limite declarado |
+| T14, "dumps binários" | formato de dump como fonte de verdade | não há formato de dump próprio: estados se comparam pelos bytes do save, e a luta, pela lista de acontecimentos (`docs/tech/adr/ADR-028-contrato-tecnico-das-regras.md`, ponto 8) |
+| T15.0 | contêiner de CI capado, portão de memória e comandos de instalação | teste sem janela roda na máquina, pela fila de trabalho pesado e com os limites da L-11 global, e teste com janela, teclado ou foco roda isolado, nunca na sessão do líder (GW-35); instalar qualquer pacote pede o líder antes (GW-28) |
+| T15.2 | `scripts/preci.sh`, a pasta `src/` e as flags do exemplo | o espelho local do CI é `tools/ci/local/mirror.sh`; o build é `cmake -S . -B <dir> -G Ninja -DGUSWORLD_WERROR=ON`, e as flags moram em `cmake/GusworldCompileOptions.cmake` |
+| T15.5 | gancho `pre-push` | os ganchos do projeto são `commit-msg` e `pre-commit`, instalados por `tools/git-hooks/install.py` |
+| T15, "Limitação" | fixar a imagem do CI por digest | toda imagem do CI acompanha `:latest`, sem pino, com o custo aceito (GW-09) |
+| A2 | o critério "API em widget, SQL em domínio" | dependência só para baixo entre as cinco camadas e o GlintFx só em `present/`, conferidos pelos portões de camada e de direção (GW-17) |
+| A3 | UI/UX e acessibilidade agora | espera a camada `present/`, que só nasce com o GlintFx (GW-06, GW-27) |
+| Índice | as seções T3, T5, T6, T7, T9, T11, A1 e A4 a A9, "Classificação de Problemas" e "Formato de Patch" | não existem neste arquivo; a cobertura não tem meta numérica (GW-19) |
+
+---
+
 ## Índice
 
 1. [Pré-requisitos e Instalação](#1-pré-requisitos-e-instalação)

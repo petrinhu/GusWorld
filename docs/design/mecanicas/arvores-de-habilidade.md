@@ -59,7 +59,7 @@ Os 7 de examinar são dois nós em cada limiar e um no Scan do campo. O Gus usa 
 
 - **`ap`:** com o ponto, uma ação de 2 AP não tira mais a terceira ação do turno, e cabem duas ações de 2 AP com mais uma; o personagem continua fazendo até três ações. O 5 é o número da sequência depois do 3. O nó pede que o teto de três ações vire parâmetro próprio (`MAX_ACOES_POR_VEZ`, com o valor da decisão do líder), hoje derivado do AP (`combat.md`, linha 255), e a tela passa a mostrar AP e ações separados.
 - **Limiares:** cada nó desce o limiar um degrau na sequência, e os dois nós do mesmo tier valem em qualquer ordem. O limiar continua por tipo: cada tipo novo recomeça com o Scan a 1 AP (`knowledge-progression.md`, linha 126). O nó vale para quem o tem: é o Scan daquele personagem que fica passivo mais cedo.
-- **`scan_campo`:** o 0 é o primeiro termo da sequência. O nó vale só para o Scan do campo; o Scan do alvo segue a 1 AP até o limiar do tipo. Se um Scan de 0 AP ocupa uma das três ações é a pergunta do conflito 11.
+- **`scan_campo`:** o 0 é o primeiro termo da sequência. O nó vale só para o Scan do campo; o Scan do alvo segue a 1 AP até o limiar do tipo. Se um Scan de 0 AP ocupa uma das três ações é a pergunta do conflito 10.
 - **Partida fora da sequência:** quatro nós partem de número que já existe fora dela, o 4 da mão do Bento, da Erynin-Ferrugem e da Ondha-Fratura, e o 6 do limiar da elite. O degrau vai ao vizinho real, o 5 nos quatro casos, e anda um só, menos que o degrau entre dois termos. O líder confirma esses quatro (decisão 1).
 - **`dur_<carta>`:** o degrau soma por cima da base da carta, que não muda; isso inclui a Erynin-Infecção, marcada CANON (`cartas-comuns-statlines.md`, linha 45). Pelo acréscimo absoluto, o degrau que parte de 3 é o maior entre os nós de duração: dá dois turnos ou ticks a mais, onde os outros dão um (risco 9). Pela proporção, o maior é o de 1 para 2, que dobra a duração do Stun e do Disrupt (riscos 1 e 2).
 
@@ -171,10 +171,10 @@ Os 7 de examinar são dois nós em cada limiar e um no Scan do campo. O Gus usa 
 |---|---|---|---|---|---|---|---|---|
 | XP acumulada, em unidades U | 1 //PLAYTEST | 2 //PLAYTEST | 3 //PLAYTEST | 5 //PLAYTEST | 8 //PLAYTEST | 13 //PLAYTEST | 21 //PLAYTEST | 34 //PLAYTEST |
 
-- **U** fica sem valor, porque o `base_xp` da fórmula também não tem valor no canon; o `D14` fixa U para o membro ativo ficar um pouco à frente do piso durante a campanha, no Médio.
+- **U** sai da folha de orçamento da campanha (`economia.md` §2.3), antes do código da economia, com o alvo de que quem enfrenta cada tipo até o teto feche a árvore ao entrar na última área; o `base_xp` da fórmula segue sem valor no canon. A XP só adianta os pontos da árvore e some da tela quando a árvore fecha (decisões do líder de 23/12/2026).
 - **Piso por marco.** Em cada marco designado da história, o piso dos sete sobe 1 //PLAYTEST ponto, fora da party inclusive, até chegar aos 8 no último marco designado, antes da luta final. Os pontos de cada personagem são o maior valor entre o piso e os pontos por XP. É o "boost narrativo offscreen" do Pillar 3 ("não defasa"), entregue em pontos e não em XP: a XP só compra a árvore, porque o jogo não tem nível (`combat.md`, linha 838).
-- **Garantia:** o piso entrega os 8 pontos em qualquer dificuldade, inclusive no Hardcore, que tem o menor teto por tipo (`economia.md`, linhas 109 a 114). A XP adianta, mas nunca é a única porta.
-- **Sem crédito:** o ponto nunca se compra com crédito (renda fixa por luta, `economia.md`, linha 105, e a doutrina do comedimento).
+- **Garantia:** o piso entrega os 8 pontos em qualquer dificuldade, inclusive no Hardcore, que tem o menor teto por tipo (`economia.md`, linhas 101 a 106). A XP adianta, mas nunca é a única porta.
+- **Sem crédito:** o ponto nunca se compra com crédito (renda fixa por luta, `economia.md`, linha 97, e a doutrina do comedimento).
 - Os marcos designados são escolha do `narrative-designer` com o `game-producer`, a ratificar pelo líder; os candidatos naturais são os marcos de capítulo de `economia.md`, linha 82.
 
 ## 8. Riscos de degeneração
@@ -231,14 +231,14 @@ Os 7 de examinar são dois nós em cada limiar e um no Scan do campo. O Gus usa 
 1. `combat.md`, linha 255 (as três ações saem dos 3 AP) e linhas 35 e 253 (o AP cresce pela árvore), contra `docs/decisoes-do-lider.md`, linha 28 (até três ações por vez): AP a mais pede o teto de ações como número próprio.
 2. `combat.md`, linhas 310 e 312 (a Tavus-Overclock devolve AP no turno), contra as três ações: o AP devolvido fica sem ação onde caber, ou vira quarta ação.
 3. `combat.md`, linha 21 (`Scanear`) (o Scan passa pelos Óculos e pela Matriz, o triângulo só do Gus, `cartas-technomagik.md`, linha 312, e há companheiros sem hardware, `docs/design/pillars.md`, linha 97), contra `battle-screen.md`, linha 152 (todo membro tem Scan e Gambito no menu).
-4. `deck-mao-sistema.md`, linha 128 (toolkit de cerca de sete cartas), contra `cartas-comuns-statlines.md`, linha 21 (seis por família): com seis, o teto da linha 130 é igual à base.
+4. `deck-mao-sistema.md`, linha 130: com as seis comuns por família (`cartas-comuns-statlines.md`, linha 21),
+   o teto do stat mental, o toolkit menos 1, é 5, igual à base da linha 128.
 5. `deck-mao-sistema.md`, linhas 30 e 130 (a mão cresce pelo hardware e por um stat mental), contra o nó de mão; o stat mental não está nas statlines (`combat.md`, seção "Contratos de dados"). A decisão do líder de 23/12/2026 (`deck-mao-sistema.md`, linha 30) faz as cinco comuns do Gus crescerem pela árvore e pelo equipamento, contra a decisão 6 (só o Bento tem nó de mão, e a árvore é a única fonte de mão a mais): decisão pendente do líder.
 6. `docs/design/pillars.md`, linha 101 ("conforme arquétipo"), contra `docs/decisoes-do-lider.md`, linha 39 ("pelo perfil").
 7. `docs/design/pillars.md`, linha 103 (fora da party, XP automático), contra `economia.md`, linha 82 (o marco rende só crédito); a seção 7 concilia pelo piso.
 8. `combat.md`, linha 934 (a árvore cresce AP e Scan passivo) é mais estreita que as quatro alavancas da decisão.
 9. `docs/decisoes-do-lider.md`, linha 39: a coluna de onde a decisão vive aponta só para `docs/design/pillars.md`.
-10. `knowledge-progression.md`, linha 36 (limiar do comum, 8), contra `economia.md`, linha 114 (teto candidato do Hardcore, 5) e `knowledge-progression.md`, linha 53 (acima do teto zera o Eixo B): se o `KnowledgeKills` também parar no teto, o Scan passivo contra o comum nunca ativa no Hardcore sem a árvore.
-11. `knowledge-progression.md`, linha 149 (o Scan passivo custa 0 AP), contra as três ações: não está escrito se o Scan de 0 AP ocupa uma delas.
-12. `cartas-comuns-statlines.md`, linha 70: a Ondhesse-Blindagem não declara a duração do Shield, que expira por `Duration` (`combat.md` §9, regra de expiração por `Duration`).
-13. `combat.md`, linha 310, chama a carta de Tavus-Overclock, e `cartas-comuns-statlines.md`, linha 37, de Tavusa-Overclock, o prefixo das outras cinco elétricas; este arquivo usa a forma do combate.
-14. Lacunas, não contradições: nenhuma regra contra trava de Stun em `docs/design`; nenhum perfil Big Five do Gus em `docs/narrative/characters/bfp/`, e a ficha dele (`docs/narrative/characters/gus.md`) não traz um; e as duas lacunas registradas na decisão 4.
+10. `knowledge-progression.md`, linha 149 (o Scan passivo custa 0 AP), contra as três ações: não está escrito se o Scan de 0 AP ocupa uma delas.
+11. `cartas-comuns-statlines.md`, linha 70: a Ondhesse-Blindagem não declara a duração do Shield, que expira por `Duration` (`combat.md` §9, regra de expiração por `Duration`).
+12. `combat.md`, linha 310, chama a carta de Tavus-Overclock, e `cartas-comuns-statlines.md`, linha 37, de Tavusa-Overclock, o prefixo das outras cinco elétricas; este arquivo usa a forma do combate.
+13. Lacunas, não contradições: nenhuma regra contra trava de Stun em `docs/design`; nenhum perfil Big Five do Gus em `docs/narrative/characters/bfp/`, e a ficha dele (`docs/narrative/characters/gus.md`) não traz um; e as duas lacunas registradas na decisão 4.

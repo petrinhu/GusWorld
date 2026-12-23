@@ -18,7 +18,7 @@
 - **Comuns NÃO passam pelo executor techMagic (ADR-016)**, isso é exclusivo de ESPECIAL/SUPER. Comuns usam o record-base de carta (`combat.md §7`, `StatusApplied`) + a fórmula divisiva §11 + `StatusId` já existentes. **Zero EffectKind novo.**
 - Curva **mana→power: 1→3, 2→5, 3→8** (canon §2.2/§11).
 - Status por família só os 2 canônicos de `combat.md §6`. Identidade não-sobreposta (anti feature-creep).
-- Template de 6 arquétipos por família (30 comuns).
+- Template de 6 arquétipos por família (30 comuns). As cinco comuns da primeira fatia (`cartas/_INDEX.md`) entram nas trinta, na mesma curva, e não são cartas a mais (decisão do líder de 23/12/2026); as quatro de dano ocupam a vaga de Golpe+status da família, com força 5.
 
 ## Decisões do líder 2026-07-16 (ajustes sobre a proposta)
 - **Finalizador-sinérgico = OPÇÃO A (extensão de engine):** campo `SynergyStatus` no record da comum + checagem no `resolve_use_card` (generaliza o `multExpose` que já existe só pro Expose) → `+40%` dano se o alvo já tem o status da família. NÃO é EffectKind novo, mas é engine além de dados → **item CARTAS-COMUNS-ENGINE (SynergyStatus)**.
@@ -143,7 +143,7 @@ A outra linguagem da ficha (`CHARS.md`, linha 32) também compila rápido, entã
 3. **Cobertura mais Blindagem:** dois Shields no mesmo aliado, que somam (decisão do líder de 23/12/2026, `combat.md` §9). O estudo da mira mostrou que a defesa total trava a luta (`analise-mira-resultados.md`, Colateral 1). Medir a duração das lutas com as duas na mão.
 4. **Desmonte:** medir se "desmonto agora ou deixo atirar" acontece de verdade ou se o jogador faz sempre o mesmo (o mesmo teste do Rimin-Exploit, watchlist 5). Plantar e desmontar no mesmo turno cabe nas três ações por vez (`combat.md` §3) quando a bateria paga as duas cartas, e entrega a torre inteira de uma vez: medir se essa sequência vira a jogada fixa.
 5. **Torre contra o elite:** a torre passa pela Def 14, mas não ganha a fraqueza (família `Universal`). Contra o Daemon-Guard, uma carta elétrica de mana 2 do Gus ou do Cauã rende, em média, mais numa vez só do que a torre em três tiros. O elite cair só por carta é de propósito (decisão do líder de 23/12/2026).
-6. **Explosão contra o elite:** o Daemon-Guard (Atk 21) tira 16 da torre (Def 5, vida 13) e a derruba num golpe; se isso vem antes do primeiro tiro, a pesada explode com força 13 em cada vivo dos dois lados (`combat.md` §21): 39 na party de três contra 13 no elite, se a explosão não passar pela Def. Medir quanto isso pesa contra o Gus.
+6. **Explosão contra o elite:** o Daemon-Guard (Atk 21) tira 16 da torre (Def 5, vida 21, decisão do Gus Dragon de 23/12/2026, `combat.md` §21); ela aguenta um golpe e cai no segundo. Se a pesada atirou uma vez antes de cair, explode com força 8 em cada vivo dos dois lados: 24 na party de três contra 8 no elite; se não atirou, explode com força 13: 39 contra 13, se a explosão não passar pela Def. Medir quanto isso pesa contra o Gus.
 
 ### A torre na luta
 

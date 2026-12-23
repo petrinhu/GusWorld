@@ -5,13 +5,13 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # `tesla`
 
-**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 25/08/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
+**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 23/12/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
 
 Dado completo em [`resources/cards/tesla.gw.card`](../../../../resources/cards/tesla.gw.card).
 
 ## Ficha rápida
 
-Família **Elétrico** · categoria **Ativa** · especial · mana 6 · poder-base 8 · 1×/batalha.
+Família **Elétrico** · categoria **Ativa** · especial · mana 5 (decisão do líder de 23/12/2026) · poder-base 8 · 1×/batalha.
 
 ## Como funciona
 

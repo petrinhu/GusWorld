@@ -62,7 +62,7 @@ uma saída.
 
 Análise de coerência da economia atual contra esta doutrina, tabela de escalonamento de mira por
 tier de periculosidade, e seeds de entrega narrativa: ver `proposta-economia-comedimento.md`
-(PROPOSTA, não canon; pendente de aprovação item a item do líder).
+(PROPOSTA, não canon; cada mecanismo é aprovado ou cortado pelo líder, item a item, antes do código da economia, decisão do líder de 23/12/2026).
 
 ---
 
@@ -77,43 +77,43 @@ tier de periculosidade, e seeds de entrega narrativa: ver `proposta-economia-com
 
 | Source | Valor | Anti-grind |
 |---|---|---|
-| Encontro vencido (inimigo comum) | **8 cr fixos por luta**, do começo ao fim do jogo (renda fixa, §2.2; sem `mult(zona)`) | teto de vitórias por tipo e dificuldade (§2.2); depois do teto o encontro se resolve sozinho e rende só o básico |
-| Baú / terminal hackeado | **13–34 cr** (fixo por achado) | curatorado, não farmável |
+| Encontro vencido (inimigo comum) | **8 cr fixos por luta**, do começo ao fim do jogo (renda fixa, §2.2; sem `mult(zona)`) | no encontro repetível, teto de vitórias por tipo e dificuldade (§2.2); depois do teto o encontro se resolve sozinho e paga zero, e só abate 3 cr da dívida do Hospital, se houver (decisões do líder de 23/12/2026) |
+| Achado (objeto para vender) | achado pequeno: **13 a 34 cr** de preço de venda; objeto grande de masmorra: **55 / 89 / 144 cr**; preço igual em qualquer loja (decisão do líder de 23/12/2026) | o achado é sempre objeto para vender, nunca crédito direto (`mini-mapa.md` §0.1); curatorado, não farmável |
 | Marco narrativo (beat de capítulo) | **55 / 89 / 144 cr** | sequência recorrente; determinístico; não repetível |
+| Luta marcada no mapa (história, masmorra) | inimigo comum **8 cr**; elite **34 cr**; mini-chefe **55 cr**; chefe pelo marco da história, linha acima (decisão do líder de 23/12/2026) | sempre paga, fora do teto por tipo (§2.2) |
 
 ### §2.1 Recompensa de missão-capstone (Helion Tusk)
 
-**Status:** aprovado pelo criador (2026-07-12). Cross-ref: [`21-helion-tusk.md`](../roster-analogos/21-helion-tusk.md) §"Rewards".
+**Status:** aprovado pelo criador (2026-07-12); valor igual em todos os modos pela decisão do líder de 23/12/2026. Cross-ref: [`21-helion-tusk.md`](../roster-analogos/21-helion-tusk.md) §"Rewards".
 
-A missão-capstone do Helion Tusk (a carta 21, "A Carta Perdida de Tusk") paga um crédito de conclusão que ESCALA por dificuldade, em escada φ/Fibonacci, mantendo o MESMO peso relativo entre modos:
+A missão-capstone do Helion Tusk (a carta 21, "A Carta Perdida de Tusk") paga um crédito de conclusão de **377 cr**, igual em todos os modos de dificuldade (decisão do líder de 23/12/2026: o prêmio grande não varia por modo).
 
-| Dificuldade | Crédito |
-|---|---|
-| Fácil | **610 cr** |
-| Médio | **377 cr** |
-| Difícil | **233 cr** |
-| Hardcore | **144 cr** |
-
-- **Razão ~62% entre vizinhos** (sequência Fibonacci/φ): a economia geral é mais magra no Difícil/Hardcore, então um número absoluto menor pesa igual à economia mais farta do Fácil — peso relativo idêntico em todo modo.
-- **Hardcore RESETA** (save isolado, canon `project_morte_dificuldade_canon` / `reference_save_crypto_v2`): os 144 cr não são rede de segurança, são troféu de uma corrida que pode terminar em permadeath.
-- **Precedente restrito:** é o 1º valor de crédito do jogo que varia por MODO de dificuldade em vez de por zona (a tabela acima varia por modo; o encontro comum deixou de variar por `mult(zona)` pela renda fixa de §2.2). Escopo travado à recompensa desta missão-capstone. NÃO gera ripple pra outros faucets (encontro, baú e marco narrativo não variam por modo).
+- **Hardcore RESETA** (save isolado, canon `project_morte_dificuldade_canon` / `reference_save_crypto_v2`): o prêmio não é rede de segurança, é troféu de uma corrida que pode terminar em permadeath.
 
 ### §2.2 Renda fixa por luta e teto por tipo de inimigo (decisões do líder, 07/12/2026 e 23/12/2026)
 
-**Status:** decisões do líder de 07/12/2026 (`docs/decisoes-do-lider.md` linhas 38 e 40) e de 23/12/2026. Os números por dificuldade são `//PLAYTEST`, saem da simulação (D14) e do playtest.
+**Status:** decisões do líder de 07/12/2026 (`docs/decisoes-do-lider.md` linhas 38 e 40) e de 23/12/2026. Os números por dificuldade são `//PLAYTEST`: entram pela folha de orçamento da campanha (§2.3) e se confirmam na simulação (D14) e no playtest.
 
-- **Renda fixa:** a vitória contra inimigo comum rende **8 cr** do começo ao fim do jogo, sem `mult(zona)`. O crédito poupado cedo mantém o valor (doutrina do comedimento, §0). A renda cresce só pelos prêmios de marco da história (§2) e pelos baús; as lutas do fim compensam em experiência e material, não em crédito. Os preços da loja não precisam inflar.
-- **Teto por tipo:** cada tipo de inimigo comum, elite e mini-chefe tem um teto de vitórias que rendem crédito, experiência e conhecimento (elite e mini-chefe por decisão do líder de 23/12/2026). O teto fica menor quanto maior a dificuldade. Contagem de vitórias = Fibonacci, pela régua numérica do projeto. O teto por tipo e por dificuldade é a única trava contra a repetição, também para o conhecimento (decisão do líder de 23/12/2026).
-- **Depois do teto:** o encontro ainda acontece e se resolve sozinho, sem abrir a tela de luta, como a vitória automática do selo Ouro, e rende só o básico: 3 cr mais a experiência básica (decisões do líder de 23/12/2026). A simulação (D14) confere se isso vira repetição lucrativa. Avançar rende; repetir não.
+- **Renda fixa:** a vitória contra inimigo comum rende **8 cr** do começo ao fim do jogo, sem `mult(zona)`. O crédito poupado cedo mantém o valor (doutrina do comedimento, §0). A renda cresce só pelos marcos da história, pelos prêmios das lutas marcadas e pela venda dos achados (§2). Os preços da loja não precisam inflar.
+- **Teto por tipo:** no encontro que pode se repetir à vontade, como o aleatório (`encontros-aleatorios.md`), cada tipo de inimigo tem um teto de vitórias que rendem crédito, experiência e conhecimento; a luta marcada no mapa, de história ou de masmorra, sempre paga (decisão do líder de 23/12/2026). O teto fica menor quanto maior a dificuldade. Contagem de vitórias = Fibonacci, pela régua numérica do projeto. O teto por tipo e por dificuldade é a única trava contra a repetição, também para o conhecimento (decisão do líder de 23/12/2026).
+- **Depois do teto:** o encontro ainda acontece e se resolve sozinho, sem abrir a tela de luta, como a vitória automática do selo Ouro, e paga zero crédito e zero experiência; enquanto o grupo deve ao Hospital, cada encontro desses abate 3 cr da dívida, e só da dívida: quitou, parou de pagar (decisões do líder de 23/12/2026). Avançar rende; repetir não.
 
-| Dificuldade | Teto de vitórias por tipo comum | Status |
+| Dificuldade | Teto de vitórias por tipo, no encontro repetível | Status |
 |---|---|---|
 | Fácil | `//PLAYTEST` | candidato de partida 21 (Fibonacci), a confirmar pela simulação |
 | Médio | `//PLAYTEST` | candidato de partida 13 (Fibonacci), a confirmar pela simulação |
 | Difícil | `//PLAYTEST` | candidato de partida 8 (Fibonacci), a confirmar pela simulação |
 | Hardcore | `//PLAYTEST` | candidato de partida 5 (Fibonacci), a confirmar pela simulação |
 
-Elite e mini-chefe: teto `//PLAYTEST`, sem candidato de partida.
+**Dificuldade e dinheiro** (decisão do líder de 23/12/2026): na economia de crédito, a dificuldade mexe no teto desta tabela; a capacidade da bateria (`cartas-numeros-proposta.md` §1a) e o prêmio grande (§2.1) são iguais em todos os modos, e nenhuma vantagem de conhecimento pede mais vitórias do que o teto do modo conta (`knowledge-progression.md` §2).
+
+### §2.3 Folha de orçamento da campanha (decisões do líder de 23/12/2026)
+
+- **Antes do código:** a folha de orçamento da campanha, área por área (o que entra, o que sai e o que sobra), fica pronta antes do código da economia (item `D7` do `TODO.md`); a ordem das ondas não muda.
+- **Meta:** o jogador comedido compra cerca de dois terços de tudo o que é opcional; o esbanjador, cerca de um terço.
+- **Tipos de inimigo:** no máximo 8 por área (`orcamento-de-conteudo.md`, seção 1.3), porque a renda das lutas cresce com o número de tipos.
+- **Número em tabela, regra congelada:** todo número da economia mora em tabela que se troca sem mexer nas regras; o que se congela agora são as regras, não os números.
+- **Entram pela folha:** a unidade de experiência (`arvores-de-habilidade.md` §7) e a recarga de bateria de base 8 (`cartas-numeros-proposta.md` §1b).
 
 ---
 
@@ -121,9 +121,8 @@ Elite e mini-chefe: teto `//PLAYTEST`, sem candidato de partida.
 
 ### 3.1 Cura paga (instantânea)
 - HP faltando: **1 cr por 3 HP** (arredonda pra cima). Quem apanhou pouco paga pouco.
-- Reativar companion incapacitado: **valor da sequência recorrente imediatamente acima do HP-máximo do companion** (`seq_acima(HP_max+ε)`)  
-  - HP-max 55 → custo **89 cr** · HP-max 34 → custo **55 cr**  
-  - "Multa" proporcional à força do companion. Consequência real, reversível.
+- Reativar incapacitado: **21 cr** por companheiro e **13 cr** para o Gus (decisão do líder de 23/12/2026). Consequência real, reversível.
+- **A queda de um nunca custa mais que a queda de todos** (decisão do líder de 23/12/2026): a conta de quem caiu nunca passa da cura da derrota total (§3.3).
 
 ### 3.2 Cura grátis (tempo diegético — NUNCA N encontros)
 - HP: recovery ao cruzar **1 beat narrativo** (nó de mapa / gate de área).
@@ -135,7 +134,7 @@ Elite e mini-chefe: teto `//PLAYTEST`, sem candidato de partida.
 **Status:** parâmetros ratificados pelo criador supremo (AskUserQuestion, 2026-06-24). Item de tabela de pendências: `ECONOMIA-HOSPITAL-DOC` (canonização formal do brainstorm economy-designer + criador de 2026-06-23).
 **Cross-ref:** [`battle-screen.md`](battle-screen.md) §3.1 (tela de resultado `BUILD FAILED` que corta pro Hospital), [`combat-flavor.md`](combat-flavor.md) §3b (acervo de frases de vitória/derrota/performance da tela de resultado), [`combat.md`](combat.md) §2.1 (HP de Gus = menor da party; Análise Preditiva absorve 1 golpe fatal por batalha) e §16 (`ActorIncapacitated` / `ActorDefeated` aciona este fluxo), e [`pillars.md`](../pillars.md) Pillar 4 (Prodígio de 11 anos: "Companions — imortais com incapacitação" — cura gratuita demora, cura paga é rápida — e "Game over": derrota de Gus na party nunca é reload puro no fluxo de wipe abaixo, é custo econômico via Hospital).
 
-A derrota NÃO é game-over e NÃO perde progresso: é um **custo econômico** (Pillar 4). O wipe corta pro Hospital, que cura pelo custo proporcional da §3.1 (1 cr / 3 HP) e reativa incapacitados pela §3.1 (multa da sequência numérica recorrente `seq_acima(HP_max)`). Se o jogador não tem crédito pra cura completa, ele **ESCOLHE** (anti-softlock, nunca trava):
+A derrota NÃO é game-over e NÃO perde progresso: é um **custo econômico** (Pillar 4). O wipe corta pro Hospital, que cura pelo custo proporcional da §3.1 (1 cr / 3 HP); a cura depois da derrota total já inclui as reativações, sem cobrança extra (decisão do líder de 23/12/2026). Se o jogador não tem crédito pra cura completa, ele **ESCOLHE** (anti-softlock, nunca trava):
 
 #### 3.3.1 Safe mode (grátis)
 
@@ -143,6 +142,7 @@ A derrota NÃO é game-over e NÃO perde progresso: é um **custo econômico** (
 - Como o HP de Gus é o menor da party (combat.md §2.1), o % incide sobre statlines desiguais e **preserva a hierarquia de fragilidade** (companion tanky revive com mais HP absoluto; Gus segue o mais frágil).
 - Sai capenga, mas SEM death-loop: a **Análise Preditiva** (combat.md §2.1, recarrega por batalha) cobre o próximo golpe fatal, garantindo um colchão.
 - **Só ofertado em wipe REAL** (party toda incapacitada). Nunca acionável voluntariamente estando vivo.
+- **Conta para o comedimento** (decisão do líder de 23/12/2026): o safe mode segue grátis e não deixa saldo negativo, mas acordar por ele por falta de crédito conta, no contador da doutrina do comedimento (§0; `proposta-economia-comedimento.md` §6.1), igual a contrair dívida.
 - **Anti-abuso (net-negativo sempre):** perder rende ~6 cr de "HP de mercado" (13% da party, ~18 HP, ~6 cr a 1 cr / 3 HP), mas custa o crédito do encontro (8 cr, §2.2) mais XP, loot e Knowledge, que NÃO são recebidos na derrota. Perder de propósito pra curar é sempre pior que curar pagando.
 
 #### 3.3.2 Cura completa a crédito (dívida)
@@ -159,7 +159,7 @@ Alternativa ao safe mode: sai com **cura completa**, devendo. Saldo fica NEGATIV
 | **Dívida total** | principal mais encargos (tetos próprios) | **~72 cr fixo** |
 
 - **Encargos são cobrança morta:** juros e multa aumentam o que se deve, mas NUNCA compram mais cura nem movem o cap. O Hospital só empresta até o cap do principal.
-- **Quitação automática:** o jogador escolhe o **plano** ao sair do Hospital (reajustável nas próximas saídas): **agressivo (62%** do crédito recebido vai pra dívida) / **médio (50%)** / **suave (38%)**; o resto fica livre pra jogar. Ordem de abate: **multa, depois juros, depois principal** (estanca a fonte de juros primeiro). Pior caso (~68 cr) quita em ~17 vitórias de 8 cr no plano médio (68 / (8 × 50%)): sempre quitável jogando normal.
+- **Quitação automática:** o jogador escolhe o **plano** ao sair do Hospital (reajustável nas próximas saídas): **agressivo (62%** do crédito recebido vai pra dívida) / **médio (50%)** / **suave (38%)**; o resto fica livre pra jogar. Ordem de abate: **multa, depois juros, depois principal** (estanca a fonte de juros primeiro). Pior caso (~72 cr) quita em ~18 vitórias de 8 cr no plano médio (72 / (8 × 50%)): sempre quitável jogando normal. Depois do teto por tipo, o encontro repetível abate 3 cr direto da dívida (§2.2).
 - **Bloqueia SÓ compras voluntárias** (loja / craft / itens). **NUNCA bloqueia o Hospital** (curar sempre disponível = anti-softlock; ao bater o cap, resta o safe mode grátis, que nunca trava).
 
 #### 3.3.3 Trava anti-bola-de-neve (regra dura)
@@ -242,7 +242,7 @@ Reforço do contrato de incentivo (canon em battle-screen.md §3.1):
 
 Todo faucet/sink deste documento tem sua contraparte: o Hospital (§3.3) é o **sink** da derrota; a vitória em combate é o **faucet** equivalente. A tela de resultado imprime `BUILD SUCCEEDED` / `exit 0` (frases do acervo em combat-flavor.md §3b) e concede:
 
-- **Crédito do encontro:** já quantificado em §2 e §2.2 (8 cr fixos por luta, até o teto por tipo).
+- **Crédito do encontro:** já quantificado em §2 e §2.2 (8 cr fixos por luta, até o teto por tipo no encontro repetível; prêmios das lutas marcadas no mapa em §2).
 - **XP, loot e Knowledge** (o selo do bestiário sobe — ver [`knowledge-progression.md`](knowledge-progression.md)) mais **mestria de carta** (+1 por uso, Pillar 1). Sistema de progressão paralelo à economia de crédito; não duplicado aqui.
 - **Métrica de build (turnos = "compile time"):** build **rápido** ganha rótulo de elogio (`blazing fast` / `clean build`, acervo em combat-flavor.md §3b) **mais bônus de eficiência de loot/XP**; build **lento** recebe rótulo **NEUTRO** (`Build complete` / `Compiled` / `Done` / `Finished`) — **nunca xinga o jogador**, só constata.
 - Este bônus de eficiência é o mesmo referenciado em §3.4.5 como o que o auto-resolve **nunca** alcança (reforça: lutar de verdade > pular > perder).
@@ -265,7 +265,7 @@ A derrota (§3.3) NUNCA anula os ganhos de vitórias anteriores — o wipe é um
 ## §5. Life Ampola
 
 - **Reativa** companion incapacitado (HP = `seq_inferior(HP_max / 2)` ao reativar).
-- **Craftável** (sistema de craft §7) **OU comprável** com crédito premium no Hospital.
+- **Craftável** (sistema de craft §7) **OU comprável** no Hospital, por um preço maior em crédito.
 - Não é drop curado — obtida por craft ou compra deliberada.
 
 ---
@@ -381,7 +381,7 @@ Curva **sigmoid** (GDD §5.4): efeito ×1.6 por salto, platô em T3 — sem powe
 
 ### 7.7 Custo de craft
 
-**Componentes OU crédito-premium** (mesmo modelo da Life Ampola): player decide entre coletar ingredientes ou pagar mais caro. Sem hard-stuck; sink adicional de crédito.
+**Componentes OU um preço maior em crédito** (mesmo modelo da Life Ampola): player decide entre coletar ingredientes ou pagar mais caro. Sem hard-stuck; sink adicional de crédito.
 
 ### 7.8 Ingredientes (18, distribuídos por família/zona)
 
@@ -441,7 +441,7 @@ Anti-grind: ingredientes raros/épicos vêm de Knowledge-gated drops (inimigos-m
 
 ---
 
-**Última revisão:** 23/12/2026: §2, §2.2 e §7.1 pelas decisões do líder de 23/12/2026. Revisão anterior: 2026-08-25, mesma data, mais uma rodada (§5.5 extraída inteira para
+**Última revisão:** 23/12/2026: §0.5, §2, §2.1, §2.2, §2.3, §3.1, §3.3 e §3.5 pelas decisões do líder de 23/12/2026 sobre a revisão da economia; pela mesma revisão, a dívida máxima de ~72 cr quitada em ~18 vitórias (§3.3.2) e o preço maior em crédito (§5, §7.7); antes, no mesmo dia, §2, §2.2 e §7.1. Revisão anterior: 2026-08-25, mesma data, mais uma rodada (§5.5 extraída inteira para
 `comidas-ingredientes-craft.md`, GW-33: economia de crédito e sistema de comida mudam por razão
 diferente; decisão do líder sobre a forma da extração, verbatim: "opcao um e deixe o ponteiro no
 economia.md para o novo arquivo". Nenhuma outra seção deste documento foi renumerada ou tocada;
@@ -489,8 +489,8 @@ comedimento: "quem é comedido sofre menos
 no final, o esbanjador sofre mais", canonizada pelo líder e escalonada por periculosidade do
 inimigo; régua de validação aplicável a toda mecânica de economia nova; auditoria de coerência e
 mapeamento de mira por tier derivados em `proposta-economia-comedimento.md`, ainda PROPOSTA).
-Revisão anterior: 2026-07-12 (adição §2.1 recompensa de missão-capstone Helion Tusk escalada por
-dificuldade + §7.9 pedágio de bancada de terceiro/rede grátis do Tusk; specs aprovadas pelo
+Revisão anterior: 2026-07-12 (adição §2.1 recompensa de missão-capstone Helion Tusk
+e §7.9 pedágio de bancada de terceiro/rede grátis do Tusk; specs aprovadas pelo
 criador, cross-ref `21-helion-tusk.md` §"Rewards"). Revisão anterior a essa: 2026-07-06
 (canonização `ECONOMIA-HOSPITAL-DOC`: cross-refs explícitos §3.3 + §3.5 vitória, sem números
 novos). Economia mínima = canon VS. Craft = spec F3-Alpha.

@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Índice das 26 cartas: 25 extraídas do projeto anterior e o Bastiat
 
-**Tipo Diátaxis:** Reference (índice). **Audiência:** quem procura uma carta específica ou quer o panorama das 26. **Last-reviewed:** 25/08/2026. **Owner:** `technical-writer`, sob a tarefa de extração de conhecimento do projeto anterior (GW-01, GODS_LAWS.md deste projeto).
+**Tipo Diátaxis:** Reference (índice). **Audiência:** quem procura uma carta específica ou quer o panorama das 26. **Last-reviewed:** 23/12/2026. **Owner:** `technical-writer`, sob a tarefa de extração de conhecimento do projeto anterior (GW-01, GODS_LAWS.md deste projeto).
 
 > Este é um **índice**, não um ensaio. Uma linha por carta, com o dado (`.gw.card`) e a prosa (`.md`) apontados — nunca o conteúdo deles repetido aqui (GW-30, GW-33: um documento por assunto, e um índice não é o lugar do assunto). Formato: lista de bullets, nunca tabela com coluna de status (contrato deste projeto para tabelas fora da tabela de pendências canônica).
 
@@ -13,9 +13,9 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 - **Pulso Elétrico** (`pulso_eletrico`) — Elétrico, dano + Stun curto. [dado](../../../../resources/cards/pulso_eletrico.gw.card) · [prosa](pulso_eletrico.md)
 - **Raiz Curativa** (`raiz_cura`) — Bioquímico, cura o próprio conjurador via Regen; não exclusiva (decisão do líder, 02/09/2026 — a Sylvesse-Religação, da proposta de 30 comuns, cura aliado). [dado](../../../../resources/cards/raiz_cura.gw.card) · [prosa](raiz_cura.md)
-- `eco_sonico` — Sônico, dano leve + Disrupt. Nome de exibição pt-br ainda sem entrada no catálogo. [dado](../../../../resources/cards/eco_sonico.gw.card) · [prosa](eco_sonico.md)
+- `eco_sonico`: Sônico, dano + Disrupt. Nome de exibição pt-br ainda sem entrada no catálogo. [dado](../../../../resources/cards/eco_sonico.gw.card) · [prosa](eco_sonico.md)
 - `fenda_criptica` — Criptográfico, dano + Expose. Nome de exibição pt-br ainda sem entrada no catálogo. [dado](../../../../resources/cards/fenda_criptica.gw.card) · [prosa](fenda_criptica.md)
-- `impacto_cinetico` — Cinético, o maior dano-base das 5 + Knockback. Nome de exibição pt-br ainda sem entrada no catálogo. [dado](../../../../resources/cards/impacto_cinetico.gw.card) · [prosa](impacto_cinetico.md)
+- `impacto_cinetico`: Cinético, dano + Knockback. Nome de exibição pt-br ainda sem entrada no catálogo. [dado](../../../../resources/cards/impacto_cinetico.gw.card) · [prosa](impacto_cinetico.md)
 
 ## As 21 cartas ESPECIAIS: os 20 mestres e o urandom
 

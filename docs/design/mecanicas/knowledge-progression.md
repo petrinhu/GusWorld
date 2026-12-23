@@ -28,14 +28,14 @@ aqui = a curva do Eixo A + o Scan passivo + a ponte entre os dois.
 ## 2. Kills por tier (Eixo A — proposta para ratificação)
 
 `varianceFactor = max(0.05, 0.30 × e^(-knowledgeKills × 0.10))` (combat.md §11, canônica). Crossover natural ~18 kills.
-A trava contra o farm é o teto de vitórias por tipo e dificuldade (economia.md §2.2), que vale para inimigo comum,
-elite e mini-chefe e é a única, também para o conhecimento (decisões do líder de 23/12/2026).
+A trava contra o farm é o teto de vitórias por tipo e dificuldade (economia.md §2.2), que vale só no encontro repetível
+e é a única, também para o conhecimento; a luta marcada no mapa fica fora do teto. Invariante: o limiar de cada vantagem de conhecimento, como o do Scan passivo, fica menor ou igual ao teto de vitórias que o modo conta; o número que fecha isso em cada modo sai da folha de orçamento, economia.md §2.3 (decisões do líder de 23/12/2026).
 
 | Tier | Kills p/ dominar (variância ±5%, "Vector mode") | Kills p/ Scan passivo | Brain (combat.md §13) |
 |---|---|---|---|
 | **Trash comum** | 30 (piso ±5% só assintótico; ver §5) | **8** (canon DA-1) | ScriptedBrain |
-| **Elite** | para no teto de vitórias do tipo (economia.md §2.2) | **6** (canon DA-1) | UtilityBrain |
-| **Mini-boss** | para no teto de vitórias do tipo (economia.md §2.2) | **3** (canon DA-1) | UtilityBrain |
+| **Elite** | limitado pelas aparições do tipo; no encontro repetível, para no teto do tipo (economia.md §2.2) | **6** (canon DA-1) | UtilityBrain |
+| **Mini-boss** | limitado pelas aparições do tipo; no encontro repetível, para no teto do tipo (economia.md §2.2) | **3** (canon DA-1) | UtilityBrain |
 | **Boss** | sempre ±30% (kill único) | nunca (1 encontro) | UtilityBrain (+Perlin = Patch-Zero) |
 
 Leitura de design: nenhum tipo se "resolve" à base de repetição além do teto, porque depois dele o encontro
@@ -50,7 +50,7 @@ se resolve sozinho, sem tela de luta. Isto protege Pillar 1 (a curva não vira p
 | Derrotar o inimigo em combate | **+1** | observação completa do padrão do início ao fim |
 | Fugir do combate (Flee, combat.md §14) | **0** | não observou o ciclo completo; sem aprendizado |
 | Scan do tipo (1 AP, combat.md §12) | **0** (DA-2 canon) | Scan revela dado; kill = ciclo completo em combate. KnowledgeKills continua int. |
-| Vitória contra o mesmo tipo acima do teto por dificuldade (economia.md §2.2) | **0 Knowledge categorial** (Eixo B); o encontro se resolve sozinho e rende só o básico | knowledge-gates.md §8 (anti-grind: bestiary cap dá zero); decisões do líder de 07/12/2026 e de 23/12/2026 |
+| Vitória contra o mesmo tipo acima do teto por dificuldade (economia.md §2.2) | **0 Knowledge categorial** (Eixo B); o encontro repetível se resolve sozinho e paga zero crédito e zero XP, e só abate 3 cr da dívida do Hospital, se houver | knowledge-gates.md §8 (anti-grind: bestiary cap dá zero); decisões do líder de 07/12/2026 e de 23/12/2026 |
 
 Nota: a variância (Eixo A) continua a decair com kills mesmo além do bestiary cap, mas depois do teto por
 tipo e dificuldade (economia.md §2.2) o encontro se resolve sozinho, sem tela de luta, e o ponto é teórico.
@@ -58,7 +58,7 @@ Os encontros aleatórios (encontros-aleatorios.md §2) não têm fim, e o teto �
 
 ## 4. XP diferencial por zona × Knowledge (dois sinais convergentes anti-grind)
 
-**Teto do líder (07/12/2026 e 23/12/2026):** o teto de vitórias por tipo (economia.md §2.2) também limita a XP. Depois do teto, o encontro rende só o básico: 3 créditos mais a experiência básica. O diferencial por zona abaixo segue como está.
+**Teto do líder (07/12/2026 e 23/12/2026):** o teto de vitórias por tipo (economia.md §2.2) também limita a XP. Depois do teto, o encontro paga zero crédito e zero experiência; enquanto o grupo deve ao Hospital, abate 3 créditos da dívida, e só dela. A experiência só adianta os pontos da árvore e some da tela quando a árvore fecha (arvores-de-habilidade.md §7). O diferencial por zona abaixo segue como está.
 
 `xp = base_xp × max(0, 1 - (player_zone - enemy_zone) × 0.15)` (combat.md §11, canônica; vive em game/, F2-G.8).
 
@@ -121,7 +121,7 @@ alinhada à curva §5, e confirma o tom (Pillar 4).
 
 | Risco de degeneração | Trava nesta spec |
 |---|---|
-| Grind por repetição | Teto de vitórias por tipo e dificuldade (economia.md §2.2), a única trava, limita crédito, XP e Knowledge de inimigo comum, elite e mini-chefe. Os encontros aleatórios não têm fim (encontros-aleatorios.md §2), então o teto é o que segura o farm. XP↓ + variância↓ + Knowledge-cap convergem (§4). |
+| Grind por repetição | Teto de vitórias por tipo e dificuldade (economia.md §2.2), a única trava, limita crédito, XP e Knowledge do encontro repetível; a luta marcada no mapa fica fora do teto (decisão do líder de 23/12/2026). Os encontros aleatórios não têm fim (encontros-aleatorios.md §2), então o teto é o que segura o farm. XP↓ + variância↓ + Knowledge-cap convergem (§4). |
 | Hiper-especialista trivializa TODOS de um tipo cedo demais | Cada tipo para no teto de vitórias por tipo e dificuldade (economia.md §2.2). Boss SEMPRE ±30% (kill único). |
 | Scan passivo vira "Scan grátis pra tudo" | Threshold POR TIPO (não global): cada novo tipo recomeça em "Scan custa 1 AP". Conhecimento não transfere. |
 | Catch-up / pity artificial | NENHUM. A curva é monotônica e determinística; não há rubber-band. Pillar 1 (sem aleatoriedade punitiva, mas também sem muleta). |

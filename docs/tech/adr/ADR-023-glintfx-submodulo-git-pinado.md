@@ -1,11 +1,11 @@
-# ADR-023: GlintFx entra no build como submódulo git, pinado num commit, e linkado compartilhado
+# ADR-023: GlintFx entra no build como submódulo git, pinado num commit, e embutido no executável do jogo
 
 | | |
 |---|---|
-| **Status** | Accepted (decisão do líder, 25/08/2026) |
-| **Data** | 2026-08-25 |
+| **Status** | Accepted (decisão do líder, 25/08/2026, quanto ao submódulo e ao caminho; decisão do líder de 23/12/2026 quanto ao vínculo: o GlintFx vai dentro do executável do jogo) |
+| **Data** | 2026-08-25 (vínculo: 2026-12-23) |
 | **Decisor** | petrinhu (líder supremo) |
-| **Reversibilidade** | Two-way door quanto ao mecanismo de consumo (submódulo, `FetchContent`, vendorizado) e quanto ao modo de vínculo (compartilhado, estático) — ambos são flags de `CMakeLists.txt`, reversíveis sem retrabalhar lógica de jogo; nenhum código de jogo hoje depende de nenhum dos dois. |
+| **Reversibilidade** | Two-way door quanto ao mecanismo de consumo (submódulo, `FetchContent`, vendorizado) e quanto ao modo de vínculo (embutido ou arquivo à parte): os dois são opções do `CMakeLists.txt`, reversíveis sem retrabalhar lógica de jogo, e nenhum código de jogo hoje depende de nenhum dos dois. |
 
 ## Contexto
 
@@ -39,10 +39,23 @@ comentários do `CMakeLists.txt` raiz do GlintFx). A razão do nome
 `framework/`, escolhido pelo líder em vez das três convenções oferecidas,
 está na seção "Caminho do submódulo" abaixo.
 
+**O GlintFx vai dentro do executável do jogo** (decisão do líder de
+23/12/2026): o submódulo é configurado como biblioteca estática, e o jogo
+sai como um arquivo só. A seção "Vínculo" abaixo traz as razões.
+
 **Atualizar o ponteiro do submódulo é ato deliberado**, nunca automático:
 avançar para um commit novo do GlintFx é um commit próprio no GusWorld
 (`git submodule update --remote` seguido de `git add framework/GlintFx`),
 revisável e reversível como qualquer outro.
+
+**Quando o submódulo entra na árvore:** a decisão do líder de 11/10/2026 é
+que entre quando a camada `present/` nascer, não na fundação de build. Hoje
+`present/` tem só o marcador da espinha, desligado por padrão, e a camada não
+nasceu. **Ponto aberto, do líder:** o cabeçalho do gerador de sorteio, o único
+do GlintFx que as regras podem incluir (lista fechada da GW-17), chega às
+regras antes de `present/`, no `D2` e no `MA3` do `TODO.md`, e como ele entra
+na árvore nesse intervalo ainda não está decidido (INBOX do `TODO.md`,
+23/12/2026).
 
 ## Por que reprodutibilidade exata, dita sem retórica
 
@@ -55,103 +68,59 @@ mecânica: `git log` do ponteiro do submódulo mostra exatamente quando o
 GusWorld pediu uma versão nova do framework, e o commit do lado do GlintFx
 mostra o que mudou lá.
 
-## Vínculo: compartilhado (`.so`), espelhando o GlintFx (decisão do líder, 25/08/2026)
+## Vínculo: embutido no executável (decisão do líder, 23/12/2026)
 
-**O GusWorld linka o GlintFx compartilhado (`BUILD_SHARED_LIBS=ON` ao configurar
-o submódulo, produzindo `libglintfx.so`/`glintfx.dll` em vez de arquivo
-estático), o mesmo modo que o próprio GlintFx usa por padrão.**
+**O GusWorld configura o submódulo com `BUILD_SHARED_LIBS=OFF`, e o GlintFx
+entra no executável do jogo como biblioteca estática.** O jogo é distribuído
+como um arquivo só, sem `libglintfx.so` nem `glintfx.dll` ao lado.
 
-⚠️ **Registro honesto: esta não foi a recomendação técnica dada ao líder.**
-A recomendação era **estático** — linkar o GlintFx como biblioteca estática
-mataria inteira uma classe de bug de ABI (ver seção seguinte), porque não
-haveria fronteira de `.so` nenhuma para a incompatibilidade atravessar dentro
-do binário final do jogo. **O líder ouviu o argumento e decidiu, conscientemente,
-seguir compartilhado — o mesmo padrão que o framework usa para si mesmo.**
-Não é uma omissão nem uma leitura equivocada: é a decisão dele, registrada
-com a alternativa e o motivo de ela ter sido preterida, como manda a boa
-prática de ADR.
+**Por quê, nas razões da revisão técnica do CTO de 23/12/2026 (ponto 9):**
 
-### Por que o GlintFx é compartilhado por padrão
+- **O selo e a cifra do save moram no GlintFx** (GW-25: toda primitiva
+  criptográfica vem dele, e do jogo são só a chave e a política). Num arquivo
+  à parte, ele é o ponto mais fácil de trocar por uma cópia adulterada que
+  responde "selo válido" para tudo. Embutido, não há arquivo para trocar.
+- **A entrega aos testadores fica mais simples:** um executável por sistema,
+  sem o erro de "biblioteca não encontrada".
+- **Some a classe de bug de ABI entre compiladores.** A lei do GlintFx avisa
+  que exceção atravessando `.so` exige RTTI compatível entre a biblioteca e o
+  consumidor, e quebra quando os dois vieram de compiladores ou bibliotecas
+  padrão diferentes (L-22 do `GODS_LAWS.md` do GlintFx). Embutido, a fronteira
+  de `.so` não existe dentro do binário final do jogo.
+- **Nada tinha sido construído sobre o vínculo compartilhado**, então a troca
+  custa quase nada agora.
 
-Lido em `../GlintFx/GODS_LAWS.md`, a lei que fixa a arquitetura de camadas do
-framework declara, verbatim: *"A superfície pública é opaca. A biblioteca é
-compartilhada por padrão, então toda classe pública com layout visível ou
-método virtual vira contrato de ABI."* É uma decisão estrutural do GlintFx
-sobre como ele mesmo se constrói e se testa (`tests/embed_dll_colocation/`,
-citado no ADR-022 e nesta ADR, existe justamente para provar colocação de
-`.dll` num consumo compartilhado no Windows).
+**O argumento contrário, registrado:** quem recompila o jogo passa pelas duas
+opções do mesmo jeito. A diferença vale só contra quem troca um arquivo sem
+programar, que é justamente o curioso que o selo quer barrar.
 
-### A interação que importa: dois compiladores (ADR-024) + `.so` compartilhado
+**Licença:** o GlintFx tem a mesma licença do jogo, AGPL-3.0-or-later
+(`THIRD-PARTY-LICENSES.md`), e o executável final já era obra combinada sob
+ela; embutir não muda isso, e o pacote do jogo segue levando os avisos de
+licença (GW-08).
 
-A decisão 5 do líder (ADR-024: GCC **e** Clang, os dois, obrigatórios no
-Linux) e esta decisão (GlintFx compartilhado) se cruzam, e o cruzamento
-precisa de resposta explícita, não de nota de rodapé.
-
-**Onde a nota de ABI do GlintFx mora, lida diretamente:** `../GlintFx/GODS_LAWS.md`
-L-22, verbatim: *"Nenhuma exceção cruza a API pública [...] Por quê, e o
-motivo é de ABI, não de gosto: a biblioteca é compartilhada por padrão (L-19).
-Exceção atravessando `.so` exige RTTI compatível entre a lib e o consumidor,
-e quebra quando os dois foram compilados por compiladores ou bibliotecas
-padrão diferentes."*
-
-**Dentro do nosso CI, a ABI fica coerente por construção, e é preciso dizer
-por quê:** o GlintFx entra como submódulo (esta ADR) e é **compilado no mesmo
-build** que o jogo, dentro de cada entrada da matriz (ADR-024). Cada entrada
-da matriz usa **um único compilador** para compilar tanto a biblioteca quanto
-o executável do jogo (`-DCMAKE_CXX_COMPILER=${{ matrix.cc }}` aplicado ao
-`add_subdirectory` inteiro, a mesma técnica que o próprio GlintFx usa em
-`../GlintFx/.github/workflows/ci.yml:212`). Não existe, em nenhuma das nove
-entradas da matriz (ADR-024), uma combinação onde o GlintFx nasce de um
-compilador e o jogo de outro. **O nosso CI nunca exercita o cenário de
-quebra**, porque ele nunca constrói a combinação que quebraria.
-
-**Mas o jogo é FOSS sob AGPL-3.0-or-later (GW-08), e quem compila da fonte
-fora do nosso CI não está sujeito a essa garantia.** O cenário real de
-quebra: alguém instala um `libglintfx.so` empacotado por uma distro
-(construído com GCC, por exemplo) e compila o GusWorld com Clang contra esse
-`.so` já pronto — ou o inverso. Se uma exceção atravessar a fronteira do
-`.so` nessas condições, a nota do GlintFx se aplica ponto a ponto: RTTI
-incompatível entre os dois lados, comportamento indefinido.
-
-**O que protege, dito com precisão, sem prometer o que não se garante:** o
-submódulo pinado (esta ADR) garante que **o GusWorld, compilado do jeito que
-o próprio repositório prescreve** (submódulo, mesma entrada de matriz, mesmo
-compilador dos dois lados), está livre desse risco — é uma garantia sobre
-**o nosso processo de build**, não sobre qualquer combinação hipotética que
-um terceiro decida montar. Quem sai desse caminho — linkar o jogo contra um
-GlintFx pré-compilado por um compilador diferente do que compilou o jogo —
-assume o risco de ABI que a lei do GlintFx já nomeia. Isto não é uma
-lacuna de suporte: é a mesma fronteira de responsabilidade que qualquer
-biblioteca compartilhada C++ impõe a quem a consome fora do processo de
-build que a testa.
-
-**O que esta ADR NÃO decide, porque é escopo do líder:** se o GusWorld deve
-um dia oferecer (ou proibir) consumo de um GlintFx pré-compilado por
-terceiro, se o `README` deve trazer aviso explícito sobre misturar
-compiladores entre jogo e framework, ou se uma futura verificação em tempo
-de carregamento (ex.: um símbolo de versão de ABI checado no `dlopen`/carga)
-deve existir. Nenhuma política de suporte foi inventada aqui.
+**O GlintFx se constrói compartilhado por padrão** (L-19 do `GODS_LAWS.md`
+dele, e a opção `BUILD_SHARED_LIBS`, ligada no `cmake/GlintfxOptions.cmake`
+dele), mas o modo estático é o que o pré-CI dele também constrói
+(`tools/preci.sh`). Os caminhos completos estão nos cross-refs. Dentro do nosso CI, cada entrada da matriz
+(ADR-024) compila o GlintFx e o jogo com o mesmo compilador, no mesmo build.
 
 ### Alternativas de vínculo consideradas
 
-**A. Estático (`BUILD_SHARED_LIBS=OFF`) — a recomendação técnica original.**
-**Prós:** elimina inteiramente a classe de bug de ABI entre compiladores
-descrita acima — sem `.so`, não há fronteira de RTTI para atravessar; um
-único binário final, sem `libglintfx.so`/`.dll` para distribuir ou versionar
-à parte.
-**Contras:** diverge do modo em que o próprio GlintFx se testa e se
-documenta por padrão; perde a superfície de teste que o GlintFx já construiu
-especificamente para o modo compartilhado (`tests/embed_dll_colocation/`,
-colocação de `.dll` no Windows).
-**Rejeitada pelo líder, conscientemente, depois de ouvir o argumento.**
-
-**B. Compartilhado (`BUILD_SHARED_LIBS=ON`), espelhando o GlintFx — escolhida.**
-**Prós:** mesmo padrão do framework; exercita, também no GusWorld, os
-caminhos de teste que o GlintFx já construiu para consumo compartilhado.
-**Contras:** reabre a classe de bug de ABI entre compiladores — mitigada
-dentro do nosso CI pela coerência de compilador único por entrada de
-matriz (ver acima), não eliminada para quem compila fora dele.
+**A. Embutido (`BUILD_SHARED_LIBS=OFF`), escolhida em 23/12/2026.**
+**Prós:** um executável só; nenhum arquivo do selo para trocar; nenhuma
+fronteira de RTTI entre compiladores dentro do binário final.
+**Contras:** o GusWorld deixa de exercitar o caminho de consumo compartilhado
+que o GlintFx testa (`tests/embed_dll_colocation/`, colocação de `.dll` no
+Windows); o executável fica maior.
 **Aceita.**
+
+**B. Arquivo à parte (`BUILD_SHARED_LIBS=ON`), espelhando o padrão do GlintFx.**
+**Prós:** o mesmo modo em que o framework se testa e se documenta.
+**Contras:** o arquivo do selo pode ser trocado sem programar; reabre a classe
+de bug de ABI entre compiladores para quem compila fora do nosso CI; a
+entrega aos testadores ganha um arquivo a mais para faltar.
+**Rejeitada pelo líder em 23/12/2026.**
 
 ## Alternativas consideradas (mecanismo de consumo)
 
@@ -209,14 +178,10 @@ atualizar é um ato visível e deliberado, nunca silencioso; combina bem com
 - Atualizar o framework é decisão visível (um commit dedicado no GusWorld),
   nunca acontece "de graça" ao puxar `main` do GlintFx.
 - Consistente com `add_subdirectory`, já testado e funcionando dentro do
-  próprio GlintFx (`tests/embed/`, `tests/embed_name_collision/`,
-  `tests/embed_dll_colocation/`).
-- Vínculo compartilhado exercita, no GusWorld, a mesma superfície de teste
-  que o GlintFx já mantém para consumo compartilhado — nenhum caminho de
-  teste do framework fica órfão de um consumidor real.
-- Dentro do nosso CI, ABI entre GlintFx e jogo é coerente por construção:
-  compilador único por entrada de matriz (ADR-024), submódulo compilado no
-  mesmo build.
+  próprio GlintFx (`tests/embed/`, `tests/embed_name_collision/`).
+- O jogo sai como um executável só, com o GlintFx dentro: nenhum arquivo do
+  selo para trocar, nenhuma biblioteca para faltar na máquina do testador e
+  nenhuma fronteira de RTTI entre compiladores no binário final.
 
 **Negativas / aceitas como custo:**
 - Clone "ingênuo" (`git clone` sem `--recurse-submodules`) deixa o diretório
@@ -226,11 +191,8 @@ atualizar é um ato visível e deliberado, nunca silencioso; combina bem com
   commitar o avanço do ponteiro, ou commitar sem querer um ponteiro "solto"
   fora de qualquer branch do GlintFx). Mitigação: revisão de PR sempre olha
   o diff do ponteiro do submódulo como qualquer outra mudança de linha.
-- **Vínculo compartilhado reabre a classe de bug de ABI entre compiladores**
-  que o vínculo estático teria eliminado por completo (recomendação original,
-  preterida conscientemente pelo líder). Mitigado dentro do nosso CI; **não**
-  mitigado para quem monta a combinação GlintFx-de-um-compilador +
-  jogo-de-outro fora dele — risco assumido, não uma lacuna descoberta depois.
+- O GusWorld não exercita o consumo compartilhado que o GlintFx testa
+  (`tests/embed_dll_colocation/`), e o executável fica maior.
 
 ## Caminho do submódulo: `framework/GlintFx`, decidido pelo líder em 25/08/2026
 
@@ -266,30 +228,28 @@ framework/GlintFx`, e `add_subdirectory(framework/GlintFx)` no
 - CI precisa rodar `git submodule update --init --recursive` (ou
   `actions/checkout` com `submodules: true`/`recursive`) em toda entrada da
   matriz — item para a ordem de serviço que escrever o workflow de fato.
+- O modo estático depende de o GlintFx seguir oferecendo a opção
+  `BUILD_SHARED_LIBS=OFF`. Se um dia ele deixar de oferecer, a escolha volta
+  ao líder.
+- Embutir não protege contra quem recompila o jogo: o caminho da chave do
+  selo é público pela licença, e o selo barra só quem troca ou edita um
+  arquivo sem programar (GW-25).
 
 ## Reversibilidade
 
 Two-way door. Nenhum código de jogo existe hoje que dependa do mecanismo de
-consumo; trocar de submódulo para `FetchContent` (ou vice-versa) depois é
-reescrever um bloco de `CMakeLists.txt` e um comando de clone, não
-retrabalhar lógica de jogo.
-
-## Riscos / pontos de atenção (vínculo compartilhado)
-
-- **Nunca prometer, em copy ou documentação pública, que misturar
-  GlintFx-empacotado-por-terceiro com jogo-compilado-por-outro-compilador é
-  seguro.** Não é, e a nota de ABI do GlintFx (L-22 dele) é explícita sobre
-  isso.
-- Se o líder decidir no futuro adicionar uma verificação de compatibilidade
-  de ABI em tempo de carregamento, ou documentar a restrição no `README`
-  público, isso é decisão dele — nomeada aqui como possibilidade, não
-  decidida.
+consumo nem do modo de vínculo; trocar de submódulo para `FetchContent` (ou
+vice-versa), ou de embutido para arquivo à parte, é reescrever um bloco de
+`CMakeLists.txt` e um comando de clone, não retrabalhar lógica de jogo.
 
 ## Cross-refs
 
-- [ADR-022](ADR-022-cmake-versao-minima-fixada.md) (o sistema de build que hospeda este `add_subdirectory`, e o gerador Ninja que compila os dois lados; ADR irmão, razão de mudar distinta por GW-33)
-- [ADR-024](ADR-024-ci-cinco-plataformas-cachyos-container.md) (a matriz de nove entradas cujo compilador único por célula é o que torna a ABI coerente dentro do nosso CI)
-- `../../../GODS_LAWS.md` LEI ZERO, GW-05, GW-06, GW-07 (de onde vem a função, não como ela chega ao build), GW-08 (AGPL-3.0-or-later — por que o jogo é FOSS e por que alguém fora do nosso CI pode compilar da fonte), GW-33
+- [ADR-022](ADR-022-cmake-versao-minima-fixada.md) (o sistema de build que hospeda este `add_subdirectory`; ADR irmão, razão de mudar distinta por GW-33)
+- [ADR-024](ADR-024-ci-cinco-plataformas-cachyos-container.md) (a matriz de nove entradas, em que cada célula compila o GlintFx e o jogo com o mesmo compilador)
+- `../../../GODS_LAWS.md` LEI ZERO, GW-05, GW-06, GW-07 (de onde vem a função, não como ela chega ao build), GW-08 (AGPL-3.0-or-later, a licença do jogo e do GlintFx), GW-17 (a lista fechada do cabeçalho do sorteio), GW-25 (o selo e a cifra do save moram no GlintFx), GW-33
 - `../../../GlintFx/CMakeLists.txt` (comentários `FIX-CONSUMO`, `PROJECT_SOURCE_DIR`/`PROJECT_BINARY_DIR` — o desenho do GlintFx já assume ser consumido por `add_subdirectory`)
 - `../../../GlintFx/tests/embed/`, `tests/embed_name_collision/`, `tests/embed_dll_colocation/`, `tests/package/` (os quatro modos de consumo que o próprio GlintFx já testa)
-- `../../../GlintFx/GODS_LAWS.md` L-19 (biblioteca compartilhada por padrão, superfície pública opaca) e L-22 (a nota verbatim de ABI/RTTI sobre exceção atravessando `.so`)
+- `../../../../GlintFx/GODS_LAWS.md` L-19 (biblioteca compartilhada por padrão, superfície pública opaca) e L-22 (a nota de ABI e RTTI sobre exceção atravessando `.so`)
+- `../../../../GlintFx/cmake/GlintfxOptions.cmake` (a opção `BUILD_SHARED_LIBS`) e `../../../../GlintFx/tools/preci.sh` (o pré-CI dele, que também constrói o modo estático)
+
+**Última revisão:** 23/12/2026, decisão do líder (revisão técnica do CTO, ponto 9): o GlintFx vai dentro do executável do jogo.

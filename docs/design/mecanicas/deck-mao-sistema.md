@@ -125,13 +125,13 @@ Todos afináveis no playtest N=3. O parecer completo (faucets×sinks, riscos-mes
 | Número | Valor | Nota |
 |---|---|---|
 | Curva mana→power | 1→3, 2→5, 3→8 | canon §2.2 (combat.md), mantido |
-| Mão comum (base) | **5** | 71% do toolkit ~7 = escolha real de loadout |
+| Mão comum (base) | **5** | 83% do toolkit de 6 comuns da família = escolha real de loadout |
 | Delta Bento (tanque) | **−1 (mão 4)** | trava de identidade; compensar em Def/HP (medir TTK com/sem Bento no N=3) |
-| Stat mental | +1 por patamar de foco/INT, **COM TETO** (mão máx ≤ toolkit−1, ~**6**) | sem cap a mão iguala o toolkit e mata a escolha no late-game (anti-snowball) |
+| Stat mental | +1 por patamar de foco/INT, **COM TETO** (mão máx ≤ toolkit−1, **5** com as 6 comuns da família, igual à base) | sem cap a mão iguala o toolkit e mata a escolha no late-game (anti-snowball) |
 | Slots especiais do Gus | **1** dedicado | decisão do líder (conservador; não competir com comuns, não abrir com 2 especiais fortes); aceita ativa, passiva ou híbrida, uma por luta (decisão do líder de 07/12/2026) |
 | Deck/bolsa (capacidade) | **34 → 55 → 89** (progressão explícita, upgradável) | comporta 20 especiais + comuns no late-game |
 | Deck morto (limite) | **8** + **auto-upload FIFO** ao encher | one-way; ESPECIAL/SUPER nunca entram (§7 inv. 9) |
-| Upload ao commons (base) | **2-3 cr/carta** | a 1cr virava "carta = lixo"; 2-3 preserva hierarquia |
+| Upload ao commons (base) | **1 cr/carta** | abaixo da venda a NPC (3-5) e na loja (4-6), para a venda continuar valendo a pena |
 | Compra de comum na loja | **12-18 cr** | ratio compra:venda ~3-4:1 (padrão do gênero) |
 | Venda de comum | NPC **3-5** / loja **4-6 cr** | |
 | Achado na grama (pity) | teto **13** encontros + **taxa-base ~10-15%/encontro** | pity = rede de segurança, não relógio |

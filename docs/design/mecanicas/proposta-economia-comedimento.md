@@ -2,8 +2,8 @@
 
 > **Status: PROPOSTA com decisões do líder.** A doutrina (economia.md §0) e as sete perguntas da
 > seção 5 foram decididas pelo líder em 2026-08-01. Seguem PROPOSTA do `economy-designer` os
-> mecanismos das seções 6 a 8, os achados de auditoria e os seeds narrativos, pendentes de
-> aprovação item a item, como manda a regra da casa.
+> mecanismos das seções 6 a 8, os achados de auditoria e os seeds narrativos; cada mecanismo é
+> aprovado ou cortado pelo líder, item a item, antes do código da economia (decisão do líder de 23/12/2026).
 >
 > **Autor:** economy-designer, 2026-08-01.
 > **Cross-ref:** `economia.md` §0 (a doutrina), `proposta-mira-inimiga.md` (fatores F1-F8, cartas
@@ -26,7 +26,7 @@
 > **Atualização 2026-08-01 (terceira rodada):** três novas decisões, mais uma correção de leitura
 > que veio do team-lead, não de mim (registrada por transparência, porque o mecanismo dela já
 > estava certo desde a primeira versão, só o resumo verbal é que achatou). (a) o gatilho do
-> contador de reputação é e sempre foi **contrair dívida**, nunca **precisar de cura**: seção 6.1
+> contador de reputação é **contrair dívida**, ou acordar de graça no safe mode por falta de crédito, que conta igual (decisão do líder de 23/12/2026), nunca **precisar de cura**: seção 6.1
 > ganhou um parágrafo explícito sobre essa diferença, porque é o coração da doutrina e é fácil de
 > achatar num resumo. (b) os três patamares têm nome definitivo do líder: **prudente**,
 > **ponderado**, **imprudente** (localizado **VidaLoka** em pt-br e **YOLO** em en-intl), não
@@ -138,7 +138,7 @@ e a escolha entre elas é dele (pergunta 1 na seção 4):
 ### 3.2 Achado: o cap anti-bola-de-neve desacopla episódios; não há memória financeira ao longo da campanha
 
 A dívida do Hospital (§3.3.2/§3.3.3) é, com razão, capada e anti-composta: nenhuma dívida singular
-pode virar espiral (~72cr no pior caso, quitável em ~17 encontros). Isso é correto do ponto de
+pode virar espiral (~72cr no pior caso, quitável em ~18 encontros). Isso é correto do ponto de
 vista ético (anti-dark-pattern, protege a criança de 11 anos de um loop de punição sem saída) e eu
 não recomendo tocar nisso. Mas tem uma consequência que tensiona a doutrina: **um jogador que
 esbanja e entra em dívida repetidas vezes ao longo do jogo inteiro, mas sempre quita cada episódio
@@ -287,10 +287,10 @@ na véspera do gatilho e aprende o oposto do que queremos ensinar). Precisa medi
 
 > **Parágrafo obrigatório, para que ninguém mais resuma isso errado (aconteceu uma vez):** o
 > gatilho **NÃO é "foi ao Hospital"**. Ir ao Hospital é rotina normal do jogo, todo jogador vai. O
-> gatilho é especificamente **contrair dívida (§3.3.2) por não ter crédito guardado na hora**.
+> gatilho é especificamente **contrair dívida (§3.3.2) por não ter crédito guardado na hora**, ou acordar de graça no safe mode (§3.3.1) pela mesma falta de crédito, que conta igual (decisão do líder de 23/12/2026).
 > Um jogador que apanha muito, precisa de cura completa, e PAGA à vista porque guardou crédito é
 > exatamente o comportamento prudente que a doutrina quer premiar, mesmo tendo ido ao Hospital
-> tantas vezes quanto qualquer outro. Só quem chega **sem nada** e precisa da dívida a crédito é
+> tantas vezes quanto qualquer outro. Só quem chega **sem nada** e precisa da dívida a crédito, ou do safe mode, é
 > que conta contra o contador. A distinção é entre "apanhou muito" (não é imprudência, é jogo
 > difícil) e "não guardou o suficiente pra se cuidar quando precisou" (é a imprudência que a
 > doutrina mede). O sistema abaixo já foi desenhado assim desde a primeira versão; este parágrafo
@@ -298,27 +298,27 @@ na véspera do gatilho e aprende o oposto do que queremos ensinar). Precisa medi
 
 A cada zona cruzada (o MESMO beat narrativo que já dispara a cura grátis, `economia.md` §3.2: zero
 infraestrutura nova de gatilho), o jogo verifica um único fato binário e já rastreado hoje: **o
-jogador entrou no fluxo de dívida do Hospital (§3.3.2) durante aquela zona?** Se não (mesmo que
+jogador entrou no fluxo de dívida do Hospital (§3.3.2), ou acordou no safe mode por falta de crédito (§3.3.1), durante aquela zona?** Se não (mesmo que
 tenha se curado várias vezes, desde que sempre à vista), a zona conta como "zona prudente" e um
-contador cumulativo sobe +1, pra sempre (nunca desce, nunca reseta). Se sim (contraiu dívida ao
+contador cumulativo sobe +1, pra sempre (nunca desce, nunca reseta). Se sim (contraiu dívida ou acordou no safe mode ao
 menos uma vez naquela zona), a zona não soma, mas também não subtrai nada da conquista anterior.
 
 - **Por que não pode ser gamed por saldo de véspera:** o gatilho não é "quanto você tem agora", é
   "você precisou de dívida em algum momento desta zona inteira". Impossível fingir isso guardando
   dinheiro no minuto antes da fronteira; ou você precisou de dívida durante a zona, ou não
   precisou, e isso já aconteceu antes do jogador saber que está sendo medido.
-- **Por que é barato:** reaproveita um evento que o motor já registra (entrada em dívida, §3.3.2) e
+- **Por que é barato:** reaproveita eventos que o motor já registra (entrada em dívida, §3.3.2, e uso do safe mode, §3.3.1) e
   um beat que o motor já dispara (fronteira de zona, §3.2). Zero sistema de amostragem de saldo,
   zero UI nova além de uma linha no Diário do Gus (§6.3).
 - **Prós:** não pune quem começou esbanjando (monotônico: um erro cedo não apaga o progresso
   depois); barato; não pode ser gamed; legível ("não precisei de dívida" é um fato que o próprio
   jogador sabe se conquistou ou não, sem precisar consultar HUD nenhuma).
-- **Contras:** é grosso (zona inteira conta como limpa ou não, sem gradação dentro da zona); um
-  jogador que teve azar de combate e caiu em safe mode (§3.3.1, grátis) sem nunca ter usado a
-  dívida a crédito NÃO deveria ser penalizado por isso (safe mode já é net-negativo por si só, não
-  é esbanjo); por isso o gatilho negativo do contador é **estritamente** "entrou no fluxo de dívida
-  a crédito (§3.3.2)", nunca "sofreu wipe" isolado (que pode ser azar puro de combate, não
-  administração financeira).
+- **Contras:** é grosso (zona inteira conta como limpa ou não, sem gradação dentro da zona). O
+  safe mode (§3.3.1) só é oferecido a quem não tem crédito para a cura, e acordar por ele conta
+  igual à dívida (decisão do líder de 23/12/2026): quem acorda de graça também não guardou para se
+  cuidar. O gatilho negativo do contador é **estritamente** "entrou no fluxo de dívida a crédito
+  (§3.3.2) ou acordou no safe mode (§3.3.1)", nunca "sofreu wipe" isolado: o wipe pago à vista não
+  conta, porque cair em combate pode ser azar puro, não administração financeira.
 
 **Desenho 2: saldo-mínimo sustentado por zona (rolling minimum).**
 

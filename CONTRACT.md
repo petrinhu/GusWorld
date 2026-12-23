@@ -10,6 +10,29 @@
 
 ---
 
+## Exceções do GusWorld: leia antes do resto
+
+Decisão do líder de 23/12/2026 (revisão técnica do CTO, ponto 3): esta página diz o que deste manual não vale no GusWorld e qual lei ou registro de decisão manda no lugar; o corpo do manual não muda. Toda ordem de serviço de código cita esta página. Onde uma cláusula do manual diverge do [GODS_LAWS.md](GODS_LAWS.md), vale a lei, mesmo fora desta lista.
+
+| Onde no manual | O que não vale no GusWorld | O que manda no lugar |
+|---|---|---|
+| §2.1 Encapsulation | esconder o estado e deixar os dados privados | os POCOs das regras ficam à vista, porque são o contrato interno e o formato do save (GW-17); a regra é uma transição, em que estado mais comando dá estado novo mais acontecimentos (`docs/tech/adr/ADR-028-contrato-tecnico-das-regras.md`) |
+| §2.1 Abstraction, §3 D e §11.9 (acoplamento por interface) | interface abstrata em toda fronteira entre camadas e dependência injetada por interface | cada camada depende direto das de baixo (GW-17); nada de interface, fábrica ou injeção para uma implementação só, que é abstração especulativa (GW-33) |
+| §2.1 Polymorphism | despacho virtual por interface como regra | o comando é tipo fechado por domínio, e o estado passa por valor (`ADR-028`, pontos 1 e 3) |
+| §4.2 Adapter, Bridge, Facade e Proxy | embrulhar API externa para casar com interface interna | o jogo chama o GlintFx direto, só de `present/`, sem embrulho, dublê nem camada de compatibilidade (LEI ZERO, GW-05, GW-17) |
+| §4.4 Repository, Unit of Work, MVC, MVP e MVVM | padrões de banco de dados e de interface | o jogo não tem banco, e o save é um envelope binário selado (GW-18, GW-25); a tela é do GlintFx, e nenhuma interface se escreve antes de ele traduzir marcação de tela (GW-27) |
+| §6.1, A02 | escolher a cifra, como AES-256 | toda primitiva criptográfica vem do GlintFx, e do jogo são só a chave e a política (GW-25) |
+| §6.1, A06 | conferir CVE antes de pôr uma dependência | o jogo não tem dependência além do GlintFx e do sistema (LEI ZERO); a varredura de CVE do CI segue valendo |
+| §7.1, lazy loading | carregar sob demanda o que não se usa já | o catálogo carrega uma vez por processo, e `app/` é a única dona dele (`ADR-028`, ponto 4) |
+| §7.3 Rendering | thread de interface, widgets e layout | quem desenha é o GlintFx, no laço dele (LEI ZERO) |
+| §8.2, exemplos de commit | mensagem de commit em inglês | mensagem em português, no formato Conventional Commits (GW-22) |
+| §9, When to Run Tests e Minimum Quality Gates | as listas T1 a T12 e A1 a A10 como portões de entrega | os cinco portões da GW-19, conferidos no CI, sem meta numérica de cobertura |
+| §11.4 Law of Demeter e §11.11 Tell, Don't Ask | pedir ao objeto que aja em vez de ler o estado dele | a regra lê o estado à vista e devolve estado novo, e a decisão mora na função de transição (GW-17, `ADR-028`) |
+| §11.5 CQS | "command" como função que muda estado | comando é o dado que o jogador manda à regra (GW-17), e a transição devolve estado novo e acontecimentos, sem efeito colateral |
+| §11.7, "MUST NOT mutate function parameters" | nunca alterar parâmetro | a transição recebe o estado por valor e altera a própria cópia (`ADR-028`, ponto 3) |
+
+---
+
 ## Table of Contents
 
 1. [How to Use This Document](#1-how-to-use-this-document)

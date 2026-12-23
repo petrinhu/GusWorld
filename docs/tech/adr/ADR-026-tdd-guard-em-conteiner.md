@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Proposed, em vigor desde a virada de 20/11/2026 (`e00d05c`), com a prova real do encadeamento na fatia 8 (respostas do líder de 20/11/2026; decisões técnicas a ratificar) |
+| **Status** | Proposed, em vigor desde a virada de 20/11/2026 (`e00d05c`), com a prova real do encadeamento na fatia 8 (respostas do líder de 20/11/2026; decisões técnicas a ratificar). **Decisão do líder de 23/12/2026 (revisão técnica do CTO, ponto 11):** o guard passa a rodar os testes das regras direto na máquina, pela fila de trabalho pesado e com os limites da L-11 global, como a GW-35 manda, e a caixa fica só para teste com janela. A troca ainda não foi feita; até ela entrar, este ADR descreve o que roda hoje, e o que ele diz da caixa deixa de valer para os testes das regras na mesma entrega. |
 | **Data** | 2026-11-20 |
 | **Decisor** | petrinhu (líder supremo), por `AskUserQuestion`; desenho técnico do CTO (Caetano) |
 | **Reversibilidade** | Two-way door: a imagem, a tag e o mecanismo de volume ou de `docker exec` trocam sem mudar o contrato do guard. O que muda o contrato (prazos, veredito de cada código de saída) exige nova ratificação. |

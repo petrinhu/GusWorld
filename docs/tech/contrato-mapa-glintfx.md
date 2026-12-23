@@ -7,7 +7,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 > **Status:** espelho do contrato que o **GlintFx** fechou e congelou em 22/08/2026 no bus. Item
 > `B10` da tabela de pendências, sem pré-requisito, servindo `D10`, `D11`, `E1` e `E3`.
-> A seção 7 registra o caminho do mapa e dos objetos interativos (`D72`), ratificado pelo líder em 23/12/2026.
+> A seção 7 registra o caminho do mapa e dos objetos interativos (`D72`), ratificado pelo líder em 23/12/2026, e o conflito do mapa selado, resolvido no mesmo dia pela resposta do GlintFx (§7.6).
 >
 > **Postura deste documento, e ela é a coisa mais importante nele:** o GlintFx é **dono** do
 > formato de mapa (`L-30` do `GODS_LAWS.md` deles). O GusWorld é **consumidor, não coautor**.
@@ -242,7 +242,7 @@ principalmente para quem **escreve** o formato.
 |---|---|
 | `D10` | mapa como dado: o POCO de domínio, que o `present/` traduz uma vez, guarda UUID de mapa e de área, destino de teleporte `{uuid, posição}`, marcadores (spawn, porta de save) e o payload opaco dos objetos; colisão e passo são resolvidos pelo GlintFx, e a regra recebe o comando resolvido (decisão do CTO, `docs/decisoes-do-lider.md` linha 91); o POCO não recebe `blocks_path`/`blocks_move`, a máscara de travessia nem os volumes `sensor`/`enabled`: o GlintFx os lê do próprio mapa e os aplica no passo, na varredura e na visão, e a regra informa, por consulta, só a lista de bloqueadores dos atores (decisão técnica do CTO de 23/12/2026, ratificada pelo líder em 23/12/2026, §7.1) |
 | `D11` | save como estado do jogador: não duplica nada que já vive no mapa (ex.: intensidade de campo de dungeon, `G8`); usa UUID de mapa/área como chave externa |
-| `E1` | envelope selado do **save** — distinto do selo aberto do **mapa** (§1); não depende deste contrato para o mecanismo de cifra, mas depende dele para saber que o mapa **não** entra nesse envelope selado do mesmo jeito |
+| `E1` | envelope selado do **save**, distinto do selo aberto do **mapa** (§1); não depende deste contrato para o mecanismo de cifra. O mapa que vai ao jogador também viaja selado, pela GW-25, mas não no envelope do save, e o selo aberto do formato segue por dentro dele (§7.6) |
 | `E3` | validador semântico: para a parte que toca mapa, confere o selo aberto (§2.7) e, no mínimo, pula bloco desconhecido na leitura (§2.6) |
 
 ---
@@ -263,11 +263,12 @@ mas é assunto de `D10`/`D17`/catálogo, não deste contrato de formato).
 
 ### 7.1 Por onde o mapa entra no jogo
 
-- O leitor de `.gw.map` é do GlintFx. A chamada a ele mora em `present/`, a camada que pode incluir GlintFx, com a única exceção do cabeçalho do gerador de números (GW-17). Só nasce quando o GlintFx existir.
+- O leitor de `.gw.map` é do GlintFx (`MAP-FMT-READ`, onda W11a dele, ainda sem código e sem data). Ele recebe os bytes do mapa já na memória, não um caminho de arquivo: o jogo abre o pacote selado e lhe entrega os bytes abertos (resposta do GlintFx de 23/12/2026, `inbox/gusworld/archive/20261223-1145-glintfx-resposta-mapa-selado.md` no bus). A chamada a ele mora em `present/`, a camada que pode incluir GlintFx, com a única exceção do cabeçalho do gerador de números (GW-17). Só nasce quando o GlintFx existir.
 - `present/` traduz o mapa uma vez, no carregamento, num POCO de domínio. A regra enxerga só esse POCO, nunca um tipo do GlintFx.
 - Os testes de regra montam esse POCO à mão. Isso não é dublê de plataforma (GW-05): nada imita o leitor do GlintFx. Nenhum campo do POCO precisa casar byte a byte com tipo do GlintFx.
 - Colisão e passo são resolvidos pelo GlintFx, e a regra recebe o comando já resolvido. O jogo não calcula colisão, visibilidade nem caminho. Se faltar função no GlintFx, o pedido vai ao bus e o trabalho espera (LEI ZERO).
 - As paredes do mapa não entram nas regras. O domínio não modela `blocks_path`, `blocks_move`, a máscara de travessia nem os volumes `sensor`/`enabled`: o GlintFx os lê do próprio mapa e os aplica no passo, na varredura e na visão, que já devolve as células com a oclusão aplicada (decisão do GlintFx de 22/12/2026, recebida pelo barramento). O domínio modela só as categorias de bloqueio dos próprios atores e monta, a cada consulta, a lista de bloqueadores (categorias e máscara) que o jogo informa ao GlintFx (decisão técnica do CTO de 23/12/2026, ratificada pelo líder em 23/12/2026).
+- As consultas de passo, visão, linha de visada e caminho (`MAP-STEP-RESOLVE`, `MAP-FOV`, `MAP-LOS`, `MAP-PATH-ASTAR`) ainda não existem no GlintFx: estão planejadas na onda W11a dele, como núcleo puro com TDD, sem data (resposta do GlintFx de 23/12/2026, `inbox/gusworld/archive/20261223-1220-glintfx-resposta-sorteio-mapa-leitores.md` no bus). Elas são chamadas só de `present/`, como qualquer função do GlintFx. O líder recusou em 23/12/2026 abrir exceção para outra camada usá-las, nas palavras dele: "nao contorne glintfx nem o editor de mapas". A regra de exploração segue testada sobre o POCO montado à mão e o comando já resolvido; o passo contra a parede de verdade se prova na camada de tela, quando ela nascer.
 
 ### 7.2 Objeto interativo
 
@@ -295,7 +296,7 @@ mas é assunto de `D10`/`D17`/catálogo, não deste contrato de formato).
 - Campo de nome de marcador: `em aberto no contrato do GlintFx`.
 - Onde mora o encadeamento de alavanca e porta: a definir em `D10`.
 
-### 7.6 Conflitos registrados, não resolvidos
+### 7.6 Conflitos registrados
 
-- **Mapa no envelope selado (GW-25 x §1 e §2.7 deste contrato).** A GW-25 põe o mapa, junto com save, configuração e catálogo, no envelope binário com selo criptográfico. Este contrato dá ao mapa um selo aberto, sem chave, e diz que o mapa não entra no envelope selado do mesmo jeito que o save (§5, linha de `E1`). O líder decidiu em 23/12/2026 perguntar antes ao GlintFx, pelo bus, se o leitor de mapa aceita um mapa tirado do pacote selado; a pergunta foi enviada, e a conciliação espera a resposta.
-- **Texto ou binário (GW-18).** A GW-18 proíbe texto na distribuição. O contrato não diz se o `.gw.map` é binário ou texto: `em aberto no contrato do GlintFx`.
+- **Mapa no envelope selado (GW-25 x §1 e §2.7 deste contrato): resolvido em 23/12/2026, sem emenda de lei.** A GW-25 põe o mapa, junto com save, configuração e catálogo, no envelope binário com selo criptográfico, e este contrato dá ao mapa um selo aberto, sem chave. O líder decidiu em 23/12/2026 perguntar antes ao GlintFx se o leitor de mapa aceita um mapa tirado do pacote selado. A resposta veio no mesmo dia: sim, o leitor recebe os bytes já na memória; o selo sem chave só detecta corrupção, dentro do formato, e a cifra fica por fora dele, no envelope selado (`CRYPTO-SEALED-ENVELOPE`, onda W9-J dele, por fazer), com a chave e a política sempre do jogo. Valem então as duas camadas: o mapa que vai ao jogador viaja no envelope selado da GW-25, que o jogo abre antes de entregar os bytes ao leitor, e o selo aberto do §2.7 segue por dentro, como verificação do próprio formato, usada pelo editor de mapas e pelo validador semântico (`E3`).
+- **Texto ou binário (GW-18), não resolvido.** A GW-18 proíbe texto na distribuição. O contrato não diz se o `.gw.map` é binário ou texto: `em aberto no contrato do GlintFx`.

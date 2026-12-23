@@ -407,7 +407,7 @@ confirmação).
   tira **13 pontos percentuais de SoH** (começa em 100%); abaixo de **21% SoH** a bateria é
   considerada morta, só serve pra vender/reciclar no ferro-velho, dando **6 recargas saudáveis e uma 7ª, a última**,
   por bateria física (`cartas-numeros-proposta.md` §1b). O preço de recarga na estação também escala
-  com o SoH entregue (base 3 cr, multiplicador 1,2×-2,0×, mesma fonte). Com a decisão de 02/09, o
+  com o SoH entregue (base 8 cr, decisão do líder de 23/12/2026, multiplicador 1,2×-2,0×, mesma fonte). Com a decisão de 02/09, o
   SoH deixa de ser só preço de recarga e passa a ser a grandeza que decide o teto de vazão de cada
   turno (item 2), se a bateria aguenta o pico de cada efeito (itens 6 e 10) e quanto ela perde
   parada (item 12); as curvas SoH → CCA efetivo e SoH → perda de carga são números novos, pendentes.
@@ -789,7 +789,7 @@ Ordem de vulnerabilidade: **especial/super (0) < comum < pirata especial/pirata 
 
 - **Começo do jogo** (pouco dinheiro): é mais fácil adquirir **pirata** que original — tentador, barato, acessível.
 - **Ao longo do jogo** (mais dinheiro, ganho por trabalho): passa a poder comprar **produtos de mais qualidade** (original confiável).
-- É a lição do **Bastiat** encarnada na progressão inteira: o barato sai caro (vírus, instabilidade, adware); conforme prospera pelo trabalho honesto, o jogador migra do pirata pro confiável. Ensino diegético central, alinhado à axiologia canônica.
+- É a lição do **Bastiat** encarnada na progressão inteira: o barato sai caro (vírus, instabilidade, adware); conforme prospera pelo trabalho honesto, o jogador migra do pirata pro confiável. Ensino diegético central, alinhado à axiologia canônica. Em qualquer modo de dificuldade, a carta pirata sai **em média mais cara** que a original, somado o custo do vírus, e os números do vírus são acertados à mão para cumprir isso antes do código da economia (decisão do líder de 23/12/2026, `cartas-numeros-proposta.md` §7.2).
 
 ## 13. Cartas e features específicas (desta onda)
 

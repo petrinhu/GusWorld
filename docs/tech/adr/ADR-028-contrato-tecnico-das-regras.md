@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Accepted (ratificado pelo líder em 23/12/2026, ponto a ponto, `docs/decisoes-do-lider.md`, entradas de 23/12/2026 das 11:00 às 11:04 e das 11:29; o ponto 5 na opção que guarda também dados de apoio no save). Decisões técnicas do CTO de 07/12/2026 em `docs/decisoes-do-lider.md`, linhas 79 a 86 e 89 a 90 |
+| **Status** | Accepted (ratificado pelo líder em 23/12/2026, ponto a ponto, `docs/decisoes-do-lider.md`, entradas de 23/12/2026 das 11:00 às 11:04 e das 11:29; o ponto 5 na opção que guarda também dados de apoio no save; quais dados de apoio, e a comparação da luta pela lista de acontecimentos, nas entradas da revisão técnica de 23/12/2026 das 12:23 e das 12:28). Decisões técnicas do CTO de 07/12/2026 em `docs/decisoes-do-lider.md`, linhas 79 a 86 e 89 a 90 |
 | **Data** | 2026-12-22 (ratificação: 2026-12-23) |
 | **Decisor** | Software-architect (redação), a partir das decisões técnicas do CTO (Caetano) de 07/12/2026; ratificado pelo líder em 23/12/2026 |
 | **Reversibilidade** | One-way door nos pontos de estado por valor, formato de id, enum e save, e saída das regras por eventos. Two-way door nas ferramentas de depuração e no orçamento de desempenho, que trocam sem mudar o contrato. |
@@ -23,7 +23,8 @@ As leis que pesam sobre a decisão:
 - **GW-18 e GW-25:** o save, o mapa e o catálogo chegam ao jogador em envelope binário selado, com
   serialização versionada e escrita atômica.
 
-O contrato vira critério de aceite de `D3`, `D5`, `D11`, `E2`, `E6`, `D13` e `D14` no `TODO.md`.
+O contrato vira critério de aceite de `D3`, `D5`, `D11`, `E2`, `E6`, `D13` e `D14` no `TODO.md`, e das
+fatias da missão de abertura, `MA1` a `MA6`.
 
 ## Decisão
 
@@ -53,8 +54,10 @@ apoio no save. Nenhum muda a regra de jogo; todos fixam como o código a impleme
 5. **O que o save guarda.** Persiste o que não se recalcula do catálogo, mais o estado
    persistido: dificuldade, slot, carimbo, versão, posição, coleção, flags de progresso e de mundo,
    contadores, estado dos geradores persistidos, economia e dívida, e ids de conquista. Persiste
-   também dados de apoio, para carregar mais rápido (decisão do líder de 23/12/2026); quais são é
-   pendência do líder (abaixo). A luta em andamento não entra, e são transitórios o estado inteiro
+   também dados de apoio, para carregar mais rápido (decisões do líder de 23/12/2026): o resumo que
+   a tela de escolher save mostra (lugar, tempo de jogo, nível, retrato), refeito a cada gravação e
+   nunca lido pelas regras, e valores calculados das regras, jogados fora e recalculados sempre que
+   a versão do jogo muda. A luta em andamento não entra, e são transitórios o estado inteiro
    do combate, a prévia de intenção e tudo de `present/`. Teste de fronteira: salvar, carregar e
    salvar de novo dá os mesmos bytes.
 6. **Três classes de falha.** (a) Comando inválido do jogador é situação de jogo: o estado fica
@@ -71,7 +74,10 @@ apoio no save. Nenhum muda a regra de jogo; todos fixam como o código a impleme
    regras atuais (decisão do líder de 23/12/2026).
 8. **Comparação de estados.** Não há formato de dump próprio. Dois estados são iguais quando os
    bytes da serialização do save são iguais. Texto legível só existe na ferramenta de inspeção, fora
-   do executável do jogador.
+   do executável do jogador. A luta, que nunca entra no save, se compara pela lista completa de
+   acontecimentos (quem agiu, em que ordem, quanto de dano, que estado entrou) contra a lista
+   esperada, guardada no próprio teste, igual nas nove combinações de sistema e compilador do CI;
+   esse teste de repetição nasce com a primeira regra que sorteia (decisão do líder de 23/12/2026).
 9. **Orçamento de desempenho só com medição.** Nenhum número de quadros, entidades ou partículas
    antes de existir cena jogável para medir, com instrumento desde a primeira cena. Número medido
    entra na tabela de parâmetros, em Fibonacci; limite que restrinja conteúdo sobe ao líder. Valem
@@ -118,10 +124,6 @@ registra a escolha, sem reabrir a análise. Dois exemplos:
 - O aceite dos pontos depende de medição em cena jogável (ponto 9), então o limite de desempenho
   fica sem número até lá.
 
-## Pendências do líder
-
-1. Quais dados de apoio o save guarda (ponto 5), sem cópia do catálogo no save (ponto 4).
-
 ## Reversibilidade
 
 One-way door nos pontos 1, 3, 4, 5, 7 e 8, porque o formato do save e do catálogo e a forma de
@@ -138,3 +140,5 @@ ferramenta de simulação, o orçamento e a ferramenta de depuração trocam sem
 - `docs/decisoes-do-lider.md`, linhas 79 a 86 e 89 a 90, e as entradas de 23/12/2026 das 11:00 às
   11:04 e das 11:29 (ratificação).
 - `TODO.md`, item `D78`.
+
+**Última revisão:** 23/12/2026: os dados de apoio do ponto 5 e a comparação da luta do ponto 8, pelas decisões do líder na revisão técnica do CTO (pontos 12 e 5).

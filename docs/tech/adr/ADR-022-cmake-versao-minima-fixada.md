@@ -77,8 +77,10 @@ A exigência vem inteira do framework, e o framework entra na árvore **quando a
 camada `present/` nascer**, não agora (decisão do líder de 11/10/2026, que
 escolheu adiar o submódulo; o [ADR-023](ADR-023-glintfx-submodulo-git-pinado.md)
 continua valendo integralmente quanto ao **mecanismo**: submódulo git pinado em
-`framework/GlintFx`, linkado compartilhado. O que o líder decidiu foi o
-**momento**, não o mecanismo).
+`framework/GlintFx`, embutido no executável do jogo desde a decisão do líder de
+23/12/2026. O que o líder decidiu em 11/10/2026 foi o **momento**, não o
+mecanismo; esse momento tem um ponto aberto, registrado no ADR-023: o cabeçalho
+do sorteio chega às regras antes de `present/`).
 
 O 4.1 é, portanto, uma **declaração antecipada**, deliberada, e não uma
 restrição que o código atual comprove. As duas razões de adotá-la agora, em vez

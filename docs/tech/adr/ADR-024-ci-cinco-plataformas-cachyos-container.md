@@ -9,9 +9,9 @@
 
 ## Contexto
 
-A GW-09 e a GW-20 do `GODS_LAWS.md` exigem cinco entradas distintas de CI —
-Fedora 44 (primário, pinado), Ubuntu, Arch, CachyOS e Windows — e são
-explícitas: **"CachyOS não é Arch renomeado" e não é coberto pelo job de
+A GW-09 e a GW-20 do `GODS_LAWS.md` exigem cinco entradas distintas de CI
+(Fedora, o primário, Ubuntu, Arch, CachyOS e Windows), todas em `:latest`, e
+são explícitas: **"CachyOS não é Arch renomeado" e não é coberto pelo job de
 Arch**. O que faltava decidir era **como rodar CachyOS de verdade** num
 provedor de CI hospedado (GitHub Actions), que não oferece um runner nativo
 CachyOS entre suas imagens padrão (`ubuntu-latest`, `windows-latest`,
@@ -43,14 +43,16 @@ preocupação (estratégia de CI/plataforma, GW-09/GW-20), e fecham o item `G6`
 **CachyOS entra na matriz de CI como container da imagem oficial
 `cachyos/cachyos:latest`, dentro de um job hospedado num runner Linux comum
 (`ubuntu-latest` como host, `container: cachyos/cachyos:latest` como
-ambiente de execução).** É a mesma técnica usada para Fedora 44 e Arch na
+ambiente de execução).** É a mesma técnica usada para Fedora e Arch na
 mesma matriz: o host apenas providencia a máquina, o container é o ambiente
 de compilação real.
 
-**Fedora 44 e Ubuntu entram do mesmo jeito**, por consistência de matriz:
-`container: fedora:44` (pinado, nunca `:latest`, por exigência textual da
-GW-09) e `container: ubuntu:24.04` (a série já em uso pelo GlintFx, ver
-ADR-022). **Arch entra como `container: archlinux:latest`.**
+**Fedora e Ubuntu entram do mesmo jeito**, por consistência de matriz:
+`container: fedora:latest` e `container: ubuntu:latest`. **Arch entra como
+`container: archlinux:latest`.** Nenhuma imagem da matriz fixa versão,
+inclusive a do Fedora, o alvo primário (GW-09, decisão do líder de
+11/10/2026), com o custo que a lei aceita: o CI pode ficar vermelho por
+atualização de distro, não só por mudança de código.
 
 **Cada uma das quatro plataformas Linux compila com GCC E com Clang, os
 dois** — cada combinação (plataforma × compilador) é uma entrada própria e
@@ -73,8 +75,8 @@ Linux** —, sem exceção de plataforma:
 
 | Plataforma | Compilador(es) | Entradas |
 |---|---|---|
-| Fedora 44 (primário) | GCC **e** Clang | 2 |
-| Ubuntu 24.04 | GCC **e** Clang | 2 |
+| Fedora (primário) | GCC **e** Clang | 2 |
+| Ubuntu | GCC **e** Clang | 2 |
 | Arch | GCC **e** Clang | 2 |
 | CachyOS | GCC **e** Clang | 2 |
 | Windows | MSVC | 1 |
@@ -111,19 +113,18 @@ Duas fontes, uma delas de precedente direto e mais forte que a outra:
    esta ordem de serviço previa ("se não existir imagem oficial, pare e
    reporte") — a imagem existe e já está em uso.
 
-## Interação com o vínculo compartilhado do GlintFx (ADR-023)
+## O GlintFx embutido e o compilador único por célula (ADR-023)
 
-O GlintFx entra compartilhado (`.so`/`.dll`, ADR-023), e uma nota de ABI
-daquele framework (L-22 dele) avisa que exceção atravessando essa fronteira
-exige RTTI compatível entre os dois lados, o que quebra se o `.so` e o
-consumidor vierem de compiladores diferentes. Esta matriz é o que torna essa
-garantia real dentro do nosso CI: **cada entrada compila o GlintFx (via
-`add_subdirectory` do submódulo) e o jogo com o mesmo `CMAKE_CXX_COMPILER`**,
-nunca um em GCC e o outro em Clang dentro da mesma célula da matriz. O
-detalhe completo — o que isso garante e, mais importante, o que **não**
-garante para quem compila fora deste CI — está registrado no ADR-023, seção
-"Vínculo: compartilhado (`.so`), espelhando o GlintFx", para não duplicar o
-mesmo texto em dois ADRs sobre razões de mudar diferentes (GW-33).
+Desde a decisão do líder de 23/12/2026, o GlintFx entra embutido no
+executável do jogo (ADR-023). **Cada entrada desta matriz compila o GlintFx
+(via `add_subdirectory` do submódulo) e o jogo com o mesmo
+`CMAKE_CXX_COMPILER`**, nunca um em GCC e o outro em Clang dentro da mesma
+célula. Embutido, o binário final não tem fronteira de `.so`, e a nota de ABI
+do GlintFx (L-22 dele, sobre exceção atravessando essa fronteira) não tem
+onde se aplicar dentro do jogo; a célula segue com um compilador só porque
+ela existe para provar aquela combinação. As razões do vínculo estão no
+ADR-023, para não duplicar o texto em dois ADRs sobre razões de mudar
+diferentes (GW-33).
 
 ## Alternativas consideradas
 
@@ -159,11 +160,9 @@ manutenção contínua; nenhuma auditabilidade de proveniência.
 **Prós:** é CachyOS de verdade — mesmos repositórios, mesmos compiladores,
 mesmas flags; mantida pelo próprio projeto CachyOS; já provada em produção
 no repositório irmão GlintFx.
-**Contras:** `:latest` é uma tag móvel (a mesma tensão que a GW-09 já resolve
-para Fedora, mandando pino explícito só lá — Fedora é o alvo primário e por
-isso precisa detectar regressão da própria máquina do líder; CachyOS e Arch
-são alvos de portabilidade, e usar `:latest` neles é a mesma escolha já
-feita pelo GlintFx, não uma nova).
+**Contras:** `:latest` é uma tag móvel, a mesma de todas as imagens da
+matriz desde a GW-09 de 11/10/2026, e a mesma escolha já feita pelo GlintFx;
+o custo de o CI ficar vermelho por mudança da distro é o que a GW-09 aceita.
 **Aceita.**
 
 ## Consequências
@@ -181,18 +180,18 @@ feita pelo GlintFx, não uma nova).
 - MSVC no Windows detecta código que assume POSIX silenciosamente (paths,
   `#include` de cabeçalho não-padrão, comportamento de `signed`/`unsigned`
   divergente), porque é o compilador que mais se afasta desse mundo.
-- Dentro do nosso CI, a ABI entre GlintFx e jogo fica coerente por
-  construção (ver seção "Interação com o vínculo compartilhado" acima) —
-  nenhuma célula da matriz mistura compilador da lib com compilador do jogo.
+- Nenhuma célula da matriz mistura o compilador do GlintFx com o do jogo
+  (ver a seção "O GlintFx embutido e o compilador único por célula" acima).
 
 **Negativas / aceitas como custo:**
-- `cachyos/cachyos:latest` é tag móvel: uma falha de CI pode vir de mudança
-  upstream do CachyOS, não do GusWorld. Mesmo custo que o GlintFx já paga
-  hoje; mitigado por `fail-fast: false` na matriz, para que uma falha nessa
-  entrada não esconda o resultado das outras quatro.
+- Toda imagem da matriz é tag móvel (`:latest`): uma falha de CI pode vir de
+  mudança upstream da distro, não do GusWorld. Mesmo custo que o GlintFx já
+  paga hoje; mitigado por `fail-fast: false` na matriz, para que uma falha
+  numa entrada não esconda o resultado das outras.
 - Container Linux não cobre teste de superfície gráfica real (janela,
-  input) — irrelevante hoje porque `present/` ainda não existe (GW-06,
-  GW-27), mas registrado para quando nascer: a prática já em uso no GlintFx
+  input): irrelevante hoje, porque a camada `present/` ainda não nasceu; ela
+  tem só o marcador da espinha, desligado por padrão (GW-06, GW-27). Fica
+  registrado para quando nascer: a prática já em uso no GlintFx
   é compositor Wayland aninhado dentro do container, nunca a sessão viva.
 - **A matriz cresce de cinco para nove entradas**, confirmado pelo líder
   (ver seção de contagem acima). Custo de tempo e minutos de CI por push
@@ -208,8 +207,8 @@ feita pelo GlintFx, não uma nova).
 - Acompanhar se o CachyOS um dia publicar uma tag versionada estável (em vez
   de só `:latest`); se sim, é decisão do líder migrar, não automática.
 - **Nunca misturar compiladores dentro da mesma célula da matriz** (GlintFx
-  compilado por um, jogo pelo outro) — anularia a garantia de coerência de
-  ABI que esta matriz existe para fornecer (ver ADR-023).
+  compilado por um, jogo pelo outro): a célula deixaria de provar a
+  combinação que ela nomeia (ver ADR-023).
 - A contagem exata da matriz **é nove entradas**, confirmado pelo líder
   (ver seção "Contagem de entradas da matriz" acima) — não fica mais
   pendente.
@@ -226,7 +225,9 @@ para nunca acontecer.
 ## Cross-refs
 
 - [ADR-022](ADR-022-cmake-versao-minima-fixada.md) (a versão de CMake que cada uma destas imagens precisa entregar, e o gerador Ninja usado em cada compilação; o piso medido ali usa exatamente estas mesmas imagens)
-- [ADR-023](ADR-023-glintfx-submodulo-git-pinado.md) (o submódulo que cada job desta matriz precisa inicializar via `git submodule update --init --recursive` ou checkout recursivo, e o vínculo compartilhado cuja coerência de ABI depende de esta matriz nunca misturar compilador dentro de uma célula)
+- [ADR-023](ADR-023-glintfx-submodulo-git-pinado.md) (o submódulo que cada job desta matriz precisa inicializar via `git submodule update --init --recursive` ou checkout recursivo, quando a camada `present/` nascer, e o vínculo embutido no executável do jogo)
 - `../../../GODS_LAWS.md` GW-09, GW-19 (portão 1, `-Werror`, a razão de testar dois compiladores), GW-20, GW-33
 - `../../../GlintFx/.github/workflows/ci.yml` (o precedente medido, linhas 60-150 e 218 em diante)
 - <https://github.com/CachyOS/docker>, <https://hub.docker.com/r/cachyos/cachyos> (a imagem oficial)
+
+**Última revisão:** 23/12/2026: todas as imagens em `:latest`, pela GW-09 (revisão técnica do CTO, parte 2, B.1), e o GlintFx embutido no executável, pela decisão do líder de 23/12/2026 (ponto 9).

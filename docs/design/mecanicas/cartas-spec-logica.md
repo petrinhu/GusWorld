@@ -4,7 +4,7 @@
 
 **Cross-ref (fonte, leia antes):**
 - [`cartas-hardware-pirataria-energia.md`](cartas-hardware-pirataria-energia.md) — o SISTEMA (14 seções), fonte de todo comportamento abaixo.
-- [`cartas-numeros-proposta.md`](cartas-numeros-proposta.md) — os NÚMEROS (drain=ChargeCost, capacidades por dificuldade, %contaminação, pesos urandom, timing adware, split Turing). Este doc **não redefine nenhum número**, só referencia por seção.
+- [`cartas-numeros-proposta.md`](cartas-numeros-proposta.md): os NÚMEROS (drain=ChargeCost, capacidades iguais em todos os modos, %contaminação, pesos urandom, timing adware, split Turing). Este doc **não redefine nenhum número**, só referencia por seção.
 - [`cartas-technomagik.md`](cartas-technomagik.md) — taxonomia de carta (COMUM/ESPECIAL/SUPER), ChargeCost, `EffectKind`/`TriggerHook` do executor `techMagic`.
 - [`combat.md`](combat.md) §5 (AP/Mana), §9 (status framework), §10 (pipeline de cast + erros de compilação), §16 (event bus).
 - [`deck-mao-sistema.md`](deck-mao-sistema.md) — deck/mão, invariantes anti-exploit, classe protegida (ESPECIAL/SUPER nunca infecta/nunca vai pro deck morto).
@@ -91,7 +91,7 @@ A lógica abaixo assume que cada **instância** de carta (lembrando: "carta = in
 |---|---|---|
 | Origem da carta: original (ROM) / homebrew (EPROM) / pirata (clone) | decide capacidade de bateria e % de contaminação (`cartas-numeros` §1a/§3) | leitura no gate de bateria + no roll de contaminação |
 | Carga atual da bateria (unidades, mesma escala do `ChargeCost`) | gate de pré-condição (§3) | decrementada a cada cast; incrementada na troca |
-| Capacidade máxima da bateria | referência do gate + UI (barra de carga) | fixa por origem+dificuldade (`cartas-numeros` §1a), não muda em runtime |
+| Capacidade máxima da bateria | referência do gate + UI (barra de carga) | fixa por origem, igual em todos os modos (`cartas-numeros` §1a, decisão do líder de 23/12/2026), não muda em runtime |
 | SoH (state-of-health) da **bateria física** (0-100%) | degradação por recarga (`cartas-numeros` §1b) | pertence à BATERIA como item (ver nota abaixo), não à carta |
 | `IsInfected` (oculto ao jogador até diagnóstico) | gate de vírus (§4) | setado 1x na aquisição (fora do combate), nunca pelo combate |
 | `VirusPayloadKind?` (nulo se não infectada) | qual handler de §4.1 roda | setado junto com `IsInfected` |
@@ -119,8 +119,8 @@ extra.) Regra de Híbridas (Faraday/Maxwell/Newton/von Neumann/John Dee,
 `cartas-technomagik.md` §2.3): a face **passiva** nunca tem custo zero (decisão do líder,
 03/09/2026, `cartas-hardware-pirataria-energia.md` §5, "Passiva tem dois gastos: standby e
 disparo"); ela drena o gasto de standby, contínuo e menor, enquanto a carta fica equipada e ligada.
-Já a face **ativa**, quando de fato disparada (`OnCast` do lado castável), continua drenando as ~6
-unidades, 1×/batalha.
+Já a face **ativa**, quando de fato disparada (`OnCast` do lado castável), continua drenando as 5
+unidades (decisão do líder de 23/12/2026), 1×/batalha.
 
 ```
 on_card_selected_for_play(card_instance, ap_cost, charge_cost):
