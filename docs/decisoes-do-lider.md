@@ -4084,3 +4084,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Cúpula: sombra no Núcleo, cartazes, hologramas e mirantes com ilustração parada.
 - Primeira missão: boca dos Dutos no Pátio de Sucata, metade norte.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 19:37 -0300 | Mundo, itens 10 a 12 e 16
+- 10: a grade e o rascunho dos Distritos valem como referência de intenção; o mapa é redesenhado no editor.
+- 11: entre o quarto e a rua, a escada do prédio, em uma tela; a volta fica sempre aberta.
+- 12: a primeira missão fica nos níveis de cima dos Dutos; o pilar grande fica para depois.
+- 16: verbatim "Gus dragon: 89 facil, prox fibonacci medio, dificil sem teto". Teto da caminhada de volta: 89 s no fácil, 144 s no médio, sem teto no difícil.
+- Decidiu: o líder (o 16, com o Gus Dragon).
