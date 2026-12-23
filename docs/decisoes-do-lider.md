@@ -3467,3 +3467,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Portátil: não pedir avaliação nem prometer.
 - Três canais de divulgação.
 - Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 15:15 -0300 | Idade 14, itens 2 a 5
+- "Deprecar" vira reviravolta no 3º ato.
+- Catálogo de crianças com página arrancada; **cada página diz exatamente qual é o trabalho** (proposta a aprovar).
+- Medo perto de casa e a entrada do Diário que é do Dante.
+- Regra partida em duas listas (proteção do Gus fixa; o mundo segue os 14) e conta do tom 55/21/13/8/3.
+- Decidiu: o líder.
