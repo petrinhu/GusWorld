@@ -43,10 +43,11 @@ sempre — só que texturizado como corda esticada, ligação entre dois pontos 
 **O que guarda:** categoria: célula de leitura espacial. A célula alcançada é um vão interno do
 quarteirão, cercado de prédios e sem entrada pela rua (só o varal liga as duas bordas). Geometricamente,
 esse ponto fica mais perto de várias bocas de viela ao mesmo tempo do que qualquer célula acessível
-pela rua, que ficam espalhadas cada uma numa esquina diferente do quarteirão. Com o alcance de Scan
-que o jogador já tem ali (Óculos Táticos captando, Matriz Ortodôntica amplificando — o mesmo raio de
-sempre, upgradável como em qualquer outro lugar do jogo, sem raio dedicado a esta célula), várias
-bocas caem dentro dele de uma vez só a partir dali. A recompensa é essa revelação simultânea no HUD
+pela rua, que ficam espalhadas cada uma numa esquina diferente do quarteirão. Quando a party chega a
+essa célula, várias bocas entram de uma vez só no alcance de Scan que ela já tem (Óculos Táticos
+captando, Matriz Ortodôntica amplificando, o mesmo raio de sempre, upgradável como em qualquer outro
+lugar do jogo, sem raio dedicado a esta célula), a partir do ponto onde a party está, no plano de jogo,
+sem câmera elevada e sem sistema novo. A recompensa é essa revelação simultânea no HUD
 (reorientação, não item). Conteúdo material: produção.
 
 **O que conta:** ao ver várias bocas de viela acenderem juntas no HUD, de um ponto que só o varal
