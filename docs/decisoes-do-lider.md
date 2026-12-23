@@ -749,3 +749,43 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Verbatim (opção escolhida no AskUserQuestion): "Sede exilada (Recomendado)"
 - Regra: O prédio foi saqueado e a sede da Ordem vive escondida num anexo no Núcleo, avisada a tempo por alguém que ninguém nomeia. A ficha selada se reescreve e o registro antigo que diz "ativa" sai.
 - Decidiu: líder
+
+### 2026-12-22 23:18 -0300 | Item 85: declarar que reescrever a linha silenciada passa sem ser visto, também no portão do histórico | a ratificar
+- Pergunta: como declarar no DECLARED LIMITS do gitleaks.yml que reescrever uma linha silenciada com segredo da mesma regra passa sem ser visto?
+- Opções: (1) declarar com o mecanismo medido (as entradas sem commit valem também no modo git, em todo commit) e corrigir as duas frases do cabeçalho que dizem o contrário (2) declarar só no modo dir, como o item descreve (3) consertar já, tirando as entradas sem commit (fora do escopo, vira o Q-85b)
+- Escolha: (1)
+- Por quê: medido com o gitleaks 8.30.1, uma entrada sem commit calou um segredo novo num commit novo no modo git, e o detect.go confere o fingerprint global antes do de commit; declarar só o modo dir deixaria um limite menor que o real ao lado de duas frases falsas.
+- Porta: mão dupla
+- Custo de reverter: um commit de comentário no gitleaks.yml
+- Decidiu: Narciso (CISO)
+- Fontes: https://raw.githubusercontent.com/gitleaks/gitleaks/v8.30.1/detect/detect.go, https://github.com/gitleaks/gitleaks/blob/master/README.md, https://github.com/Yelp/detect-secrets/blob/pre-v1-launch/docs/design.md, https://github.com/trufflesecurity/trufflehog, https://www.github.com/gitleaks/gitleaks/pull/1354
+
+### 2026-12-22 23:18 -0300 | Item 115: a varredura real já confere se as entradas da allowlist casam, sem controle novo | a ratificar
+- Pergunta: criar um controle que confira se as entradas da allowlist ainda casam, e não só a contagem?
+- Opções: (1) não criar e declarar que a varredura real já é esse controle (2) um passo novo que rode sem allowlist e compare entrada a entrada (3) conferência de forma das linhas no allowlist_gate.sh
+- Escolha: (1)
+- Por quê: sem entrada, o histórico dá exatamente os 3 achados dos 3 arquivos das entradas (830 commits, medido), então entrada que deixe de casar deixa o portão vermelho; um passo novo seria portão sem necessidade medida.
+- Porta: mão dupla
+- Custo de reverter: um commit de comentário no gitleaks.yml
+- Decidiu: Narciso (CISO)
+- Fontes: https://raw.githubusercontent.com/gitleaks/gitleaks/v8.30.1/cmd/root.go, https://github.com/gitleaks/gitleaks/blob/master/README.md, https://community.atlassian.com/forums/Bitbucket-questions/Git-Secret-Scan-3-1-0-gitleaksignore-File-Does-Not-Whitelist/qaq-p/2987848, https://github.com/Yelp/detect-secrets/blob/pre-v1-launch/docs/design.md
+
+### 2026-12-22 23:18 -0300 | Item 119: declarar que um upgrade que reescreva o texto do log deixa o portão vermelho sem defeito real | a ratificar
+- Pergunta: declarar que um upgrade do gitleaks que reescreva a linha de veredito deixa o portão vermelho sem defeito real?
+- Opções: (1) declarar com as quatro âncoras de texto do guard.sh (2) declarar só as duas que o item cita (3) trocar a leitura do log pelo relatório JSON
+- Escolha: (1)
+- Por quê: o guard.sh lê quatro textos, e três caem em veredito que reprova; a quarta âncora perde o escalate e não está provado que reprove, então o texto diz só o que o código mostra; a troca para JSON mexe em portão provado e fica para a separação dos workflows no fechamento da onda.
+- Porta: mão dupla
+- Custo de reverter: um commit de comentário no gitleaks.yml
+- Decidiu: Narciso (CISO)
+- Fontes: https://github.com/gitleaks/gitleaks/blob/master/README.md, https://raw.githubusercontent.com/gitleaks/gitleaks/v8.30.1/cmd/root.go
+
+### 2026-12-22 23:18 -0300 | Item 96: consertar o caso vazio do test_commit_gate.py com termo colado em palavra real | a ratificar
+- Pergunta: como consertar o caso test_nao_barra_termo_dentro_de_palavra_comum_real, cuja mensagem não contém o termo que diz exercitar?
+- Opções: (1) dois termos da fixture colados a palavras reais por um lado só, mais asserção da premissa (2) a mensagem com "qzxzinho" (3) apagar o caso
+- Escolha: (1)
+- Por quê: medido numa cópia do blob, a mensagem atual não viola nem com busca de substring pura (vazio provado), e a nova reprova com a retirada de cada lado do lookaround, mutante que o caso sintético não mata.
+- Porta: mão dupla
+- Custo de reverter: um commit que volta o caso no arquivo de teste
+- Decidiu: Narciso (CISO)
+- Fontes: https://texarkanine.github.io/slobac/taxonomy/pseudo-tested/, https://arxiv.org/html/2411.09846v1
