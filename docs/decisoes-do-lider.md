@@ -954,3 +954,219 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Verbatim (opção escolhida no AskUserQuestion): "Descarga (Recomendado)"
 - Regra: a torre dispara de uma vez os disparos restantes; o §11 do combate não muda.
 - Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | Talita e Vesperina: -724 é o nascimento de nome | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Nome novo (Recomendado)"
+- Regra: As duas entraram com nomes novos em -724; a idade real fica em segredo.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | As duas linhas de Vesperina a Pyotor e Yakov valem | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Os dois (Recomendado)"
+- Regra: Uma é a linha do nome, outra a do sangue.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | A vida de Próspero atravessa o Êxodo | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Atravessa (Recomendado)"
+- Regra: As datas tardias contam a vida sob o nome novo.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | Próspera XI está viva no presente do jogo | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Viva hoje (Recomendado)"
+- Regra: Nenhum texto muda.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | O "século" dos textos antigos é unidade litúrgica | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Século litúrgico (Recomendado)"
+- Regra: Quem lê como anos erra.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | Helíaco é nome de cargo, e o cargo cega | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Cargo que cega (Recomendado)"
+- Regra: Houve três portadores.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | CHARS.md e PLACES.md ganham as seis notas da folha 22 | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Acrescentar as seis (Recomendado)"
+- Regra: CHARS:197, :175/:222/:69, :172/:173, :164 e PLACES:40 e :39.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | Talita e Vesperina: -724 é o nascimento de nome | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Nome novo (Recomendado)"
+- Regra: As duas entraram com nomes novos em -724; a idade real fica em segredo.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | As duas linhas de Vesperina a Pyotor e Yakov valem | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Os dois (Recomendado)"
+- Regra: Uma é a linha do nome, outra a do sangue.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | A vida de Próspero atravessa o Êxodo | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Atravessa (Recomendado)"
+- Regra: As datas tardias contam a vida sob o nome novo.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | Próspera XI está viva no presente do jogo | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Viva hoje (Recomendado)"
+- Regra: Nenhum texto muda.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | O "século" dos textos antigos é unidade litúrgica | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Século litúrgico (Recomendado)"
+- Regra: Quem lê como anos erra.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | Helíaco é nome de cargo, e o cargo cega | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Cargo que cega (Recomendado)"
+- Regra: Houve três portadores.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | CHARS.md e PLACES.md ganham as seis notas da folha 22 | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Acrescentar as seis (Recomendado)"
+- Regra: CHARS:197, :175/:222/:69, :172/:173, :164 e PLACES:40 e :39.
+- Decidiu: líder
+
+### 2026-12-22 23:40 -0300 | Colisão 3, resto: "as duas áreas secretas" no subsolo | a ratificar
+- Pergunta: subsolo `:132` diz "as duas áreas secretas", e a D27 tem 3. Quais são as duas?
+- Opções: (1) as duas pendentes do `D61`, com a A já escrita, dito na própria linha; (2) trocar por "as três áreas secretas"; (3) plantar ali um gancho de conteúdo para as duas pendentes.
+- Escolha: (1), texto neutro.
+- Gancho que planta: nenhum, de propósito: as duas pendentes ficam sob a bancada do Pyotor, e conteúdo ali é pergunta direta ao líder.
+- Por quê: a linha fala da produção, e a produção que falta são as duas do `D61`; pôr mistério nelas tocaria o Pyotor.
+- Porta: mão dupla
+- Custo de reverter: uma edição de linha.
+- Decidiu: Capitolino (CPO)
+- Fontes: https://www.pcgamer.com/uk/how-to-design-a-great-metroidvania-map
+
+### 2026-12-22 23:40 -0300 | Colisão 4: casa do Gambito | a ratificar
+- Pergunta: o Gambito mora nos Distritos (blockout R17), no Setor Mirage (`D62`) ou "nesta dungeon" (`puzzle-gambito.md:92`)?
+- Opções: (1) nos dois, com papéis diferentes: o corredor dos Distritos é o ensaio do verbo (vigilância, não dungeon) e a Casa do Gambito é o Festival do Setor Mirage, onde o verbo se cobra por inteiro; (2) só nos Distritos, e o `D62` está errado; (3) só no Festival, e o corredor do VS sai.
+- Escolha: (1).
+- Gancho que planta: no Festival, o tabuleiro pode mostrar uma patrulha a mais do que existe, a holográfica. Fica como gancho de produção: se entrar, separar a falsa da real é raciocínio, vira enigma do Festival e conta na coluna dele (2 / 5 tem folga).
+- Por quê: junta os dois verbos do Festival (separar real de holograma) e do Gambito (prever patrulha) sem mudar a mecânica hoje, sem coluna nova e sem tocar o verbatim do líder em `puzzle-gambito.md:94`; deixa o `D62` certo como está.
+- Porta: mão dupla
+- Custo de reverter: quatro edições de texto (mundo-topologia, blockout, gambito, orçamento).
+- Decidiu: Capitolino (CPO)
+- Fontes: https://www.gamedeveloper.com/design/the-invisible-hand-of-super-metroid, https://www.pcgamer.com/uk/how-to-design-a-great-metroidvania-map
+
+### 2026-12-22 23:40 -0300 | Colisão 6: Praça da Compilação | a ratificar
+- Pergunta: a Praça é do Núcleo (`PLACES.md:78`) ou dos Distritos (`PLACES.md:79`, blockout R8)?
+- Opções: (1) no grafo, dos Distritos, porque o único layout medido é o R8; na ficção, segue o centro civil do Núcleo, porque os Distritos são a borda baixa dele: o coração cívico da cidade fica no andar de baixo; (2) mudar a Praça para o Núcleo e refazer o blockout; (3) declarar duas praças com o mesmo nome.
+- Escolha: (1).
+- Gancho que planta: a cidade cresceu para cima e deixou o próprio centro embaixo, sobre a pedra da Era 1.
+- Por quê: não mexe em mapa nem em fato; o enigma do cripto-glifo (`01-cidade-cyber-gotica.md:88`) ganha casa, os Distritos, com folga (1 / 3 vai a 2 / 3). A rotina do Gus na Praça não muda em nada.
+- Porta: mão dupla
+- Custo de reverter: duas edições no orçamento; a linha de `PLACES.md` só entra com o ok.
+- Decidiu: Capitolino (CPO)
+- Fontes: https://en.uesp.net/wiki/General:Lore_Inconsistencies, https://www.pcgamer.com/uk/the-battle-to-control-whats-fact-and-fiction-in-the-elder-scrolls-lore/
+
+### 2026-12-22 23:40 -0300 | Colisão 7: Pelicano Branco | a ratificar
+- Pergunta: o vilarejo fica na borda da Selve Sombria (`PLACES.md:56`) ou na Selve Profunda (`PLACES.md:95`, ambiente 08 §2.1)?
+- Opções: (1) hoje fica na Selve Profunda; os registros da fundação (-720) o põem na borda da Selve Sombria, e ninguém no vilarejo lembra de ter se mudado; (2) corrigir `:56` para Selve Profunda e pronto; (3) pô-lo na Selve Sombria e mover a defesa do vilarejo.
+- Escolha: (1).
+- Gancho que planta: o vilarejo não se mudou; a floresta funda é que chegou até ele.
+- Por quê: as duas linhas viram verdade, uma do mundo e outra do registro; explica também por que o lar da Jaci aparece como Selve Sombria em `mundo-topologia.md` §8 e como Selve Profunda no ambiente 08. A defesa do vilarejo segue contada na Selve Profunda, sem número novo.
+- Porta: mão dupla
+- Custo de reverter: uma linha de `PLACES.md` (só com o ok) e a entrada do §10.
+- Condição: a entrada do §10 só muda depois do ok do líder à linha 56 de `PLACES.md` (Parte 4, item 1); sem o ok, a colisão 7 fica pendente.
+- Decidiu: Capitolino (CPO)
+- Fontes: https://frvr.com/blog/news/skyrim-co-lead-says-the-rpgs-human-like-history-is-one-of-the-best-things-about-the-elder-scrolls-as-whats-real-is-very-rarely-confirmed/, https://en.uesp.net/wiki/General:Lore_Inconsistencies
+
+### 2026-12-22 23:40 -0300 | Colisão 8, execução: Euler | a ratificar
+- Pergunta: como alinhar `mundo-topologia.md:353` e `:369` à decisão do líder de 12/09/2026 (a missão do Euler é nas vielas)?
+- Opções: (1) o Euler é o único dos 20 mestres sem interior de superfície, e os gêmeos "20 interiores" passam a 19; (2) dar ao Euler um interior de superfície além da dungeon.
+- Escolha: (1), sem twist, porque a decisão já é do líder.
+- Gancho que planta: o único mestre sem casa mora no grafo.
+- Por quê: (2) criaria uma câmara que nenhum texto pede. Gêmeos (L-17) tratados: `mundo-topologia.md:318`, `:356`, `:453`, `mini-mapa.md:82` e `orcamento-de-conteudo.md:211`; o "22 espaços" da decisão 5 do orçamento cai para 21. Busca por "vinte interiores": nenhuma ocorrência.
+- Corrige: a entrada E-MT3 de `docs/_processo/decisoes-clevel-13-20261222.md`, seção "R13-6, mundo e eras", que contou o Euler entre os 3 interiores da Periferia.
+- Porta: mão dupla
+- Custo de reverter: sete trocas de texto.
+- Decidiu: Capitolino (CPO)
+- Fontes: https://www.pcgamer.com/uk/how-to-design-a-great-metroidvania-map
+
+### 2026-12-22 23:40 -0300 | Colisão 9: dungeon do arco do Tusk | a ratificar
+- Pergunta: onde fica a dungeon do arco do Tusk na Zona do Silêncio, que só tem 2 dungeons?
+- Opções: (1) na Zona do Silêncio #2 (mista), num bolsão escondido sob a Torre Mater, sem tranca: o discurso de Cardoso dá a pista de onde procurar; (2) na Zona #1, lar da Linda; (3) virar cena de clímax do §4.2.
+- Escolha: (1). A Câmara Última Frequência sai do texto do arco, porque é a sede do Underground, linha da Linda.
+- Gancho que planta: quem já atravessou a Zona #2 passou ao lado do esconderijo sem vê-lo; quem o achar antes do discurso encontra pobreza e protótipos sem saber de quem são, e só o arco dá nome a eles.
+- Por quê: escondido, não trancado, como pede o C-02 (`mundo-topologia.md` §1: gating só por dificuldade); a pesquisa mostra a volta que revela a sala não vista como o retorno que mais rende. Cabe: câmaras ≥2 / 5 vão a ≥3 / 5, enigmas ≥2 / 3 vão a ≥3 / 3 (a dedução do bolsão), folga de enigmas zera. A caracterização do Tusk não muda.
+- Porta: mão dupla
+- Custo de reverter: quatro edições (Tusk, mundo-topologia, orçamento em dois pontos).
+- Decidiu: Capitolino (CPO)
+- Fontes: https://www.gamedeveloper.com/design/the-invisible-hand-of-super-metroid, https://gamerant.com/metroid-dread-hollow-knight-metroidvania-start-area-environments-change/, https://www.pcgamer.com/uk/how-to-design-a-great-metroidvania-map
+
+### 2026-12-22 23:40 -0300 | Colisão 11: M1, M2 e M3 | a ratificar
+- Pergunta: os três ficam dentro dos 21 lugares secretos? E o M2 em três camadas cabe em "1-2 salas + 1 puzzle"?
+- Opções: (1) dentro dos 21: M1 e M3 nas 2 vagas dos Ferrovelhos, porque a filial de distância média que forja a VRAM fica nos Ferrovelhos e é uma frente do consórcio do Tusk sem o nome dele na porta; M2 numa das 3 da Zona, com a travessia pela superfície aberta e só a sala do servidor no lugar secreto, um enigma em duas etapas; (2) dentro dos 21 com o M3 na Montadora principal; (3) fora dos 21, pedido de exceção ao C-15.
+- Escolha: (1).
+- Gancho que planta: o jogador trabalha para o Tusk muito antes de saber quem ele é.
+- Por quê: `mini-mapa.md:23` diz que a filial NÃO fica na Montadora principal (tier 4) e fica a distância média; os Ferrovelhos são a área média que já fornece a sucata da Montadora (`mini-mapa.md:55`). O M2 respeita a regra 7 do orçamento (lugar secreto não vira série de salas). A soma 55 fica inteira e a Montadora guarda as 2 vagas dela.
+- Porta: mão dupla
+- Custo de reverter: edições em mini-mapa, mundo-topologia e orçamento.
+- Decidiu: Capitolino (CPO)
+- Fontes: https://www.gamedeveloper.com/design/the-invisible-hand-of-super-metroid, https://www.pcgamer.com/uk/how-to-design-a-great-metroidvania-map
+
+### 2026-12-22 23:40 -0300 | Colisão 12: Biblioteca Cintilante | a ratificar
+- Pergunta: em qual das 13 áreas fica a biblioteca, anexo da Catedral-Mãe perdida e em uso pela população?
+- Opções: (1) a entrada fica na Selve Profunda, perto do fim da cadeia da Kola, e quem lê ali não sabe de que catedral aquilo é anexo; só o primeiro dos 3 níveis abre ao jogador, os dois de baixo seguem selados, e por isso conta 1 câmara, espaço de um beat só (§4.2); (2) nas Catedrais Neo-Sylvania; (3) deixar sem casa até a produção.
+- Escolha: (1). O lugar e a datação da Catedral-Mãe (Q-13) seguem com o líder; esta decisão diz só onde fica a porta da biblioteca.
+- Gancho que planta: a população lê todo dia no anexo da catedral que todos dão por perdida, e ninguém desce aos dois níveis selados.
+- Por quê: a cadeia volta da biblioteca direto para a Kola, na Selve Profunda; as pistas de Ouro (Hugo Tirol, ambiente 08 :146) ficam intactas. A regra do orçamento conta cada nível como espaço; com os dois de baixo selados, uma remedição futura acha 1, e abrir um deles vira pedido de exceção. Custo: a folga de câmaras da Selve Profunda zera (1 / 2 vai a 2 / 2), e a Base Sterling (seção 6, item 12) só cabe como espaço aberto.
+- Porta: mão dupla
+- Custo de reverter: edições no orçamento e um item no §4.2 de mundo-topologia.
+- Decidiu: Capitolino (CPO)
+- Fontes: https://en.uesp.net/wiki/General:Lore_Inconsistencies, https://www.gamedeveloper.com/design/the-invisible-hand-of-super-metroid
+
+### Colisão 13: pontos de frase
+Vai ao líder (Parte 3). A linha do `D74` diz "líder decide frases por área", e quantos pontos cabem por área é número de escopo.
+
+### 2026-12-22 23:40 -0300 | Colisão 16: Orla como subseção | a ratificar
+- Pergunta: a Orla é subseção da Selve Profunda (ambiente 08 :152), área própria (`mundo-topologia.md:23`) ou região da Selve Sombria (`PLACES.md:100`)?
+- Opções: (1) é a área própria do grafo, tier 3, dobradiça entre a cidade e a Selve, e é lá o tutorial de Selve do arco Jaci; a faixa entre a Selve média e a Profunda é a mesma Orla repetida em escala menor; (2) só corrigir o ambiente 08; (3) fundir a Orla na Selve Profunda.
+- Escolha: (1). A catalogação de `PLACES.md:100` (Q-9) segue com o líder.
+- Gancho que planta: quem cruzou a Orla na saída da cidade a reconhece, menor, às portas da Selve Profunda.
+- Por quê: a recursão é o próprio nome da área (os rios dela já são auto-similares em 3 escalas); o tutorial fica no tier 3, onde tutorial faz sentido. Concorda com a colisão 7.
+- Porta: mão dupla
+- Custo de reverter: uma linha do ambiente 08 e a entrada do §10.
+- Decidiu: Capitolino (CPO)
+- Fontes: https://en.uesp.net/wiki/General:Lore_Inconsistencies, https://gamerant.com/metroid-dread-hollow-knight-metroidvania-start-area-environments-change/
+
+### 2026-12-22 23:40 -0300 | Colisão 17: área secreta B da Catedrais #1 | a ratificar
+- Pergunta: a área secreta B, que vive no Pátio do Cronômetro-Hilário, é também o lugar secreto da área das Catedrais?
+- Opções: (1) não: o Pátio é o adro da própria Catedrais #1, aberto ao céu, e quem pisa no mosaico já entrou na dungeon sem saber; o lugar secreto do §5 é outro espaço, por escrever; (2) é o mesmo espaço, e um número baixa (proibido pela guarda); (3) o Pátio é superfície, e a B ganha uma porta só da dungeon.
+- Escolha: (1), que é a recomendada da decisão 15 do orçamento.
+- Gancho que planta: a dungeon começa antes da porta: o mosaico do pátio já é a primeira sala.
+- Por quê: nada conta duas vezes, o 55 fica inteiro e casa com `decisoes-do-lider.md:178` ("sem criar área nova"). O Pátio é espaço aberto e não soma câmara.
+- Porta: mão dupla
+- Custo de reverter: duas linhas de texto e a entrada do §10.
+- Decidiu: Capitolino (CPO)
+- Fontes: https://www.gamedeveloper.com/design/the-invisible-hand-of-super-metroid, https://www.pcgamer.com/uk/how-to-design-a-great-metroidvania-map
+
+### 2026-12-22 23:40 -0300 | Item 163: a metade pública da dungeon final vaza o efeito | a ratificar
+- Pergunta: o hub público da Kola dá o conceito central no título do §4 ("o Espelho como kernel") e o efeito e a magnitude em `:53` e `:184` ("ganho de 30%", "camada de tradução/kernel"), que ele mesmo declara cifrados. O efeito é público ou cifrado?
+- Opções: (1) cifrado: as três linhas recuam para "o efeito é área cifrada", o título da lacuna 5 do hub (`:229`, que diz para que lado vai o efeito) recua junto, e o gêmeo `espelho-obsidiana-artefato.md` (:9-10, :48, :49 e a "memória ROM" de :50) também; (2) público: a declaração de cifra muda; (3) recuar só o número.
+- Escolha: (1). Ficam como estão, por não deixarem adivinhar o efeito: artefato :110 (quem é o "leitor" ativo é detalhe cifrado) e :116 (o efeito é evento fixo de missão, não ajuste de dificuldade). `CHARS.md`, `sinopse.md` e `arco-principal.md` não têm vazamento (busca por kernel, camada de tradução, 30% e democratização: nada ligado ao espelho).
+- Gancho que planta: o jogador chega à sala do espelho sabendo só que ele reage à carta, e nada do que ele faz.
+- Por quê: o padrão de partição manda o ponteiro dizer que há mais sem deixar adivinhar o quê, e ordem de grandeza também vaza; o próprio artefato diz em `:49` que o número vive na metade cifrada, então não há edição em `docs/_secret/`. O "democratização" de `capitulo-05-...:11` é outro assunto (Era 1), não é gêmeo.
+- Porta: mão dupla
+- Custo de reverter: nove trocas de texto em dois arquivos. Risco: o texto vazado já está no histórico público do git; reescrever histórico é do líder (L-28) e não está nesta ordem.
+- Decidiu: Capitolino (CPO)
+- Fontes: https://www.pcgamer.com/uk/witcher-3-design-documents-leaked-revealing-quests-monsters-and-ending-spoilers, https://www.notebookcheck.net/Subnautica-2-publisher-Krafton-confirms-internal-document-leak-as-legitimate.1057059.0.html
+
+### Item 169: citação com rótulo inexistente
+Vai ao líder (Parte 3). Não localizei a citação nos dois arquivos que o item pode querer dizer.
+
+---
+
