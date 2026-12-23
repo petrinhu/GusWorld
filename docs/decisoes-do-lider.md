@@ -3072,3 +3072,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 11:47 -0300 | Como revisar antes do código
 - As revisões restantes rodam **sempre no modelo fable**, com o agente bigtech mais adequado a cada tema, **nunca agente genérico**.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:48 -0300 | Effort das revisões
+- Effort **xhigh** só na revisão técnica e na de plano e escopo; as demais em high.
+- Decidiu: o líder.
