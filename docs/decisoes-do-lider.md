@@ -2289,3 +2289,213 @@ D-9. O primeiro Conjuro da Ada ([L03-4], sem edição)
 
 ---
 
+
+
+### 2026-12-23 00:27 -0300 | Vocabulário do relógio de ação nos documentos que ainda falam em fila | a ratificar
+
+**Pergunta:** `economia.md:307`, `:355`, `:361`, `puzzle-gambito.md:11`, `:50`, `:56`, `pedido-arceus-battle-engine.md:3`, `:5`, `:61-64` e `spec-provocar-soft-enrage-criterio-cap.md:370` falam em fila de iniciativa, fila CTB ou §4.1, contra `combat.md` §4 e §4.2.
+**Opções:** (1) trocar o vocabulário pelo do relógio de ação e apontar §4 e §4.2; (2) deixar e anotar.
+**Escolha:** (1). No pedido do Arceus, o texto verbatim do Gus Dragon (linhas 9 a 59) fica byte a byte; mudam só o status e as notas do agente, que passam a dizer o que o ADR-017 (decidido pelo líder em 16/07/2026, `docs/decisoes-do-lider.md:303`) adotou do pedido: relógio por ator com trava de proteção do Gus, os três estilos, o decaimento do Ágil, o desempate, o preview com estilo projetado e os casos 1 a 6 como testes. O que o ADR não adotou fica como ideia do Gus Dragon aguardando o líder.
+**Gancho:** o Gambito do puzzle e o do combate continuam irmãos que não se confundem: um lê o espaço, o outro lê o relógio.
+**Por quê:** fonte vigente vence texto velho (estilo A).
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `combat.md:52`, `:91-101`, `:222-232`; `ADR-017-action-clock-combat-unificado.md`.
+
+Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa o pedido; só registra a decisão que o líder já tomou. O orquestrador avisa o Gus Dragon pelo bus se a regra da casa pedir aviso de mudança de status.
+
+### 2026-12-23 00:27 -0300 | Unidade da janela 3-5 no protocolo de pacing | a ratificar
+
+**Pergunta:** `proposta-protocolo-simulacao-pacing.md:44-59` deixa aberta a pendência "turno ou rodada".
+**Opções:** (1) fechar como rodada (§4.2), com a ressalva medida de golpes; (2) manter aberta.
+**Escolha:** (1). A janela de `combat.md` §15.1 conta rodadas; a rodada é a de §4.2 (decisão do líder de 05/09/2026); o "3-5 turnos" da nota de inflação media outra coisa, e `combat.md:1134` já mediu: o TTK em golpes fica em ~11, e os dois alvos de 3 a 5 nunca foram a mesma pergunta.
+**Gancho:** o próprio estudo achou a resposta.
+**Por quê:** estilo A, com o dado medido.
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `combat.md:224`, `:893-901`, `:1134`.
+
+### 2026-12-23 00:27 -0300 | N das simulações: um número só por documento | a ratificar
+
+**Pergunta:** o protocolo da mira diz 240.000 por braço (§3) e ainda usa 200, 1.200 e 1.000 (E1, §7); o de pacing registra a amostra cheia pedida pelo líder e mantém a tabela escalonada (§3, V9).
+**Opções:** (1) alinhar tudo à decisão do líder de 2026-08-01 e refazer a conta; (2) anotar a divergência.
+**Escolha:** (1). Na mira: E1 sobre 240.000; as mesmas 240.000 seeds por lote; o progresso `simulação [n] de [1440000]` a cada 1%; o escalonamento por empate do §7.7 sai, porque o §3 já o declara sem efeito; sai a nota sobre a proposta original de N (GW-24). No pacing: 240.000 em toda fase na tabela do plano (§3), com total refeito: 80 + 36 + 30 + 48 + 16 = 210 pontos × 240.000 = 50.400.000 lutas, ~17 min a 50.000 lutas/s; e, abaixo da tabela, os números medidos nas análises (A 27,84 milhões, A-bis 19,2, B 15,36, C 11,52), que valem mais que o plano. O "~40 milhões, ~13 min" fica dentro do bloco assinado do pré-registro, e por isso vai ao líder (L5) em vez de ser editado por agente.
+**Gancho:** nenhum.
+**Por quê:** a decisão do líder é a fonte (estilo A); a conta errada é aritmética.
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `proposta-protocolo-simulacao-mira.md:149-201`; `proposta-protocolo-simulacao-pacing.md:11`, `:18-20`, `:307-321`, `:450`; `analise-pacing-fase-a.md:5` (a Fase A rodou com 240.000 por ponto).
+
+### 2026-12-23 00:27 -0300 | Status de documentos que já têm decisão do líder | a ratificar
+
+**Pergunta:** `redline-medidor-risco.md:8`, `proposta-economia-comedimento.md:3-5`, `:500`, `spec-provocar-soft-enrage-criterio-cap.md:3`, `:8`, `:342-353`, `mundo-topologia.md:3`, `:320` e os rodapés de pacing, mira e spec dizem "proposta", "aguarda assinatura" ou "não commitado", contra decisões registradas no corpo.
+**Opções:** (1) status diz o que está decidido e o que segue proposta; (2) deixar.
+**Escolha:** (1). A spec ganha, junto da tabela de gates, o veredito de 2026-08-12 (G1, G5, G6 e H1 a H5 decisivos; G2, G3 e G4 informativos). A Caverna dos Perdidos em `mundo-topologia.md:320` passa a ratificada pelo líder em 22/12/2026 (colisão 10 de `orcamento-de-conteudo.md:236`). Sai o histórico de processo "não commitado por decisão de processo" (GW-24).
+**Gancho:** nenhum.
+**Por quê:** status falso engana quem lê do topo.
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `redline-medidor-risco.md:40`, `:46`, `:75`; `proposta-economia-comedimento.md:255-273`; `spec-provocar-soft-enrage-criterio-cap.md:1263-1267`; `proposta-protocolo-simulacao-pacing.md:761`; `orcamento-de-conteudo.md:236`.
+
+### 2026-12-23 00:27 -0300 | O falso "M1 já aprovado" e o alcance do F8 | a ratificar
+
+**Pergunta:** `proposta-economia-comedimento.md:92` diz que o M1 (Sterling declara o Gus) está aprovado, e `:505-507` que a tabela não tem linha pendente; `proposta-mira-inimiga.md:195` manda aprovar um a um, e o M1 não tem aprovação em `docs/decisoes-do-lider.md`. O F8 diz "tier alto" em `proposta-mira-inimiga.md:93`, `:106`, e o líder fixou "do Mini-boss para cima" (`proposta-economia-comedimento.md:262`).
+**Opções:** (1) corrigir o estado: F7 aprovado em conceito, M1 aguarda o líder; F8 do Mini-boss para cima; (2) dar o M1 por aprovado.
+**Escolha:** (1). Aprovar o M1 envolve o Gus: vai ao líder (pergunta 4).
+**Gancho:** a vendeta do Sterling fica como a única promessa de luta ainda em aberto no jogo.
+**Por quê:** estilo A; agente não aprova momento que envolve o Gus.
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** as linhas citadas.
+
+### 2026-12-23 00:27 -0300 | Ponteiros quebrados | a ratificar
+
+**Pergunta:** ponteiros de linha errados em `easter-egg-faro-de-inacia.md:36` (CHARS 104 é a Floriana; a Penha Lirio está em 106), `primeira-fatia-jogavel.md` (pendências 5 e 6, §12), `stamina.md:64` (`pillars.md:258`), `orcamento-de-conteudo.md:229` (`TODO.md:299` é o AUD-4; o `D61` está em `TODO.md:258`), `pillars.md:229` ("a criar" de um arquivo que existe).
+**Opções:** (1) apontar pelo nome da linha ou da seção quando o arquivo muda muito, e pela linha medida no resto; (2) só renumerar.
+**Escolha:** (1). Na tabela do §12 de `primeira-fatia-jogavel.md`, saem as três linhas cuja contradição já não existe (câmera: `gus-abertura.md:52` e `onboarding-vs.md:25` já dizem câmera fixa que não se ensina; Sentinela HP 55: corrigido no `knowledge-progression.md` por esta folha; playtest: `pillars.md:278` já diz três testadores).
+**Gancho:** nenhum.
+**Por quê:** ponteiro de linha envelhece; nome não.
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `combat.md:968`, `:1101-1131`; `onboarding-vs.md:51`, `:129`; `pillars.md:141`, `:262-266`; `TODO.md:258`.
+
+### 2026-12-23 00:27 -0300 | Sentinela-Bit e KnowledgeKills no Knowledge Progression | a ratificar
+
+**Pergunta:** `knowledge-progression.md:136` dá HP 55 ao Sentinela-Bit (medido 33, `combat.md:1130`), e `:20` descreve o contador por ator, quando a própria §9 (`:158`) diz que é por tipo de inimigo.
+**Opções:** (1) alinhar à fonte; (2) deixar.
+**Escolha:** (1). Número de balanceamento muda com playtest; o texto aponta `combat.md` §17 para não envelhecer de novo.
+**Gancho:** nenhum.
+**Por quê:** estilo A.
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `combat.md:1101`, `:1130`, `:1134`.
+
+### 2026-12-23 00:27 -0300 | Identidade do papel de embrulho | a ratificar
+
+**Pergunta:** `materiais-de-apoio.md:54` pede ao líder dizer se o papel de embrulho é o papel alumínio colorido do Cogumelo-Recuperador (EE-4) ou um papel comum separado.
+**Opções:** (1) papéis separados: o de embrulho é comum e absorvente, e o alumínio segue insumo de craft com receita em aberto; (2) o mesmo papel.
+**Escolha:** (1). As duas funções ditas pelo líder, embrulhar toda compra e absorver o vazamento, pedem um papel que existe em toda compra e que absorve líquido; o alumínio sai de um drop único e não absorve. Separados, o alumínio do EE-4 continua sendo o insumo raro de receita desconhecida, e o jogador que o guarda fica com uma pergunta sem resposta na mochila.
+**Gancho:** o papel colorido de um mestre que não renasce vira objeto de curiosidade, não papel de pão.
+**Por quê:** versão mais forte (estilo B) e mais mistério.
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `materiais-de-apoio.md:17`, `:35`, `:44`, `:54`; `docs/narrative/comic-reliefs/homenagens-diegeticas.md:35`, `:40`, `:52`.
+
+### 2026-12-23 00:27 -0300 | O diálogo do Bertoldo fora do cronômetro dos cinco minutos | a ratificar
+
+**Pergunta:** `dialogue-tree-npc-intro.md:83`, `:99`, `:101` põem o diálogo "antes do 1º Scan, na janela 0:45-1:30", que não existe mais: desde 07/12 os degraus 0 a 3 acontecem no quarto do Gus e o scan se aprende ali (`onboarding-vs.md:21-28`, `:84-87`).
+**Opções:** (1) o diálogo vem depois da meta principal, já fora de casa, fora do cronômetro; (2) apertar o diálogo para dentro dos cinco minutos.
+**Escolha:** (1). O Bertoldo deixa de ser porteiro do Scan e vira um desconhecido que o Gus encontra na Praça da Compilação, depois de ter provado sozinho que sabe ler o mundo. A folha não põe o diálogo na primeira fatia, cuja lista de passos é do líder (07/12), nem fixa a hora, que segue o horário dele em `CHARS.md:121`.
+**Gancho:** a primeira conversa de fora de casa aponta um nó de lore para um menino que acabou de descobrir que o quarto dele já era um enigma.
+**Por quê:** o onboarding de 07/12 manda (estilo A) e o beat fica mais forte (estilo B).
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `onboarding-vs.md:21-29`, `:78-87`; `orcamento-de-conteudo.md:232`.
+
+### 2026-12-23 00:27 -0300 | Glifos do terminal: dono e contagem | a ratificar
+
+**Pergunta:** `terminal-estetica.md:3`, `:32`, `:76`, `:81` ainda põem os glifos especiais num pedido ao GlintFx, contra a RESOLUÇÃO de `:39-44` (fonte estendida nossa); `:37` e `:41` falam em ~67 glifos da Fase 2, e o mock aprovado tem 40; `:36` lista 18 dos 60 da Fase 1.
+**Opções:** (1) alinhar ao mock aprovado (60 + 40 = 100) e à RESOLUÇÃO; (2) deixar.
+**Escolha:** (1). A AMB-T2 sai, respondida pela RESOLUÇÃO (GW-24). A AMB-T1 (hex) segue aberta. Os "~67" de `:37` e `:41` ficam: estão na RESOLUÇÃO atribuída ao dev do GlintFx e podem ser o conjunto inteiro que a arte do hazard de dungeon pede, além dos 40 do pool; o `art-director` confere quando a fonte estendida abrir.
+**Gancho:** nenhum.
+**Por quê:** o mock aprovado pelo criador é a fonte (estilo A).
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `docs/design/mockups/11-terminal-glitch-glyphs.html:28`, `:33`.
+
+### 2026-12-23 00:27 -0300 | Leitura do teto no orçamento de conteúdo | a ratificar
+
+**Pergunta:** a frase "Assim toda coluna aberta tem ao menos um degrau de folga" (`orcamento-de-conteudo.md:37`) faz ler que a folga nunca zera, contra o §6 (itens 10 e 14), o §7 (regra 2) e o §8 (regra 5).
+**Opções:** (1) esclarecer que a folga existe quando o teto se põe e que o conteúdo a consome; (2) subir os tetos da Selve Profunda e da Zona #2.
+**Escolha:** (1). A opção (2) abriria conteúdo sem o rito do C-15.
+**Gancho:** a Base Sterling abandonada segue sem câmara na Selve Profunda: quem quiser entrar nela pede exceção ao líder.
+**Por quê:** estilo A (o rito do líder é a fonte).
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `orcamento-de-conteudo.md:37`, `:166`, `:168`, `:170`, `:186`, `:200`.
+
+### 2026-12-23 00:27 -0300 | Cinco portões no plano de build | a ratificar
+
+**Pergunta:** `ci-build-plan.md:71-77` lista quatro portões; a GW-19 tem cinco.
+**Opções:** (1) alinhar à lei; (2) deixar.
+**Escolha:** (1). O documento descreve o stack atual (C++23 e GlintFx), então não cai no bloqueio da GW-13 para documentos de `docs/design/producao/` de pipeline aposentado.
+**Gancho:** nenhum.
+**Por quê:** a lei é a fonte.
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `GODS_LAWS.md:164-170`.
+
+### 2026-12-23 00:27 -0300 | Paletas e ambientes sonoros no Pillar 5 | a ratificar
+
+**Pergunta:** `pillars.md:203` diz "Pendente" sobre paletas e soundscape, e o líder decidiu em 07/12/2026: uma paleta por área, oito famílias, oito ambientes sonoros (`docs/decisoes-do-lider.md:29`).
+**Opções:** (1) registrar a decisão no pillar; (2) deixar.
+**Escolha:** (1), e o rodapé de revisão passa a 23/12/2026. Isto registra decisão do líder; não revisa pillar.
+**Gancho:** nenhum.
+**Por quê:** estilo A.
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `docs/decisoes-do-lider.md:29`.
+
+### 2026-12-23 00:27 -0300 | Calibração das duas pesquisas de julho | a ratificar
+
+**Pergunta:** `game-design-refs-2026-07.md:5` calibra o estilo por câmera 3/4 orbital 3D e visual low-poly, contra a GW-26 e o 2D pixel-art; `:95` lista "Traidor" como papel de combate e deixa o Suporte de fora; `game-design-juice-intent-2026-07.md:143` cita uma v0.9.2 pinada no `CMakeLists.txt` que não existe e dá por pronta uma superfície de marcação que o GlintFx ainda não tem (`primeira-fatia-jogavel.md` §7, GW-27); `:185` cita uma seção de `CLAUDE.md` que não existe.
+**Opções:** (1) corrigir a calibração e as fontes; (2) deixar como pesquisa datada.
+**Escolha:** (1). Na lista de papéis, o Dante aparece como Suporte, o papel que ele joga, e o traidor fica escondido onde deve, no enredo.
+**Gancho:** a lista de papéis passa a mentir do mesmo jeito que o Dante mente para a party.
+**Por quê:** estilo A e mais mistério.
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `CHARS.md:32`; GW-26; `primeira-fatia-jogavel.md:112`.
+
+### 2026-12-23 00:27 -0300 | A linha das 89 unhas | a ratificar
+
+**Pergunta:** `unha-veneno-fibortorrinco-item.md:27` dá "1 gota" às 89 unhas na coluna Produto, e `:28` diz que abaixo de 144 nada acontece.
+**Opções:** (1) a coluna Produto diz "nada no jogo", e a gota fica como conta teórica dos cronistas; (2) tirar a linha.
+**Escolha:** (1). A linha é a "conta que não fecha" que o líder citou, e casa com a crença dos cronistas em Zeckendorf, que o jogo nunca confirma (decisão do líder de 22/12/2026).
+**Gancho:** a receita de 89 existe só na cabeça de quem acredita no teorema.
+**Por quê:** mistério preservado e tabela coerente.
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `unha-veneno-fibortorrinco-item.md:23-32`.
+
+### 2026-12-23 00:27 -0300 | O "degrau 2" do Daemon-Guard | a ratificar
+
+**Pergunta:** `onboarding-vs.md:51` chama o Daemon-Guard de "degrau 2", e na tabela do §2 o degrau 2 é testar uma carta.
+**Opções:** (1) tirar o rótulo; (2) renumerar.
+**Escolha:** (1).
+**Gancho:** nenhum.
+**Por quê:** a tabela do §2 é a numeração.
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `onboarding-vs.md:23-33`.
+
+### 2026-12-23 00:27 -0300 | Premissas e afirmação sem dado na spec de Provocar | a ratificar
+
+**Pergunta:** `spec-provocar-soft-enrage-criterio-cap.md:1148-1149` usa r = 0,566 e 5,25 sem dizer de onde vêm; `:602` afirma p99 "seguramente acima de 20" sem medida; `:492-495` aplica o enrage num ponto do motor (`queue_.round_index()`) que não condiz com o §4.2.
+**Opções:** (1) declarar as premissas, marcar o p99 como não medido e reescrever o ponto de aplicação sobre o fechamento de rodada do §4.2; (2) deixar.
+**Escolha:** (1). O encaixe exato no fechamento de rodada é decisão técnica do CTO, que confere o texto antes da aplicação. A citação do código do projeto anterior fica entre parênteses até a decisão do líder (pendência L2).
+**Gancho:** nenhum.
+**Por quê:** número sem fonte e afirmação sem dado são as duas coisas que a casa não aceita.
+**Porta:** reversível.
+**Custo de reverter:** baixo.
+**Decidiu:** bigtech:capitolino-cpo.
+**Fontes:** `combat.md:224`, `:231`; `spec-provocar-soft-enrage-criterio-cap.md:1145-1147`.
+
+---
+
