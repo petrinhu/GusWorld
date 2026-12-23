@@ -8,7 +8,7 @@ Solo G1 indie, engine própria C++23 sobre GlintFx, **2D pixel-art estilizado vi
 
 **Interface:** este guia governa a arte de MUNDO; a interface da bancada e do mercado (UI Kit do Claude Design) está descrita em [`ui-kit-claude-design.md`](ui-kit-claude-design.md).
 
-**Spec mestre de personagem:** `Resources/gusworld/character-spec-gus.md` (canônica — traços de identidade vigentes; a spec de mesh 3D antiga foi removida do arquivo). Sheet de produção: `docs/art/characters/gus.md`.
+**Spec mestre de personagem:** `docs/specs/character-spec-gus.md` (canônica — traços de identidade vigentes; a spec de mesh 3D antiga foi removida do arquivo). Sheet de produção: `docs/art/characters/gus.md`.
 
 ---
 
@@ -59,7 +59,7 @@ Noite perpétua. Concreto-azulado, neon ciano/magenta, sombras profundas. Satura
 | Accent violet | `#7C3AED` | 263° 83% 58% | Acento secundário, mistério |
 | Hot signal | `#FACC15` | 49° 95% 53% | UI crítica, alerta |
 
-**Contraste declarado:** BG deep × Accent cyan = 9.8:1 (WCAG AAA). Gus laranja `#FF6B1A` contra BG mid = 6.2:1. Daltonismo: cyan/magenta funcionam em protanopia/deuteranopia; testar com filtro Coblis.
+**Contraste medido (WCAG 2.1, 23/12/2026):** BG deep × Accent cyan = 10,6:1 (AAA). Gus laranja `#FF6B1A` contra BG mid = 5,5:1 (AA). Daltonismo: cyan/magenta funcionam em protanopia/deuteranopia; testar com filtro Coblis.
 
 ### 4.2 Selve Sombria (floresta tecnorgânica)
 
@@ -76,7 +76,7 @@ Biolúmen vegetal, fractais visíveis, gótico-matemático. **Verde-azulado domi
 | Anomaly red | `#F43F5E` | 350° 89% 60% | Vírus, bug, corrupção |
 | Fractal cyan | `#67E8F9` | 187° 92% 69% | Padrão matemático revelado |
 
-**Contraste declarado:** Anomaly red × BG mid = 7.1:1. Biolumen green é o "neon ciano da Selve" — equivalente funcional, paleta oposta.
+**Contraste medido (WCAG 2.1, 23/12/2026):** Anomaly red × BG mid = 3,9:1, que serve só a texto grande e ícone; texto comum em Anomaly red vai sobre o BG deep da Selve (5,1:1). Biolumen green é o "neon ciano da Selve" — equivalente funcional, paleta oposta.
 
 ### 4.3 Gus (constante cross-bioma)
 
@@ -142,7 +142,7 @@ Vigente, agnóstico de dimensão.
 ## 7. Silhouette rules
 
 - **Silhouette test obrigatório:** screenshot da cena em preto puro contra BG branco. Protagonista, inimigo e objetivo identificáveis em 3s. Vigente.
-- **Character read multi-direcional:** a regra antiga exigia silhueta em 8 ângulos e teste em turntable 3D; foi **apagada sob a GW-24**, por ser regra de pipeline 3D num jogo 2D pixel-art (GW-02). **Pendência de spec 2D:** quantas direções o pixel-art precisa cobrir (PixelLab tipicamente gera um jogo fixo de direções, não rotação livre) — cruzar com a decisão já registrada em memória de locomoção (4 direções únicas, sem flip, ver `project_locomotion_animacao`) quando o líder consolidar a spec formal.
+- **Character read multi-direcional:** a regra antiga exigia silhueta em 8 ângulos e teste em turntable 3D; foi **apagada sob a GW-24**, por ser regra de pipeline 3D num jogo 2D pixel-art (GW-02). **Direções: decididas pela GW-26 (12/09/2026).** Quatro direções cardeais desenhadas à mão, sem espelhar uma na outra; no deslocamento diagonal, o jogo mostra a cardeal mais próxima do vetor.
 - **Gus:** triângulo invertido (cabelo asimétrico dominando **quadrante superior DIREITO** + ombros do sobretudo + base estreita das pernas finas). Aparelho ortodôntico visível mesmo em silhueta lateral (mandíbula com "linha" extra). Tavus-Drive saliente no pulso ESQUERDO. Traços de identidade — vigentes, agnósticos de dimensão. Sheet completo: `docs/art/characters/gus.md`.
 - **Inimigos cidade:** ângulos agudos, simetria quebrada (corporativo = uncanny). Triangular shape language. Vigente.
 - **Inimigos Selve:** fractal/orgânico, ramificação em razão recorrente visível. Curvas com pontas (cipó + espinho). Vigente.
@@ -234,7 +234,7 @@ Nenhum destes pontos foi decidido nesta atualização; listados aqui pra virarem
 
 1. Formulação em pixel-grid da proporção "chibi/SD": a altura do canvas do sprite está fixada em 180px (DECIDIDO em 30/08/2026, ver §8); a razão cabeça/corpo dentro desse canvas segue pendente.
 2. Shading/outline: o que o PixelLab já resolve automaticamente vs. o que precisa de regra própria (nº de tons, estilo de dithering, contorno).
-3. Nº de direções/ângulos de sprite por personagem (cruzar com decisão já registrada em memória de locomoção: 4 direções, sem flip).
+3. Nº de direções de sprite por personagem: DECIDIDO pela GW-26 (12/09/2026), quatro cardeais desenhadas à mão, sem espelhamento.
 4. Abordagem de "lighting"/mood por cena em 2D (paleta por hora-do-dia? overlay de cor no glintfx? variantes de sprite pré-pintadas?).
 5. Orçamento de sprite: a **resolução** está DECIDIDA (180×180, canônico para todo o elenco, sem diferenciação por tier — ver §8, 30/08/2026); seguem pendentes nº de frames por animação, tamanho de spritesheet e orçamento de créditos PixelLab por asset.
 6. Profundidade de paleta indexada por personagem: DECIDIDA (dois regimes — Gus paleta rica, resto do elenco paleta enxuta — ver §9, 30/08/2026); segue pendente se normal/emission map em pixel art (suportado pelo PixelLab) é usado ou abandonado.

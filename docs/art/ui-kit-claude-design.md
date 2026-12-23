@@ -31,7 +31,7 @@ Declaração do kit, verbatim: "estetica cockpit Tatico / terminal cyber-gotico.
 
 Pilha de fonte usada: `"PixelOperatorMono", "Consolas", "DejaVu Sans Mono", ui-monospace, monospace`.
 
-**O kit confirma o canon, não diverge dele.** A `PixelOperatorMono` já é a fonte da interface em `docs/design/mecanicas/terminal-estetica.md` (decide o repertório de glifos com base no que ela tem, e escolhe estender a própria fonte em vez de usar fallback), em `THIRD-PARTY-LICENSES.md` (CC0, Jayvee Enaguas) e nos arquivos em `resources/fonts/`. A estética "cockpit tático" é o nome da variante C aprovada em `docs/design/mecanicas/battle-screen.md` §2 ("Tatico Cockpit"). O que o kit acrescenta são os nomes de fallback depois da primeira fonte; o canon diz "sem fallback" para o texto do jogo (`terminal-estetica.md`, `copy-stubs-combate.md`). Se a pilha com `Consolas` e `DejaVu Sans Mono` do kit deve valer no jogo é pergunta ao líder (ver §8).
+**O kit confirma o canon, não diverge dele.** A `PixelOperatorMono` já é a fonte da interface em `docs/design/mecanicas/terminal-estetica.md` (decide o repertório de glifos com base no que ela tem, e escolhe estender a própria fonte em vez de usar fallback), em `THIRD-PARTY-LICENSES.md` (CC0, Jayvee Enaguas) e nos arquivos em `resources/fonts/`. A estética "cockpit tático" é o nome da variante C aprovada em `docs/design/mecanicas/battle-screen.md` §2 ("Tatico Cockpit"). O que o kit acrescenta são os nomes de fallback depois da primeira fonte; o canon diz "sem fallback" para o texto do jogo (`terminal-estetica.md`; a proposta `docs/design/propostas/copy-stubs-combate.md`, que não é canon, repete a regra). Se a pilha com `Consolas` e `DejaVu Sans Mono` do kit deve valer no jogo é pergunta ao líder (ver §8).
 
 ## 4. Tokens de cor
 

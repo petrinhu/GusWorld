@@ -4,8 +4,8 @@ Mapa de tudo que vive em `resources/images/` — **props, lore, cartas, símbolo
 conceito** — distinto dos sprites de jogo direcionais (esses estão em
 `resources/sprites/`, ver [`sprites-inventory.md`](sprites-inventory.md)).
 
-> Organizado 2026-07-23. Os PNGs são **gitignored** (`resources/images/*`), só no
-> disco+IDrive; este mapa é versionado. Antes disso era um dump plano de ~69
+> Organizado 2026-07-23. Os PNGs são versionados em Git LFS (padrão `resources/**/*.png` do
+> `.gitattributes`), e este mapa também. Antes disso era um dump plano de ~69
 > arquivos na raiz; reorganizado em subpastas espelhando a taxonomia de
 > `resources/prompts_images/` (onde vivem os prompts de geração).
 

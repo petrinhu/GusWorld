@@ -1,6 +1,6 @@
 # Character Sheet — Gus Vector Tavus Vance
 
-> **Spec mestre canônica:** `Resources/gusworld/character-spec-gus.md`
+> **Spec mestre canônica:** `docs/specs/character-spec-gus.md`
 > Este arquivo é o **shortcut de produção** para o time. Toda alteração visual de Gus exige aprovação do user (criador supremo).
 
 ## TL;DR de produção

@@ -496,16 +496,16 @@ MEDIDA, "Estrutura de topo"): 7 aguardando geração (só `_concept_front.png`),
 
 ### Pastas especiais (não são um personagem 1:1)
 
-- `icons-m5/` — retratos de combate + ícones (55 arquivos: 54 PNGs, inclui
+- `icons-m5/`: retratos de combate + ícones (50 arquivos: 49 PNGs, inclui
   `retratos/retrato_gus_*`, mais `REVISAO.html`).
 - `personagens_inspirados/` — arte-conceito HD de referência (183 arquivos; ex.
   `gus/gus_conceito.png` 1844×2304 — HD, NÃO é sprite de jogo).
 - `world/` — cenário dos Distritos Inferiores.
 - `models_frente/` — 9 arquivos, papel ainda não documentado (ver acima).
-- `prospero_vance/` — pasta vazia. Personagem canônico (`CHARS.md` linha 179,
+- `prospero_vance/`: não há pasta em `resources/sprites/` (medido em 23/12/2026). Personagem canônico (`CHARS.md` linha 179,
   ancestral direto da família Vance, histórico da Era 1 — ver `### prospero_vance/`
-  acima). Único, entre os 87 prompts de `resources/prompts_images/feitos/` ainda
-  sem sprite gerado, com pasta já criada.
+  acima). Um dos 87 prompts de `resources/prompts_images/feitos/` ainda
+  sem sprite gerado.
 
 ## Como gerar o que falta (PixelLab, pipeline canônica)
 
@@ -523,8 +523,8 @@ Detalhe da ferramenta em `reference_pixellab_mcp` (memória). Resumo:
 1. **Referência → 8 direções:** `create_character` **mode="v3"** +
    `reference_image_base64` = o `south.png` aprovado (≤256px, ~6KB de base64, cabe
    na tool call). Rotaciona AQUELE sprite exato, travando identidade + estilo (o
-   ciano do Cauã, o aparato do Gus). v3 sempre entrega 8 direções — as 4 diagonais
-   extras servem o item de backlog `ARTE-DIAGONAL-8DIR`.
+   ciano do Cauã, o aparato do Gus). v3 sempre entrega 8 direções; o jogo usa só as
+   4 cardeais (GW-26), e as 4 diagonais extras não entram no jogo sem decisão do líder.
 2. **Walk:** `animate_character` (template `walk`/`walking-*`, 1 ger/dir, ou v3
    custom) sobre o char criado.
 3. **Baixar SEMPRE os PNGs** pro `resources/sprites/<slug>/` (regra
