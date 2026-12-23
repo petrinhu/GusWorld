@@ -3999,3 +3999,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Régua de pontuação das pendências: **trocar o 20 por 21** na próxima reordenação.
 - Etapa de sabotagem na revisão: morreu; sai o trecho da linha de data da lei dos testes e as duas linhas do índice.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 18:50 -0300 | Jurídico, itens 7 a 10
+- Mestres que são pessoas reais: **nome parecido nos três de maior risco** (Einstein, Mandelbrot e Hayek). Os nomes novos vêm ao líder para escolha antes de qualquer troca.
+- Sprites: modelo só de imagem em domínio público; onde não houver, descrição escrita; os já feitos com foto sob licença de compartilhamento são refeitos.
+- Ficha de origem por arquivo que for ao jogo, e comprovante do plano pago do gerador de música.
+- Marca: pedir o registro antes de a página da loja ir ao ar, com busca de nomes parecidos antes.
+- Decidiu: o líder.
