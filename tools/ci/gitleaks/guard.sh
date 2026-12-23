@@ -6,6 +6,13 @@
 #   guard.sh scan <repo> <log>        runs gitleaks, then judges the outcome
 #   guard.sh judge <exit-code> <log>  judges an outcome already recorded
 # Prints GUARD_RC, GUARD_COUNT, GUARD_VERDICT and GUARD_REASON. Exit 0 only on accept.
+#
+# Known limit (verified 2026-12-23 against gitleaks 8.30.1): the verdict is parsed from
+# gitleaks' English log text, not from its JSON report. The judge needs these exact strings:
+# "N commit(s) scanned", "no leaks found", "leaks found: N" and "stderr is not empty". A
+# gitleaks upgrade that rewords any of them turns this gate red (format-unknown or
+# tool-error) with no real leak behind it. That red is the intended fail-closed behavior,
+# but nothing else would tell the cause apart, so check these strings first after an upgrade.
 set -u
 
 judge() {
