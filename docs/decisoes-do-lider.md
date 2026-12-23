@@ -1888,3 +1888,404 @@ D-9. O primeiro Conjuro da Ada ([L03-4], sem edição)
 
 ---
 
+
+
+### 2026-12-23 00:21 -0300 | C2: os IDs F-### dos mapas e do bestiário seguem o mestre | a ratificar
+- Pergunta: `entries-mapas-timeline.md` e `entries-fichas-bestiary.md` usam F-### com hífen e outro sentido; quem segue o link cai em plant errado.
+- Opções: (1) o mestre é `foreshadowing.md`: cada F-### vira o ID do mestre cuja linha descreve o mesmo plant, e o que não tem linha no mestre perde o ID e guarda a descrição; (2) criar IDs novos no mestre para os órfãos; (3) deixar os dois sistemas e declarar a diferença.
+- Escolha: (1). Correção mecânica, sem twist.
+- Gancho que planta: nenhum (escrituração).
+- Por quê: o cross-link é o mecanismo de payoff; cunhar F131+ abriria uma terceira numeração.
+- Porta: mão dupla
+- Custo de reverter: alto em volume (61 ocorrências), baixo em risco.
+- Decidiu: Capitolino (CPO)
+- Fontes: `docs/narrative/foreshadowing.md:27-156`, `achados/lote-13.md` C2.
+
+### 2026-12-23 00:21 -0300 | M2: duas Engrenagens-Mestras, e a da praça nasceu no ano da queda | a ratificar
+- Pergunta: a fonte da Praça da Compilação tem 700 anos; a relojoaria do altar tem 950. É o mesmo objeto?
+- Opções: (1) dois objetos: a fonte foi montada no ano do Colapso, à imagem da relojoaria do altar, e herdou o nome dela; quem a montou na praça no ano em que a Era 1 caiu, nenhum registro diz; (2) a fonte é a quarta engrenagem que falta ao altar, descida para a cidade; (3) unificar a idade.
+- Escolha: (1).
+- Gancho que planta: a última obra da Era 1 é uma cópia, feita no ano da queda, no lugar onde a cidade ia nascer.
+- Por quê: a (2) encostaria no quebra-cabeça de `03-catedrais:27` ("sincronizar uma quarta engrenagem"), e o jogo não pode dar a resposta (GW-38). As falas do Gus (MG-014, `entries-manuscrito-glossario.md:185`, os "700 anos" de `entries-mapas-timeline.md:87` e `:181`) ficam certas sem edição.
+- Porta: mão dupla
+- Custo de reverter: uma linha.
+- Decidiu: Capitolino (CPO)
+- Fontes: `01-cidade-cyber-gotica.md:16` e `:44`, `03-catedrais-neo-sylvania.md:23`, `:27` e `:67`.
+
+### 2026-12-23 00:21 -0300 | M3: o player anda pela nave do -80 sem que o mapa diga o nome dela | a ratificar
+- Pergunta: a linha 18 (-80) manda ao Mapa 3 ver São Camilo "ao longe", mas a legenda do Mapa 3 só tem a Atelaiá, medida "2 km a leste catedral principal".
+- Opções: (1) São Camilo não está ao longe: é a própria "catedral principal" de onde a legenda mede tudo (o povo chama o prédio de São Camilo de Catedral Principal, `tradicoes-cultura.md:276`), e a legenda nunca diz o nome dela; (2) acrescentar São Camilo como silhueta distante; (3) tirar a referência ao mapa.
+- Escolha: (1).
+- Gancho que planta: o player cruza no Ato 2 a nave onde 17 morreram em -80, e só quem liga a linha 18 à tabela de aliases descobre onde estava.
+- Por quê: a (2) poria São Camilo vista de São Camilo, porque o alias "Catedral Principal" já é dela.
+- Porta: mão dupla
+- Custo de reverter: uma célula.
+- Decidiu: Capitolino (CPO)
+- Fontes: `entries-mapas-timeline.md:160` e `:492`, `tradicoes-cultura.md:276`, `timeline.md:122`, `lore-bible.md:491`.
+
+### 2026-12-23 00:21 -0300 | M4: "Hugo tem razão" não decifra o F060 | a ratificar
+- Pergunta: a anotação do mapa 8 fecha o enigma que o F060 diz não decifrado?
+- Opções: (1) não fecha: o Gus confirma que o tique de 23 segundos é intencional (a tese do Hugo) sem decifrar o que ele diz; (2) trocar o F060.
+- Escolha: (1). Sem edição. A grafia "23.000s", que é voz do Gus, vai à Parte 3 (Q-3).
+- Gancho que planta: saber que a mensagem existe e não saber lê-la.
+- Porta: mão dupla
+- Custo de reverter: nulo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `foreshadow-links.md:130`, `entries-mapas-timeline.md:402`.
+
+### 2026-12-23 00:21 -0300 | M5, m7, m-13, m-14 e F133: as contagens do foreshadowing | a ratificar
+- Pergunta: cabeçalhos e totais não batem com as tabelas (31/17/16 contra 39/27/20; 35 contra 38; AMBIENT "3" contra 5; "~70 entradas" contra 130; F133 fora da série).
+- Opções: (1) acertar cada número pela lista de IDs da própria linha, incluindo os gêmeos achados agora em `foreshadowing.md:402-413` (E1 9, E3 13, END 14); (2) acertar só os apontados.
+- Escolha: (1). Correção mecânica, sem twist (L-17: gêmeos no mesmo quadro).
+- Gancho que planta: nenhum.
+- Por quê: o total de 130 de `foreshadow-links.md:373` já fecha, porque F063 e F064 estão na tabela de endings (`:315-316`).
+- Porta: mão dupla
+- Custo de reverter: baixo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `foreshadow-links.md:40`, `:84`, `:116`, `:302`, `:348`, `:360-362`, `:379`, `:388`; `foreshadowing.md:23`, `:402-413`.
+
+### 2026-12-23 00:21 -0300 | M6: dois "Doc 9", e só um é do catálogo | a ratificar
+- Pergunta: o doc 9 é o diário queimado do Davi (DD-009, F076) ou o diário do Aldebrando?
+- Opções: (1) o doc 9 do catálogo é o do Davi; o do Aldebrando é o P-DOC-ALDB, fora do catálogo numerado, e a Ordem o chama de Nono Caderno, o nono da série que ele copiava; (2) renumerar o do Aldebrando com número novo; (3) dar o 9 ao Aldebrando.
+- Escolha: (1).
+- Gancho que planta: dois "nove" no Diário, um queimado e um copiado, e o jogo não diz se é acaso.
+- Por quê: o catálogo e o F076 já são do Davi; o F072 já chama o do Aldebrando de P-DOC-ALDB.
+- Porta: mão dupla
+- Custo de reverter: baixo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `entries-docs-descobriveis.md:46`, `foreshadow-links.md:147` e `:169`.
+
+### 2026-12-23 00:21 -0300 | M7: o HUD rotula 247 como Bronze, e a Mecânico-meta fica invisível de propósito | a ratificar
+- Pergunta: o HUD de exemplo diz "Prata ~62%" para 247 de ~700 (35%, abaixo do piso de ~380), e não mostra a Mecânico-meta, que o Ouro exige.
+- Opções: (1) rótulo Bronze ~35%; a Mecânico-meta segue fora do HUD de propósito: é o critério do Ouro que o player não vê medido; (2) acrescentar a barra Meta.
+- Escolha: (1).
+- Gancho que planta: o player chega ao Ouro sem saber que uma das réguas existia.
+- Porta: mão dupla
+- Custo de reverter: duas linhas.
+- Decidiu: Capitolino (CPO)
+- Fontes: `knowledge-gates.md:122`, `:184`, `:198`.
+
+### 2026-12-23 00:21 -0300 | M8, m4 e m5: a média dos companions e as contagens de categoria | a ratificar
+- Pergunta: "média de 3 companions" contra 6 categorias de companion; "12" categorias operacionais contra 10; "4-5 categorias plenas" contra uma lista de 10.
+- Opções: (1) a média é a dos 3 companions com mais pontos (bate com "Com: 84" e com "atualmente 22"); o agrupamento operacional é 10 (Companions agregado mais 9 avulsas), e o HUD mostra 9 porque a Meta fica fora; "categorias plenas" conta 5 no agrupamento operacional; (2) média dos 6.
+- Escolha: (1). Correção mecânica, sem twist.
+- Porta: mão dupla
+- Custo de reverter: baixo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `knowledge-gates.md:27`, `:47`, `:122`, `:231`, `:300`.
+
+### 2026-12-23 00:21 -0300 | Achado novo: horas de campanha em `knowledge-gates.md` §7 | a ratificar
+- Pergunta: os quatro perfis dizem "Joga em ~4-5h", "~5-7h", "~6-8h" e "~5-6h", contra o C-15 (campanha longa, sem número de horas).
+- Opções: (1) trocar as horas por ritmo relativo entre os perfis; (2) levar ao líder.
+- Escolha: (1). Correção mecânica: aplica lei, não decide nada novo (precedente ON4).
+- Porta: mão dupla
+- Custo de reverter: quatro linhas.
+- Decidiu: Capitolino (CPO)
+- Fontes: `GODS_LAWS.md` GW-29 (C-15), `knowledge-gates.md:282`, `:290`, `:298`, `:306`.
+
+### 2026-12-23 00:21 -0300 | m2: a Festa da Compilação abre o mês, e a versão antiga ainda o fecha | a ratificar
+- Pergunta: o glossário diz que a Festa "fecha o mês"; o canon a põe em 1º de setembro.
+- Opções: (1) a festa oficial abre o mês no dia 1; a versão antiga, no quintal dos Neumann, ainda o fecha, como antes da cooptação; (2) trocar só a palavra.
+- Escolha: (1), sem edição: o glossário é do Diário (níveis destravados pelo player, `:309`) e pode ser voz do Gus; com esta decisão, "fecha o mês" fica certo, porque fala da versão antiga, que é a que o Gus conhece de perto. Se o líder quiser a frase explícita, é edição na voz do Gus e vai a ele.
+- Gancho que planta: duas festas do mesmo nome no mesmo mês, uma de vitrine e uma de quintal.
+- Por quê: a rodada 11 já pôs a versão antiga no quintal dos Neumann.
+- Porta: mão dupla
+- Custo de reverter: nulo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `entries-manuscrito-glossario.md:396`, `entries-mapas-timeline.md:550`, `01-cidade-cyber-gotica.md:115`.
+
+### 2026-12-23 00:21 -0300 | m3: o sumário dos mapas conta o que a tabela tem | a ratificar
+- Pergunta: o sumário diz Era 2 ~16, Era 3 ~22 e "50+"; a tabela tem 18, 33 e 70.
+- Escolha: contar pela tabela (Era 1 8, Era 2 18, Era 3 pré-jogo 33, Ano 0 8, pós-créditos 3, total 70). Correção mecânica, sem twist.
+- Porta: mão dupla
+- Custo de reverter: baixo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `entries-mapas-timeline.md:33-38`, `:454`, linhas 1 a 70 do §2.
+
+### 2026-12-23 00:21 -0300 | M-01: a Sterling Corp dos runners é a Apex-Data de -20 | a ratificar
+- Pergunta: os Dutos dizem que a Sterling Corp redirecionou o fluxo nos anos -20; a Sterling Corp só existe em -12.
+- Opções: (1) quem redirecionou foi a Apex-Data, com o Sterling na diretoria técnica; os runners dizem "a Sterling Corp", oito anos antes de ela existir, e só erram o nome; (2) mudar a data para -12.
+- Escolha: (1).
+- Gancho que planta: a memória de rua acerta o homem e erra a empresa, e quem sabe a timeline vê que ele já mandava antes de ter firma.
+- Porta: mão dupla
+- Custo de reverter: uma frase.
+- Decidiu: Capitolino (CPO)
+- Fontes: `04-dutos-infernais.md:39`, `timeline.md:149-159`, SL-14.
+
+### 2026-12-23 00:21 -0300 | M-03: Marlena foi detida depois do protesto de -3 | a ratificar
+- Escolha: alinhar `05-setor-mirage.md:52` ao `CHARS.md:110` e à IA-30/I-b (detida depois do protesto no festival de -3). Já decidido; só alinhamento.
+- Porta: mão dupla
+- Custo de reverter: uma frase.
+- Decidiu: Capitolino (CPO)
+- Fontes: `CHARS.md:110`, IA-30, I-b.
+
+### 2026-12-23 00:21 -0300 | M-04: a cisterna seguiu dando água séculos depois da queda | a ratificar
+- Pergunta: "Trezentos anos depois" não fecha: entre o fim da Era 1 (-700) e o Cult (-35) há quase 700 anos.
+- Opções: (1) o mecanismo público seguiu soltando água muito depois de a Era 1 cair: pelo desgaste do bronze, a última válvula fechou uns trezentos anos antes do Cult, e quem manteve a cisterna aberta esse tempo todo, nenhum registro diz; (2) trocar por "séculos depois".
+- Escolha: (1).
+- Gancho que planta: alguém cuidou de uma cisterna pública por séculos de cidade morta.
+- Porta: mão dupla
+- Custo de reverter: uma frase.
+- Decidiu: Capitolino (CPO)
+- Fontes: `05-setor-mirage.md:101-103`, `timeline.md` (Era 1).
+
+### 2026-12-23 00:21 -0300 | M-05: Sonja se diz co-fundadora; o primeiro hierofante se perdeu do registro | a ratificar
+- Pergunta: timeline, facções e Mirage dizem "co-fundadora" sem a ressalva do `CHARS.md:85` (co-fundação simbólica, atribuída por ela).
+- Opções: (1) as três passam a dizer que é a versão do registro do Cult e que o primeiro hierofante se perdeu; (2) tirar a palavra.
+- Escolha: (1).
+- Gancho que planta: o Cult tem um fundador sem nome, e quem escreveu a história foi a segunda.
+- Porta: mão dupla
+- Custo de reverter: três frases.
+- Decidiu: Capitolino (CPO)
+- Fontes: `CHARS.md:85`, `timeline.md:131`, `factions.md:518`, `05-setor-mirage.md:274`.
+
+### 2026-12-23 00:21 -0300 | M-06: o cabo é sete anos mais velho que a Torre Mater | a ratificar
+- Pergunta: a linha da base da Torre Mater é de -65; a torre, de -58.
+- Opções: (1) o cabo veio antes, e a torre foi erguida em volta dele; quem o lançou, nenhum registro diz (é o mesmo ano em que a Casa Neumann atual foi construída); (2) igualar as datas.
+- Escolha: (1).
+- Gancho que planta: uma linha de transmissão que esperou sete anos por uma torre.
+- Porta: mão dupla
+- Custo de reverter: uma célula.
+- Decidiu: Capitolino (CPO)
+- Fontes: `07-zona-do-silencio.md:58` e `:97`, X-6.
+
+### 2026-12-23 00:21 -0300 | M-09: as 23 placas e o nome da trilha | a ratificar
+- Pergunta: "algumas caíram" contra 23 extraídas; e o texto chama de "dos Pioneiros" a trilha que o `PLACES.md` chama de Trilha das Sementes.
+- Opções: (1) as 23 foram todas levadas, e "caíram" é o que a aldeia acredita; no registro é a Trilha das Sementes, e a aldeia a chama de Trilha de Latão dos Pioneiros, certa de que ela continua a trilha de 50 placas da Selve Sombria; nenhuma placa diz se continua; (2) renomear tudo para Trilha das Sementes.
+- Escolha: (1).
+- Gancho que planta: duas trilhas de latão que a aldeia acha que são uma só.
+- Porta: mão dupla
+- Custo de reverter: um parágrafo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `08-selve-profunda.md:32`, `:34`, `:99`, `:110`, `:187`; `PLACES.md:99` e `:118`.
+
+### 2026-12-23 00:21 -0300 | M-10: as quatro aldeias da borda | a ratificar
+- Escolha: alinhar `factions.md:342` à rodada 11, M-6 (o Pelicano Branco e as três dos clãs; os outros vilarejos pós-Êxodo ficam mais para dentro e a cidade não os conta). Já decidido; só alinhamento.
+- Porta: mão dupla
+- Custo de reverter: uma frase.
+- Decidiu: Capitolino (CPO)
+- Fontes: `PLACES.md:66`, rodada 11 M-6.
+
+### 2026-12-23 00:21 -0300 | M-11, #16 e #29: oito catedrais, e a conta oficial esconde uma | a ratificar
+- Pergunta: "3 em uso ativo" contra duas ativas; "duas perdidas" contra "três"; "uma saqueada" contra três; e o Doc 15 fala da "terceira" perdida.
+- Opções: (1) cinco conhecidas: duas ativas (Quarta e Quinta) e três saqueadas (Atelaiá e São Vargas em -3, São Camilo em -8), com a sede de São Camilo viva no exílio, no anexo do Núcleo; das oito derivadas, o plano oficial da Ordem conta duas perdidas e o círculo da Mestre Lavínia Sevra conta três, e ninguém diz por que as contas diferem; a "terceira" do Doc 15 é a que só o círculo conta; (2) igualar tudo em duas perdidas.
+- Escolha: (1).
+- Gancho que planta: a revelação final de lore (o Doc 15) mora na catedral que a conta oficial não admite que existe, e o círculo, que conta três, nunca diz onde ficam (`factions.md:692`).
+- Por quê: o Doc 15 é distinto da Catedral-Mãe (dá as coordenadas dela), então a Q-13 do líder fica intacta.
+- Porta: mão dupla
+- Custo de reverter: cinco frases.
+- Decidiu: Capitolino (CPO)
+- Fontes: `factions.md:149`, `:163`, `:692`; `lore-bible.md:58`, `:163`; `PLACES.md:37-41`; `in-world-docs.md:639-640`; decisão do líder de 22/12 23:21.
+
+### 2026-12-23 00:21 -0300 | M-12: quantas sementes voltam depende do final | a ratificar
+- Pergunta: `factions.md:422` diz que 60% voltam sempre; o Bronze perde 100%, a Prata recupera 60%, o Ouro 100%.
+- Opções: (1) a linha da facção passa a depender do final, e os 40% que o vilarejo dá por perdidos para sempre só voltam no Ouro; (2) tirar o número da facção.
+- Escolha: (1).
+- Gancho que planta: o "perdido para sempre" é o que o vilarejo acredita, e só quem lê o rastro inteiro prova o contrário.
+- Porta: mão dupla
+- Custo de reverter: uma frase.
+- Decidiu: Capitolino (CPO)
+- Fontes: `knowledge-gates.md:114`, `:134`, `:155`; `foreshadowing.md:180-182`.
+
+### 2026-12-23 00:21 -0300 | M-13 e m-08: o console do Posto 7 e a operação que a timeline não tem | a ratificar
+- Pergunta: "Validação Pendente há 19 anos" contra a operação de -7 a -5; e o cross-ref de `07-zona-do-silencio.md:174` manda à timeline um evento que ela não tem.
+- Opções: (1) o console pisca desde -5, há cinco anos (L-d da rodada 2); o cross-ref aponta para o F045, o F065 e o `CHARS.md` (Joaquim), e diz que a timeline não traz a operação porque nem a Sterling lembra dela; (2) criar as linhas na timeline.
+- Escolha: (1).
+- Gancho que planta: a única memória da Operação Espelho Acústico é um console que ainda espera validação.
+- Porta: mão dupla
+- Custo de reverter: duas frases.
+- Decidiu: Capitolino (CPO)
+- Fontes: `foreshadowing.md:71` e `:254`, rodada 2 L-d, `CHARS.md:90`.
+
+### 2026-12-23 00:21 -0300 | m-01: Bruno Caval na rua, fora do setor dele | a ratificar
+- Pergunta: o `CHARS.md` põe o Bruno na patrulha dos Dutos; a Periferia o põe como mini-boss de rua; o mini-boss da FIR é o Heitor.
+- Opções: (1) é ele quem comanda a patrulha de rua, fora do setor dele, e a ficha da FIR não diz o que ele faz ali; não é o mini-boss; (2) trocar por um soldado sem nome.
+- Escolha: (1).
+- Gancho que planta: o homem que carregou o patrimônio saqueado em -3 aparece onde não devia estar.
+- Porta: mão dupla
+- Custo de reverter: uma frase.
+- Decidiu: Capitolino (CPO)
+- Fontes: `CHARS.md:105`, `factions.md:304` e `:328`, `04-dutos-infernais.md:130`, `06-periferia.md:206`.
+
+### 2026-12-23 00:21 -0300 | m-02: duas mortes que a FIR não registra | a ratificar
+- Pergunta: a irmã da Vespa (batida FIR, -7) e o marido da Mara (-3) não estão na timeline nem no `CHARS.md`.
+- Opções: (1) ficam como estão: a timeline registra o mundo, não cada morte de NPC; as duas caem em anos de grande movimento da FIR, e nenhum papel da FIR registra batida ou obra nessas datas; (2) criar linhas na timeline.
+- Escolha: (1). Sem edição.
+- Gancho que planta: duas viúvas de ausência de registro.
+- Porta: mão dupla
+- Custo de reverter: nulo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `04-dutos-infernais.md:122`, `07-zona-do-silencio.md:126`.
+
+### 2026-12-23 00:21 -0300 | m-03: as saídas dos Dutos que a FIR não mapeia | a ratificar
+- Pergunta: o §9 dos Dutos não cita o Duto Periférico Norte (Mirage) nem a boca de inspeção que leva à Estação Espelho Acústico.
+- Opções: (1) acrescentar um item ao §9 com as duas saídas, que só o Cauã conhece e que não aparecem no mapa da FIR, dona nominal dos Dutos; o depósito de placas da FIR fica sem menção na Periferia, porque é depósito que a Periferia não sabe que tem; (2) só listar.
+- Escolha: (1).
+- Gancho que planta: a FIR é dona de um labirinto que não conhece inteiro.
+- Porta: mão dupla
+- Custo de reverter: um item de lista.
+- Decidiu: Capitolino (CPO)
+- Fontes: `05-setor-mirage.md:265`, `07-zona-do-silencio.md:166`, `08-selve-profunda.md:187`.
+
+### 2026-12-23 00:21 -0300 | m-04: a menina do cartaz é de antes de a Iara nascer | a ratificar
+- Pergunta: o cartaz é da Era 2 tardia, e a Iara (nascida em -12) só teria 5 anos em -7.
+- Opções: (1) o Setor jura que a menina da foto é a Iara, mas o cartaz é de antes de ela nascer, e o player não tem como saber quem é; (2) mudar a era do cartaz.
+- Escolha: (1). Não diz nada sobre os pais da Iara.
+- Gancho que planta: uma menina com o rosto da Iara antes da Iara.
+- Porta: mão dupla
+- Custo de reverter: uma célula.
+- Decidiu: Capitolino (CPO)
+- Fontes: `05-setor-mirage.md:69`, `timeline.md:164`.
+
+### 2026-12-23 00:21 -0300 | m-05: o feixe faz um desvio para culpar o telhado do Penkin | a ratificar
+- Pergunta: a leitura dos óculos, feita no quintal do Penkin, põe a oficina "três quadras ao norte"; a oficina fica três quadras ao sul do quintal.
+- Opções: (1) a origem é "três quadras ao sul", na mesma direção do destino: o feixe sobe da oficina até a antena do Penkin só para voltar ao sul, e quem rastrear pela subestação chega ao telhado errado; (2) trocar só a palavra.
+- Escolha: (1). A leitura dos óculos não é fala do Gus. Depois da troca, origem e destino dizem "três quadras ao sul", o que põe a subestação 11 junto da oficina, e isso é de propósito: bate com `05-setor-mirage.md:263` ("subestação FIR perto da oficina Dante").
+- Gancho que planta: o desvio inútil é a prova de que o repetidor existe para despistar.
+- Porta: mão dupla
+- Custo de reverter: uma linha.
+- Decidiu: Capitolino (CPO)
+- Fontes: `06-periferia.md:68`, `:194`, `:289-292`; F003.
+
+### 2026-12-23 00:21 -0300 | m-06: o memorando do Doc 8 e a morte do Aldebrando no mesmo meio ano | a ratificar
+- Escolha: o cross-ref de `06-periferia.md:333` aponta para o Doc 8 em `in-world-docs.md`, datado de -0.5, e diz que a timeline marca -0.5 só pela morte do Aldebrando; os dois papéis caem no mesmo meio ano e nenhum cita o outro.
+- Gancho que planta: coincidência de data que o jogo não explica.
+- Porta: mão dupla
+- Custo de reverter: uma linha.
+- Decidiu: Capitolino (CPO)
+- Fontes: `timeline.md:186`, DA-2.
+
+### 2026-12-23 00:21 -0300 | m-10: a Anhuera abriu a câmara e a lacrou de novo com a sequência da Era 1 | a ratificar
+- Pergunta: estação de -90 contra parceria de -95; e câmara "intacta há 700 anos" contra aberta em -94.
+- Opções: (1) a estação veio cinco anos depois da parceria; a Anhuera abriu a câmara em -94 e a lacrou de novo com a mesma sequência da Era 1, e como ela sabia a sequência, nenhum registro diz; (2) igualar datas e tirar o "intacta".
+- Escolha: (1).
+- Gancho que planta: uma fundadora Pythia que sabia fechar uma porta da Era 1.
+- Porta: mão dupla
+- Custo de reverter: duas frases.
+- Decidiu: Capitolino (CPO)
+- Fontes: `08-selve-profunda.md:38`, `:42`, `:93`; `timeline.md:120`.
+
+### 2026-12-23 00:21 -0300 | m-11 e m-12: grafia e contagem em `factions.md` | a ratificar
+- Escolha: "eflufluente" vira "efluente"; "1-2 NPCs aliados" vira "3", como a lista de `:496-500`. Correção mecânica, sem twist.
+- Porta: mão dupla
+- Custo de reverter: nulo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `factions.md:450`, `:496-500`, `:677`.
+
+### 2026-12-23 00:21 -0300 | Língua 1, 4 e 5: *cala*, *lhin-* e *morsylva* | a ratificar
+- Pergunta: "cale -> cala" muda vogal, contra a regra de reversibilidade; a raiz *lhin-* começa por alofone; *morsylva* não tem a lenição do 2º elemento de composto.
+- Opções: (1) *cala* é substantivo pelo sufixo *-a*, sem lenição, e o exemplo do genitivo passa a *hylva en elen*; *lhin-* é falso positivo, porque a regra de `01-fonologia.md:29` proíbe alofone só em raiz nova, e a `:36` já registra *lhin-* como palatalização lexicalizada; *morsylva* é nome colado pela Era 3, e a forma regular seria *morhylva*; (2) criar exceções na regra.
+- Escolha: (1). Os itens 2 e 3 (acento e etimologia do nome Sylvarin) tocam a escolha do líder de 23/06 e estão na Parte 3 (Q-11).
+- Gancho que planta: o player que aprende a regra descobre sozinho que a cidade colou um nome sem a mutação (pista de decifragem, sem dar resposta de quebra-cabeça).
+- Por quê: o Pillar 2 pede língua regular; a quebra fica fora dela, no uso da Era 3.
+- Porta: mão dupla
+- Custo de reverter: três linhas.
+- Decidiu: Capitolino (CPO)
+- Fontes: `00-arquitetura.md:3` e `:48`; `01-fonologia.md:29`, `:36`, `:49`; `02-lexico-semente.md:148-150`, `:170`; `03-gramatica-nucleo.md:9`, `:22`, `:37`, `:43`.
+
+### 2026-12-23 00:21 -0300 | #7 e #9: datas do Doc 8 e do Doc 10 | a ratificar
+- Escolha: Doc 8, "-0.5 (semanas antes)" vira "-0.5 (seis meses antes do início do jogo)" (DA-2); Doc 10, "-45 (40 anos antes)" vira "45 anos antes". Correção mecânica, sem twist.
+- Porta: mão dupla
+- Custo de reverter: nulo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `in-world-docs.md:317`, `:400`; DA-2.
+
+### 2026-12-23 00:21 -0300 | #10 e #40: a Catedral Principal foi saqueada, e o relógio do altar ainda gira | a ratificar
+- Pergunta: as tradições igualam a "Catedral Principal" a São Camilo "em uso ativo primaz", mas São Camilo foi saqueada em -8 e a sede vive no anexo do Núcleo.
+- Opções: (1) o prédio de São Camilo segue sendo a Catedral Principal para o povo; foi saqueado em -8, a sede fugiu para o anexo do Núcleo, mas a relojoaria do altar, grande demais para a Sterling levar, segue girando, e a Ordem ainda manda o aprendiz do mês sincronizá-la; o nome genérico "Catedral de Neo-Sylvania" (#40) segue valendo para a nave jogável; (2) passar o título a outra catedral.
+- Escolha: (1). A assinatura "Mestre da Quarta Catedral" do Atelaiá fica como está: ele era mestre da Quarta e escreveu em São Camilo. `in-world-docs.md:100` (a arca na biblioteca do Velhusto) fica sem edição.
+- Gancho que planta: uma catedral sem sede, sem acervo e sem dono, onde alguém ainda vai todo mês acertar o relógio.
+- Por quê: aplica a decisão do líder de 22/12 23:21 (sede exilada) às tradições, que ainda dizem "3 ativas", e mantém viva a relojoaria de `03-catedrais:23` e `:67`, do glossário `:424` e da M2.
+- Porta: mão dupla
+- Custo de reverter: duas células.
+- Decidiu: Capitolino (CPO)
+- Fontes: `tradicoes-cultura.md:270`, `:276`; `in-world-docs.md:100`, `:126`; `PLACES.md:39`.
+
+### 2026-12-23 00:21 -0300 | #11: duas praças de nome parecido | a ratificar
+- Pergunta: o sebo do Doc 18 fica na "Praça do Compilador, Periferia"; o `PLACES.md` só tem a Praça da Compilação, no Núcleo.
+- Opções: (1) são duas: a da Compilação (Núcleo, centro civil, fonte que gira) e a do Compilador (Periferia, chafariz seco do F067, sebo do F068); (2) fundir numa só.
+- Escolha: (1). Sem edição no texto; a entrada nova do `PLACES.md` vai à Parte 4.
+- Gancho que planta: uma praça com fonte viva e outra com fonte seca, com o mesmo santo no nome.
+- Porta: mão dupla
+- Custo de reverter: baixo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `in-world-docs.md:758`, `foreshadowing.md` F067 e F068, `PLACES.md:78`, rodada 25 colisão 6.
+
+### 2026-12-23 00:21 -0300 | #12: o fragmento público do Doc 1 desde o Ato 1 | a ratificar
+- Pergunta: o Doc 1 diz Ato 3 para o fragmento do átrio; a distribuição por ato o põe no Ato 1 e a versão completa no Ato 3.
+- Opções: (1) o fragmento é legível desde o Ato 1, e o que ele corta só se vê quando o player lê as duas versões; (2) tirar o doc 1 do Ato 1.
+- Escolha: (1).
+- Gancho que planta: a propaganda que o player leu no começo muda de sentido no fim.
+- Porta: mão dupla
+- Custo de reverter: uma linha.
+- Decidiu: Capitolino (CPO)
+- Fontes: `in-world-docs.md:30`, `:1039`, `:1047`.
+
+### 2026-12-23 00:21 -0300 | #13: a Apex-Data morre por dentro em -19 e só é enterrada em -16 | a ratificar
+- Pergunta: a timeline diz "Empresa colapsa" em -19; os docs 5 e 17 têm a Apex funcionando até a liquidação de -16.
+- Opções: (1) o Chapter 11 a mantém de pé como casca até -16, e quem segue lá dentro, como o Bartolo do doc 17, trabalha três anos para uma empresa que já acabou; (2) mudar o colapso para -16.
+- Escolha: (1).
+- Gancho que planta: três anos de gente trabalhando para um cadáver, que o Sterling já tinha esvaziado.
+- Porta: mão dupla
+- Custo de reverter: uma frase.
+- Decidiu: Capitolino (CPO)
+- Fontes: `timeline.md:151`, `in-world-docs.md:209`, `:718`, `:725-731`.
+
+### 2026-12-23 00:21 -0300 | #17 a #22: lore-bible alinhada | a ratificar
+- #17: os "3 outros" sub-diretores ganham os nomes do `CHARS.md:102-104`. Alinhamento.
+- #18: o Cronômetro Ressonante é token de latão, analógico, e a §7.9 passa a dizer que ele é a exceção dentro da exceção; quem o cunhou, ninguém na Ordem diz. Gancho.
+- #19: "(ver §10)" vira "(ver §9)" nas duas linhas. Correção mecânica.
+- #20: a Selagem Asmódica foi criada em -80 e executada pela primeira vez em -78 (rodada 21, D-1).
+- #21: três aliados perdidos: a Ardenia e o Cândido, que a timeline registra, e um terceiro que o Velhusto nunca nomeia em voz alta. Gancho.
+- #22: dois papéis oficiais para a morte do Davi: o laudo da FIR diz acidente operacional; a carta que a FIR mandou à Inácia culpa a negligência do menor. Gancho: o próprio Estado conta duas mortes diferentes.
+- Porta: mão dupla
+- Custo de reverter: baixo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `lore-bible.md:73`, `:262`, `:280`, `:330`, `:491`, `:505`, `:529`, `:548`; `timeline.md:157`, `:180`; `CHARS.md:101-104`.
+
+### 2026-12-23 00:21 -0300 | #24: o Doc 13 diz onde estão as anotações, não as reproduz | a ratificar
+- Opções: (1) o Doc 13 aponta o armário da escola, e o player nunca sabe se a Inácia já foi lá; (2) pôr um fragmento no Doc 13.
+- Escolha: (1).
+- Gancho que planta: um esconderijo que talvez já esteja vazio.
+- Porta: mão dupla
+- Custo de reverter: uma frase.
+- Decidiu: Capitolino (CPO)
+- Fontes: `in-world-docs.md:91`, `:551-553`.
+
+### 2026-12-23 00:21 -0300 | #26: a placa do Doc 15 é mais velha que a inscrição | a ratificar
+- Opções: (1) ~-770 é a estimativa carbônica do suporte; a inscrição é de ~-750, gravada numa placa que já tinha vinte anos quando alguém a escolheu; (2) trocar para ~-750.
+- Escolha: (1).
+- Gancho que planta: por que gravar as coordenadas da Catedral-Mãe numa pedra velha, e não numa nova.
+- Porta: mão dupla
+- Custo de reverter: uma linha.
+- Decidiu: Capitolino (CPO)
+- Fontes: `in-world-docs.md:638`, `timeline.md:89`, `lore-bible.md:481`.
+
+### 2026-12-23 00:21 -0300 | #28: as Catedrais de Silício são as torres em volta da Cúpula | a ratificar
+- Escolha: são as torres híbridas que crescem como tumor em volta da Cúpula Sterling (o "skyline tumoral" do `PLACES.md:87`); a cidade as chama de catedrais. Sem edição no texto; a entrada vai à Parte 4.
+- Gancho que planta: a Sterling copiou a forma das catedrais, e a Selve não aceitou a cópia.
+- Porta: mão dupla
+- Custo de reverter: baixo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `lore-bible.md:130`, `:134`; `PLACES.md:87`.
+
+### 2026-12-23 00:21 -0300 | #34: um fone é escuta, os dois são dor | a ratificar
+- Pergunta: a regra diz que os fones da Linda "nunca saem" fora da dor; mas `vozes-party.md:828`, a F22 e a cena 16 a mostram com um fone fora.
+- Opções: (1) tirar um fone é meia parada, para ouvir alguém de perto (o silêncio pós-luta, o "Ninguém sangrando?"); os dois só saem na dor real, e ninguém comenta nenhum dos dois; (2) tirar o fone das três cenas.
+- Escolha: (1).
+- Gancho que planta: na cena 16 um fone já estava fora antes de alguém falar: ela já escutava o Gus antes de ele perguntar.
+- Por quê: preserva as três cenas aprovadas e dá à regra do líder uma segunda marcha, sem tocar nela (a frase em `vozes-party.md:920` vai à Parte 4).
+- Porta: mão dupla
+- Custo de reverter: duas frases.
+- Decidiu: Capitolino (CPO)
+- Fontes: `vozes-party.md:828`, `:920`; `farpas-linguagens.md:272`, `:332`, `:336`; `comic-reliefs/cena-16-ela-esta-pensando.md:126`; `comic-reliefs/cena-17-pra-frente-e-pra-tras.md:150`.
+
+### 2026-12-23 00:21 -0300 | #38: "essa é da minha família" | a ratificar
+- Escolha: fica como está. A Iara diz isso diante de uma carta Pythia, e o jogo não diz se é ironia ou pista. Nada se afirma sobre os pais dela.
+- Porta: mão dupla
+- Custo de reverter: nulo.
+- Decidiu: Capitolino (CPO)
+- Fontes: `comic-reliefs/cena-16-ela-esta-pensando.md:81`, `timeline.md:164`, `CHARS.md:29`.
+
+---
+
