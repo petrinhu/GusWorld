@@ -328,7 +328,7 @@ Eusébio, segundo a placa, fora descendente direto da Matriarca Albertina Argén
 
 Eusébio nascera em -145, em comunidade refúgio voluntária descendente direta da linhagem Albertina Argéndia em quatro gerações. A formação inicial articulou-se em comunidade familiar descentralizada das Famílias-Pilastra Era 1; a ascendência cronística cobriu quinze anos cumulativos.
 
-Casara-se com Atelaiá em -120, cinco anos antes da codificação canônica do Asmódico inicial. O casamento aconteceu numa câmara reservada da Catedral-Mãe (ainda em pé antes da submersão em -700 documentada em §2.8); foi presidido pelo Mestre-Hierofante em exercício terminal. A cerimônia articulou a convergência das duas linhagens fundadoras (Argéndia e Chevalier) em descendência ininterrupta.
+Casara-se com Atelaiá em -116, um ano antes da codificação canônica do Asmódico inicial. O casamento aconteceu numa câmara reservada da Catedral-Mãe (ainda em pé antes da submersão em -700 documentada em §2.8); foi presidido pelo Mestre-Hierofante em exercício terminal. A cerimônia articulou a convergência das duas linhagens fundadoras (Argéndia e Chevalier) em descendência ininterrupta.
 
 Viveu entre -145 e -90; portanto sobreviveu vinte e cinco anos à esposa, em exercício terminal preservado em arquivo restrito. Atelaiá falecera em -115 em horizonte da codificação canônica do Asmódico inicial; Eusébio articulou em vinte e cinco anos sobreviventes a continuidade do ofício, em exercício terminal canônico.
 
@@ -358,11 +358,11 @@ A rede de cópias paratextuais que Eusébio distribuiu pelas catedrais menores c
 
 Anotei longamente a reconstrução técnica em coluna esquerda do caderno (aproximadamente vinte páginas). A coluna direita recebeu inferência interpretativa pareada com indicação de incerteza declarada.
 
-Casamento, portanto, não foi acessório biográfico; foi instituição co-codificadora. As duas Famílias-Pilastra canonizadas em §7.3, a Argéndia e a Chevalier, convergiram em -120 no casamento dos dois, e a convergência sustentou a fundação canônica do Asmódico cinco anos depois. Anotei a observação em coluna paralela do caderno auxiliar, com a indicação institucional clara: "co-codificação Atelaiá-Eusébio em par; preservar nominalmente Eusébio em rodapé canônico das gerações futuras". A anotação seria recuperada por Cassandra Chevalier, minha sucessora direta na linha cronística, e está hoje em ata vespertina da Vigília como reconhecimento institucional formal da co-codificação. Demorou sete gerações; veio.
+Casamento, portanto, não foi acessório biográfico; foi instituição co-codificadora. As duas Famílias-Pilastra canonizadas em §7.3, a Argéndia e a Chevalier, convergiram em -116 no casamento dos dois, e a convergência sustentou a fundação canônica do Asmódico um ano depois. Anotei a observação em coluna paralela do caderno auxiliar, com a indicação institucional clara: "co-codificação Atelaiá-Eusébio em par; preservar nominalmente Eusébio em rodapé canônico das gerações futuras". A anotação seria recuperada por Cassandra Chevalier, minha sucessora direta na linha cronística, e está hoje em ata vespertina da Vigília como reconhecimento institucional formal da co-codificação. Demorou sete gerações; veio.
 
 As duas Famílias-Pilastra (Argéndia e Chevalier) compõem a **convergência institucional matrimonial Era 1**. A linhagem Argéndia descende da Matriarca Albertina Argéndia em -250, há mais de duzentos anos cumulativos. A linhagem Chevalier carrega o ofício paleográfico Era 1.
 
-A convergência matrimonial em -120 cristalizou-se cinco anos depois na fundação canônica do Asmódico inicial em -115, em cerimônia na câmara reservada da Catedral-Mãe. **Inauguração paleográfica institucional Era 1**. A cerimônia articulou em registro plástico a continuidade do ofício em descendência ininterrupta.
+A convergência matrimonial em -116 cristalizou-se um ano depois na fundação canônica do Asmódico inicial em -115, em cerimônia na câmara reservada da Catedral-Mãe. **Inauguração paleográfica institucional Era 1**. A cerimônia articulou em registro plástico a continuidade do ofício em descendência ininterrupta.
 
 Cada linhagem trouxe seu eixo. A Argéndia, ofício prático-operacional: **infraestrutura material descentralizada**. A Chevalier, ofício teórico-paleográfico: **decomposição radicalógica institucional**. A convergência articulou a continuidade cumulativa em par cooperativo.
 
