@@ -2,6 +2,8 @@
 
 > Parte de [Vestígios que sobreviveram](capitulo-09-vestigios-que-sobreviveram.md), em [Era 1: Pré-Código (Neo-Sylvania)](../era-1-pre-codigo.md).
 
+> **Nota de canon (23/12/2026):** quem assina esta placa é a portadora atual do título Verônica Atelaiá (`CHARS.md:76`), que não é da linha e guarda o título até ele voltar à linha com Cassandra (decisão do líder de 22/12/2026 23:21). Aqui ela se diz descendente em quinto grau, que é o grau de Cassandra na linha cronista, a linha do título que ela guarda; no testamento do §10 (`capitulo-10-trecho-in-character-cronista-era-3.md`, linha 47), assinado na placa de sangue, ela se diz de sexto grau, pelo próprio sangue, numa cadeia que o líder manteve distinta em 01/09/2026 (`CHARS.md`, bloco "Decisão do líder (01/09/2026)"). As duas contas valem, cada uma para uma linha, e a divergência entre as duas placas é a máscara que se entrega pela conta. Não corrigir nenhuma das duas.
+
 
 > UM FRAGMENTO DE PLACA, NATURALMENTE.
 >
