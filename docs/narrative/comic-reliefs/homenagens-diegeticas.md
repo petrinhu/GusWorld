@@ -219,7 +219,7 @@ Não vende, não recompensa. Só sorri e continua subindo. Som de respiração p
 
 **EE-18: O Encorajador**
 
-Sistema oculto: dependendo da dificuldade escolhida no save, NPC aparece no save ou hospital:
+Sistema oculto: NPC aparece no ponto de save da cena, antes do primeiro combate dela:
 > "Respira. Você consegue.
 >  Não é fraqueza pedir ajuda."
 
