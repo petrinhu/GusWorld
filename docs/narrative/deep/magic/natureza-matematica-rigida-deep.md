@@ -51,7 +51,7 @@ Padrão de pelagem reproduz o conjunto de Mandelbrot literal em escala dorsal; a
 
 ### 3.2 Coruja-Mandelbrot (*Strix iterata*)
 
-A face é literalmente uma espiral fractal aninhada; ornitólogos da Era 2 levaram 13 anos para aceitar que o padrão não era ilusão de óptica, e sim biologia. O scan dos óculos táticos retorna a equação paramétrica da espiral facial como string legível em cyan, com erro inferior a 0,001 em parâmetro fractal. HP 13, dano 5. Caça em silêncio total; sua presença é detectável apenas pelo padrão Perlin da brisa que ela perturba ao planar.
+A face é literalmente uma espiral fractal aninhada; ornitólogos da Era 2 levaram 13 anos para aceitar que o padrão não era ilusão de óptica, e sim biologia. O scan dos óculos táticos retorna a equação paramétrica da espiral facial como string legível em cyan, com erro inferior a 0,001 em parâmetro fractal. HP 13, dano 5, no exemplar saudável da Orla. O exemplar do Pântano de Markov, tocado pelo loop, sobe para HP 16 no Bestiário (`entries-fichas-bestiary.md` §5.2), fora da sequência: a mesma periodicidade sem base recursiva do piscar dele. Caça em silêncio total; sua presença é detectável apenas pelo padrão Perlin da brisa que ela perturba ao planar.
 
 ### 3.3 Símio-recursivo (*Pan recursivensis*)
 

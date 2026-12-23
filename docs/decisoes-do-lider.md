@@ -492,3 +492,23 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Custo de reverter: baixo enquanto só existe documento, cerca de seis parágrafos em cinco documentos. Depois do primeiro save de jogador, o id do elite não sai mais do catálogo (ADR-028).
 - Decidiu: o líder, por AskUserQuestion, em 22/12/2026.
 - Fontes: sem URL, decisão interna do projeto. Consultar `docs/narrative/environments/02-selve-sombria.md` (§11), `docs/design/mecanicas/cartas-technomagik.md` (§5.7), `docs/design/mecanicas/combat.md` (§9 e §17) e `docs/narrative/diary/entries-fichas-bestiary.md` (§5.2 e §5.5).
+
+### 22/12/2026 22:53 -0300 | HP da Coruja-Mandelbrot, 16 na ficha e 13 no documento de magia | a ratificar
+- Pergunta: a Coruja-Mandelbrot tem HP 16 (`entries-fichas-bestiary.md`, §5.2) ou HP 13 (`natureza-matematica-rigida-deep.md`, §3.2)?
+- Opções: (1) os dois valem, como duas populações: 13 é o exemplar saudável da Orla e 16 o do Pântano, tocado pelo loop; (2) vale 16 nos dois; (3) vale 13 nos dois.
+- Escolha: opção 1. Nenhum número muda; cada arquivo ganha uma cláusula que diz a diferença.
+- Por quê: preserva a ficha (acima na hierarquia de canon) e o zumbi-elite ratificado, mantém o conjunto do documento de magia na sequência, e o número que sai da sequência passa a ser pista do sintoma.
+- Porta: mão dupla
+- Custo de reverter: apagar as duas cláusulas e escolher um valor único.
+- Decidiu: bigtech:capitolino-cpo (autopilot, ordem permanente sobre contradições)
+- Fontes: https://ark.wiki.gg/wiki/Corrupted_Creatures, https://www.skills.lc/jwynia/the-kepler-testimonies/jwynia-the-kepler-testimonies-claude-skills-shared-world-skill-md
+
+### 22/12/2026 22:53 -0300 | Catedral saqueada em -3 sem registro no ambiente das catedrais | a ratificar
+- Pergunta: o `03-catedrais-neo-sylvania.md` (§5) contradiz o `PLACES.md` sobre as catedrais saqueadas em -3?
+- Opções: (1) trocar o nome "Catedral do Vento Sereno", sem registro em nenhum outro lugar, pela Catedral Menor de Atelaiá, saqueada em -3; (2) manter como sexta catedral, o que exigiria mudar o `PLACES.md` (decisão do líder); (3) não mexer.
+- Escolha: opção 1. São Vargas não era contradição: o `PLACES.md` também a dá como saqueada em -3.
+- Por quê: o canon tem cinco catedrais menores, e a Atelaiá saqueada em -3 é a causa da corrupção do pântano; o texto passa a ligar as duas páginas sem tocar o `PLACES.md`.
+- Porta: mão dupla
+- Custo de reverter: uma edição de uma frase.
+- Decidiu: bigtech:capitolino-cpo (autopilot, ordem permanente sobre contradições)
+- Fontes: https://www.skills.lc/jwynia/the-kepler-testimonies/jwynia-the-kepler-testimonies-claude-skills-shared-world-skill-md
