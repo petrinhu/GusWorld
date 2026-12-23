@@ -803,3 +803,45 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Verbatim (opção escolhida no AskUserQuestion): "Isentar os três (Recomendado)"
 - Regra: Isenção por caminho exato do guarda, do teste dele e da lista de termos; o resto de tools/security/ passa a ser varrido.
 - Decidiu: líder
+
+### 22/12/2026 23:34 -0300 | O cordão de 89 nós do Gus e o da Mariana foram atados pela mesma mão | decisão do líder
+- Data: 22/12/2026 23:34 -0300
+- Pergunta: De onde vem o cordão do Gus e o que ele tem a ver com o da Mariana?
+- Verbatim (opção escolhida no AskUserQuestion): "A mesma mão (Recomendado)"
+- Regra: Os dois foram atados pela mesma pessoa, que dá o último nó ao contrário; o jogo não diz quem.
+- Decidiu: líder
+
+### 22/12/2026 23:34 -0300 | A aula da ligação à Gargi é de quando o Gus tinha sete anos | decisão do líder
+- Data: 22/12/2026 23:34 -0300
+- Pergunta: A nota "origem aula -7 anos" quer dizer que ele tinha sete anos de idade?
+- Verbatim (opção escolhida no AskUserQuestion): "Sim, aos sete (Recomendado)"
+- Regra: A linha passa a dizer "aos 7 anos".
+- Decidiu: líder
+
+### 22/12/2026 23:34 -0300 | A nota do Diário troca "Tao segundo" por "Tao Berisi segundo" | decisão do líder
+- Data: 22/12/2026 23:34 -0300
+- Pergunta: Posso trocar o nome na nota escrita na voz do Gus?
+- Verbatim (opção escolhida no AskUserQuestion): "Pode (Recomendado)"
+- Regra: Só o nome muda.
+- Decidiu: líder
+
+### 22/12/2026 23:34 -0300 | Belinor materna no glossário é engano proposital | decisão do líder
+- Data: 22/12/2026 23:34 -0300
+- Pergunta: O glossário diz avó materna e o CHARS.md diz paterna. Qual vale?
+- Verbatim (opção escolhida no AskUserQuestion): "Erro é pista (Recomendado)"
+- Regra: O CHARS.md fica; o glossário mantém "materna" como engano de quem escreveu, ligado ao nome que a família esconde.
+- Decidiu: líder
+
+### 22/12/2026 23:34 -0300 | A sinopse se alinha à timeline em três pontos | decisão do líder
+- Data: 22/12/2026 23:34 -0300
+- Pergunta: Posso atualizar datas das duas Eras, a ordem das aquisições da Sterling e a idade da Iara?
+- Verbatim (opção escolhida no AskUserQuestion): "Atualizar as três (Recomendado)"
+- Regra: Aplicar O-1, O-2 e O-3 da folha 21.
+- Decidiu: líder
+
+### 22/12/2026 23:34 -0300 | CHARS.md completa o nome do Padrinho Tiago Sevroski | decisão do líder
+- Data: 22/12/2026 23:34 -0300
+- Pergunta: Posso completar o nome no CHARS.md?
+- Verbatim (opção escolhida no AskUserQuestion): "Completar (Recomendado)"
+- Regra: A linha do CHARS.md ganha o sobrenome.
+- Decidiu: líder
