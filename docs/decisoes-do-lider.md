@@ -2711,3 +2711,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Sterling e Dante no ano -3: **valem as duas versões**. A supervisão à distância é o registro oficial; o encontro pessoal é o que ninguém registrou.
 - Cópia repetida das sete decisões de 22/12/2026 23:40 neste log: **apagar**, fica o original.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 09:03 -0300 | Quatro respostas do líder (registradas depois; dadas pela manhã)
+- `combat.md` §11, ordem do multiplicador de exposto: **ratificada a troca** das duas frases.
+- Notas sobre texto já apagado: **apagar todas**, inclusive em `combat.md` e em `modos-morte.md` §5 (vale como ratificação).
+- 54 achados de voz sem âncora (D86): **reabrir os dez mais densos usando o bloco como âncora**.
+- Fatia que só formata código: **vira regra geral** rodar o guard de testes uma vez sobre o arquivo final.
+- Decidiu: o líder.

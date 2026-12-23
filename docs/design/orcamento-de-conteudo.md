@@ -1,6 +1,6 @@
 # Orçamento de conteúdo: as 13 áreas e as 13 dungeons
 
-> **Status:** proposta, a ratificar pelo líder. Os tetos só valem depois da ratificação; os números medidos retratam o corpus de 22/12/2026. As 7 colisões resolvidas e a regra do plural foram ratificadas pelo líder em 22/12/2026; o resto segue proposta.
+> **Status:** proposta, a ratificar pelo líder. Os tetos só valem depois da ratificação; os números medidos retratam o corpus de 22/12/2026. As 7 colisões resolvidas e a regra do plural foram ratificadas pelo líder em 22/12/2026, e os pontos de frase por área foram decididos por ele em 23/12/2026 (colisão 13); o resto segue proposta.
 >
 > **Item:** `D66` da `TODO.md`.
 >
@@ -27,13 +27,14 @@
 | Cartas concedidas | Carta entregue por desenho num ponto fixo: interior de mestre ou missão nomeada. | Token, item e item-chave; carta de loja, de craft ou de drop. O loot de dungeon é hardware, código ou algoritmo para vender (`mini-mapa.md:39-45`). |
 | Áreas secretas | Na dungeon, as do §4.1 (`mundo-topologia.md:269-286`); na área, os lugares secretos do §5 (`mundo-topologia.md:332-347`). Cada uma é um pacote: o que ela tem dentro conta só nesta coluna. O número é declarado (1.1). | O que fica fora delas. |
 | Enigmas | Desafio de lógica que o jogador resolve, chamado de enigma, puzzle ou dedução no texto. Enigma em etapas conta 1. | Antecâmara de ensino, que conta como câmara; vigilância, como a do Gambito (`puzzle-gambito.md:94`); desafio de mira ou de combate; enigma dentro de área secreta. |
+| Pontos de frase | Marcador do mapa onde um companheiro da fila solta uma frase curta (`mundo-topologia.md` §8.1), inclusive a frase-segredo, que só toca com o companheiro certo na fila. O número é declarado (1.1). | Fala de cena e diálogo, que não saem de marcador do mapa. |
 
 Pela GW-38, este documento só conta enigmas: não diz regra, padrão nem solução de nenhum.
 
 ### 1.3 Como o teto foi posto
 
 - Régua: 1, 2, 3, 5, 8, 13, 21, 34. Zero fica zero onde o canon fixou zero.
-- **Classe A**, número já fixado pelo líder ou pelo canon: dungeons por área (§4), áreas secretas (§4.1 e §5), cartas dos 20 mestres (§6), as 8 câmaras da D27 e o enigma de cada uma delas; a vaga única do que a Área faraday guarda (`mundo-topologia.md:126`, `:156`); e as colunas de superfície da Área faraday, que é a própria dungeon. O teto é o próprio número, com folga 0. Número fora da régua sobe para o próximo da régua, e a vaga a mais fica marcada "travada": a régua a abre, mas o elenco fechado não deixa usá-la sem decisão do líder. A vaga de carta da Área faraday, se o que ela guarda for item-chave, fica travada do mesmo modo até a decisão 13.
+- **Classe A**, número já fixado pelo líder ou pelo canon: dungeons por área (§4), áreas secretas (§4.1 e §5), cartas dos 20 mestres (§6), as 8 câmaras da D27 e o enigma de cada uma delas; a vaga única do que a Área faraday guarda (`mundo-topologia.md:126`, `:156`); as colunas de superfície da Área faraday, que é a própria dungeon; e os pontos de frase de cada área (colisão 13). O teto é o próprio número, com folga 0. Número fora da régua sobe para o próximo da régua, e a vaga a mais fica marcada "travada": a régua a abre, mas o elenco fechado não deixa usá-la sem decisão do líder. A vaga de carta da Área faraday, se o que ela guarda for item-chave, fica travada do mesmo modo até a decisão 13.
 - **Classe B**, coluna aberta: o teto é o maior entre a base da linha (1.4) e o menor número da régua acima do medido. Assim toda coluna aberta nasce com ao menos um degrau de folga; o conteúdo que entra depois consome essa folga (seção 7, regra 2), e o teto só sobe pelo rito da seção 8.
 - Leitura de cada célula: "medido / teto (+folga)". "≥N" é piso; "N a M" é faixa, quando dois textos ou duas leituras dão números diferentes; "declarado" é número fixado pelo canon, com o escrito entre parênteses; "pendente" depende da área cifrada.
 
@@ -56,27 +57,28 @@ Dungeon, por tipo (os tipos de `mundo-topologia.md:84-100`):
 
 ## 2. As 13 áreas (conteúdo fora das dungeons)
 
-| Área | Tier | Dungeons | Câmaras | Encontros | Cartas | Lugares secretos (declarados) | Enigmas |
-|---|---|---|---|---|---|---|---|
-| Distritos Inferiores | 1 | 0 / 0 | 0 / 2 (+2) | 3 / 5 (+2) | 0 / 0 | 0 / 0 | 2 / 3 (+1) |
-| Núcleo Metropolitano | 1 | 1 / 1 | 6 / 8 (+2) | 0 / 3 (+3) | 5 / 5 | 1 / 1 | 6 / 8 (+2) |
-| Dutos Infernais | 2 | 1 / 1 | 3 / 5 (+2) | 1 / 3 (+2) | 3 / 3 | 1 / 1 | 4 / 5 (+1) |
-| Setor Mirage | 2 | 1 / 1 | 0 / 2 (+2) | 1 / 3 (+2) | 0 / 0 | 1 / 1 | 1 / 3 (+2) |
-| Periferia | 2 | 1 / 1 | 2 / 3 (+1) | 0 / 3 (+3) | 2 / 2 | 1 / 1 | 2 / 3 (+1) |
-| Ferrovelhos | 2 | 1 / 1 | 4 / 5 (+1) | 0 / 3 (+3) | 4 / 5 (+1 travada) | 2 / 2 | 4 / 5 (+1) |
-| Zona do Silêncio | 3 | 2 / 2 | 0 / 2 (+2) | 1 / 3 (+2) | 0 / 0 | 3 / 3 | 0 / 3 (+3) |
-| Orla Recursiva | 3 | 1 / 1 | 1 / 2 (+1) | 0 / 3 (+3) | 1 / 1 | 2 / 2 | 1 / 3 (+2) |
-| Selve Sombria | 4 | 1 / 1 | 1 / 2 (+1) | 1 / 3 (+2) | 0 / 0 | 1 / 1 | 1 / 3 (+2) |
-| Catedrais Neo-Sylvania | 4 | 2 / 2 | 4 / 5 (+1) | 1 / 3 (+2) | 4 / 5 (+1 travada) | 1 / 1 | 4 / 5 (+1) |
-| Montadora Confluência | 4 | 0 / 0 | 0 / 2 (+2) | 0 / 3 (+3) | 0 / 0 | 2 / 2 | 0 / 3 (+3) |
-| Selve Profunda | 5 | 1 / 1 | 2 / 2 | 2 / 3 (+1) | 0 / 0 | 5 / 5 | 0 a 1 / 3 (+2 a +3) |
-| Área faraday | especial | 1 / 1 | 0 / 0 | 0 / 0 | 0 / 0 | 1 / 1 | 0 / 0 |
-| **Total** | | **13 / 13** | **23 / 40** | **10 / 38** | **19 / 21** | **21 declarados / 21** | **25 a 26 / 47** |
+| Área | Tier | Dungeons | Câmaras | Encontros | Cartas | Lugares secretos (declarados) | Enigmas | Pontos de frase (declarados) |
+|---|---|---|---|---|---|---|---|---|
+| Distritos Inferiores | 1 | 0 / 0 | 0 / 2 (+2) | 3 / 5 (+2) | 0 / 0 | 0 / 0 | 2 / 3 (+1) | 2 / 2 |
+| Núcleo Metropolitano | 1 | 1 / 1 | 6 / 8 (+2) | 0 / 3 (+3) | 5 / 5 | 1 / 1 | 6 / 8 (+2) | 2 / 2 |
+| Dutos Infernais | 2 | 1 / 1 | 3 / 5 (+2) | 1 / 3 (+2) | 3 / 3 | 1 / 1 | 4 / 5 (+1) | 3 / 3 |
+| Setor Mirage | 2 | 1 / 1 | 0 / 2 (+2) | 1 / 3 (+2) | 0 / 0 | 1 / 1 | 1 / 3 (+2) | 2 / 2 |
+| Periferia | 2 | 1 / 1 | 2 / 3 (+1) | 0 / 3 (+3) | 2 / 2 | 1 / 1 | 2 / 3 (+1) | 3 / 3 |
+| Ferrovelhos | 2 | 1 / 1 | 4 / 5 (+1) | 0 / 3 (+3) | 4 / 5 (+1 travada) | 2 / 2 | 4 / 5 (+1) | 3 / 3 |
+| Zona do Silêncio | 3 | 2 / 2 | 0 / 2 (+2) | 1 / 3 (+2) | 0 / 0 | 3 / 3 | 0 / 3 (+3) | 3 / 3 |
+| Orla Recursiva | 3 | 1 / 1 | 1 / 2 (+1) | 0 / 3 (+3) | 1 / 1 | 2 / 2 | 1 / 3 (+2) | 3 / 3 |
+| Selve Sombria | 4 | 1 / 1 | 1 / 2 (+1) | 1 / 3 (+2) | 0 / 0 | 1 / 1 | 1 / 3 (+2) | 3 / 3 |
+| Catedrais Neo-Sylvania | 4 | 2 / 2 | 4 / 5 (+1) | 1 / 3 (+2) | 4 / 5 (+1 travada) | 1 / 1 | 4 / 5 (+1) | 2 / 2 |
+| Montadora Confluência | 4 | 0 / 0 | 0 / 2 (+2) | 0 / 3 (+3) | 0 / 0 | 2 / 2 | 0 / 3 (+3) | 3 / 3 |
+| Selve Profunda | 5 | 1 / 1 | 2 / 2 | 2 / 3 (+1) | 0 / 0 | 5 / 5 | 0 a 1 / 3 (+2 a +3) | 2 / 2 |
+| Área faraday | especial | 1 / 1 | 0 / 0 | 0 / 0 | 0 / 0 | 1 / 1 | 0 / 0 | 3 / 3 |
+| **Total** | | **13 / 13** | **23 / 40** | **10 / 38** | **19 / 21** | **21 declarados / 21** | **25 a 26 / 47** | **34 declarados / 34** |
 
 - A coluna "Dungeons" repete o número fixo do §4 (`mundo-topologia.md:50-65`) porque "mais uma dungeon boa" é a porta de escopo que o `D66` fecha; o conteúdo de cada dungeon tem linha própria na seção 3.
-- Na Área faraday, a área é a própria dungeon (`mundo-topologia.md:26`, `:64`): as colunas de superfície ficam em 0 / 0, fixas pelo canon (classe A), e tudo o mais vive na linha 13 da seção 3. Conteúdo de superfície ali é pedido de exceção.
+- Na Área faraday, a área é a própria dungeon (`mundo-topologia.md:26`, `:64`): as colunas de superfície ficam em 0 / 0, fixas pelo canon (classe A), e tudo o mais vive na linha 13 da seção 3, fora os 3 pontos de frase, que esta tabela conta por área e que ficam dentro da própria dungeon (colisão 13). Conteúdo de superfície ali é pedido de exceção.
 - As cartas dos 20 mestres (`mundo-topologia.md:353`) fecham em 19 nesta tabela e 1 na dungeon das vielas da Periferia (seção 3).
 - A coluna de lugares secretos repete o número declarado do §5 (`mundo-topologia.md:332-347`), e nenhum texto liga uma dessas vagas a um espaço escrito. O M1 e o M3 do mini-mapa ocupam as 2 vagas dos Ferrovelhos, e o M2, 1 das 3 vagas da Zona do Silêncio (colisão 11); a vaga das Catedrais é outro espaço, ainda por escrever, porque a área secreta B vive dentro da Catedrais #1 (colisão 17).
+- A coluna de pontos de frase repete o número que o líder fixou em 23/12/2026 (colisão 13): 1 por área cheia e 2 por área enxuta (`mundo-topologia.md` §3), 21 no total, mais 1 frase-segredo por área, 13 a mais, 34 no total. Nenhum deles tem texto nem lugar no mapa ainda (`mundo-topologia.md` §8.1).
 
 ## 3. As 13 dungeons
 
@@ -142,15 +144,15 @@ Tipo de cada linha: `mundo-topologia.md:88-100`. Áreas secretas declaradas: `ar
 
 ## 5. O que a tabela mostra
 
-- **Sem folga hoje:** a D27, em câmaras e em enigmas; e todas as colunas de áreas secretas e de cartas, onde a única sobra são vagas travadas (Ferrovelhos, Catedrais e a carta da Área faraday). Qualquer acréscimo nelas é pedido de exceção.
-- **Declarado, não escrito:** as 2 áreas secretas pendentes da D27 têm número e ainda não têm conteúdo; os 21 lugares secretos do §5 têm número, e só 3 vagas estão ligadas a conteúdo escrito, as do M1, do M2 e do M3 (colisão 11).
+- **Sem folga hoje:** a D27, em câmaras e em enigmas; todas as colunas de áreas secretas e de cartas, onde a única sobra são vagas travadas (Ferrovelhos, Catedrais e a carta da Área faraday); e a de pontos de frase. Qualquer acréscimo nelas é pedido de exceção.
+- **Declarado, não escrito:** as 2 áreas secretas pendentes da D27 têm número e ainda não têm conteúdo; os 21 lugares secretos do §5 têm número, e só 3 vagas estão ligadas a conteúdo escrito, as do M1, do M2 e do M3 (colisão 11); e os 34 pontos de frase têm número e ainda não têm texto nem lugar no mapa (colisão 13).
 - **Folga curta:** os campi dos mestres (Núcleo, Dutos, Periferia, Ferrovelhos, Catedrais) gastam quase toda a folga de enigmas com os dos interiores. Enigma novo cabe com mais conforto nas áreas sem mestre: Mirage, Zona, Selve Sombria, Montadora e Selve Profunda.
 - **Folga larga:** encontros, nas áreas e nas dungeons, porque o layout fino fica para a produção (`mundo-topologia.md:457`), e é ele que decide onde cada luta mora.
 - **Pendente:** a dungeon final, até a metade cifrada ser medida.
 
 ## 6. Conteúdo sem casa ou sem classe
 
-Conteúdo que o corpus já nomeia mas que não tem linha certa ou coluna certa. Fora o item 1, contado nos Distritos, o item 10, contado na Selve Profunda, o item 11, contado na Selve Sombria, o item 14, contado na Zona do Silêncio #2, e o item 25, contado na Catedrais #1, nenhum deles foi contado nas seções 2 e 3; a última coluna diz se ele cabe na folga das linhas candidatas.
+Conteúdo que o corpus já nomeia mas que não tem linha certa ou coluna certa. Fora o item 1, contado nos Distritos, o item 10, contado na Selve Profunda, o item 11, contado na Selve Sombria, o item 14, contado na Zona do Silêncio #2, o item 24, contado em todas as áreas, e o item 25, contado na Catedrais #1, nenhum deles foi contado nas seções 2 e 3; a última coluna diz se ele cabe na folga das linhas candidatas.
 
 | # | Conteúdo | Fonte | Onde pode morar | Cabe na folga? |
 |---|---|---|---|---|
@@ -177,7 +179,7 @@ Conteúdo que o corpus já nomeia mas que não tem linha certa ou coluna certa. 
 | 21 | Os seis nomeados de combate da proposta dos arcontes | `arcontes.md:147`, `:175-183` | um em cada: Dutos, Mirage, Periferia, Zona, Orla e Montadora | Sim nas seis (+1 de encontro em cada) |
 | 22 | M1, M2 e M3 do mini-mapa | `mini-mapa.md:21`, `:26-29` | dentro dos lugares secretos: M1 e M3 nos 2 dos Ferrovelhos, M2 num dos 3 da Zona (colisão 11) | Sim, em vagas já contadas; o 55 fica inteiro |
 | 23 | Missão de pagamento do Cronovisor e as cinco peças do rádio | `cronovisor.md:100`, `:104-106`; `radio-padre-landell.md:41-45` | vielas da Periferia; cinco áreas | Sim: busca de item não consome coluna (decisão 9) |
-| 24 | Pontos de frase dos companheiros | `mundo-topologia.md:433`, `:437` | todas as áreas | Sem coluna (decisão 9) |
+| 24 | Pontos de frase dos companheiros | `mundo-topologia.md:434`, `:438` | todas as áreas; na Área faraday, dentro da própria dungeon | Já contados na coluna de pontos de frase da seção 2 (34 declarados, colisão 13) |
 | 25 | Área secreta B da Catedrais #1, listada entre os ganchos da área no ambiente das Catedrais e posta num sub-local da área | `03-catedrais-neo-sylvania.md:128`; `10-catedrais-liturgico.md:31`, `:33`, `:42-46`; `PLACES.md:97` | Catedrais #1, onde já está contada (`areas-secretas/_INDEX.md:67`); o Pátio é o adro da própria dungeon, e o lugar secreto do §5 das Catedrais é outro espaço (colisão 17) | Não soma: já ocupa uma das 3 vagas da Catedrais #1, e contá-la também como o lugar secreto da área seria contar duas vezes (decisão 15) |
 
 ## 7. Regra de uso
@@ -212,7 +214,7 @@ Cada decisão traz a recomendada primeiro, como pede a GW-11.
 6. **"A maior das 13".** Recomendada: leitura estrita, nenhuma outra dungeon passa de 5 câmaras, inclusive a final; ganho, a D27 segue a maior, como o canon diz; custo, labirintos e a final com espaço contado. Alternativa: permitir 8 nos labirintos e na final; ganho, mais espaço de orientação; custo, empate com a D27, contra `mundo-topologia.md:289`.
 7. **Zeros.** Recomendada: zero fica zero (Distritos sem lugar secreto, só batalhas sem enigma, dungeon sem carta), e mudar é pedido de exceção; ganho, o canon fica como está. Alternativa: tratar zero como folga aberta; custo, abre conteúdo onde o canon fechou.
 8. **Dungeon final.** Recomendada: autorizar um agente com acesso à área cifrada a medir as quatro colunas pendentes e devolver só números; ganho, teto medido sem expor o desfecho; custo, mais um despacho. Alternativa: fixar os tetos sem medir; custo, teto sem chão medido, contra a regra da seção 1.1.
-9. **Colunas que faltam:** vigilância, pontos de frase (que `mundo-topologia.md:437` manda caber neste orçamento), item-chave e item de missão, carta de loja e de craft, entrada de perfil de encontro aleatório. Recomendada: não abrir agora, e cada uma ganha teto quando tiver número medido; ganho, orçamento enxuto; custo, o que consome só estas fica sem cerca. Alternativa: abrir já; custo, tetos sem nada medido.
+9. **Colunas que faltam:** vigilância, item-chave e item de missão, carta de loja e de craft, entrada de perfil de encontro aleatório. Recomendada: não abrir agora, e cada uma ganha teto quando tiver número medido; ganho, orçamento enxuto; custo, o que consome só estas fica sem cerca. Alternativa: abrir já; custo, tetos sem nada medido.
 10. **M1, M2 e M3.** Recomendada: dentro dos 21, cada um numa vaga já contada do §5 da sua área; ganho, 21 + 34 = 55 intacto; custo, as 2 vagas de lugar secreto dos Ferrovelhos e 1 das 3 da Zona ficam ocupadas pelo mini-mapa. Alternativa: fora dos 21; custo, pedido de exceção ao C-15 e soma nova.
 11. **Dungeon do arco do Tusk na Zona.** Recomendada: é uma das duas dungeons da Zona; ganho, o total de 13 fica; custo, a escolhida recebe aquele conteúdo. Segunda: cena de clímax do §4.2; ganho, não toca dungeon; custo, o texto atual a descreve como dungeon. Terceira: 14ª dungeon; custo, pedido de exceção ao C-15, e o 13 deixa de fechar.
 12. **Casa do conteúdo da seção 6**, inclusive a carta 21 e a Biblioteca Cintilante. Recomendada: decidir caso a caso, quando cada um for à produção, dentro da folga mostrada; ganho, decisão com contexto; custo, pendências vivas. Alternativa: decidir tudo agora; custo, decisões antes de existir blockout.
@@ -236,7 +238,7 @@ Cada colisão traz o estado: resolvida pelo C-level em 22/12/2026, a ratificar, 
 10. **Caverna dos Perdidos.** Resolvida pelo C-level em 22/12/2026 e ratificada pelo líder em 22/12/2026. Sub-local com cena de enredo (`PLACES.md:91`), fora da dungeon da Selve Sombria (`09-selve-sombria.md:10-13`) e fora do §5; entra na lista do §4.2 (`mundo-topologia.md:316-320`), e pelo efeito no orçamento (`mundo-topologia.md:322`) não consome vaga de dungeon. Conta 1 câmara na Selve Sombria (seção 2).
 11. **M1, M2 e M3.** Resolvida pelo C-level em 22/12/2026, a ratificar. Os três estão dentro dos 21: M1 e M3 nas 2 vagas dos Ferrovelhos, porque a filial que forja a VRAM fica nos Ferrovelhos (`mini-mapa.md` §0), e M2 numa das 3 da Zona; a soma 55 fica inteira. O M2 faz a travessia pela superfície aberta da Zona e guarda no lugar secreto só a sala do servidor, com um enigma em duas etapas (`mini-mapa.md` §0.2).
 12. **Biblioteca Cintilante.** Resolvida pelo C-level em 22/12/2026, a ratificar. A entrada da biblioteca fica na Selve Profunda, que a conta como câmara (seção 2; seção 6, item 10), e ela entra no §4.2 de `mundo-topologia.md` como espaço de um beat só; só o primeiro dos 3 níveis abre ao jogador, e abrir os dois de baixo é pedido de exceção (seção 8). O lugar e a datação da Catedral-Mãe seguem com o líder.
-13. **Pontos de frase.** Pendente do líder. `mundo-topologia.md:437` entrega a este item quantos cabem por área, e nenhuma das cinco colunas pedidas os mede.
+13. **Pontos de frase.** Decidida pelo líder em 23/12/2026. São 34: 1 por área cheia e 2 por área enxuta (`mundo-topologia.md` §3), 21 no total, mais 1 frase-segredo por área, que só toca com o companheiro certo na fila, 13 a mais. A coluna de pontos de frase da seção 2 os conta como declarados, na classe A, com folga 0, e na Área faraday, que não tem superfície, eles ficam dentro da própria dungeon. Onde fica cada ponto segue com o líder (`mundo-topologia.md:438`).
 14. **Teto paralelo.** Resolvida pelo C-level em 22/12/2026 e ratificada pelo líder em 22/12/2026. `arcontes.md:137`, que é proposta, limita a dois nomeados por área, somando combate e presença; presença não tem coluna aqui, e combate consome a coluna de encontros.
 15. **Cronovisor.** Resolvida pelo C-level em 22/12/2026 e ratificada pelo líder em 22/12/2026. Antes da triagem: `cronovisor.md:180` dizia que a missão de pagamento cabia no orçamento da Periferia (área), contra `cronovisor.md:100` e `:104-106`, que a põem dentro da dungeon das vielas, linha própria; depois: `cronovisor.md:180` põe a missão na dungeon das vielas (linha 4 da seção 3) e diz que busca de item não consome coluna (decisão 9).
 16. **Orla como subseção.** Resolvida pelo C-level em 22/12/2026, a ratificar, com a catalogação de `PLACES.md:100` ainda com o líder. A Orla Recursiva é a área própria do grafo, tier 3, dobradiça entre a cidade e a Selve (`mundo-topologia.md:23`), e é ali o tutorial de Selve do arco Jaci (`08-selve-profunda.md` §7); a faixa entre a Selve média e a Selve Profunda é a mesma Orla repetida em escala menor.

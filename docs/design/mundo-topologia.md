@@ -435,7 +435,7 @@ Decisão (`docs/decisoes-do-lider.md`, "Fila atrás do Gus"): os companheiros se
 - **Lei do enigma:** frase de companheiro nunca anuncia o padrão nem a resposta de um enigma (GW-38). Frase-guarda: qualquer solução em que o jogo aponte a resposta contradiz esta decisão.
 - **Texto das frases:** fica com a narrativa; este documento não escreve fala.
 
-Decisões pendentes do líder: onde ficam os pontos de frase em cada área e quantos por área (cabe no orçamento por área do `D66`); se a frase toca uma vez por save ou se repete; e o que acontece quando o companheiro do marcador não está na fila.
+Quantos por área, decisão do líder de 23/12/2026 (`docs/design/orcamento-de-conteudo.md`, seção 2 e colisão 13): 1 ponto de frase por área cheia e 2 por área enxuta (§3), 21 no total, mais 1 frase-segredo por área, 13 a mais, 34 no total; a frase-segredo só toca com o companheiro certo na fila, e na Área faraday, que não tem superfície, os pontos ficam dentro da própria dungeon. Decisões pendentes do líder: onde ficam os pontos de frase em cada área; se a frase toca uma vez por save ou se repete; e, fora as frases-segredo, o que acontece quando o companheiro do marcador não está na fila.
 
 ## 9. Itens-chave e atalhos (seed #7, decisões do líder 2026-07-18)
 
