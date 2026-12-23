@@ -3913,3 +3913,14 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Enviada ao GlintFx a resposta sobre o mapa (só a camada de apresentação consulta; aplica LEI ZERO, GW-05 e GW-17, sem decisão nova), a luz sem mapa de relevo, os pedidos de desenhos de letra e de digitação de nome, e as perguntas de foco e de erro sem janela.
 - Esclarecimento: a recusa de 23/12 12:28, ponto 10 ("nao contorne glintfx nem o editor de mapas"), trata das consultas de mapa fora da camada de apresentação.
 - Correção de ponteiro: a decisão do GlintFx sobre os campos de bloqueio está em inbox/gusworld/archive/ no barramento.
+
+---
+
+
+### 2026-12-23 18:18 -0300 | Som, itens 5 a 8 e 12; resposta do GlintFx
+- Sons da fatia: **esperar** o visual e o som do GlintFx.
+- Efeitos de som **ao vivo**, pedidos ao GlintFx (enviado).
+- Dois formatos: sem compressão nos efeitos, comprimido de leitor pequeno na música e no ambiente.
+- Provisórios: as duas músicas só na primeira fatia; origem declarada; o que não tiver origem sai.
+- GlintFx: foco já existe (0.14.0.0); erro de abertura, mapa de luz sem mapa de normais, desenhos de letra, texto e digitação entram antes da 1.0, sem data.
+- Decidiu: o líder (itens de som).
