@@ -4009,3 +4009,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Ficha de origem por arquivo que for ao jogo, e comprovante do plano pago do gerador de música.
 - Marca: pedir o registro antes de a página da loja ir ao ar, com busca de nomes parecidos antes.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 18:51 -0300 | Jurídico, itens 11 a 14
+- Homenagens: três regras (nenhum nome alheio em conquista, loja ou divulgação; visual que lembra sem copiar; som original; nomes antigos só no Diário).
+- Texto público comercial: jogo gratuito para sempre, objetos podem ser vendidos, doação opcional, nada vendido com pessoa real.
+- Licença dos assets: uma frase sobre a licença aberta do que foi publicado até 31/07/2026.
+- Quatro imagens de extensão de terceiro: **ficam**, com origem e licença verdadeiras declaradas.
+- Decidiu: o líder.
