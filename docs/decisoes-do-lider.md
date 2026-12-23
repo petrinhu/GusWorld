@@ -4049,3 +4049,20 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Nenhuma palavra legível pintada na arte.
 - Inscrição cifrada só com nome próprio, número ou palavra da língua inventada.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 19:10 -0300 | Save mais antigo ou sem marca
+- O líder respondeu, verbatim, "respondi a glintfx": a resposta vai pela sessão do GlintFx; aguardar pelo barramento.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 19:12 -0300 | Idiomas, itens 12 a 15
+- Caracteres que faltam: acrescentar; verbatim "gerar texto é para o glintfx" (pedido enviado).
+- Idiomas futuros: só os latinos que a fonte desenha (espanhol, francês, italiano e alemão).
+- Caixa de texto com limite de letras e linhas conferido por máquina, com idioma falso 40% mais longo.
+- Nomes internos: os atuais congelam; daqui em diante, em inglês, e fala de cena por cena e número.
+- Decidiu: o líder.
