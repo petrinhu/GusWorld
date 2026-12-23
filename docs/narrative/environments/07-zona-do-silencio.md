@@ -55,7 +55,7 @@ O único dos doze postos enterrados do experimento Sterling que ficou parcialmen
 |---|---|---|
 | Agulha de toca-discos em pingente | pescoço da [[linda-siren|Linda]] | Wound canônico (batida -8). Otmar salvou agulha do toca-discos histórico antes da apreensão FIR. Linda usa há oito anos sem tirar. |
 | Toca-discos artesanal restaurado | bancada de Joaquim Bartolomeu (sub-célula norte) | Joaquim reconstrói toca-discos para famílias Underground que perderam o seu. Mistura peças Era 2 com peças impressas em casa. Resultado: som ligeiramente metálico, ligeiramente quente, ligeiramente errado. Funciona. |
-| Cabo de cobre trançado pendurado em gancho | base Torre Mater | Linha de transmissão analógica original (ano -65). Ainda vibra em frequência específica quando recebe sinal das Cidades-Gêmeas. Tiago verifica diariamente apoiando dois dedos. |
+| Cabo de cobre trançado pendurado em gancho | base Torre Mater | Linha de transmissão analógica original (ano -65, sete anos mais velha que a torre, que foi erguida em volta dela; quem lançou o cabo, nenhum registro diz). Ainda vibra em frequência específica quando recebe sinal das Cidades-Gêmeas. Tiago verifica diariamente apoiando dois dedos. |
 | Vinil "Última Frequência" partido em três pedaços | gaveta da casa de Mara Bento (sub-célula norte) | Cópia original da gravação dos oito técnicos desaparecidos na batida -50. Apenas três cópias completas conhecidas existem. Mara guarda os três pedaços por superstição (a peça quebrou em -2 quando ela soube de Polis-Vermelha). Continua tocável se montado com cuidado. |
 | Fones industriais pendurados em prego junto à porta | Casa Neumann | Otmar usou esses fones por vinte e dois anos como engenheiro de estação de transmissão. Aposentou-se em -2. Pendurou os fones no prego. Não tocou mais. Linda toca quando sai de casa. |
 | Console Espelho Acústico mofado | Estação Espelho Acústico | Display ainda mostra "Fase Piloto, Validação Pendente". Botão "Encerrar Operação" piscando em verde desde -5, quando a operação foi abandonada: há cinco anos. Ninguém apertou. Ninguém autorizado a apertar. |
@@ -171,7 +171,7 @@ Linda passa primeiro, devagar: até hoje ela só conhecia a porta. Gus atrás. J
 ## 10. Cross-refs Bloco G
 
 - **Lore das três eras + camadas do distrito:** [[lore-bible]] §3 (eras), §5.1 distrito 4.
-- **Eventos canônicos -50 (batida Casa das Antenas), -8 (batida Casa Neumann), -7 a -5 (Operação Espelho Acústico), -3 (descoberta câmara), -2 (Padrinho Tiago volta à coordenação):** [[timeline]] Era 2 + Era 3.
+- **Eventos canônicos -50 (batida Casa das Antenas), -8 (batida Casa Neumann), -2 (Padrinho Tiago volta à coordenação):** [[timeline]] Era 2 + Era 3. **-7 a -5 (Operação Espelho Acústico) e -3 (Joaquim acha a câmara por acaso):** [[foreshadowing]] F045 e F065, e CHARS.md (Joaquim); a timeline não traz a operação porque nem a Sterling lembra dela.
 - **Facção Underground do Silêncio (NPCs, tradições, organograma):** [[factions]] §6.
 - **Tradição Noite Calada (8 agosto), Dia da Inicialização, gesto silente, Última Frequência:** [[tradicoes-cultura]] §5, §8, §Costumes universais.
 - **Documentos in-world descobertos no distrito:** [[in-world-docs]] doc 5 (audit Apex-Data; a Linda recebe a cópia do Tiago e a entrega ao Gus nos dois ramos do branching 4: no de alertar, durante o arco; no do sigilo, no Retorno do arco dela, a aliança formal que a põe na party, quando já confia no Gus o bastante), doc 6 (carta cifrada Tiago para Linda), doc 11 (pichações Polis-Vermelha, gate Ouro).

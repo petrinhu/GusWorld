@@ -49,7 +49,7 @@ Atrás do Caleidoscópio, três quadras de becos onde a **facção artista genu�
 
 - Olho refratado com a íris fechada (cifra do hierofante Florín Estopa: "estamos vendo, mas com cuidado").
 - Frase repetida em diferentes cantos: "**brilhe baixo**" (subversão do cumprimento "brilhe bem"; código artista).
-- Mural inacabado de Marlena Aurora (interrompido pela detenção dela em "reabilitação sensorial" pós-arco Iara setup). A tinta seca a meio gesto. Ninguém terminou. Ninguém apagou.
+- Mural inacabado de Marlena Aurora (interrompido pela detenção dela em "reabilitação sensorial" depois do protesto no festival de -3). A tinta seca a meio gesto. Ninguém terminou. Ninguém apagou.
 
 ### 2.4 Catacumbas do Cult (subsolo do Caleidoscópio)
 
@@ -66,7 +66,7 @@ Nível -1: depósito convencional, equipamento holográfico. Nível -2: arquivo 
 | **Placa de latão Era 2 gravada** | Sob LED do pedestal Olho Refratado | Cooperativa original do bairro tinha selo de marketing honesto: "se a peça não rende, devolva". Cobertura Sterling deletou a placa visualmente, não fisicamente. |
 | **Cabo Óxido coaxial preto** | Saindo de fresta de calçada perto do Caleidoscópio | Vai pra subestação Sterling Corp. Carrega dados psicológicos de adeptos em fluxo contínuo durante festivais. Iara já tentou cortar (perdeu; Sterling instala 3 redundantes). |
 | **Holograma de Adila em loop, 4 metros de altura** | Fachada Caleidoscópio | Sorriso eterno, gesto de mão aberta espalmada palma pra cima (saudação Cult). Sem áudio. Repete a cada 11 segundos. Iara: "olha o piscar dela. Ela nunca pisca. Você sabia que ninguém nunca pisca em holograma comercial?" Numa passagem ambient no Ato 1, o holograma já está na fachada, sem nome e sem esta fala; a Adila em pessoa só aparece no Ato 2, no palco distante (MG-010). |
-| **Cartaz de "criança desaparecida" do bairro velho** | Coberto por 3 cartazes mais novos em ponto de ônibus | Era 2 tardia. Iara tem 5 anos? Foto borrada. Player não tem como confirmar; lacuna deliberada. |
+| **Cartaz de "criança desaparecida" do bairro velho** | Coberto por 3 cartazes mais novos em ponto de ônibus | Era 2 tardia. A menina da foto tem uns 5 anos e o Setor jura que é a Iara, mas o cartaz é de antes de ela nascer. Foto borrada. Player não tem como confirmar quem é; lacuna deliberada. |
 | **Caixinha de fita cassete oxidada** | Bancada de antiquário no Beco dos Vestígios | Etiqueta: "Sonja, performance equinócio -34". Não funciona; mecanismo travado. Caixa, sim, abre. Aliado artista Sérgio Brimber recolocou ali em -1, escondida à vista. |
 | **Espelho rachado de loja fechada** | Vitrine do Beco dos Vestígios | Rachadura em padrão de prisma. Reflete cinco Gus em ângulos levemente diferentes. Patch-Zero canal 3 pode aparecer aqui em playthrough específico (encontro opcional ato 2). |
 | **Frasco de pigmento violeta vencido** | Atelier de Marlena Aurora, mural inacabado | Etiqueta de fabricação Era 2 cooperativa. Pigmento moído à mão. Marlena usava porque o industrial Sterling "tem chumbo escondido na fórmula" (Florín confirma se interrogado). |
@@ -100,7 +100,7 @@ Nível -1: depósito convencional, equipamento holográfico. Nível -2: arquivo 
 
 Acesso: parede de concreto Era 3 com fissura natural por trás de um armário Cult. Iara descobriu aos 8 anos. Nunca contou. Em arco dela, sub-quest opcional revela a Gus. Mariana Vanderbist (se cruzar) identifica: "é parente da Catedral Submersa, mas pequena. Era cisterna pública de bairro Neo-Sylvania."
 
-Significado: **antes de tudo, este lugar foi cooperativo.** A cidade Neo-Sylvania que existia aqui tinha distrito que oferecia água pra quem precisava, regulada por mecanismo público. Trezentos anos depois, o mesmo solo virou distrito que oferece **espetáculo** pra quem precisa de identidade, regulado por mecanismo proprietário. Inversão simétrica deliberada.
+Significado: **antes de tudo, este lugar foi cooperativo.** A cidade Neo-Sylvania que existia aqui tinha distrito que oferecia água pra quem precisava, regulada por mecanismo público, e o mecanismo seguiu soltando água muito depois de a Era 1 cair: pelo desgaste do bronze, a última válvula fechou uns trezentos anos antes do Cult, e quem manteve a cisterna aberta esse tempo todo, nenhum registro diz. Trezentos anos depois disso, o mesmo solo virou distrito que oferece **espetáculo** pra quem precisa de identidade, regulado por mecanismo proprietário. Inversão simétrica deliberada.
 
 ### 5.2 Era 2: Era do Compilador
 
@@ -271,7 +271,7 @@ Indiferente à perseguição.
 
 - **[[in-world-docs]] doc 4** (panfleto Atualização Sensorial; versão decifrada Iara revela cláusula oculta de cessão de dados). Aparece em terminais públicos do distrito.
 - **[[in-world-docs]] doc 12** (anúncio Sterling Voice, variação Mirage). Captura automática por óculos táticos.
-- **[[timeline]] -35** (fundação Cult Mirage genuína; Sonja co-funda).
+- **[[timeline]] -35** (fundação Cult Mirage genuína; Sonja se diz co-fundadora, e o primeiro hierofante se perdeu do registro).
 - **[[timeline]] -34** (Adila assume a Cult sob tutela transitória; Sonja forçada a "retiro contemplativo"; morre no mesmo ano). Marca de queimadura no palco (§2.2) é desse período.
 - **[[timeline]] -12** (Iara nasce; aos quatro anos, em -8, é deixada em catedral menor anexa ao Setor Mirage).
 - **[[timeline]] -6** (Adila consolida a liderança plena pró-Sterling).

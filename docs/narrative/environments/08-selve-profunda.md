@@ -31,11 +31,11 @@ Centro de presença humana da Selve Profunda na borda norte. Aldeia de fronteira
 
 ### 2.2 Trilha de Latão dos Pioneiros
 
-Caminho terraplenado da Era 2 ligando o vilarejo à região central da Selve Profunda. Marcação a cada cem passos em **placa de latão envelhecido** com nome de espécie catalogada gravado em cripto-glifo simplificado + transliteração Pythia. Cerca de 117 placas conhecidas, das quais 23 desapareceram (algumas caíram, algumas foram extraídas por Sterling em -8). Mestre-herborista Loanis Penãoso (morto -8) era o último que conhecia a relação completa nome-em-placa para nome-em-Pythia. Mariana sabe metade.
+Caminho terraplenado da Era 2 ligando o vilarejo à região central da Selve Profunda. Marcação a cada cem passos em **placa de latão envelhecido** com nome de espécie catalogada gravado em cripto-glifo simplificado + transliteração Pythia. Cerca de 117 placas conhecidas, das quais 23 desapareceram. A aldeia diz que algumas caíram; o depósito da FIR na Periferia guarda as 23, extraídas pela Sterling de -8 a -3. No registro, esta é a Trilha das Sementes; a aldeia a chama de Trilha de Latão dos Pioneiros, certa de que ela continua a trilha de 50 placas da Selve Sombria, e nenhuma placa diz se continua. Mestre-herborista Loanis Penãoso (morto -8) era o último que conhecia a relação completa nome-em-placa para nome-em-Pythia. Mariana sabe metade.
 
 ### 2.3 Estação Pythia Bio (sucateada)
 
-Primeira estação experimental de bio-script Pythia construída em -90, ano em que Iremar Berenger e Anhuera Vanderbist consolidaram a parceria fundadora Berenger-Vanderbist ([[lore-bible]] §10, [[timeline]] -95). Operou ativamente até -50; sucateou-se gradualmente nas décadas seguintes; hoje é estrutura de três cômodos parcialmente afundada na vegetação. Painel solar Era 2 ainda gera energia. Terminal Pythia ainda compila. Jaci usa a estação como segunda bancada, mais isolada que a casa, quando sintetiza antídoto delicado. Mariana ensinou Jaci a operar com seis anos.
+Primeira estação experimental de bio-script Pythia construída em -90, cinco anos depois de Iremar Berenger e Anhuera Vanderbist consolidarem a parceria fundadora Berenger-Vanderbist ([[lore-bible]] §10, [[timeline]] -95). Operou ativamente até -50; sucateou-se gradualmente nas décadas seguintes; hoje é estrutura de três cômodos parcialmente afundada na vegetação. Painel solar Era 2 ainda gera energia. Terminal Pythia ainda compila. Jaci usa a estação como segunda bancada, mais isolada que a casa, quando sintetiza antídoto delicado. Mariana ensinou Jaci a operar com seis anos.
 
 ### 2.4 Câmara Neo-Sylvania de Coleta de DNA
 
@@ -90,7 +90,7 @@ A Selve Profunda é onde a Era 1 deixou os vestígios **mais densos** do mundo. 
 
 - **Cripto-glifos em rocha**, em escala de centenas. Quase qualquer afloramento de basalto na região tem inscrição. A maioria não foi catalogada. Ordem Recursiva mapeou 240 em -3; expedição interrompida pelo saque de São Vargas. Jaci conhece visualmente cerca de 60. Bento decifra parcialmente outros 30 quando visita.
 - **Bancos de sementes-relíquia herméticos.** Câmara Neo-Sylvania de Coleta de DNA (landmark 2.4) é a maior conhecida; existem mais três cripto-câmaras conhecidas pela Ordem Recursiva (uma na orla, uma no Pântano de Markov, uma desconhecida e perdida) e provavelmente mais não-conhecidas.
-- **Câmaras de coleta de DNA** com sequência hermética intacta há 700 anos. Painéis cripto-glíficos detalham cada banco. Função: preservação de bibliotec genética da Era 1 para uso pós-colapso.
+- **Câmaras de coleta de DNA** com sequência hermética de 700 anos, intacta: a Anhuera abriu a câmara em -94 e a lacrou de novo com a mesma sequência da Era 1, e como ela sabia a sequência, nenhum registro diz. Painéis cripto-glíficos detalham cada banco. Função: preservação de bibliotec genética da Era 1 para uso pós-colapso.
 - **Trilhas Neo-Sylvania.** Algumas das trilhas da Era 2 estão sobre antigas trilhas Era 1 maiores; placas de latão da Era 2 frequentemente repousam sobre marcação Era 1 cripto-glífica original. Jaci notou aos oito anos; ninguém confirmou.
 - **Sub-vegetação fractal estritamente intacta** mantida pela própria Selve sem intervenção humana. A Era 1 ensinou? A Selve sabia desde antes? Ambíguo deliberado.
 

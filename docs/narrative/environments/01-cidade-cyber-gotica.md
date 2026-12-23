@@ -41,7 +41,7 @@ A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O
 |---|---|---|
 | Vitral Neo-Sylvania embutido em parede de banco corporativo | Núcleo Metropolitano, fachada do Banco Central | Era 1 reaproveitada como decoração; Sterling Corp ressignifica antigo como exótico. |
 | Cripto-glifo coberto por cartaz "Sterling Corp parabeniza você" | Anel Verde, base de coluna | Sobreposição literal: presente apaga passado. Cartaz sai com 1 input; cripto-glifo revela coordenada irrelevante (red herring deliberado). |
-| Cronômetro de latão da fonte Engrenagem-Mestra ainda batendo | Praça da Compilação | 700 anos de continuidade analógica. Sons de tique sincronizado em ambient. |
+| Cronômetro de latão da fonte Engrenagem-Mestra ainda batendo | Praça da Compilação | 700 anos de continuidade analógica: a fonte foi montada no ano do Colapso, à imagem da relojoaria do altar da catedral (950 anos), e herdou o nome dela; quem a montou na praça no ano em que a Era 1 caiu, nenhum registro diz. Sons de tique sincronizado em ambient. |
 | Placa cerimonial dos 4 engenheiros C-Arcane | Átrio da Universidade Pública, Núcleo Metropolitano | Marco Era 2. Discurso da Pilha anual ([[tradicoes-cultura]] §1) referencia a placa. |
 | Pedestal Era 3 vazio "reservado para futuro monumento Sterling Corp" | Praça da Compilação, lado oposto | Espera de 8 anos. Sterling não vai pagar; já comprou a Festa. |
 | Pichação "Compila com a gente" em estêncil preto | Beco entre Núcleo e Periferia | Mesma frase da pichação Polis-Vermelha ([[in-world-docs]] doc 11). Eco. |

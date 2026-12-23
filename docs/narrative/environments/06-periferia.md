@@ -203,7 +203,7 @@ Aposentado da Era 2 (era operário em armazém de cabos coaxiais). Hoje, mantém
 ## 7. Ganchos mecânicos
 
 - **Puzzle Periferia:** "**Auditoria Cruzada**". Em ato 2, sub-quest opcional pós-recrutamento Dante: Gus cruza 3 dados de hora-de-passagem (caminhão FIR canônico §3, ausência do Dante registrada por Mateus, horário de erro Janelarum específico em poste próximo da oficina). Knowledge alta: padrão emerge. Knowledge baixa: ruído. **Recompensa Knowledge alta:** destrava acesso prematuro a doc 8 ([[in-world-docs]] memorando Vorto-Dante) **antes do climax**. Player que descobre cedo tem opção em branching #5 com mais informação.
-- **Encontro FIR ostensivo:** patrulha rotineira em rua principal. Combate opcional (player pode evitar com stealth). Recompensa de combate: equipamento C-Arcane básico + Token-Cinético-Object. Mini-boss possível: Soldado-Técnico Bruno Caval ([[factions]] §3).
+- **Encontro FIR ostensivo:** patrulha rotineira em rua principal. Combate opcional (player pode evitar com stealth). Recompensa de combate: equipamento C-Arcane básico + Token-Cinético-Object. Quem comanda a patrulha é o Soldado-Técnico Bruno Caval ([[factions]] §3), chefe de patrulha dos Dutos Infernais, fora do setor dele; a ficha da FIR não diz o que ele faz na rua principal da Periferia. Não é o mini-boss da FIR, que segue sendo o Heitor Cravo.
 - **Stealth nocturno:** Gus pode acompanhar caminhão FIR de longe usando rotas de telhado das oficinas Era 2. Knowledge média: mapeia rota até subestação 11 (§2.4). Sub-quest cross-arco: Cauã pode ajudar com runners juvenis dos Dutos para distração.
 - **Exploração ambient:** Praça do Compilador como hub menor durante ato 2. Gus volta entre arcos pra ouvir veteranos jogando dominó. Cada visita: 1 entry Diário (lore Era 2). Quatro visitas: cumpre subquest "Memória Cooperativista" (Knowledge +1).
 - **Encontro emocional contido:** se Gus visita Edilma Alencar (mãe de Dante) após recrutamento dele, cena curta. Edilma serve café-de-neurônio sem palavra. Gus pode dizer 3 falas (escolha). Edilma responde com olhar, não palavra. Mecânica: Affinity Dante NÃO sobe nem desce; **mostra a textura emocional sem alavancagem de stats**. Pillar 4.
@@ -287,7 +287,7 @@ parede atrás dos tijolos pintados.
 
   banda de transmissão estreita.
   destino: subestação 11, três quadras ao sul.
-  origem: terminal local, três quadras ao norte.
+  origem: terminal local, três quadras ao sul.
 
  Terminal local = oficina Alencar.)
 
@@ -330,7 +330,7 @@ Mateus: (pra si mesmo, alto demais, costume de quem
 - **[[timeline]] -8** (cooperativa familiar Alencar destruída; Salviano morre 6 meses depois). Galpão Cooperativo §2.2 é o cenário físico.
 - **[[timeline]] -5** (Dante recrutado por Vorto aos 8). Vorto retirou caixa de zinco com documentos Edilma do galpão neste período (§3 prop).
 - **[[timeline]] -1** (Dante instala segunda antena no quintal Mateus, banda telemetria curta).
-- **[[timeline]] -0.5** (memorando interno FIR doc 8 datado).
+- **[[in-world-docs]] doc 8** (memorando interno FIR, datado de -0.5; a [[timeline]] marca -0.5 só pela morte do Aldebrando, e os dois papéis, do mesmo meio ano, não citam um ao outro).
 - **[[factions]] §3** (FIR: Diretor Cassiano Vorto handler de Dante; Sub-Diretores regionais; Bruno Caval, Penha Lirio NPCs ambient). Festival do Reaproveitamento Internal Tradition.
 - **[[factions]] §3 dissensão interna:** Sub-Diretora Vitória Marquês começa a temer Sterling em ato 2 (sidequest Ouro destrava aproximação cuidadosa cross-arco Dante).
 - **[[tradicoes-cultura]] §1** (Festa da Compilação, versão cooperativa local no Praça do Compilador).
