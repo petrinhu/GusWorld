@@ -3750,3 +3750,21 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Página do Dante: a base, com "protocolo à parte".
 - Cauã: o turno do irmão.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 16:08 -0300 | Catálogo de crianças, parte 2
+- Iara leitora de plateia; Bento guia de frente; Linda afinadora; Jaci guardiã do banco.
+- Página arrancada: o irmão-aprendiz do Bento.
+- Gus: substituto do primeiro ativo, em pasta pendente fora do catálogo (o jogador pensa que a arrancada é a dele).
+- Olho da Jaci: respondeu "Com nome", a confirmar pela contradição com o pai escondido.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 16:09 -0300 | Catálogo de crianças, parte 3
+- A página da Jaci traz o nome falso que o cirurgião usa nas aldeias; a empresa não sabe quem ele é.
+- Trabalhos das cinco páginas extras aprovados.
+- Decidiu: o líder.
