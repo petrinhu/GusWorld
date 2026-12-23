@@ -3608,3 +3608,50 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Os títulos da narradora vêm de um acervo de antes da Queda; o líder confere a área cifrada.
 - A casa tem um selo sem nome.
 - Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 15:46 -0300 | Dinastia: perguntas sobre Gus, Pyotor e Yakov
+- O parentesco com os Vance é só eco, nunca se confirma.
+- **Quem cercava o Castelo Vance na Era 1 era a casa do vilão** (selo no estandarte).
+- O acervo Atelaiá guarda a genealogia, no melhor final.
+- A escavação de 28 anos antes fica sem dono.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:46 -0300 | Grisalho e festival (H1-10)
+- A pista do grisalho fica.
+- Festival: o acidente é usado e a fuga fica em aberto.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:48 -0300 | Ratificação H1-23 a H1-26
+- Bruno: às vésperas da queda; cripta, pedra em sete lascas, juiz sem nome.
+- Codificadora: duas leituras abertas.
+- Masmorra final: recuar o texto público para dizer só que há segredo (histórico fica).
+- Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 15:49 -0300 | Ratificação H1-27 a H1-30
+- **A Catedral Submersa é a sexta catedral de fato** (entra no inventário de lugares).
+- São Vargas: juntar o sumiço e a proibição.
+- Verônica: máscara que se trai.
+- Linha de mulheres anterior à fundadora.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:51 -0300 | Ratificação H1-31 a H1-34
+- A Ordem tem relógio próprio para a terceira era.
+- A ata das sementes mentiu; ninguém diz quem as escondeu.
+- Os dois saques entram na linha do tempo, com a ata.
+- As três versões da morte do mestre valem.
+- Decidiu: o líder (todas as recomendadas).
