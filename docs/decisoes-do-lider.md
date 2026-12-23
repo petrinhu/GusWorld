@@ -564,3 +564,160 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Verbatim: "Se o clevel não conseguir, pode me perguntar. Tudo que envolva Gus, Pyotor e Yakov me pergunte diretamente!"
 - Regra: o C-level decide as demais incongruências e, quando não conseguir, a pergunta sobe ao líder. Tudo que envolva Gus, Pyotor ou Yakov vai direto ao líder, sem decisão de C-level.
 - Decidiu: líder
+
+### 22/12/2026 23:19 -0300 | Unha do Fibortorrinco: a explicação por Zeckendorf vira mistério | decisão do líder
+- Data: 22/12/2026 23:19 -0300
+- Pergunta: A nota diz que o teorema de Zeckendorf explica por que 144 unhas rendem 2 gotas e 72 não rendem nada, e o teorema não gera essa receita. O que fazer?
+- Verbatim (opção escolhida no AskUserQuestion): "Virar mistério (Recomendado)"
+- Regra: Os números ficam. Os cronistas acreditam que o teorema explica a receita e o jogo nunca confirma.
+- Decidiu: líder
+
+### 22/12/2026 23:19 -0300 | Família Vance: sete gerações contra oito nomes vira segredo de família | decisão do líder
+- Data: 22/12/2026 23:19 -0300
+- Pergunta: O capítulo do livro diz "sete gerações" dez vezes, e a lista com nomes e o glossário têm oito. Qual vale?
+- Verbatim (opção escolhida no AskUserQuestion): "Segredo de família (Recomendado)"
+- Regra: A família conta sete de propósito porque esconde um dos oito nomes, e o jogador descobre qual. A aplicação no livro cabe à sessão do livro, avisada pelo bus.
+- Decidiu: líder
+
+### 22/12/2026 23:19 -0300 | HP da Raposa-fractal: 21 no deep contra 11 na ficha | a ratificar
+- Data: 22/12/2026 23:19 -0300
+- Pergunta: a raposa tem HP 21 (`docs/narrative/deep/magic/natureza-matematica-rigida-deep.md:50`) ou HP 11 (`docs/narrative/diary/entries-fichas-bestiary.md:631`)?
+- Opções:
+  1. **Os dois valem, e o 11 é sintoma (escolhida).** O 21 é a raposa saudável, na sequência. O 11 é a linha que a ficha já chama de "corrompida", fora da sequência, com "números errados → sintoma Patch-Zero local".
+  2. Um valor único, 11 ou 21, nos dois arquivos. É o conserto simples, descartado.
+- Por quê:
+  - A ficha já declara a corrupção.
+  - O deep do Patch-Zero mostra a raposa contaminada com uma pelagem que "não fecha em três iterações" (`docs/narrative/deep/antagonists/patch-zero-deep.md:43`).
+  - O Bioquímico Null "transforma em raposa neutra" (`entries-fichas-bestiary.md:631`).
+  - A régua fica a mesma da coruja, e a direção não importa: a raposa cai, a coruja sobe.
+  - A afirmação vale só para as espécies do deep §3.
+- **Gancho:** a raposa é a primeira aula da régua. O jogador aprende a ler a corrupção no número antes de vê-la no pelo.
+- Porta: mão dupla. Custo de reverter: apagar duas cláusulas.
+- Decidiu: bigtech:capitolino-cpo (autopilot)
+- Fontes:
+  - Lida, https://ark.wiki.gg/wiki/Corrupted_Creatures : a variante corrompida aparece com atributos próprios, e a espécie base continua no jogo.
+  - Evidência interna: as linhas citadas acima.
+
+### 22/12/2026 23:19 -0300 | São Camilo: "ativa" contra "saqueada -8" | a ratificar
+- Data: 22/12/2026 23:19 -0300
+- Pergunta: São Camilo está em uso ativo ou foi saqueada em -8? Qual arquivo se corrige?
+- Achado:
+  - O canon vigente é `PLACES.md:39`: o edifício foi saqueado em -8, e o acervo crítico foi salvo no anexo-retaguarda da Ordem, no Núcleo Metropolitano.
+  - Dizem "ativa" ou que a sede funciona no edifício:
+    - `docs/narrative/deep/factions/ordem-recursiva.md:41` e `:169`, documento selado (vai como Q ao líder, item L3);
+    - `docs/narrative/INCOHERENCES.md:221`, o registro da decisão do líder de 22/05 (também L3);
+    - `docs/narrative/deep/settings/03-catedrais.md:23`, que este agente corrige.
+  - Os capítulos de cronista do Era 1 ("São Camilo opera como sede contemporânea", "arquivo restrito de São Camilo") cabem sem edição: a sede opera a partir do arquivo salvo.
+- Opções:
+  1. **A sede sem edifício, no coração da cidade da Sterling, com o aviso anônimo (escolhida).** São Camilo continua sendo a sede da Ordem, exilada no anexo do Núcleo, e alguém que nenhum fólio nomeia avisou a Ordem a tempo de evacuar antes do saque.
+  2. A sede sem edifício, sem o aviso. É o conserto simples, descartado.
+  3. Manter "ativa". Contraria `PLACES.md`.
+- Por quê:
+  - Cabe em `PLACES.md` sem reescrever o corpus.
+  - A Sterling saqueou um edifício já esvaziado, e a sede da Ordem funciona debaixo do nariz dela, na cidade. O precedente real: acervos retirados às escondidas antes do saque, com o prédio deixado para trás.
+  - A ideia do aviso não muda nenhum fato registrado: `PLACES.md` e `03-catedrais-neo-sylvania.md:102` já dizem que a Ordem evacuou "antes do saque", e o texto novo só pergunta como ela soube.
+  - Atribuir a "localização declarada como reservada" a Quarta e Quinta explica por que a Sterling ainda não as achou.
+- **Gancho:** quem avisou a Ordem antes de -8? A facção pró-Sterling de Felippe Garante, que morreu em -0.5, é a suspeita natural, e o texto não diz.
+- Porta: mão dupla. Custo de reverter: duas substituições numa linha.
+- Decidiu: bigtech:capitolino-cpo (autopilot)
+- Fontes:
+  - Lidas:
+    - https://artsandculture.google.com/theme/how-timbuktu-protected-its-trove-of-manuscripts/3gLSWi94WlsuJQ
+    - https://en.wikipedia.org/wiki/Retroactive_continuity
+  - Só nos resultados de busca: https://www.cbsnews.com/news/historic-christian-library-in-iraq-saved-from-isis
+
+### 22/12/2026 23:19 -0300 | "duas das cinco ativas" e "sobreviventes zero" contra "reocupada parcial" | a ratificar
+- Data: 22/12/2026 23:19 -0300
+- **A.** `docs/narrative/environments/02-selve-sombria.md:103` diz "Trilha dos Pioneiros leva a duas das cinco ativas".
+  - As duas que a frase nomeia são a Catedral Submersa e a Atelaiá.
+  - A Atelaiá está saqueada (`PLACES.md:37`).
+  - A Catedral Submersa não está entre as cinco de `PLACES.md`.
+  - O deep já guarda "o sexto cuja existência hoje só se preserva em rumor noviço" (`docs/narrative/deep/settings/03-catedrais.md:13`).
+- **B.** `docs/narrative/environments/03-catedrais-neo-sylvania.md:102` diz "Sobreviventes do ataque a São Vargas: zero".
+  - A reocupação parcial depois de -3 está no deep (`deep/settings/03-catedrais.md:19` e `:23`) e em `ordem-recursiva.md:41`.
+  - `CHARS.md:128-129` dá os dois mestres como mortos, e o segundo sumiu "14 dias após Ardenia".
+  - O mesmo deep diz que há "proibição interna de levar aprendiz noviço para dormir lá até segunda ordem".
+- Opções:
+  1. **(escolhida)** Em A, a Catedral Submersa fica fora das cinco, e os noviços juram que ela é o sexto edifício do rumor. Em B, a frase ganha os dois fatos inquietantes que o canon já tem: o segundo sumiço catorze dias depois do primeiro, e o noviço que não pode dormir lá.
+  2. Corrigir só "ativas" e acrescentar só a reocupação. É o conserto simples, descartado.
+  3. Fazer da Catedral Submersa a sexta catedral de fato. Exige mudar `PLACES.md`, que é decisão do líder.
+- Por quê:
+  - Em A, o texto conta um boato e não muda o inventário.
+  - O boato cai no lugar onde mora o chefe da corrupção, a coruja da Catedral Submersa, decisão do líder de 22/12.
+  - Em B, nenhum fato é novo: tudo vem de CHARS e do deep, e só passa a ser lido junto, no lugar onde o jogador está.
+- **Gancho A:** o covil do chefe do Pântano pode ser o edifício que a Ordem jura não existir.
+- **Gancho B:** o que levou o segundo mestre duas semanas depois do ataque? E por que nenhum noviço dorme em São Vargas?
+- Porta: mão dupla. Custo de reverter: uma substituição por linha.
+- Decidiu: bigtech:capitolino-cpo (autopilot)
+- Fontes:
+  - Lidas:
+    - https://www.skills.lc/jwynia/the-kepler-testimonies/jwynia-the-kepler-testimonies-claude-skills-shared-world-skill-md (reconciliar quando as duas entradas cabem)
+    - https://crimereads.com/a-magicians-contract-between-reader-and-writer-rules-for-delivering-a-whodunit/ (esconder a pista em detalhe do cenário)
+  - Evidência interna: as linhas citadas.
+
+### 22/12/2026 23:19 -0300 | A voz cronística da Era 3 se chama Cassandra, e CHARS:76 reserva a identidade da portadora do título | a ratificar
+- Data: 22/12/2026 23:19 -0300
+- Pergunta: `docs/narrative/deep/eras/era-3-sterling.md:5` e `:17` nomeiam a voz cronística como Cassandra "Bento" Chevalier. `CHARS.md:76` (ratificado hoje) diz que "quem narra o §10 e assina as monografias Era 3 do §9 é a portadora atual do título, de identidade reservada". Isso é contradição?
+- Achado: não há contradição no nome, e `CHARS.md` não precisa mudar.
+  - Cassandra é personagem canônica com nome em `CHARS.md:201`.
+  - A narradora do capítulo 10 (a portadora do título) fala de Cassandra em terceira pessoa, de pé "à minha esquerda", como "cronista jovem". Ela a chama de herdeira ("o nome que passei à minha herdeira", `capitulo-10-trecho-in-character-cronista-era-3.md:1553`) e de sucessora ("Cassandra, posterior à minha terminalidade", `:1815`).
+  - `era-3-sterling.md` não é o §10 nem o §9.
+  - `CHARS.md:232` diz que a cadeia de sangue da narradora não é a linhagem matrilinear canônica. A portadora do título não é, portanto, da linha de Cassandra.
+- Onde está o atrito real:
+  - (a) `era-3-sterling.md:17`: Cassandra diz que "Verônica Atelaiá" narrou a Era 2 depois de fechada, e o epitáfio dessa era é -25. A pessoa Verônica morreu em -35 (`CHARS.md:76`), então quem fechou a Era 2 só pode ser a portadora viva do título. O cabeçalho do `era-2-boom-tecnico.md:5` confirma: a obra foi "revisitada na primeira década da Era 3 por mãos anônimas".
+  - (b) `docs/narrative/timeline.md:243` põe a 5ª geração matrilinear como "cronista contemporânea (identidade reservada)", e `CHARS.md:201` nomeia Cassandra como essa 5ª geração. Qualquer conserto aqui diz algo novo sobre a pessoa reservada (se ela é ou não desta linha), e `CHARS.md:232` deixa em aberto o cruzamento das três cadeias. **Vai ao líder em L4.** Não está nesta ordem.
+- Opções para (a):
+  1. **A máscara que se trai pelas datas (escolhida).** Cassandra, na voz dela, diz que fala o nome como a Ordem o diz hoje, título antes de pessoa, e que não diz de quem é a mão que o porta. A frase não afirma nada sobre quem é a portadora.
+  2. Explicar tudo em nota de cabeçalho. É o conserto simples, que mata o mistério. Descartado.
+  3. Tornar Cassandra a portadora. Contraria `CHARS.md:76`, `:201` e o capítulo 10.
+- Por quê:
+  - Respeita o CHARS:76 de hoje, porque a identidade continua reservada.
+  - É pista justa: o leitor atento que compara -35 com -25 descobre sozinho que alguém vivo escreve com o nome de uma morta, e que essa pessoa está ao lado de Cassandra.
+- **Gancho:** a "Verônica" que fechou a Era 2 está viva e escreve ao lado de Cassandra. Quem ela é fica para o líder (L4).
+- Porta: mão dupla. Custo de reverter: uma substituição.
+- Decidiu: bigtech:capitolino-cpo (autopilot)
+- Fontes:
+  - Lida: https://crimereads.com/a-magicians-contract-between-reader-and-writer-rules-for-delivering-a-whodunit/ (a pista que se mostra cedo e ganha sentido depois)
+  - Só nos resultados de busca: https://WWW.wikipedia.org/wiki/Unreliable_narrator
+  - Evidência interna: as linhas citadas.
+
+### 22/12/2026 23:19 -0300 | Gerações de Verônica: "terceira" e "oito gerações" contra a convenção da timeline | a ratificar
+- Data: 22/12/2026 23:19 -0300
+- Pergunta: `docs/narrative/deep/antologia/13-veronica-atelaia.md` diz "terceira em sucessão matrilinear" (`:33`) e "oito gerações" (`:13`, `:41`, `:71`). Pela convenção do líder no cabeçalho de `timeline.md:11`, a ancestral é a geração zero. Pela cadeia de `timeline.md:243`, Atelaiá é a 0, Antoneta a 1 e Verônica a 2.
+- Achado:
+  - O "terceira" quebra a convenção, porque conta a ancestral sem dizer que a conta.
+  - As "oito gerações" não precisam quebrar nada. Verônica conta para trás, da mãe para cima: Antoneta é a 1ª e Atelaiá a 2ª, e sobram seis gerações **antes** de Atelaiá. O próprio conto já sobe além dela: a "avó [que] copiou da avó dela" (`:31`) fica quatro gerações acima de Verônica.
+- Opções:
+  1. **A chave mais velha que o Codex (escolhida).** "Terceira" vira "terceira, contando a própria Atelaiá Chevalier", como a convenção manda. As "oito gerações" ficam e passam a dizer, cada vez com mais clareza, que a linha recua para além de Atelaiá e que ela também recebeu a chave de quem veio antes. Isso não contradiz as "chaves de tradução articuladas por Atelaiá Chevalier" (`era-2-boom-tecnico.md:257`) nem os vinte anos dela decifrando o estrato cifrado dos cantos (`capitulo-06-acustica-luz-reativa-pedras-que-cantam.md:89`): ela recebeu a chave antiga e construiu a tradução sobre ela.
+  2. Trocar "oito" por "duas" em toda parte. É o conserto simples, que apaga a profundidade. Descartado.
+- Por quê:
+  - Respeita a convenção do líder ao pé da letra.
+  - Planta uma revelação: a chave do cripto-glifo Era 1 atravessou o Hiato numa linha de mulheres anterior ao Codex de -115.
+  - A pista se repete três vezes, cada uma mais visível, como recomenda a técnica de pista justa.
+  - O que Atelaiá codificou foi o Asmódico, e isso não muda.
+- **Gancho:** a codificadora-mãe herdou a chave de mães que ninguém nomeia, e o rumo dessa linha antes de -150 fica aberto.
+- Porta: mão dupla. Custo de reverter: quatro substituições.
+- Decidiu: bigtech:capitolino-cpo (autopilot)
+- Fontes:
+  - Lida: https://crimereads.com/a-magicians-contract-between-reader-and-writer-rules-for-delivering-a-whodunit/
+  - Evidência interna: `timeline.md:11` e `:243`; `13-veronica-atelaia.md:13`, `:31`, `:33`, `:41` e `:71`.
+
+### 22/12/2026 23:19 -0300 | Três contas de Verônica que não fecham, achadas nesta conferência | a ratificar
+- Data: 22/12/2026 23:19 -0300
+- Achado no mesmo conto (`13-veronica-atelaia.md`), conferido na leitura:
+  - `:23`: de -100 a -45 ela escreve "oitenta e nove anos depois exatos", e são 55.
+  - `:27`: "Cinquenta e cinco anos a placa esperou", de -89 a -45, e são 44.
+  - `:61`: "cinquenta e cinco fica entre quarenta e quatro e oitenta e nove na soma", e na sequência o vizinho de baixo é 34.
+- Opções:
+  1. **As contas erradas são de propósito (escolhida).** Os números não mudam. O editor dentro do mundo, no cabeçalho do conto, avisa que preservou "três contas do original que não fecham". Verônica, que conta tudo, a primeira teórica do Patch-Zero, apresenta o mesmo sintoma da régua: o número dela escorrega.
+  2. Corrigir as três contas. É o conserto simples, descartado.
+- Por quê:
+  - O cabeçalho já diz que "a presente edição preserva ortografia e disposição original". A nota só aponta onde olhar.
+  - Uma revisão futura deixa de "consertar" a pista.
+  - Nenhuma decisão do líder é quebrada: `CHARS.md:76` não dá a causa da morte em -35.
+- **Gancho:** o que Verônica estudava a tocou. As contas dela começam a sair da sequência como a pelagem da raposa.
+- Porta: mão dupla. Custo de reverter: apagar uma oração do cabeçalho.
+- Decidiu: bigtech:capitolino-cpo (autopilot)
+- Fontes:
+  - Lida: https://crimereads.com/a-magicians-contract-between-reader-and-writer-rules-for-delivering-a-whodunit/ ("Concealment: Bury the key clue among innocent ... objects")
+  - Só nos resultados de busca: https://tvtropes.org/pmwiki/pmwiki.php/Main/FairPlayMystery
