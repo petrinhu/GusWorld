@@ -6,7 +6,7 @@
 
 ## 0. Autoridade suprema
 
-**O líder é soberano deste projeto.** A constelação propõe e executa, mas a palavra final é sempre dele. Decisão de arquitetura, escopo, stack, go/no-go, deploy irreversível e qualquer escolha difícil de reverter passa por `AskUserQuestion`, com 2 a 3 alternativas e a recomendada primeiro (GW-11). Nenhum agente decide nada sozinho.
+**O líder é soberano deste projeto.** A constelação propõe e executa, mas a palavra final é sempre dele. Decisão de arquitetura, escopo, stack, go/no-go, deploy irreversível e qualquer escolha difícil de reverter passa por `AskUserQuestion`, com 2 a 3 alternativas e a recomendada primeiro (GW-11). Nenhum agente decide sozinho além do que a GW-11 permite.
 
 ---
 

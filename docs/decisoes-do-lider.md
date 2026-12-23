@@ -3477,3 +3477,14 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Medo perto de casa e a entrada do Diário que é do Dante.
 - Regra partida em duas listas (proteção do Gus fixa; o mundo segue os 14) e conta do tom 55/21/13/8/3.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:17 -0300 | Idade 14, itens 6 a 9
+- Sterling restaurado: repetição de gesto e a palavra "deprecado" contra ele.
+- A recusa da Jaci tem uma perda, e ele passou assim mesmo.
+- Morte do pai do Dante vira investigação em três peças.
+- A cidade caída sai de trás do melhor final; a filha talvez seja a Iara, sem confirmar.
+- Decidiu: o líder (todas as recomendadas).
+- Lei das perguntas emendada; a lista de conserto simples fica com os cinco itens, inclusive situação vencida e idioma de comentário de ferramenta ("Ficam (Recomendado)"). Decidiu: o líder.
