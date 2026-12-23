@@ -3327,3 +3327,12 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Lotes 1, 2 e 3 (já com regra, citadas sem regra, marcos da história): entram como sugerido.
 - Lote 4 (engraçadas): entram as 13; a da sexta-feira passa a se chamar **"Don't deploy on Friday!"**, sem tradução, em português e em inglês.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 14:14 -0300 | Conquistas, lotes 5 a 12
+- Todos os itens marcados entram. Só **"Leitura Completa"** ficou de fora.
+- Há uma única platina ("Tudo Compilado"); os itens sugeridos como platina descem para ouro.
+- Faltam candidatas para fechar as 144.
+- Decidiu: o líder.
