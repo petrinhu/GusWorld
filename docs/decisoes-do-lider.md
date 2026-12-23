@@ -721,3 +721,31 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Fontes:
   - Lida: https://crimereads.com/a-magicians-contract-between-reader-and-writer-rules-for-delivering-a-whodunit/ ("Concealment: Bury the key clue among innocent ... objects")
   - Só nos resultados de busca: https://tvtropes.org/pmwiki/pmwiki.php/Main/FairPlayMystery
+
+### 22/12/2026 23:21 -0300 | O leitor correto de Verônica Atelaiá é o Gus | decisão do líder
+- Data: 22/12/2026 23:21 -0300
+- Pergunta: Verônica escreve para "o leitor correto que ainda não nasceu", e três contas dela não fecham de propósito. Quem é esse leitor?
+- Verbatim (opção escolhida no AskUserQuestion): "O Gus (Recomendado)"
+- Regra: O leitor correto é o Gus. As contas que não fecham são a chave que só ele lê, porque ele conta como a Selve conta.
+- Decidiu: líder
+
+### 22/12/2026 23:21 -0300 | Cronista contemporânea: o título de Verônica está fora do sangue | decisão do líder
+- Data: 22/12/2026 23:21 -0300
+- Pergunta: A timeline chama a 5ª geração de Atelaiá de "cronista contemporânea (identidade reservada)", e o CHARS.md diz que essa 5ª geração é Cassandra. Como as duas coisas cabem juntas?
+- Verbatim (opção escolhida no AskUserQuestion): "Título fora do sangue (Recomendado)"
+- Regra: Cassandra é a 5ª geração. O título de Verônica está hoje com uma cronista terminal, de identidade reservada, que não é da linha, e volta à linha com Cassandra.
+- Decidiu: líder
+
+### 22/12/2026 23:21 -0300 | Catedral do Vento Sereno volta como saque fantasma | decisão do líder
+- Data: 22/12/2026 23:21 -0300
+- Pergunta: O nome "Catedral do Vento Sereno" foi trocado por Atelaiá. Ele volta como pista?
+- Verbatim (opção escolhida no AskUserQuestion): "Saque fantasma (Recomendado)"
+- Regra: Só as placas de inventário da Sterling citam o saque dessa catedral, que a Ordem não conhece. O texto não diz se é encobrimento ou se é a sexta.
+- Decidiu: líder
+
+### 22/12/2026 23:21 -0300 | São Camilo no documento selado: sede exilada | decisão do líder
+- Data: 22/12/2026 23:21 -0300
+- Pergunta: A Sterling saqueou São Camilo em -8, mas a ficha selada da Ordem Recursiva ainda a lista como catedral em uso ativo. Como reescrever?
+- Verbatim (opção escolhida no AskUserQuestion): "Sede exilada (Recomendado)"
+- Regra: O prédio foi saqueado e a sede da Ordem vive escondida num anexo no Núcleo, avisada a tempo por alguém que ninguém nomeia. A ficha selada se reescreve e o registro antigo que diz "ativa" sai.
+- Decidiu: líder
