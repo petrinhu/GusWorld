@@ -30,8 +30,10 @@ Two policies judge the files each root opened:
 Declared limits, not covered here:
 - a branch of #if that is NOT taken in the configuration the build uses is not seen
   by the compiler (c09 proves the taken branch is caught; the untaken one is open);
-- C++ modules (import, .ixx, .cppm) are outside both policies: the preprocessor does
-  not follow module imports.
+- C++ modules are outside both policies above, because the preprocessor does not
+  follow module imports. A third rule, the module rule (C14), blocks them by text in
+  the pure layers: any module declaration or import, in any file, is a violation,
+  until the project uses modules. It is a deliberate text match, not an include parse.
 - C-01: a file whose suffix is not in HEADER_SUFFIXES (.inc, .tcc, .def, .C, .c++, or
   no suffix) is not a root of its own; it is checked only when a unit's -M opens it.
   core/k.inc, included only from app/x.cpp, is opened by no core root, so it is not
@@ -64,6 +66,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import shlex
 import subprocess
 import sys
@@ -89,6 +92,14 @@ DROPPED_WITH_VALUE = ("-o", "-MF", "-MT", "-MQ")
 DROPPED_PREFIXES = ("-fmodule", "-fdeps-", "-MF", "-MT", "-MQ")
 UTF16_BOMS = (b"\xff\xfe", b"\xfe\xff")
 UPWARD_FORM = "include para cima: camada de baixo nao pode depender da de cima"
+MODULE_FORM = "import ou declaracao de modulo C++ proibida nas camadas puras (o projeto nao usa modulos)"
+# A module line starts with an optional `export`, then `import <name>` or `module <name>;`.
+# Word boundaries keep identifiers such as `important` or `module_name` out of the match.
+MODULE_LINE = re.compile(
+    r"^[ \t]*(?:export[ \t]+)?"
+    r"(?:import\b[ \t]*[A-Za-z_:<\"]|module\b[ \t]*(?:;|[A-Za-z_][\w.:]*[ \t]*;))",
+    re.MULTILINE,
+)
 
 
 @dataclass(frozen=True)
@@ -240,6 +251,36 @@ def encoding_violation(real: str) -> str | None:
     return None
 
 
+def module_text(data: bytes) -> str:
+    # UTF-16 is read as text, so a module line cannot hide in it. Files that are
+    # neither UTF-16 nor NUL-bearing are read as latin-1, which keeps every ASCII keyword.
+    if data[:2] in UTF16_BOMS:
+        return data.decode("utf-16", errors="replace")
+    if b"\x00" in data:
+        return data.decode("utf-16-le", errors="replace")
+    return data.decode("latin-1")
+
+
+def module_findings(root: Path) -> list[Finding]:
+    findings = []
+    for layer in PURE_LAYERS:
+        base = root / layer
+        if not base.is_dir():
+            continue
+        for dirpath, _dirnames, filenames in os.walk(base):
+            for name in filenames:
+                full = os.path.join(dirpath, name)
+                if os.path.islink(full) or not os.path.isfile(full):
+                    continue
+                with open(full, "rb") as handle:
+                    text = module_text(handle.read())
+                # A line continuation is removed first, so `imp\\` + `ort` is still one keyword.
+                text = re.sub(r"\\\r?\n", "", text)
+                if MODULE_LINE.search(text):
+                    findings.append(Finding(relative(full, root), MODULE_FORM, "regra do modulo (C14)"))
+    return findings
+
+
 def header_paths(root: Path, layer: str) -> list[str]:
     base = root / layer
     if not base.is_dir():
@@ -357,6 +398,7 @@ def scan(root: Path, build_dir: Path) -> Report:
             report.findings.append(Finding(layer, "camada sem nenhuma unidade de compilacao",
                                            "o piso de varredura exige ao menos uma por camada (L-36)"))
     report.findings.extend(structural_findings(root, units))
+    report.findings.extend(module_findings(root))
     return report
 
 

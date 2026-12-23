@@ -16,6 +16,10 @@ Declared gap, not covered here: a branch of #if that is NOT taken in the
 configuration the build uses is not seen by the compiler. c09 proves the taken
 branch is caught; the untaken one is an open limit.
 
+Module rule (C14): m01 to m05 are an import or a module declaration in a .cpp, a
+header and a module interface; m06 is a clean tree with identifiers and comments named
+import, which must pass.
+
 Direction (C10): d01 to d03 are an upward include in each of the three borders
 between pure layers; d04 is one through a transitive header. r01 to r04 are the
 review cases: a #line directive, a header that no unit opens, a target already
@@ -333,6 +337,35 @@ class TestDirection(LayerGateTest):
              "domain/d.hpp": b"#pragma once\n",
              "app/f.hpp": b"#pragma once\n"},
         )
+
+
+class TestModuleRule(LayerGateTest):
+    # C14: the preprocessor does not follow `import`, so the gate blocks module
+    # declarations and imports in the pure layers by rule, until the project uses modules.
+    def test_m01_import_of_glintfx_module_rejected(self):
+        self.assert_flagged({**CLEAN_LAYERS, "core/a.cpp": b"import glintfx;\n"},
+                            "core/a.cpp", "modulo")
+
+    def test_m02_export_import_rejected(self):
+        self.assert_flagged({**CLEAN_LAYERS, "domain/d.cpp": b"export import glintfx;\n"},
+                            "domain/d.cpp", "modulo")
+
+    def test_m03_import_split_by_line_continuation_rejected(self):
+        self.assert_flagged({**CLEAN_LAYERS, "app/e.cpp": b"imp\\\nort glintfx;\n"},
+                            "app/e.cpp", "modulo")
+
+    def test_m04_module_declaration_in_header_rejected(self):
+        self.assert_flagged({**CLEAN_LAYERS, "app/m.hpp": b"export module app.m;\n"},
+                            "app/m.hpp", "modulo")
+
+    def test_m05_module_interface_file_rejected(self):
+        self.assert_flagged({**CLEAN_LAYERS, "core/x.ixx": b"export module core.x;\n"},
+                            "core/x.ixx", "modulo")
+
+    def test_m06_identifiers_and_comments_named_import_pass(self):
+        self.assert_clean({**CLEAN_LAYERS,
+                           "core/a.cpp": b"int important = 1;\nint import_count = 2;\n"
+                                         b"// import glintfx is forbidden here\n"})
 
 
 if __name__ == "__main__":
