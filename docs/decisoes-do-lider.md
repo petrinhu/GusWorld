@@ -3730,3 +3730,23 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Famílias fundadoras: oito (o cordão de vinte e uma é outra conta).
 - Tavus-Eco e a ordem dos mestres; era e mapa; Faraday recusou a cadeira.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 16:04 -0300 | Ratificação H2-30 a H2-36
+- Selo de Newton, John Dee, Volta e Mandelbrot: aprovados.
+- **O eco do Bruno confirma que a tese era verdadeira** (contra a recomendada).
+- Calixto morto, com marca fresca em duto novo.
+- H2-35 ainda não perguntado.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 16:05 -0300 | Catálogo de crianças, parte 1
+- **Treze páginas** (os sete do grupo, a arrancada, quatro runners e a menina das plantas).
+- Cada página abre no dia de uma perda, sem explicar.
+- Página do Dante: a base, com "protocolo à parte".
+- Cauã: o turno do irmão.
+- Decidiu: o líder.
