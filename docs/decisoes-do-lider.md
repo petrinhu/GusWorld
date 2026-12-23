@@ -3149,3 +3149,11 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 11: o Dante passa a copiar o Gus, com as manias dele; o Bento nota que a letra não é a do Dante.
 - 12: o avô é o nome que a família esconde.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:14 -0300 | Revisão da história, pontos 13 e 14
+- 13: a revelação do segredo do Brunus é do Yakov e dos companheiros; para Pyotor e Gus a surpresa é a ampola que o Brunus disse ter destruído.
+- 14: o nome do menino dos túneis é completado nas três notas do Diário, mudando só o nome.
+- Decidiu: o líder.

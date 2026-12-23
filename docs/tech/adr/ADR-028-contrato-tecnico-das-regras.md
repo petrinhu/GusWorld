@@ -2,18 +2,18 @@
 
 | | |
 |---|---|
-| **Status** | Proposed (a ratificar pelo líder; decisões técnicas do CTO de 07/12/2026, em `docs/decisoes-do-lider.md`, linhas 79 a 86 e 89 a 90) |
-| **Data** | 2026-12-22 |
-| **Decisor** | Software-architect (redação), a partir das decisões técnicas do CTO (Caetano) de 07/12/2026; ratificação do líder pendente |
+| **Status** | Accepted (ratificado pelo líder em 23/12/2026, ponto a ponto, `docs/decisoes-do-lider.md`, entradas de 23/12/2026 das 11:00 às 11:04 e das 11:29; o ponto 5 na opção que guarda também dados de apoio no save). Decisões técnicas do CTO de 07/12/2026 em `docs/decisoes-do-lider.md`, linhas 79 a 86 e 89 a 90 |
+| **Data** | 2026-12-22 (ratificação: 2026-12-23) |
+| **Decisor** | Software-architect (redação), a partir das decisões técnicas do CTO (Caetano) de 07/12/2026; ratificado pelo líder em 23/12/2026 |
 | **Reversibilidade** | One-way door nos pontos de estado por valor, formato de id, enum e save, e saída das regras por eventos. Two-way door nas ferramentas de depuração e no orçamento de desempenho, que trocam sem mudar o contrato. |
 
 ## Contexto
 
 O item `D78` do `TODO.md` pede o contrato técnico que as regras de jogo seguem antes de as
-fatias de código começarem. Hoje essas regras aparecem espalhadas: o `docs/design/mecanicas/combat.md`
-fala em "publicar no barramento" (§16), o `ADR-017` descreve o relógio, e o `ADR-027` fixa só os
-tipos básicos do `core/`. Sem um contrato único, cada fatia decide sozinha como a regra devolve
-estado, como o save é escrito e como uma falha se comporta, e as decisões divergem entre fatias.
+fatias de código começarem. O `ADR-017` descreve o relógio, e o `ADR-027` fixa só os tipos básicos
+do `core/`; nenhum dos dois diz como a regra devolve estado, como o save é escrito e como uma falha
+se comporta. Sem um contrato único, cada fatia decidiria isso sozinha, e as decisões divergiriam
+entre fatias.
 
 As leis que pesam sobre a decisão:
 
@@ -22,21 +22,22 @@ As leis que pesam sobre a decisão:
   semente mais a lista de comandos; existe um teste permanente de replay.
 - **GW-18 e GW-25:** o save, o mapa e o catálogo chegam ao jogador em envelope binário selado, com
   serialização versionada e escrita atômica.
-- **GW-13:** a saída das regras para a tela contradiz o §16 de `combat.md`; a contradição fica
-  registrada aqui e precisa da ratificação do líder antes de a fatia de combate se apoiar nela.
 
 O contrato vira critério de aceite de `D3`, `D5`, `D11`, `E2`, `E6`, `D13` e `D14` no `TODO.md`.
 
 ## Decisão
 
-Os treze pontos abaixo são as decisões técnicas do CTO de 07/12/2026, reunidas num lugar só.
-Nenhum muda a regra de jogo; todos fixam como o código a implementa.
+Os dez pontos abaixo são as decisões técnicas do CTO de 07/12/2026, reunidas num lugar só, e o
+líder ratificou os dez em 23/12/2026, um a um; no ponto 5 ele escolheu guardar também dados de
+apoio no save. Nenhum muda a regra de jogo; todos fixam como o código a implementa.
 
 1. **Saída das regras para a tela por eventos devolvidos como valor.** O domínio devolve os
    eventos tipados como valor de retorno e não publica em barramento. Os barramentos tipados moram
    em `app/`. Existem só o `CombatBus` e o `PlayerBus`; um barramento de mundo só nasce com
    consumidor real. `present/` lê o estado por referência const e escuta os eventos para animar e
-   tocar som. Comando é tipo fechado por domínio e é gravável no replay.
+   tocar som. Comando é tipo fechado por domínio e é gravável no replay. A lista dos eventos do
+   combate fica em `docs/design/mecanicas/combat.md` §16, com o fechamento de rodada e o tiro da
+   torre.
 2. **Testes de invariante e simulação.** Sem biblioteca de teste de propriedade. Uma invariante que
    vale para qualquer semente vira laço sobre uma lista fixa de sementes no harness atual
    (`ADR-025`), para que a falha se reproduza. Teste sem janela roda só `domain/` e `app/`, sem
@@ -49,11 +50,13 @@ Nenhum muda a regra de jogo; todos fixam como o código a implementa.
    catálogo fica imutável depois de carregado. O domínio o recebe por referência const, como
    parâmetro explícito, sem global. A instância guarda id forte, nunca ponteiro. Não há cópia do
    catálogo por combate nem por save.
-5. **O que o save guarda.** Persiste só o que não se recalcula do catálogo, mais o estado
+5. **O que o save guarda.** Persiste o que não se recalcula do catálogo, mais o estado
    persistido: dificuldade, slot, carimbo, versão, posição, coleção, flags de progresso e de mundo,
-   contadores, estado dos geradores persistidos, economia e dívida, e ids de conquista. São
-   transitórios o estado inteiro do combate, a prévia de intenção, os caches e tudo de `present/`.
-   Teste de fronteira: salvar, carregar e salvar de novo dá os mesmos bytes.
+   contadores, estado dos geradores persistidos, economia e dívida, e ids de conquista. Persiste
+   também dados de apoio, para carregar mais rápido (decisão do líder de 23/12/2026); quais são é
+   pendência do líder (abaixo). A luta em andamento não entra, e são transitórios o estado inteiro
+   do combate, a prévia de intenção e tudo de `present/`. Teste de fronteira: salvar, carregar e
+   salvar de novo dá os mesmos bytes.
 6. **Três classes de falha.** (a) Comando inválido do jogador é situação de jogo: o estado fica
    inalterado e um evento de recusa tipado entra no replay. (b) Dado externo inválido volta como
    resultado com erro e nunca derruba o jogo. (c) Invariante interna violada falha na hora, com
@@ -63,7 +66,9 @@ Nenhum muda a regra de jogo; todos fixam como o código a implementa.
    explícito e checagem estática da contagem. O migrador é função pura de uma versão para a
    seguinte, um por salto, com fixture binária de cada versão publicada. Id de carta, bateria e item
    nunca se remove nem se reaproveita depois do primeiro save de jogador; conteúdo aposentado fica
-   no catálogo como não obtível.
+   no catálogo como não obtível. Na fase 2 da proteção da GW-25, o save convertido ganha um ponto
+   de conferência novo, e a re-execução do histórico refaz só o trecho depois desse ponto, com as
+   regras atuais (decisão do líder de 23/12/2026).
 8. **Comparação de estados.** Não há formato de dump próprio. Dois estados são iguais quando os
    bytes da serialização do save são iguais. Texto legível só existe na ferramenta de inspeção, fora
    do executável do jogador.
@@ -83,8 +88,8 @@ Os pontos 1 a 10 vieram com as opções já pesadas pelo CTO, em `docs/decisoes-
 registra a escolha, sem reabrir a análise. Dois exemplos:
 
 1. **Saída para a tela por eventos devolvidos como valor (escolhida).** Prós: o domínio segue puro
-   e o replay enxerga exatamente o que a tela recebeu. Contras: muda o §16 de `combat.md`, que
-   descreve publicação no barramento de `core/events/`.
+   e o replay enxerga exatamente o que a tela recebeu. Contras: o texto que planejou publicação num
+   barramento de `core/events/` precisa de retrabalho (Consequências).
 2. **Barramento genérico único (descartada).** Prós: um só ponto de publicação. Contras: a GW-17
    proíbe barramento genérico, e ele deixaria o domínio dependente de um canal de framework.
 
@@ -101,24 +106,21 @@ registra a escolha, sem reabrir a análise. Dois exemplos:
 
 - O estado por valor copia o estado a cada transição; o custo só é aceito com a regra
   "sem cópia na escrita" tratada no contrato, e o desempenho é medido só quando houver cena (ponto 9).
-- A migração do §16 de `combat.md` e do texto de `core/events/` precisa de retrabalho nas fatias
-  que já planejaram publicação em barramento.
+- O texto que planejou publicação num barramento de `core/events/`
+  (`docs/design/mecanicas/battle-screen.md`, plano da BattleScreen) precisa de retrabalho nas fatias
+  que o seguirem.
 - Id nunca reaproveitado acumula conteúdo aposentado no catálogo.
+- Com os dados de apoio do ponto 5, o save fica maior, e o teste de fronteira fica mais frágil,
+  porque os dados de apoio também têm de sair iguais.
 
 **Riscos / pontos de atenção:**
 
-- O §16 de `combat.md` contradiz o ponto 1 (`docs/design/mecanicas/combat.md`, §16, "Integração
-  com event bus"). Até a ratificação, nenhuma fatia pode seguir o §16 e o ponto 1 ao mesmo tempo.
-- A versão de regras com que a fase 2 de proteção da GW-25 re-executa o histórico continua aberta; ela muda o desenho
-  do migrador do ponto 7.
 - O aceite dos pontos depende de medição em cena jogável (ponto 9), então o limite de desempenho
   fica sem número até lá.
 
 ## Pendências do líder
 
-1. Ratificar os treze pontos da Decisão, como decisões técnicas do CTO (GW-13).
-2. Decidir a mudança no §16 de `combat.md`, que o ponto 1 contradiz.
-3. Decidir a versão de regras com que a fase 2 de proteção da GW-25 re-executa o histórico (ponto 7).
+1. Quais dados de apoio o save guarda (ponto 5), sem cópia do catálogo no save (ponto 4).
 
 ## Reversibilidade
 
@@ -132,6 +134,7 @@ ferramenta de simulação, o orçamento e a ferramenta de depuração trocam sem
 - `ADR-025` (harness de teste próprio, base da lista fixa de sementes).
 - `ADR-026` (guard de TDD em contêiner).
 - `ADR-027` (tipos básicos do `core/`: `strong_id`, `error`, `result`).
-- `docs/design/mecanicas/combat.md`, §16 (contradição registrada no ponto 1).
-- `docs/decisoes-do-lider.md`, linhas 79 a 86 e 89 a 90.
+- `docs/design/mecanicas/combat.md`, §16 (saída das regras pelo ponto 1).
+- `docs/decisoes-do-lider.md`, linhas 79 a 86 e 89 a 90, e as entradas de 23/12/2026 das 11:00 às
+  11:04 e das 11:29 (ratificação).
 - `TODO.md`, item `D78`.
