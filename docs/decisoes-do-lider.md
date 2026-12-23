@@ -2955,3 +2955,23 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - T15: **uma torre por vez** no lado da party; a nova substitui a anterior.
 - Dano do tiro, verbatim: "Dano fixo se for baixo ou dano normal se for proporcional (gus dragon)".
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:25 -0300 | PLACES linha 121, e design 20, 22 e 23
+- PLACES.md:121: **mudar** para a filial dos Ferrovelhos.
+- 20: **uma página por combo**.
+- 22: a página leva **esboço das cartas**.
+- 23: a página **não mostra números**.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:25 -0300 | Design 25 a 28 (D76 e D77)
+- 25: verbete do Glossário e página de combo **ficam os dois**, ligados.
+- 26: o inglês dos textos do Gus nos combos é **proposto pelo redator** e aprovado pelo líder, um a um.
+- 27: o clímax final fica na **Selve Profunda**.
+- 28: a família de cenário 8 mora **no Núcleo Metropolitano**, na Cúpula Sterling e torres.
+- Decidiu: o líder.
