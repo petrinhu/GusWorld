@@ -3868,3 +3868,14 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 17:36 -0300 | Ratificação T3, fim da fila
 - T3-01 a T3-14 aprovados. Com isso os grupos H, J e T da fila de ratificação estão respondidos.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 17:40 -0300 | Revisão de telas, itens 21 a 29 (fim)
+- Duas famílias de tela (aparelho e caderno), cada uma com sua fonte.
+- **Teclado, mouse e controle**; a primeira fatia não espera o controle (entra quando o GlintFx entregar).
+- Dificuldade com duas linhas por modo; confirmação só no que é definitivo; tecla de voltar fecha a propaganda.
+- Falas só avançam por comando; todo aviso deixa rastro; sistema só é aprovado dizendo em que tela mora.
+- Cinco observações somadas ao teste com a família; pausa ao perder o foco e erro que diz o que fazer (perguntar ao GlintFx).
+- Decidiu: o líder.
