@@ -1,11 +1,11 @@
 # SPEC: Provocar, Soft Enrage e o critério do cap de rodadas
 
-> **Status: SPEC DE DESIGN (números propostos, pronta para virar fatia), não canon.**
+> **Status: SPEC DE DESIGN, não canon; ciclo de calibração fechado pelo líder em 2026-08-12 (veredito no fim do documento: G3 informativo permanente no trash, sem exclusividade Provocar+Defender).**
 > Nasce das 3 direções aprovadas pelo líder em 2026-08-11 depois da Fase C do estudo de
 > pacing (`analise-pacing-fase-c-20260811.md`, seções 6, 7 e 8), que reprovou 0 de 4
 > candidatos de statline por dois motivos de DESENHO e um de CRITÉRIO. Autor:
 > `lead-game-designer`, 2026-08-11. **Nenhum número aqui entra em `combat.md` nem no motor
-> sem decisão explícita do líder item a item.** Não commitado por decisão de processo.
+> sem decisão explícita do líder item a item.**
 >
 > Docs-fonte lidos para escrever esta spec: `analise-pacing-fase-a.md`,
 > `analise-pacing-fase-a-bis-20260810.md`, `analise-pacing-fase-b-20260811.md`,
@@ -13,7 +13,7 @@
 > `proposta-mira-inimiga.md` (decisões do líder de 2026-08-01), `combat.md` §5/§9/§11/§15.1/§17,
 > `combat_constants.hpp`, `combat_state_machine.cpp` (`mira_target_weight`,
 > `pick_weighted_enemy_target`, `resolve_defend`), `mira_sim_harness.hpp`,
-> `pacing_sim_harness.hpp`.
+> `pacing_sim_harness.hpp`. Os quatro arquivos de código desta lista são do projeto anterior e não existem neste repositório (GW-01; nota no fim do documento).
 
 ---
 
@@ -350,6 +350,8 @@ interessante (Sid Meier), não um exploit, e o custo é máximo e óbvio.
 | **G5** | Sensibilidade ao braço de mira: diferença de vitória entre titular e vizinha no P7 | **<= 5pp** (o piso de relevância). É o objetivo declarado: com alavanca explícita, o resultado deixa de depender da esperteza da IA |
 | **G6** | Duração (E2) no P7 | continua na janela 3-5 |
 
+**Veredito do líder de 2026-08-12 (fim do documento):** G1, G5 e G6 são decisivos; G2, G3 e G4 são informativos, medidos e impressos sem reprovar.
+
 G5 é o gate que responde a pergunta que a Fase C fez. Hoje a diferença entre braços é de
 5,85 a 6,77 pontos percentuais (Fase C §4). Se, com Provocar, ela cair abaixo do piso de
 relevância, o desenho ficou robusto e o assunto encerra.
@@ -367,7 +369,7 @@ bonus(r) = max( k, floor(atk_base * pct * k / 100) )   se k >= 1
 atk_efetivo(r) = atk_base + bonus(r)
 ```
 
-- `r` = índice de rodada (a mesma "volta completa da fila" de `combat.md` §4.1, que é a
+- `r` = índice de rodada (o `roundIndex` de `combat.md` §4.2: a volta completa de todos, que é a
   unidade de toda a janela 3-5; **nunca** turno de ator).
 - `R0` = `kSoftEnrageStartRound`, por tier de encontro (§3.2).
 - `pct` = `kSoftEnrageAtkPctPerRound` = **15**.
@@ -599,7 +601,7 @@ tendo de aprovar.
 
 Motivo, na lição da casa "enumere o espaço, não busque dentro dele": o teto de taxa só olha
 o único evento que bate o cap, e por isso é frágil. O p99 mede a forma inteira da cauda e
-teria pego o 39/11 (mediana 10, p90 15, logo p99 seguramente acima de 20) **sem depender de
+teria pego o 39/11 se o p99 dele passasse de 20 (mediana 10, p90 15; o p99 não foi medido, então isto é hipótese, não dado) **sem depender de
 nenhuma luta chegar a 30**. É o gate que enxerga o problema antes de ele virar evento.
 
 Referência para calibrar o 20: com enrage ligado, o teto analítico de pior caso é 15 (§3.4);
@@ -1146,7 +1148,10 @@ são todas ruins ou caras:
    registrou esse número "para ninguém se surpreender"; o P7b roda ~1,7-1,9pp mais quente
    que o P7 porque o provocador ataca 2× e a realimentação F1/F2 dele sobe). FAIL
    conhecido antes de rodar. Consertar exigiria M ≈ 9,3 (inversão com o pior ponto,
-   33/13, r = 0,566: 5,25/0,566 = 9,28; a restrição de piso do §9.3 degenera, porque o
+   33/13, com duas premissas declaradas: r = 0,566 é o do P7b medido no C-ter, 85,6% em
+   M = 10,5, logo 0,856 / 0,144 / 10,5 = 0,566, e não o r do P7 da tabela de §9.1; e 5,25 é a
+   razão do alvo de 84%, 0,84 / 0,16, que guarda 1pp de folga sob o teto de 85%:
+   5,25/0,566 = 9,28; a restrição de piso do §9.3 degenera, porque o
    P7b é bit-idêntico entre braços de mira) e MAIS uma rodada de calibração, o ciclo que
    a C-ter acabou de fechar.
 2. **G1 no P7-alternado (fatia global):** dilui para ~**57-62%** (metade das rodadas sem
@@ -1256,9 +1261,7 @@ trivial legal ao lado, que é exatamente o que o teto E1 existia para impedir.
 ---
 
 *§10 escrito pelo `lead-game-designer` em 2026-08-12 (item `PROV-MULT-AJUSTE`), sobre a
-análise congelada do C-ter e o dado já medido do P7b. Proposta, não canon: mecanismo,
-redefinição de P7 e destino do G3 aguardam AskUserQuestion do líder; nenhuma linha de
-código foi alterada nesta fatia.*
+análise congelada do C-ter e o dado já medido do P7b. O veredito do líder vem logo abaixo.*
 
 **VEREDITO DO LÍDER 2026-08-12: recomendação de §10.6 aceita. G3 vira informativo
 PERMANENTE no trash** (mesma família da decisão do G4) — a exclusividade Provocar+Defender
@@ -1270,8 +1273,7 @@ vigente (G1+G5+G6+H1-H5 decisivos; G2/G3/G4 informativos).
 
 *Spec escrita pelo `lead-game-designer` em 2026-08-11 sobre os dados congelados das Fases A,
 A-bis, B e C e, segundo a redação original, sobre o código de produção lido em
-`combat_constants.hpp` / `combat_state_machine.cpp`. Não é canon. Não commitada por
-decisão de processo (commit e push só com ordem do líder).*
+`combat_constants.hpp` / `combat_state_machine.cpp`. Não é canon.*
 
 > ⚠️ **Não verificado contra código.** A afirmação de que esta spec foi escrita "sobre
 > o código de produção lido em `combat_constants.hpp` / `combat_state_machine.cpp`"

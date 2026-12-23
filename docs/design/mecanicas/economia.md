@@ -304,7 +304,7 @@ o arquivo novo: `cartas-hardware-pirataria-energia.md`, linhas 131 e 164.
 ## §6. Companion KO
 
 - `ActorIncapacitated` emitido (engine/foundation/turn_combat — já implementado).
-- Companion fica **inativo** (fora da fila de iniciativa) até:
+- Companion fica **inativo** (fora do relógio de ação, `combat.md` §4) até:
   - Cura paga no Hospital (custo §3.1), OU
   - 2 beats narrativos de descanso (grátis), OU
   - Life Ampola usada em campo (reativa com HP parcial).
@@ -352,13 +352,13 @@ Craft = **compilação de componentes via hardware de Gus** (Pillar 2: magia=sis
 |---|---|
 | Calibração de Atk | +Atk flat (sigmoid, cap Tier 3) |
 | Calibração de Def | +Def flat |
-| Sincronização de SPD | +Spd (afeta fila §4) |
+| Sincronização de SPD | +Spd (afeta o relógio de ação, `combat.md` §4) |
 
 ### 7.4 Implantes (5, ancorados no triângulo Pillar 3 — NUNCA cria 4º vértice)
 
 | # | Implante | Vértice | Efeito |
 |---|---|---|---|
-| I1 | Lente de Varredura Profunda | Óculos | Scan revela buffs/debuffs + posição na fila |
+| I1 | Lente de Varredura Profunda | Óculos | Scan revela buffs/debuffs + quando o alvo volta a agir no relógio de ação |
 | I2 | Antena de Longo Alcance | Matriz Ortodôntica | Gambito-Prever +1 turno à frente |
 | I3 | Cache de Pulso | Tavus-Drive | cartas Elétrico -1 AP (mín 1) |
 | I4 | Co-processador de Gambito | Óculos | Gambito-Reordenar custa 1 AP (era 2) |

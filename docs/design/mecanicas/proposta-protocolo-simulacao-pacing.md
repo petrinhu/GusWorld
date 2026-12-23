@@ -41,22 +41,14 @@
 > (fatias PROV-1, PROV-2, ENRAGE-1, ENRAGE-2, SIM-P7) e verificado por QA adversarial
 > (QA-MOTOR, QA-SIM) antes de qualquer run oficial ser executada ou citada como evidência.
 >
-> ### ⚠️ PENDÊNCIA A RESOLVER ANTES DE CALIBRAR: turno ou rodada?
+> ### ✅ UNIDADE DA JANELA: rodada
 >
-> A hipótese central deste protocolo se apoia na defasagem entre a inflação de HP de
-> 2026-06-03 e o aperto da janela de 2026-07-19. **A verificação independente do
-> orquestrador confirmou a inflação** (`combat.md` §17: *"HP pós-inflação +60% (Trash
-> 34→55, Elite 89→144)"*, e o registro de revisão de 2026-06-03 na mesma página), **mas
-> achou uma ambiguidade de UNIDADE no mesmo trecho**: a nota da inflação diz *"TTK alvo
-> 3-5 **turnos**"*, enquanto a decisão de 2026-07-19 (§15.1) fala em *"3-5 **rodadas**"*.
->
-> Não são a mesma coisa: §4.1 define **RODADA = uma volta completa da fila CTB**, logo
-> com 3 heróis e 3 inimigos uma rodada são 6 turnos. Se a inflação de junho mirou uma
-> unidade e a janela de julho mira outra, parte do desalinhamento medido é **confusão de
-> unidade no histórico do projeto**, não só defasagem de calibragem. Calibrar 40 milhões
-> de lutas contra um alvo cuja unidade está em dúvida é o erro caro deste estudo.
->
-> **Resolver ANTES de rodar**, e declarar a resposta no relatório.
+> A janela 3-5 de `combat.md` §15.1 (decisão de 2026-07-19) conta **rodadas**, e rodada é a de
+> `combat.md` §4.2 (decisão do líder de 05/09/2026): a volta completa de todos, que fecha quando
+> todo ator vivo agiu ao menos uma vez desde o último fechamento. O *"TTK alvo 3-5 turnos"* da
+> nota de inflação de 2026-06-03 media outra coisa: a ressalva medida em `combat.md` §17 registra
+> que o TTK em golpes fica em ~11, e que os dois alvos de 3 a 5, rodadas e golpes, nunca foram a
+> mesma pergunta. O relatório declara a unidade como rodada.
 
 > **Status: PROPOSTA, não canon.** Nada aqui vira regra do jogo. Este é o protocolo do
 > estudo-irmão de ritmo, autorizado pelo líder em 2026-08-01 após o estudo da mira.
@@ -306,19 +298,14 @@ binário `linux-release`).
 
 | Fase | Pontos (conta explícita) | N por ponto | Lutas | Tempo estimado |
 |---|---|---|---|---|
-| **A screening trash** | X1(4) × X2(4) × cenários P1-P3, com P3 desdobrando X4(3): 16 × (1+1+3) = 80 pontos | 24.000 | 1.920.000 | ~40 s |
-| **A screening elite** | X1(3) × X2(3) × X3(2) × cenários P4-P5(2) = 36 pontos | 24.000 | 864.000 | ~17 s |
-| **B refino** | ~30 pontos na vizinhança dos aprovados | 60.000 | 1.800.000 | ~36 s |
-| **C confirmação** | ≤4 candidatos × 6 cenários × 2 miras (titular + robustez) ≈ 48 células | 240.000 | 11.520.000 | ~4 min |
-| **Anexo party** | ~16 células | 24.000 | 384.000 | ~8 s |
-| **Total** | | | **~16,5 milhões** | **~6 min de CPU** |
+| **A screening trash** | X1(4) × X2(4) × cenários P1-P3, com P3 desdobrando X4(3): 16 × (1+1+3) = 80 pontos | 240.000 | 19.200.000 | ~6,4 min |
+| **A screening elite** | X1(3) × X2(3) × X3(2) × cenários P4-P5(2) = 36 pontos | 240.000 | 8.640.000 | ~2,9 min |
+| **B refino** | ~30 pontos na vizinhança dos aprovados | 240.000 | 7.200.000 | ~2,4 min |
+| **C confirmação** | ≤4 candidatos × 6 cenários × 2 miras (titular + robustez) ≈ 48 células | 240.000 | 11.520.000 | ~3,8 min |
+| **Anexo party** | ~16 células | 240.000 | 3.840.000 | ~1,3 min |
+| **Total** | | | **~50,4 milhões** | **~17 min de CPU** |
 
-Por que N escalonado e não 240.000 em tudo: no screening a pergunta é só "este ponto
-merece refino?", e 24.000 lutas dão margem de erro de ~±0,6 ponto percentual, dez vezes
-mais fina que o piso de relevância de 5 pontos. Gastar 240.000 ali seria precisão de
-farmácia para pesar melancia. O N pleno fica para a Fase C, onde a decisão mora. Se o
-líder preferir N pleno em tudo por princípio, o total sobe para ~40 milhões de lutas
-(~13 min): segue barato, é decisão dele.
+N pleno em toda fase, por decisão do líder de 2026-08-01 (cabeçalho): a margem de erro de 95% fica em ~±0,2 ponto percentual em todo ponto, vinte e cinco vezes mais fina que o piso de relevância de 5 pontos. A tabela acima é o plano; o medido vale mais que ela: Fase A, 116 pontos, 27,84 milhões de lutas (`analise-pacing-fase-a.md`); Fase A-bis, 80 pontos, 19,2 milhões (`analise-pacing-fase-a-bis-20260810.md`); Fase B, 64 pontos, 15,36 milhões (`analise-pacing-fase-b-20260811.md`); Fase C, 48 pontos, 11,52 milhões (`analise-pacing-fase-c-20260811.md`); todas com 240.000 por ponto.
 
 ---
 
@@ -447,7 +434,7 @@ mudança de uso.**
 | V6 | Bot da party | `AutoResolveBrain` + variantes por cenário (defensor, healer), idênticos ao estudo-pai | Comparabilidade; viés declarado (bot pior que humano, erro na direção segura) |
 | V7 | Cap de rodadas | 30, "empate técnico" | Herdado; trava de segurança. **Nota 2026-08-11:** o cap de 30 é do HARNESS (`kRoundCap` em `mira_sim_harness.hpp`, test-only); em produção não existe cap nenhum hoje. Ele permanece inalterado na Fase C-bis, como INSTRUMENTO DE MEDIÇÃO, para não quebrar a comparabilidade com as Fases A/A-bis/B/C. O que muda na C-bis não é o sensor, é o CRITÉRIO de leitura dele (§9.2) |
 | V8 | KnowledgeKills | 0 (pior caso) | Herdado; se funciona no encontro mais ruidoso, funciona nos calmos |
-| V9 | N por fase | 24k / 60k / 240k (seção 3) | Margens de erro 10x mais finas que o piso de relevância em cada fase |
+| V9 | N por fase | 240k em toda fase (seção 3, decisão do líder de 2026-08-01) | Margem de erro de ~±0,2 ponto percentual, vinte e cinco vezes mais fina que o piso de relevância |
 | V10 | Heróis a 70% HP no P4 | herdado do L6 do estudo-pai | Cenário de pressão; comparabilidade |
 | V11 | Faixas de E1 e teto de E4 | seção 4.1, **a fixar pelo líder antes de rodar** | Pré-registro; decisão de produto pura |
 
@@ -762,8 +749,7 @@ Assinado por: petrus (líder, via AskUserQuestion)  Data: 11 / 08 / 2026
 
 ---
 
-*Proposta escrita por Capitolino (CPO) em 2026-08-01. Não é canon. Não commitada por
-decisão de processo (commit e push só com ordem do líder).*
+*Proposta escrita por Capitolino (CPO) em 2026-08-01, com o pré-registro aprovado pelo líder no mesmo dia.*
 *§4.2 e §9 acrescentadas pelo `lead-game-designer` em 2026-08-11, transpondo
-`spec-provocar-soft-enrage-criterio-cap.md` §2.8, §3.8 e §4. **§9 é PRÉ-REGISTRO e aguarda
-assinatura do líder**; nenhum número dela entra no motor nem em `combat.md`.*
+`spec-provocar-soft-enrage-criterio-cap.md` §2.8, §3.8 e §4. **§9 foi assinada pelo líder em
+2026-08-11 (§9.7)**; nenhum número dela entra no motor nem em `combat.md` sem decisão do líder.*

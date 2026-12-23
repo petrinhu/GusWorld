@@ -8,7 +8,7 @@ Materializa GDD §6.3 ("mesmo tabuleiro decifra movimento de patrulhas... e prev
 
 ## 1. Verb, vértice e diegese
 
-- **Verb:** **prever** (idêntico ao Gambito-combate) aplicado ao ESPAÇO + ao TEMPO, não à fila de turnos. Sub-verbo: **planejar a própria rota** (o jogador move o Gus, não o adversário).
+- **Verb:** **prever** (idêntico ao Gambito-combate) aplicado ao ESPAÇO + ao TEMPO, não ao relógio de ação do combate. Sub-verbo: **planejar a própria rota** (o jogador move o Gus, não o adversário).
 - **Vértice primário:** Óculos Táticos projetam o **mini-board holográfico** sobre o cenário real.
 - **Manifestação diegética:** Gus para, ativa os Óculos, e o mundo ganha sobreposição em wireframe ciano (grid ortogonal, Pillar 5 cidade). As patrulhas viram peças com vetor de movimento previsto. Gus traça sua travessia como um problema de xadrez resolvido no papel antes de mexer a peça (Pillar 4: não age por reflexo, planeja).
 
@@ -47,13 +47,13 @@ O VS entrega **só patrulha** (área-cidade canônica). Os outros tipos reusam o
 
 | Eixo | Gambito-COMBATE (combat.md §12) | Gambito-PUZZLE (este doc) |
 |---|---|---|
-| Domínio | fila de iniciativa (ordem de turnos) | espaço (células) + tempo (passos) |
+| Domínio | relógio de ação (quem fica pronto quando, `combat.md` §4) | espaço (células) + tempo (passos) |
 | Operações | Prever intent + Reordenar (`ReorderActor`) | Prever rota das patrulhas + mover o Gus |
 | Recurso | AP (1 / 2) dentro do turno | sem custo (D3 canon: puzzle 100% cognitivo) |
 | Quem se move | o adversário (manipulado) | o próprio Gus (planejado) |
 | Falha | dano / KO | detecção → reset suave (D2 canon) |
 
-Design anti-confusão: vocabulário de UI distinto ("rota" / "ronda" / "passos", nunca "turno"/"fila"); board ortogonal do puzzle x fila linear do combate; o puzzle nunca cobra AP nem mana. Mesmo verb (prever), contextos visualmente e mecanicamente separados.
+Design anti-confusão: vocabulário de UI distinto ("rota" / "ronda" / "passos", nunca "turno"/"relógio"); board ortogonal do puzzle x faixa do relógio de ação do combate; o puzzle nunca cobra AP nem mana. Mesmo verb (prever), contextos visualmente e mecanicamente separados.
 
 ## 7. Ensino diegético (time-to-fun ≤ 5min)
 

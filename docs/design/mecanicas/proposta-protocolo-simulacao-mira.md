@@ -194,12 +194,6 @@ este estudo é sobre a mira de encontro comum.
 > impressa a cada 1% do lote** (144 atualizações por lote, ~1.000 no estudo inteiro). Mesma
 > informação, com frequência que cabe na tela.
 
-### Nota sobre a proposta original de N
-
-A proposta original (N=200 por braço-lote, com regra de escalonamento por empate) foi
-**substituída** pela decisão do líder de 2026-08-01 acima (N=240.000 por braço; ver "Piso
-de relevância" para a regra de empate vigente).
-
 ---
 
 ## 4. Estatísticas a medir (nome, cálculo, decisão que informa)
@@ -209,7 +203,7 @@ experiência, não só o resultado.
 
 | # | Métrica | Como se calcula | Que decisão informa |
 |---|---|---|---|
-| **E1** | **Taxa de vitória da party** (+ margem de erro 95%) | vitórias / 200 | Guarda-corpo de balance: braço que muda muito a taxa de vitória alterou a dificuldade, não só a sensação. Não é o critério de escolha, é o alarme. |
+| **E1** | **Taxa de vitória da party** (+ margem de erro 95%) | vitórias / 240.000 (por braço e lote) | Guarda-corpo de balance: braço que muda muito a taxa de vitória alterou a dificuldade, não só a sensação. Não é o critério de escolha, é o alarme. |
 | **E2** | **Duração em rodadas** | média, mediana, e a faixa onde caem 80% das lutas (percentis 10 e 90); % de lutas dentro da janela canônica 3-5 | O canon manda trash durar 3-5 rodadas. Braço que estica (ex.: ignorar a curandeira em L4) ou encurta demais reprova, mesmo vencendo bonito nas outras métricas. |
 | **E3** | **Concentração de dano** | % do dano total da party que caiu no membro MAIS atingido; e % de lutas em que um único membro levou mais de 70% do dano ("luta do saco de pancadas") | A queixa de origem em número. Régua de leitura: ~33% = fogo perfeitamente dividido em party de 3; 100% = o playtest do dia 31. Informa a MAGNITUDE dos pesos (F4 inclusive): queremos o meio do caminho, com viés a definir pelo líder. |
 | **E4** | **Quedas** | % de lutas com ao menos 1 herói a 0 HP; QUEM cai (por personagem); quedas do Gus e disparos da Análise Preditiva (§2.1) contados à parte | Pillar 4: o Gus é o mais frágil por contrato e NÃO pode ser o que mais cai em encontro trash. Braço que derruba o Gus com frequência exige contrapeso (ex.: firewall barato cedo no jogo) ou é vetado. |
@@ -282,21 +276,19 @@ valida depois, no playtest com o telegraph desenhado na tela.
 2. **Harness:** ferramenta de simulação ao lado do
    `balance_harness.hpp` existente, rodando a `CombatStateMachine` real headless.
    Implementação por agente de engenharia (backend-engineer/gameplay_engineer), não inline.
-3. **Seeds determinísticas:** seed base fixa + índice da luta. As MESMAS 200 seeds de um
+3. **Seeds determinísticas:** seed base fixa + índice da luta. As MESMAS 240.000 seeds de um
    lote rodam sob os 6 braços (comparação pareada: cada braço enfrenta exatamente as
    mesmas lutas). Qualquer luta é re-rodável para inspeção golpe a golpe.
 4. **Execução em background**, mostrando no terminal APENAS:
-   `lote [x] de [7], simulação [n] de [1200]`.
+   `lote [x] de [7], simulação [n] de [1440000]`, impressa a cada 1% do lote (§3).
 5. **Entrega em duas camadas**, como pedido: primeiro os dados matematicamente (tabelas
    por lote × braço, com margens de erro), depois explicação simples de cada resultado.
 6. **Depois dos dados:** raciocínio de C-level com opções e explicações simples mas
    extensas de vantagem/desvantagem de cada escolha, no escopo definido pelo líder: como
    o público-alvo se sentiria, o que cada escolha faz com os pillars e com a impressão
    que queremos causar. A decisão final é do líder.
-7. **Escalonamento pré-declarado:** par de braços empatado em métrica decisória re-roda
-   com 1.000 lutas (só o par, só o lote).
+7. **Empate:** diferença menor que o piso de relevância (§3) é empate de verdade, sem re-rodada.
 
 ---
 
-*Proposta escrita por Capitolino (CPO) em 2026-08-01. Não é canon. Não foi commitada por
-decisão de processo (commit e push só com ordem do líder).*
+*Proposta escrita por Capitolino (CPO) em 2026-08-01; as decisões do líder da mesma data estão na §3.*

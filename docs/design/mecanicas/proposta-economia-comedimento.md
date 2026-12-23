@@ -1,8 +1,9 @@
 # PROPOSTA: comedimento × periculosidade, mapeamento de mira por tier e auditoria de coerência
 
-> **Status: PROPOSTA, não canon.** A doutrina em si (economia.md §0) já foi aprovada pelo líder em
-> 2026-08-01. Tudo neste documento (tabela de tiers, achados de auditoria, seeds narrativos) é
-> PROPOSTA do `economy-designer`, pendente de aprovação item a item, como manda a regra da casa.
+> **Status: PROPOSTA com decisões do líder.** A doutrina (economia.md §0) e as sete perguntas da
+> seção 5 foram decididas pelo líder em 2026-08-01. Seguem PROPOSTA do `economy-designer` os
+> mecanismos das seções 6 a 8, os achados de auditoria e os seeds narrativos, pendentes de
+> aprovação item a item, como manda a regra da casa.
 >
 > **Autor:** economy-designer, 2026-08-01.
 > **Cross-ref:** `economia.md` §0 (a doutrina), `proposta-mira-inimiga.md` (fatores F1-F8, cartas
@@ -89,7 +90,7 @@ para Elite, Mini-boss e Boss, com ruído Perlin exclusivo do Patch-Zero).
 | **Elite** | **Opção C**, com `UtilityBrain` pontuando por utilidade (não roteiro fixo) | suave | ocasional | **não** (decidido pelo líder, 2026-08-01; ver pergunta 4 na seção 5) | ainda legível (Pillar 1), mas reage mais rápido que o Trash porque escolhe por heurística, não por script. Primeiro sabor de "adversário que pensa", sem ainda mirar fraqueza: esse degrau fica reservado pro Mini-boss, pra escada de esperteza durar até o confronto final. |
 | **Mini-boss** | **Opção D** (F4 forte), SEMPRE com os contrapesos do estudo (firewall acessível e barato, statlines revisados) | forte | se a cutscene pedir | sim | aqui é onde o "predador cirúrgico" que o CPO vetou como padrão de trash vira apropriado: luta rara, telegrafada, com o jogador já tendo acesso à ferramenta que neutraliza o pior do F4 forte (o firewall). É o arquétipo "Caçador" que o próprio CPO recomendou guardar para um inimigo especial, não descartar. |
 | **Boss (não-final)** | **Opção D** + F8 sempre ativo | forte | conforme roteiro da cena | sim | o chefe mira a fraqueza elemental do jogador e pune preparo ruim (build descuidado, sem componente certo, sem carta boa). Telegraph de intenção obrigatório na tela (já canon em `battle-screen.md`), porque um chefe cruel sem aviso é injusto, não desafiador. |
-| **Boss final** (Sterling / Patch-Zero) | **Opção D** + F7 (vendeta declarada, M1 já aprovado em `proposta-mira-inimiga.md` §3) + F8; Patch-Zero mantém `is_chaotic` exclusivo, fora desta escada | forte | sim (M1: Sterling declara Gus) | sim | é o ponto que o líder descreveu de propósito: "vai depender de uma economia inteligente do jogador pra chegar lá e ter uma vitória menos dolorosa". O jogador que guardou crédito, cuidou de bateria, montou deck com cartas boas e não chegou zerado no craft sofre menos aqui. O que esbanjou ao longo do jogo paga o preço exatamente nesta luta, que é o clímax da doutrina inteira. |
+| **Boss final** (Sterling / Patch-Zero) | **Opção D** + F7 (vendeta declarada, aprovada em conceito; o momento M1 de `proposta-mira-inimiga.md` §3 aguarda o líder) + F8; Patch-Zero mantém `is_chaotic` exclusivo, fora desta escada | forte | sim, se o líder aprovar o M1 (Sterling declara Gus) | sim | é o ponto que o líder descreveu de propósito: "vai depender de uma economia inteligente do jogador pra chegar lá e ter uma vitória menos dolorosa". O jogador que guardou crédito, cuidou de bateria, montou deck com cartas boas e não chegou zerado no craft sofre menos aqui. O que esbanjou ao longo do jogo paga o preço exatamente nesta luta, que é o clímax da doutrina inteira. |
 
 **O que esta tabela NÃO decide sozinha** (fica com playtest, per `analise-mira-resultados.md` §4):
 os pesos exatos de F1-F8, a duração das cartas honeypot/firewall, e se a transição
@@ -497,14 +498,14 @@ igual ao resto do motor de cartas (`//PLAYTEST`).
 
 ---
 
-**Nada neste documento é canon.** A doutrina (economia.md §0) já é. As sete decisões do líder
+**O canon deste documento são só as decisões do líder.** A doutrina (economia.md §0) já é. As sete decisões do líder
 citadas ao longo do documento (leitura da Opção F, vantagem não financeira, memória acumulada,
 nome dos patamares, escada de reconhecimento em vários degraus, teto do Firewall aprovado, e o
 alcance de F8 a partir do Mini-boss) também já são decisões tomadas.
 
 **A escada de dificuldade por periculosidade (seção 2) está fechada em nível de design**: todas as
-sete perguntas em aberto desta proposta foram respondidas pelo líder, e a tabela de tiers não tem
-mais nenhuma linha pendente. Os MECANISMOS propostos para implementar cada decisão (seções 6, 7 e
+sete perguntas em aberto desta proposta foram respondidas pelo líder, e a tabela de tiers só
+tem uma célula pendente: o momento M1 do Boss final, que aguarda o líder. Os MECANISMOS propostos para implementar cada decisão (seções 6, 7 e
 8) seguem PROPOSTA de forma, pendente de aprovação item a item; os números exatos de cada um
 (pesos de F1-F8, duração e bateria do Firewall, limiares de patamar) ficam `//PLAYTEST`, a fechar
 com dados de simulação, igual ao resto do balanceamento do motor.

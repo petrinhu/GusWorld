@@ -1,8 +1,8 @@
 # PEDIDO REGISTRADO — Engine de batalha dinâmica estilo Pokémon Legends: Arceus (Action Speed / ticks)
 
-**Status:** REGISTRADO 2026-07-16, aguardando o líder voltar do reboot pra resolver. **NÃO iniciar design/impl** até o líder abrir a pauta. Origem: pedido/dúvida do próprio **Gus Dragon** (relay do líder), endereçado ao dev de gusworld (esta sessão).
+**Status:** ACEITO EM PARTE pelo líder em 16/07/2026 (`docs/tech/adr/ADR-017-action-clock-combat-unificado.md`; `docs/decisoes-do-lider.md`, linha 303). O ADR adotou o relógio de ação por ator com a trava que protege o Gus, os três estilos Normal, Ágil e Forte, o decaimento do Ágil consecutivo, o desempate do pedido, o preview com o estilo projetado e os casos 1 a 6 como casos de teste do relógio isolado. O que o ADR não adotou segue registrado como ideia do Gus Dragon, aguardando o líder. Origem: pedido/dúvida do próprio **Gus Dragon** (relay do líder), endereçado ao dev de gusworld.
 
-**Flag de escopo:** isto é uma **decisão one-way-door de FEEL de combate** (muda a ordem de turnos de CTB-clássico pra action-clock dinâmico com 3 estilos). Tratar como brainstorm CUIDADOSO com o líder (não autônomo). Cruza com o combate CTB atual (`combat.md`, `combat-flavor.md` cast-time/interpretada-lenta, item `CARTAS-CAST-TIME`, `COMBATE-TEORIA-JOGOS`, `battle-screen.md` D4 fila) e com a proteção do Gus central (threat modeling). Reconciliar com o que já existe antes de virar canon.
+**Flag de escopo:** isto é uma **decisão one-way-door de FEEL de combate** (muda a ordem de turnos de CTB-clássico pra action-clock dinâmico com 3 estilos). Tratar como brainstorm CUIDADOSO com o líder (não autônomo). Cruza com o combate (`combat.md` §4, `combat-flavor.md` cast-time/interpretada-lenta, item `CARTAS-CAST-TIME`, `COMBATE-TEORIA-JOGOS`, `battle-screen.md` D4, faixa do relógio de ação) e com a proteção do Gus central (threat modeling). Reconciliar com o que já existe antes de virar canon.
 
 ## Texto integral do pedido (verbatim, preservado)
 
@@ -58,7 +58,7 @@ Entregar: arquitetura inicial (classes/estruturas), pseudocódigo de cálculo de
 Gus Dragon (continue o bom trabalho)
 ```
 
-## Notas pra quando o líder abrir a pauta (NÃO agir antes)
-- Reconciliar com o combate atual: hoje o GusWorld já é CTB (fila de iniciativa, `initiative_queue`) + já tem cast-time compilada/interpretada (`combat-flavor.md §1-2`, o "interpretada = resolve casas à frente na fila" é PARENTE do action-clock). Ver se este pedido EVOLUI o CTB atual ou o SUBSTITUI (one-way-door de feel).
-- Cruza com itens vivos: `CARTAS-CAST-TIME`, `COMBATE-TEORIA-JOGOS`, `MODOS-MORTE` (letalidade), `battle-screen.md` D4 (fila de 5), threat/proteção do Gus.
-- Provável squad quando abrir: `lead-game-designer` (mecânica) + `software-architect` (ADR do action-clock) + `gameplay_engineer`/`backend-engineer` (impl) + `economy-designer`/game-theory (balance) — mas SÓ após decisão do líder.
+## Onde o pedido vive hoje
+- O combate usa o relógio de ação (`combat.md` §4, ADR-017): cada ator tem o seu `next_action_at`, faz até três ações na sua vez (decisão do líder de 07/12/2026), e a espera até a próxima vez é a soma do custo delas. A faixa de 5 atores da tela de batalha (`battle-screen.md` D4) mostra esse relógio.
+- Os casos 1 a 6 do pedido são casos de teste do relógio isolado (ADR-017, Plano, passo 1); como eles supõem uma ação por vez, a conta deles com até três ações na vez segue o alinhamento de 22/12/2026 do ADR.
+- Cruza com `CARTAS-CAST-TIME` (absorvido pelo ADR-017), `COMBATE-TEORIA-JOGOS`, `MODOS-MORTE` (letalidade) e a proteção do Gus central.

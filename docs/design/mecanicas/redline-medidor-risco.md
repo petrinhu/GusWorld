@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Redline: medidor de risco comprado, não concedido
 
-**Tipo Diátaxis:** Explanation (design). **Audiência:** design/engenharia deste projeto. **Status:** PROPOSTA de design, não canon fechado; aguarda ratificação do líder. **Autoria da ideia:** Gus Dragon (colaborador humano, filho do líder), aprovada pelo líder em 06/09/2026 (GW-07, GW-16, GW-34 de `GODS_LAWS.md`). **Owner:** `lead-game-designer`.
+**Tipo Diátaxis:** Explanation (design). **Audiência:** design/engenharia deste projeto. **Status:** design com decisões do líder de 06/09/2026 (§4, a carga e os companions; §6, o esvaziamento; §7, Difícil e Hardcore); os pontos da §10 seguem abertos. **Autoria da ideia:** Gus Dragon (colaborador humano, filho do líder), aprovada pelo líder em 06/09/2026 (GW-07, GW-16, GW-34 de `GODS_LAWS.md`). **Owner:** `lead-game-designer`.
 
 Cross-ref: `docs/design/pillars.md` (Pillar 1, Pillar 3), `docs/design/mecanicas/modos-morte.md` (os quatro modos de dificuldade), `docs/design/mecanicas/cartas-hardware-pirataria-energia.md` §3 e §5 (originalidade da carta, bateria, tensão de pico), `docs/design/mecanicas/cartas/_vocabulario.md` §5 e §8 (`Shield`, `trigger`), `docs/design/mecanicas/cartas/urandom.md`, `docs/design/mecanicas/combat.md` §11 (canal FALHA/CRIT/COMUM), `docs/design/mecanicas/puzzle-gambito.md` (mecanismo irmão de mitigação de RNG, para não confundir os dois).
 

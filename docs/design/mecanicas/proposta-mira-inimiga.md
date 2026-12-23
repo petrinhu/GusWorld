@@ -90,7 +90,7 @@ puro (viraria ruído): é sorteio ponderado.
 | **F5** | **Provocação ativa (carta, §2)** | sobe muito | escolha deliberada do jogador. |
 | **F6** | **Firewall ativo (carta, §2)** | desce muito ou zera | escolha deliberada do jogador. |
 | **F7** | **Vendeta declarada (§3)** | sobe muito | contexto narrativo pré-batalha. |
-| **F8** | **Fraqueza elemental do alvo** | sobe | ✅ **aprovado 2026-08-01, só em chefes e inimigos de tier alto.** Capanga bate meio no escuro; chefe mira a fraqueza. Cria progressão de esperteza e faz o chefe parecer chefe. |
+| **F8** | **Fraqueza elemental do alvo** | sobe | ✅ **aprovado 2026-08-01, só do Mini-boss para cima; o Elite fica de fora** (`proposta-economia-comedimento.md` §5, pergunta 4). Capanga bate meio no escuro; chefe mira a fraqueza. Cria progressão de esperteza e faz o chefe parecer chefe. |
 
 ### Estado das aprovações (2026-08-01)
 
@@ -103,7 +103,7 @@ puro (viraria ruído): é sorteio ponderado.
 | F5 provocação | ✅ aprovado (§2.A) |
 | F6 firewall | ✅ aprovado (§2.B) |
 | F7 vendeta declarada | ✅ aprovado em conceito (§3); momentos e frases pendentes |
-| F8 fraqueza elemental | ✅ aprovado, restrito a chefe/tier alto |
+| F8 fraqueza elemental | ✅ aprovado, do Mini-boss para cima |
 
 ### Diegese (Pillar 1: magia é software)
 
