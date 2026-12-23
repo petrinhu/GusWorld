@@ -5,7 +5,7 @@
 
 > UM FRAGMENTO DE PLACA, NATURALMENTE.
 >
-> Eu, descendente matrilinear em quinto grau da codificadora Atelaiá Chevalier (que articulou, em cento e quinze anos antes do presente, a transcrição canônica do Asmódico moderno), registro nestas páginas uma circunstância fortuita. Em horizonte de cinquenta anos posteriores ao início da Era 3, pelo relógio da Ordem, que a abre em -50 (§9.0), cheguei a sustentar nas mãos um pedaço substancial de basalto entalhado. A datação, conforme protocolo paleográfico herdado de minha ancestral, remete a horizonte anterior a setecentos e vinte anos antes do presente. Isto é, horizonte imediatamente anterior ao Êxodo, conforme registro preservado em arquivo restrito da Catedral de São Camilo.
+> Eu, descendente matrilinear em quinto grau da codificadora Atelaiá Chevalier (que articulou, em cento e quinze anos antes do presente, a transcrição canônica do Asmódico moderno), registro nestas páginas uma circunstância fortuita. Cinquenta anos depois do início da Era 3, pelo relógio da Ordem, que a abre em -50 (§9.0), cheguei a sustentar nas mãos um pedaço substancial de basalto entalhado. A datação, conforme protocolo paleográfico herdado de minha ancestral, remete a horizonte anterior a setecentos e vinte anos antes do presente. Isto é, horizonte imediatamente anterior ao Êxodo, conforme registro preservado em arquivo restrito da Catedral de São Camilo.
 >
 > O fragmento veio até as minhas mãos. Veio sem que eu o tivesse procurado especificamente. Veio em circunstância fortuita, que descrevo agora em registro contido, conforme protocolo cronístico herdado de minha ancestral. Tento articulá-la com a humildade que cabe a quem só herda o que não inventou.
 >
@@ -13,7 +13,7 @@
 >
 > A equipe compunha-se de cinco cronistas e três aprendizes. Fui designada coordenadora seis meses antes da descoberta aqui registrada. O despacho saiu conforme protocolo articulado pelo Mestre-Hierofante Velhusto em ata anual da Vigília Neo-Sylvania de cinco anos antes do presente.
 >
-> O objetivo era específico. Localizar, em horizonte de fronteira remota documentado em fragmentos cartográficos do arquivo restrito de São Camilo, sítio arqueológico de catedral menor cuja existência fora articulada por cronistas Era 2 em ata preservada havia oito séculos consecutivos, escrita perto do Êxodo por mão que não assina, dois séculos antes de qualquer cronista de nome conhecido. A localização precisa nunca houvera sido registrada após a observação inicial.
+> O objetivo era específico. Localizar, em zona de fronteira remota documentada em fragmentos cartográficos do arquivo restrito de São Camilo, sítio arqueológico de catedral menor cuja existência fora articulada por cronistas Era 2 em ata preservada havia oito séculos consecutivos, escrita perto do Êxodo por mão que não assina, dois séculos antes de qualquer cronista de nome conhecido. A localização precisa nunca houvera sido registrada após a observação inicial.
 >
 > A composição da equipe seguiu o protocolo de Vesperina Boroshova-Vance em ata cartográfica do arquivo restrito. Três cronistas em medição cartográfica nas sete partituras-mapa preservadas em descendência ininterrupta. Dois cronistas em escuta sísmica preservada em descendência ininterrupta. Três aprendizes em transcrição paleográfica preservada em descendência ininterrupta.
 >
@@ -23,11 +23,11 @@
 >
 > Recebi a convocação em ata anual da Vigília Neo-Sylvania de cinco anos antes do presente. Câmara reservada da Catedral de São Camilo. Aurora cotidiana, conforme protocolo dos primeiros cronistas Era 2. A convocação articulou-se em três caracteres canônicos:
 >
-> - **Designação da tarefa cronística.** Designação canônica da localização em horizonte de fronteira remota.
+> - **Designação da tarefa cronística.** Designação canônica da localização em fronteira remota.
 > - **Horizonte de partida.** Seis meses antes da descoberta aqui registrada.
 > - **Bênção preliminar do Mestre-Hierofante Velhusto.** Conforme protocolo dos primeiros Cantor-Lectores em -500 aproximado.
 >
-> Em registro contido, articulei a recepção da convocação. A tarefa articulou-se conforme protocolo dos primeiros cronistas Era 2, em descendência ininterrupta até minha pessoa em horizonte de cinquenta anos posteriores ao início da Era 3.
+> Em registro contido, articulei a recepção da convocação. A tarefa articulou-se conforme protocolo dos primeiros cronistas Era 2, em descendência ininterrupta até minha pessoa cinquenta anos depois do início da Era 3.
 >
 > A preparação em câmara fria reservada de São Camilo decompôs-se em três fases:
 >
@@ -57,7 +57,7 @@
 >
 > Em registro contido, articulei a reflexão sobre a continuidade técnica em descendência ininterrupta de pelo menos sete gerações sucessivas em relação à técnica ancestral de Vesperina Boroshova-Vance (§8.4).
 >
-> A tensão contida da equipe no décimo terceiro dia articulou-se conforme protocolo herdado: respeito contido pela tarefa cronística, conforme princípio dos primeiros cronistas Era 2. Os três aprendizes em iniciação articularam matéria específica da primeira presença de afundamento estabilizado em horizonte de fronteira verificável, conforme observação de cronistas Era 2 em ata do arquivo restrito de São Camilo. Em registro contínuo, articulei reflexão sobre o afundamento estabilizado conforme princípio dos mestres-engenheiros de Neo-Sylvania.
+> A tensão contida da equipe no décimo terceiro dia articulou-se conforme protocolo herdado: respeito contido pela tarefa cronística, conforme princípio dos primeiros cronistas Era 2. Os três aprendizes em iniciação articularam matéria específica da primeira presença de afundamento estabilizado em fronteira verificável, conforme observação de cronistas Era 2 em ata do arquivo restrito de São Camilo. Em registro contínuo, articulei reflexão sobre o afundamento estabilizado conforme princípio dos mestres-engenheiros de Neo-Sylvania.
 >
 > No vigésimo segundo dia, em ponto cuja decomposição cartográfica articula coincidência geográfica significativa com o fragmento cartográfico preservado no arquivo restrito de São Camilo, articulamos a primeira observação visual da catedral menor recém-localizada.
 >
@@ -75,7 +75,7 @@
 >
 > A soleira de entrada articulou-se em **pedra bruta não-trabalhada**, conforme progressão simbólica dos mestres-engenheiros. Em registro contido, articulei reflexão sobre a progressão simbólica. A soleira em pedra bruta articulou paralelo verificável com a câmara central em pedra polida espelhada, em preservação cumulativa de oitocentos anos.
 >
-> O pavimento tesselado articulou-se em padrão **pedra-pomes clara × basalto escuro** em mosaico alternado, conforme protocolo dos mestres-engenheiros. A alternância cromática rigorosamente calibrada preservou-se em sucessão de oitocentos anos cumulativos. O pavimento é elemento arquitetônico canônico das catedrais menores em horizonte amplo.
+> O pavimento tesselado articulou-se em padrão **pedra-pomes clara × basalto escuro** em mosaico alternado, conforme protocolo dos mestres-engenheiros. A alternância cromática rigorosamente regular preservou-se em sucessão de oitocentos anos cumulativos. O pavimento é elemento arquitetônico canônico das catedrais menores em horizonte amplo.
 >
 > O fluoróforo mineral leste, em pulsação fraca, emitia conforme protocolo dos mestres-engenheiros. A pulsação articulou-se em degradação cumulativa verificável de cerca de cinquenta e cinco por cento em oitocentos anos. Em registro contido, articulei reflexão sobre a configuração luminosa. A pulsação fraca opera como articulação da estrela flamejante conforme princípio da Ordem Recursiva moderna preservado em câmara reservada de São Camilo.
 >
@@ -131,7 +131,7 @@
 >
 > O registro inicial de campo articulou-se conforme protocolo dos primeiros cronistas Era 2. Em registro contínuo, articulei primeira documentação no caderno de campo conforme protocolo cronístico da Vigília Neo-Sylvania. Três campos. Nome da catedral menor recém-localizada, designação convencional do arquivo restrito de São Camilo. Localização geográfica conforme protocolo cartográfico de Vesperina Boroshova-Vance (§8.4). Estado de conservação significativo conforme protocolo dos mestres-engenheiros. Em registro contido, articulei reflexão sobre a articulação institucional da descoberta. O fragmento articulou matéria específica da articulação canônica conforme princípio metodológico de §9.0, segundo o qual a leitura institucional adequada opera conforme protocolo de inferência cruzada quadripartida.
 >
-> Vesti o avental cerimonial herdado de minha ancestral Atelaiá Chevalier. Couro fino curtido em tanino-de-acaceiro, conforme protocolo dos primeiros Cantor-Lectores (-500 aproximado). O couro tinha cheiro de tanino velho, agridoce, conforto familiar. Atei o cordão de oitenta e nove nós conforme princípio canônico dos primeiros Cantor-Lectores, em proporção recorrente canônica. Aproximei-me, em pacing cauteloso, do fragmento substancial preservado em pedestal de basalto.
+> Vesti o avental de rito herdado de minha ancestral Atelaiá Chevalier. Couro fino curtido em tanino-de-acaceiro, conforme protocolo dos primeiros Cantor-Lectores (-500 aproximado). O couro tinha cheiro de tanino velho, agridoce, conforto familiar. Atei o cordão de oitenta e nove nós conforme princípio canônico dos primeiros Cantor-Lectores, em proporção recorrente canônica. Aproximei-me, em pacing cauteloso, do fragmento substancial preservado em pedestal de basalto.
 >
 > Toquei o fragmento. Primeiro pela polpa dos dedos, conforme protocolo dos primeiros cronistas Era 2. A pedra estava fria, áspera onde o desgaste comeu a polidura. Senti o degrau do sulco que diz se a inscrição foi cortada por mão única ou por turno de duas mãos alternadas. Em registro contínuo, articulei a configuração: cortado por mão única conforme protocolo dos mestres-engenheiros, em observação de cronistas Era 2 em ata preservada havia oito séculos. Em seguida articulei a configuração dos vinte e sete logogramas primários, em grade logográfica três por três multiplicada pelos três níveis diacríticos conforme protocolo dos mestres-engenheiros.
 >
@@ -141,9 +141,9 @@
 >
 > Em registro contido, articulei reflexão sobre os quinze logogramas primários identificados na primeira camada. Decompõem-se em três conjuntos. Primeiro em três logogramas iniciais. Segundo em cinco intermediários. Terceiro em sete terminais. Quinze logogramas consecutivos conforme protocolo dos mestres-engenheiros, em decomposição técnica dos primeiros Cantor-Lectores. Articulei também reflexão sobre os treze radicais base em forma grade, conforme observação de cronistas Era 2 e protocolo paleográfico de minha ancestral Atelaiá Chevalier em -115.
 >
-> Em seguida tracei a segunda camada: camada paleográfica, datação aproximada do glifo conforme protocolo dos primeiros cronistas Era 2. A datação articulou o fragmento em horizonte de setecentos e vinte anos antes da Era 3. Articulamos a primeira confirmação institucional: horizonte imediatamente anterior ao Êxodo (§2.8 do capítulo cronístico precedente do arquivo restrito de São Camilo).
+> Em seguida tracei a segunda camada: camada paleográfica, datação aproximada do glifo conforme protocolo dos primeiros cronistas Era 2. A datação situou o fragmento cerca de setecentos e vinte anos antes da Era 3. Articulamos a primeira confirmação institucional: horizonte imediatamente anterior ao Êxodo (§2.8 do capítulo cronístico precedente do arquivo restrito de São Camilo).
 >
-> Em câmara fria reservada, em vigília noturna conforme protocolo dos primeiros cronistas Era 2, articulei a reflexão cronística. O fragmento substancial em pedestal de basalto, em câmara fria parcialmente conservada de catedral menor recém-localizada em horizonte de fronteira remota, articula matéria específica da cadeia de transmissão técnica multi-camada conforme protocolo dos primeiros cronistas Era 2:
+> Em câmara fria reservada, em vigília noturna conforme protocolo dos primeiros cronistas Era 2, articulei a reflexão cronística. O fragmento substancial em pedestal de basalto, em câmara fria parcialmente conservada de catedral menor recém-localizada em fronteira remota, articula matéria específica da cadeia de transmissão técnica multi-camada conforme protocolo dos primeiros cronistas Era 2:
 >
 > - **Placa primária Era 1** (-720 ou anterior, aproximado), conforme protocolo dos mestres-engenheiros.
 > - **Cópia parcial Era 2 inicial** (-450 aproximado), por cronista anônimo conforme protocolo dos primeiros cronistas Era 2.
@@ -156,7 +156,7 @@
 >
 > A segunda camada, em cópia parcial Era 2 inicial (-450 aproximado), por cronista anônimo, articulou registro técnico em sucessão geracional canônica. O cronista figura como **Cronista Anônimo do Sítio Fronteira do Quadrante Norte-Setentrional**, designação convencional do arquivo restrito de São Camilo. Articulou a primeira transcrição parcial conforme protocolo paleográfico dos primeiros cronistas Era 2 em -500 aproximado.
 >
-> A terceira camada, em transcrição de minha ancestral Atelaiá Chevalier em -115 em Asmódico canônico, articulou-se conforme protocolo de codificação institucional dela. Minha ancestral codificou a configuração canônica do Asmódico moderno conforme protocolo dos primeiros cronistas Era 2, em descendência canônica de pelo menos cinco gerações até minha pessoa em horizonte de cinquenta anos posteriores ao início da Era 3.
+> A terceira camada, em transcrição de minha ancestral Atelaiá Chevalier em -115 em Asmódico canônico, articulou-se conforme protocolo de codificação institucional dela. Minha ancestral codificou a configuração canônica do Asmódico moderno conforme protocolo dos primeiros cronistas Era 2, em descendência canônica de pelo menos cinco gerações até minha pessoa cinquenta anos depois do início da Era 3.
 >
 > A quarta camada, em leitura contemporânea articulada em minha pessoa, articulou-se conforme protocolo da Ordem Recursiva moderna. Articulou matéria específica da continuidade institucional verificável em oitocentos anos cumulativos.
 >
@@ -175,7 +175,7 @@
 >
 > Sigo, em câmara fria reservada conforme protocolo geométrico dos mestres-engenheiros. Articulo a tarefa cronística herdada de minha ancestral: a preservação do conhecimento técnico Era 1 em sucessão geracional canônica conforme protocolo dos primeiros cronistas Era 2. A consequência cumulativa verificável da tarefa é a continuidade verificável conforme protocolo dos Pioneiros-Fundadores posterior ao Êxodo de -720.
 >
-> Em registro contido, articulei reflexão sobre a autoconsciência institucional da cadeia multi-camada. Que eu, em horizonte de cinquenta anos posteriores ao início da Era 3, segure em minhas mãos articulação direta com o protocolo dos mestres-engenheiros de Neo-Sylvania imediatamente anterior ao Êxodo de -720, articula matéria específica da continuidade verificável em oitocentos anos cumulativos.
+> Em registro contido, articulei reflexão sobre a autoconsciência institucional da cadeia multi-camada. Que eu, cinquenta anos depois do início da Era 3, segure em minhas mãos articulação direta com o protocolo dos mestres-engenheiros de Neo-Sylvania imediatamente anterior ao Êxodo de -720, articula matéria específica da continuidade verificável em oitocentos anos cumulativos.
 >
 > Em registro contínuo, articulei reflexão sobre a descendência canônica. Minha ancestral Atelaiá Chevalier articulou em -115 a transcrição canônica do Asmódico moderno conforme protocolo dos primeiros cronistas Era 2. Descendência canônica preservada em pelo menos cinco gerações sucessivas até minha pessoa.
 >
@@ -189,25 +189,25 @@
 > - **Primeiros Cantor-Lectores** (-1100 a -720 aproximados), em sucessão geracional canônica da Era 1 pré-Êxodo.
 > - **Cronistas-fundadores Era 2 anônimos** (-500 a -450 aproximados), em sucessão da fundação Era 2.
 > - **Minha ancestral Atelaiá Chevalier** (-115), em codificação canônica do Asmódico moderno.
-> - **Cronistas Era 3 contemporâneos**, articulados em minha pessoa em horizonte de cinquenta anos posteriores ao início da Era 3.
+> - **Cronistas Era 3 contemporâneos**, articulados em minha pessoa cinquenta anos depois do início da Era 3.
 >
 > Em registro contínuo, articulei reflexão sobre a continuidade institucional. A cadeia em sucessão geracional canônica articula consequência cumulativa verificável: preservação do conhecimento técnico Era 1 em sucessão geracional canônica, conforme princípio canônico da tradição comparativa do arquivo restrito de São Camilo.
 >
-> Continuei a articulação da paleografia quatro camadas em sucessão. Tracei a terceira camada: camada tradutória, tradução parcial do glifo conforme protocolo tradutório de minha ancestral Atelaiá Chevalier em -115. A tradução parcial articulou consequência cumulativa verificável: articulação do conteúdo do fragmento em referência contida ao protocolo dos mestres-engenheiros de Neo-Sylvania imediatamente anterior ao Êxodo. O fragmento articulou, conforme protocolo tradutório de minha ancestral, referência ao auge cooperativo (§2.3 do capítulo cronístico precedente do arquivo restrito de São Camilo) em horizonte de -870 aproximado.
+> Continuei a articulação da paleografia quatro camadas em sucessão. Tracei a terceira camada: camada tradutória, tradução parcial do glifo conforme protocolo tradutório de minha ancestral Atelaiá Chevalier em -115. A tradução parcial articulou consequência cumulativa verificável: articulação do conteúdo do fragmento em referência contida ao protocolo dos mestres-engenheiros de Neo-Sylvania imediatamente anterior ao Êxodo. O fragmento articulou, conforme protocolo tradutório de minha ancestral, referência ao auge cooperativo (§2.3 do capítulo cronístico precedente do arquivo restrito de São Camilo) por volta de -870.
 >
 > Em registro contido, articulei reflexão sobre a configuração técnica da camada tradutória. A tradução parcial de minha ancestral em -115 articula matéria específica da continuidade técnica significativa entre o cripto-glifo primário Era 1 e o Asmódico canônico Era 2, conforme protocolo tradutório dos primeiros cronistas Era 2. O fragmento articula consequência cumulativa verificável: articulação institucional do auge cooperativo (§2.3) em -870 aproximado, em registro técnico preservado em oitocentos anos cumulativos posteriores ao Êxodo de -720.
 >
 > Tracei a quarta camada da paleografia quatro camadas: camada comentada, comentário institucional sobre o glifo conforme protocolo comentado da Ordem Recursiva moderna na Era 3. O comentário articula consequência cumulativa verificável: articulação do significado contemporâneo do fragmento conforme princípio canônico da tradição comparativa do arquivo restrito de São Camilo. Em registro contínuo, o fragmento articulou-se em referência contida à continuidade verificável conforme protocolo dos mestres-engenheiros, em oitocentos anos cumulativos posteriores ao Êxodo de -720.
 >
-> Em registro contido, articulei reflexão sobre o cordão de oitenta e nove nós cerimonial que portei. O cordão, em couro fino curtido em tanino-de-acaceiro conforme protocolo dos primeiros Cantor-Lectores, articula matéria específica dos oitenta e nove nós em proporção recorrente canônica.
+> Em registro contido, articulei reflexão sobre o cordão de oitenta e nove nós que portei. O cordão, em couro fino curtido em tanino-de-acaceiro conforme protocolo dos primeiros Cantor-Lectores, articula matéria específica dos oitenta e nove nós em proporção recorrente canônica.
 >
-> Em registro contínuo, articulei reflexão sobre a configuração ritual do cordão. Cada nó articula um ciclo cumulativo completado, em contagem cumulativa verificável. Atei o cordão em cintura cerimonial conforme protocolo dos primeiros Cantor-Lectores, em descendência canônica de oitocentos anos cumulativos posteriores ao Êxodo de -720.
+> Em registro contínuo, articulei reflexão sobre a configuração ritual do cordão. Cada nó articula um ciclo cumulativo completado, em contagem cumulativa verificável. Atei o cordão à cintura conforme protocolo dos primeiros Cantor-Lectores, em descendência canônica de oitocentos anos cumulativos posteriores ao Êxodo de -720.
 >
 > Em registro contido, articulei reflexão sobre a articulação geométrica da câmara fria reservada. Planta baixa em quadrado inscrito em círculo, conforme protocolo geométrico dos mestres-engenheiros de Neo-Sylvania. A câmara em cubo perfeito um por um por um, em pedra polida nos seis lados, articula matéria específica da progressão simbólica conforme protocolo originário, em preservação cumulativa de oitocentos anos. Articulei o paralelo verificável: a câmara opera em mesma articulação geométrica que o arquivo cronístico canônico preservado em câmara reservada de São Camilo, conforme protocolo dos primeiros cronistas Era 2.
 >
 > Em registro contido, articulei reflexão sobre a articulação do acaceiro-tronco-vermelho no claustro da catedral menor. O acaceiro, em descendência ininterrupta sobre campa em horizonte cumulativo, articula matéria específica da imortalidade técnica do ofício, em descendência canônica até a Era 3. Articulei observação sobre o acaceiro em mesma proporção significativa em descendência ininterrupta no claustro central de São Camilo. Sob essa sombra, Mestre-Hierofantes em sucessão geracional canônica conduzem em horizonte cumulativo a inspeção anual da Vigília Neo-Sylvania.
 >
-> Encerro este trecho cronístico em registro contido, conforme protocolo dos primeiros cronistas Era 2, em descendência ininterrupta até minha pessoa em horizonte de cinquenta anos posteriores ao início da Era 3. O fragmento substancial em pedestal de basalto, em câmara fria parcialmente conservada de catedral menor recém-localizada em horizonte de fronteira remota, articula consequência cumulativa verificável: articulação da cadeia multi-camada em sucessão geracional canônica de oitocentos anos cumulativos posteriores ao Êxodo de -720.
+> Encerro este trecho cronístico em registro contido, conforme protocolo dos primeiros cronistas Era 2, em descendência ininterrupta até minha pessoa cinquenta anos depois do início da Era 3. O fragmento substancial em pedestal de basalto, em câmara fria parcialmente conservada de catedral menor recém-localizada em fronteira remota, articula consequência cumulativa verificável: articulação da cadeia multi-camada em sucessão geracional canônica de oitocentos anos cumulativos posteriores ao Êxodo de -720.
 >
 > Em registro contido, articulei reflexão sobre a continuidade institucional entre o regime de Helíaco Vyr (§6.3 do capítulo cronístico precedente) e a configuração contemporânea Era 3. A continuidade técnica preserva-se em sucessão de oitocentos anos cumulativos.
 >
@@ -225,7 +225,7 @@
 >
 > Que a transmissão em sucessão geracional canônica articule consequência cumulativa verificável: preservação do conhecimento técnico conforme protocolo dos mestres-engenheiros de Neo-Sylvania imediatamente anterior ao Êxodo.
 >
-> Em registro contido, articulei reflexão final sobre a descoberta na Era 3 do presente. O fragmento substancial em pedestal de basalto, em câmara fria parcialmente conservada de catedral menor recém-localizada em horizonte de fronteira remota, articula matéria específica da continuidade verificável conforme protocolo dos mestres-engenheiros de Neo-Sylvania imediatamente anterior ao Êxodo, em oitocentos anos cumulativos posteriores. Articulei reflexão sobre a preservação pela cadeia multi-camada em sucessão geracional canônica, conforme princípio canônico da tradição comparativa do arquivo restrito de São Camilo.
+> Em registro contido, articulei reflexão final sobre a descoberta na Era 3 do presente. O fragmento substancial em pedestal de basalto, em câmara fria parcialmente conservada de catedral menor recém-localizada em fronteira remota, articula matéria específica da continuidade verificável conforme protocolo dos mestres-engenheiros de Neo-Sylvania imediatamente anterior ao Êxodo, em oitocentos anos cumulativos posteriores. Articulei reflexão sobre a preservação pela cadeia multi-camada em sucessão geracional canônica, conforme princípio canônico da tradição comparativa do arquivo restrito de São Camilo.
 >
 > Em registro contido, articulei reflexão sobre a herança institucional em descendência direta de Atelaiá Chevalier em -115. O peso do ofício articulou-se em sucessão geracional canônica de pelo menos cinco gerações:
 >
@@ -238,11 +238,11 @@
 >
 > Em registro contido, articulei reflexão sobre o peso do ofício. O ofício articula matéria específica da preservação do conhecimento técnico Era 1 em sucessão geracional canônica, fora dos olhos da configuração consolidada vigente na Era 3, conforme princípio canônico da tradição comparativa do arquivo restrito de São Camilo.
 >
-> Em registro contido, articulei reflexão contida sobre a continuidade da linhagem cronística. Que eu, em horizonte de cinquenta anos posteriores ao início da Era 3, articule em sucessão direta o ofício de minha ancestral Atelaiá Chevalier em -115, articula matéria específica da herança institucional em sucessão geracional canônica. A consequência cumulativa verificável é a preservação do conhecimento técnico conforme protocolo dos primeiros cronistas Era 2 em -500 aproximado.
+> Em registro contido, articulei reflexão contida sobre a continuidade da linhagem cronística. Que eu, cinquenta anos depois do início da Era 3, articule em sucessão direta o ofício de minha ancestral Atelaiá Chevalier em -115, articula matéria específica da herança institucional em sucessão geracional canônica. A consequência cumulativa verificável é a preservação do conhecimento técnico conforme protocolo dos primeiros cronistas Era 2 em -500 aproximado.
 
 > Em registro contínuo, articulei reflexão sobre a continuidade técnica em descendência ininterrupta canônica de pelo menos cinco gerações em descendência direta de Atelaiá Chevalier em -115. Que a cadeia multi-camada em sucessão geracional canônica articule consequência cumulativa verificável: preservação do conhecimento técnico Era 1 conforme princípio originário dos primeiros cronistas Era 2 em -500 aproximado.
 >
 > Assino, em registro contínuo, em sucessão geracional canônica:
 >
-> A cronista contemporânea Era 3, identidade reservada, descendente direta de Atelaiá Chevalier, cronista da Ordem Recursiva moderna, em descendência ininterrupta até a Era 3 do presente, em horizonte de cerca de cinquenta anos posteriores ao início da Era 3, em câmara fria reservada de catedral menor recém-localizada em horizonte de fronteira remota, conforme protocolo dos primeiros cronistas Era 2 em -500 aproximado.
+> A cronista contemporânea Era 3, identidade reservada, descendente direta de Atelaiá Chevalier, cronista da Ordem Recursiva moderna, em descendência ininterrupta até a Era 3 do presente, cerca de cinquenta anos depois do início da Era 3, em câmara fria reservada de catedral menor recém-localizada em fronteira remota, conforme protocolo dos primeiros cronistas Era 2 em -500 aproximado.
 

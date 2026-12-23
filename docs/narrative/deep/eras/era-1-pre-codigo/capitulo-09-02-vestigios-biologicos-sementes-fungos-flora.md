@@ -43,13 +43,13 @@ O ciclo institucional completava-se em aproximadamente treze meses consecutivos 
 
 A placa metodológica em câmara fria reservada da Catedral de São Camilo encerra o ponto em tradução literal: **a Rota da Semente Recursiva inscreve em registro contínuo a circulação descentralizada de sementes-relíquia conforme princípio canônico dos Pioneiros-Fundadores, em paralelo verificável com a tradição cronística comparativa que registra a circulação descentralizada de bens em mercado livre em horizonte cumulativo**.
 
-O ciclo florativo do acaceiro-tronco-vermelho está decomposto em monografia da cronista-sementeira Era 2 preservada em arquivo restrito da Catedral de São Camilo. O ciclo florativo intenso opera em aproximadamente vinte e um anos consecutivos por ciclo, proporção recorrente canônica. Cronistas Era 2 confirmam: a floração intensa ocorre nesse horizonte. A produção de tanino abastece o curtimento de avental cerimonial Cantor-Lector, conforme protocolo originário dos primeiros Cantor-Lectores (~-500). A extração institucional do tanino segue o mesmo protocolo.
+O ciclo florativo do acaceiro-tronco-vermelho está decomposto em monografia da cronista-sementeira Era 2 preservada em arquivo restrito da Catedral de São Camilo. O ciclo florativo intenso opera em aproximadamente vinte e um anos consecutivos por ciclo, proporção recorrente canônica. Cronistas Era 2 confirmam: a floração intensa ocorre nesse horizonte. A produção de tanino abastece o curtimento do avental de rito Cantor-Lector, conforme protocolo originário dos primeiros Cantor-Lectores (~-500). A extração institucional do tanino segue o mesmo protocolo.
 
 Três subespécies canônicas do acaceiro-tronco-vermelho estão preservadas em vilarejos-fronteira específicos, conforme cronistas Era 2 em ata preservada em arquivo restrito da Catedral de São Camilo.
 
 **Acaceiro-do-norte.** Vilarejo da Selve-do-Norte, região setentrional. Casca avermelhada em concentração significativa de porfirina natural. Resistência ao frio.
 
-**Acaceiro-meridional.** Vilarejo da Margem-do-Pelicano, região meridional. Folhas amargas em concentração significativa de tanino, conforme protocolo originário dos primeiros Cantor-Lectores. Preferência canônica para curtimento de avental cerimonial.
+**Acaceiro-meridional.** Vilarejo da Margem-do-Pelicano, região meridional. Folhas amargas em concentração significativa de tanino, conforme protocolo originário dos primeiros Cantor-Lectores. Preferência canônica para curtimento do avental de rito.
 
 **Acaceiro-de-fronteira.** Vilarejo do Acaceiro Antigo (noroeste) e Vilarejo da Pedra-Cantante (oriental). Madeira resistente em durabilidade significativa. Preferência canônica para construção de instrumentos litúrgicos.
 
@@ -77,19 +77,19 @@ A terceira: **Cavidade Subterrânea Não-Canonizada do Quadrante Setentrional**,
 
 As três pulsam em sucessão canônica de aproximadamente quatrocentos anos posteriores ao Êxodo de -720, elementos arqueológicos canônicos da continuidade biológica em indiferença ao abandono institucional dos sítios em -720.
 
-O acaceiro-tronco-vermelho em descendência ininterrupta sobre campas de Cantor-Lectores falecidos sustenta continuidade biológica verificável entre o regime de Helíaco Vyr (§6.3) e o horizonte Era 3. Vegetal canônico Era 1 que sobreviveu integralmente ao período obscuro -720 a -500, duzentos e vinte anos posteriores ao Êxodo, marca da imortalidade técnica do ofício em descendência canônica até a Era 3. É também símbolo de reconhecimento entre Famílias-Pilastra descendentes diretos: presença em quintal de família descendente sinaliza descendência canônica conforme protocolo originário dos Pioneiros-Fundadores. As folhas amargas são o insumo canônico para o curtimento do avental cerimonial em couro fino, conforme protocolo dos Cantor-Lectores em horizonte imediatamente anterior ao Êxodo. O avental consolida-se como elemento canônico da vestimenta cerimonial Cantor-Lector em sucessão canônica de oitocentos anos posteriores ao Êxodo.
+O acaceiro-tronco-vermelho em descendência ininterrupta sobre campas de Cantor-Lectores falecidos sustenta continuidade biológica verificável entre o regime de Helíaco Vyr (§6.3) e o horizonte Era 3. Vegetal canônico Era 1 que sobreviveu integralmente ao período obscuro -720 a -500, duzentos e vinte anos posteriores ao Êxodo, marca da imortalidade técnica do ofício em descendência canônica até a Era 3. É também símbolo de reconhecimento entre Famílias-Pilastra descendentes diretos: presença em quintal de família descendente sinaliza descendência canônica conforme protocolo originário dos Pioneiros-Fundadores. As folhas amargas são o insumo canônico para o curtimento do avental de rito em couro fino, conforme protocolo dos Cantor-Lectores em horizonte imediatamente anterior ao Êxodo. O avental consolida-se como elemento canônico da vestimenta ritual Cantor-Lector em sucessão canônica de oitocentos anos posteriores ao Êxodo.
 
 A descrição botânica do acaceiro-tronco-vermelho organiza-se em quatro caracteres canônicos, conforme cronistas Era 2 em ata preservada em arquivo restrito da Catedral de São Camilo.
 
-Folhas amargas, concentração significativa de tanino. Insumo canônico para curtimento de avental cerimonial.
+Folhas amargas, concentração significativa de tanino. Insumo canônico para curtimento do avental de rito.
 
 Casca avermelhada, porfirina natural significativa. Marca de reconhecimento canônica em proximidade visual cuidadosa.
 
 Madeira resistente, durabilidade significativa. Insumo canônico para construção de instrumentos litúrgicos conforme protocolo dos mestres-engenheiros de Neo-Sylvania.
 
-Taninos canônicos significativos. Insumo canônico para curtimento de avental cerimonial.
+Taninos canônicos significativos. Insumo canônico para curtimento do avental de rito.
 
-A placa metodológica em câmara fria reservada da Catedral de São Camilo fixa o ponto em tradução literal: **o acaceiro-tronco-vermelho inscreve em registro contínuo o equivalente botânico canônico do vegetal cerimonial da Selve Sombria, em sucessão canônica de oitocentos anos posteriores ao Êxodo de -720**.
+A placa metodológica em câmara fria reservada da Catedral de São Camilo fixa o ponto em tradução literal: **o acaceiro-tronco-vermelho inscreve em registro contínuo o equivalente botânico canônico do vegetal ritual da Selve Sombria, em sucessão canônica de oitocentos anos posteriores ao Êxodo de -720**.
 
 A distribuição geográfica do acaceiro-tronco-vermelho segue cronistas Era 3, notadamente Verônica Atelaiá em monografia preservada em arquivo restrito da Catedral de São Camilo. Presença em quintal de família descendente sinaliza descendência canônica conforme protocolo originário dos Pioneiros-Fundadores.
 

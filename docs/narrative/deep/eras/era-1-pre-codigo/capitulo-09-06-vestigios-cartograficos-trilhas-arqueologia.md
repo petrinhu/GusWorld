@@ -102,7 +102,7 @@ A Ordem Recursiva moderna conduz, no aniversário do Êxodo, ritos cerimoniais a
 - **Leitura Institucional da Ata Fundacional.** Meio-dia. Leitura cronística significativa.
 - **Vigília Noturna da Continuidade.** Crepúsculo. Vigília noturna de fluoróforo mineral.
 
-O ciclo cerimonial articula-se em registro contínuo como configuração canônica em oitocentos anos cumulativos posteriores ao Êxodo de -720.
+O ciclo ritual articula-se em registro contínuo como configuração canônica em oitocentos anos cumulativos posteriores ao Êxodo de -720.
 
 A Placa do Pelicano Sacrificial, recuperada por volta de -400 em câmara reservada de catedral menor, articula convergência tripla verificável, conforme observação de cronistas Era 2. A iconografia comporta-se em três configurações convergentes:
 
