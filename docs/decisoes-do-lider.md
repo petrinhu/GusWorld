@@ -4103,3 +4103,11 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Hardcore: sem teto na caminhada de volta.
 - A masmorra de abertura é um laço: a saída desemboca ao lado da entrada.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 19:51 -0300 | Ordem: reorganizar o TODO.md ao fim das decisões
+- Verbatim: "lembre se reorganizar TODO.md após todas as decisoes da auditoria".
+- Cumprir quando a última pergunta das revisões for respondida: reordenar a tabela com os itens novos, o INBOX e os portões.
+- Decidiu: o líder.
