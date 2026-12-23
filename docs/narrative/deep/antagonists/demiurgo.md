@@ -82,7 +82,7 @@ Ponta P1: a presença se estabelece **ao entrar no nó** (estado, sem sorteio e 
 | **São Vargas** (saqueada, Sterling) | Ele repete, sem semente, o gesto da sementeira. | Vazio de banco. Sem placa nova. |
 | **São Camilo** (saqueada, acervo evacuado) | Ele passa pela câmara acústica. | Vitrines vazias. O acervo está no anexo-retaguarda do Núcleo (`PLACES.md` §2), fora da área. Nada dele é acessível aqui. |
 
-**Divergência a registrar (revisão 22/12/2026):** esta tabela trata a Atelaiá como saqueada, e `docs/decisoes-do-lider.md:409` põe o eco do Newton na "Catedral Atelaiá reaberta", em decisão do C-level ainda a ratificar pelo líder (`:406`). A conciliação fica para o líder.
+**Conciliação (folha 28 do C-level, a ratificar):** as duas coisas valem. A "Catedral Atelaiá reaberta" de `docs/decisoes-do-lider.md:409` é a reabertura da Era 2 (`timeline.md`, -115), onde o Newton deixou o eco; a Sterling a saqueou em -3, e depois a Ordem voltou a usá-la nas Vigílias restritas. A ata do saque lista o que foi levado e não o que ficou.
 
 **Catedral-Mãe:** fora das redondezas, por decisão do líder de 11/10/2026. Está lendária e de localização desconhecida (`PLACES.md` §2).
 

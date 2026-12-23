@@ -47,7 +47,7 @@ Acesso: portão lacrado oficialmente; cadeado violável com hack rápido (sub-qu
 
 ### 2.3 Praça do Compilador
 
-Pequena praça quadrada com chafariz seco no centro. Chafariz Era 2 com placa de latão: "**À PRIMEIRA LINHA QUE COMPILOU, OBRIGADO**" (referência à Festa da Compilação, [[tradicoes-cultura]] §1). Bancos de madeira em péssimo estado de conservação. Telas LED Sterling de cada lado, ambas travando em loop com erro Janelarum visível.
+Pequena praça quadrada com chafariz seco no centro. Chafariz Era 2 com placa de latão: "**À PRIMEIRA LINHA QUE COMPILOU, OBRIGADO**" (referência à Festa da Compilação, [[tradicoes-cultura]] §1). Bancos de madeira em péssimo estado de conservação. Telas LED Sterling de cada lado, ambas travando em loop com erro Janelarum visível. O nome não é o da praça oficial do Núcleo: lá a cidade festeja a Compilação, o ato, e guarda no átrio da Universidade Pública a placa dos quatro engenheiros; aqui a praça leva o nome de um Compilador só, no singular, e a placa do chafariz agradece à linha, não a quem a escreveu. Ninguém na Periferia diz quem foi o Compilador.
 
 Hub social informal. Veteranos C-Arcane se reúnem ao fim do dia. Aprendizes circulam. Mãos sujas de graxa. Café-de-neurônio passado em garrafa térmica de boca em boca.
 

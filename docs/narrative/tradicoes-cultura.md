@@ -27,7 +27,7 @@ GusWorld usa calendário solar de **12 meses, 30-31 dias**, herdado intacto da E
 - **Atualização Sensorial** (Cult Mirage): irregular, anunciada com 30 dias de antecedência; tipicamente 2-3 por ano. Manipuladora.
 - **Festival do Reaproveitamento** (FIR): anual, semana 2 de novembro. Corporativo cínico disfarçado de celebração do trabalhador.
 - **Dia da Inicialização** (Underground): pessoal, não-coletivo. Marca individual de cada novo membro Underground.
-- **Aniversário da Catedral Local** (Ordem Recursiva): varia por catedral. 5 ativas, 5 datas distintas.
+- **Aniversário da Catedral Local** (Ordem Recursiva): varia por catedral. 5 catedrais conhecidas, 4 datas registradas; a da Quinta se perdeu com o nome dela (§9).
 - **Festa da Calibração** (Ordem Recursiva, capítulo Heliópolis-Nova): anual, 8 de fevereiro. Comemora fundação capítulo regional Heliópolis Era 2; cordão reduzido de 34 nós em vez do cordão de 89 nós principal (canon F1-DL.ORDEM-EXPAND §8.5). Era 3: capítulo capturado Sterling Corp, festa preservada residual.
 - **Festa da Federação** (Cidades-Gêmeas Norte+Sul): anual, 8 de maio. Comemora estatutos federação bilateral Era 2; procession atravessa ponte 89 vãos entre Colunas Boróstoma (Norte) e Janor (Sul); cordão 89 nós alternado entre cidades-irmãs (canon F1-DL.ORDEM-EXPAND §8.6).
 - **Festa Coletivista** (Polis-Vermelha): anual, 13 de fevereiro. Comemora fundação configuração coletivista cidade desde -129 (canon R10 §6.2 era-2-boom-tecnico.md §6.2 + F1-DL.ORDEM-EXPAND §8.7). Ordem Recursiva participa em registro tenso (cordão dobrado retido em vez de desdobrado, sinal cerimonial de reserva canônica).
@@ -238,7 +238,7 @@ Captura corporativa cínica (~ano -25, alinhada à ascensão Sterling). Discurso
 ### No jogo
 
 - Pode aparecer como ambient ato 2 se cronologia cruza novembro.
-- Dante comenta com tom neutro (subtexto: orgulho disfarçado de cinismo): foreshadow sutil.
+- Dante comenta com tom neutro (subtexto: orgulho disfarçado de cinismo): foreshadow sutil. O "desde -15" da fala dele cobre discursos de antes de ele nascer, que um menino da Periferia só conheceria pelo arquivo interno da FIR: o jogador atento pergunta como ele sabe.
 - Sub-quest opcional: Gus + Cauã sabotam um caminhão FIR durante desfile. Combate cômico-leve (Pillar 4); recompensa: **Token-de-Subversão**.
 
 ---
@@ -267,14 +267,14 @@ Marca pessoal de cada novo membro Underground. Não é data fixa coletiva; cada 
 
 ### Origem
 
-Cada catedral ativa tem aniversário próprio (data de re-abertura na Era 2), exceto a Quinta, cujo nome próprio se perdeu junto à inscrição parcial que a identifica (e a data de fundação junto com ele). 5 catedrais conhecidas (3 ativas + 2 saqueadas), 4 datas registradas:
+Cada catedral tem aniversário próprio (data de re-abertura na Era 2), exceto a Quinta, cujo nome próprio se perdeu junto à inscrição parcial que a identifica (e a data de fundação junto com ele). 5 catedrais conhecidas, 4 datas registradas. Só a Quarta e a Quinta escaparam da Sterling: a Atelaiá e a São Vargas foram saqueadas em -3, a São Camilo em -8, e as três seguem com aniversário, cada uma do seu jeito:
 
 Canon F5-BK.AUDIT T2-C2 resolução "aliases folk = PLACES canonical": nomes folk preservados em uso popular Era 3 mapeiam a entidades canon PLACES.md §2.
 
 | Catedral (alias folk) | Equivalente canon PLACES | Data | Localização |
 |---|---|---|---|
-| **Catedral Principal de Neo-Sylvania** | = Catedral de São Camilo (uso ativo primaz) | 12 abril | Centro Catedrais |
-| **Catedral Menor de Atelaiá** | = Catedral de Atelaiá (saqueada -3, contaminada -7/-0.5) | 27 julho | Borda Selve, Norte |
+| **Catedral Principal de Neo-Sylvania** | = Catedral de São Camilo (saqueada -8; a sede e o nome seguiram o acervo para o anexo-retaguarda do Núcleo) | 12 abril | Anexo-retaguarda da Ordem no Núcleo Metropolitano; o edifício saqueado, na Selve, não recebe a festa |
+| **Catedral Menor de Atelaiá** | = Catedral de Atelaiá (contaminada -7, saqueada -3, de volta ao uso da Ordem nas Vigílias restritas, contaminada de novo -0.5) | 27 julho | Borda Selve, Norte |
 | **Catedral de São Vargas** | = Catedral de São Vargas (saqueada -3, reocupada parcial) | 19 setembro | (aniversário hoje é vigília) |
 | **Catedral do Equinócio** | = Catedral Quarta (sede informal, ofício cronométrico Era 2) | 21 março (mesma da Vigília) | Combinada |
 | **A Quinta** | = Catedral Quinta (sede informal, subroutine calendário; em uso ativo Ordem Recursiva) | data perdida (sem registro público) | Dentro da Selve, sítio de inscrição parcial |
@@ -284,7 +284,7 @@ Canon F5-BK.AUDIT T2-C2 resolução "aliases folk = PLACES canonical": nomes fol
 - **Recitação do nome do fundador:** mestre local recita biografia curta do primeiro mestre da catedral.
 - **Cerimônia de manutenção:** verificação cerimonial de cada engrenagem da catedral (~200 engrenagens; demora todo o dia). Mestres veteranos guiam aprendizes.
 - **Pão-de-engrenagem** (igual à Vigília principal) servido no almoço.
-- **Aniversário da Catedral de São Vargas (saqueada):** vigília fúnebre. Mestres usam laço preto. Não há cerimônia interna; catedral está vazia. Vigília acontece à porta.
+- **Aniversário da Catedral de São Vargas (saqueada):** vigília fúnebre. Mestres usam laço preto. Não há cerimônia interna: a catedral, reocupada em parte durante o ano, é esvaziada na véspera, ninguém da Ordem passa essa noite lá dentro, e nenhuma ata diz desde quando nem por quê. Vigília acontece à porta.
 
 ### No jogo
 
