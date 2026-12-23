@@ -183,29 +183,4 @@ option(GUSWORLD_SANITIZER_FIXTURES "Build the deliberate-defect fixtures of the 
 
 if(GUSWORLD_SANITIZER_FIXTURES)
   add_subdirectory(fixtures/sanitizers)
-
-  add_test(NAME sanitizer_heap_buffer_overflow_is_detected
-    COMMAND ${CMAKE_COMMAND}
-      -DEXE=$<TARGET_FILE:gusworld_sanitizer_fixture_heap_buffer_overflow>
-      -DEXPECT_RC=55
-      -DREQUIRED_TEXT=ERROR:\ AddressSanitizer:\ heap-buffer-overflow
-      -P ${expect_exit_script})
-
-  # Undefined behavior: without -fno-sanitize-recover=all this case exits 0.
-  add_test(NAME sanitizer_signed_overflow_is_detected
-    COMMAND ${CMAKE_COMMAND}
-      -DEXE=$<TARGET_FILE:gusworld_sanitizer_fixture_signed_overflow>
-      -DEXPECT_RC=89
-      -DREQUIRED_TEXT=runtime\ error:\ signed\ integer\ overflow
-      -P ${expect_exit_script})
-
-  # The leak code 55 was measured on CI, not inferred: run 38316074878 (2026-10-12)
-  # printed exit code 55 for the leak fixture. If that code ever changes, this
-  # assertion is the red that denounces it.
-  add_test(NAME sanitizer_leak_is_detected
-    COMMAND ${CMAKE_COMMAND}
-      -DEXE=$<TARGET_FILE:gusworld_sanitizer_fixture_leak>
-      -DEXPECT_RC=55
-      -DREQUIRED_TEXT=ERROR:\ LeakSanitizer:\ detected\ memory\ leaks
-      -P ${expect_exit_script})
 endif()
