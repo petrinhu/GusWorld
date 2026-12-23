@@ -3979,3 +3979,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Emenda aprovada, texto mostrado: a lei da peça falsa ganha a proibição de contornar o editor de mapas, com a ressalva do teste de regra.
 - Proteção do save: o líder não entendeu a pergunta e repetiu, verbatim: "já falei que quero os saves maximamente protegidos". Emenda do save suspensa até conferir o que foi decidido antes.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 18:45 -0300 | Proteção do save: as três camadas
+- Verbatim: "as 3, mas isso é funcao de glintfx".
+- Revoga o ponto 4 das 12:17 (só a fase 1). A emenda da GW-25 que tirava as fases 2 e 3 **não se aplica**; a lei fica como está.
+- Pedido enviado ao GlintFx: o que ele oferece de cada camada e o que fica com o jogo.
+- A frase sobre conquista de loja como prêmio deixa de ser necessária.
+- Decidiu: o líder.
