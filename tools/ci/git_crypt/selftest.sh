@@ -107,6 +107,24 @@ printf '' > "$empty/.gitattributes"
 git -C "$empty" add -A
 expect "zero encrypted areas rejects" 1 "$empty"
 
+# Bad: a protected area written in another case (DOCS/_SECRET) holds plaintext. The
+# area rule is case-insensitive (the filesystem of a Windows or macOS clone folds case),
+# so the plaintext must be rejected even though no attribute covers it. Must reject.
+upper_plain="$(make_repo upper_plain)"
+mkdir -p "$upper_plain/DOCS/_SECRET"
+printf 'segredo em texto puro\n' > "$upper_plain/DOCS/_SECRET/x.md"
+git -C "$upper_plain" add -A
+expect "plaintext under DOCS/_SECRET (other case) rejects" 1 "$upper_plain"
+
+# Bad: a protected area in another case that is git-crypt ciphertext is still rejected:
+# only the canonical spelling docs/_secret with the git-crypt filter is accepted.
+upper_enc="$(make_repo upper_enc)"
+printf 'DOCS/_SECRET/** filter=git-crypt diff=git-crypt\n' >> "$upper_enc/.gitattributes"
+mkdir -p "$upper_enc/DOCS/_SECRET"
+printf '\000GITCRYPT\000nonce-and-ciphertext' > "$upper_enc/DOCS/_SECRET/y.bin"
+git -C "$upper_enc" add -A
+expect "ciphertext under DOCS/_SECRET (non-canonical spelling) rejects" 1 "$upper_enc"
+
 if [ "$failures" -ne 0 ]; then
     echo "FAIL: $failures self-test case(s) gave the wrong verdict"
     exit 1

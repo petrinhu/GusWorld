@@ -17,6 +17,10 @@
 # cipher. Each protected area must also hold at least one encrypted file.
 # Only the 10-byte git-crypt magic is read from each file, and no byte of content
 # is printed: a failure names the path only.
+# Limits: it does not detect content moved out of the protected areas, and it reads only
+# the 10-byte git-crypt magic of each file; it runs after the push, so a leak is already public.
+# A path whose lowercase form matches a protected area must use the canonical spelling
+# and carry filter=git-crypt; any other case or attribute fails.
 set -eu
 
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -69,6 +73,15 @@ while IFS= read -r -d '' path \
     # A protected path that is not git-crypt is a plaintext leak, whatever the attribute says.
     if [ "$encrypted" -eq 0 ] && is_secret_path "$path"; then
         echo "protected path without git-crypt ($attr=$value): $path"
+        falhas=$((falhas + 1))
+        continue
+    fi
+    # Case-insensitive area match (clones on case-folding filesystems): a path in another
+    # spelling of a protected area fails, encrypted or not, because only the canonical
+    # spelling with filter=git-crypt is accepted.
+    path_lower="$(printf '%s' "$path" | tr '[:upper:]' '[:lower:]')"
+    if is_secret_path "$path_lower" && ! is_secret_path "$path"; then
+        echo "protected area in non-canonical spelling ($attr=$value): $path"
         falhas=$((falhas + 1))
         continue
     fi
