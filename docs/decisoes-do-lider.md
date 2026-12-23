@@ -3377,3 +3377,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Conta dele na plataforma: manter (risco aceito).
 - Fato registrado: o canal local com o ajudante da loja será do GlintFx, sem data.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 14:52 -0300 | Ratificação H1-02 a H1-05
+- H1-02: "Locke" é nome adotado; pais apagados; o nome antigo nunca se lê.
+- H1-03: o Patch-Zero tem plano e se trai na troca de "nós" por "eu".
+- H1-04: origem em camadas, nada se confirma.
+- H1-05: três versões do surto, verdade no melhor final da Jaci.
+- Decidiu: o líder (todas as recomendadas).
