@@ -4039,3 +4039,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Nomes em inglês: regra por classe e tabela nos dois idiomas aprovada pelo líder.
 - Carta de mestre: título no idioma do jogador na faixa e apelido menor na linha de tipo.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 19:09 -0300 | Idiomas, itens 8 a 11
+- Glossário e guia de estilo curtos por idioma, aprovados pelo líder.
+- Inglês com grafia americana no sistema e na narração; sotaque é traço de personagem; data com o mês escrito.
+- Nenhuma palavra legível pintada na arte.
+- Inscrição cifrada só com nome próprio, número ou palavra da língua inventada.
+- Decidiu: o líder.
