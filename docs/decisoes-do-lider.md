@@ -1170,3 +1170,281 @@ Vai ao líder (Parte 3). Não localizei a citação nos dois arquivos que o item
 
 ---
 
+
+### 22/12/2026 23:47 -0300 | Folha 21, D-1 | a ratificar
+- Decidiu: CPO (autopilot)
+
+D-1. A Atelaiá depois da Selagem (cinco achados, uma decisão)
+
+- **Pergunta:** como conciliar o nascimento de -147 (cartas seladas) com -150 (timeline), os 89 dias de 1/9 a 30/11, a Atelaiá que redescobre o manuscrito em -54 (natureza:82), a que passa pela Trilha em -42 (env-02:80) e a estátua da "engenheira fictícia" (env-01:57), se a Ordem dá a codificadora por morta em -78?
+- **Opções:** (1) corrigir os números para caber na vida dela (-54 e -42 viram datas anteriores a -78); (2) as duas datas de nascimento e os rastros posteriores são o registro da Ordem contra o que sobrou de fora dele, e o jogo nunca diz quem é a Atelaiá de depois de -78; (3) afirmar que a codificadora sobreviveu em segredo.
+- **Escolha: (2).**
+  - O nascimento de -150 é a conta da Ordem, que faz a codificadora nascer no ano da primeira linha compilada; as cartas dela dizem -147. É o mesmo desenho da "Era 2 em paz" (PZ-8, X-24): o registro oficial é a versão da Ordem. O selado `era-2-boom-tecnico.md` não muda.
+  - A Selagem dura 89 dias **completos de leitura** (a palavra "completos" já está em `ordem-recursiva.md:117`). Nos dias que sobram do intervalo de 1/9 a 30/11, a leitura do último Conjuro não chegou ao fim, e o manifesto não diz o que a interrompeu. O texto não fixa quantos dias sobram, porque o canon só diz que os meses têm 30 ou 31 dias.
+  - Depois de -78, quem assina "Atelaiá" no caderno azul em -54 e deixa marcas de giz na Trilha em -42 fica sem nome. Há duas leituras, e as duas ficam abertas:
+    - a Verônica Atelaiá, nascida em -78, a primeira teorizadora do Patch-Zero (em -45), que carrega o nome da linha matrilinear (natureza:15);
+    - a própria codificadora, que teria sobrevivido ao próprio registro.
+  - A estátua da praça lateral tem a placa da codificadora e o rosto de outra mulher.
+  - As duas leituras ficam dentro da linha matrilinear das cronistas e não tocam o ramo "Vance Atelaiá" do Gus (P1, DA-2). Se o líder quiser essa ligação, é pergunta dele.
+- **Gancho:** o jogador que cruza a placa de -42 com a fala do Hugo descobre que o menino seguiu o giz de uma Atelaiá que, pelos registros da Ordem, já estava morta.
+- **Por quê:** a opção (1) apaga quatro rastros e o melhor gancho do corpus. A (3) fecha o mistério e invade a pergunta aberta da folha 20 ("quem falou com Verônica com a voz da avó?"), que esta decisão alimenta sem responder. A (2) faz de cinco erros uma trilha de pistas com âncoras cruzáveis: a placa de -42, o caderno azul, a estátua e o calendário.
+- **Custo de reverter:** baixo. São quatro trechos em quatro arquivos, e nenhum selado.
+- **Ordem de trabalho:** lote R21-1, abaixo (`timeline.md` T-1, `deep/factions/ordem-recursiva.md`, `deep/magic/natureza-matematica-rigida-deep.md`, `environments/02-selve-sombria.md`, `environments/01-cidade-cyber-gotica.md`).
+
+### 22/12/2026 23:47 -0300 | Folha 21, D-2 | a ratificar
+- Decidiu: CPO (autopilot)
+
+D-2. O aliciamento do Dante na timeline (aplica a D6 do líder)
+
+- **Pergunta:** a timeline diz que o aliciamento começa em -5; a D6 do líder diz funeral aos 5,5 e formalização aos 8.
+- **Opções:** só uma, porque a decisão é do líder: alinhar.
+- **Escolha:** a timeline passa a chamar -5 de pacto formal e põe a abordagem no funeral.
+- **Gancho:** quem lê a timeline vê seis meses de silêncio entre a falência da cooperativa e o funeral, e é nesse intervalo que mora a cena em que o Dante viu o Vorto antes do enterro (D7).
+- **Por quê:** a decisão do líder não se revoga.
+- **Custo de reverter:** mínimo.
+- **Ordem:** R21-1, `timeline.md` T-2 e T-3.
+
+### 22/12/2026 23:47 -0300 | Folha 21, D-3 | a ratificar
+- Decidiu: CPO (autopilot)
+
+D-3. Calixto Rivaz
+
+- **Pergunta:** a ficha do bestiário põe o Calixto vivo, com 15 anos, no Ano 0; o CHARS:141 diz que ele morreu em -2, na detonação.
+- **Opções:** (1) vale o CHARS, e a ficha só muda a data; (2) vale o CHARS, e a ficha planta um rastro de quem ainda usa a marca dele; (3) fingir a morte dele (muda o CHARS e vai ao líder).
+- **Escolha: (2).** Ele foi expulso e morreu em -2, na primeira detonação, que destruiu a fração curta, como dizem o deep dos Dutos e a linha 575 na voz do Gus. A sub-quest pós-arco Cauã reabsorve os sobreviventes que escaparam (04-dutos:69), e alguém ainda risca a marca dele em duto novo. O jogo não diz quem. O cordão dele (CHARS:141, Vespa) fica fora desta edição, para não prejulgar a Q-1.
+- **Gancho:** a marca de um mártir morto aparece fresca num duto aberto depois da morte dele.
+- **Por quê:** a opção (3) exige o CHARS e reescreve o luto do Cauã. A (2) dá o mesmo arrepio sem mexer no canon.
+- **Custo de reverter:** mínimo, um trecho.
+- **Ordem:** R21-1, `diary/entries-fichas-bestiary.md`.
+
+### 22/12/2026 23:47 -0300 | Folha 21, D-4 | a ratificar
+- Decidiu: CPO (autopilot)
+
+D-4. Os dois Hilário Murch
+
+- **Pergunta:** o foreshadow F023 e as notas do Diário dizem só "Hilário Murch"; o CHARS tem Júnior (47, Mirage) e Sênior (64, Periferia).
+- **Opções:** (1) pôr "Sênior" em toda parte; (2) pôr "Sênior" nos registros de design e deixar o Diário do Gus como está, porque o Gus só conhece o tio até chegar ao Mirage.
+- **Escolha: (2).** Os registros F023 do `foreshadowing.md` e do `foreshadow-links.md` ganham "Sênior"; as linhas na voz do Gus (mapas:312 e :314, bestiary:413) ficam.
+- **Gancho:** no Setor Mirage o Gus encontra um Hilário Murch bem mais moço do que o da Periferia, e o Diário dele nunca tinha escrito "Sênior".
+- **Por quê:** a homonímia deixa de ser erro e vira descoberta, sem escrever na voz do Gus.
+- **Custo de reverter:** mínimo.
+- **Ordem:** R21-1, `foreshadowing.md` e `diary/foreshadow-links.md`.
+
+### 22/12/2026 23:47 -0300 | Folha 21, D-5 | a ratificar
+- Decidiu: CPO (autopilot)
+
+D-5. Sevroski
+
+- **Pergunta:** o sobrenome do Padrinho Tiago está no deep, no Diário e na lore-bible, mas não no CHARS:86.
+- **Opções:** (1) só pôr o sobrenome no CHARS (ok do líder); (2) pôr o sobrenome no CHARS e plantar no deep que "Sevroski" soa como a forma eslava de Sevra, o sobrenome da Atelaiana e da Mestre Lavínia, sem dizer se há parentesco.
+- **Escolha: (2).** O CHARS vai ao líder (O-4); a frase do deep é desta folha.
+- **Gancho:** o CHARS:63 já diz que a Atelaiana liga a Linda ao Bento "via outra rota" e tem "vínculo com Padrinho Tiago em ofício logístico", e o sobrenome sugere que a rota pode ser de sangue.
+- **Por quê:** a resposta da ficha do Tiago registra que "o canon não diz... se tem família". O espaço está aberto, e a pista não fecha nada.
+- **Custo de reverter:** mínimo, uma frase.
+- **Ordem:** R21-1, `deep/factions/underground-silencio.md`.
+
+### 22/12/2026 23:47 -0300 | Folha 21, D-6 | a ratificar
+- Decidiu: CPO (autopilot)
+
+D-6. A idade da Iara na deserção
+
+- **Pergunta:** a sinopse diz que ela desertou aos 12; a timeline e a lore-bible dizem aos 11, e a timeline acrescenta "passou aniversário próximo da deserção".
+- **Opções:** (1) só corrigir a sinopse para 11; (2) corrigir para 11 e explicar o aniversário: a Iara não tem certidão (deep-Iara:11), e o aniversário que ela comemora é a data que o registro civil da Cult lhe deu, a mesma que lhe deu o sobrenome Koslov (timeline:248).
+- **Escolha: (2).** A sinopse vai ao líder (O-3); a timeline é desta folha.
+- **Gancho:** a menina que aprendeu a esconder que não tem certidão comemora um aniversário que a Cult inventou, e ninguém sabe o dia em que ela nasceu.
+- **Por quê:** a idade de 11 fica intacta, e a frase solta "passou aniversário próximo" ganha sentido e dor.
+- **Custo de reverter:** mínimo.
+- **Ordem:** R21-1, `timeline.md` T-4.
+
+### 22/12/2026 23:47 -0300 | Folha 21, D-7 | a ratificar
+- Decidiu: CPO (autopilot)
+
+D-7. A Câmara K-7 (aplica a PZ-18)
+
+- **Pergunta:** env-08:111 põe a contenção K-7 na Selve Profunda; a PZ-18 (decisoes:350) põe a contenção nos andares menos três e menos cinco da Cúpula, e chama a Câmara K-7 da Selve de afloramento do vetor quatro.
+- **Opções:** só uma, porque a decisão já foi tomada: alinhar.
+- **Escolha:** reescrever a linha com a PZ-18.
+- **Gancho:** quem lê o Documento 14 sem saber disso procura a amostra no lugar errado, e o nome repetido é de propósito.
+- **Por quê:** a decisão registrada não se revoga.
+- **Custo de reverter:** mínimo.
+- **Ordem:** R21-1, `environments/08-selve-profunda.md` (L111).
+
+### 22/12/2026 23:47 -0300 | Folha 21, D-8 | a ratificar
+- Decidiu: CPO (autopilot)
+
+D-8. O meio século do Lin Tórun
+
+- **Pergunta:** o folheto DD-018 (-98), escrito por um dos quatro engenheiros de -150, comemora "meio século da primeira linha", e a conta dá 52.
+- **Opções:** (1) mudar a data do folheto (o conteúdo foi aprovado pelo líder em 16/05); (2) chamar de arredondamento; (3) deixar o conteúdo como está e marcar nos metadados que a conta não fecha com a placa de -150: o Lin Tórun, que estava lá, conta a partir de outra data e não diz qual.
+- **Escolha: (3).** O texto do folheto fica byte a byte; mudam só os metadados "Data".
+- **Gancho:** um dos quatro nomes da placa conta a primeira linha a partir de outro ano, como se a de -150 não fosse a que ele chama de primeira.
+- **Por quê:** quem estava lá não erra a própria efeméride, e o desacordo combina com a Ada (D-9), que escreveu antes de alguém compilar.
+- **Custo de reverter:** mínimo.
+- **Dependência:** o -148 que a conta sugere está no [L04-13] do CPO da Era 1. O texto novo não escreve o ano, para não colidir com ele.
+- **Ordem:** R21-1, `diary/entries-docs-descobriveis.md` e `in-world-docs.md`.
+
+### 22/12/2026 23:47 -0300 | Folha 21, D-9 | a ratificar
+- Decidiu: CPO (autopilot)
+
+D-9. O primeiro Conjuro da Ada ([L03-4], sem edição)
+
+- **Pergunta:** a Ada escreve "o primeiro Conjuro completo em C-Arcane já registrado" antes de -150, e a timeline:113 põe a primeira linha C-Arcane compilada em -150.
+- **Opções:** (1) mudar a Ada para depois de -150 (contra a X-16, que a põe no Pré-Boom); (2) nenhuma edição: ela escreveu para "um corpo que ainda não existia", e a placa de -150 honra quem compilou.
+- **Escolha: (2).**
+- **Gancho:** se os quatro engenheiros de -150 tinham o caderno dela, o jogo não diz (o mesmo desenho do Mandelbrot, MB1, "sem crédito").
+- **Por quê:** a contradição só existe se escrever e compilar forem a mesma coisa, e o próprio deep separa as duas.
+- **Custo de reverter:** zero.
+
+---
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-01 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-01 (L06-1, L05-14, parte de L06-2).** Pergunta: "cinquenta anos após o início da Era 3" (09-08:8 e :247, 09-05:108) cai depois da morte de Mariana (+2, J23), e "cento e quinze anos antes da Era 3" não bate com -115. Opções: (1) o relógio da Ordem abre a Era 3 em -50, de modo que "cinquenta anos depois" é o ano 0 e Mariana está viva na caminhada; (2) a caminhada de 9.8 se passa no futuro, com Jaci já anciã (J24); (3) trocar os números por "no presente". Escolha: (1). Gancho: a Ordem fechou a Era 2 vinte e cinco anos antes do mundo, e nenhuma ata diz o que ela viu em -50. Por quê: torna verdadeiras sem edição as linhas da assinatura e de 9.5:108 (linha Vance, que não se toca), mantém Mariana viva e não toca timeline.md. A opção (2) mexeria em Jaci e no fim de Mariana, que são decisões do líder. Porta: só deep. Custo de reverter: baixo, porque é uma glosa e três trocas de trecho.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-02 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-02 (L06-2, L05-14).** Pergunta: 09-07 e 09-09 põem a Era 2 em -500 a -1, contra a timeline (-150 a -25). Escolha: são datas do relógio da Ordem, a Era 2 cronística vai de -500 a -50, e a glosa vai uma vez em §9.0. Gancho: o mesmo de D-01. Por quê: timeline.md:103 já admite que a Ordem conta a Era 2 de outro jeito, e a glosa só dá nome a isso. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-03 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-03 (L06-3, parte de L05-14).** Pergunta: "oitocentos anos posteriores à fundação institucional Era 2" (09-04:6, :128, :132, :138, e 09-02:8) mais "144 anos posteriores à fundação" (09-04:152, 09-01:34, 09-02:134, 09-03:150, 09-07:111). Escolha: os oitocentos anos se ancoram no Êxodo (C19), e as cinco trocas estão na ordem de trabalho. "Cento e quarenta e quatro" é fórmula litúrgica de fecho (mecanismo 3) e fica sem edição, explicada pela glosa de §9.0. Gancho: os cronistas medem tudo pela vida de uma pedra afinada. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-04 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-04 (L06-4).** Pergunta: a ata de 09-08:16 tem "oito séculos", mas os primeiros cronistas nomeados são de -500. Escolha: a ata é do tempo do Êxodo, escrita por mão que não assina, dois séculos antes do primeiro cronista de nome. Gancho: o único escrito do período obscuro não tem autor. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-05 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-05 (L06-5).** Pergunta: a equipe tem oito pessoas (:14, :35), mas são nove contando a coordenadora (:68). Opções: (1) a proporção canônica só admite oito, e a ata da expedição apaga a coordenadora; (2) cortar um aprendiz. Escolha: (1). Gancho: a ata registra uma pessoa a menos do que a expedição levou. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-06 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-06 (L06-6).** Pergunta: em 09-06:21 a Trilha do Pelicano termina no Vilarejo do Pelicano Branco, mas em 09-08 a equipe sai dele por ela. Escolha: a trilha continua além do Vilarejo, num trecho que os mapas da Ordem dão por terminado e que a família de Mariana guardou. O décimo terceiro dia cai num ponto sem marco. Gancho: o mapa acaba antes da trilha. Por quê: Mariana Vanderbist é avó de Jaci (CHARS:72), fora das três figuras reservadas. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-07 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-07 (L06-9).** Pergunta: Cassandra Ferraz a Cuidadora (CHARS:197, 09-03:98, -620 a -550) não está na lista Ferraz de 09-05, e os epítetos "a Memoriosa" e "a Cuidadora" se repetem (09-05:41 e :43 contra CHARS:196 e :197). Escolha: Cassandra Ferraz é o nome de coro de Elisa Ferraz a Atenta, e os epítetos do coro passam de cantora a cantora (mecanismo 1). A diferença de dez anos é a data de entrada no coro. Gancho: no coro ninguém canta com o nome que recebeu da mãe. Custo de reverter: baixo. A nota em CHARS:197 vai para a seção do ok.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-08 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-08 (L06-11).** Fica dependente da folha 20 (Cassandra "Bento" Chevalier contra a narradora reservada). Não há edição nesta folha.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-09 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-09 (L04-3).** Pergunta: Salomão é "neto direto" de Helíaco (cap-06:73) e também neto de Hyperion, que nasce "em geração imediatamente posterior à de Diom" (cap-06:159), ou seja, depois do próprio neto. Opções: (1) houve dois Hyperions, e as sete placas da biografia fundem os dois; (2) mudar a geração de Hyperion. Escolha: (1), mecanismo 1. Gancho: quais das sete placas são de qual Hyperion. Por quê: a própria linha diz "calibração ambígua merece atenção", e CHARS:154 e :164 (Hyperion avô) ficam verdadeiros para o mais velho. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-10 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-10 (L04-4).** Pergunta: a carta de Diom tem "datação aproximada -870", cedo demais para quem vem trinta anos depois da morte de Lúcio. Escolha: -870 é a data da pedra, não da escrita. Diom gravou sobre uma placa mais velha raspada, e sob as letras dele ainda se leem três linhas de outra mão. Gancho: o que dizia a placa de baixo. Porta: só se o líder, em Q-13, recuar Helíaco mais de um século. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-11 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-11 (L04-6).** Pergunta: as ampolas de cap-03:27 esperam "quase três séculos", e C19 pede oito. Escolha: são três séculos desde o último relacre, feito por volta de -300 por mão que nenhuma ata nomeia, e oito desde o Êxodo. Gancho: alguém voltou às câmaras em -300, o mesmo horizonte das 144 variedades de 09-02:60. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-12 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-12 (L04-8).** Aplica a folha 12: as oito catedrais derivadas de cap-05:17 e :63 são as cinco menores que hoje se visitam mais as três que a Ordem perdeu de vista depois da Era 2. A catedral "recém-localizada" de 09-08 pode ser uma das três. Gancho: a Vigília ainda pulsa em três catedrais que ninguém encontra. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-13 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-13 (L04-9).** Pergunta: cap-06:53 dá a São Vargas a função de calendário (PLACES:38 diz sementeira) e cita uma "São Erígono" como arquivo. Escolha: São Vargas guarda a sementeira, a Quinta faz o calendário, e "São Erígono" fica no texto como o nome próprio perdido da Quarta (o arquivo lítico de PLACES:40), lembrado numa única placa. Gancho: o nome que a Ordem diz ter perdido está gravado em pedra no próprio acervo dela. Custo de reverter: baixo. A nota em PLACES:40 vai para a seção do ok.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-14 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-14 (L04-10, parte de São Camilo).** Pergunta: cap-06 fala do acervo "hoje" em São Camilo, e PLACES:39 diz que a catedral foi saqueada em -8 e o acervo foi levado ao anexo-retaguarda do Núcleo. Escolha: o nome seguiu o acervo. A Ordem chama de São Camilo o anexo, e a catedral de pedra ficou sem nome nas atas. Uma glosa na primeira menção resolve as outras. Gancho: uma catedral que perdeu o nome para a própria mudança. Custo de reverter: baixo. A parte da Biblioteca Cintilante (cap-06:121 contra PLACES:127) fica com o líder em Q-13, como já está na fila (item 12).
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-15 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-15 (L04-13).** Pergunta: o ano -148 marca três eventos. Escolha: foi uma única assembleia, que fundou a Ordem em caráter informal (timeline:114) e fixou a convenção de datação (cap-02:7). Cap-04:31 passa a dizer "nos três séculos e meio anteriores", porque a Peça é de -460. Gancho: a Ordem nasceu no mesmo dia em que decidiu como contar o tempo. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-16 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-16 (L05-1).** Pergunta: Telêmaco tem 24 anos de chefia formal (dos 39 aos 63), mas cinco decênios de exercício em cap07:203. Escolha: dos quinze anos em diante, o aprendiz fez em silêncio o trabalho do chefe doente, que continuava assinando as atas. Gancho: de quem é o nome nas placas desses vinte e quatro anos. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-17 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-17 (L05-2).** Pergunta: os 55 anos de exercício de Cassandra Yvanova não fecham. Escolha: são 34 anos antes do Êxodo (designada 26 anos antes, depois de 8 anos de exercício, cap08:100 e :102) mais 21 depois, no exílio. São três números de Fibonacci. Gancho: quem guardou a ata dela durante o exílio. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-18 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-18 (L05-3).** Pergunta: 09-01:58 diz "Selagem de -750, cerca de trinta anos depois do Êxodo", com a seta invertida. Escolha: lacrada por dentro em -750, trinta anos antes do Êxodo, e afundada depois, sem testemunha. Gancho: ninguém sabe em que ano a terra engoliu a Catedral-Mãe. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-19 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-19 (L05-4).** Pergunta: cap08:114 dá 880 espécies nas câmaras e 344 perdidas, e 09-02 diz que as famílias preservaram as 880. Escolha: as 344 "perdidas" foram escondidas da absorção, e a ata mentiu para protegê-las. A frase que já existe, "A perda foi calculada. Foi escolhida." (cap08:128), ganha o segundo sentido, e Mariana conta 880 em -1, nenhuma a menos. Gancho: uma ata oficial que mente por bondade. Opção de reserva para o líder: creditar o esconderijo a Próspero, que é ancestral de Gus. Não fiz isso. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-20 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-20 (L05-5).** Pergunta: Eumênio restitui ~413 lotes no total (cap08:287), mas as fases somam ~591. Escolha: os 413 são o total acumulado. As três primeiras fases dão 178 e as cinco últimas 233 (Fibonacci), o que fecha em 411. Gancho: dois lotes que nenhuma placa devolve. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-21 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-21 (L05-6, L05-9).** Pergunta: 55 ciclos por geração (cap08:55) contra 89 (09-01:6 e :48), e um par de 144 anos (09-01:30) contra fases de ~350 (cap08:21). Escolha: mecanismo 3. Na cadência antiga eram 55 ciclos e cerca de 377 anos; depois da afinação áurea, 89 ciclos e 144 anos. Gancho: o número sagrado gastou a pedra. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-22 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-22 (L05-7, L05-11, L05-12).** Pergunta: Calíope é neta de Albertina (CHARS:175) e também tataraneta (cap07:233); "três passos" (cap07:215), "sexta geração" (:259), 21 nós contra 14 matriarcas (:219 contra :259), e Iluminada "quarta" geração de Calíope e também de Albertina (cap08:177 e :179). Escolha: mecanismo 1, com três Albertinas. Albertina I, a Mestra do Comércio Livre de §7.3, é tataravó de Calíope; Albertina II, avó de Calíope, tomou o nome; e há a de -250 de D-157. Contando Albertina I como primeira, Calíope fica na quinta geração e Iluminada na oitava (Fibonacci). Os 21 nós do cordão não são gerações: são os nomes das vinte e uma Famílias-Pilastra (cap08:179), disfarçados de genealogia. Gancho: o cordão das matriarcas é uma lista secreta. Custo de reverter: médio, porque toca cinco trechos. A nota em CHARS:175 e :222 vai para a seção do ok.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-23 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-23 (L05-8).** Pergunta: 09-03:126 dá a "biografia" de Atelaiá entre -160 e -90, e a timeline e o CHARS dão -150 a -78. Escolha: -160 a -90 é o arco da codificação, não a vida dela. Ele começa dez anos antes de ela nascer, num caderno de outra mão que ela herdou e nunca assinou como seu. Gancho: quem começou o Asmódico moderno antes de Atelaiá. Por quê: 09-07:59 já diz "Codificação (-160 a -90)". Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-24 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-24 (L05-10).** Troca mecânica de §6.5 por §6.4 em cap07:15.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-25 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-25 (L05-15).** Pergunta: a primeira escavação de São Vargas é de -310 (09-01:10), mas a Peça de São Vargas foi achada em -460 (09-03:62). Escolha: -310 é a primeira escavação dentro das paredes. A Peça saiu de um sítio na borda, fora delas, e ninguém registrou como ela foi parar lá. A edição não toca Anselmo Boroshova-Vance nem a linha dele. Gancho: o que fazia a Peça do lado de fora. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-26 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-26 (L05-18).** Pergunta: preparação do Êxodo de 40 anos (cap07:537, cap08:487) contra "pelo menos 34" (cap08:401). Escolha: os 34 da Fase Êxodo Libertador são os últimos dos 40. Nos seis primeiros, as famílias prepararam sem as quatro figuras. Gancho: quem preparou o Êxodo antes dos fundadores famosos. O "24 anos" de cap07:593 não foi localizado em extenso: o executor confere e relata, sem editar. Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-27 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-27 (L05-19 a L05-25, os menores, conferidos linha a linha).**
+- L05-19 (cap08:163 e :189). Tiberíades fica 89 anos no cargo, mas o fecho diz "Três quartos de século", e :189 arredonda para "noventa anos". Escolha: mecanismo 1. O cargo passava de avô para neto (a própria :163 diz isso), e os 89 anos são do nome, não de um homem. O fecho vira "Um nome só", e :189 passa a dizer 89. Gancho: em que ano o avô entregou o nome ao neto.
+- L05-20 (cap08:293 contra :317): é falso. "Pelo menos cinco gerações" cabe dentro de "sétima geração documentada".
+- L05-21 (cap08:229 e :239 contra cap07:477): é a linha de Vesperina, vai ao líder (pergunta 3), sem ordem.
+- L05-22 (cap07:135): é falso por si só. Aprendiz aos 15 e pleno aos 23 é exatamente o que D-16 usa.
+- L05-23 (09-02:68, auge cooperativo em ~-950): depende de Q-13, que está com o líder, e fica sem edição.
+- L05-24 (09-03:10 diz "três níveis", :40 lista quatro, de zero a três). Escolha: a Ordem conta só os três níveis marcados. O nível zero, sem marcador, daria mais nove logogramas, que ninguém sabe escrever porque não têm marca. Gancho: nove letras invisíveis no alfabeto mais antigo do mundo.
+- L05-25 (cap08:9): não achei contradição na linha. Volta a quem fez a varredura, com pedido da referência contrária.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-157 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-157 (item 157 da fila; cap10:327, L07 linha 42).** Pergunta: o Albertina da placa de Eusébio é de -250, o de §7.3 é de -720 ou anterior, e Eulália e o filho Eusébio têm o mesmo ano, -145. Opções: (1) a placa foi regravada para emprestar a Eusébio a ascendência da Albertina fundadora, e a vibração diferente que a narradora sente (cap10:325, que já existe) é a marca disso; (2) é só outra Albertina, sem mistério; (3) acertar as datas. Escolha: (1), com o mecanismo 1 por baixo, já que a Albertina de -250 é uma portadora posterior do título. Gancho: o marido da codificadora pode ter forjado a própria linhagem, e Hipocrates viu e não disse nada. Por quê: usa um texto que já está lá, não toca as três figuras reservadas, e CHARS:69 continua verdadeiro como "o que a placa afirma". Custo de reverter: baixo.
+
+### 22/12/2026 23:47 -0300 | Folha 22, D-160 | a ratificar
+- Decidiu: CPO (autopilot)
+
+**D-160 (item 160 da fila; cap10:5, :23, :25, :1791, :1795; L07 linhas 51 e 52).** Pergunta: a cadeia tem três contagens (dez nomes, nove elos, oito ou sete gerações). Decisão do líder de 01/09: as três genealogias coexistem, e o sétimo elo da cadeia de sangue fica sem nome porque é a narradora. Escolha: as três continuam três objetos que não se reconciliam, como o líder quis, e cada uma passa a contar certo por dentro. Na cadeia de sangue (:1791), com a convenção de 22/12 (Atelaiá é a geração zero), Esmeralda passa a ser a primeira, Cassandra Yvanova a sexta, a narradora a sétima, sem nome, Bento a oitava e Beatriz a nona, o que bate com o sétimo elo sem nome da decisão de 01/09. Na cadeia institucional (:25), os dez nomes honoríficos ficam como estão, e a narradora entra nela pelo título, Verônica, de modo que a mesma pessoa aparece nas duas cadeias com dois nomes diferentes. A sucessão de ofício, as mãos que se tocaram (:1795), fica com as suas três gerações sobrepostas. Velhusto diz "sete" porque contava até a cronista terminal em exercício quando presidiu; Yuri, que veio depois, conta "oito" até a herdeira. Olímpia Cardoso e Cassandra Yvanova, figuras pré-Êxodo em CHARS:172 e :173, voltam na cadeia como nomes-título usados por cronistas posteriores (mecanismo 1). Gancho: o único nome que a cadeia guarda dela é o que não é dela, e a contagem denuncia de quando fala quem fala. Custo de reverter: baixo, porque são três trechos. Fica de fora: o espaçamento de oito gerações em ~115 anos (de -115 ao presente) e os outros achados de L07, que não são desta folha.
