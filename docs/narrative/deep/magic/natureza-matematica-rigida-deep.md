@@ -47,7 +47,7 @@ Cinco espécies-pedra da Orla e do Pântano, cada uma derivando seu padrão vis�
 
 ### 3.1 Raposa-fractal (*Vulpes mandelbrotensis*)
 
-Padrão de pelagem reproduz o conjunto de Mandelbrot literal em escala dorsal; a cada estação, o padrão **rotaciona** em incrementos de 8 graus, permitindo aos cronistas datar avistamentos por foto. Comportamento territorial em recursão de quatro níveis (cada matilha-mãe gera matilhas-filhas em até 3 gerações antes de dispersar). HP 21, dano 8, scan revela a iteração corrente.
+Padrão de pelagem reproduz o conjunto de Mandelbrot literal em escala dorsal; a cada estação, o padrão **rotaciona** em incrementos de 8 graus, permitindo aos cronistas datar avistamentos por foto. Comportamento territorial em recursão de quatro níveis (cada matilha-mãe gera matilhas-filhas em até 3 gerações antes de dispersar). HP 21, dano 8, no exemplar saudável; o scan revela a iteração corrente. A raposa corrompida cai para HP 11 no Bestiário (`entries-fichas-bestiary.md` §5.2), fora da sequência, como a pelagem que não fecha em três iterações (`patch-zero-deep.md`).
 
 ### 3.2 Coruja-Mandelbrot (*Strix iterata*)
 

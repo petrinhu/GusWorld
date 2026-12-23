@@ -207,7 +207,7 @@ Nenhuma cascata fix em lore-bible/timeline. Apenas reconhecimento explícito do 
 
 **Achados:** 13 CRÍTICOS + 6 MÉDIOS + 4 LEVES detectados (output 4-pack: Dicionário + Inconsistências + Tabelas + Mermaid).
 
-**9 decisões one-way door resolvidas pelo criador supremo:**
+**8 decisões one-way door resolvidas pelo criador supremo:**
 
 | # | Decisão | Resolução |
 |---|---|---|
@@ -218,7 +218,6 @@ Nenhuma cascata fix em lore-bible/timeline. Apenas reconhecimento explícito do 
 | 5 | Aritmética §1 L13 "43 anos pós Hiato" | "572 anos após Êxodo" (Êxodo -720 + 572 = -148). Correção rerun TEXTREVIEW: original decisão "552" continha erro aritmético; valor canon final = 572. |
 | 6 | Polis-Vermelha "captura política -45" (R10 §6.2 NÃO tem isso) | Remover -45 + usar "deriva séculos" alinhado R10 canon |
 | 7+8 | 3 festas regionais novas | Canonizar 3 festas em tradicoes-cultura.md (Calibração 8 fev + Federação 8 mai + Coletivista 13 fev) |
-| 9 | Nomenclatura 5 catedrais cross-doc | PLACES como canonical: São Camilo + Quarta + Quinta ativas; São Vargas + Atelaiá saqueadas -3 |
 
 **Cascata canon executada (2026-05-22):**
 
@@ -227,7 +226,6 @@ Nenhuma cascata fix em lore-bible/timeline. Apenas reconhecimento explícito do 
 3. ✅ timeline.md: 5 eventos novos linhagem (-110 Antoneta nasce, -95 Antoneto, -78 expandido linhagem matrilinear, -55 Dmitri, -25 Casimiro+Tarsila, -8 Felícia) + Linhagens cruzadas atualizada (Chevalier 4 gerações nomeadas + nova Cronistas matrilineares Atelaiá)
 4. ⏳ ordem-recursiva.md: prose deep-lore fixes pendentes (dispatchar narrative-writer):
    - §1 L13 aritmética
-   - §3 catedrais ativas (3 ativas + 2 saqueadas alinhar PLACES)
    - §8.4 sobrenomes Tarsila/Felícia (matrilinear composto)
    - §9.5 patrilineares (4 nomes: Antoneto + Dmitri + Casimiro + Aldebrando)
    - §8.7 + §9.2 + §11.1 remover "Polis-Vermelha -45" → "deriva séculos"
