@@ -3853,3 +3853,11 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Reaberto, passivas: números provisórios 1 (ficar ligada) e 3 (agir), ajustados na medição.
 - Reaberto, Óxido (ideia de Gus Dragon): demora a compilar, sobras de build, muitas libs e a zoeira do coletor de lixo, com correção. Diálogo aprovado: Iara: "Travou. Deve ser o coletor de lixo." Linda: "Rust não tem coletor. Cada coisa tem um dono; o dono saiu, a coisa vai pro lixo na hora. Quem confere é o compilador, por isso ele demora."
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 17:36 -0300 | Ratificação J3-15 a J3-22, T1 e T2
+- Aprovados, menos J3-18: os desenhos de letra do visual de terminal são **pedidos ao GlintFx** (levar ao bus), não feitos pelo projeto.
+- T2-07: pedir a porta pública à sessão dona da ferramenta.
+- Decidiu: o líder.
