@@ -3357,3 +3357,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - H1-01: ratificado o envio anônimo, com o selo da Ordem no melhor final do Bento.
 - Decidiu: o líder.
 - Classe R (CI): o portão lei-zero continua em todo push. Decidiu: a main, pela recomendação do especialista (a ratificar).
+
+---
+
+
+### 2026-12-23 14:42 -0300 | Jurídico, itens 1 a 4
+- Steam: **ponte separada** (programa fora do jogo e do GlintFx, só no pacote da loja); substitui o "via GlintFx" das 12h59.
+- Código de fora só entra com termo assinado; de menor, assinado pelo responsável.
+- Avisos públicos em duas partes, com chave para desligar o envio.
+- Classificação: **o jogo sobe para 14 anos** (substitui o "a partir de 12").
+- Decidiu: o líder.
