@@ -13,15 +13,23 @@ check="$here/check.sh"
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
 
-# make_repo <name>: a repo whose .gitattributes marks docs/_secret/** as git-crypt,
-# with no git-crypt driver configured, exactly like a clean CI clone.
+# make_repo <name>: a repo whose .gitattributes marks the four protected areas as
+# git-crypt, each with a ciphertext file, and no git-crypt driver configured, exactly
+# like a clean CI clone.
 make_repo() {
     d="$tmp/$1"
-    mkdir -p "$d/docs/_secret"
+    mkdir -p "$d/docs/_secret" "$d/docs/narrative/deep/stinger" "$d/docs/book" "$d/tools/security"
     git -C "$d" init -q
-    printf 'docs/_secret/** filter=git-crypt\n' > "$d/.gitattributes"
+    cat > "$d/.gitattributes" <<'EOF'
+docs/_secret/** filter=git-crypt diff=git-crypt
+docs/narrative/deep/stinger/** filter=git-crypt diff=git-crypt
+docs/book/** filter=git-crypt diff=git-crypt
+tools/security/termos_proibidos.txt filter=git-crypt diff=git-crypt
+EOF
     printf 'int main() {}\n' > "$d/main.cpp"
-    printf '\000GITCRYPT\000nonce-and-ciphertext' > "$d/docs/_secret/a.bin"
+    for f in docs/_secret/a.bin docs/narrative/deep/stinger/a.bin docs/book/a.bin tools/security/termos_proibidos.txt; do
+        printf '\000GITCRYPT\000nonce-and-ciphertext' > "$d/$f"
+    done
     git -C "$d" add -A
     printf '%s\n' "$d"
 }
@@ -39,9 +47,18 @@ expect() {
     fi
 }
 
-# Good case: ciphertext header, clean config. Must pass.
+# Good case: the four areas ciphertext, clean config. Must pass.
 good="$(make_repo good)"
-expect "clean clone with ciphertext passes" 0 "$good"
+expect "clean clone with ciphertext in the four areas passes" 0 "$good"
+
+# Good case: a non-secret LFS binary (plaintext here, no git-crypt) is outside the
+# four areas and must not be judged by the secret rules. Must pass.
+lfs_ok="$(make_repo lfs_ok)"
+mkdir -p "$lfs_ok/resources"
+printf 'PNG sem cifra, mas fora das areas\n' > "$lfs_ok/resources/x.png"
+printf 'resources/**/*.png filter=lfs diff=lfs merge=lfs -text\n' >> "$lfs_ok/.gitattributes"
+git -C "$lfs_ok" add -A
+expect "non-secret LFS binary outside the four areas passes" 0 "$lfs_ok"
 
 # Bad: plaintext inside the encrypted area. Must reject.
 plain="$(make_repo plain)"
@@ -55,6 +72,23 @@ printf '\000GIT' > "$short/docs/_secret/a.bin"
 git -C "$short" add -A
 expect "truncated header rejects" 1 "$short"
 
+# Bad: an LFS rule written AFTER the git-crypt rule wins (last match) and takes a
+# binary out of git-crypt inside docs/_secret. Must reject, even though a.bin is
+# still encrypted: the area holds a file that is not git-crypt.
+lfs_win="$(make_repo lfs_win)"
+printf 'docs/**/*.png filter=lfs diff=lfs merge=lfs -text\n' >> "$lfs_win/.gitattributes"
+printf '\000GITCRYPT\000nonce-and-ciphertext' > "$lfs_win/docs/_secret/x.png"
+git -C "$lfs_win" add -A
+expect "LFS rule after git-crypt takes a file out of docs/_secret rejects" 1 "$lfs_win"
+
+# Bad: an encrypted area with no tracked file at all (docs/book emptied). The
+# area-level floor must reject, not pass on the other three areas (L-36).
+nobook="$(make_repo nobook)"
+git -C "$nobook" rm -q --cached -r docs/book
+rm -rf "$nobook/docs/book"
+git -C "$nobook" add -A
+expect "area docs/book with no encrypted file rejects" 1 "$nobook"
+
 # Bad: filter.git-crypt.required set in the clone. Must reject (not a clean clone).
 req="$(make_repo required)"
 git -C "$req" config --local filter.git-crypt.required true
@@ -67,8 +101,9 @@ expect "filter.git-crypt.smudge set rejects" 1 "$smudge"
 
 # Bad: no encrypted area at all. The floor must reject, never an empty pass (L-36).
 empty="$(make_repo empty)"
-git -C "$empty" rm -q --cached -r docs/_secret
-rm -rf "$empty/docs/_secret"
+git -C "$empty" rm -q --cached -r docs tools/security/termos_proibidos.txt
+rm -rf "$empty/docs" "$empty/tools/security/termos_proibidos.txt"
+printf '' > "$empty/.gitattributes"
 git -C "$empty" add -A
 expect "zero encrypted areas rejects" 1 "$empty"
 

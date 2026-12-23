@@ -1,16 +1,5 @@
 # GusWorld - .gitattributes
 
-# git-crypt: docs/_secret/ e cifrado, nunca versionado em texto puro (GODS_LAWS.md GW-08, GW-18)
-docs/_secret/** filter=git-crypt diff=git-crypt
-docs/narrative/deep/stinger/** filter=git-crypt diff=git-crypt
-docs/book/** filter=git-crypt diff=git-crypt
-
-# git-crypt: lista de termos proibidos do gate de commit-msg (ordem do
-# lider por AskUserQuestion, 22/08/2026; segredo por natureza -- em texto
-# puro ELA seria o vazamento). Ja registrado na tabela dos quatro caminhos
-# cifrados da GODS_LAWS.md GW-25. Ver docs/security/commit-gate.md.
-tools/security/termos_proibidos.txt filter=git-crypt diff=git-crypt
-
 # Git LFS: binario pesado sob resources/ e assets/ (GODS_LAWS.md GW-15)
 resources/**/*.png filter=lfs diff=lfs merge=lfs -text
 resources/**/*.jpg filter=lfs diff=lfs merge=lfs -text
@@ -44,3 +33,14 @@ docs/**/*.gif filter=lfs diff=lfs merge=lfs -text
 
 # PDF em qualquer lugar da arvore: binario que nao diffa, vai ao LFS.
 *.pdf filter=lfs diff=lfs merge=lfs -text
+
+# git-crypt: docs/_secret/ e cifrado, nunca versionado em texto puro (GODS_LAWS.md GW-08, GW-18)
+docs/_secret/** filter=git-crypt diff=git-crypt
+docs/narrative/deep/stinger/** filter=git-crypt diff=git-crypt
+docs/book/** filter=git-crypt diff=git-crypt
+
+# git-crypt: lista de termos proibidos do gate de commit-msg (ordem do
+# lider por AskUserQuestion, 22/08/2026; segredo por natureza -- em texto
+# puro ELA seria o vazamento). Ja registrado na tabela dos quatro caminhos
+# cifrados da GODS_LAWS.md GW-25. Ver docs/security/commit-gate.md.
+tools/security/termos_proibidos.txt filter=git-crypt diff=git-crypt

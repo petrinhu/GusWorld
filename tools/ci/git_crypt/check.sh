@@ -10,12 +10,27 @@
 # Exit 0 only when every check passes. Prints analisados (tracked files) and
 # cifrados (files whose attribute filter is git-crypt), then the verdict.
 #
-# The areas are derived from the attributes (.gitattributes), never typed here.
+# The four protected areas are listed here explicitly (the same set as is_secret_path
+# in tools/tdd/secret_areas.sh, which this script sources for the per-file rule). A
+# protected path must carry filter=git-crypt, whatever the attribute order says: an
+# LFS rule written after the git-crypt rule wins and would take a binary out of the
+# cipher. Each protected area must also hold at least one encrypted file.
 # Only the 10-byte git-crypt magic is read from each file, and no byte of content
 # is printed: a failure names the path only.
 set -eu
 
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# shellcheck source=../../tdd/secret_areas.sh
+. "$here/../../tdd/secret_areas.sh"
+
 repo="${1:?usage: check.sh <repo>}"
+
+areas=(
+    docs/_secret
+    docs/narrative/deep/stinger
+    docs/book
+    tools/security/termos_proibidos.txt
+)
 
 fail() {
     echo "FAIL: $1"
@@ -40,13 +55,31 @@ analisados=0
 cifrados=0
 falhas=0
 expected_magic='00474954435259505400' # "\0GITCRYPT\0", the 10-byte header (git-crypt commands.cpp)
+area_enc=()
+for _ in "${areas[@]}"; do area_enc+=(0); done
 
 while IFS= read -r -d '' path \
     && IFS= read -r -d '' attr \
     && IFS= read -r -d '' value; do
     analisados=$((analisados + 1))
-    [ "$attr" = filter ] && [ "$value" = git-crypt ] || continue
+
+    encrypted=0
+    [ "$attr" = filter ] && [ "$value" = git-crypt ] && encrypted=1
+
+    # A protected path that is not git-crypt is a plaintext leak, whatever the attribute says.
+    if [ "$encrypted" -eq 0 ] && is_secret_path "$path"; then
+        echo "protected path without git-crypt ($attr=$value): $path"
+        falhas=$((falhas + 1))
+        continue
+    fi
+    [ "$encrypted" -eq 1 ] || continue
     cifrados=$((cifrados + 1))
+
+    for i in "${!areas[@]}"; do
+        case "$path" in
+            "${areas[$i]}"|"${areas[$i]}"/*) area_enc[i]=$((area_enc[i] + 1)) ;;
+        esac
+    done
 
     work="$repo/$path"
     if [ ! -f "$work" ]; then
@@ -61,10 +94,18 @@ while IFS= read -r -d '' path \
     fi
 done < <(git -C "$repo" ls-files -z | git -C "$repo" check-attr --stdin -z filter)
 
+# Per-area floor: every protected area must hold at least one encrypted file.
+for i in "${!areas[@]}"; do
+    if [ "${area_enc[i]}" -eq 0 ]; then
+        echo "protected area with no encrypted file: ${areas[$i]}"
+        falhas=$((falhas + 1))
+    fi
+done
+
 echo "analisados=$analisados cifrados=$cifrados falhas=$falhas"
 
 # 3. Floor (L-36): a scan that finds no encrypted area is a broken scan, not a clean tree.
 [ "$cifrados" -gt 0 ] || fail "zero git-crypt areas found by the attributes"
-[ "$falhas" -eq 0 ] || fail "$falhas encrypted file(s) not ciphertext or not checked out"
+[ "$falhas" -eq 0 ] || fail "$falhas encrypted file(s) not ciphertext or not checked out, or protected path/area not under git-crypt"
 
 echo "PASS: $cifrados git-crypt file(s) arrive as ciphertext in a clean clone"
