@@ -3797,3 +3797,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 16:15 -0300 | Ratificação H2-62 a H2-71
 - Todas as recomendadas.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 16:17 -0300 | Ratificação H2-72 a H2-81
+- Recomendadas, menos: **as duas mortes de parentes entram na linha do tempo**.
+- Decidiu: o líder.
