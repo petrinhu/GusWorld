@@ -3046,3 +3046,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 11:34 -0300 | Explosão da torre, quem é atingido (D80)
 - A explosão atinge **todos os vivos dos dois lados**.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:36 -0300 | Textos de D52 e D19a aprovados
+- Fala da Inácia **aprovada** em português e inglês.
+- "Compilation Square", "Sentinel Bit" e "Mr. Bertoldo" **aprovados**.
+- As seis falas do Seu Bertoldo em inglês **aprovadas** (provisórias até o polimento de voz).
+- As cinco chaves na voz do Gus seguem vazias para o líder.
+- Decidiu: o líder.
