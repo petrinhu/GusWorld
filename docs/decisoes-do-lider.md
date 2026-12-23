@@ -3924,3 +3924,18 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Provisórios: as duas músicas só na primeira fatia; origem declarada; o que não tiver origem sai.
 - GlintFx: foco já existe (0.14.0.0); erro de abertura, mapa de luz sem mapa de normais, desenhos de letra, texto e digitação entram antes da 1.0, sem data.
 - Decidiu: o líder (itens de som).
+
+---
+
+
+### 2026-12-23 18:24 -0300 | Som, itens 9, 10, 11, 13 e 14; duas conquistas
+- Sinal grave: ganha camada audível em qualquer aparelho e cresce com a história até um teto.
+- Cena da traição: **mantém a dor auditiva, com aviso e opção de suavizar**.
+- Oito ambientes sonoros aprovados, alinhados ao guia de arte.
+- Quatro controles de volume e volume médio moderado.
+- Troca de música: **mantida a ponte de 16 compassos**.
+- Som da fala escrita: um por personagem, "como em zelda BOTW" (se inclui voz humana, a confirmar).
+- Conquista de dificuldade: vale a mais baixa usada no jogo salvo; baixar mostra aviso de que as conquistas das mais difíceis se perdem, mesmo voltando a subir, e pede confirmação.
+- Conquistas presas a data ficam fora da conta da platina.
+- GlintFx aceitou o pedido de som (efeitos ao vivo, básico, WAV e Ogg), antes da 1.0, sem data; no Linux o som exige PipeWire.
+- Decidiu: o líder (itens de som e de conquista).
