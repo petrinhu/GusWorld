@@ -3826,3 +3826,11 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - H2-99 (ler o lugar) e H3-01 a H3-15: aprovados.
 - J1-01: **os chefes variam a cada tentativa** (contra o que o agente propôs). O modo de variar ainda a definir.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 16:50 -0300 | Ratificação J1-01 a J1-11 e J2-01 a J2-05
+- Chefes variam dentro da fase: mesmas fases e golpes, ordem sorteada; a carta de prever continua valendo.
+- Demais itens: aprovados.
+- Decidiu: o líder.
