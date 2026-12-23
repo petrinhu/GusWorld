@@ -3488,3 +3488,16 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - A cidade caída sai de trás do melhor final; a filha talvez seja a Iara, sem confirmar.
 - Decidiu: o líder (todas as recomendadas).
 - Lei das perguntas emendada; a lista de conserto simples fica com os cinco itens, inclusive situação vencida e idioma de comentário de ferramenta ("Ficam (Recomendado)"). Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:19 -0300 | Idade 14, itens 10 a 16
+- Uma visita sem dano à casa dos Vance, três suspeitos, resposta no 3º ato.
+- Catedral inteira: aula que se repete e o nome pulado.
+- Um conhecido volta da reorientação sem conserto.
+- Cronovisor com uma cena pesada por região e uma impossível.
+- Três momentos com marca que dura e uma perda sem volta por arco.
+- Depois da traição o humor some e volta por um companheiro.
+- Falas suavizadas dos códigos continuam.
+- Decidiu: o líder (todas as recomendadas).
