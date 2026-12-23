@@ -512,7 +512,7 @@ Casos com o campo:
 
 - Uma carga fura **um alvo**. No mesmo cast e no mesmo alvo, ela cobre os dois portões: o de dano (`multFraqueza < 1.0`, `cartas-technomagik.md` §6) e o de status (acima).
 - A carga é consumida no fim da resolução desse alvo, não no primeiro portão que ela fura: assim a mesma carta não gasta a carga duas vezes nem perde o status pela ordem interna da resolução.
-- Com o modificador Stream no "Eco de Encerramento" (`cartas-technomagik.md` §5.7), só o primeiro alvo da ordem de resolução já definida é furado; os outros alvos do mesmo cast passam pelo portão sem furo.
+- Com o modificador Stream no "Eco de Encerramento" (`cartas-technomagik.md` §5.7), a carga fura só o primeiro alvo, na ordem de resolução já definida, em que um dos dois portões bloqueia. Os alvos anteriores, que não bloqueiam nada, não gastam a carga (regra G-2, abaixo), e os alvos posteriores do mesmo cast passam pelo portão sem furo. Como os zumbis comuns do Pântano de Markov não bloqueiam nada, o zumbi-elite é furado em qualquer posição da ordem (decisão do CTO de 22/12/2026, a ratificar pelo líder).
 - Contra um alvo que não bloqueia nada (Neutro ou Fraco no dano e sem bloqueio no portão de status), a carga não se gasta (regra G-2, decisão do líder de 15/07/2026, `cartas-technomagik.md` §9).
 - A flag `ignores_weakness_wheel` da carta (`cartas-technomagik.md` §2.3) age só no dano e não fura o portão de status.
 - O furo vale igual para as duas fontes e os dois escopos, o que inclui o `AllCardStatus` do Fibortorrinco-Zeckendorf: como o Gödel concede o `NullProof` uma vez por batalha, ele fura essa imunidade uma vez por batalha.

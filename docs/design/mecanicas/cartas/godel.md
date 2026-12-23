@@ -21,7 +21,7 @@ Duas vias fura-defesa **independentes**, que não se tocam:
 2. **O status `NullProof`**, concedido ao ser jogada (ao portador da carta ou a um aliado). Ele guarda uma carga única, que fura a defesa de um só alvo contra uma carta do portador do status, em qualquer um dos dois portões:
    - **Portão de dano:** contra um alvo Resistente **ou** Imune à roda (multiplicador de fraqueza abaixo de 1.0), o motor força o multiplicador a 1.0.
    - **Portão de aplicação de status:** contra um alvo que bloqueia a aplicação do status que a carta traz (a `BlindagemEM` ativa nele, ou a imunidade de status que o registro do inimigo traz no catálogo), o status entra mesmo assim. Sem a carga, o bloqueio vale: o status dissipa, nenhum `Applied` sai e fica só uma linha de log com o motivo. O portão não consome sorteio (RNG).
-   - **Consumo:** a carga cobre os dois portões do mesmo alvo no mesmo golpe e é **consumida** (removida) no fim da resolução desse alvo, não no primeiro portão que fura. Com o modificador Stream no "Eco de Encerramento", só o primeiro alvo da ordem de resolução é furado.
+   - **Consumo:** a carga cobre os dois portões do mesmo alvo no mesmo golpe e é **consumida** (removida) no fim da resolução desse alvo, não no primeiro portão que fura. Com o modificador Stream no "Eco de Encerramento", a carga fura só o primeiro alvo da ordem de resolução em que um dos dois portões bloqueia; os alvos anteriores, que não bloqueiam nada, não a gastam.
    - **Sem nada a furar:** se nenhum dos dois portões barra a carta naquele alvo (Neutro ou Fraco no dano, sem bloqueio do status), a carga **não é gasta**: só se consome quando há algo de fato a furar.
    - **Flag da via 1:** age só no dano, não no portão de aplicação de status.
 

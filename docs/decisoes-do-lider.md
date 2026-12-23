@@ -512,3 +512,49 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Custo de reverter: uma edição de uma frase.
 - Decidiu: bigtech:capitolino-cpo (autopilot, ordem permanente sobre contradições)
 - Fontes: https://www.skills.lc/jwynia/the-kepler-testimonies/jwynia-the-kepler-testimonies-claude-skills-shared-world-skill-md
+
+### 22/12/2026 22:58 -0300 | Stream do Eco de Encerramento com NullProof: qual alvo a carga fura | a ratificar
+- Pergunta: se um zumbi comum vem antes do zumbi-elite na ordem de resolução, o elite é furado?
+- Opções: (1) só o primeiro alvo da ordem é elegível; (2) a carga fura o primeiro alvo da ordem em que um dos dois portões bloqueia; (3) o jogador escolhe o alvo.
+- Escolha: opção 2.
+- Por quê: mantém o limite ratificado de uma carga por alvo e a regra de só gastar quando há o que furar, e tira do trunfo o sorteio de posição.
+- Porta: mão dupla
+- Custo de reverter: três frases em três documentos.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: https://lotusnoir.info/magic/regles/?c=615&v=US, https://mtg.wiki/page/Prevention, https://slaythespire.wiki.gg/wiki/Debuffs
+
+### 22/12/2026 22:58 -0300 | Registro do NullProof em cartas-technomagik: alcance sobre status e momento do consumo | a ratificar
+- Pergunta: como corrigir o registro de entrega que descreve só o portão de dano?
+- Opções: (1) uma frase no presente no próprio registro, separando o entregue do que é desenho; (2) reescrever o registro; (3) só um ponteiro.
+- Escolha: opção 1, e o consumo passa a ser descrito no fim da resolução do alvo nas duas linhas que o punham no dano.
+- Por quê: não há NullProof em código, então o rótulo de entregue não pode cobrir o portão de status; o consumo segue a decisão do líder.
+- Porta: mão dupla
+- Custo de reverter: três trechos de um arquivo.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: https://developers.google.com/style/timeless-documentation
+
+### 22/12/2026 22:58 -0300 | HP por barra do zumbi-elite | a ratificar
+- Pergunta: cada barra do zumbi-elite tem HP 55 ou 89?
+- Opções: (1) 55, marcado para playtest; (2) 89; (3) sem número até medir.
+- Escolha: opção 1, como padrão provisório; se a medição reprovar, 34. A janela de 3 a 5 rodadas não muda (mudá-la é decisão do líder).
+- Por quê: 55 por barra fica na borda da janela e é Fibonacci; 89 sai dela.
+- Porta: mão dupla enquanto não houver save de jogador
+- Custo de reverter: um número numa frase.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: https://bugnet.io/blog/how-to-design-a-multi-phase-boss-fight, https://discussions.unity.com/t/turn-based-bosses/647192.md
+
+### 22/12/2026 22:58 -0300 | Espera da marca SigKill: unidade e efeito de reaplicar | a ratificar
+- Pergunta: a espera de um turno completo conta o turno do alvo ou a rodada, e reaplicar a marca reinicia a espera?
+- Opções: unidade (1) turno do alvo, (2) rodada; reaplicação (1) renova só a janela, (2) reinicia tudo, (3) bloqueada.
+- Escolha: turno do próprio alvo, e reaplicar renova só a janela.
+- Por quê: a janela da marca já é contada em turnos do alvo, e a espera existe contra marcar logo após uma queda, não contra manter a marca pagando mana.
+- Porta: mão dupla
+- Custo de reverter: três trechos.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: https://wiki.leagueoflegends.com/en-us/Debuff, https://bitbucket.org/bbucklew/cavesofqud-public-issue-tracker/issues/10833/inconsistant-functioning-of-turns-rounds
+
+### 22/12/2026 23:00 -0300 | Critério para decidir incongruências do canon | ordem do líder
+- Data: 22/12/2026 23:00 -0300
+- Verbatim: "Clevel decide as incongruências: dele pelo melhor plot twist, mais mistério e diversão. Nunca pelo mais simples!"
+- Regra: o C-level do tema decide cada incongruência pela saída de melhor plot twist, mais mistério e mais diversão. A saída mais simples, de só trocar um número ou um nome para os textos baterem, não é critério.
+- Decidiu: líder
