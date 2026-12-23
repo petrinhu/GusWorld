@@ -285,10 +285,7 @@ batalhas, degrada, exige recarga real) e **vazão** (a taxa máxima de descarga 
   estoque) é PRÓPRIA DE CADA CARTA, não uma bateria única do ator nem um cinto comum do jogador**
   (decisão do líder, 31/08/2026, `cartas-hardware-pirataria-energia.md` §5): cada carta consome a
   bateria dela; baterias avulsas do inventário são peça de troca (encaixadas numa carta descarregada
-  para voltar a usá-la), não um pool do qual as cartas puxam. A frase "cada ator tem seu próprio pool
-  de mana independente, sem pool compartilhado entre personagens" (canonizada D.1 Sprint 1 W2,
-  2026-06-03) descrevia o modelo antigo de recurso-próprio-do-ator, e é **apagada** por GW-24 deste
-  projeto: no modelo atual, a mana/carga pertence à CARTA que o ator está usando, não ao ator em si.
+  para voltar a usá-la), não um pool do qual as cartas puxam. No modelo atual, a mana/carga pertence à CARTA que o ator está usando, não ao ator em si.
 
 ### Tabela de custos canônica
 
@@ -644,9 +641,9 @@ A falha chega a **0% a partir de 5 kills** do mesmo tipo de inimigo.
 
 - **Imune** (`multFraqueza == 0.0`): `danoFinal = 0`, curto-circuito ANTES do sorteio (não consome RNG). Tem prioridade sobre FALHA/CRIT/COMUM.
 - **Sem clamp mínimo** no canal COMUM: a divisiva nunca chega a 0 contra não-imunes (frações muito pequenas podem arredondar pra 0, telegrafando "elemento errado / Def alta demais"). Isto é distinto de FALHA (dano 0 deliberado por sorteio, com log de erro de compilação).
-- **`multExpose`** (§9, canon 2026-05-26): último fator da cadeia divisiva, ANTES do sorteio de canal. Só UseCard; o ataque básico não usa. Sem Expose no alvo = 1.0.
+- **`multExpose`** (§9, canon 2026-05-26): na cadeia divisiva, na posição que a linha `danoBase` dá, ANTES do sorteio de canal. Só UseCard; o ataque básico não usa. Sem Expose no alvo = 1.0.
 - **`multAmbiente`** (§18, canon 2026-05-26): também na cadeia divisiva, ANTES do sorteio. Produto dos multiplicadores das camadas ambientais ATIVAS (terreno + clima + período) que afetam a família da carta jogada. Default 1.0 (encontro sem ambiente marcado). Faixa por camada 0.66 a 1.5. **NUNCA toca `multFraqueza`** (a roda de fraqueza é fator independente; ambiente nunca altera a relação de fraqueza). Só UseCard; o ataque básico subtrativo não usa.
-- **Ordem**: cadeia divisiva completa (incl. `multExpose` e `multAmbiente`) → curto-circuito de imunidade → sorteio de canal → resolução por canal → um único `round` no final.
+- **Ordem**: cadeia divisiva completa (incl. `multExpose` e `multAmbiente`) → curto-circuito de imunidade → sorteio de canal → resolução por canal → um único `round` no final. A ordem dos fatores da cadeia divisiva é a da linha `danoBase`, e só ela; fator novo entra no fim dessa linha, na fatia que o cria.
 - **RNG injetável e seedável** (porta `IRandomSource`, ADR-006): o domínio é PURO; a semente real (data+hora+ms) é injetada na fronteira `app/`, nunca dentro do domínio. O canal (falha/crit/comum) é decidido por UM sorteio do RNG injetado; o 2º roll (variância) só ocorre no canal COMUM. Pillar 1/2: a incerteza é transparente (chances visíveis na UI), não opaca.
 
 #### Quantum-Lock (Planck) — quantização do canal COMUM (ADR-016 manifesto item 5, canonizado 2026-07-15)

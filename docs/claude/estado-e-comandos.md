@@ -50,6 +50,7 @@ Espelho local do CI, opcional, porque o portão é o CI (L-35 global): `sh tools
 
 - O resultado de cada execução fica em `~/.claude/state/tdd-guard/<hash16>/last-run.json` e em `/var/tmp/gusworld-tdd/<hash16>/last.log`.
 - Os testes de `tools/tdd/` rodam com `bash tools/tdd/test/run_in_container.sh`. A variável `GUSWORLD_TEST_PIDS` só aperta o teto de pids desse contêiner, nunca o afrouxa.
+- **Fatia que só formata código:** a formatação sai por `clang-format -i` no terminal, porque o guard barra a reescrita de produção com a suíte toda verde; depois, `bash tools/tdd/run_suite.sh` roda uma vez no contêiner do guard, com o arquivo já no byte final, e o commit só sai com saída 0 (verde). Regra geral do líder de 23/12/2026, que estende o fluxo de 21/11/2026 (`docs/decisoes-do-lider.md`).
 
 ### Conferência de tag contra a versão
 
