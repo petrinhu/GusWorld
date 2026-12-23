@@ -108,6 +108,14 @@ add_test(NAME harness_selftest_empty_registry_fails
 # MSVC prints "warning C4100" for the unused parameter, and with /WX it adds
 # "error C2220" for the promoted warning.
 # Measured on the Windows job of run 44737723604.
+#
+# Declared limits of this gate:
+#   - The sub-build uses the default generator of its platform, not the parent's (no
+#     -G is passed). Without the build tool it needs, the needles go missing and the
+#     red case fails loudly; it never turns green by mistake.
+#   - The gate proves gusworld_apply_compile_options, not that every target calls it.
+#     Today every target of the tree calls it. A review that adds a target checks the
+#     call on that target, because no test catches a target that skips it.
 if(GUSWORLD_WERROR)
   set(werror_fixture_dir ${CMAKE_CURRENT_SOURCE_DIR}/fixtures/werror)
   set(expect_build_script ${CMAKE_CURRENT_SOURCE_DIR}/cmake/expect_build.cmake)

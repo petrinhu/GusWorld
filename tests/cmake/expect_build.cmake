@@ -87,9 +87,14 @@ endif()
 
 file(REMOVE_RECURSE "${BUILD_DIR}")
 
+# The needles are compiler text, so the machine's environment must not reach it: GCC
+# ships its diagnostics translated into many languages, and a forced color setting
+# breaks the needles with escape codes. Both children run with LC_ALL=C, and the
+# configure turns color diagnostics off. "cmake -E env" is used because the
+# ENVIRONMENT option of execute_process needs a newer CMake than the project floor.
 execute_process(
-  COMMAND "${CMAKE_COMMAND}" -S "${SOURCE_DIR}" -B "${BUILD_DIR}"
-    "-DGUSWORLD_WERROR=${WERROR}" ${compiler_args}
+  COMMAND "${CMAKE_COMMAND}" -E env LC_ALL=C "${CMAKE_COMMAND}" -S "${SOURCE_DIR}" -B "${BUILD_DIR}"
+    "-DGUSWORLD_WERROR=${WERROR}" -DCMAKE_COLOR_DIAGNOSTICS=OFF ${compiler_args}
   RESULT_VARIABLE configure_rc
   OUTPUT_VARIABLE configure_out
   ERROR_VARIABLE configure_err
@@ -101,7 +106,7 @@ if(NOT "${configure_rc}" STREQUAL "0")
 endif()
 
 execute_process(
-  COMMAND "${CMAKE_COMMAND}" --build "${BUILD_DIR}"
+  COMMAND "${CMAKE_COMMAND}" -E env LC_ALL=C "${CMAKE_COMMAND}" --build "${BUILD_DIR}"
   RESULT_VARIABLE build_rc
   OUTPUT_VARIABLE build_out
   ERROR_VARIABLE build_err

@@ -1,13 +1,13 @@
 # SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
-# Portao da LEI ZERO no CI. O gancho pre-commit morde na maquina de quem
-# commita; este morde no servidor, para quem commitou sem o gancho instalado.
+# LEI ZERO gate in CI. The pre-commit hook bites on the committer's machine; this one
+# bites on the server, for whoever committed without the hook installed.
 #
-# ATENCAO, para ninguem confundir: este NAO e o CI do projeto. As cinco
-# plataformas com nove entradas estao todas na matriz do CI de build (itens C4a
-# e C4b1 a C4b5). Este workflow existe antes dela porque a LEI ZERO se verifica em TEXTO, sem
-# compilar nada -- e o unico portao que pode valer antes de existir build.
+# NOTE, so nobody mixes them up: this is NOT the project's CI. The five platforms, with
+# nine entries, are all in the build CI matrix (items C4a and C4b1 to C4b5). This
+# workflow predates that matrix because LEI ZERO is checked on TEXT, without compiling
+# anything, so it was the only gate that could run before a build existed.
 name: LEI ZERO
 
 on:
@@ -25,13 +25,13 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          # Precisa do historico para comparar o que o push ACRESCENTA.
+          # Needs the history to compare what the push ADDS.
           fetch-depth: 0
 
       - name: Regressao — o que este push acrescenta
-        # Morde primeiro o DIFF: bloqueia nome proibido NOVO mesmo enquanto a
-        # divida antiga ainda esta sendo removida. Sem isto, o portao travaria
-        # ate os proprios commits que fazem a limpeza.
+        # Bites the DIFF first: it blocks a NEW forbidden name even while the old
+        # debt is still being removed. Without this, the gate would block even the
+        # commits that do the cleanup.
         run: |
           set -eu
           base="${{ github.event.pull_request.base.sha || github.event.before }}"
@@ -42,7 +42,7 @@ jobs:
           python3 tools/security/lei_zero_guard.py --range "$base HEAD"
 
       - name: Divida — a arvore inteira
-        # Morde a arvore. Enquanto houver violacao antiga, este passo e
-        # VERMELHO de proposito: e a verdade sobre o corpus, e a GW-32 nao
-        # deixa pushar com CI vermelho.
+        # Bites the whole tree. While an old violation remains, this step is RED on
+        # purpose: it is the truth about the corpus, and GW-32 treats a red remote
+        # check as a block on what comes after.
         run: python3 tools/security/lei_zero_guard.py
