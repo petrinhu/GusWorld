@@ -2748,3 +2748,12 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Histórico do git: **não reescrever**.
 - Aviso à sessão do livro sobre a decisão de um verbete: **aviso genérico** no bus, que aponta para este log.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 10:38 -0300 | Como o líder quer decidir a fila
+- Combate (D78, D79, D80), design (D71 a D73, D75 a D77) e economia (D66): **um a um**, sem ratificação em bloco.
+- Fala da Inácia (D52) e textos vazios (D19a): **o C-level decide e depois mostra ao líder para aprovar**.
+- ADR-005 (licença antiga, marcada como superada): **manter intacta** (resposta dada pela sessão de gerência).
+- Decidiu: o líder.
