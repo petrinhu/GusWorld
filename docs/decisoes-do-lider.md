@@ -2794,3 +2794,34 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 11: a Área faraday **mantém a vaga de carta**.
 - 12: a dungeon do arco do Tusk é um **bolsão na Zona #2**, sob a Torre Mater, sem tranca; o total de 13 se mantém.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 10:58 -0300 | Economia (D66), perguntas 13 a 16
+- 13: M1 e M3 nas vagas dos Ferrovelhos, M2 na Zona, **dentro dos 21**, com o gancho da filial de fachada.
+- 14: o lugar secreto da área das Catedrais **não é** o Pátio; fica por escrever e o 55 se mantém.
+- 15: as 25 coisas sem linha no orçamento decidem-se **caso a caso**.
+- 16: a Biblioteca Cintilante fica na **Selve Profunda**, com um nível aberto (1 sala).
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 10:59 -0300 | Economia (D66), perguntas 17 a 20, e uma ordem
+- 17: a Praça da Compilação fica **nos Distritos no mapa** e segue centro cívico do Núcleo na história.
+- 18: o Gambito mora **nos dois lugares**, com papéis diferentes.
+- 19: o Euler **ganha interior na superfície** (os textos seguem com 20 interiores).
+- 20: a linha do Subsolo passa a falar em **três** áreas secretas.
+- Ordem, verbatim: "Decisoes que tenham a ver com pedidos de gus dragon mande a ele pelo bus."
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:00 -0300 | Economia 21 e 22, combate 1 e 2
+- Economia 21: o Pelicano Branco fica nos **dois** registros, com a nota nova na linha 56 do PLACES.md **aprovada**.
+- Economia 22: a Orla Recursiva é **área própria**.
+- Combate 1 (D78 e D79): vale o **ADR-028**; o combat.md é reescrito por ele, com os eventos de fim de rodada e de disparo da torre.
+- Combate 2 (D79): a conta do dano usa **só inteiros**.
+- Decidiu: o líder.
