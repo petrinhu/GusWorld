@@ -3655,3 +3655,23 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Os dois saques entram na linha do tempo, com a ata.
 - As três versões da morte do mestre valem.
 - Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 15:53 -0300 | Ratificação H1-35 a H1-38
+- Laboratório soterrado.
+- A fala do Dante fica como pista.
+- Carta máxima: lenda e verdade.
+- **Catedrais: igualar; todas as contas dizem duas perdidas** (contra a recomendada). Com a Submersa como sexta, a contagem de catedrais precisa ser revista.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:55 -0300 | Ratificação H1-39, H2-01 a H2-03
+- Cartaz da Iara: mistério.
+- Tese, banca e datas da era aprovadas.
+- Vilão com 47 anos, contratado, não fundador.
+- Datas de Davi, Cúpula e contenção aprovadas.
+- Decidiu: o líder (todas as recomendadas).
