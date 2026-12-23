@@ -9,7 +9,7 @@
 ## 1. Regra de contagem
 
 - Este catálogo tem **1 entrada** por ora; 1 pertence à sequência de Fibonacci, o idioma numérico do projeto.
-- A contagem é própria e independente das outras três, que não mudam (decisão do líder de 22/12/2026): os oito ingredientes de comida (`comidas-ingredientes-craft.md` §5.5.2, canon pessoal sob a GW-16), os dezoito ingredientes do sistema de Poções e Implantes (`economia.md` §7.8, linha 391) e os materiais da bateria caseira (§4).
+- A contagem é própria e independente das outras três, que não mudam (decisão do líder de 22/12/2026): os oito ingredientes de comida (`comidas-ingredientes-craft.md` §5.5.2, canon pessoal sob a GW-16), os dezoito ingredientes do sistema de Poções e Implantes (`economia.md` §7.8, linha 391) e os materiais da bateria caseira (`cartas-hardware-pirataria-energia.md`, seção "Bateria de baixa qualidade (craftada...)", linhas 582 e 600).
 - Uma segunda entrada exige decisão própria do líder; nenhuma nasce por analogia com a primeira.
 
 ## 2. Papel de embrulho
