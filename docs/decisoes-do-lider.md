@@ -3598,3 +3598,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Animação na escada enxuta.
 - Tela-base 1920x1080 (substitui o 960x540 das telas, item 16).
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:44 -0300 | Lacunas das biografias
+- O grupo que expulsou Einstein era a casa antiga do vilão.
+- A casa confiscou os cadernos do Mises e a empresa do vilão os herdou sem saber.
+- Os títulos da narradora vêm de um acervo de antes da Queda; o líder confere a área cifrada.
+- A casa tem um selo sem nome.
+- Decidiu: o líder (todas as recomendadas).
