@@ -1492,3 +1492,152 @@ D-9. O primeiro Conjuro da Ada ([L03-4], sem edição)
 - Extra: risco 4 ganhou a medição de "plantar e desmontar no mesmo turno".
 - Conferência: travessões 61 (combat.md) e 4 (cartas) depois da edição; nenhum hunk no §11 nem no §16, porque combat.md não mudou.
 - Decidiu: bigtech:caetano-cto
+
+
+### 2026-12-23 00:13 -0300 | D-01: Sonja Murmúrio, a co-fundadora que se nomeou | a ratificar
+- Pergunta: a timeline dá a Sonja como co-fundadora do Cult Mirage (timeline:131 e :251), e CHARS:85 diz que ela se atribuiu a co-fundação, com uma primeira hierofante perdida em registro.
+- Opções: (1) a timeline passa a contar a versão da Companhia: a Sonja, segunda hierofante, se diz co-fundadora e os registros repetem, e a primeira hierofante fica sob um nome cerimonial nunca publicado (`era-2-boom-tecnico.md:187`); (2) trocar "co-fundadora" por "segunda hierofante" em todos os textos; (3) apagar a primeira hierofante.
+- Escolha: (1). Os gêmeos (factions:506, lore-bible:496, bestiário :389 e :536, mapas-timeline:499 e os deeps) ficam como estão: todos repetem a versão oficial da Companhia, que é o que o jogador ouve primeiro.
+- Gancho: todo documento chama a Sonja de co-fundadora, e nenhum diz com quem ela fundou.
+- Por quê: a opção (2) apaga a pista e custa oito arquivos; a (1) custa duas trocas e faz de oito textos coerentes uma mentira institucional que o jogador pode pegar, no mesmo desenho da "Era 2 em paz" (PZ-8).
+- Porta: mão dupla. Custo de reverter: duas trocas.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (CHARS:85, timeline:131 e :251, `era-2-boom-tecnico.md:187`).
+
+### 2026-12-23 00:13 -0300 | D-02: os saques de Atelaiá e de São Camilo entram na timeline | a ratificar
+- Pergunta: PLACES:37 e :39 dão a Atelaiá saqueada em -3 e a São Camilo em -8; a timeline não registra nenhum dos dois, usa a Atelaiá em -7, -0.5 e no Ato 2, e a tabela das festas ainda dá a São Camilo como "uso ativo primaz". O `demiurgo.md:85` deixou a mesma divergência para o líder.
+- Opções: (1) duas linhas novas na timeline. Em -8, o saque de um edifício já esvaziado, com o aviso anônimo e o nome que seguiu o acervo (aplica a "Sede exilada" do líder e a D-14 da folha 22). Em -3, o saque da Atelaiá, que quebra a irrigação e afoga o Pântano, com a Ordem voltando a usá-la depois para as Vigílias restritas, e uma ata que lista o que foi levado e não lista o que ficou; (2) só as duas datas, sem texto; (3) tirar o saque da Atelaiá.
+- Escolha: (1). A "Catedral Atelaiá reaberta" do X-23 (decisoes:409) é a reabertura da Era 2 (timeline -115, "Catedrais reabertas como sedes"), anterior ao saque, e por isso não contradiz a tabela do demiurgo.
+- Gancho: a Vigília de -0.5, em que a interferência da Sterling na câmara central mata o Aldebrando, acontece na catedral que a Sterling tinha saqueado três anos antes, e a ata do saque não diz o que os homens dela deixaram lá dentro.
+- Por quê: amarra o saque, a corrupção do Pântano (decisão do líder de 31/08/2026) e a morte do Aldebrando sem mudar nenhum fato, e a pista se cruza por datas que o jogador já tem.
+- Porta: mão dupla. Custo de reverter: duas linhas de tabela, três células e uma nota.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (PLACES:37 e :39, timeline:118, :173, :186 e :208, `02-selve-sombria.md:120`, decisoes:409, :601 e :746, folha 22 D-14).
+
+### 2026-12-23 00:13 -0300 | D-03: os aniversários das catedrais | a ratificar
+- Pergunta: tradicoes:30 diz "5 ativas, 5 datas"; tradicoes:270 diz "3 ativas + 2 saqueadas, 4 datas"; a São Vargas aparece reocupada (:278) e vazia no aniversário (:287).
+- Opções: (1) as duas contagens passam a dizer o que o canon de hoje diz, 5 conhecidas e 4 datas, com só a Quarta e a Quinta livres do saque, e a São Vargas reocupada em parte durante o ano é esvaziada na véspera do aniversário, sem ata que diga desde quando nem por quê; (2) acertar só os números; (3) tirar a reocupação.
+- Escolha: (1).
+- Gancho: a Ordem esvazia uma vez por ano a catedral onde nenhum noviço pode dormir, e a proibição e o esvaziamento nunca aparecem no mesmo papel.
+- Por quê: a reocupação, o segundo mestre sumido catorze dias depois e a proibição do noviço já são canon (decisoes:629, B); a opção (1) só põe o ritual em cima deles.
+- Porta: mão dupla. Custo de reverter: três trocas.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (tradicoes:30, :270, :278, :287; decisoes:629).
+
+### 2026-12-23 00:13 -0300 | D-04: o Hilário Tepenkov morreu três vezes | a ratificar
+- Pergunta: a placa do pátio diz que o Hilário "segurou a engrenagem até o fim" (`03-catedrais-neo-sylvania.md:47`); o Bento diz "Ele caiu carregando-me" (vozes-party:559); a timeline:173 diz que o Bento sobreviveu "por sair ao alcance do escudo" do Velhusto. E o pátio memorial fica nas Catedrais, longe da Atelaiá, onde ele morreu.
+- Opções: (1) as três versões valem, cada uma conta o pedaço que viu: ele segurou a engrenagem, depois carregou o Bento, caiu antes do escudo, e o menino fez sozinho o último trecho; nenhum texto junta as três, e a timeline passa a admitir que o registro da Ordem não diz como o Bento chegou ao escudo; o design do pátio diz que é memorial longe do lugar da morte; (2) escolher uma versão e corrigir as outras duas; (3) mudar a fala do Bento.
+- Escolha: (1). A fala do Bento, revisada pelo líder em 18/07/2026, não muda.
+- Gancho: a Ordem honra o gesto que viu de longe; o Bento guarda o que só ele viveu; o jogador que juntar a placa, a fala e a timeline sabe mais do que a Ordem.
+- Por quê: nenhuma das três contradiz as outras se forem pedaços da mesma noite, e esconder a pista em detalhe de cenário é a técnica de pista justa que as folhas anteriores já usaram.
+- Porta: mão dupla. Custo de reverter: duas trocas.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (as três linhas citadas; PZ-9, decisoes:346).
+
+### 2026-12-23 00:13 -0300 | D-05: a Penedo dirigiu três anos sem título | a ratificar
+- Pergunta: timeline:178 a faz Diretora desde a criação do departamento, em -4, "subordinada direta de Sterling"; CHARS:98 e E-b1 a ratificam só depois do escape de -0.25, e a P-8 da folha 11 diz que até ali a Contenção respondia ao CTO.
+- Opções: (1) ela fica à frente desde -4, sem o título, respondendo ao CTO, e as duas falhas parciais caem num departamento sem diretora no papel; (2) só trocar a palavra "Diretora"; (3) mudar a data da ratificação.
+- Escolha: (1).
+- Gancho: nenhuma ata tem a quem culpar pelas falhas de -3 e de -1, e o título só chega depois da falha final: a medalha vem junto com a coleira (E-b1).
+- Por quê: tudo já é canon (SL-17, E-b1, P-8); a linha só passa a mostrar o desenho.
+- Porta: mão dupla. Custo de reverter: uma troca.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (CHARS:98, decisoes:338 e :385, folha 11 P-8).
+
+### 2026-12-23 00:13 -0300 | D-06: a banca de -25 tinha duas cadeiras vazias | a ratificar
+- Pergunta: timeline:149 diz "Rejeitado pela academia C-Arcane"; CHARS:51, PLACES:120 e a SL-11 põem a rejeição na banca da Faculdade de Engenharia Recursiva, no Salão 3.
+- Opções: (1) a linha nomeia a banca, por unanimidade, em nome da academia, com cinco convocados e três presentes, e diz que a ata não explica as duas faltas; (2) só trocar a instituição.
+- Escolha: (1). A linha não nomeia nenhum examinador.
+- Gancho: dois convocados não foram à defesa que mudou o mundo, e ninguém registrou por quê.
+- Por quê: os números já estão na SL-11; a falta sem explicação é ausência de informação, não fato novo.
+- Porta: mão dupla. Custo de reverter: uma troca.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (decisoes:334 e :363, CHARS:51, PLACES:120).
+
+### 2026-12-23 00:13 -0300 | D-07: a Festa da Compilação chega vinte e um dias antes do equinócio | a ratificar
+- Pergunta: timeline:19 chama o 1º de setembro de "equinócio reverso local", e o mesmo calendário põe o equinócio de outono em 21 de março e o solstício de inverno em 22 de junho.
+- Opções: (1) a data fica, o calendário a chama de equinócio, e o equinócio do céu chega vinte e um dias depois, sem almanaque que explique; (2) mudar a festa para 22 de setembro (mexe na Selagem de 89 dias que começa em 1º de setembro, D-1 da folha 21); (3) tirar a palavra "equinócio".
+- Escolha: (1).
+- Gancho: a cidade festeja a primeira linha num dia que não é o que ela diz, e isso cruza com o Lin Tórun, que conta a primeira linha a partir de outra data (folha 21, D-8), e com a Praça do Compilador, no singular (D-08).
+- Por quê: vinte e um é Fibonacci, a data e a Selagem ficam intactas, e o erro do calendário vira pista.
+- Porta: mão dupla. Custo de reverter: uma troca.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (timeline:17 a :22, tradicoes:19 e :21).
+
+### 2026-12-23 00:13 -0300 | D-08: a Praça do Compilador honra um só | a ratificar
+- Pergunta: dois achados dizem que a "Praça do Compilador" das vielas contradiz a Praça da Compilação do Núcleo.
+- Opções: (1) não há contradição, são duas praças, e a da Periferia ganha uma frase: o Núcleo festeja a Compilação, o ato, e guarda a placa dos quatro engenheiros; a Periferia dá à praça o nome de um Compilador, no singular, e a placa do chafariz agradece à linha, não a quem a escreveu; (2) só registrar o falso.
+- Escolha: (1). A linha de PLACES vai ao ok (O-3).
+- Gancho: quem é o Compilador da Periferia, se a placa oficial tem quatro nomes?
+- Por quê: o canon da Periferia já existe (`06-periferia.md` §2.3, F067); a frase só aponta para a diferença que já está lá.
+- Porta: mão dupla. Custo de reverter: apagar uma frase.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (`06-periferia.md:48-50`, PLACES:78 e :120, foreshadowing F067).
+
+### 2026-12-23 00:13 -0300 | D-09: o Newton é o único da Era 2 entre as pedras da Era 1 | a ratificar
+- Pergunta: o vitral §9 põe o Newton no campus "de ciência sagrada da Era 1", e CHARS:268 o dá como da Era 2.
+- Opções: (1) é de propósito: Bruno, Dee e Pythagoras são da Era 1, e o Newton é o único mestre da Era 2 no campus, porque o segundo caderno dele apostava que a notação da Era 1 e a física da Era 2 são a mesma gramática; (2) tirar o Newton da lista.
+- Escolha: (1), e "Pitágoras" vira "Pythagoras", como em CHARS:275.
+- Gancho: o mestre que guardou em segredo a hipótese de que as duas eras falam a mesma língua escolheu deixar o eco entre as pedras da outra era.
+- Por quê: o lugar é decisão de 12/07/2026 (X-23) e a motivação já está no deep (`mestre-fis-02-newton.md:43`).
+- Porta: mão dupla. Custo de reverter: uma troca.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (CHARS:268 e :275, decisoes:409, `mundo-topologia.md:367`, `mestre-fis-02-newton.md:43`).
+
+### 2026-12-23 00:13 -0300 | D-10: o toca-discos foi apreendido, e ninguém sabe para onde foi | a ratificar
+- Pergunta: o `06-zona-silencio-acustico.md` diz "destruído aos 8 anos"; o líder decidiu em 22/12 que ela tinha 4 anos e que o toca-discos foi apreendido.
+- Opções: (1) aplicar a decisão e acrescentar que a família não sabe para onde ele foi depois do termo de apreensão; (2) só aplicar a decisão.
+- Escolha: (1).
+- Gancho: o objeto que a Linda quer vingar pode ainda existir num depósito da FIR.
+- Por quê: o termo de apreensão já é canon (timeline:171) e não diz destino; a frase afirma só a ignorância da família.
+- Porta: mão dupla. Custo de reverter: duas trocas.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (`linda-siren-respostas.md:425` e `:432`, CHARS:31, timeline:171).
+
+### 2026-12-23 00:13 -0300 | D-11: o laboratório sobreviveu à explosão que matou o Davi | a ratificar
+- Pergunta: o subsolo:99-101 diz que o laboratório FIR "continua existindo, inteiro", como payoff da Subestação 7, e PLACES:88 dá a Subestação 7 como destruída.
+- Opções: (1) a explosão de -5 derrubou a subestação e deixou o laboratório inteiro sob os escombros, e o laudo da FIR fala de acidente e não fala de porta; (2) mudar o laboratório de lugar.
+- Escolha: (1). Vale qualquer que seja a resposta da Q-3, porque o trecho fala da metade dos Dutos.
+- Gancho: o Davi documentava irregularidades da FIR (timeline:157); a explosão que o matou enterrou a porta, e o arco de retorno do Cauã a desenterra.
+- Por quê: junta o "alvo deliberado" do Ouro ao laboratório que o próprio Cauã reencontra, sem novo fato além do que o laudo não diz.
+- Porta: mão dupla. Custo de reverter: uma troca.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (PLACES:88, timeline:157, gus-abertura:356, subsolo:98-105).
+
+### 2026-12-23 00:13 -0300 | D-12: o Dante sabe demais sobre os discursos do Vorto | a ratificar
+- Pergunta: a fala "ele copia e cola desde -15" (tradicoes:227) é de um menino nascido em -13.
+- Opções: (1) a fala fica e vira pista: discursos de antes de ele nascer só se conhecem pelo arquivo interno da FIR; (2) trocar a data da fala.
+- Escolha: (1), com uma frase na seção "No jogo", que já chama o comentário de foreshadow.
+- Gancho: o jogador atento pergunta como o Dante sabe, muito antes do reveal.
+- Por quê: a fala do Dante fica intacta e o foreshadow já existe (tradicoes:241); a frase só aponta onde olhar, sem acelerar o desenho de degradação do Dante.
+- Porta: mão dupla. Custo de reverter: apagar uma frase.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (tradicoes:227 e :241, timeline:163).
+
+### 2026-12-23 00:13 -0300 | D-13: os seis arcos do Ato 2 | a ratificar
+- Pergunta: timeline:204 diz "seis arcos companion em ordem livre"; a decisão do criador de 12/07/2026 (gus-abertura:356 e :360) faz o Cauã fixo como #1 e dá ao Ato 2 cinco recrutamentos e um aprofundamento.
+- Opções: só alinhar, porque a decisão é do criador.
+- Escolha: a linha passa a dizer cinco recrutamentos em ordem livre e o retorno do Cauã aos Dutos.
+- Gancho: nenhum de propósito.
+- Porta: mão dupla. Custo de reverter: uma troca.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno.
+
+### 2026-12-23 00:13 -0300 | D-14: "contemporânea" na Selagem de -78 | a ratificar
+- Pergunta: timeline:123 lista "Felícia → contemporânea", e a regra do líder (22/12 23:21) diz que a 5ª geração é a Cassandra e que o título está fora do sangue.
+- Escolha: "contemporânea" vira o nome da Cassandra. O gêmeo em CHARS:230 vai ao ok (O-1).
+- Porta: mão dupla. Custo de reverter: uma troca.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, decisoes:732.
+
+### 2026-12-23 00:13 -0300 | D-15: a queda de Neo-Sylvania no registro do brainstorm | a ratificar
+- Pergunta: brainstorm:19 e :20 dão o colapso em "~-820", e a timeline põe em -820 a Anomalia Primeira, em -800 o encapsulamento e em -700 o colapso.
+- Opções: (1) a mesma leitura que o líder aprovou para a sinopse (folha 21, O-1): a queda abre em -820 e fecha em -700, e o registro não diz em qual das duas noites antigas, -820 ou -800, o ritual aconteceu; (2) trocar "-820" por "-700".
+- Escolha: (1).
+- Gancho: a Ordem acha que a Anomalia Primeira foi o primeiro sinal do Patch-Zero; a camada funda do mito pode pôr ali o ritual, ou no encapsulamento de vinte anos depois, e nenhum texto decide.
+- Porta: mão dupla. Custo de reverter: duas trocas.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (timeline:87 a :91, folha 21 O-1, brainstorm:15).
+
+---
+
