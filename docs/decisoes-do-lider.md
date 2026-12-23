@@ -3119,3 +3119,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 13: a **recarga fica mais cara**, 8 créditos de base, depois da folha de orçamento.
 - 14: a ordem das ondas fica; a folha fica pronta antes do código da economia, os números moram em tabela e o que se congela são as regras.
 - Decidiu: o líder (torre: Gus Dragon).
+
+---
+
+
+### 2026-12-23 12:09 -0300 | Revisão da história, pontos 1 a 4
+- 1: **virada**: Sterling cai na Cúpula, revela-se que o Patch-Zero o restaurou, a arena vira floresta e a última luta é contra o Patch-Zero, com os cinco.
+- 4: o jogo é **a partir de 12 anos**.
+- 3: o Dante **morre fora de cena**, de forma estilizada, e a palavra "executar" sai.
+- 2: a Vitória do Dragão é ajustada e ecoa: o fogo sai quando o Gus decifra a fechadura, o grupo fica em cena, a expressão é de decisão; nos outros caminhos o dragão olha e não vem.
+- Decidiu: o líder.
