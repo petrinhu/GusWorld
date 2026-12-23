@@ -3258,3 +3258,11 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - G1-03: ratificadas as duas pistas (olho errado e foto com os Vance).
 - G1-04: ratificado: o aparelho grava desde o primeiro dia e o sinal da abertura vem de força mais antiga.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:43 -0300 | Ratificação uma a uma, G1-05 a G2-06
+- Ratificados como recomendados: G1-05 (dono reconhece o cordão), G1-06 (Gus conta, com a chave), G2-02 (conhecem-se na abertura), G2-03 (Cauã substitui), G2-04 (código na entrada do Bento), G2-05 (vilão sério), G2-06 (o Gus acha a quarta placa).
+- G2-01: **o Seu Bertoldo observava** o menino do xadrez e nunca se mostrou.
+- Decidiu: o líder.
