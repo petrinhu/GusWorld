@@ -3714,3 +3714,19 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 16:00 -0300 | Ratificação H2-19 a H2-21
 - Objetos da Linda, citação sem fonte e duas "Noites Caladas": aprovados.
 - Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 16:01 -0300 | Ratificação H2-22 a H2-26
+- "Estação" é ano; faculdade honesta; datas da Filomena aprovadas.
+- **O sumiço do Bartolo é ligado à empresa no texto** (contra a recomendada).
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 16:02 -0300 | Ratificação H2-27 a H2-29
+- Famílias fundadoras: oito (o cordão de vinte e uma é outra conta).
+- Tavus-Eco e a ordem dos mestres; era e mapa; Faraday recusou a cadeira.
+- Decidiu: o líder.
