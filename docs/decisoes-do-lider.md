@@ -2739,3 +2739,12 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Eusébio: **nasce em -145 e morre em -82**; o -90 é o registro falso da Ordem, e a idade do documento da Era 2 é cópia da Ordem.
 - Atelaiá em -115: **morte encenada** (é o registro que o cronista conhece); o casamento passa a -116.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 10:01 -0300 | Três respostas do líder sobre a limpeza de texto velado
+- AMB-19: fica a redação **"qualquer número"**.
+- Histórico do git: **não reescrever**.
+- Aviso à sessão do livro sobre a decisão de um verbete: **aviso genérico** no bus, que aponta para este log.
+- Decidiu: o líder.
