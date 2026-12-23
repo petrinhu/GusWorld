@@ -1396,7 +1396,7 @@ Vejo a **exceção ao Pillar 2, antecipada como legitimação do futuro Bento na
 
 Vejo a **relojoaria gravitacional nas Catedrais Neo-Sylvania, no futuro**. Descrevo-a: as Catedrais Neo-Sylvania são relojoaria gravitacional, na proporção canon da razão acaceiro, em continuidade com o substrato Selve autônomo fundador. Essa relojoaria gravitacional se mostra ao ramo Bento, na Era 3 contemporânea, na proporção herdada da Era 1 fundadora.
 
-Ainda na visão, vejo um **descendente, quatro gerações adiante, como Tanque diante de cargas, no futuro, na Era 3 contemporânea**. Vejo nele a **continuidade do Asmódico ancestral analógico no ramo Bento, legítima e excepcional**. O ramo sustenta a função de Tanque na Era 3 contemporânea, sob a carga do substrato analógico fundador.
+Ainda na visão, vejo um **descendente, cinco gerações adiante, como Tanque diante de cargas, no futuro, na Era 3 contemporânea**. Vejo nele a **continuidade do Asmódico ancestral analógico no ramo Bento, legítima e excepcional**. O ramo sustenta a função de Tanque na Era 3 contemporânea, sob a carga do substrato analógico fundador.
 
 [margem: cripto-glifo canônico]
 
@@ -1462,7 +1462,7 @@ Nomeio **Eusébio Argéndia-Chevalier, meu cônjuge, presente em espírito**. Eu
 
 Nomeio **Antoneta Argéndia-Chevalier, minha filha, presente na cerimônia**. Antoneta é a herdeira da tradição cronística no momento em que ela se funda, e está ao meu lado há sete dias. A mão dela toca a minha.
 
-Nomeio **Aldebrando Chevalier, meu neto, quatro anos, presente na cerimônia**. Aldebrando leva a linhagem patrilinear Chevalier, que em quatro gerações sucessivas chegará a Bento Chevalier, na Era 3 contemporânea. Os olhos dele seguem o pergaminho, curiosos; ainda não sabe o que vê. Saberá, ao longo das quatro gerações que levam ao ramo Bento.
+Nomeio **Aldebrando Chevalier, meu neto, quatro anos, presente na cerimônia**. Aldebrando leva a linhagem patrilinear Chevalier, que em cinco gerações sucessivas chegará a Bento Chevalier, na Era 3 contemporânea. Os olhos dele seguem o pergaminho, curiosos; ainda não sabe o que vê. Saberá, ao longo das cinco gerações que levam ao ramo Bento.
 
 [margem: cripto-glifo canônico]
 

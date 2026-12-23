@@ -2825,3 +2825,73 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Combate 1 (D78 e D79): vale o **ADR-028**; o combat.md é reescrito por ele, com os eventos de fim de rodada e de disparo da torre.
 - Combate 2 (D79): a conta do dano usa **só inteiros**.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:02 -0300 | Combate 3 a 6 (D78)
+- 3: cada regra devolve **estado novo** (cópia). Aprovado.
+- 4: a lista de cartas, itens e inimigos é carregada uma vez e só lida. Aprovado.
+- 5: o save **guarda também dados de apoio**, para carregar mais rápido (não a recomendada). A luta em andamento segue fora.
+- 6: nenhum código se apaga nem se reaproveita; um conversor de save por versão. Aprovado.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:03 -0300 | Combate 7 a 10 (D78)
+- 7: estados iguais quando o arquivo de save é igual, byte por byte. Aprovado.
+- 8: comando errado vira recusa, dado estragado volta como erro, defeito interno para o jogo em toda versão. Aprovado.
+- 9: testes de regra sobre lista fixa de sementes. Aprovado.
+- 10: sem meta de desempenho antes de cena jogável. Aprovado.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:04 -0300 | Combate 11 a 14 (D78 e D80)
+- 11: ferramentas de depuração em programa separado. Aprovado.
+- 12: a torre do Dante age **como um personagem**, com turno e vida, e pode ser mirada (não a recomendada).
+- 13: o elite cair só por carta é **de propósito**; a medição usa um robô que joga carta.
+- 14: as regras da simulação **não são assinadas ainda**.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:05 -0300 | Combate 17, 18 e 20, design 1
+- Combate 17: o Firewall **é do Dante**.
+- Combate 18: o Gus **não** usa as cartas do Dante.
+- Combate 20: escudos **somam**; o risco é medido na simulação.
+- Design 1 (D71): **só o quarto do Gus** entra na primeira fatia.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:06 -0300 | Design 2 a 5 (D71 e D72)
+- 2: a luta da fatia é contra o **Sentinela-Bit**, medido para dupla.
+- 3: **perguntar antes ao GlintFx** se o leitor de mapa aceita o mapa tirado do pacote selado (pergunta enviada no bus).
+- 4: objetos do mapa (decisão do CTO de 07/12) **ratificados**.
+- 5: forma de o mapa entrar no jogo **ratificada**.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:07 -0300 | Design 6, 8 e 9, e uma pesquisa
+- 6: decisão do CTO sobre paredes **ratificada**.
+- 7: a duração da primeira luta aguarda pesquisa; o líder respondeu "busque na web".
+- 8: o jogo novo **pergunta** pelo modo sem pressa.
+- 9: a carta SUPER tem **espaço próprio**.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:09 -0300 | Dmitri, e design 10 a 12
+- Contradição das datas: Dmitri é filho de Antoneto (nascido por volta de -89) e a Ordem o **registra como filho de Aldebrando I** para cumprir a carta de -79. Mudança no CHARS.md aprovada.
+- 10: as cinco cartas comuns do Gus são o tamanho da mão, que cresce pela árvore e pelo equipamento.
+- 11: a estação Patch/Recompilação segue consertando e subindo nível.
+- 12: só os combos secretos ganham página escrita pelo Gus.
+- Decidiu: o líder.
