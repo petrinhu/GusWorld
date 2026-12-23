@@ -3319,3 +3319,11 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Regras gerais aprovadas: 2 (sem premiar gasto, dívida ou derrota), 3 (nenhuma impossível no modo sem pressa), 5 (história escondida), 6 (enigma escondido), 7 (nada se perde por uma fala).
 - Regras **não marcadas**: 1 (sem horas, dias ou repetição) e 4 (sem comparar jogadores).
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 13:07 -0300 | Conquistas, lotes 1 a 4
+- Lotes 1, 2 e 3 (já com regra, citadas sem regra, marcos da história): entram como sugerido.
+- Lote 4 (engraçadas): entram as 13; a da sexta-feira passa a se chamar **"Don't deploy on Friday!"**, sem tradução, em português e em inglês.
+- Decidiu: o líder.
