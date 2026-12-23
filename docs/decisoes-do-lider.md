@@ -3177,3 +3177,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 6 e 7 (quem faz os mapas): o líder pediu explicação melhor antes de decidir.
 - Resposta do GlintFx (12:20): sorteio começa já, em paralelo, sem data; mapa na posição W11a; consultas de mapa ainda não existem; imagem lê da memória; não há leitor de som.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:25 -0300 | Revisão técnica, pontos 7 a 9
+- 7: os mapas da primeira fatia **esperam o editor completo**, com janela.
+- 8: abrir já o mínimo de distribuição aos testadores: um arquivo compactado por sistema, sem instalador nem assinatura, pasta de save padrão e relato gravado ao fechar por defeito.
+- 9: o GlintFx vai **dentro do executável** do jogo (revoga a decisão de 25/08 de arquivo separado).
+- 6: o líder perguntou quais imagens antes de decidir.
+- Decidiu: o líder.
