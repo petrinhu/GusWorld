@@ -1448,3 +1448,47 @@ D-9. O primeiro Conjuro da Ada ([L03-4], sem edição)
 - Decidiu: CPO (autopilot)
 
 **D-160 (item 160 da fila; cap10:5, :23, :25, :1791, :1795; L07 linhas 51 e 52).** Pergunta: a cadeia tem três contagens (dez nomes, nove elos, oito ou sete gerações). Decisão do líder de 01/09: as três genealogias coexistem, e o sétimo elo da cadeia de sangue fica sem nome porque é a narradora. Escolha: as três continuam três objetos que não se reconciliam, como o líder quis, e cada uma passa a contar certo por dentro. Na cadeia de sangue (:1791), com a convenção de 22/12 (Atelaiá é a geração zero), Esmeralda passa a ser a primeira, Cassandra Yvanova a sexta, a narradora a sétima, sem nome, Bento a oitava e Beatriz a nona, o que bate com o sétimo elo sem nome da decisão de 01/09. Na cadeia institucional (:25), os dez nomes honoríficos ficam como estão, e a narradora entra nela pelo título, Verônica, de modo que a mesma pessoa aparece nas duas cadeias com dois nomes diferentes. A sucessão de ofício, as mãos que se tocaram (:1795), fica com as suas três gerações sobrepostas. Velhusto diz "sete" porque contava até a cronista terminal em exercício quando presidiu; Yuri, que veio depois, conta "oito" até a herdeira. Olímpia Cardoso e Cassandra Yvanova, figuras pré-Êxodo em CHARS:172 e :173, voltam na cadeia como nomes-título usados por cronistas posteriores (mecanismo 1). Gancho: o único nome que a cadeia guarda dela é o que não é dela, e a contagem denuncia de quando fala quem fala. Custo de reverter: baixo, porque são três trechos. Fica de fora: o espaçamento de oito gerações em ~115 anos (de -115 ao presente) e os outros achados de L07, que não são desta folha.
+
+### 2026-12-22 23:51 | Ordem entre o golpe e a descarga do `dante_desmonte`, inclusive em FALHA | a ratificar
+- Pergunta: o golpe resolve antes ou depois da descarga, e a descarga ocorre quando o canal do golpe é FALHA?
+- Opções: (1) lê a torre, golpe, descarga disparo a disparo, consumo; (2) descarga antes do golpe.
+- Escolha: opção 1, com checagem de fim de combate (§3) depois do golpe e depois de cada disparo; a descarga ocorre também em FALHA; imunidade não se aplica, porque a carta é `Universal`, sem Imune.
+- Por quê: a linha 112 já diz "resolve o próprio golpe ... e ... descarrega"; com o golpe antes, o consumo de sorteio da carta não depende da torre; a descarga não passa pelo sorteio, e a regra do líder não a condiciona ao acerto.
+- Porta: mão dupla
+- Custo de reverter: um trecho de texto (Motor).
+- Decidiu: bigtech:caetano-cto
+
+### 2026-12-22 23:51 | Escala do T5 na descarga | a ratificar
+- Pergunta: na descarga, cada disparo usa o multiplicador do seu número de ordem ou o da hora?
+- Opções: (1) número de ordem desde o plantio; (2) multiplicador da hora para todos.
+- Escolha: opção 1, que a linha 159 já fixa para o disparo; a linha 169 foi reescrita e tirou o "as duas contam rodada"; a pesada recém-plantada no T5 descarrega até 8 × (1 + 1 + 2 + 3) = 56 //PLAYTEST. O §18.4 de combat.md não foi editado (vale para todo Object e a torre ainda é proposta); a troca entrou na lista "O que muda no canon".
+- Por quê: preserva o total que a torre renderia rodada a rodada, sem regra nova.
+- Porta: mão dupla
+- Custo de reverter: dois trechos de texto.
+- Decidiu: bigtech:caetano-cto
+
+### 2026-12-22 23:51 | `tower_fired` na descarga | a ratificar
+- Pergunta: um evento por disparo ou um por descarga?
+- Opções: (1) um por disparo, N em sequência na mesma transição; (2) um agregado por descarga.
+- Escolha: opção 1, sem campo novo: "disparos restantes" descendo até zero já ordena os disparos.
+- Por quê: o dano varia por disparo no T5; um agregado pediria um segundo tipo de evento, e o §16 não muda.
+- Porta: mão dupla
+- Custo de reverter: um trecho de texto.
+- Decidiu: bigtech:caetano-cto
+
+### 2026-12-22 23:51 | Alvo morto antes da descarga | a ratificar
+- Pergunta: o que acontece com a descarga quando o golpe mata o alvo?
+- Escolha no escopo atual (um inimigo por luta): a checagem de fim de combate encerra a luta e a descarga não roda.
+- Com grupo de inimigos é escolha de produto (o jogador percebe se o Finalizador que mata desperdiça a rajada), registrada como item 10 da lista ao líder. Pergunta ao líder: "Na descarga do Finalizador, se o golpe mata o alvo e há outro inimigo vivo, os disparos restantes": (1) vão ao próximo inimigo a agir, pela regra do alvo da torre (Recomendado); (2) se perdem.
+- Porta: mão dupla
+- Custo de reverter: um trecho de texto.
+- Decidiu: bigtech:caetano-cto (escopo atual); líder (grupo)
+
+### 2026-12-22 23:51 | Desvios 1.1 a 1.4 da revisão | a ratificar
+- 1.1: `//PT` recolocado na linha 112.
+- 1.2: "via de dano fixo do disparo da torre" unificada na linha 112 e no Motor.
+- 1.3: decisão 9 registrada como decidida pelo líder na lista; item 10 novo (pergunta do alvo morto com grupo).
+- 1.4: não é desvio. Medido: `—` em combat.md 61 antes e depois do e45e219, 7 no rodapé nos dois; nenhum travessão novo; o rodapé não foi tocado.
+- Extra: risco 4 ganhou a medição de "plantar e desmontar no mesmo turno".
+- Conferência: travessões 61 (combat.md) e 4 (cartas) depois da edição; nenhum hunk no §11 nem no §16, porque combat.md não mudou.
+- Decidiu: bigtech:caetano-cto
