@@ -2757,3 +2757,40 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Fala da Inácia (D52) e textos vazios (D19a): **o C-level decide e depois mostra ao líder para aprovar**.
 - ADR-005 (licença antiga, marcada como superada): **manter intacta** (resposta dada pela sessão de gerência).
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 10:42 -0300 | Economia (D66), perguntas 1 a 4
+- 1: regras de contagem do orçamento **ratificadas**.
+- 2: tetos das 13 áreas e 13 dungeons **aceitos**, revistos quando houver mapa jogável.
+- 3: áreas e lugares secretos entram no orçamento, **teto 55 sem folga**.
+- 4: interiores dos mestres, ritual e Caverna dos Perdidos **contam** como salas e enigmas.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 10:52 -0300 | Contagem de gerações até o Bento
+- Dentro da ficção os textos **continuam contando cinco** gerações até o Bento, e nenhum texto explica a diferença; só os documentos de referência passam a seis (`docs/narrative/timeline.md`, `docs/narrative/lore-bible.md`, `docs/narrative/in-world-docs.md` e `CHARS.md`).
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 10:54 -0300 | Economia (D66), perguntas 5 a 8
+- 5: onde o canon pôs zero, **zero fica zero**.
+- 6: o Subsolo Vance tem **linha própria**; o Núcleo conta só a superfície.
+- 7: leitura **estrita** da maior dungeon: nenhuma outra passa de 5 salas.
+- 8: a régua vale **só por linha**.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 10:56 -0300 | Economia (D66), perguntas 9 a 12
+- 9: **não abrir** colunas novas no orçamento.
+- 10: **autorizado** um agente a abrir a parte cifrada da dungeon final e devolver **só números**.
+- 11: a Área faraday **mantém a vaga de carta**.
+- 12: a dungeon do arco do Tusk é um **bolsão na Zona #2**, sob a Torre Mater, sem tranca; o total de 13 se mantém.
+- Decidiu: o líder.

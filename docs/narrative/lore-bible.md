@@ -484,7 +484,7 @@ Hospital cobra crédito por cura rápida (Pillar 4 / hospital + economia). Cura 
 ### Era 2 (Compilador)
 
 - **-150**: Primeira linha C-Arcane compilada. Festa da Compilação anual ([[tradicoes-cultura]] §1).
-- **-115**: Asmódico codificado formalmente. **Mestre Atelaiá Chevalier** (ancestral direto Bento, 5 gerações antes) é codificador-mãe.
+- **-115**: Asmódico codificado formalmente. **Mestre Atelaiá Chevalier** (ancestral direto Bento, 6 gerações antes) é codificador-mãe.
 - **-110**: Óxido desenvolvido. **Engenheira-mãe Tamara Neumann** (ancestral direta da Linda, pelo lado do pai).
 - **-100**: Tomo da Pilha Sobrecarregada nasce. Documentação coletiva canônica.
 - **-95**: Pythia desenvolvida em parceria **Iremar Berenger + Anhuera Vanderbist** (ancestrais de Cauã e Jaci).
