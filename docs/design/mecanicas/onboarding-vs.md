@@ -48,7 +48,7 @@ O jogo guia sem travar. Nunca um modal "você precisa fazer X"; sempre o espaço
 
 ## 4. O 1º encontro como tutorial (luva-de-pelica)
 
-**Fronteira crítica (DA-1 canon 2026-06-03):** o combate-tutorial roteirizado é **só o Sentinela-Bit** (Trash; números em combat.md). O Daemon-Guard (Elite; números em combat.md) NÃO entra no tutorial: ele é o "degrau 2" logo após, o 1º combate de verdade. Encontro completo de 2 inimigos com TTK 3-5 turnos cada estoura o tempo do tutorial.
+**Fronteira crítica (DA-1 canon 2026-06-03):** o combate-tutorial roteirizado é **só o Sentinela-Bit** (Trash; números em combat.md). O Daemon-Guard (Elite; números em combat.md) NÃO entra no tutorial: ele vem logo após, como o 1º combate de verdade. Encontro completo de 2 inimigos com TTK 3-5 turnos cada estoura o tempo do tutorial.
 
 Roteiro do Sentinela-Bit como tutorial (ScriptedBrain, intent 100% legível, combat.md §13):
 
@@ -135,4 +135,4 @@ One-way doors ratificados pelo criador supremo.
 
 ---
 
-**Última revisão:** 22/12/2026, item `D71`: meta dos cinco minutos até a primeira dedução em casa, combate como meta secundária medida à parte e roteiro sem ensino de câmera, pela decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 48).
+**Última revisão:** 23/12/2026, item `D71`: meta dos cinco minutos até a primeira dedução em casa, combate como meta secundária medida à parte e roteiro sem ensino de câmera, pela decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 48).

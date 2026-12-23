@@ -33,7 +33,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 ## 3. Momento 1: o mercado (EE-23)
 
-**Onde:** Mercado da Sucata Honesta, gate de relacionamento **Friendly Inácia alto** (reaproveita o padrão de gate já usado em `CHARS.md` linha 104 para a sub-quest da Penha Lírio: mesmo NPC, mesmo tipo de gate, sub-quest distinta).
+**Onde:** Mercado da Sucata Honesta, gate de relacionamento **Friendly Inácia alto** (reaproveita o padrão de gate já usado em `CHARS.md`, na linha da Penha Lirio, para a sub-quest dela: mesmo NPC, mesmo tipo de gate, sub-quest distinta).
 
 **Loop de coleta:** ao interagir com vendedores do Mercado (Inácia incluída, e outros vendedores do mercado negro de `cartas-hardware...md` §14), o jogador pode **registrar** uma quantidade declarada (peças em estoque, unidades vendidas, lote recebido) no Diário: evento de domínio no mesmo espírito de `BestiaryEntryDocumented` (`docs/design/mecanicas/conquistas.md` §2.9), com o nome provisório `MarketNumberObserved(vendor_id, value)`. Nenhuma interface nova: o registro é uma linha de Diário, texto, não gráfico (§6).
 
@@ -101,4 +101,4 @@ Aplicado nesta mesma fatia (canon do líder, não invenção de agente): `CHARS.
 
 ---
 
-**Última revisão:** 2026-09-12. Canon do mecanismo, decisão do líder; margem de suspeito e prosa final continuam pendentes (§10.2, §10.3).
+**Última revisão:** 23/12/2026. Canon do mecanismo, decisão do líder; margem de suspeito e prosa final continuam pendentes (§10.2, §10.3).

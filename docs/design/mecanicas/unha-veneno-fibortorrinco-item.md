@@ -24,7 +24,7 @@ Dois objetos, um só documento, porque um não faz sentido sem o outro (GW-33 do
 |---|---|---|
 | 144 unhas frescas | 2 gotas | **sim, é a única receita que funciona no jogo** |
 | 72 unhas frescas | 1 gota | **não.** Metade do insumo não dá metade do produto: dá **zero**. Não existe receita de 72 unhas para 1 gota. |
-| 89 unhas frescas | 1 gota, isoladamente | só numa reação **sem receita definida**: desvantajosa e impraticável (89 unhas por 1 gota é uma taxa pior que 72 unhas por gota da receita de 144, e mesmo assim não existe como opção jogável, é a "conta que não fecha" que o líder citou para mostrar por que não compensa fracionar) |
+| 89 unhas frescas | nada no jogo; 1 gota só na conta teórica dos cronistas | **não.** Seria uma reação **sem receita definida**: desvantajosa e impraticável (89 unhas por 1 gota é uma taxa pior que 72 unhas por gota da receita de 144, e mesmo assim não existe como opção jogável, é a "conta que não fecha" que o líder citou para mostrar por que não compensa fracionar) |
 | qualquer quantia abaixo de 144 | nada | a reação simplesmente não dispara |
 
 **Leitura de design (a régua do time-lead, preservada aqui):** o jogador que reúne metade das unhas não leva metade do prêmio, leva nada. É essa "conta que não fecha" que dá identidade ao item, e é a razão de a missão (`missao-unhas-fibortorrinco.md`) pedir o lote inteiro de uma vez, não uma fração dele.

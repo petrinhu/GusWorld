@@ -1,6 +1,6 @@
 # MUNDO-TOPOLOGIA: as 13 áreas do grafo do mundo
 
-> **Status:** PROPOSTA (decisões do criador, brainstorm interativo 2026-07-12). Esqueleto estrutural; ecossistemas finos, tipos de dungeon e ordem de companions a brainstormar/detalhar depois.
+> **Status:** canon do líder nas partes decididas, com a data em cada seção (§4, §4.1, §4.2, §9); PROPOSTA nas partes marcadas "a ratificar" ou "a brainstormar".
 >
 > **Filtro de produção (dev solo, `feedback_solo_baixa_infra_escopo`):** todo número foi calibrado pra caber numa produção solo. O caro (dungeons feitas à mão) fica capado; o barato (lugares secretos pequenos, interiores) escala.
 >
@@ -317,7 +317,7 @@ Camada distinta das 13 dungeons (§4) e dos lugares secretos (§5): eventos ou e
 
 1. Os **19 interiores dos mestres do Codex** (§6, cada um com 1 puzzle + diálogo do Tavus-Eco); o vigésimo mestre, o Euler, não tem interior, porque a missão dele é a dungeon das vielas da Periferia.
 2. O **ritual do Núcleo Mandelbrot**, clímax do arco Jaci na Selve Profunda (`docs/narrative/deep/settings/08-selve-profunda.md` §4, "Climax na penetração ritual do Núcleo Mandelbrot"; sequência com a Kola-SG3-12262 fixada pelo líder em 05/09/2026, ver `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` §7). É um evento (a decisão de ending entre três rotas, Bronze/Prata/Ouro), não uma dungeon navegável: cabe no critério acima.
-3. A **Caverna dos Perdidos** (Selve Sombria, reveal do Dante; `PLACES.md:91`) (triagem D66 de 22/12/2026, a ratificar).
+3. A **Caverna dos Perdidos** (Selve Sombria, reveal do Dante; `PLACES.md:91`) (triagem D66 de 22/12/2026, ratificada pelo líder em 22/12/2026).
 4. A **Biblioteca Cintilante** (Selve Profunda, parada de um beat só da cadeia da Kola, onde o disco de ouro é autenticado; só o primeiro dos 3 níveis abre ao jogador, e os dois de baixo seguem selados; `PLACES.md:127`) (decisão do C-level de 22/12/2026, a ratificar).
 
 **Efeito no orçamento:** nenhum membro desta categoria consome slot do total fechado de 13 dungeons do §4. A Selve Profunda mantém o orçamento de 1 dungeon (a Kola-SG3-12262) intacto mesmo hospedando também o ritual do Núcleo Mandelbrot: as duas coisas grandes da área não competem pelo mesmo slot porque só uma delas é dungeon.

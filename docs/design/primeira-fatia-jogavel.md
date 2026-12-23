@@ -112,7 +112,7 @@ A janela, o laço principal, a entrada, o som e o desenho são do GlintFx, e a f
 | Tradução de marcação de tela, para a tela de luta, o registro de pistas e o menu de save | ainda não existe, e até lá nenhuma interface se escreve (GW-27) | pedido ao GlintFx: vai com o uso real quando a fatia esbarrar |
 | Gerador de sorteio, para a mira, a variância e o replay | ainda não existe e vem numa onda futura dele (`docs/decisoes-do-lider.md`, linha 44) | pedido ao GlintFx: respondido |
 | Selo do envelope do save | sem data (`E1`) | pedido ao GlintFx: respondido |
-| Sombra de sprite em tempo de execução, para a arte final | pedida em 01/09/2026, aceita lá como `R2D-SPRITE-SHADE`, sem data (`P6`) | pedido ao GlintFx: aceito |
+| Luz com volume sobre o sprite, para a arte final (a sombra no chão já existe na v0.12.0.2, resposta do GlintFx de 22/12/2026) | pedida em 01/09/2026, aceita lá como `R2D-SPRITE-SHADE`, sem data (`P6`) | pedido ao GlintFx: aceito |
 
 Cada pedido com o uso real da fatia vai pelo bus quando o código esbarrar na falta, nunca por antecipação (GW-07), e sem classificar prioridade.
 
@@ -160,12 +160,12 @@ Cada uma com a opção recomendada primeiro.
 1. **Recomendada:** só a porta de entrada dos Dutos, com a regra de intensidade fraca (`save-por-local.md` §1.2), e nenhum save na rua dos Distritos Inferiores. Ganho: um só lugar para onde se volta, e o teste da regra que só a dungeon de abertura tem. Custo: quem fecha o jogo antes de chegar aos Dutos recomeça a fatia.
 2. A porta dos Dutos mais o save livre da rua (`save-por-local.md` §1.1). Custo: mais um caminho de save a provar, e a fatia passa a ter mais de um ponto de save.
 
-**Pendência 5. O inimigo do primeiro combate.** O passo 8 fala num autômato corrompido, *"reusando o inimigo-autômato"*, sem statline. O único inimigo com HP e ataque medidos é o Sentinela-Bit (`combat.md`, linha 977), medido numa party de três, e a fatia luta em dupla. Pelo procedimento do CPO de 07/12 (linha 87 do índice), o `lead-game-designer` propõe os números como marcadores de playtest, o `data-scientist` mede por simulação e o líder ratifica cada statline.
+**Pendência 5. O inimigo do primeiro combate.** O passo 8 fala num autômato corrompido, *"reusando o inimigo-autômato"*, sem statline. O único inimigo com HP e ataque medidos é o Sentinela-Bit (`combat.md`, linha 1130), medido numa party de três, e a fatia luta em dupla. Pelo procedimento do CPO de 07/12 (linha 87 do índice), o `lead-game-designer` propõe os números como marcadores de playtest, o `data-scientist` mede por simulação e o líder ratifica cada statline.
 
 1. **Recomendada:** o autômato corrompido é o Sentinela-Bit com a ficção da missão, partindo dos números medidos e remedido para a dupla. Ganho: um inimigo só, com número já medido, e o Cauã (Elétrico) como dano natural contra ele (Cinético). Custo: reconciliar o nome e a ficção do Sentinela-Bit com os do autômato.
 2. Um inimigo novo, com statline própria proposta, medida e ratificada. Custo: mais um ciclo de medição antes da fatia.
 
-**Pendência 6. O catálogo de ambientes de combate.** `combat.md` §17, item 15 (linha 841), traz decisão do criador para o slice daquela seção: o catálogo completo, *"todos os ~15"* terrenos, mais climas e períodos, como dados. A decisão de 07/12 não fala de ambientes.
+**Pendência 6. O catálogo de ambientes de combate.** `combat.md` §17, item 15 (linha 968), traz decisão do criador para o slice daquela seção: o catálogo completo, *"todos os ~15"* terrenos, mais climas e períodos, como dados. A decisão de 07/12 não fala de ambientes.
 
 1. **Recomendada:** a fatia leva só o ambiente da arena dos Dutos, e o catálogo inteiro vem depois. Ganho: menos sistema que possa travar a fatia. Custo: o catálogo como dado chega mais tarde.
 2. Manter o catálogo inteiro como dado na fatia. Custo: construir e testar dados que a única luta da fatia não usa.
@@ -182,29 +182,26 @@ Cada uma com a opção recomendada primeiro.
 
 ## 12. Contradições registradas (GW-13)
 
-O alinhamento de cada documento é trabalho do `TODO.md`; esta tabela só registra o que a fatia expõe. Linhas medidas em 22/12/2026.
+O alinhamento de cada documento é trabalho do `TODO.md`; esta tabela só registra o que a fatia expõe. Linhas medidas em 23/12/2026.
 
 | Onde | O que diz | Contra |
 |---|---|---|
-| `docs/design/mecanicas/modos-morte.md:22` (§1), `docs/design/pillars.md:140` | a morte do Médio dispara com o Gus a 0 de HP | `docs/design/mecanicas/economia.md:128`: o modo seguro só em wipe real, com a party toda incapacitada (pendência 2) |
+| `docs/design/mecanicas/modos-morte.md:22` (§1), `docs/design/pillars.md:141` | a morte do Médio dispara com o Gus a 0 de HP | `docs/design/mecanicas/economia.md:128`: o modo seguro só em wipe real, com a party toda incapacitada (pendência 2) |
 | `PLACES.md` | não tem entrada para o Hospital | `docs/design/mecanicas/modos-morte.md:22` e `docs/design/mecanicas/economia.md` §3.3 acordam o Gus no Hospital (pendência 3) |
-| `docs/design/mecanicas/combat.md:841` | o slice leva o catálogo inteiro de ambientes, por decisão do criador | a decisão de 07/12 não traz ambientes (pendência 6) |
+| `docs/design/mecanicas/combat.md:968` | o slice leva o catálogo inteiro de ambientes, por decisão do criador | a decisão de 07/12 não traz ambientes (pendência 6) |
 | `PLACES.md:79` | a descida sul dos Distritos Inferiores vai ao portão da Periferia | `docs/design/gus-abertura.md:286`: a descida sul vai aos Dutos Infernais; a conferir se é a mesma descida |
 | `docs/design/gus-abertura.md` §13.5 (linhas 312 a 324) | descreve o enigma dos três circuitos sem a frase de guarda | a GW-38 manda repetir a frase em todo documento de enigma |
 | `docs/design/gus-abertura.md:290` | o título fala em sete passos | a tabela logo abaixo tem oito |
-| `docs/design/gus-abertura.md:52`, `docs/design/mecanicas/onboarding-vs.md:25` | ensinam controle de câmera, e o segundo manda orbitá-la | GW-26 e a decisão de 07/12 (linha 48 do índice) |
 | `docs/design/gus-abertura.md:171` | "o mundo aberto responde por dificuldade" | corte C-02 |
 | `docs/qa/playtest_plan_vs.md:97` | o teste não exige arte final | a decisão pede qualidade final |
 | `docs/qa/playtest_plan_vs.md:11`, `:31`, `:34`, `:57` | a métrica para no Sentinela-Bit e na primeira patrulha | a fatia não tem patrulha, e a meta dos cinco minutos de 07/12 conta até a primeira dedução em casa (`D71`; pendência 1) |
-| `docs/design/mecanicas/onboarding-vs.md:46`, `:122`; `docs/design/mecanicas/combat.md:962` a `:978` | luta-tutorial só com o Sentinela-Bit, o Daemon-Guard logo depois, e o encontro de referência com party de três | a fatia tem uma luta só, em dupla, contra o autômato corrompido (pendência 5) |
-| `docs/design/mecanicas/onboarding-vs.md:46`, `docs/design/mecanicas/knowledge-progression.md:131` | o Sentinela-Bit tem HP 55 | `docs/design/mecanicas/combat.md:977`: HP 33, medido |
+| `docs/design/mecanicas/onboarding-vs.md:51`, `:129`; `docs/design/mecanicas/combat.md:1101` a `:1131` | luta-tutorial só com o Sentinela-Bit, o Daemon-Guard logo depois, e o encontro de referência com party de três | a fatia tem uma luta só, em dupla, contra o autômato corrompido (pendência 5) |
 | `docs/design/mecanicas/core-loop-exploracao.md:27`, `docs/design/mecanicas/puzzle-gambito.md:38` | a área-cidade do VS tem um nó de cada tipo, com a patrulha do Gambito | a missão põe a luta nos Dutos e não tem patrulha |
 | `docs/design/mecanicas/stamina.md:15`, `:67` | a estamina entra no vertical slice | a decisão de 07/12 não traz estamina nem corrida |
 | `docs/design/mecanicas/economia.md:4` | economia mínima ativa no VS | a fatia não tem loja, e o crédito depende da pendência 3 |
 | `docs/design/gdd.md:109` | nos capítulos 1 e 2 o Gus está só | `docs/design/gus-abertura.md` §13.9: o Cauã é recrutado na abertura, e a primeira luta é em dupla |
-| `docs/design/pillars.md:275` | a revisão depois do VS pede cinco playtests externos | a decisão pede três testadores da família |
 | `docs/art/style-guide.md:221` | a sombra de sprite ainda aparece como pendente no GlintFx | o GlintFx respondeu em 22/12/2026 que a sombra no chão já existe na v0.12.0.2; só a luz com volume sobre o sprite espera, sem data (`R2D-SPRITE-SHADE`) |
 
 ---
 
-**Última revisão:** 22/12/2026. Página criada pelo item `D69`, a partir da decisão do líder de 07/12/2026 sobre a primeira fatia jogável.
+**Última revisão:** 23/12/2026. Página criada pelo item `D69`, a partir da decisão do líder de 07/12/2026 sobre a primeira fatia jogável.

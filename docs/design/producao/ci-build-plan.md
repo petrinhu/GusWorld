@@ -68,13 +68,14 @@ outra — o mesmo princípio que já impede o CachyOS de herdar o resultado do A
 
 ## Fase 3 — Reforço incremental de qualidade em CI
 
-Os quatro portões de qualidade já são lei (GODS_LAWS.md, GW-19) e se somam à matriz da
+Os cinco portões de qualidade já são lei (GODS_LAWS.md, GW-19) e se somam à matriz da
 Fase 0 de forma incremental, plugados um de cada vez, não como decisão em aberto:
 
 1. Zero aviso de compilação em todo commit.
 2. ASan e UBSan a cada fatia fechada, em build separado.
 3. Análise estática no CI.
-4. Scan de segredo no CI.
+4. Scan de segredo no CI, cobrindo também o histórico inteiro do controle de versão.
+5. Gate de mensagem de commit, que barra termo da lista cifrada, caminho de área cifrada, dado pessoal e credencial, e falha quando não consegue ler a chave.
 
 ---
 

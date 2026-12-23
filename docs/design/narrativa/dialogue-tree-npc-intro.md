@@ -80,7 +80,7 @@ Os 3 ramos de escolha (`n2a/b/c`) convergem todos para `n3_reconverge` (tronco c
 
 ## 6. Integração com Knowledge Progression + onboarding
 
-- **First-visit (degrau 1, onboarding §2):** o diálogo acontece ANTES do 1o Scan, na janela 0:45-1:30 (onboarding §7). Ele só APONTA o nó de lore; quem ensina Scan é a affordance + barra diegética do Gus (onboarding §3 gate de scan), não o NPC. O NPC não pode dizer "use o Scan" (violaria §1).
+- **First-visit (depois da meta principal, onboarding §2):** o diálogo acontece no primeiro encontro do Bertoldo com o Gus na Praça da Compilação, depois da primeira dedução em casa e fora do cronômetro dos cinco minutos (onboarding §7). Ele só APONTA o nó de lore; o Scan o jogador já aprendeu no quarto (degrau 1). O NPC não pode dizer "use o Scan" (violaria §1).
 - **Knowledge-aware (opcional, revisita):** se o jogador voltar após ter scaneado/derrotado o Sentinela (`KnowledgeKills[sentinela] >= 1`, read-only via PlayerBus), `n8b` ganha 1 linha alternativa de reconhecimento ("o garoto ja le o bicho"). Reativo (core-loop §8), não obrigatório. Stub apenas; sem prose.
 - **Diário (DA-3 canon SIM, 2026-06-03):** este NPC NÃO cria entry de bestiary (knowledge-progression §6: entry nasce do 1o combate, não de fala), MAS dispara **1 nota de cor no Diário do Gus** (seção não-bestiary) no first-visit. Tom analítico-afetuoso de 11 anos (P4), 1-2 linhas, registra a 1ª impressão do Gus sobre o velho/a praça. Escrita = narrative-writer no handoff.
 
@@ -96,9 +96,9 @@ Os 3 ramos de escolha (`n2a/b/c`) convergem todos para `n3_reconverge` (tronco c
 
 Regra: revisita NUNCA repete a fala first-visit inteira (anti-tédio); sempre curta (1 linha). Sem novas flags escritas na revisita (exceto telemetria opcional).
 
-## 8. Orçamento de tempo (cabe no ≤5min, onboarding §7)
+## 8. Orçamento de tempo (fora do ≤5min, onboarding §7)
 
-First-visit alvo: **≤30-45s de leitura** (janela 0:45-1:30 menos a caminhada). Limites de design para o narrative-writer:
+First-visit alvo: **≤30-45s de leitura**, para não alongar a primeira saída à rua. Limites de design para o narrative-writer:
 - `n0_greet` + `n1_hook`: ≤2 linhas curtas somadas (1 ambiente + 1 gancho).
 - cada `n2a/b/c`: 1 linha.
 - `n3_reconverge`: 1 linha + meia-linha de cor.

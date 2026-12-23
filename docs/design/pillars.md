@@ -200,7 +200,7 @@ Romance; gore explícito centrado no Gus; fan-service edgy; dilema moral cínico
 
 ### Paletas e soundscape
 
-Pendente — definição detalhada por setting será feita em **modo colaborativo com `art-director` + `audio-designer-composer`** durante Fase 2 de produção. Style guide atual cobre 2 paletas (cidade + Selve); precisa expansão pra 8 paletas + 8 ambientes sonoros.
+Decidido pelo líder em 07/12/2026 (`docs/decisoes-do-lider.md`, linha 29): uma paleta por área, agrupadas nas oito famílias de cenário, e oito ambientes sonoros com variação por área; o guia de arte (`docs/art/style-guide.md`, hoje com 2 paletas, cidade e Selve) se reescreve por essa regra no item `D77`. Cada paleta e cada ambiente se definem em **modo colaborativo com `art-director` + `audio-designer-composer`**.
 
 ### Anti-mecânicas
 
@@ -226,7 +226,7 @@ Cada kill de inimigo rende **menos XP** mas **mais conhecimento**.
 
 **Trade-off do jogador:** farmar = vira "Vector" analítico (RNG menor, mais opções táticas) MAS XP definha rápido. Quem não farma joga com mais mistério/risco.
 
-Doc dedicado: `docs/design/mecanicas/knowledge-progression.md` (a criar).
+Doc dedicado: `docs/design/mecanicas/knowledge-progression.md`.
 
 ### Hospital + Economia
 
@@ -275,4 +275,4 @@ D híbrido (P3 / narrative):
 - **Anti-pillars são checklist de rejeição** em design review.
 - **Sistemas-âncora** ganham doc próprio assim que entrarem em produção; este aqui é o índice de referência.
 
-**Última revisão:** 2026-05-15. Próxima revisão prevista: após vertical slice (três testadores da família, sem ajuda, pela decisão do líder de 07/12/2026 sobre a primeira fatia, + dados de perf).
+**Última revisão:** 23/12/2026. Próxima revisão prevista: após vertical slice (três testadores da família, sem ajuda, pela decisão do líder de 07/12/2026 sobre a primeira fatia, + dados de perf).

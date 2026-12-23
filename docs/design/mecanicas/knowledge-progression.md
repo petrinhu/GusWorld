@@ -17,7 +17,7 @@ Há DOIS contadores de "conhecer o inimigo" que NÃO se confundem:
 
 | Eixo | Contador | O que faz | Vive em |
 |---|---|---|---|
-| **A. Variância de combate** | `CombatActor.KnowledgeKills` | decai ±30%→±5% (combat.md §11) | engine POCO + SaveSystem |
+| **A. Variância de combate** | `KnowledgeKills` por TIPO de inimigo (decisão do criador de 2026-06-03, §9) | decai ±30%→±5% (combat.md §11) | engine POCO + SaveSystem |
 | **B. Bestiary do Diário** | progresso por 5 estágios de documentação | preenche entry narrativa + Knowledge categorial | diary/entries-fichas-bestiary.md §5 |
 
 Eixo A é **mecânico** (controle de dano). Eixo B é **narrativo** (compreensão + ending-gate, knowledge-gates.md).
@@ -133,7 +133,7 @@ alinhada à curva §5, e confirma o tom (Pillar 4).
 
 ## 8. Integração com o Vertical Slice (F2-E.5)
 
-O VS de combat.md §17 entrega 2 inimigos: **Sentinela-Bit** (Trash, HP55) + **Daemon-Guard** (Elite, HP144),
+O VS de combat.md §17 entrega 2 inimigos: **Sentinela-Bit** (Trash, HP 33, `combat.md` §17) + **Daemon-Guard** (Elite, HP144),
 ambos tipo Cinético / fraqueza Elétrica (Cauã é o DPS natural).
 
 - **No slice, `KnowledgeKills` vem fixo** (combat.md §17 "Fora do slice": alimentação real pelo SaveSystem = jogo posterior).

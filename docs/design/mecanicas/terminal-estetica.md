@@ -1,6 +1,6 @@
 # Terminal de combate: estética de "app levemente bugado"
 
-**Status:** DESIGN em definição (decisões do criador 2026-07-15, via AskUserQuestion). Mecânica + conteúdo pendentes; parte depende de um pedido ao dev do glintfx (glifos especiais). Reversível / //PLAYTEST.
+**Status:** DESIGN em definição (decisões do criador 2026-07-15, via AskUserQuestion). Mecânica + conteúdo pendentes; os glifos especiais saem da extensão da nossa própria fonte (§3, RESOLUÇÃO), sem pedido ao GlintFx. Reversível / //PLAYTEST.
 
 Cross-ref: `docs/design/mecanicas/cartas-technomagik.md` (frases pedagógicas das cartas), `project_repositorios_perdidos_canon` (dungeon = repositório corrompido), `reference_fonte_ui_fallback` (fonte PixelOperatorMono, sem fallback), `reference_glintfx_api`.
 
@@ -29,11 +29,11 @@ O endereço hex (`0x??`) é decorativo/aleatório por linha (reforça "binary as
 
 ### Pool aprovado (mock `docs/design/mockups/11-terminal-glitch-glyphs.html`, criador 2026-07-15)
 
-Criador aprovou o mock e quer **TODOS os 100 glifos no pool**: os **60 da Fase 1** (a fonte já tem, usáveis já) + os **40 da Fase 2** (tofu/box/control-pictures/return/replacement, dependem do glintfx). O criador vai **relayar o pedido pro dev do glintfx** ele mesmo (prompt pronto no histórico do chat / abaixo) e volta quando os Fase-2 estiverem prontos. Até lá, o pool ativo = os 60 da Fase 1; os 40 entram quando o glintfx cobrir.
+Criador aprovou o mock e quer **TODOS os 100 glifos no pool**: os **60 da Fase 1** (a fonte já tem, usáveis já) + os **40 da Fase 2** (tofu/box/control-pictures/return/replacement, que a fonte ainda não tem). Até lá, o pool ativo = os 60 da Fase 1; os 40 entram quando a nossa fonte estendida os tiver (RESOLUÇÃO abaixo).
 
 ### Fonte dos glifos (decisão do criador: Latin-1 agora + pedir os especiais ao glintfx)
 
-- **Fase 1 (agora, nosso lado, robusto):** pool só com símbolos que a `PixelOperatorMono` JÁ tem (Latin-1): `¶ § ° ± µ ¤ ¦ ¬ » ¿ × ÷ · ª º ¹ ½ ¼`. Renderizam como glifos reais esquisitos (mojibake), à prova do flip de fonte, zero dependência do glintfx.
+- **Fase 1 (agora, nosso lado, robusto):** pool com os 60 símbolos que a `PixelOperatorMono` JÁ tem (Latin-1; a lista inteira está no mock), entre eles `¶ § ° ± µ ¤ ¦ ¬ » ¿ × ÷ · ª º ¹ ½ ¼`. Renderizam como glifos reais esquisitos (mojibake), à prova do flip de fonte, zero dependência do glintfx.
 - **Fase 2 (enriquecer):** os ~67 glifos que a fonte NÃO tem (control-pictures `␀`, box-drawing `─│┌┼`, blocos `░▒▓█`, geométricos `□■◆`, setas+return `←⏎`, replacement `�`).
 
 **RESOLUÇÃO (dev do glintfx, 2026-07-15) — NÃO é feat do glintfx, é NOSSA:**
@@ -73,9 +73,8 @@ Pool aprovado (rascunho; a redação final + os velados bem escondidos passam pe
 
 - **Mecânica (gameplay/app):** injetor de glitch (chance + pool + posição segura) na camada que renderiza o terminal; framing por tipo de linha (`>` sistema / `//` party + hex); roll 20% do pool de frases no `resolve_gambit_*`.
 - **Conteúdo:** finalizar as 12 frases via writer; frases pedagógicas das cartas (primo, CARTAS-FRASES-PEDAGOGICAS).
-- **glintfx (relay):** cobertura/estabilidade dos glifos tofu □ / return ⏎ / control-pictures ␀ nos dois motores de fonte.
+- **Fonte estendida (nossa, `FONT-EXTEND-GLITCH`):** desenhar os 40 glifos da Fase 2, entre eles o tofu □, o return ⏎ e os control-pictures ␀, na grade da `PixelOperatorMono` (§3, RESOLUÇÃO).
 - **Dungeon hazard:** design detalhado + condição de resolução, quando a dungeon-alvo for definida.
 
 ## AMB (ambiguidades registradas, a confirmar com o criador)
 - **AMB-T1:** framing "1+2+3" interpretado como hex-address por linha + `>` (sistema) / `//` (party). Confirmar se o hex entra mesmo ou se fica só `>`/`//`.
-- **AMB-T2:** fonte dos glifos: seguindo opção 1 (Latin-1 agora + relay glintfx pros especiais). Confirmar que não é "esperar o glintfx pra tudo".

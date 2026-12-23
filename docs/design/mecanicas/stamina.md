@@ -61,7 +61,7 @@ Formula da duracao ao parar: `folego = 5 + (8 - 5) * clamp(tempo_correndo / 8, 0
 - Animacao (JA existe): idle calmo (procedural, descansado) vs respiracao ofegante (overflow).
 - Aura do aparato: glow ciano firme -> esmaece pra ambar/whine quando a Estamina esgota.
 - HUD diegetico: anel/barra discreto junto do HUD do triangulo de hardware.
-- [pos-VS] Audio (whine de subtensao); [pos-VS] recarga DEGRADANDO gradual = pista da sabotagem do Dante (foreshadow mecanico, pillars.md:258).
+- [pos-VS] Audio (whine de subtensao); [pos-VS] recarga DEGRADANDO gradual = pista da sabotagem do Dante (foreshadow mecanico, pillars.md, secao "Foreshadow Dante traidor").
 
 ## Escopo no vertical slice
 - **VS**: SO overworld. Estamina (continua) drena no sprint, regenera parado/andando, regra anti-parede, + 2 feedbacks novos (aura esmaecendo + anel HUD) alem da respiracao ja feita.

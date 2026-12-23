@@ -32,7 +32,7 @@
 ### 2.3 Fonte e custo
 
 - Fonte proposta: a compra embrulhada (§2.1).
-- Fonte condicionada à identidade do papel (§5): o papel alumínio que sobra do Cogumelo-Recuperador (`homenagens-diegeticas.md`, linhas 35 e 40), que cai de um inimigo-mestre que não renasce e não cai no Hardcore (linha 49).
+- O papel alumínio que sobra do Cogumelo-Recuperador (`homenagens-diegeticas.md`, linhas 35 e 40) não é fonte: é outro papel (§5).
 - Preço avulso: em aberto. Valor de venda: em aberto; a proposta é não vender o papel por crédito, para não abrir um laço de arbitragem entre compra, venda e papel (`//PLAYTEST`).
 - Proposta do agente, por analogia: todo número desta entrada espera medição em combate jogável, pelo mesmo critério que o líder fixou em 05/09/2026 para os números da bateria caseira (`TODO.md`, item D43; lista do que não está decidido nas linhas 696 a 702 do documento de energia).
 
@@ -41,7 +41,7 @@
 - Não é ingrediente de comida e não entra nos oito de `comidas-ingredientes-craft.md` §5.5.2.
 - Não é ingrediente de poção ou implante e não entra nos dezoito de `economia.md` §7.8.
 - Não é material da bateria: não entra na receita (linhas 582 e 600 do documento de energia) e não muda o resultado do craft.
-- Não fabrica nada por ora: as duas funções ditas pelo líder não são receita. Se o líder decidir que ele é o papel alumínio do EE-4, vale a decisão de 30/08/2026 de que aquele papel é insumo de craft (`homenagens-diegeticas.md`, linha 40), com a receita em aberto (linha 52).
+- Não fabrica nada por ora: as duas funções ditas pelo líder não são receita. O papel alumínio do EE-4 é outro papel e segue insumo de craft pela decisão de 30/08/2026 (`homenagens-diegeticas.md`, linha 40), com a receita em aberto (linha 52).
 - Não amplia o inventário nem serve de recipiente de carga (proposta do agente), e não é carta.
 - No código, nasce como item próprio, com POCO próprio (GW-04), nunca como campo da bateria ou da loja.
 
@@ -51,7 +51,7 @@ O item do INBOX do `TODO.md` de 05/09/2026 contava "quatro materiais da bateria"
 
 ## 5. Lacunas e pendências
 
-- **Identidade do papel:** a origem provável do item do INBOX é o papel alumínio colorido do Cogumelo-Recuperador (`homenagens-diegeticas.md`, linhas 35, 40 e 52). As duas funções ditas pelo líder não casam com ele: papel alumínio não absorve líquido, e a bateria caseira segue a física real (linhas 582 e 603 do documento de energia); e o alumínio sai de um drop único, que não sustenta embrulhar compras de rotina. Falta o líder dizer se o papel de embrulho é esse alumínio ou um papel comum separado. Se forem separados, o alumínio fica como candidato a uma segunda entrada, com decisão própria (§1).
+- **Identidade do papel (decisão do C-level de 23/12/2026, a ratificar):** o papel de embrulho é um papel comum e absorvente, separado do papel alumínio colorido do Cogumelo-Recuperador (`homenagens-diegeticas.md`, linhas 35, 40 e 52). As duas funções ditas pelo líder pedem um papel que vem em toda compra de rotina e que absorve líquido; o alumínio sai de um drop único e não absorve. O alumínio fica como candidato a uma segunda entrada, com decisão própria (§1).
 - **Vazamento:** se existe; que bateria vaza, entre as candidatas que o canon já descreve (a caseira, com insumos líquidos, linha 573; a pirata, que pode danificar a carta, linha 527; a descarregada, no compartimento de baterias usadas, linhas 516 e 517); em que momento; e o que acontece quando não há papel.
 - **Papel usado:** depois de absorver a substância tóxica, se ele vira resíduo que, como a bateria descarregada (linha 516), não pode ser jogado fora.
 - **Quantidade carregada:** quantos papéis o jogador leva e em que espaço do inventário.
@@ -62,4 +62,4 @@ O item do INBOX do `TODO.md` de 05/09/2026 contava "quatro materiais da bateria"
 
 ---
 
-**Última revisão:** 22/12/2026 (criação; decisão do líder do mesmo dia sobre a existência do catálogo, `docs/decisoes-do-lider.md`, linha 457).
+**Última revisão:** 23/12/2026 (criação; decisão do líder do mesmo dia sobre a existência do catálogo, `docs/decisoes-do-lider.md`, linha 457).
