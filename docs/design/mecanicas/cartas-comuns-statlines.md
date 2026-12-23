@@ -109,7 +109,7 @@ _(Cripto usa o `multExpose` global que já existe, não precisa do SynergyStatus
 | Assinatura | `dante_torre_pesada` | 3 (Object dentro) | (n/a) | torre de 8 por rodada, por 3 rodadas (24 no total) //PT; substitui a torre ativa | a torre cara; mesmo total da Erynin-Toxina |
 | Status-puro, aqui cobertura de mira | `dante_firewall` | 2 //PT | 0 | Firewall (`DROP`): o membro da party escolhido sai da mira dos inimigos (peso 0) por 2 turnos do protegido //PT (o status conta os turnos de quem o carrega, `combat.md` §9; o estudo da mira usou 2 rodadas); com todos os vivos cobertos, a mira volta ao padrão; custo de bateria real (teto aprovado) | tirar da mira quem está para cair, quase sempre o Gus |
 | Utilidade, aqui cobertura de grupo | `dante_cobertura` | 2 //PT | 0 | Shield 5 //PT em cada membro vivo da party (forma `Grupo`), por 2 turnos de cada um //PT | cobertura fina em todos ao mesmo tempo |
-| Finalizador, aqui sinergia com a torre | `dante_desmonte` | 3 | 8 | +40% se o Dante tem torre ativa (o mesmo botão do `SynergyStatus`) //PT; a torre é consumida ao resolver | rajada agora, em troca dos disparos que restavam |
+| Finalizador, aqui sinergia com a torre | `dante_desmonte` | 3 | 8 | resolve o próprio golpe sem bônus de sinergia e, se o lançador tem torre ativa, a torre descarrega de uma vez, no alvo do golpe, os disparos que lhe restavam, pela via de dano fixo da torre, e some (decisão do líder de 22/12/2026) | rajada agora, em troca dos disparos que restavam |
 
 **Como cada uma se separa do que já existe:**
 
@@ -156,7 +156,7 @@ A outra linguagem da ficha (`CHARS.md`, linha 32) também compila rápido, entã
 
 - **Não é ator:** sem `next_action_at`, sem HP e sem Def. Não entra na mira (§13.2), não conta para o fechamento da rodada (§4.2) e não entra no limite de atores por lado (§2), e os três ficam como estão.
 - **Estado:** a torre vive no estado do combate como entidade do Dante, com alvo, dano por disparo e disparos restantes.
-- **Momento:** dispara em cada `CombatBus.RoundEnded` (§4.2, evento que já existe) desde o plantio, inclusive no fechamento da rodada em que foi plantada. É o gancho de fim de rodada que a regra do CTO prevê. Entre torres, a ordem é a do id do dono; diante dos efeitos de ambiente do mesmo fechamento, a ordem é detalhe técnico do `software-architect`, desde que fixa.
+- **Momento:** dispara no fechamento de cada rodada desde o plantio, inclusive no da rodada em que foi plantada. O gatilho é a transição de domínio que fecha a rodada (`combat.md` §4.2, evento de domínio `round_closed`), não o `CombatBus`, que mora em `app/` (decisão técnica do CTO de 07/12/2026, "Saída das regras para a tela"); com que nome o evento chega ao barramento depende do acerto do §16 com o líder. É o gancho de fim de rodada que a regra do CTO prevê, como passo nomeado da torre, sem registro genérico de ganchos. Ordem no fechamento (decisão técnica do CTO de 22/12/2026, a ratificar pelo líder com a T1): os disparos das torres vêm primeiro entre os efeitos do passo 2 do §4.2, por id do dono, antes do que termina com a rodada (o Haste do T8) e do que avança com ela (a fase do Período); o disparo sai, assim, sob o ambiente da rodada que fechou. No terreno T5, a escala 1, 1, 2, 3, 5 segue o número de ordem do disparo desde o plantio, e não o `roundIndex`, então a ordem dos passos não a altera. Cada disparo passa pela checagem de fim de combate (§3), e, se a luta acabar, o resto do fechamento não roda.
 - **Por que a rodada, e não o turno do Dante:** passar custa 0 AP e espera só o `PISO_DE_ESPERA`, cujo valor é decisão pendente do líder (§4, linhas 125 e 126). Com disparo no turno do Dante, plantar e passar entregaria os três disparos em poucos pisos, e um Stun que pagasse só o piso aceleraria a torre. A rodada só fecha quando todo ator vivo agiu (§4.2), então passar não a apressa, e o Stun no Dante não muda nada.
 - **Dano:** fixo, pela mesma via do tick de Poison (§9, a Magnitude é o dano do tick): sem o Atk do Dante, sem Def e sem sorteio. O Shield do alvo absorve, como absorve qualquer dano, e a família `Universal` deixa a roda de fora. Sem sorteio, o §11 e a regra "o relógio não consome sorteio" (§4) não mudam.
 - **Não é resolução atrasada** (§4, "Ação agendada"): a carta resolve na hora, plantando a torre, e os disparos não são pendências. Por isso o dano no Dante não cancela a torre (a regra da linha 137 vale só para pendência).
@@ -186,13 +186,14 @@ A outra linguagem da ficha (`CHARS.md`, linha 32) também compila rápido, entã
 - `combat.md` §8, na linha do Object: quando a entidade age;
 - `combat.md` §4.2: o fechamento de rodada ganha um consumidor (a torre), e a pergunta da linha 241 ganha a resposta (a entidade de Object não entra no relógio);
 - `combat.md` §16: o evento do disparo no bus, para o log e o número na tela (seção protegida, espera a ratificação);
-- `combat.md` §11 não muda com o dano fixo; mudaria só se o líder escolher a fórmula do §11 para a torre.
+- `combat.md` §11 não muda com o dano fixo nem com a descarga do Finalizador (decisão do líder de 22/12/2026); mudaria só se o líder escolher a fórmula do §11 para a torre.
 
 **Motor (descrito, sem código):**
 
 - o gancho da torre no fechamento de rodada, que é o único sistema novo;
-- a extensão do `SynergyStatus` para ler a torre do lançador, e a remoção da torre ao resolver, no padrão do `consume_status` do Rimin-Exploit (consumir DEPOIS de aplicar o +40%);
-- o dado de mira que o Firewall lê (peso zero por N turnos): o F6 aprovado já pede esse dado, e o enum `StatusId` de `combat.md` §17 ainda não o tem. Não nasce do Dante.
+- o disparo devolve o evento de domínio `tower_fired` (dono, alvo, dano, disparos restantes) entre os eventos da transição, para o log e o número na tela; o nome dele no barramento espera o §16, como já diz a lista "O que muda no canon";
+- a leitura da torre pelo Finalizador (decisão técnica do CTO de 22/12/2026, a ratificar pelo líder): a torre lida é a do lançador, de carta ou do gadget Torre-Autômata, sem o motor saber que é o Dante; a leitura é feita uma vez, no estado do lançador no começo da resolução da carta; a torre sai no fim da resolução, também quando o canal do golpe é FALHA, porque quem consome é a resolução e não o dano; carta que não resolve (Silence) não consome nada; sem torre ativa, a carta resolve sem descarga e sem consumo. A cobrança é a descarga (decisão do líder de 22/12/2026, `docs/decisoes-do-lider.md`): a torre dispara de uma vez, no alvo do golpe, os disparos que lhe restavam, pela via de dano fixo do disparo, que não é `UseCard`; o §11 não muda, e nem o `multSynergy` nem o Expose entram na descarga. Fora do terreno T5, a torre pesada recém-plantada descarrega até 24 de uma vez, a medir com `//PLAYTEST`;
+- o dado de mira que o Firewall lê: é o status `Firewall` (`combat.md` §9, §13.2 e §17, decisão técnica do CTO de 22/12/2026, a ratificar pelo líder), que nasce do F6 aprovado e não do Dante; a `dante_firewall` só o aplica.
 
 ---
 
