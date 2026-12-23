@@ -463,7 +463,7 @@ Alvo com Expose recebe dano de **UseCard** multiplicado por:
 multExpose = alvoTemExpose ? (1 + Expose.Magnitude / 100) : 1.0
 ```
 
-- Aplica **somente em UseCard**, como último fator da cadeia divisiva (§11). O ataque básico subtrativo `clamp(Atk - Def, 1)` **não** é afetado.
+- Aplica **somente em UseCard**, na cadeia divisiva (§11), na posição que a linha `danoBase` dá. O ataque básico subtrativo `clamp(Atk - Def, 1)` **não** é afetado.
 - Ex: `Expose.Magnitude = 30` → dano de carta ×1.3.
 
 ### SynergyStatus (Finalizador-sinérgico, CARTAS-COMUNS-ENGINE, canonizado 2026-07-16)

@@ -3,7 +3,7 @@ SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
 SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
-> **RESGATADO em 25/08/2026 do `gusworld_legacy`, com uma correção de regime.** O corpo abaixo diz que os assets são licenciados sob **CC-BY-SA 4.0**: isso está **superado** pela decisão do líder de 21/08/2026 (`GODS_LAWS.md` GW-08) — hoje o regime é **todos os direitos reservados** (ver [`ASSETS-LICENSE.md`](../../ASSETS-LICENSE.md)), não copyleft. O que sobrevive intacto é o motivo de fundo do documento: para reservar todos os direitos sobre um asset, o líder também precisa ser o titular do copyright dele, e essa cadeia de titularidade (ferramenta de IA, data, tier de conta, base contratual no ToS) é exatamente o que a tabela abaixo registra. Onde o texto disser "base legal p/ CC-BY-SA", leia "base legal p/ titularidade do líder" — o fato registrado não muda, só a licença aplicada por cima. **Os caminhos e contagens abaixo são um retrato de 2026-07-12**; `resources/sprites/` já passou de 47 para 893 arquivos PNG nesta árvore (25/08/2026) e merece nova contagem antes de qualquer auditoria formal.
+> **RESGATADO em 25/08/2026 do `gusworld_legacy`, no regime de hoje.** Os assets do GusWorld estão sob **todos os direitos reservados**, pela decisão do líder de 21/08/2026 (`GODS_LAWS.md` GW-08; ver [`ASSETS-LICENSE.md`](../../ASSETS-LICENSE.md)). O que sobrevive intacto é o motivo de fundo do documento: para reservar todos os direitos sobre um asset, o líder também precisa ser o titular do copyright dele, e essa cadeia de titularidade (ferramenta de IA, data, tier de conta, base contratual no ToS) é exatamente o que a tabela abaixo registra. Onde o texto disser "base legal p/ CC-BY-SA", leia "base legal p/ titularidade do líder" — o fato registrado não muda, só a licença aplicada por cima. **Os caminhos e contagens abaixo são um retrato de 2026-07-12**; `resources/sprites/` já passou de 47 para 893 arquivos PNG nesta árvore (25/08/2026) e merece nova contagem antes de qualquer auditoria formal.
 
 ---
 
@@ -11,7 +11,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 > **Owner:** petrinhu. **Last-reviewed:** 2026-07-12. **Tipo Diátaxis:** reference.
 
-Os assets próprios do GusWorld (arte, música, texto in-game) são licenciados sob CC-BY-SA 4.0 (ver [ASSETS-LICENSE.md](../../ASSETS-LICENSE.md)). Para o criador poder impor essa licença sobre um asset, ele precisa primeiro ter o direito de fazê-lo, isto é, ser o titular do copyright daquele asset. Quando o asset nasce de uma ferramenta de IA generativa de terceiro, esse direito depende dos Termos de Serviço daquela ferramenta (planos gratuitos costumam reter direitos de uso comercial ou de titularidade; planos pagos costumam ceder a titularidade ao usuário). Este documento rastreia, por asset ou lote, qual ferramenta gerou o conteúdo, quando, sob qual tier/plano, e qual é a base legal que sustenta o CC-BY-SA sobre aquele asset.
+Os assets próprios do GusWorld (arte, música, texto in-game) estão sob todos os direitos reservados (ver [ASSETS-LICENSE.md](../../ASSETS-LICENSE.md)). Para o criador poder reservar os direitos sobre um asset, ele precisa primeiro ter o direito de fazê-lo, isto é, ser o titular do copyright daquele asset. Quando o asset nasce de uma ferramenta de IA generativa de terceiro, esse direito depende dos Termos de Serviço daquela ferramenta (planos gratuitos costumam reter direitos de uso comercial ou de titularidade; planos pagos costumam ceder a titularidade ao usuário). Este documento rastreia, por asset ou lote, qual ferramenta gerou o conteúdo, quando, sob qual tier/plano, e qual é a base legal que sustenta o CC-BY-SA sobre aquele asset.
 
 Este doc cobre apenas conteúdo **gerado por IA de terceiro**. Assets curados de bancos de terceiros já livres de direitos (ex.: kit de áudio CC0 do Kenney/OpenGameArt em `assets/AUDIO_KIT_PROVISORIO.md`) não são gerados por IA e não entram aqui; a proveniência deles vive no próprio doc de origem e, quando aplicável, em [THIRD-PARTY-LICENSES.md](../../THIRD-PARTY-LICENSES.md).
 
@@ -19,7 +19,7 @@ Este doc cobre apenas conteúdo **gerado por IA de terceiro**. Assets curados de
 
 ## Tabela de proveniência
 
-| Asset / lote | Ferramenta | Data geração | Tier confirmado | Base legal p/ CC-BY-SA |
+| Asset / lote | Ferramenta | Data geração | Tier confirmado | Base legal p/ reserva de direitos |
 |---|---|---|---|---|
 | `resources/sprites/*.png` (47 versionados no repo; ~692 no total em disco, pipeline PixelLab desde M2) | PixelLab | desde ~2026-06-23 | **PRO Tier 1, confirmado pelo criador em 2026-07-12** | PixelLab ToS: no plano pago o usuário é o titular do copyright do conteúdo gerado, uso comercial incluso. |
 | `resources/glb/*.glb` (`gus.glb`, `heliaco_vyr.glb`; saída do bake-to-sprite image-to-3D; NÃO versionados no repo hoje, só localmente) | Tripo3D | não registrada | **plano pago, confirmado pelo criador em 2026-07-12** | Tripo3D ToS: licença comercial acompanha o asset gerado sob conta com créditos Pro. |

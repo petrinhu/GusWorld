@@ -248,7 +248,7 @@ text: DIALOGUE_NPC_INTRO_N1_HOOK
 - **Sem espera, retomada nem entrada condicional.** Um arquivo corre inteiro do `entry` ao `@exit`
   numa sessão só. Isto é conhecimento herdado da capacidade do parser do projeto anterior (citado
   na proposta piloto como `dialogue_text.hpp`) — citado aqui só como restrição de capacidade
-  conhecida, **não como arquivo existente hoje** (o projeto é do zero, GW-01; nenhum código existe
+  conhecida, **não como arquivo existente hoje** (o projeto é do zero, GW-01; nenhum código de diálogo existe
   ainda no repositório).
 - **Sem leitura condicional de flag para desviar o grafo por estado prévio** (distinto de
   ramificar por escolha do jogador dentro da própria sessão, que §7.2 já cobre). Os quatro arquivos

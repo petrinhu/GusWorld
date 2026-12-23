@@ -97,8 +97,8 @@ sem necessidade); registra-se que o campo suporta a distinção quando ela for r
 ## 3. Cadeia de fallback
 
 Três situações são **diferentes entre si** e não podem cair no mesmo comportamento — confundir
-uma "tradução ainda não feita" (normal, esperado, é o estado de 244 das 361 chaves de
-`en_intl.md` hoje) com uma "chave que não existe em lugar nenhum" (sempre um bug) é o erro que
+uma "tradução ainda não feita" (normal, esperado durante o desenvolvimento, em chaves de
+`en_intl.md`) com uma "chave que não existe em lugar nenhum" (sempre um bug) é o erro que
 este contrato existe para impedir.
 
 ### 3.1 O locale inteiro está ausente
@@ -113,7 +113,7 @@ já cai para o padrão de fábrica com aviso, e não crash.
 
 ### 3.2 A chave existe no locale, mas o valor está vazio (tradução pendente)
 
-Este é o caso comum durante o G1: `en_intl.md` tem hoje 244 chaves com valor vazio, esperando o
+Este é o caso comum durante o G1: `en_intl.md` tem chaves com valor vazio, esperando o
 `D19`. **Não é erro, é estado de trabalho em andamento.** O comportamento é: percorrer a cadeia de
 fallback do locale (§2.2) até achar um valor não vazio, terminando sempre no locale de
 **referência**, que por contrato é o único que **DEVE estar sempre 100% completo** (regra já em
@@ -208,8 +208,8 @@ Duas operações são diferentes e o contrato as trata diferente:
    apagada por presunção de agente (GW-14).
 
 **Por que isto é mais caro para chave do que para valor:** uma chave tem consumidor duplo — o
-código/dado (`ACTION_<nome>` é lido por `gus/domain/input/action_registry.cpp`, conforme o
-comentário já presente em `pt_br.md`) e cada locale que já a traduziu. Renomear ou repurposear
+código/dado (`ACTION_<nome>`, que no projeto anterior era lido por `gus/domain/input/action_registry.cpp`,
+GW-01; o consumidor novo ainda não existe) e cada locale que já a traduziu. Renomear ou repurposear
 quebra os dois ao mesmo tempo: o código que busca a chave antiga e o trabalho de tradução já feito
 em cada idioma vivo.
 
@@ -362,7 +362,7 @@ desenvolvimento.
 
 **Risco concreto já identificado no corpus, não hipotético:** o comentário em `pt_br.md` sobre
 `SAVE_LOAD_WARN_DAMAGED` documenta que a fonte pixel do jogo (**PixelOperatorMono**,
-`assets/fonts/`) **não cobre** `U+26A0` (sinal de alerta) — por isso o prefixo escolhido foi `!`
+`resources/fonts/`) **não cobre** `U+26A0` (sinal de alerta) — por isso o prefixo escolhido foi `!`
 ASCII em vez do símbolo. Isto é uma evidência real, medida ao vivo, de que a fonte bitmap fixa do
 jogo tem um repertório de glifos limitado. **Consequência que este contrato tem que declarar em
 vez de esconder:** locale como dimensão aberta cobre a estrutura do catálogo (chave, valor,

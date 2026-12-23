@@ -491,10 +491,15 @@ invariante a vigiar em toda carta nova de defesa.
 - **Parâmetros vêm do descritor do ENCONTRO** (dado, por tier), não de constante global. Os
   defaults de trash (`enabled = true`, `start_round = 8`, `pct_per_round = 15`) vivem em
   `combat_constants.hpp` como valores nomeados de referência.
-- **Ponto de aplicação:** a fronteira de rodada em `CombatStateMachine::advance_to_next_actor`,
-  no mesmo bloco que já roda `process_round_end_hooks()` / `regroup_round_by_side()` /
-  `advance_period_clock()` quando `queue_.round_index()` avança. É o único lugar do motor que
-  hoje sabe que uma rodada virou.
+- **Ponto de aplicação:** o bônus não é passo do fechamento de rodada de `combat.md` §4.2 nem
+  estado guardado: é derivado do `roundIndex` em cada leitura de Atk, pela função pura acima,
+  nos quatro canais da lista abaixo. O fechamento de rodada só entra pelo passo (3), que
+  incrementa o `roundIndex`; daí em diante, o `r` da §3.1 é o `roundIndex` da rodada em
+  andamento (vale 1 na primeira). Os avisos da §3.7 saem como evento de domínio da mesma
+  transição de fechamento, num passo nomeado depois do (3), que lê o `roundIndex` novo; esse
+  passo entra no §4.2 de `combat.md` na fatia que cria o enrage. (A redação original citava
+  `CombatStateMachine::advance_to_next_actor` e `queue_.round_index()`, código do projeto
+  anterior, GW-01.) Decisão técnica do CTO de 23/12/2026, a ratificar pelo líder.
 - **Atk efetivo tem de valer em TODOS os canais derivados de Atk**: ataque básico
   (`resolve_basic_attack`), dano de carta (`resolve_use_card`) e, obrigatoriamente, os dois
   previews (`preview_basic_attack_damage` e `estimate_card_damage`). O header já exige em

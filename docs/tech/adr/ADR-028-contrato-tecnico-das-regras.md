@@ -109,7 +109,7 @@ registra a escolha, sem reabrir a análise. Dois exemplos:
 
 - O §16 de `combat.md` contradiz o ponto 1 (`docs/design/mecanicas/combat.md`, §16, "Integração
   com event bus"). Até a ratificação, nenhuma fatia pode seguir o §16 e o ponto 1 ao mesmo tempo.
-- A versão de regras com que a fase 2 re-executa o histórico continua aberta; ela muda o desenho
+- A versão de regras com que a fase 2 de proteção da GW-25 re-executa o histórico continua aberta; ela muda o desenho
   do migrador do ponto 7.
 - O aceite dos pontos depende de medição em cena jogável (ponto 9), então o limite de desempenho
   fica sem número até lá.
@@ -118,7 +118,7 @@ registra a escolha, sem reabrir a análise. Dois exemplos:
 
 1. Ratificar os treze pontos da Decisão, como decisões técnicas do CTO (GW-13).
 2. Decidir a mudança no §16 de `combat.md`, que o ponto 1 contradiz.
-3. Decidir a versão de regras com que a fase 2 re-executa o histórico (ponto 7).
+3. Decidir a versão de regras com que a fase 2 de proteção da GW-25 re-executa o histórico (ponto 7).
 
 ## Reversibilidade
 

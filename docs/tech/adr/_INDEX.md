@@ -29,10 +29,10 @@ lição — e não a stack morta em que cada um foi escrito.
   como código; o princípio (dado antes de máquina virtual) é o mesmo que a GW-04/GW-17 de hoje
   consagram. Já tem edição de terminologia aplicada por outra passada (troca pontual de
   "easter-egg" por "subtexto") — não é achado, já está tratado.
-- `ADR-017` — combate unificado por Action-Clock (pedido do Gus Dragon + velocidade por carta).
-  Decisão de **feel de combate**, não de arquitetura de engine; não contradiz nenhuma lei. Fica como
-  registro de design histórico; se o combate atual precisar dessa decisão, é o `product-manager` ou
-  o `lead-game-designer` quem confirma se já está em `docs/design/mecanicas/`.
+- `ADR-017`: combate unificado por Action-Clock (pedido do Gus Dragon + velocidade por carta).
+  Decisão viva de feel de combate, emendada em 22/12/2026 (até três ações por vez, espera somada),
+  com os pontos técnicos da emenda a ratificar junto do `ADR-028`. As seções de migração e de plano
+  falam do motor do projeto anterior (GW-01).
 - `ADR-019` — arquitetura de conteúdo atômica/data-driven (canonização de um padrão já emergente).
   Precursor direto da GW-04 ("proibido monolito; cada elemento do jogo é átomo com POCO próprio").
   Sem contradição; decisão viva, já refletida em lei.
@@ -79,4 +79,5 @@ serviço.
 ## ADR de processo (20/11/2026)
 
 - [`ADR-026`](ADR-026-tdd-guard-em-conteiner.md): guard de TDD roda a suíte em contêiner, sem volume de host, e falha de infraestrutura avisa o agente. Corrige o falso vermelho medido no guard, que liberava produção. Status Proposed até a ratificação das decisões técnicas listadas no ADR.
+- [`ADR-027`](ADR-027-core-tipos-basicos.md): tipos básicos do `core/` (identificador tipado, erro e resultado). Status Proposed, com as decisões técnicas do CTO a ratificar pelo líder.
 - [`ADR-028`](ADR-028-contrato-tecnico-das-regras.md): contrato técnico das regras (saída por eventos como valor, estado por valor, dono único do catálogo, o que o save guarda, três classes de falha, evolução de enum, id e save, comparação por bytes, depuração fora do release). Status Proposed, a ratificar pelo líder; aceite de `D3`, `D5`, `D11`, `E2`, `E6`, `D13` e `D14`.

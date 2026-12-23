@@ -130,7 +130,7 @@ Não é código — é o contrato de validação que qualquer implementação de
 | Camada | O que mora aqui, para diálogo |
 |---|---|
 | **fora da espinha**, `tools/` | o gerador: lê `.gw.text` + catálogos de tradução, valida (§4), emite `E8a` + `E8b`. Nunca embarca no binário do jogador (LEI ZERO, reforma de 28/08/2026, GW-05) |
-| **`content/`** | o catálogo estático pós-compilação — a tabela de grafos/nós/transições (`E8a`) e a tabela de strings por locale (`E8b`), carregadas em memória no boot, imutáveis durante a partida |
+| **`content/`** | o catálogo estático pós-compilação: o formato e o leitor da tabela de grafos/nós/transições (`E8a`) e da tabela de strings por locale (`E8b`); a instância carregada uma vez por processo, no boot, é de `app/`, a única dona, e o domínio a recebe por referência const (`ADR-028`, ponto 4), imutável durante a partida |
 | **`domain/`** | o motor de travessia: estado "qual nó está ativo neste `dialogue_id` agora" (parte do save), aplica `on_enter` (grava flag), calcula as escolhas disponíveis, avança por comando — transição determinística que recebe estado e comando e devolve estado novo e eventos (GW-17) |
 | **`app/`** | decide quando invocar um `dialogue_id` (reage a evento de quest/NPC/zona de mapa) e alimenta a escolha do jogador de volta ao motor de `domain/` |
 | **`present/`** | desenha a caixa de diálogo, retrato, texto (chave → string do locale ativo, com a cadeia de fallback do `contrato-i18n.md` §3). Bloqueada até o GlintFx existir (GW-06) |
