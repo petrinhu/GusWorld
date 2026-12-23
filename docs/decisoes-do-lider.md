@@ -3207,3 +3207,16 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 2b: Gus e Bento são **primos distantes**, nenhum sabe; só no caminho de ouro.
 - 2c: havia **gente dentro da Catedral-Mãe**; os Vance são os que saíram.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:33 -0300 | História, segunda rodada, itens 2d a 2j (pacote Vance)
+- 2d: o Gus **não sabe** do antepassado nem do dragão no começo; o apelido nasce da carta vermelha.
+- 2e: o pai é conhecido nas aldeias e **escondido da cidade**; cartas: **3 ou 4 por ano**.
+- 2f: o Yakov é das duas áreas, e o aparelho dele ajudou a empresa a achar o Patch-Zero sem ele saber.
+- 2g: a mãe instalou o aparelho e um doutor ajusta; o Dante entra porque o doutor some, obra da empresa.
+- 2h: casas separadas com a porta da cozinha aberta; a carta endereçada ao tio vira pista.
+- 2i: dois avôs (o sem nome, morto antes dele; o materno, que guardou a antena); xadrez desde os 5, na praça desde os 7.
+- 2j: as quatro coisas plantadas no conto do Pyotor entram como pistas.
+- Decidiu: o líder.
