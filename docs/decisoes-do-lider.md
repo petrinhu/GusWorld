@@ -3675,3 +3675,28 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Vilão com 47 anos, contratado, não fundador.
 - Datas de Davi, Cúpula e contenção aprovadas.
 - Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 15:56 -0300 | Ratificação H2-04 e H2-05
+- Dois pronunciamentos de negação.
+- O rosto do vilão só depois do Mirage.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:57 -0300 | Ratificação H2-06 a H2-09
+- **A elite também tem o implante** (um círculo pequeno; contra a recomendada).
+- "Doutor" é cinismo; a faculdade é fachada.
+- Três encontros com o Patch-Zero em ordem livre.
+- Contenção na Cúpula.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 15:58 -0300 | Ratificação H2-10 a H2-13
+- Iara, Florín, Bento e Dante: aprovados como fixados.
+- Decidiu: o líder (todas as recomendadas).
