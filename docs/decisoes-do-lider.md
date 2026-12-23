@@ -845,3 +845,105 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Verbatim (opção escolhida no AskUserQuestion): "Completar (Recomendado)"
 - Regra: A linha do CHARS.md ganha o sobrenome.
 - Decidiu: líder
+
+
+### 2026-12-22 23:20 -0300 | Cinco lições novas e a regra do nome de passo com dois-pontos | a ratificar
+- Pergunta: onde entram as lições dos itens 73, 77, 123, 127 e 147(e), e se nasce o portão de nome de passo (133)?
+- Opções: (1) inserir por generalidade e renumerar, sem portão; (2) acrescentar no fim; (3) uma lição só; para o 133, script de texto ou actionlint.
+- Escolha: opção 1, e o 133 vira a lição 14, sem portão.
+- Por quê: o arquivo manda ordenar por generalidade, nada cita lição por número, e o CI do ramo de trabalho já reprova YAML inválido na hora.
+- Porta: mão dupla
+- Custo de reverter: um commit de texto.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: sem URL, porque são lições internas medidas no próprio projeto.
+
+### 2026-12-22 23:20 -0300 | Comentários do lei-zero.yml em inglês | a ratificar
+- Pergunta: como traduzir os comentários do `lei-zero.yml` pela GW-22?
+- Opções: (1) só comentários, corrigindo a frase que envelheceu sobre a GW-32; (2) tradução literal; (3) traduzir também os nomes de passo.
+- Escolha: opção 1.
+- Por quê: segue o critério do líder para o `layers.yml` e não traduz uma afirmação falsa.
+- Porta: mão dupla
+- Custo de reverter: um commit de comentário.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: sem URL, decisão interna (GW-22, GW-32 e a decisão do líder de 22/12/2026 sobre o `layers.yml`).
+
+### 2026-12-22 23:20 -0300 | Refinamentos do verificador de sub-build e fusão das fixtures dos sanitizadores | a ratificar
+- Pergunta: quais dos refinamentos do item 135 entram, e como fundir os nomes repetidos das fixtures (137(b))?
+- Opções: por refinamento, aplicar ou declarar limite; para as fixtures, função única, laço sobre lista, ou limite.
+- Escolha: `LC_ALL=C` por `cmake -E env` e cor desligada entram; gerador e prova de chamada por alvo ficam como limite declarado; função única por defeito, com a lista do `judge_inventory.sh` mantida como expectativa independente; o lado do cppcheck já estava resolvido.
+- Por quê: o GCC desta máquina traz o catálogo do compilador em 20 línguas, então o vermelho falso por língua é real fora daqui; os limites falham alto ou exigiriam guarda nova.
+- Porta: mão dupla
+- Custo de reverter: um commit.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: https://cmake.org/cmake/help/latest/command/execute_process.html, https://cmake.org/cmake/help/latest/command/set.html, https://cmake.org/cmake/help/latest/manual/cmake.1.html, https://cmake.org/cmake/help/latest/variable/CMAKE_COLOR_DIAGNOSTICS.html
+
+### 2026-12-22 23:20 -0300 | Abrangência do número de memória do portão de sanitizadores | a ratificar
+- Pergunta: o RSS máximo medido inclui os processos filhos?
+- Opções: (1) medir com sonda descartável; (2) escrever pela documentação; (3) apagar o número.
+- Escolha: opção 1, medida: 10272 kB sozinho, 215072 kB com um filho de 200 MiB, 215200 kB com dois filhos simultâneos, 214924 kB com um neto de 200 MiB.
+- Por quê: o valor é o pico do maior processo isolado, nunca a soma; 22852 segue como piso, e o texto do `C5d` passa a dizer o que foi medido.
+- Porta: mão dupla
+- Custo de reverter: um trecho do `TODO.md`.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: https://man7.org/linux/man-pages/man2/getrusage.2.html
+
+### 2026-12-22 23:20 -0300 | Retirada do parágrafo "não há mais Parcial" | a ratificar
+- Pergunta: a retirada feita pelo orquestrador em 20/11/2026 fica?
+- Opções: (1) fica, assumida pelo CTO; (2) volta relativizada; (3) o `D30` sai do Parcial.
+- Escolha: opção 1.
+- Por quê: frase de inexistência sobre dado que muda envelhece sozinha, e contagem fora da tabela esbarra na GW-30.
+- Porta: mão dupla
+- Custo de reverter: um parágrafo.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: sem URL, decisão interna (GW-30).
+
+### 2026-12-22 23:20 -0300 | Pedido ao claude_configs para desacoplar o aviso do guard de TDD | a ratificar
+- Pergunta: como tirar o acoplamento do `notice.py` com o nome interno do plugin?
+- Opções: (1) função pública e versionada; (2) campo no estado do guard; (3) pedir as duas, com a 1 recomendada.
+- Escolha: opção 3, entregue como prompt para o líder colar numa sessão do claude_configs (L-10 global).
+- Por quê: o contrato público é o mais estável para quem consome, e só a sessão do claude_configs mexe no plugin.
+- Porta: mão dupla
+- Custo de reverter: nenhum.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: sem URL, decisão interna (L-10 global, ADR-026).
+
+### 2026-12-22 23:20 -0300 | Marcadores de glifo no mockup do terminal | a ratificar
+- Pergunta: falta aplicar os marcadores no mockup 11, como a fila dizia?
+- Opções: (1) já aplicados, drenar; (2) aplicar de novo.
+- Escolha: opção 1.
+- Por quê: os dois pares de `<!-- no-mdash:glifos:inicio -->` estão no arquivo desde o commit `d94c259`, com 0 travessão fora deles; a fila buscou o nome da constante e não o marcador.
+- Porta: mão dupla
+- Custo de reverter: nenhum.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: sem URL, medição no próprio repositório.
+
+### 2026-12-22 23:20 -0300 | Fechamento de rodada como passo de domínio e a torre no fechamento (176) | a ratificar
+- Pergunta: como a torre e os efeitos de fim de rodada se penduram no fechamento, se o `RoundEnded` não está no §16?
+- Opções: (1) passo da transição de domínio com evento `round_closed` no retorno e efeitos em passos nomeados e fixos; (2) acrescentar `RoundEnded` ao §16; (3) a torre assina o barramento em `app/`.
+- Escolha: opção 1, com a ordem: evento, disparos de torre por id do dono, o que termina com a rodada, o que avança com ela, limpeza e `roundIndex`.
+- Por quê: o domínio devolve eventos como valor e os barramentos moram em `app/` (decisão de 07/12/2026); a opção 2 toca o §16; a 3 tira a regra do replay.
+- Porta: mão dupla
+- Custo de reverter: três trechos de texto.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: https://cpimhoff.github.io/Sts2-ModSmith/docs/concepts/event-hooks.html
+
+### 2026-12-22 23:20 -0300 | Leitura e consumo da torre pelo Finalizador do Dante (177); o bônus sobe ao líder | a ratificar
+- Pergunta: como o `dante_desmonte` lê e consome a torre do lançador, e como o bônus entra no dano sem mudar o §11?
+- Opções: para o bônus, (1) descarga dos disparos que restavam, no alvo do golpe, pela via de dano fixo; (2) `multSynergy` com condição de sinergia da carta, o que muda o §11; (3) bônus de Power antes da cadeia.
+- Escolha: decididas como R só as regras de motor que valem para qualquer bônus (torre do lançador, de carta ou gadget; leitura no começo da resolução; consumo no fim dela, inclusive em FALHA; Silence não consome). O bônus é Q: vai ao líder como decisão 9 da proposta do D80, com a opção 1 recomendada pelo CTO e a 3 descartada.
+- Por quê: a opção 2 muda o §11 (GW-13) e a 1 muda o efeito e o balanceamento da carta, que são desenho; nenhuma das duas é decisão técnica do C-level.
+- Porta: mão dupla
+- Custo de reverter: três trechos de texto.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: sem URL, desenho sobre o canon interno (`combat.md` §9 e §11, proposta do D80).
+
+### 2026-12-22 23:20 -0300 | O dado que o Firewall lê (178) | a ratificar
+- Pergunta: qual dado tira um aliado da mira?
+- Opções: (1) status `Firewall` lido pela mira como peso zero; (2) registro próprio de cobertura; (3) marca de instante absoluto no ator.
+- Escolha: opção 1, com: todos cobertos, a mira ignora o Firewall; zero depois da provocação; novo sorteio por inimigo em ordem de id quando ele entra; Decrypt o remove; a saída não refaz sorteio; valor no fim do enum.
+- Por quê: o F6 está aprovado, o status já traz duração e eventos, e deixar a party inteira inalvejável seria o botão de vitória que o §15 proíbe.
+- Porta: mão dupla
+- Custo de reverter: quatro trechos de texto.
+- Decidiu: bigtech:caetano-cto (autopilot)
+- Fontes: https://darkestdungeon.wiki.gg/wiki/Stealth_(Darkest_Dungeon)
+
