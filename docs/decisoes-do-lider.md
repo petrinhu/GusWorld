@@ -3220,3 +3220,17 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 2i: dois avôs (o sem nome, morto antes dele; o materno, que guardou a antena); xadrez desde os 5, na praça desde os 7.
 - 2j: as quatro coisas plantadas no conto do Pyotor entram como pistas.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:35 -0300 | História, segunda rodada, itens 2k a 7a
+- 2k: o Seu Bertoldo conhece o Gus e finge que não em público.
+- 2l: sobretudo, árvore de tronco vermelho e cordão viram pistas plantadas.
+- 2n: o Brunus é mentor de poucas semanas, e o pai sabe mais do que diz.
+- 3: Atelaiá é **título herdado**, e a data da fundação foi empurrada três anos.
+- 4: cada catedral menor tem face na cidade e raiz na floresta, ligadas por baixo.
+- 5: "há 3 anos" é a mentira oficial; o Sterling persegue o Patch-Zero desde menino; o Cauã desconfia sem prova.
+- 6: a irmandade mais velha que todas as facções é o **segundo grande mistério**.
+- 7a: o Gus viu e ouviu o Vorto anos antes, sem ligar.
+- Decidiu: o líder.
