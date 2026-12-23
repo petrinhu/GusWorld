@@ -3274,3 +3274,26 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Ratificados como recomendados: G2-07 a G2-10, G2-12, G3-01, G3-02 (texto do Gus Dragon intocado, avisar pelo bus), G3-03.
 - G2-11: **aprovado já** o momento em que o vilão declara o Gus alvo pessoal.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:54 -0300 | Revisão do desenho do jogo, itens 1 a 17
+- 1: refazer a conta da duração da luta com um jogador que joga cartas; se confirmar, dois ou três inimigos fracos por luta.
+- 2: a carta multiplica o ataque (custo 3 rende perto de três de custo 1).
+- 3: a primeira fatia ganha três a cinco lutas livres no fim.
+- 4: uma coisa nova por luta (jogar e examinar; prever; combo).
+- 5: a primeira dedução não tranca a saída.
+- 6: tabela "uma coisa nova por área".
+- 7: inimigo visível como regra, sorteio só onde o lugar pede.
+- 8: **árvore com escolha de verdade** (bifurcações e nós que mudam o que o personagem faz).
+- 9: as regras de luta repetida **ficam todas desde o começo**.
+- 10: **a meta de cerca de 200 combos fica**.
+- 11: a tela mostra o dano previsto; o ensino deixa de prometer que atacar funciona.
+- 12: sem falha total e pouca variação na primeira área.
+- 13: a confusão entre "mana" e "bateria" **fica como está**.
+- 14: perguntar ao Gus Dragon se o Cauã ganha uma segunda carta rápida.
+- 15: a dificuldade pode baixar a qualquer hora; o modo mais duro abre ao zerar em qualquer modo.
+- 16: **só o fôlego**, um medidor, onde a fase pedir.
+- 17: esperar a conta do item 1 e levar ao Gus Dragon com as perguntas da torre.
+- Decidiu: o líder.
