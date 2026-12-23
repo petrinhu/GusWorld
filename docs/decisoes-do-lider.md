@@ -3700,3 +3700,17 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 15:58 -0300 | Ratificação H2-10 a H2-13
 - Iara, Florín, Bento e Dante: aprovados como fixados.
 - Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 15:59 -0300 | Ratificação H2-14 a H2-18
+- Tema do Dante no café; Anhuera há 95 anos; Camila mantém a linha no inventário; cenários aprovados.
+- Decidiu: o líder (todas as recomendadas).
+
+---
+
+
+### 2026-12-23 16:00 -0300 | Ratificação H2-19 a H2-21
+- Objetos da Linda, citação sem fonte e duas "Noites Caladas": aprovados.
+- Decidiu: o líder (todas as recomendadas).
