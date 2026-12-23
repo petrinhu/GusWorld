@@ -9,13 +9,53 @@
 # to each step. On Windows, bash is Git Bash.
 name: Build
 
+# L-35 and the leader's order of 23/12/2026 ("CI apenas para código, texto não"):
+# this workflow runs only when code, build or CI changes. A push of text only
+# (docs, Markdown, art) does not start it. The list is positive on purpose: a new
+# kind of file stays out until someone names it here. Tag pushes ignore paths.
+# No test reads a docs path as text (checked 23/12/2026), so no text path is listed.
 on:
   push:
+    paths:
+      - "core/**"
+      - "content/**"
+      - "domain/**"
+      - "app/**"
+      - "present/**"
+      - "tests/**"
+      - "cmake/**"
+      - "CMakeLists.txt"
+      - ".clang-format"
+      - ".clang-tidy"
+      - "tools/ci/**"
+      - ".github/workflows/**"
+      - ".gitattributes"
   pull_request:
+    paths:
+      - "core/**"
+      - "content/**"
+      - "domain/**"
+      - "app/**"
+      - "present/**"
+      - "tests/**"
+      - "cmake/**"
+      - "CMakeLists.txt"
+      - ".clang-format"
+      - ".clang-tidy"
+      - "tools/ci/**"
+      - ".github/workflows/**"
+      - ".gitattributes"
   workflow_dispatch:
 
 permissions:
   contents: read
+
+# L-35: a new push on the same branch cancels the old run of THIS workflow.
+# The group carries the workflow name, so the workflows of one push never cancel
+# each other. No deploy runs here, so nothing in progress is lost.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -32,6 +72,10 @@ jobs:
       CC: ${{ matrix.cc }}
       CXX: ${{ matrix.cxx }}
     strategy:
+      # L-35: stop at the first error. One red entry cancels the others, and
+      # `gh run rerun --failed <id>` reruns only the failed entries after an
+      # environmental failure confirmed in the log.
+      fail-fast: true
       matrix:
         include:
           - name: Fedora (GCC)
