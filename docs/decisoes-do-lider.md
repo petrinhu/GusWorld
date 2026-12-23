@@ -3891,3 +3891,12 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - A digitação depende de o GlintFx ler teclado e escrever texto: levar ao bus, sem contorno.
 - Arte: lista de arte da fatia e ficha de 8 conferências; bancada em duas etapas; só o líder gera e aprova imagem; chão médio ou claro onde se anda; efeitos à parte; dois vermelhos; laranja vivo só do cabelo do Gus; abertura com moldura única e texto escrito pelo motor.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 17:54 -0300 | Arte 14 a 18, luz sobre o personagem e notícia do GlintFx
+- Marca em duas camadas; referências trocadas por CrossCode, Eastward e Sea of Stars; ferramenta de contagem estendida só para medir e avisar; apresentação de personagem sem giro.
+- Luz: quem ilumina é o GlintFx; não há segundo desenho (mapa de relevo) por imagem.
+- O GlintFx avisou que teclado e mouse já existem desde a versão 0.14.0.0; texto e mapa seguem pendentes, sem data.
+- Decidiu: o líder.
