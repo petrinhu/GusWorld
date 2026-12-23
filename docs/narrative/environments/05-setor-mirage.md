@@ -13,7 +13,7 @@
 
 Setor Mirage é o distrito que **não para de se reescrever em cima de si mesmo**. Cada fachada é resposta a outra fachada. Cada outdoor cobre placa que cobre cripto-glifo. O distrito todo é uma pilha de camadas onde a camada de baixo, se descoberta, contradiz a de cima.
 
-Tom: vertigem saturada. Cores violeta-magenta-cyan em refração constante. Luz que pulsa em ritmo ligeiramente fora de fase com a batida cardíaca, o que cansa o olho em 20 minutos. Som ambient denso (pop hipersaturado Cult em camada baixa, holografia comercial Sterling em camada alta, eco de público em palcos satélites). **Tudo é palco, exceto onde Iara aponta.**
+Tom: vertigem saturada. Cores violeta-magenta-cyan em refração constante. Luz que pulsa em ritmo ligeiramente fora de fase com a batida cardíaca, o que cansa o olho em 20 minutos. Som ambient denso (pop hipersaturado Cult, instrumental, em camada baixa; holografia comercial Sterling em camada alta; eco de aplausos em palcos satélites). **Tudo é palco, exceto onde Iara aponta.**
 
 A regra estética: nada aqui é o que parece, e quem descobre o substrato de baixo geralmente não consegue voltar à camada de cima sem desconforto. Iara é a única pessoa do distrito que **gosta** de ver as três camadas ao mesmo tempo.
 
@@ -82,12 +82,14 @@ Nível -1: depósito convencional, equipamento holográfico. Nível -2: arquivo 
 
 ## 4. Áudio diegético (ganchos)
 
-- **Pop hipersaturado Cult Mirage**, ritmo 128 BPM, vocais filtrados em auto-tune extremo. Toca em loop em alto-falantes públicos. Letra geralmente sobre "ser visto", "brilhar", "pertencer ao espetáculo". Quem mora aqui já não ouve conscientemente; só sente.
-- **Holografia Sterling Voice em loop** ([[in-world-docs]] doc 12). Versão Setor Mirage tem variação: "cidadã Não-Definida, sua identidade hoje é uma escolha estética". Loop a cada 89 segundos. Sutilmente fora de fase entre quatro postes diferentes; o som "viaja" pela rua. É nestes postes, na primeira visita do arco Iara (Ato 2), que o rosto do Sterling aparece pela primeira vez no jogo, qualquer que seja a ordem dos arcos. Numa passagem ambient no Ato 1, os postes mostram só a propaganda corporativa, sem o rosto dele.
+Ambiente sonoro da área: **Vitrine**, o 5 dos oito (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §4).
+
+- **Pop hipersaturado Cult Mirage**, ritmo 128 BPM, vocais filtrados em auto-tune extremo, com letra geralmente sobre "ser visto", "brilhar", "pertencer ao espetáculo"; no som do jogo, a faixa é instrumental, e um sintetizador que imita canto faz o papel dos vocais, sem voz humana e sem letra. Toca em loop em alto-falantes públicos. Quem mora aqui já não ouve conscientemente; só sente.
+- **Holografia Sterling Voice em loop** ([[in-world-docs]] doc 12): a fala de Sterling aparece em texto no holograma, com o toque de fala dele, sem voz. Versão Setor Mirage tem variação: "cidadã Não-Definida, sua identidade hoje é uma escolha estética". Loop a cada 89 segundos. Sutilmente fora de fase entre quatro postes diferentes; o som "viaja" pela rua. É nestes postes, na primeira visita do arco Iara (Ato 2), que o rosto do Sterling aparece pela primeira vez no jogo, qualquer que seja a ordem dos arcos. Numa passagem ambient no Ato 1, os postes mostram só a propaganda corporativa, sem o rosto dele, com o jingle da Sterling Corp.
 - **Aplausos pré-gravados** vazando dos teatros menores em pulsos irregulares. Aplausos sem espetáculo, espetáculo sem público, depende do horário.
-- **Anúncio biossensor de festival próximo:** "Sua adesão sensorial foi reconhecida. Bem-vindo, adepto." (voz feminina suave, dirigida diretamente ao Tavus-Drive do Gus se ele passar perto do Caleidoscópio com bio-tag aberto). Gus pode silenciar com configuração; Iara fez o tutorial dela mesma.
+- **Anúncio biossensor de festival próximo:** "Sua adesão sensorial foi reconhecida. Bem-vindo, adepto." (texto na tela com um tom suave de aparelho, sem voz, dirigido diretamente ao Tavus-Drive do Gus se ele passar perto do Caleidoscópio com bio-tag aberto). Gus pode silenciar com configuração; Iara fez o tutorial dela mesma.
 - **Tique mecânico baixíssimo** vindo de algum lugar não-localizável no Beco dos Vestígios. Cronômetro de latão antigo, escondido. Iara nunca soube de quem; sabe que é ali. Bento, se vier visitar (cross-arco), identifica: "alguém da Ordem deixou em vigília passiva. Ainda funciona."
-- **Sussurro Patch-Zero** no nível -3 das Catacumbas (gancho canal 2 [[lore-bible]] §8.3): "ela mente pra você, gus / você sabe / ela mente / decoy lumen é o nome dela mesma". Detectável só com Matriz Ortodôntica + foco sobre cabo Óxido específico.
+- **Sussurro Patch-Zero** no nível -3 das Catacumbas (gancho canal 2 [[lore-bible]] §8.3), em texto na tela, sobre o chiado do cabo, sem voz: "ela mente pra você, gus / você sabe / ela mente / decoy lumen é o nome dela mesma". Detectável só com Matriz Ortodôntica + foco sobre cabo Óxido específico.
 - **Silêncio**, breve, das 23h59 às 00h00. Sterling Corp não programou. Iara aciona manualmente em ato 2 final (sabotagem festival) e o silêncio dura 47 segundos. Mais curto que a Noite Calada da Zona do Silêncio; mais raro nesta vida.
 
 ---
@@ -146,7 +148,7 @@ Encontrou Iara aos quatro anos, à porta da catedral menor, em -8, quando era ho
 - **Visual:** alto, magro, cabelo curto descolorido violeta-pálido (cor Cult mas desbotada deliberadamente). Cicatriz de queimadura no antebraço direito (acidente de festival, ano -3). Veste Holohaute simples, sem refração ativa.
 - **Hook de diálogo (primeira passagem, sem Iara ao lado):** "Procura artista? Tem muita gente boa aqui. Não custa caro." (Subtexto: protege o beco encaminhando visitantes pros artistas independentes.)
 - **Hook (com Iara, ato 2 mid):** "Ela cresceu. Eu não consigo olhar direito. Manda lembrança pra mim mesmo, depois." Iara não responde. Sérgio entende o silêncio.
-- **Sub-quest:** se Knowledge alta + arco Iara avançado, Sérgio entrega a Iara a fita cassete Sonja "Sonja, equinócio -34" (prop §3). Confirma ele tinha-a guardada por 1 ano. Sub-quest secundária: levar fita pra Joaquim Bartolomeu (Underground técnico, [[factions]] §6) que consegue extrair áudio. Conteúdo: Sonja recitando poema obscuro de despedida 1 mês antes do retiro forçado. Eco pesado em Adila. Quando o áudio sai, o Florín ouve a fita e reconhece a voz, e a lembrança de menino de quatro anos se confirma: as mãos da Sonja sujas de tinta violeta.
+- **Sub-quest:** se Knowledge alta + arco Iara avançado, Sérgio entrega a Iara a fita cassete Sonja "Sonja, equinócio -34" (prop §3). Confirma ele tinha-a guardada por 1 ano. Sub-quest secundária: levar fita pra Joaquim Bartolomeu (Underground técnico, [[factions]] §6) que consegue extrair áudio. Conteúdo: Sonja recitando poema obscuro de despedida 1 mês antes do retiro forçado; no jogo, o poema aparece em texto na tela sobre o chiado da fita, sem voz. Eco pesado em Adila. Quando o áudio sai, o Florín ouve a fita e reconhece a voz, e a lembrança de menino de quatro anos se confirma: as mãos da Sonja sujas de tinta violeta.
 
 #### Florín Estopa, 38, Hierofante artista independente
 
@@ -286,4 +288,4 @@ Indiferente à perseguição.
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (Bloco F, environmental storytelling). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23: o som do Mirage segue as decisões de som do líder de 23/12/2026: nenhuma voz humana, com o pop do Cult instrumental, as falas em texto com toque e o poema da fita em texto (§1, §4, §6), e o ambiente sonoro Vitrine (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F, environmental storytelling). Atualizações exigem aprovação do criador supremo.

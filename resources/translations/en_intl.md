@@ -1,12 +1,12 @@
-# en_intl.md, international English translations
+# en_intl.md, English translations (American spelling)
 
-> Locale fallback international. **VALUES sendo preenchidos para a própria 1.0** (canon: dev em pt-br, en-intl entra no lançamento; corte `C-09` alterado pelo líder em 25/08/2026, `GODS_LAWS.md` GW-29; ver `docs/tech/contrato-i18n.md`).
+> Inglês com grafia americana no texto de sistema e na narração; sotaque de personagem é traço de voz (decisão do líder, 23/12/2026). O identificador `en_intl` fica como está, porque os nomes internos atuais congelam (decisão do líder, 23/12/2026). Glossário e guia de estilo: `guia-de-estilo.md`, nesta pasta. **VALUES sendo preenchidos para a própria 1.0** (canon: dev em pt-br, en-intl entra no lançamento; corte `C-09` alterado pelo líder em 25/08/2026, `GODS_LAWS.md` GW-29; ver `docs/tech/contrato-i18n.md`).
 >
 > Paridade estrutural com pt_br.md obrigatória: toda key em pt_br.md MUST existir aqui (valor vazio aceito durante G1).
 >
 > Formato: `## CHAVE_UPPER_SNAKE` + valor abaixo.
 >
-> Última revisão: 2026-05-19.
+> Última revisão: 2026-12-23.
 
 ---
 

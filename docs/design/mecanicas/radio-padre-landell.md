@@ -10,7 +10,7 @@
 
 O Rádio do Padre Landell é o que dá ao Gus acesso aos Tavus-Eco dos vinte mestres do Codex. Hoje o canon já diz que cada mestre deixou, no próprio artefato ligado à carta dele, um eco compilado de si (o Tavus-Eco, ver `technomagik.md`), e que a party encontra esse eco ao resolver o puzzle daquela missão. Esta decisão acrescenta uma condição anterior a todas: **sem o rádio, o artefato do mestre fica mudo.** O jogador pode resolver o puzzle inteiro, chegar à câmara certa, fazer tudo certo, e não receber carta nenhuma, porque o que falta não é acerto, é o meio físico de sintonizar o eco.
 
-Efeito que o jogador observa: antes de montar o rádio, artefatos de mestre (consoles Era 2, instrumentos rituais Era 1) reagem à resolução do puzzle só até certo ponto (acendem, emitem um padrão, confirmam que "algo" está certo) e paralisam aí, sem produzir a carta. Depois de montado e ligado uma vez, o mesmo artefato, com o mesmo puzzle já resolvido ou resolvido pela primeira vez depois, completa o ciclo inteiro: o Tavus-Eco se ergue, conversa, entrega a carta.
+Efeito que o jogador observa: antes de montar o rádio, artefatos de mestre (consoles Era 2, instrumentos rituais Era 1) reagem à resolução do puzzle só até certo ponto (acendem, emitem um padrão, confirmam que "algo" está certo) e paralisam aí, sem produzir a carta. Depois de montado e ligado uma vez, o mesmo artefato, com o mesmo puzzle já resolvido ou resolvido pela primeira vez depois, completa o ciclo inteiro: o Tavus-Eco se ergue, conversa em texto na tela, com o chiado do rádio e sem voz, entrega a carta.
 
 ## 2. Por que acopla no Tavus-Drive
 
@@ -67,3 +67,5 @@ Num mundo onde os mortos deixam ecos compilados de si em artefatos que esperam p
 ---
 
 **Grounding de pesquisa** (pesquisa web em 12/09/2026, fatos reais, não ficcionados): Roberto Landell de Moura (1861 a 1928), padre católico gaúcho; construiu e demonstrou em São Paulo, em 1893, um transmissor de voz sem fio; equipamento destruído por multidão em Campinas no mesmo ano, sob acusação de bruxaria; patente brasileira de 9 de março de 1901 ("aparelho destinado à transmissão fonética à distância, com fio e sem fio, através do espaço, da terra e da água"); patentes americanas 771917 (Wave Transmitter, 11 de outubro de 1904), 775337 (Wireless Telephone, 22 de novembro de 1904) e 775846 (Wireless Telegraph, 22 de novembro de 1904); arquitetura real do Transmissor de Ondas (microfone eletromecânico, câmara de ressonância, diafragma metálico, bobina de Ruhmkorff, esferas de faísca, antena); telefone sem fio por luz como onda portadora, sob um princípio da luz que ele reivindicava ter descoberto. Nenhum feito foi inventado; nenhum componente real foi trocado por invenção.
+
+**Última revisão:** 2026-12-23: a conversa do Tavus-Eco é texto na tela, com o chiado do rádio, sem voz humana (§1), pela decisão de som do líder de 23/12/2026.

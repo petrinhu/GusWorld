@@ -55,10 +55,12 @@ A sensação não é a de aventura selvagem. É a de **estar dentro de algoritmo
 
 ## 4. Áudio diegético (ganchos)
 
+Ambiente sonoro da área: **Chuva que Conta**, o 7 dos oito (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §4); na Orla Recursiva, a fronteira, o som mistura o 1 e o 7.
+
 - Água gotejando em padrão fractal calculável (Orla, Pântano). Pulso varia conforme zona, sempre matemático.
 - Canto de coruja-Mandelbrot em sequência recorrente truncada (3 piados, depois 5, depois 8, reinicia).
 - Silêncio cortado em zonas de anomalia GRE: o ambient soundscape simplesmente para, como se alguém tivesse mutado o canal, e volta na saída.
-- Sussurros baixos quase-palavras misturados ao soundscape em borda do Mandelbrot. Não são vozes claras; padrões reconhecíveis ([[lore-bible]] §8.3 canal 2).
+- Ruído baixo que lembra sussurro de quase-palavras, misturado ao soundscape em borda do Mandelbrot. Não é voz; forma padrões reconhecíveis ([[lore-bible]] §8.3 canal 2).
 - Tique distante de cronômetro mecânico Era 2 abandonado, ainda funcional, ouvido em ponto profundo da Trilha dos Pioneiros.
 - Estalo grave de ramo que cai em árvore de copa fractal (cadência calculável a partir do fungo de tronco-vermelho).
 
@@ -131,4 +133,4 @@ A câmera entra por uma trilha normal. Há vento. Há canto de coruja distante. 
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo. **Exceção pontual:** §11 acrescentado em 31/08/2026 por autorização expressa do líder; §11 revisado em 05/09/2026 por decisão do líder. §11 ganhou o chefe da corrupção em 22/12/2026 por decisão do líder. O caminho do trunfo Gödel em §11 é decisão do líder da mesma data.
+**Última revisão:** 2026-12-23: o som da Selve segue as decisões de som do líder de 23/12/2026: nenhuma voz humana no canal 2 e o ambiente sonoro Chuva que Conta (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo. **Exceção pontual:** §11 acrescentado em 31/08/2026 por autorização expressa do líder; §11 revisado em 05/09/2026 por decisão do líder. §11 ganhou o chefe da corrupção em 22/12/2026 por decisão do líder. O caminho do trunfo Gödel em §11 é decisão do líder da mesma data.

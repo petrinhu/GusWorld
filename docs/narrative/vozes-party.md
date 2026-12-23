@@ -187,7 +187,7 @@ Contraponto ao Gus/"Dragon" (líder frio e calculista em batalha): o Cauã é o 
 Regra de voz: quando é hora pesada, o bordão SOME. Sem "compila e roda", sem estalar dedo empolgado, sem exclamação. Frases curtas viram frases INCOMPLETAS, cortadas antes do fim, ou ele simplesmente não fala e faz alguma coisa com as mãos (chá, uma ferramenta, qualquer coisa) até a hora de falar chegar. É a mesma contenção da memória formativa dos 12 anos (a cozinha, o chá, o silêncio de 3 minutos antes dele falar).
 
 - **Pulled quote canônico (não reescrever, só usar):** "Eu fui rápido. Eu também devia ter ficado." / EN (aprovado pelo líder 2026-07-18): "I was fast. I should've stayed too."
-- **Pulled quote canônico:** "Volt não é só voltagem. Voltar também conta." / EN: **PENDENTE** (decisão do líder 2026-07-18: fica só em pt-br por ora; o trocadilho Volt/voltar não sobrevive ao inglês, e como a tradução en-intl é pós-v1.0.0, a escolha final foi adiada pra decidir com calma).
+- **Pulled quote canônico:** "Volt não é só voltagem. Voltar também conta." / EN **(PROPOSTA, confirmar)** (2026-12-23): "Volt isn't just voltage. A circuit needs a way back." O par Volt/voltar não existe em inglês, e o inglês recria o efeito com outro jogo de palavras (política do líder, 2026-08-28; `guia-dialogos.md` §11, regra 2): corrente só corre em circuito fechado, com caminho de volta, e "a way back" carrega os dois sentidos, o do fio e o de voltar para quem ficou. Alternativa: "Volt isn't just voltage. What goes out has to come back."
 
 Falas novas reutilizáveis, mesmo registro:
 

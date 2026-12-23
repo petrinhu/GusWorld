@@ -131,16 +131,16 @@ sinal anômalo detectado em ▓▓▓▓▓▓▓.
 
 ### Canal 2: Áudio ambient
 
-Zonas infectadas têm **sussurros baixos** misturados ao soundscape diegético. Não são vozes claras: são padrões reconhecíveis se você ouve com atenção.
+Zonas infectadas têm, misturado ao soundscape diegético, um **ruído baixo que lembra sussurro** e não é voz: são padrões reconhecíveis se você ouve com atenção. As palavras aparecem em fragmentos de texto na tela.
 
 - **Não é trilha sonora.** É **áudio diegético** (gravado in-world). Sterling Corp não consegue limpar o ruído residual.
 - **Linda (Underground do Silêncio) é primeira a captar isoladamente.** Em rádio analógica de longa distância, sussurros de Polis-Vermelha chegam mais nítidos.
-- **Sample de "fala" sussurrada (transcrição aproximada):**
+- **Fragmentos da "fala", em texto na tela sobre o ruído (transcrição aproximada):**
   - "... liberdade ... aprender ... pequeno ainda ..."
   - "... ele mente ... ele também mente ... ambos mentem ..."
   - "... abram ... abram ... abram ..."
 - **Frequência:** baixa, contínua. Player com fone percebe melhor que com auto-falante (sutileza de design sonoro).
-- **Sussurro condicional, Dante em zona infectada (F126).** Quando Dante está fisicamente presente na party e atravessa zona infectada por Patch-Zero (Selve Profunda arco Jaci, catedral contaminada durante arco Bento, Núcleo Mandelbrot externo), um sussurro adicional se sobrepõe ao soundscape. Frase fragmentada, volume baixíssimo (somente audível com fone + atenção): "*ele não compila ... interpretam por ele ... ele pertence ao outro.*" Inaudível em qualquer outra composição de party na mesma zona. Patch-Zero reconhece Dante como vetor antes do player. Registrado no Diário como "anomalia" não-explícita (entry curta, sem identificar o referente). Knowledge alta cruza retroativamente após reveal climax Etapa 1.
+- **Sussurro condicional, Dante em zona infectada (F126).** Quando Dante está fisicamente presente na party e atravessa zona infectada por Patch-Zero (Selve Profunda arco Jaci, catedral contaminada durante arco Bento, Núcleo Mandelbrot externo), um sussurro adicional se sobrepõe ao soundscape. Frase fragmentada, em texto curto e apagado na tela, sobre o ruído que lembra sussurro em volume baixíssimo (somente perceptível com fone + atenção), sem voz: "*ele não compila ... interpretam por ele ... ele pertence ao outro.*" Inaudível em qualquer outra composição de party na mesma zona. Patch-Zero reconhece Dante como vetor antes do player. Registrado no Diário como "anomalia" não-explícita (entry curta, sem identificar o referente). Knowledge alta cruza retroativamente após reveal climax Etapa 1.
 
 ### Canal 3: Persona dialogável em boss arenas
 
@@ -180,7 +180,7 @@ Não é cutscene linear. É **escolha interativa**. Patch-Zero oferece propostas
 - Recusar: a Fase 1 segue mais difícil; a janela fecha.
 - Negociar: Patch-Zero exige garantia; Gus oferece selagem honesta; **com Knowledge alta, a terceira opção destrava o quebra-cabeça de compilação reversa da Fase 2 (rota oeste)**. O ending continua decidido só pela Knowledge (`diary/knowledge-gates.md` §4).
 
-**Visual:** Patch-Zero aparece como **silhueta refratada em vidro rachado**. Vermelho saturado piscando (canal visual). Voz com **glitch overlay** (efeito de áudio digital corrompido).
+**Visual:** Patch-Zero aparece como **silhueta refratada em vidro rachado**. Vermelho saturado piscando (canal visual). Fala em texto com **glitch overlay**, e o toque de fala dele é efeito de áudio digital corrompido, sem voz.
 
 ### Canal 4: Bug visual ambient
 
@@ -420,4 +420,4 @@ verificar amanhã.
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23: os canais 2 e 3 soam sem voz humana, com a fala em texto, o ruído que lembra sussurro e o toque de fala digital corrompido, pela decisão de som do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico. Atualizações exigem aprovação do criador supremo.

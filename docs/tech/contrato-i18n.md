@@ -59,13 +59,22 @@ dados**, nunca de um `switch`/`if locale == "en"` no código ou de um número de
 envelope. Isto é o análogo direto do que a GW-25 já faz para conquista (`.gw.achv`) e para item de
 mundo (`.gw.box`): o catálogo tem N entradas, e N é dado, não constante de compilação.
 
+**Os idiomas futuros são só espanhol, francês, italiano e alemão** (decisão do líder,
+23/12/2026), os latinos que a fonte do jogo desenha (§8.5). Qualquer outro pede ordem nova do
+líder, com o custo de outra fonte e de outra quebra de linha na mesa.
+
 **Recomendação, não decisão fechada:** manter `pt_br` e `en_intl` como identificadores já em uso
-(são estáveis e citados em código, dado e nos dois catálogos vigentes) e adotar, para locales
-**futuros**, identificador no padrão BCP 47 em minúsculas-com-underscore coerente com o que já
-existe (`es_419`, `es_mx`, `ja`, `pt_pt`) em vez de inventar convenção nova a cada idioma. Isto é
-recomendação de estilo, não arquitetura: renomear os dois identificadores existentes para caber
-num padrão retroativo tocaria toda referência já escrita (código, dado, os dois `.md`) por ganho
-zero. **Decisão pendente do líder, quando o terceiro locale for de fato despachado.**
+(são estáveis e citados em código, dado e nos dois catálogos vigentes, e os nomes internos atuais
+congelam, §4.4) e adotar, para locales **futuros**, identificador no padrão BCP 47 em
+minúsculas-com-underscore (`es_419`, `fr`, `it`, `de`) em vez de inventar convenção nova a cada
+idioma. Isto é recomendação de estilo, não arquitetura: renomear os dois identificadores
+existentes para caber num padrão retroativo tocaria toda referência já escrita (código, dado, os
+dois `.md`) por ganho zero. **Decisão pendente do líder, quando o terceiro locale for de fato
+despachado.**
+
+**Arquivo da pasta dos catálogos que não é locale nunca vira locale:** a lista sai do registro, não
+da pasta, e por isso o `README.md` e o `guia-de-estilo.md` de `resources/translations/` nunca são
+lidos como idioma.
 
 ### 2.2 Todo locale carrega um pequeno registro de metadado, não só o texto
 
@@ -77,18 +86,21 @@ declarar, como **dado** (dentro do que `B9` desenhar, não neste documento):
 | identificador estável | chave de lookup do locale |
 | é a referência? (booleano) | só um locale tem isto verdadeiro; hoje é `pt_br` |
 | cadeia de fallback | ver §3; hoje trivial (qualquer locale → referência), campo existe para quando deixar de ser |
-| categorias de plural CLDR aplicáveis | ver §6; hoje `pt_br` e `en_intl` usam as mesmas duas (`one`, `other`) |
+| categorias de plural CLDR aplicáveis | ver §6; medido no CLDR 48 em 23/12/2026: `pt_br` usa `one`, `many` e `other` (o `one` cobre o 0 e o 1, e o `many` só aparece em múltiplo exato de milhão), e `en_intl` usa `one` e `other` |
 
 **Isto não é engenharia adiantada para um problema que não existe:** o campo nasce hoje, vazio ou
 trivial, porque adicioná-lo depois é o próprio re-trabalho de formato que este contrato existe
-para evitar. O que **não** nasce hoje é a lógica que trata categorias além de `one`/`other` — essa
-espera o locale que precisar dela, como qualquer teto técnico faseado da GW-25.
+para evitar. O que **não** nasce hoje é mensagem que escreva categoria além de `one`/`other`: a
+categoria que a mensagem não escreve cai em `other`, como no próprio ICU, e isso cobre o `many` do
+português. Mensagem que precise de mais espera o locale que precisar dela, como qualquer teto
+técnico faseado da GW-25.
 
 ### 2.3 Locale é diferente de idioma
 
-`pt-BR` ≠ `pt-PT`; `en-US` ≠ `en-GB`; um futuro `es` do jogo não pode presumir que serve para
-`es-MX` e `es-ES` ao mesmo tempo sem revisão de vocabulário. O registro de locale (§2.2) é por
-**locale**, não por idioma-macro, precisamente para que essa distinção seja representável quando
+`pt-BR` ≠ `pt-PT`; `en-US` ≠ `en-GB` (o inglês do jogo é o americano, decisão do líder de
+23/12/2026, com as regras em `resources/translations/guia-de-estilo.md`); um futuro `es` do jogo
+não pode presumir que serve para `es-MX` e `es-ES` ao mesmo tempo sem revisão de vocabulário. O
+registro de locale (§2.2) é por **locale**, não por idioma-macro, precisamente para que essa distinção seja representável quando
 surgir. Não se cria dado para variantes regionais hoje (dimensão aberta não é dimensão povoada
 sem necessidade); registra-se que o campo suporta a distinção quando ela for real.
 
@@ -121,6 +133,11 @@ vigor em `resources/translations/pt_br.md`, mantida aqui). Hoje, com dois locale
 trivial: `en_intl` vazio cai direto em `pt_br`. Nada aparece em branco para o jogador nunca —
 branco é indistinguível de "nada devia estar aqui", e é exatamente o oposto do que se quer numa
 UI: melhor mostrar pt-br do que mostrar nada.
+
+É também o estado da fala do Gus em inglês que o líder ainda não aprovou: a chave inglesa fica
+vazia e o jogo mostra o português (decisão do líder, 23/12/2026). O texto se escreve por área, com
+o inglês logo depois do português de cada cena, e a área só fecha com os dois (decisão do líder,
+23/12/2026).
 
 ### 3.3 A chave não existe em locale NENHUM
 
@@ -220,6 +237,32 @@ nó novo com um `id` que ainda não existe e emenda-se o grafo, sem tocar identi
 traduzido. A numeração de dois dígitos do piloto da Cena 15 (`n01`...`n27`) existe para
 ordenação alfabética de arquivo, não para ordenação de jogo — não confundir as duas.
 
+### 4.4 Nome interno novo: em inglês, e fala de cena por cena e número
+
+**Decidido pelo líder em 23/12/2026:** *"Nomes internos: os atuais congelam; daqui em diante, em
+inglês, e fala de cena por cena e número."*
+
+- **Os nomes que já existem congelam.** As 362 chaves de cada catálogo (medido em 23/12/2026) ficam
+  como estão, em português ou em inglês, inclusive as que carregam pedaço da frase
+  (`DIALOGUE_CENA15_M1_N03_ERRADO`), e o mesmo vale para os identificadores `pt_br` e `en_intl`.
+  Renomear seria o rekey que o §4.3 proíbe.
+- **Nome novo é em inglês**, com o prefixo de domínio do §4.1: a chave do nome do perfil de
+  jogador, que ainda não existe, nasce `PROFILE_NAME_LABEL`, nunca `PERFIL_NOME_...`. Nenhuma chave
+  nova duplica uma congelada só para ter o nome em inglês. Nome próprio do mundo entra como é
+  (`ACTOR_DORALICE`), e lugar com palavra comum entra pela forma inglesa da tabela de nomes
+  (`resources/translations/guia-de-estilo.md` §5). Se o nome que o jogador vê mudar depois, a
+  chave fica.
+- **Fala de cena é identificada só pela cena e pelo número.** O `dialogue_id` nomeia a cena, em
+  inglês, e nunca um pedaço de fala; o `node_id` é só o número, na numeração de dois dígitos de
+  `spec-gw-text.md` §6. A escolha do jogador mantém o nome, como o líder decidiu (P-4, "Nome por
+  nó, mais seguro", `spec-gw-text.md` §12), agora em inglês.
+
+**Forma concreta, proposta para o CTO ratificar (GW-11):** `DIALOGUE_<SCENE_ID>_N01` para a fala e
+`DIALOGUE_<SCENE_ID>_N04_CHOICE_CURIOUS` para a escolha, com o `<SCENE_ID>` em snake_case inglês no
+arquivo (por exemplo, `opening_bedroom`). Conta como nome existente, e por isso congela, a chave que
+um arquivo de dado já cita sem valor no catálogo, como o `CARD_ECO_SONICO_NAME` de
+`resources/cards/eco_sonico.gw.card`.
+
 ---
 
 ## 5. Contexto para quem traduz
@@ -262,8 +305,8 @@ Pluralização hoje é feita **por escrita manual**, caso a caso:
   automático em {0} minuto(s)."* — isto **quebra** em qualquer idioma cuja regra de plural não
   seja "sufixo opcional", que é a maioria delas fora do inglês simplificado. Português já erra
   aqui de verdade: "em 1 minuto(s)" lido em voz alta soa errado, e um idioma com mais categorias
-  de plural que o inglês (russo tem quatro; árabe tem seis) não tem como caber nesse padrão de
-  jeito nenhum.
+  de plural que o inglês (o próprio português tem três no CLDR, e o espanhol, o francês e o
+  italiano também) não tem como caber nesse padrão de jeito nenhum.
 
 ### 6.2 Decisão: ICU MessageFormat, num subconjunto escrito em casa
 
@@ -342,6 +385,9 @@ contexto do §5 explicando que aquele termo é intencionalmente preservado — s
 tradutor futuro (ou um MT com revisão) não tem como distinguir "esqueceram de traduzir" de "é pra
 ficar assim", e a segunda leitura errada é pior que a primeira porque silenciosamente destrói lore.
 
+**A regra de nomes por classe e a tabela dos dois idiomas**, que o líder aprova (decisão de
+23/12/2026), ficam em `resources/translations/guia-de-estilo.md` §5.
+
 **Consequência para granularidade (§4.2):** um termo de lore sem tradução honesta **não abre chave
 própria** — ele é parte do valor de uma chave normal (de UI, de diálogo, de prosa), com o
 comentário de contexto ao lado. Não se cria uma classe de chave "glossário protegido"; o que
@@ -349,32 +395,99 @@ protege é o comentário, não o formato.
 
 ---
 
-## 8. Orçamento de expansão
+## 8. Orçamento de expansão, limite de caixa e caracteres
 
-**Regra geral, sem medir texto específico ainda porque não há `present/` (GW-06):** nenhum
-contêiner de texto pode ser dimensionado no tamanho exato do texto em pt-br. A referência de
-mercado (alemão e francês tipicamente +30-40% sobre o inglês; línguas com escrita mais larga por
-caractere, ou línguas que precisam de transliteração, até +50%) vale como piso de folga a exigir
-de qualquer caixa de diálogo, rótulo de botão ou HUD, quando a camada de apresentação nascer.
-Truncar com reticências é falha de design, não solução — a caixa cresce, faz *word-wrap*, ou o
-elemento usa largura mínima flexível; nunca corta o texto de um idioma porque coube no idioma de
-desenvolvimento.
+### 8.1 Regra geral
 
-**Risco concreto já identificado no corpus, não hipotético:** o comentário em `pt_br.md` sobre
-`SAVE_LOAD_WARN_DAMAGED` documenta que a fonte pixel do jogo (**PixelOperatorMono**,
-`resources/fonts/`) **não cobre** `U+26A0` (sinal de alerta) — por isso o prefixo escolhido foi `!`
-ASCII em vez do símbolo. Isto é uma evidência real, medida ao vivo, de que a fonte bitmap fixa do
-jogo tem um repertório de glifos limitado. **Consequência que este contrato tem que declarar em
-vez de esconder:** locale como dimensão aberta cobre a estrutura do catálogo (chave, valor,
-fallback, plural). Ela **não** resolve sozinha um idioma cujo alfabeto a fonte pixel atual não
-desenha — japonês, coreano, árabe, ou qualquer script fora do repertório latino acentuado que
-`PixelOperatorMono` cobre hoje exigiria **fonte adicional por locale**, o que é dado (arquivo de
-fonte por locale) se o renderizador de texto (ainda não escrito, é trabalho da camada `present/`
-que a GW-06 ainda bloqueia) já nascer preparado para trocar fonte por locale, e é retrabalho de
-formato se o renderizador nascer hardcoded numa fonte só. **Isto fica registrado como pendência
-para quando `present/` for desenhado — não é decisão deste documento, mas é o tipo de decisão que,
-se tomada errado, transformaria "acrescentar idioma" de volta em "mudar formato" para qualquer
-idioma fora do alfabeto latino.**
+Nenhum contêiner de texto pode ser dimensionado no tamanho exato do texto em pt-br. O inglês não é
+mais curto: em 97 das 357 chaves preenchidas ele passa o português (medido em 23/12/2026). Alemão e
+francês costumam passar o inglês em 30% a 40%, e essa é a folga que o idioma falso de 40% (§8.4)
+cobra de toda caixa de diálogo, rótulo de botão ou HUD. Truncar com reticências é falha de design,
+não solução — a caixa cresce, faz *word-wrap*, ou o elemento usa largura mínima flexível; nunca
+corta o texto de um idioma porque coube no idioma de desenvolvimento.
+
+### 8.2 Limite de letras e de linhas por tipo de caixa
+
+**Decidido pelo líder em 23/12/2026:** *"Caixa de texto com limite de letras e linhas conferido por
+máquina, com idioma falso 40% mais longo."* Na opção que ele escolheu, cada texto diz em que caixa
+mora, a conferência reprova o que estoura, em qualquer idioma, e os limites são fechados com quem
+desenha as telas, depois da decisão do tamanho de letra.
+
+- A caixa é dado da chave, no formato que `B9` desenhar; o limite é dado do tipo de caixa.
+- A conferência quebra a linha pela mesma regra do jogo. Quem mede e escreve texto na tela é o
+  GlintFx (LEI ZERO), e a conferência usa a mesma regra de quebra dele. A fonte não tem o hífen
+  suave, então nenhuma quebra hifeniza.
+- Nenhum limite vem do código do projeto anterior (GW-01): o teto de 45 letras do registro de luta
+  em `docs/design/propostas/copy-stubs-combate.md` §2 foi medido nesse código e não vale.
+
+| Tipo de caixa | Já fixo por decisão do líder (23/12/2026) | Espera a tela e o tamanho de letra |
+|---|---|---|
+| Nome do perfil | até 13 letras, números e espaço | nada |
+| Nome completo do Gus | `Gus "Dragon" [perfil] Vector Tavus Vance`; com perfil de 13, são 45 caracteres (conta) | a largura de cada tela que o mostra, que tem de caber os 45 |
+| Menu de luta | dois andares, até sete itens à vista | letras por item |
+| Resultado da luta | uma frase clara, com a mensagem de programador menor | letras por linha de cada uma |
+| Ficha do alvo | duas ou três linhas | letras por linha |
+| Dificuldade | duas linhas por modo | letras por linha |
+| Registro de luta | linha limpa | letras por linha e linhas à vista |
+| Carta | título na faixa, apelido menor na linha de tipo | letras da faixa, da linha de tipo e da caixa de efeito |
+| Fala e narração (`warm`, `terminal`) | só avança por comando | letras por linha e linhas por caixa |
+| Botão, rótulo e dica | nada | letras |
+| Diário e telas da família caderno | fonte própria | tudo: a fonte do caderno ainda não foi escolhida, e, se não tiver largura fixa, o limite vira medida em vez de conta |
+
+### 8.3 A conta na fonte do aparelho
+
+A fonte das telas da família aparelho (**PixelOperatorMono**, `resources/fonts/`) tem largura fixa.
+Medido no arquivo em 23/12/2026: toda letra avança meio em (800 de 1600 unidades), a maiúscula tem
+900 unidades de altura, e a linha soma 1672 (ascendente 1300, descendente 300, entrelinha 72). No
+tamanho natural (16 pontos por em), cada letra ocupa 8 pontos de largura e a linha 16,7 de altura;
+no dobro, 16 e 33,4. O espaçamento exato de linha é o do GlintFx.
+
+Para uma caixa com largura interna `L` e altura interna `A`, em pontos da tela-base, a conta é
+aritmética, não decisão, com a linha arredondada para cima: letras por linha = piso(`L` ÷ (8 ×
+`e`)) e linhas = piso(`A` ÷ (17 × `e`)), com `e` = 1 no tamanho natural e `e` = 2 no dobro. Na
+tela-base de 1920 por 1080 (decisão do líder, 23/12/2026), uma linha da largura inteira teria 240
+letras no natural e 120 no dobro, antes das margens.
+
+**O que impede fixar qualquer número hoje:** a regra *"Texto no tamanho natural da fonte ou no
+dobro, nunca menor"* (decisão do líder, 23/12/2026) foi proposta sobre a tela-base de 960 por 540,
+e a tela-base passou a 1920 por 1080 no mesmo dia. Na base nova, o tamanho natural ocupa metade da
+altura na tela do jogador. Enquanto o líder não disser em qual das duas bases o "natural" se mede,
+os limites de letras ficam abertos.
+
+### 8.4 O idioma falso
+
+Uma rodada da conferência usa um idioma falso, 40% mais longo (decisão do líder, 23/12/2026), para
+testar os idiomas futuros antes de pagar tradução. **Forma concreta, proposta para o CTO ratificar
+(GW-11):**
+
+- Gerado na hora da conferência, a partir do mais longo dos dois valores de cada chave; nunca
+  versionado, nunca escolhível pelo jogador, nunca entregue no jogo.
+- Cresce 40%, arredondado para cima, e troca letras por acentuadas que a fonte desenha (á, ç, ñ, ü,
+  ß), para testar também o repertório dos idiomas futuros.
+- Preserva a parte variável e a sintaxe de plural e de `select` (§6.2).
+- Marca começo e fim com colchetes, para o corte aparecer.
+- Identificador fora da faixa de idioma real: `qps_ploc`, o pseudo-idioma que o Windows usa, num
+  código que o BCP 47 reserva para uso privado (`qaa` a `qtz`).
+- O estouro no idioma falso reprova, como nos idiomas reais, porque a folga já é exigida no §8.1.
+
+### 8.5 Caracteres
+
+Medido em 23/12/2026: a fonte do aparelho desenha 238 caracteres, e nenhum valor dos dois catálogos
+usa caractere fora dela. Ela tem as letras do espanhol, do francês, do italiano e do alemão (ñ, ç,
+œ, ß, ä, ö, ü, ¿, ¡, « »), e por isso são esses os idiomas futuros (§2.1). Faltam, entre os que o
+texto planejado usa: ª, º, §, as setas, π, √, ², ³, ≤, ≥, ≠ e o sinal de alerta `U+26A0` (por isso
+o `!` ASCII de `SAVE_LOAD_WARN_DAMAGED`, comentado em `pt_br.md`). Falta também o traço sobre vogal
+longa (ā), que a língua inventada admite ao lado do acento agudo.
+
+**Decidido pelo líder em 23/12/2026:** os caracteres que faltam são acrescentados, e o líder disse,
+verbatim, *"gerar texto é para o glintfx"* (pedido enviado). Pela opção escolhida, entram ª, º, as
+setas, π e o mínimo de sinais de conta, numa lista fechada depois de varrer os textos, e uma
+conferência automática reprova qualquer texto com caractere que a fonte da caixa não tem.
+
+**A fonte da família caderno** (decisão do líder de 23/12/2026: *"Duas famílias de tela (aparelho e
+caderno), cada uma com sua fonte"*), quando for escolhida, tem de desenhar as mesmas letras do
+português, do inglês e dos quatro idiomas futuros; sem isso, a promessa do §2.1 falha nas telas do
+Diário.
 
 ---
 
@@ -384,7 +497,8 @@ idioma fora do alfabeto latino.**
 |---|---|---|
 | `resources/translations/README.md` | Manual operacional dos catálogos `.md` atuais (formato `## CHAVE`, workflow de adicionar chave, naming por prefixo) | Este contrato **endossa** a nomenclatura e a formaliza (§4, §5); tem autoridade de **regra**, o README continua como **manual de operação do dia a dia** enquanto o formato `.gw.text` de `B9` não substitui os `.md` atuais. Onde os dois divergirem, este contrato vence, porque `B9` depende dele. |
 | `docs/narrative/propostas/cena15-dlgtxt-PILOTO-PROPOSTA.md` | Proposta (não canon) de conversão de uma cena para o formato `.gw.text` | A convenção de chave de diálogo dela (`DLG-03`) é generalizada aqui (§4.1); a triagem de trocadilho/jargão (`DLG-12`, e `guia-dialogos.md` §11) é referenciada no §7 como o precedente correto de tratamento caso a caso |
-| `docs/narrative/guia-dialogos.md` §11 | Regra de trocadilho/jargão: caso a caso, versão própria por idioma quando o par não sobrevive | Complementar a este contrato, não sobreposta: §11 decide **quando reescrever o efeito em vez de traduzir literalmente**; este contrato (§7) decide **como o termo intraduzível fica marcado na chave** |
+| `docs/narrative/guia-dialogos.md` §11 | Regra de trocadilho/jargão: duas regras por tipo de fala (decisão do líder, 23/12/2026); na fala de cena e de personagem, caso a caso, com o inglês recriando o efeito | Complementar a este contrato, não sobreposta: §11 decide **quando reescrever o efeito em vez de traduzir literalmente**; este contrato (§7) decide **como o termo intraduzível fica marcado na chave** |
+| `resources/translations/guia-de-estilo.md` | Glossário e guia de estilo por idioma, regra de nomes por classe e tabela de nomes (proposta à espera do líder) | Complementar: o guia decide **como o texto se escreve** em cada idioma; este contrato, **como a chave e o formato o carregam** |
 | `docs/tech/convencao-formatos-gw.md` | A convenção `.gw.<tipo>` e a lista de treze tipos | `B9` (dependente deste contrato) escreve a spec de `.gw.text` dentro dessa convenção |
 | `GODS_LAWS.md` GW-18, GW-22, GW-25, GW-29 (`C-09`), GW-30 | Leis vinculantes | Este contrato é a leitura operacional delas para o domínio de texto; não substitui nenhuma |
 
@@ -395,8 +509,8 @@ idioma fora do alfabeto latino.**
 - Se e quando migrar `{0}`/`{1}` existentes para placeholder nomeado — pode ser gradual (§6.3).
 - Esquema de identificador de locale para o terceiro idioma em diante — recomendação dada, decisão
   fica para quando o terceiro locale for despachado (§2.1).
-- Fonte/glifo por locale na camada de apresentação — registrado como risco (§8), decisão de quando
-  `present/` for desenhado, fora do escopo da GW-06 hoje.
+- Os limites de cada caixa — fechados com quem desenha as telas, depois do tamanho de letra (§8.2,
+  §8.3).
 
 ---
 
@@ -421,6 +535,8 @@ para os itens abaixo, a resposta for sim:
       que é convenção de organização, não de runtime).
 - O parser aceita `{arg}` nomeado e o subconjunto ICU de `plural`/`select` do §6.2 (ou a
       alternativa que o líder aprovar no lugar).
+- Cada chave diz em que caixa o texto mora, e a conferência de limite (§8.2) e de caractere
+      (§8.5) roda em todos os locales e no idioma falso (§8.4).
 - Nada do texto do jogador chega em texto puro na distribuição — a fonte fica no repositório,
       o artefato entregue é o pacote compilado e selado (GW-18, GW-25), sem exceção para
       locale nenhum, inclusive os que ainda não existem.
@@ -430,10 +546,13 @@ para os itens abaixo, a resposta for sim:
 ## 11. Pendências registradas neste documento
 
 1. Esquema de identificador para locales futuros (BCP 47 ou manter convenção livre) — §2.1.
-2. Fonte por locale na camada de apresentação, quando `present/` nascer — risco declarado no §8,
-   não decidido aqui.
+2. Limites de letras e de linhas de cada caixa, depois do tamanho de letra e das telas — §8.2 e
+   §8.3.
 3. Momento de migrar placeholder posicional para nomeado nas chaves já publicadas — §6.3, pode ser
    gradual.
+4. Forma concreta do nome interno novo (§4.4) e do idioma falso (§8.4), para o CTO ratificar.
 
 **Decidido, fora desta lista:** adoção do subconjunto ICU MessageFormat como sintaxe de
-placeholder/plural/gênero — decisão do líder em 01/09/2026, registrada no §6.2.
+placeholder/plural/gênero — decisão do líder em 01/09/2026, registrada no §6.2. Idiomas futuros
+(§2.1), nome interno (§4.4), limite de caixa com idioma falso e caracteres (§8) — decisões do líder
+de 23/12/2026.

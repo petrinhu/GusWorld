@@ -139,7 +139,9 @@ on_enter: <flag_expr>     // opcional
 
 - **`node_id`**: snake_case, com prefixo numérico de dois dígitos por convenção (`n01`, `n02`, ...
   nunca `n1`) — existe só para ordenação alfabética do arquivo fonte; a ordem de jogo real vem dos
-  links `->`, nunca da numeração (`contrato-i18n.md` §4.3).
+  links `->`, nunca da numeração (`contrato-i18n.md` §4.3). Em `.gw.text` novo, o `dialogue_id` é
+  inglês e nomeia a cena, e o `node_id` de fala de cena é só o número, sem palavra da fala; os já
+  escritos congelam (decisão do líder de 23/12/2026, `contrato-i18n.md` §4.4).
 - **`speaker`** (obrigatório): referencia um personagem (`CHARS.md`) ou um id de sistema (hoje só
   `terminal`, usado para narração/log). **Decisão do líder: o gerador confere `speaker` contra o
   inventário de personagens.** `speaker` que não é nem uma entrada de `CHARS.md` nem um id de

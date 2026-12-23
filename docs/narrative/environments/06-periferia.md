@@ -96,14 +96,16 @@ Três lotes contíguos, três quadras ao norte da oficina Dante. Na frente, a ca
 
 ## 4. Áudio diegético (ganchos)
 
+Ambiente sonoro da área: **Solda e Gerador**, o 4 dos oito (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §4).
+
 - **Solda elétrica em pulsos curtos**, vindo de oficinas diferentes em horários sobrepostos. Cria padrão estocástico ambient característico do bairro. Quem cresceu aqui (Dante) consegue identificar oficina específica pela frequência da solda.
 - **Gerador a diesel a cada três quarteirões**, ronco grave constante. À noite, alguns geradores apagam (oficina fechou); outros acendem (manutenção noturna). O bairro nunca está totalmente parado.
 - **Caminhão FIR passando**, ronco mais pesado que carro comum, frenagem brusca em esquinas. Patrulha rotineira. NPCs do bairro reconhecem pelo som antes de ver. Dante reconhece a 2 quarteirões de distância (Knowledge média: tic visual dele).
-- **Conversas de aprendizes** com mestres em pátio aberto, vocabulário técnico C-Arcane ("loop de força aqui não fecha, vê?"; "esse Token tá pisando no anterior; reescala"; "se compilar agora, crasha"). Densidade técnica autêntica.
+- **Conversas de aprendizes** com mestres em pátio aberto, em texto curto na tela quando o jogador passa perto, sobre o som das ferramentas, sem voz; vocabulário técnico C-Arcane ("loop de força aqui não fecha, vê?"; "esse Token tá pisando no anterior; reescala"; "se compilar agora, crasha"). Densidade técnica autêntica.
 - **Tela LED Sterling com erro Janelarum em loop sonoro:** "tum-tum-CRASH" (jingle de inicialização interrompido, repetido a cada 11 segundos). Quem cresceu aqui já não ouve conscientemente; turistas do Núcleo se irritam em 5 minutos.
 - **Sirene de patrulha FIR (rara, séria):** sirene amarela-aguda, padrão proprietário, ressoa por quarteirões. Comunidade silencia em 2 segundos. Sirene = batida em andamento. Janelas fecham; aprendizes recolhem; oficinas baixam metade da porta.
-- **Sussurro Patch-Zero (raro):** canal 2 [[lore-bible]] §8.3. Detectável só com Matriz Ortodôntica em ponto específico próximo da subestação 11 (cabos contaminados por exposição cruzada). "ele está em volta de você, gus / olha pra esquerda."
-- **Música ambient ocasional:** brega periférico em rádio de bancada (pop romântico simples, autêntico, sem refinamento Cult Mirage) misturado com metal industrial em outras oficinas (paradoxo cultural canônico [[tradicoes-cultura]]). Cauã ouve ambos. Iara, se cruzar, classifica: "isto é honesto pelo menos."
+- **Sussurro Patch-Zero (raro):** canal 2 [[lore-bible]] §8.3. Detectável só com Matriz Ortodôntica em ponto específico próximo da subestação 11 (cabos contaminados por exposição cruzada), em texto na tela, sobre o chiado dos cabos, sem voz: "ele está em volta de você, gus / olha pra esquerda."
+- **Música ambient ocasional:** brega periférico em rádio de bancada (pop romântico simples, autêntico, sem refinamento Cult Mirage; no som do jogo, sempre instrumental, sem letra e sem voz) misturado com metal industrial em outras oficinas (paradoxo cultural canônico [[tradicoes-cultura]]). Cauã ouve ambos. Iara, se cruzar, classifica: "isto é honesto pelo menos."
 - **Click suave repetido**, fora de fase com o ambient, vindo da oficina Alencar à noite: terminal Sterling lacrado (§3 prop) ativando. Inaudível a 5 metros. Detectável com Matriz Ortodôntica em sub-quest específica pré-reveal. (Knowledge alta: player descobre antes do climax.)
 
 ---
@@ -344,4 +346,4 @@ Mateus: (pra si mesmo, alto demais, costume de quem
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (Bloco F, environmental storytelling). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23: o som da Periferia segue as decisões de som do líder de 23/12/2026: nenhuma voz humana, com as conversas e o canal 2 em texto e a música de rádio instrumental, e o ambiente sonoro Solda e Gerador (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F, environmental storytelling). Atualizações exigem aprovação do criador supremo.

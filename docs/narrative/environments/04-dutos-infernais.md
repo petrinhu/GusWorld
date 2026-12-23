@@ -39,7 +39,7 @@ Plataforma elevada na entrada do nível 1, descendo do Núcleo Metropolitano. Ca
 Câmara grande do nível 3, originalmente reservatório hidrotérmico desativado nos anos -20 quando a Apex-Data, com o Sterling na diretoria técnica, redirecionou fluxo pra extração privada (os runners dizem "a Sterling Corp", oito anos antes de ela existir, e só erram o nome). Os runners ocuparam. Mobília improvisada: pneus empilhados como cadeiras, mesa central feita de placa de circuito-impresso antiga, lâmpadas remendadas pendendo do teto por fios trançados, fogareiro elétrico no canto, pilha de carregadores de pulso compartilhados em prateleira improvisada. Parede do fundo grafitada com mapa rabiscado dos níveis 1-6, mapa coletivo, atualizado continuamente. Nível 7 está marcado com X grande e a palavra "NÃO" em vermelho.
 
 **Função narrativa:** hub seguro alternativo do arco Cauã. Onde Gus conhece Tao Berisi, Inês, Bel, Pirilampo, Tata Bruno. Comunidade canônica. Pillar 4: vida cotidiana dos peers, sem adultos ofuscando.
-**Primeira impressão:** o cheiro aparece primeiro (sugerido por VO: "cheira a fio queimado e café-de-neurônio"). Depois som: conversa baixa de seis crianças, alguém estalando os dedos (não necessariamente Cauã; tic regional dos runners), fogareiro chiando. Visão: laranja-quente quase domesticado.
+**Primeira impressão:** o cheiro aparece primeiro (sugerido por uma fala: "cheira a fio queimado e café-de-neurônio"). Depois som: alguém estalando os dedos (não necessariamente Cauã; tic regional dos runners), fogareiro chiando, e a conversa baixa de seis crianças, em texto curto na tela, sem voz. Visão: laranja-quente quase domesticado.
 **Gancho exploratório:** mapa rabiscado na parede é interativo. Player que olha de perto vê detalhes anotados ("aqui o Pirilampo tropeçou", "buraco do setor 5", "MOSCA: não passar 14h"). Sub-quest Knowledge: descobrir o que é "MOSCA" (resposta: drone Sterling em órbita específica). Inês conta se Gus pergunta direito.
 
 ### 2.4 Brecha do Setor 4-Norte
@@ -86,14 +86,16 @@ Nível 5, profundidade 80m. Pilar de pedra escura, dois metros de diâmetro, cra
 
 ## 4. Áudio diegético (ganchos)
 
-- **Vibração baixa contínua das turbinas:** presença sub-bass constante em todo o complexo. Aumenta de intensidade nos níveis 2-3, diminui descendo (níveis 4-5 mais quietos). Player não percebe conscientemente até o som **parar** numa cena de pane (§8.B); silêncio repentino é mais alarmante que ruído crescente.
+Ambiente sonoro da área: **Respiração do Duto**, o 3 dos oito (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §4).
+
+- **Vibração baixa contínua das turbinas:** presença sub-bass constante em todo o complexo, com uma camada mais alta que até alto-falante de notebook toca. Aumenta de intensidade nos níveis 2-3, diminui descendo (níveis 4-5 mais quietos). Player não percebe conscientemente até o som **parar** numa cena de pane (§8.B); silêncio repentino é mais alarmante que ruído crescente.
 - **Vapor escapando por válvulas em padrão pulsante:** chiados rítmicos a cada 3-7 segundos por válvula; várias válvulas operando dessincronizadas produzem padrão denso. Os runners conseguem ouvir pessoa nova caminhando porque o passo não-treinado pisa fora do ritmo do vapor.
 - **Scripts Pythia compilando ao vivo:** terminais industriais emitem chirps eletrônicos curtos durante compilação. Ciclos de meio segundo. Quando vários terminais compilam simultaneamente, vira coro de pequenos beeps. Cauã reconhece status de execução só pelo timbre.
 - **Sirenes baixas de turno de noite (22h a 06h):** alarme amarelo contínuo em volume baixo nos níveis 1-2, indica "operação noturna FIR oficial". Não é emergência; é protocolo administrativo. Runners aprendem a ignorar. Cena §8.A.
 - **Eco metálico de passos:** ferro batendo em ferro. Cada nível tem reverberação diferente; runners experientes localizam quem está caminhando só pelo som. Cauã sabe quem está pelo passo do Tao Berisi (mais leve) ou pelo passo da Bel (mais firme).
 - **Carne-de-rato-cinético sendo grelhada no fogareiro:** chiado de gordura caindo na resistência elétrica. Cheiro descrito como "frango defumado com nota metálica" ([[tradicoes-cultura]] §Comidas). Sustento principal dos runners.
 
-Spec sonora detalhada (Hz exatos, layers, mixagem turbinas vs Pythia chirps) delegada a Fase 2 com `audio-designer-composer`.
+A mistura fina (Hz exatos, camadas, mixagem turbinas vs Pythia chirps) se fecha de ouvido (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §7).
 
 ---
 
@@ -237,4 +239,4 @@ Diário entry destrava sobre Pythia em situação real + improviso técnico Pill
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (Bloco F, environmental storytelling). Expansão futura: paleta detalhada + spec sonora exata em Fase 2 com `art-director` + `audio-designer-composer`. Sub-rotina Pythia exemplo da Vinheta B deve ser validada por `engine-graphics-programmer` / `lead-game-designer` na implementação real (hoje é prosa narrativa, não código rodável).
+**Última revisão:** 2026-12-23: o som dos Dutos segue as decisões de som do líder de 23/12/2026: nenhuma voz humana (§2) e o ambiente sonoro Respiração do Duto, com a camada da turbina que todo aparelho toca (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F, environmental storytelling). Expansão futura: paleta detalhada em Fase 2 com `art-director`. Sub-rotina Pythia exemplo da Vinheta B deve ser validada por `engine-graphics-programmer` / `lead-game-designer` na implementação real (hoje é prosa narrativa, não código rodável).

@@ -200,7 +200,7 @@ Romance; gore explícito centrado no Gus; fan-service edgy; dilema moral cínico
 
 ### Paletas e soundscape
 
-Decidido pelo líder em 07/12/2026 (`docs/decisoes-do-lider.md`, linha 29): uma paleta por área, agrupadas nas oito famílias de cenário, e oito ambientes sonoros com variação por área; o guia de arte (`docs/art/style-guide.md`, hoje com 2 paletas, cidade e Selve) se reescreve por essa regra no item `D77`. Cada paleta e cada ambiente se definem em **modo colaborativo com `art-director` + `audio-designer-composer`**.
+Decidido pelo líder em 07/12/2026 (`docs/decisoes-do-lider.md`, linha 29): uma paleta por área, agrupadas nas oito famílias de cenário, e oito ambientes sonoros com variação por área; o guia de arte (`docs/art/style-guide.md`, hoje com 2 paletas, cidade e Selve) se reescreve por essa regra no item `D77`. Cada paleta e cada ambiente se definem em **modo colaborativo com `art-director` + `audio-designer-composer`**. Os oito ambientes sonoros foram aprovados pelo líder em 23/12/2026, alinhados às famílias do guia de arte (`docs/art/style-guide.md` §4.5), e o desenho de cada um está em `docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §4.
 
 ### Anti-mecânicas
 

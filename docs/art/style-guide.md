@@ -104,18 +104,18 @@ A regra antiga, "cidade e Selve nunca se misturam até o ato 3", sai desta seç�
 
 | # | Família (setting de Pillar 5) | Áreas do mundo (`mundo-topologia.md` §2 e §7) | Paleta | Ambiente sonoro |
 |---|---|---|---|---|
-| 1 | GusWorld City | Distritos Inferiores, Núcleo Metropolitano (fora a Cúpula Sterling e as torres em volta, da família 8) | §4.1 (vigente para a família; variação por área: decisão pendente do líder) | a definir, pelo `audio-designer-composer` |
-| 2 | Catedrais de Neo-Sylvania | Catedrais Neo-Sylvania | amostra do diretor de arte, a aprovar pelo líder | a definir |
-| 3 | Dutos Infernais | Dutos Infernais | amostra do diretor de arte, a aprovar pelo líder | a definir |
-| 4 | Periferia Industrial | Periferia, Ferrovelhos, Montadora Confluência | amostra do diretor de arte, a aprovar pelo líder | a definir |
-| 5 | Setor Mirage | Setor Mirage | amostra do diretor de arte, a aprovar pelo líder | a definir |
-| 6 | Zona do Silêncio | Zona do Silêncio, Área faraday | amostra do diretor de arte, a aprovar pelo líder | a definir |
-| 7 | Selve Sombria | Selve Sombria; Selve Profunda | §4.2 (vigente para a família) | a definir |
-| 8 | Catedrais de Silício + Cúpula Sterling | Núcleo Metropolitano: a Cúpula Sterling e as torres em volta, segunda paleta do Núcleo | amostra do diretor de arte, a aprovar pelo líder | a definir |
+| 1 | GusWorld City | Distritos Inferiores, Núcleo Metropolitano (fora a Cúpula Sterling e as torres em volta, da família 8) | §4.1 (vigente para a família; variação por área: decisão pendente do líder) | Relógio da Praça |
+| 2 | Catedrais de Neo-Sylvania | Catedrais Neo-Sylvania | amostra do diretor de arte, a aprovar pelo líder | Nave dos Cronômetros |
+| 3 | Dutos Infernais | Dutos Infernais | amostra do diretor de arte, a aprovar pelo líder | Respiração do Duto |
+| 4 | Periferia Industrial | Periferia, Ferrovelhos, Montadora Confluência | amostra do diretor de arte, a aprovar pelo líder | Solda e Gerador |
+| 5 | Setor Mirage | Setor Mirage | amostra do diretor de arte, a aprovar pelo líder | Vitrine |
+| 6 | Zona do Silêncio | Zona do Silêncio, Área faraday | amostra do diretor de arte, a aprovar pelo líder | Três Metros |
+| 7 | Selve Sombria | Selve Sombria; Selve Profunda | §4.2 (vigente para a família) | Chuva que Conta (na Selve Profunda, a variação funda) |
+| 8 | Catedrais de Silício + Cúpula Sterling | Núcleo Metropolitano: a Cúpula Sterling e as torres em volta, segunda paleta do Núcleo | amostra do diretor de arte, a aprovar pelo líder | Ar Limpo |
 
 **Decisões do líder de 23/12/2026:** a Orla Recursiva não tem família própria e é a mistura das famílias 1 e 7 (§4.4); a Montadora Confluência entra na família 4, a Área faraday na 6, a Selve Profunda na 7 e a família 8 no Núcleo Metropolitano. As paletas das famílias 2 a 6 e 8 saem de amostras do diretor de arte, uma imagem por família com a variação de cada área, e o líder aprova uma por uma.
 
-**Ambientes sonoros:** um por família, com variação por área, conforme a decisão de 07/12/2026. O `audio-designer-composer` propõe o nome e o desenho sonoro de cada um, e o líder aprova (decisão do líder de 23/12/2026). A âncora de cada família, por ora, é a identidade-síntese de `pillars.md` Pillar 5 (por exemplo, acústica reverberante solene nas Catedrais; silêncio gótico e ruído branco na Zona do Silêncio).
+**Ambientes sonoros:** um por família, com variação por área, conforme a decisão de 07/12/2026. Os oito, com nome e desenho, foram aprovados pelo líder em 23/12/2026, e o desenho de cada um (o que soa sempre, o que soa de vez em quando e o silêncio dele) está em `docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §4. Na Orla Recursiva, o som mistura o 1 e o 7, como a paleta (§4.4).
 
 **Conflito aberto (não resolvido aqui):** o ato 3 do color script (§6) pede mistura deliberada de cidade e Selve nas Catedrais de Silício, e `docs/design/pillars.md` Pillar 5 (linha 185) chama o cenário 8 de clímax do ato 3, com exterior híbrido de cidade e Selve; a §4.4 põe o clímax final na Selve Profunda e reprova mistura fora da fronteira e desse clímax. Decisão pendente do líder.
 
@@ -234,4 +234,6 @@ Nenhum destes pontos foi decidido nesta atualização; listados aqui pra virarem
 **Revisão prevista:** após a primeira fatia jogável (`docs/design/primeira-fatia-jogavel.md`): a missão de abertura, dos Distritos Inferiores aos Dutos, com o primeiro combate em dupla e sem a floresta. Atualizar paletas/budgets com dados reais de perf das áreas que a fatia mostra.
 
 ---
+
+**Última revisão:** 2026-12-23: os oito ambientes sonoros aprovados pelo líder entram na coluna de som da §4.5.
 

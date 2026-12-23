@@ -162,9 +162,14 @@ Passo a passo pra revisão retroativa (uso pelo `revisor-textual` ou `narrative-
 
 ---
 
-## 11. Trocadilho e jargão NÃO se traduzem: cada idioma ganha a própria versão (regra do criador, 2026-07-26)
+## 11. Trocadilho e jargão na passagem de idioma: duas regras por tipo de fala
 
-**A regra, e ela é caso a caso (refinamento do criador, 2026-07-26): alguns trocadilhos SE traduzem, outros não. Resolve-se um a um, nunca por atacado.**
+**As duas regras (decisão do líder, 2026-12-23):**
+
+1. **Fala sorteada e repetida não usa trocadilho preso a um idioma.** Resposta de código de trapaça e farpa de evento são muitas, se repetem e às vezes se combinam (o código de trapaça cola uma fala sorteada num fechamento sorteado), então a graça tem de passar para qualquer idioma com tradução normal. Nos códigos de trapaça, vale também para fala já aprovada (regra do líder, 2026-12-11).
+2. **Fala de cena e de personagem pode usar trocadilho, e o inglês recria o efeito** com outro trocadilho, em vez de traduzir ao pé da letra e entregar uma frase sem graça (política do líder, 2026-08-28, para a classe inteira de piada, trocadilho e jogo sonoro). A triagem abaixo e o teste do item 3 de "Como aplicar" (regra do criador, 2026-07-26) valem para esta regra.
+
+**A triagem da regra 2 é caso a caso: alguns trocadilhos SE traduzem, outros não. Resolve-se um a um, nunca por atacado.**
 
 Fala cuja graça depende de **trocadilho, jargão técnico ou par de termos** entra numa triagem antes de ir para tradução:
 
@@ -175,18 +180,19 @@ Não presuma nenhum dos dois lados. **Testar o caso concreto** é o único méto
 
 **Por que existe:** é o problema clássico do filme americano dublado, em que o trocadilho morre na passagem e sobra uma frase sem graça que ninguém entende. Aqui o risco é maior, porque a piada costuma carregar informação de personagem.
 
-**O caso que gerou a regra (farpa F09, deslize do Dante).** O deslize precisa que uma palavra da linguagem errada escape da boca dele e ele se corrija tarde demais.
+**O caso que gerou o teste (farpa F09, deslize do Dante).** O deslize precisa que uma palavra da linguagem errada escape da boca dele e ele se corrija tarde demais.
 
 - **Em inglês funciona `compile` → `assemble`:** o par é imediato, porque *assembler* é o nome da ferramenta e o verbo existe no uso corrente.
 - **Em pt-br esse par MORRE.** Ninguém diz "montar" para assembly em português; usamos a palavra "assembly" e derivados como "assemblar". Traduzir "assemble" por "monta" produz uma frase que **nem quem entende de linguagens decifra** (foi exatamente o que aconteceu quando isto foi testado com o criador).
 - **A versão pt-br usa outro par:** `ponteiro` → `endereço`. Ponteiro é a marca do C-Arcane e já é canon; endereço é o que o Asmódico manipula e é palavra do dia a dia.
+- **A F09 é farpa de evento, da regra 1.** O par do pt-br também funciona em inglês (`pointer` → `address`). Se a farpa passa a usar esse par nos dois idiomas, no lugar da versão `compile` → `assemble` registrada nela, é decisão do líder, porque a farpa foi aprovada palavra por palavra.
 
 **Como aplicar:**
 
-1. Ao escrever fala com trocadilho ou jargão, **marque-a como "checar na passagem de idioma"**, e faça a triagem acima **uma a uma**. Marcar tudo como "versão por idioma" é tão errado quanto mandar tudo para tradução literal.
+1. Ao escrever fala de cena ou de personagem com trocadilho ou jargão, **marque-a como "checar na passagem de idioma"**, e faça a triagem acima **uma a uma**. Marcar tudo como "versão por idioma" é tão errado quanto mandar tudo para tradução literal. Na fala sorteada e repetida, não escreva trocadilho preso a um idioma (regra 1).
 2. Escreva a versão pt-br **primeiro** (é a língua de desenvolvimento) e registre ao lado, quando já souber, o par que funciona em inglês. Não force o mesmo par nos dois.
-3. Critério de aceitação: **um falante nativo daquele idioma que entende do assunto tem que pegar a piada sem explicação.** Se precisa de nota de rodapé, a versão está errada.
-4. Vale para o `i18n-l10n-specialist` e para qualquer tradução futura: **não traduza estas falas, peça a versão**.
+3. Critério de aceitação: **um falante nativo daquele idioma que entende do assunto tem que pegar a piada sem explicação.** Se precisa de nota de rodapé, a versão está errada. No inglês, quem aplica o teste é a sessão do Claude, na revisão antes da venda (decisão do líder, 2026-12-23; não há falante nativo contratado).
+4. Vale para o `i18n-l10n-specialist` e para qualquer tradução futura: **não traduza estas falas, peça a versão**. Fala da regra 1 que chegar com trocadilho preso a um idioma volta para quem escreveu.
 
 ---
 

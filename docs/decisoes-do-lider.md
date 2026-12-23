@@ -4119,3 +4119,12 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Nomes parecidos: Einstein vira **Zweistein**, Mandelbrot vira **Kernbrot**, Hayek vira **Haineck**. Ainda não aplicados.
 - Homenagens que ferem as três regras: adaptar agora, com aprovação do líder, antes de nascer arte delas.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 20:16 -0300 | Som: realizações de "nenhuma voz humana"
+- Aprovado: coros em instrumentos; falas de poste e rádio em texto com toque do personagem; risada de criança da Zona em ordens de texto; pop com sintetizador.
+- A voz da Linda soa num teremim. O lugar da Cúpula usa o tom da voz pública da Sterling Corp.
+- Suavizar a dor auditiva, verbatim: "nao suavize dor auditiva" (alcance em confirmação).
+- Decidiu: o líder.

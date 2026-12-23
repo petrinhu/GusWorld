@@ -37,7 +37,7 @@ Cada doc segue template fixo (10 seções, padrão estável cross-settings). Pla
 
 - **Cross-era profundidade aplicada em todos 8 settings.** Cada doc tem §5 "Ruínas cross-era" obrigatória: vestígio Era 1 (Pré-Código / Neo-Sylvania) + Era 2 (Compilador) + Era 3 (Sterling). Player aprende a "ler camadas" do mundo conforme avança.
 - **NPCs ambientais = tipos genéricos + 2-3 nomeados por setting.** Não infla [[factions]] (NPCs lore-importantes já catalogados lá). Os nomeados aqui são **NPCs de cenário** (vendedor, guarda, monge de manutenção, criança da rua) com 1 hook de diálogo cada. Função: textura social, não load narrativo.
-- **Áudio = ganchos textuais.** Apenas descrição evocativa do que se ouve. Sem LUFS, sem spec de layers, sem mix técnico. Spec sonora completa delegada a `audio-designer-composer` em Fase 2 de produção, em modo colaborativo.
+- **Áudio = ganchos textuais.** Apenas descrição evocativa do que se ouve. Sem LUFS, sem spec de layers, sem mix técnico: o desenho dos oito ambientes sonoros, um por família de cenário do guia de arte, e a mistura estão em `docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §4 e §7, e cada doc aponta o ambiente da área no começo da §4. Nenhum gancho usa voz humana (corte C-04): o que alguém diz vira texto na tela, com o toque de fala de quem fala ou um som sem voz (chiado de rádio, tom de aparelho, sino), e canto e coro viram instrumento que imita canto.
 - **Vinhetas sensoriais** são prosa curta (4-8 linhas), sem diálogo, estilo "câmera entra em X". Servem como referência de mood para `art-director` e `level-designer` em blockout.
 - **Ganchos mecânicos** são conceitos de 1 linha. Detalhamento (regras de puzzle, balance de encontro, tabela de loot) cabe a docs de design dedicados em Fase 2.
 - **Zero em-dash horizontal (U+2014) em conteúdo narrativo.** Substituição por vírgulas, pontos, parênteses, dois pontos.
@@ -67,4 +67,4 @@ Cada doc segue template fixo (10 seções, padrão estável cross-settings). Pla
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23: a regra de áudio dos ganchos segue as decisões de som do líder de 23/12/2026: nenhuma voz humana e os oito ambientes sonoros (Notas de design). Revisão anterior: 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo.

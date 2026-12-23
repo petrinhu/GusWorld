@@ -31,7 +31,7 @@ Cinquenta metros de pé direito, doze pilares de pedra escura cravejados de crip
 Sala fechada atrás da nave, dois lances de escada subindo. Estantes de madeira-de-lei encerada. Arcas de cedro lacradas com mecanismos Asmódicos simples. Aqui Velhusto guarda o diário pessoal de Atelaiá Chevalier ([[in-world-docs]] doc 3) e a cópia de arquivo do diário recente de Aldebrando Chevalier, feita antes da entrega do original a Bento, três meses antes do início do jogo.
 
 **Função narrativa:** descoberta-chave do arco Bento. Lore-expansão Patch-Zero séculos antes de Sterling.
-**Primeira impressão:** poeira fina suspensa visível em raio de luz oblíquo. Cheiro forte de cedro envelhecido (sugerido por VO Bento: "minha avó cheirava a isto").
+**Primeira impressão:** poeira fina suspensa visível em raio de luz oblíquo. Cheiro forte de cedro envelhecido (sugerido por uma fala do Bento: "minha avó cheirava a isto").
 **Gancho exploratório:** três arcas. Uma aberta (Atelaiá). Uma trancada com mecanismo Asmódico de 7 dentes (requer Bento na party). Uma lacrada com cera vermelha; Velhusto não autoriza abertura. Player nunca sabe o que tem dentro. Stinger silencioso.
 
 ### 2.3 Capela do Sino Mecânico Asmódico
@@ -83,13 +83,15 @@ Atrás da nave principal, conjunto de três edifícios baixos em pedra-aparelhad
 
 ## 4. Áudio diegético (ganchos)
 
+Ambiente sonoro da área: **Nave dos Cronômetros**, o 2 dos oito (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §4).
+
 - **Tique-taque polifônico contínuo:** dezenas de cronômetros em sincronia desigual produzem padrão complexo determinístico. Player ouve antes de ver a nave. Volume baixo, presença constante. Quando catedral entra em estresse (cena Patch-Zero pré-jogo, arco Bento sub-beat Ten), o padrão **desincroniza sutilmente**: três cronômetros adiantam um terço de segundo, audível só pra Bento.
 - **Sino mecânico em ressonância acústica:** raríssimo. Quando dispara, vibração toma a capela inteira. Não é badalo: é nota fundamental sustentada virando feedback. Hertz baixos. Caixa de som de subwoofer deve respeitar.
-- **Canto coral em dialeto pré-Asmódico:** 4 minutos por ano, Vigília Neo-Sylvania. Dentro do jogo: aparece se cronologia permite ato 2 cruzar 21 março. Quatro mestres entoando harmonia modal não-temperada. Player atento percebe que escala não é ocidental moderna.
-- **Recitação dos 40 nomes em latim litúrgico:** ocorre em Vigília + aniversários de catedral. Voz única (mestre sênior) recita lista. Nomes têm cadência poética. Bento sabe de cor desde os 8.
-- **Eco prolongado de passos:** acústica da nave é arquitetada para reverberação longa. Sussurros viajam vinte metros. Player aprende sem ser dito: silêncio é etiqueta.
+- **Canto coral em dialeto pré-Asmódico:** 4 minutos por ano, Vigília Neo-Sylvania. Dentro do jogo: aparece se cronologia permite ato 2 cruzar 21 março. Quatro mestres entoando harmonia modal não-temperada; no som do jogo, quatro instrumentos que imitam canto tocam essa harmonia, sem voz humana. Player atento percebe que escala não é ocidental moderna.
+- **Recitação dos 40 nomes em latim litúrgico:** ocorre em Vigília + aniversários de catedral. O mestre sênior recita a lista sozinho; no jogo, os nomes aparecem em texto na tela, um a um, na cadência da recitação, cada um com um toque de sino baixo, sem voz. Nomes têm cadência poética. Bento sabe de cor desde os 8.
+- **Eco prolongado de passos:** acústica da nave é arquitetada para reverberação longa. O menor ruído viaja vinte metros. Player aprende sem ser dito: silêncio é etiqueta.
 
-Spec sonora detalhada (Hz exatos, layers, mixagem) delegada a Fase 2 com `audio-designer-composer`.
+A mistura fina (Hz exatos, camadas, mixagem) se fecha de ouvido (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §7).
 
 ---
 
@@ -189,4 +191,4 @@ O monge para. O sino continua vibrando por mais vinte segundos por inércia. Dep
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (Bloco F, environmental storytelling). Expansão futura: paleta detalhada + spec sonora exata em Fase 2 com `art-director` + `audio-designer-composer`.
+**Última revisão:** 2026-12-23: o som das Catedrais segue as decisões de som do líder de 23/12/2026: nenhuma voz humana, com o canto coral em instrumentos e a recitação em texto com sino (§4), e o ambiente sonoro Nave dos Cronômetros (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F, environmental storytelling). Expansão futura: paleta detalhada em Fase 2 com `art-director`.

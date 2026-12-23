@@ -430,7 +430,7 @@ Lista completa de plants/payoffs em [[foreshadow-links]] (130 plants canônicos 
 ## 8. Acessibilidade
 
 - **Fonte de corpo ajustável:** 8pt mínimo (texto compacto) → 16pt máximo (alta legibilidade). Slider em opções gerais.
-- **Cursiva substituível:** opção "**Bloco-letra para anotações**" em opções → toda layer 1 (cabeçalhos, margens, sticky notes) renderiza em sans-serif limpo. Reduz imersão diegética mas garante leitura para dislexia/baixa visão. Setting on por padrão se localização for idioma com leitura RTL ou caractere extenso (mandarim, japonês).
+- **Cursiva substituível:** opção "**Bloco-letra para anotações**" em opções → toda layer 1 (cabeçalhos, margens, sticky notes) renderiza em sans-serif limpo. Reduz imersão diegética mas garante leitura para dislexia/baixa visão.
 - **Contraste WCAG AA mínimo:** texto sobre papel = 7.1:1 (atende AAA). Sticky notes coloridos têm contraste validado individualmente.
 - **Daltonismo:** sticky notes não dependem só de cor. Cada cor tem forma distinta:
   - Laranja: post-it retangular padrão (forma 1)

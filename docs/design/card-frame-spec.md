@@ -16,7 +16,7 @@
 
 ## Layout comum (todas as cartas)
 
-- Topo em arco: **nome** da carta (serifado, small-caps).
+- Topo em arco: **nome** da carta (serifado, small-caps). Na carta de mestre, a faixa leva o **título** no idioma do jogador, e o apelido em inglês, que nunca se traduz, vai em letra menor na linha de tipo (decisão do líder, 23/12/2026).
 - **Janela de arte** (~45-55% da altura): onde entra a FIGURA INTERIOR da carta (gravura/desenho, discussão futura separada; NÃO a foto de referência de sprite).
 - **Sigilo do domínio** (canto sup. esq. da arte, com glow na cor do domínio) + **custo** (canto sup. dir.).
 - **Linha de tipo** (ex.: `passiva // chave`, monoespaçada, na cor do domínio).

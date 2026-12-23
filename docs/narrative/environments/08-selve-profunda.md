@@ -71,14 +71,16 @@ Coração geometricamente impossível da Selve Profunda. Clareira fractal aninha
 
 ## 4. Áudio diegético (ganchos)
 
+Ambiente sonoro da área: **Chuva que Conta**, o 7 dos oito, na variação funda (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §4).
+
 - **Cantante de ruído coerente.** Insetos, anfíbios, pássaros. Padrão Perlin de três oitavas, audível como tapete sonoro contínuo de chiado vivo. Fundo permanente da exploração regular. Jaci aprendeu a ouvir oito espécies separadas no fundo único.
 - **Pulso de bioluminescência subaudível.** Cada flor luminosa pulsa em frequência fixa entre 1Hz e 4Hz, padrão de razão recorrente entre espécies. Não-audível por si, mas o cérebro do jogador percebe o ritmo via flicker visual. Sentido como calma.
 - **Tique de cristal Neo-Sylvania.** Câmara de coleta de DNA: tique muito leve de cristal contra cristal a cada 23 segundos, perpetuamente, mesmo selada. Ainda não decifrado. Mariana achou que era ressonância térmica; Hugo Tirol acha que é metrônomo intencional Era 1. Jaci não tem teoria.
 - **Distorção em zonas de deleção.** Ao aproximar-se de clareira cinza, áudio diegético **rateia**: chiado vivo de fundo perde uma oitava, depois duas, depois fica em silêncio chapado. Dentro da clareira, áudio é silêncio absoluto (não o silêncio da Zona do Silêncio, que tem 47Hz residual; aqui é silêncio digital, sem assinatura). Inquietação imediata.
 - **Som de pata de raposa-fractal mutante.** Pisada do mesmo pé soa diferente cada vez. Variação aleatória sem padrão. Indica fauna com sintaxe quebrada (Patch-Zero ou GRE).
-- **Coro vespertino do vilarejo.** Crianças cantam cantiga de roda ao pôr-do-sol no Pelicano Branco. Letra em mistura de português arcaico e fragmentos de Pythia. Linguagem cotidiana herdada.
-- **Sussurro de Patch-Zero canal 2** em proximidade do Núcleo Mandelbrot Interno. Mais audível aqui que em qualquer outro setting. Frases parciais em pseudocódigo corrompido. Jaci percebe como "o que mexe na linfa, não o que mexe no sangue."
-- **Voz off-screen de Sterling holograma drone**, mid-volume, durante encontro Ten do arco Jaci. Diz "saneamento ecológico está em curso. Cidadãos do vilarejo podem aceitar relocação subsidiada." Loop. Sem ironia perceptível. Mariana, que está perto, não responde.
+- **Coro vespertino do vilarejo.** Crianças cantam cantiga de roda ao pôr-do-sol no Pelicano Branco. Letra em mistura de português arcaico e fragmentos de Pythia. Linguagem cotidiana herdada. No som do jogo, um instrumento que imita canto toca a cantiga, sem voz humana e sem letra.
+- **Sussurro de Patch-Zero canal 2** em proximidade do Núcleo Mandelbrot Interno: o ruído que lembra sussurro, sem voz, é mais audível aqui que em qualquer outro setting, e as frases parciais em pseudocódigo corrompido aparecem em texto na tela. Jaci percebe como "o que mexe na linfa, não o que mexe no sangue."
+- **Fala off-screen de Sterling holograma drone**, durante encontro Ten do arco Jaci, em texto na tela, com o toque de fala de Sterling em volume médio, sem voz. Diz "saneamento ecológico está em curso. Cidadãos do vilarejo podem aceitar relocação subsidiada." Loop. Sem ironia perceptível. Mariana, que está perto, não responde.
 
 ---
 
@@ -201,4 +203,4 @@ Trilha de aproximação ao Núcleo Mandelbrot Interno, três quilômetros a sul 
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (Bloco F, environmental storytelling). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23: o som da Selve Profunda segue as decisões de som do líder de 23/12/2026: nenhuma voz humana, com a cantiga do vilarejo em instrumento e o canal 2 e a fala do drone em texto (§4), e o ambiente sonoro Chuva que Conta, na variação funda (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F, environmental storytelling). Atualizações exigem aprovação do criador supremo.

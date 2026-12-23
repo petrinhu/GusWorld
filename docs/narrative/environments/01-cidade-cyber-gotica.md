@@ -9,7 +9,7 @@
 
 Cidade ciber-gótica de baixa estatura comparada ao que se imagina por "megacidade": ela é **densa**, não alta. Prédios de 8 a 14 andares predominam, encostando uns nos outros, escadarias externas de ferro fundido subindo por fachadas que misturam pedra Era 1 reaproveitada, latão Era 2 oxidado e painéis Janelarum Era 3 rachados. Neon ciano risca o céu noturno em letreiros que travam três segundos a cada cinco. A grid das ruas é ortogonal no Núcleo Metropolitano (herança dos engenheiros de C-Arcane que projetaram o Hub) e quebra em ângulos estranhos nos distritos periféricos, onde a cidade nova teve que contornar fundações Neo-Sylvania que ninguém ousou demolir.
 
-A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O trem suspenso passa pontual. A fonte central da Praça da Compilação ainda gira em mecanismo de latão de 700 anos. E a propaganda holográfica cromada da Sterling Corp aparece em cada esquina, dizendo "continue", mês após mês, com a voz neutra de quem está convencido de que ninguém vai parar. No Ato 1, o holograma é só corporativo, sem o rosto de Sterling Locke; o rosto dele só entra nos hologramas a partir da primeira visita ao Setor Mirage, no Ato 2.
+A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O trem suspenso passa pontual. A fonte central da Praça da Compilação ainda gira em mecanismo de latão de 700 anos. E a propaganda holográfica cromada da Sterling Corp aparece em cada esquina, dizendo "continue" em texto na tela, com o jingle da empresa, mês após mês, no tom neutro de quem está convencido de que ninguém vai parar. No Ato 1, o holograma é só corporativo, sem o rosto de Sterling Locke; o rosto dele só entra nos hologramas a partir da primeira visita ao Setor Mirage, no Ato 2.
 
 ## 2. Landmarks (5)
 
@@ -19,7 +19,7 @@ A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O
 
 **Tetra-Torre Janelarum (Núcleo Metropolitano, lado norte).** Sede operacional do sistema operacional. Quatro torres geminadas de 12 andares com fachada de painéis de tela que mostram simultaneamente o mesmo conteúdo travando em pacotes de 1 segundo. À noite vira lampejo ciano fantasmagórico sobre o setor. Drones Sterling Corp circulam o último andar.
 *Primeira impressão:* todas as quatro torres mostrando o mesmo erro de carregamento ao mesmo tempo, depois a mesma cena de propaganda 0.3 segundos fora de sincronia.
-*Gancho exploratório:* terminal público no térreo permite leitura de docs; no Ato 1 ele repete propaganda corporativa em locução sintética, com o selo da empresa, sem rosto e sem a voz de Sterling Locke, e o [[in-world-docs]] doc 12 só entra no loop depois da primeira visita ao Setor Mirage.
+*Gancho exploratório:* terminal público no térreo permite leitura de docs; no Ato 1 ele repete propaganda corporativa em texto na tela, com o selo da empresa e o jingle da Sterling Corp, sem rosto e sem a fala de Sterling Locke, e o [[in-world-docs]] doc 12 só entra no loop depois da primeira visita ao Setor Mirage.
 
 **Mercado da Sucata Honesta (entre Núcleo e Periferia).** Feira coberta semi-permanente onde técnicos independentes vendem hardware reaproveitado. Toldos costurados, chão de cimento manchado, cheiro de óleo industrial e café-de-neurônio. Compradores e vendedores misturam crédito Sterling e token-rádio Underground sem cerimônia.
 *Primeira impressão:* bancada onde um velho conserta Tavus-Drive enquanto, três metros adiante, criança troca peça por feijão-computacional.
@@ -59,8 +59,10 @@ A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O
 
 ## 4. Áudio diegético (ganchos)
 
+Ambiente sonoro da área: **Relógio da Praça**, o 1 dos oito (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §4).
+
 - Tique sincronizado do cronômetro de latão da fonte Engrenagem-Mestra, em loop perpétuo de fundo (1 tique por segundo, exato).
-- Locução sintética cromada da propaganda Sterling Corp repetindo "continue" no loop de cinco minutos dos postes, ouvida ao longe; depois da primeira visita ao Setor Mirage, a voz passa a ser a de Sterling Locke.
+- Propaganda Sterling Corp no loop de cinco minutos dos postes: o jingle da empresa, ouvido ao longe, com "continue" em texto no holograma; depois da primeira visita ao Setor Mirage, a fala passa a ser a de Sterling Locke, com o rosto dele e o toque de fala dele, sem voz.
 - Chuva de drone metálica passando alto sobre Anel Verde (cresce em frequência conforme jogo progride, indicador ambient de pressão Sterling).
 - Pulso elétrico de transformador FIR mal ajustado no Mercado da Sucata (zumbido de 60Hz baixinho, perto da bancada de Inácia).
 - Buzina distante de trem suspenso Era 2 atravessando a cidade ao amanhecer e ao crepúsculo (pontual; população programa rotina por ela).
@@ -71,7 +73,7 @@ A sensação dominante é a de uma cidade que **funciona apesar de si mesma**. O
 
 - **Era 2 (Era do Compilador):** placa cerimonial dos 4 engenheiros (Lin Tórun, Rosaria Galp, Henrique Pira, Marcela Sívo) no átrio da Universidade Pública. Estátua de Atelaiá Chevalier em praça lateral. Trem suspenso Era 2 ainda operando. Edifícios residenciais cinza de tijolo (Edifício Vance entre eles) construídos no boom -100 a -50. Arco monumental do Anel Verde com inscrição C-Arcane esmaecida.
 
-- **Era 3 (Era Sterling, presente):** Tetra-Torre Janelarum (Era 3 pura). Painéis Janelarum em fachadas de prédios mais novos. Pedestal vazio Era 3 "reservado para monumento Sterling Corp" na Praça da Compilação. Drones Sterling Corp circulando últimos andares de prédios altos. Sinalização holográfica corporativa em postes (cromado pulsante; no Ato 1, propaganda em locução sintética com o selo da empresa, sem rosto e sem a voz dele; quando o jogador volta da primeira visita ao Setor Mirage, os postes passam à voz de Sterling Locke, num loop de cinco minutos: a cidade muda depois que você vê o rosto). Cartões de crédito Sterling como moeda dominante.
+- **Era 3 (Era Sterling, presente):** Tetra-Torre Janelarum (Era 3 pura). Painéis Janelarum em fachadas de prédios mais novos. Pedestal vazio Era 3 "reservado para monumento Sterling Corp" na Praça da Compilação. Drones Sterling Corp circulando últimos andares de prédios altos. Sinalização holográfica corporativa em postes (cromado pulsante; no Ato 1, propaganda em texto na tela com o selo da empresa e o jingle da Sterling Corp, sem rosto e sem a fala dele; quando o jogador volta da primeira visita ao Setor Mirage, os postes passam à fala de Sterling Locke, com o rosto dele e o toque de fala dele, num loop de cinco minutos: a cidade muda depois que você vê o rosto). Cartões de crédito Sterling como moeda dominante.
 
 ## 6. NPCs ambientais
 
@@ -118,4 +120,4 @@ A câmera começa em telhado do Edifício Vance. Uma antena caseira improvisada 
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23: o som da cidade segue as decisões de som do líder de 23/12/2026: nenhuma voz humana, com a propaganda dos postes em texto na tela, o jingle da Sterling Corp e, depois do Mirage, o toque de fala de Sterling Locke (§1, §2, §4, §5); ambiente sonoro Relógio da Praça (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo.

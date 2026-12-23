@@ -94,9 +94,9 @@ Camera ESTATICA (battle-screen D7): screen-shake e um deslocamento curto do fram
 
 ---
 
-## 4. Tabela de sons (3.x) - PENDENTE, FAZER SO APOS O VISUAL
+## 4. Tabela de sons (3.x) - PENDENTE, FAZER SO APOS O VISUAL E O SOM DO GLINTFX
 
-Decisao do criador (2026-06-25): o audio entra **depois** do visual de combate estar de pe. Registrado aqui como tabela pendente; a producao e do `audio-designer-composer` (cross-ref CLAUDE.md, squad Fase 2). Cada som lista o **gatilho** (evento do combate que dispara) e o **status** (todos "a definir, pos-visual").
+Decisao do criador (2026-06-25) e do lider (2026-12-23): o audio entra **depois** do visual de combate estar de pe e de o GlintFx tocar som. Registrado aqui como tabela pendente; a producao e do `audio-designer-composer` (cross-ref CLAUDE.md, squad Fase 2). Cada som lista o **gatilho** (evento do combate que dispara) e o **status** (todos "a definir, pos-visual").
 
 | # | Som | Gatilho (evento do combate) | Status |
 |---|---|---|---|
@@ -109,6 +109,7 @@ Notas pra o `audio-designer-composer` (quando entrar):
 - O hit-pause (§3.3) e oportunidade natural de acento sonoro (o silencio do freeze vende o impacto).
 - O canal CRIT pede variacao sonora (mais forte/agudo); a FALHA pede um som de "erro de compilacao" (coerente com o VFX `FALHA DE COMPILACAO`, vfx §3), nao um vocal de dor.
 - UM som por familia em 3.1 (5 sons), nao um por carta (anti-explosao de assets pra solo G1); variacao por modificador/combo e polimento posterior.
+- Filtro, eco e reverberacao, distorcao e distancia sao feitos ao vivo pelo som do GlintFx, nao gravados no arquivo; efeito curto vai sem compressao, em WAV (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §7).
 
 ---
 

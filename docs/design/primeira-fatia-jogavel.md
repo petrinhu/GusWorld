@@ -1,6 +1,6 @@
 # Primeira fatia jogável: a missão de abertura
 
-**Status:** escopo decidido pelo líder em 07/12/2026 e em 23/12/2026, com seis pendências dele na §11. Página escrita pelo item `D69`.
+**Status:** escopo decidido pelo líder em 07/12/2026 e em 23/12/2026, com cinco pendências dele na §11. Página escrita pelo item `D69`.
 
 **O que esta página é:** a página única do recorte da primeira fatia jogável. O plano de playtest, a revisão do guia de arte e as ondas de código jogável apontam para ela. A regra de cada sistema continua no documento dele; aqui ficam o que entra, o que fica fora e como a fatia se aceita.
 
@@ -55,7 +55,7 @@ A fatia começa no quarto do Gus, ligado à descida dos Distritos Inferiores por
 - O hospital completo: fica só o despertar mínimo da pendência 3.
 - A loja.
 - As outras dificuldades: Fácil, Difícil e Hardcore.
-- A música final: o que soa no lugar dela é a pendência 8.
+- A música final: no lugar dela tocam as duas músicas provisórias que já existem, só nesta fatia (`assets/AUDIO_KIT_PROVISORIO.md`).
 
 ### 5.3 Fora por não estarem na missão nem na decisão
 
@@ -76,6 +76,7 @@ Nada nesta lista foi cortado por esta página: são partes que a missão de aber
 - **Enigma e investigação (GW-38):** *"qualquer solução em que o jogo aponte a resposta contradiz esta decisão"*. O scan mostra só que o objeto é interativo, o estado dele e a silhueta, nunca a regra, a fórmula nem o método (decisão de 07/12, linha 30). O realce de interativo é igual para todo elemento de um enigma, nunca filtrado pelo acerto (decisão técnica do CTO de 07/12, ratificada pelo líder em 23/12/2026). Nem o Cauã, nem a Doralice, nem os vizinhos anunciam o padrão numa fala; nenhuma passagem cede à insistência nem à tentativa exaustiva confortável; o jogo confere só a resposta certa.
 - **Câmera e locomoção (GW-26):** câmera fixa, e nada na fatia ensina a girá-la; o Gus anda em oito direções e é desenhado nas cardeais.
 - **Texto e voz:** nenhum tutorial em parede de texto e nenhuma abertura cinematográfica com mais de noventa segundos (corte C-16); nenhuma voz (corte C-04).
+- **Som:** ambiente primeiro (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §1 e §4): no quarto do Gus e na rua dos Distritos Inferiores, o Relógio da Praça, o ambiente da cidade; nos Dutos, a Respiração do Duto. Tocam as duas músicas provisórias, a da cidade e a da arena, com origem declarada. Os sons da fatia esperam o visual da luta e o som do GlintFx (decisão do líder de 23/12/2026).
 - **Desempenho:** nenhum número de quadros, entidades ou partículas fixado antes de medir, com instrumento de medida desde a primeira cena, e o número medido alimenta a revisão do guia de arte (decisão técnica do CTO de 07/12, a ratificar).
 - **Arte:** qualidade final nas duas áreas, no quarto do Gus e em todo o elenco da missão, com uma paleta por área (decisão de 07/12, linha 29) e a sombra de sprite vinda do motor, em tempo de execução, nunca desenhada (`docs/art/style-guide.md` §13). Gerar e corrigir asset visual é trabalho do líder (`ART-2`).
 
@@ -113,7 +114,7 @@ A janela, o laço principal, a entrada, o som e o desenho são do GlintFx, e a f
 | Teclado | fora da biblioteca; segue na trilha principal dele, a porta de entrada, que o sorteio em paralelo não para (resposta do GlintFx de 23/12/2026), e ele avisa pelo bus quando entrar no `main` com uma marca | pedido ao GlintFx: falta que ele já conhece |
 | Mapa, passo e colisão | fora da biblioteca; vale a onda W11a dele, depois dos controles da janela e da entrada, sem data. O leitor de mapa recebe os bytes já na memória, e o jogo abre o pacote selado. As consultas de passo, visão e caminho ainda não existem, só planejadas como núcleo puro (respostas do GlintFx de 23/12/2026). Os mapas da fatia esperam o editor de mapas completo, com janela (decisão do líder de 23/12/2026) | pedido ao GlintFx: respondido; sem contorno do GlintFx nem do editor de mapas |
 | Texto na tela | fora da biblioteca em 10/12/2026, sem ordem | pedido ao GlintFx: falta que ele já conhece |
-| Som, para os efeitos e o ambiente | fora da biblioteca; não há leitor de som, e o dele (`AUD-DECODE`, onda W11d) está pendente de desenho, sem formato decidido nem entrada na memória (resposta do GlintFx de 23/12/2026) | pedido ao GlintFx: falta que ele já conhece; decidir a entrada na memória antes de o pacote selado contar com som |
+| Som, para a música, os efeitos e o ambiente | fora da biblioteca: o framework ainda não toca som. O GlintFx aceitou o pedido inteiro, antes da 1.0 e sem data: efeitos ao vivo (filtro, eco e reverberação, distorção, distância), o básico (repetir sem emenda, camadas começando juntas, volume e lado por som, altura por toque, som a partir de bytes na memória, arquivo longo tocado aos poucos) e a leitura de WAV e Ogg Vorbis, além de FLAC e MP3; no Linux, o som exige PipeWire (resposta do GlintFx de 23/12/2026) | pedido ao GlintFx: aceito |
 | Tradução de marcação de tela, para a tela de luta, o registro de pistas e o menu de save | ainda não existe, e até lá nenhuma interface se escreve (GW-27) | pedido ao GlintFx: vai com o uso real quando a fatia esbarrar |
 | Gerador de sorteio, para a mira, a variância e o replay | ainda não existe, sem cabeçalho nem código; começou em 23/12/2026 como trilha paralela dele (onda W9-D), sem data (resposta do GlintFx de 23/12/2026) | pedido ao GlintFx: respondido; primeiro da ordem |
 | Selo do envelope do save | sem data (`E1`) | pedido ao GlintFx: respondido |
@@ -128,11 +129,11 @@ Cada pedido com o uso real da fatia vai pelo bus quando o código esbarrar na fa
 - **Qualidade final numa fatia pequena:** a arte final das duas áreas e de todo o elenco da missão chega antes de qualquer outra área. Ganho: a família testa o jogo como ele vai ser. Custo: a fatia depende do trabalho de arte do líder e da sombra de sprite do GlintFx.
 - **Uma luta só:** mede o primeiro contato com o combate, não o ritmo de luta de uma área, e o balanceamento do jogo não sai desta fatia.
 - **Uma dificuldade e um ponto de save:** a fatia prova a regra de save da dungeon de abertura e a morte do Médio, e nada dos outros modos.
-- **Sem música final:** o teste não mede a trilha.
+- **Música provisória:** a fatia toca as duas músicas provisórias que já existem, e o teste não mede a trilha final.
 
 ## 9. Riscos
 
-1. **A fatia depende de três faltas do GlintFx sem data:** a tela, o sorteio e a cifra. Mitigação: escrever já as regras puras da fatia, mandar cada pedido com o uso real quando o código esbarrar e nunca contornar.
+1. **A fatia depende de quatro faltas do GlintFx sem data:** a tela, o sorteio, a cifra e o som; numa fatia de qualidade final, os sons só nascem depois do visual da luta e do som do GlintFx. Mitigação: escrever já as regras puras da fatia, mandar cada pedido com o uso real quando o código esbarrar e nunca contornar.
 2. **A contradição sobre o gatilho da morte no Médio e a falta do Hospital no `PLACES.md` travam a regra de morte (GW-13).** Mitigação: levar as pendências 2 e 3 ao líder antes da onda que escreve essa regra.
 3. **Os mapas da fatia dependem de dois projetos sem data, um depois do outro:** o editor de mapas, que ainda não existe como programa, e o leitor de mapa do GlintFx. O líder decidiu em 23/12/2026 que os mapas esperam o editor completo, com janela, e que o repositório do editor de mapas fecha. Mitigação: escrever já a regra de exploração sobre o mapa montado à mão nos testes (`MA4`), sem contornar o GlintFx nem o editor de mapas.
 
@@ -169,11 +170,6 @@ Cada uma com a opção recomendada primeiro.
 1. **Recomendada:** o mapa da fatia tem só a rota da missão, sem saída para área que não existe, e a porta do subsolo não entra; o fim é a saída dos Dutos depois da luta, com um encerramento próprio da fatia. Ganho: nada a fingir. Custo: o bairro fica menor do que o desenhado em `docs/design/levels/blockout-distritos-inferiores.md`.
 2. As saídas existem e ficam fechadas por obstáculo com motivo na ficção. Custo: conteúdo provisório que o jogo final apaga.
 
-**Pendência 8. O que soa no lugar da música final.**
-
-1. **Recomendada:** nenhuma música, só o ambiente sonoro das duas áreas e os efeitos. Ganho: nada provisório a jogar fora e nenhuma licença de terceiro a tratar. Custo: o teste não mede a trilha.
-2. Uma trilha provisória do próprio projeto, marcada como provisória. Custo: produção que o jogo final substitui.
-
 ## 12. Contradições registradas (GW-13)
 
 O alinhamento de cada documento é trabalho do `TODO.md`; esta tabela só registra o que a fatia expõe. Linhas medidas em 23/12/2026.
@@ -197,4 +193,4 @@ O alinhamento de cada documento é trabalho do `TODO.md`; esta tabela só regist
 
 ---
 
-**Última revisão:** 23/12/2026: ponteiro do modo seguro em `economia.md` realinhado. Página criada pelo item `D69`, a partir da decisão do líder de 07/12/2026 sobre a primeira fatia jogável.
+**Última revisão:** 23/12/2026: o som da fatia segue as decisões do líder de 23/12/2026: as duas músicas provisórias no lugar da música final, os ambientes da rua e dos Dutos, e os sons à espera do visual da luta e do som do GlintFx (§5.2, §5.4, §7, §8, §9); ponteiro do modo seguro em `economia.md` realinhado. Página criada pelo item `D69`, a partir da decisão do líder de 07/12/2026 sobre a primeira fatia jogável.

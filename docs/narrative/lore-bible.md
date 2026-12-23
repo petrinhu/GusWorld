@@ -350,7 +350,7 @@ Frequência: 1-3 entries por arco companion. Aparecem em capítulos onde a infec
 
 #### Canal 2: Áudio ambient
 
-Zonas infectadas têm sussurros baixos misturados ao soundscape. Não são vozes claras: são padrões reconhecíveis se você ouve com atenção. Áudio diegético (gravado, não trilha sonora). Sterling Corp não consegue limpar o ruído.
+Zonas infectadas têm, misturado ao soundscape, um ruído baixo que lembra sussurro e não é voz: são padrões reconhecíveis se você ouve com atenção. Áudio diegético (gravado, não trilha sonora). Sterling Corp não consegue limpar o ruído.
 
 #### Canal 3: Persona dialogável em boss arenas
 
@@ -635,4 +635,4 @@ Cumprimentos variam por setting (Cidade: "Compila bem"; Catedrais: "A engrenagem
 
 ---
 
-**Última revisão:** 2026-05-15. Lore-bible canônica (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23: o canal 2 de Patch-Zero (§8.3) segue a decisão do líder de 23/12/2026, sem voz humana no jogo. Revisão anterior: 2026-05-15. Lore-bible canônica (expansão Bloco G). Atualizações exigem aprovação do criador supremo.

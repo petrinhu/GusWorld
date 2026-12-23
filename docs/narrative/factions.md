@@ -624,7 +624,7 @@ Cor institucional: preto-carbono + fúcsia-neon discreto.
 - **Dia da Inicialização**: individual, não-coletivo ([[tradicoes-cultura]] §8). 12 horas de silêncio + música única.
 - **Cumprimento canônico:** gesto silente (dois dedos na orelha). Verbal: "Frequência boa." / "Sem ruído."
 - **Música canônica:** "Última Frequência" (composição original dos 8 técnicos desaparecidos na batida Casa das Antenas, ~-50). Tocada apenas anualmente.
-- **Ritual Noite Calada:** ritual anual canon Underground Silêncio. Celebrado uma vez por ano na antena morta do pátio da Zona do Silêncio; a Câmara Última Frequência (canon PLACES) é a sede da música. Música: composição canon 55 BPM, modo frígio, vocal melismático da Linda (que só canta depois do arco dela) + reverb cavernoso. Função: memorial dos não-voltados (técnicos Underground perdidos pré-jogo: Bartolo Penkin, Calixto Rivaz, oito técnicos Casa das Antenas batida -50). Liderada por Mara Bento, com a Linda Siren depois do arco dela.
+- **Ritual Noite Calada:** ritual anual canon Underground Silêncio. Celebrado uma vez por ano na antena morta do pátio da Zona do Silêncio; a Câmara Última Frequência (canon PLACES) é a sede da música. Música: composição canon 55 BPM, modo frígio, vocal melismático da Linda (que só canta depois do arco dela), que no som do jogo soa no instrumento que canta do tema dela, sem voz humana, + reverb cavernoso. Função: memorial dos não-voltados (técnicos Underground perdidos pré-jogo: Bartolo Penkin, Calixto Rivaz, oito técnicos Casa das Antenas batida -50). Liderada por Mara Bento, com a Linda Siren depois do arco dela.
 - **Tatuagem opcional:** símbolo Underground (onda cruzada por linha reta) atrás da orelha.
 - **Pingente-agulha:** membros que perderam familiares em batida corporativa frequentemente carregam agulha de toca-discos como pingente (Linda canônica).
 - **Compromisso silente da inicialização:** novo membro nunca conta a outro a música que recebeu. Privacidade absoluta.
@@ -745,4 +745,4 @@ Cauã não vem de facção formal porque os Dutos Infernais funcionam como **com
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23: a música da Noite Calada soa sem voz humana, com a linha da Linda no instrumento do tema dela (Underground do Silêncio, Tradições internas), pela decisão de som do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
