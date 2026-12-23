@@ -3879,3 +3879,15 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Falas só avançam por comando; todo aviso deixa rastro; sistema só é aprovado dizendo em que tela mora.
 - Cinco observações somadas ao teste com a família; pausa ao perder o foco e erro que diz o que fazer (perguntar ao GlintFx).
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 17:51 -0300 | Ideia do líder: o nome do perfil entra no nome do Gus, e arte 4 a 6, 8, 10 a 13
+- Ao criar o perfil, o nome dele entra no nome do Gus: Gus "Dragon" [perfil] Vector Tavus Vance. Exemplo: perfil Chocolate vira Gus "Dragon" Chocolate Vector Tavus Vance.
+- Na tela de perfil, a linha de baixo mostra o nome completo enquanto se digita.
+- Aparece no perfil, nos documentos do jogo e nas falas que precisem dizer o nome completo dele.
+- Perfil com até 13 letras, números e espaço, sem filtro de palavras.
+- A digitação depende de o GlintFx ler teclado e escrever texto: levar ao bus, sem contorno.
+- Arte: lista de arte da fatia e ficha de 8 conferências; bancada em duas etapas; só o líder gera e aprova imagem; chão médio ou claro onde se anda; efeitos à parte; dois vermelhos; laranja vivo só do cabelo do Gus; abertura com moldura única e texto escrito pelo motor.
+- Decidiu: o líder.
