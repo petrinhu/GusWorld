@@ -103,7 +103,6 @@ O critério de entrada é **permanência**, não tema: entra decisão que, se co
 | 20/11/2026 | guardas antigas do `build.yml` ficam como limite declarado | As guardas do `build.yml` ficam como limite declarado. | *"Ratifico, fica como limite (Recomendado)"* | `.github/workflows/build.yml` |
 | 20/11/2026 | gate de travessão não se estende a `.yml` | O gate de travessão segue restrito ao conteúdo renderizado ao usuário final. A L-32 global não muda. | *"Não estender"* | `GODS_LAWS.md` global §L-32 |
 | 20/11/2026 | parse de YAML só em contêiner, leis intactas | Nenhuma lei muda. O parse de YAML roda só em contêiner. | *"Leis intactas, parse só em contêiner"* | `GODS_LAWS.md` §GW-35 (projeto); `GODS_LAWS.md` global §L-50 e §L-51 |
-| 20/11/2026 | leitura operacional do portão N3 da GW-19, lei intacta | A lei fica como está. Conferir caso vermelho em N3 significa rodar no CI. | *"Lei intacta, leitura operacional"* | `GODS_LAWS.md` §GW-19 |
 | 20/11/2026 | delegação de decisões técnicas ao C-level | O C-level decide as questões técnicas e as registra para ratificação do líder. Lei, dinheiro, ato irreversível e conteúdo aprovado do Gus original seguem com o líder. | *"Vale, inclusive as pendentes"* | `GODS_LAWS.md` global §L-15 |
 | 20/11/2026 | monolitos da onda 7 antes do fechamento | A atomização vira critério de fechamento dos C5, e os monolitos da onda 7 são atomizados antes de a onda fechar. As respostas por monolito (P1 a P7) não se repetem aqui. | *"Antes de fechar a onda 7"* | `TODO.md` (critério dos C5); commit `3dd22e9` |
 | 20/11/2026 | política de CVE dos portões TST-3a e TST-3b | Portão de CVE em workflow próprio, `cve.yml`, com matriz. Reprovação só por CRÍTICA com correção. O binário do trivy fica fixado por SHA. | *"Só CRÍTICA com correção"*; *"cve.yml próprio, com matriz"*; *"Binário fixado por SHA"* | `TODO.md` (TST-3a, TST-3b); commit `ab60ae6` |
@@ -134,7 +133,6 @@ O critério de entrada é **permanência**, não tema: entra decisão que, se co
 | 20/11/2026 | instalação para o contêiner do `C7` | O `C7` usa só o que a imagem `gusworld-ci-fedora` atual já tem. Se faltar algo, o pacote exato volta ao líder (GW-28). | *"Só reusar a imagem (Recomendado)"* | `TODO.md`, linha `C7` |
 | 20/11/2026 | resumos do índice de gatilhos do `GODS_LAWS.md` | Os resumos de oito leis (GW-15, GW-16, GW-19, GW-26, GW-29, GW-32, GW-34 e GW-38) passam a repetir o corpo vigente de cada lei, sem mudar regra. O líder confere o diff antes do commit. | *"Alinhar ao corpo (Recomendado)"* | `GODS_LAWS.md`, índice; `CLAUDE.md`, índice |
 | 21/11/2026 | NVD e OSV no portão de CVE (`TST-3b` a `TST-3d`) | A decisão (5) do `TST-3a` vale para o par grype e trivy juntos, e não para cada ferramenta: na entrada Ubuntu o NVD fica com o grype, e o OSV e o limite T-01 do trivy (que casa pacote de sistema pelo feed da distro) ficam declarados. Fecham o `TST-3b` e o `TST-3c`; o `TST-3d` espera a conferência do erro do pacman. | *"As duas juntas (Recomendado)"* | `TODO.md`, linhas `TST-3b` a `TST-3d` |
-| 21/11/2026 | alvo da mutação N1 (GW-19) | A mutação da revisão N1 mira só as linhas de produto que a fatia mudou, até dez; linha de teste fica fora. Esclarecimento escrito na GW-19. | *"Só linhas de produto (Recomendado)"* | `GODS_LAWS.md`, GW-19 |
 | 21/11/2026 | ganchos que o `install.py` instala | O `tools/git-hooks/install.py` passa a instalar o `commit-msg` e o `pre-commit` da LEI ZERO, como o canon diz, e o `C7` checa os dois. | *"Instalar os dois (Recomendado)"* | `tools/git-hooks/install.py`; `TODO.md`, INBOX de 12/10/2026 |
 | 21/11/2026 | sanitizadores no espelho local (`C7`) | A imagem `gusworld-ci-fedora` não ganha `libasan` nem `libubsan`. O portão 2 fica só no CI remoto, e no espelho local entra como NÃO EXECUTADO por desenho, com o limite declarado. | *"Manter só no CI (Recomendado)"* | `tools/ci/local/`; `TODO.md`, linha `C7` |
 | 21/11/2026 | formatação bloqueada pelo guard de TDD (`D1`, fatia 3) | Com a suíte toda verde, o guard barra a reescrita de produção, e a formatação do `error.hpp` sai por `clang-format -i` no terminal; logo depois o main roda `tools/tdd/run_suite.sh` no contêiner do guard sobre o byte final, e o commit só sai com verde. | *"Formatar e reprovar (Recomendado)"* | `core/include/gusworld/core/error.hpp` |
@@ -4075,4 +4073,14 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Duas lutas seguidas (Sterling em chão de cidade, Patch-Zero em chão de floresta), com ponto de retomada entre elas.
 - Volta da floresta pelas drenagens, que depois viram atalho.
 - Os finais são escolhidos na arena, depois da luta.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 19:18 -0300 | Mundo, itens 5 a 9
+- Tabela de ligações entre as 13 áreas, aprovada pelo líder antes de qualquer mapa; a Praça da Compilação é do Núcleo, e os Distritos Inferiores são o bairro baixo.
+- Sem mapa no começo: três a cinco marcos por área, saídas sinalizadas sempre igual, leituras que apontam para marcos, e a pergunta "soube para onde ir?" no teste.
+- Cúpula: sombra no Núcleo, cartazes, hologramas e mirantes com ilustração parada.
+- Primeira missão: boca dos Dutos no Pátio de Sucata, metade norte.
 - Decidiu: o líder.
