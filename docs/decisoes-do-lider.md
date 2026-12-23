@@ -947,3 +947,10 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Decidiu: bigtech:caetano-cto (autopilot)
 - Fontes: https://darkestdungeon.wiki.gg/wiki/Stealth_(Darkest_Dungeon)
 
+
+### 22/12/2026 23:35 -0300 | O Finalizador do Dante descarrega os disparos que restavam na torre | decisão do líder
+- Data: 22/12/2026 23:35 -0300
+- Pergunta: Como o Finalizador do Dante cobra a torre?
+- Verbatim (opção escolhida no AskUserQuestion): "Descarga (Recomendado)"
+- Regra: a torre dispara de uma vez os disparos restantes; o §11 do combate não muda.
+- Decidiu: líder
