@@ -1,6 +1,6 @@
 # Cartas: hardware/pirataria/energia — SPEC DE LÓGICA DE GAMEPLAY
 
-**Status:** PROPOSTA (`gameplay_engineer`, 2026-07-18). Documento de design de LÓGICA — pseudocódigo, state machines, fluxos, pontos de integração. **Não é código**, não cria testes, não toca o domínio. Aguarda: (1) revisão do líder nos pontos marcados **AMB**, (2) o doc irmão de dados `cartas-spec-dados.md` (a criar pelo `backend-engineer` — este doc referencia os campos que a lógica abaixo PRECISA existir no domínio, mas não os define/nomeia como record final), (3) implementação real como onda futura (`CARDS-HARDWARE-ENGINE`, ainda não aberta no `TODO.md`).
+**Status:** PROPOSTA (`gameplay_engineer`, 2026-07-18). Documento de design de LÓGICA — pseudocódigo, state machines, fluxos, pontos de integração. **Não é código**, não cria testes, não toca o domínio. Aguarda: (1) a decisão do líder nos pontos **AMB** ainda abertos (§11), (2) o alinhamento com o doc irmão de dados `cartas-spec-dados.md` (do `backend-engineer`; este doc referencia os campos que a lógica abaixo PRECISA existir no domínio, mas não os define/nomeia como record final), (3) implementação real como onda futura (`CARDS-HARDWARE-ENGINE`, ainda não aberta no `TODO.md`).
 
 **Cross-ref (fonte, leia antes):**
 - [`cartas-hardware-pirataria-energia.md`](cartas-hardware-pirataria-energia.md) — o SISTEMA (14 seções), fonte de todo comportamento abaixo.
@@ -69,7 +69,7 @@ ActionSelect: jogador escolhe "jogar carta" (combat.md §3/§10)
         ▼
 ┌─────────────────────────────────────────────────────────────┐
 │ NOVO — VIRUS POST-CAST (§4 deste doc)                          │
-│  Worm: aplica Slow na própria carta-fonte (mesmo se ROM/original)
+│  Worm: soma espera extra à ação da própria carta (mesmo se ROM/original)
 │  + rola propagação 13% (3 direções, §5.2).                     │
 │  Zip-bomb: dispara aqui (após o efeito nominal "pequeno" já ter │
 │  resolvido, ela "incha").                                       │
@@ -141,7 +141,7 @@ um cinto comum de onde qualquer carta puxa; "selecionar outra bateria" significa
 como ativa, ou encaixar uma bateria avulsa do inventário numa carta descarregada — nunca compartilhar
 uma bateria entre cartas.
 
-`REJECTED` aqui **não é** um "ERRO DE COMPILAÇÃO" em runtime (não é uma tentativa que falhou) — é a carta simplesmente não aparecer disponível, igual uma carta cuja bateria não tem carga suficiente, ou cujo custo excede a vazão do turno (decisão do líder, 31/08/2026, `cartas-hardware-pirataria-energia.md` §5: mana é a carga da bateria, não um recurso à parte do ator). Mantém a UX consistente com `combat.md` §10 (a UI nunca deixa o jogador tentar uma ação impossível de ver na tela; só as pré-condições *dinâmicas* como carga da bateria e vazão do turno entram no fluxo de erro visível).
+`REJECTED` aqui **não é** um "ERRO DE COMPILAÇÃO" em runtime (não é uma tentativa que falhou) — é a carta simplesmente não aparecer disponível, igual uma carta cuja bateria não tem carga suficiente, ou cujo custo excede a vazão do turno (decisão do líder, 31/08/2026, `cartas-hardware-pirataria-energia.md` §5: mana é a carga da bateria, não um recurso à parte do ator). Mantém a UX consistente com `combat.md` §10 (a UI nunca deixa o jogador tentar uma ação impossível de ver na tela; só as pré-condições *dinâmicas* como carga da bateria e vazão do turno aparecem como estado visível na carta, inerte, sem erro).
 
 ### 3.2 Estados da bateria (state machine)
 
@@ -213,7 +213,7 @@ Todo payload é **oculto** até (a) o Turing diagnosticar (§6) OU (b) o própri
 |---|---|---|---|---|
 | **Logic Bomb** (sabotador) | Pré-cast, todo cast da carta infectada | condição sorteada na infecção (§4.1.1) | substitui/inverte o efeito nominal da carta (vira contra o caster, ou simplesmente falha) | NÃO — só se manifesta ao disparar |
 | **Backdoor/spyware** | contínuo, enquanto a carta está na mão/equipada em combate | sempre ativo (sem roll) | IA inimiga ganha viés informacional sobre a party (§4.2) | NÃO — nunca há um "momento" visível; é um vazamento constante |
-| **Worm de deck** | pós-cast, toda vez que a carta É jogada | sempre (mas com dois efeitos de força diferente, ver abaixo) | (a) SEMPRE aplica Slow na própria carta-fonte (permanente enquanto infectada); (b) rola 13% de propagação (§5.2) | PARCIALMENTE — o jogador percebe a carta "mais lenta" mesmo sendo original, mas não sabe a causa até diagnóstico |
+| **Worm de deck** | pós-cast, toda vez que a carta É jogada | sempre (mas com dois efeitos de força diferente, ver abaixo) | (a) SEMPRE soma espera extra à ação de jogar a própria carta (fator de ação, combat.md §4), enquanto ela estiver infectada; a velocidade da carta, rápida ou lenta, não muda; (b) rola 13% de propagação (§5.2) | PARCIALMENTE — o jogador percebe a carta "mais lenta" mesmo sendo original, mas não sabe a causa até diagnóstico |
 | **Falso-benigno** (isca Bastiat) | pré-cast (finge buff) | — | **BLOQUEADO POR DESIGN** — ver §4.1.2 | — |
 | **Adware Sterling** | pré-cast, todo cast | sempre (não é infecção "hostil", é opt-in consciente, §9) | insere sequência de propaganda (§9); não é dano/sabotagem | SIM — o jogador sabe que a carta tem adware (foi avisado na aquisição, `cartas-hardware...` §10) |
 | **Zip-bomb** | pós-cast, toda vez que a carta é jogada | sempre | ver §4.1.3 (efeito exato AMB) | NÃO até disparar |
@@ -312,11 +312,11 @@ Ranking de severidade usado como eixo (mais brando → mais destrutivo): Backdoo
 
 ### 5.2 Propagação secundária (worm, dentro do combate)
 
-Já coberta em §4.1 (Worm de deck): toda vez que uma carta **já sabidamente infectada** é jogada, rola 13% (`cartas-numeros` §3) de contágio em 3 direções:
+Já coberta em §4.1 (Worm de deck): toda vez que uma carta **infectada, diagnosticada ou não,** é jogada, rola 13% (`cartas-numeros` §3) de contágio em 3 direções:
 
 ```
 on_worm_postcast(card_instance, ctx):
-    apply_status(card_instance.owner, Slow, magnitude=SLOW_WORM, duration=PERMANENT_WHILE_INFECTED)
+    add_wait_to_current_action(card_instance.owner, WORM_EXTRA_WAIT)   # combat.md §4; a velocidade da carta não muda
     log("> <carta> arrasta a execução — desempenho degradado (worm ativo).")
     if roll(0.13):
         direction = pick_random([EnemyDeck, WorldEcosystem, OwnDeck])
@@ -377,9 +377,9 @@ State machine da carta infectada (por instância):
 ┌───────┐ ┌──────────────┐
 │ Clean │ │ ChipsetBurned │
 │(volta │ │ (carta        │
-│ ao uso│ │ PERMANENTEMENTE│
-│ normal│ │ destruída/     │
-│)      │ │ perdida)       │
+│ ao uso│ │ SUCATA: fica   │
+│ normal│ │ na coleção,    │
+│)      │ │ inutilizável)  │
 └───────┘ └──────────────┘
 ```
 
@@ -406,12 +406,9 @@ action AttemptCure(card_instance):
         log("> Turing: a tentativa falhou — o chipset queimou. <carta> virou sucata.")
         return BURNED
 
-# **AMB-T1 RESOLVIDA (líder, 2026-07-19):** conflito entre este §6 (dizia
-# `destroy_card_instance` = destruição real) e o POCO já entregue
-# (`card_hardware.hpp`, `is_burned_out` = sucata persistente). Decisão: **SUCATA**
-# (`is_burned_out=true`, carta permanece). Bate com o código, é reversível-por-design,
-# alimenta a economia do ferro-velho, e não mexe no save. Implementado em
-# `infection/turing_service.hpp` (onda CARDS-HW-2A).
+# **AMB-T1 RESOLVIDA (líder, 2026-07-19): SUCATA.** A carta que falha na cura
+# fica na coleção com `is_burned_out=true`, inutilizável, e não é destruída nem
+# removida. Alimenta a economia do ferro-velho e não mexe no save.
 ```
 
 `AttemptCure` é ação **fora de combate** (bancada/oficina do Turing) — listada aqui só para fechar a state machine da carta; não é uma ação da FSM de combate (`combat.md` §3).
@@ -441,7 +438,7 @@ remote:   > Devolvendo o pacote ao remetente. Tenha um dia produtivo.
  ! [remote rejected] commons -> commons (pre-receive hook: quarentena Sterling)
 ```
 
-Cross-ref achados de QA: `CARDS-HW-QA1-A1` (falta o accessor mutável `find_mutable_active`/`apply_to_physical` para a cura fiar numa carta viva — **pré-requisito** deste gate) e `CARDS-HW-QA1-A2` (este gate; o teste `cards_hw_lifecycle_integration_test.cpp` cadeia 3 hoje PINA o comportamento antigo "upload permitido" — atualizar quando o gate entrar).
+Pré-requisito deste gate: a cura do Turing precisa alcançar a carta viva da coleção (acesso mutável à instância ativa) antes de o `upload()` checar `is_infected`.
 
 ---
 
@@ -565,8 +562,8 @@ on_cast_precondition_passed(card_instance, ctx):
 
 | Sistema já existente | Como este doc se conecta |
 |---|---|
-| `combat.md` §10 (pipeline de cast + erros de compilação) | novo gate de bateria (§3.1) segue o MESMO padrão visual de erro (`ERRO DE COMPILAÇÃO: ...`) e o mesmo padrão de "botão desabilitado" (Null-sem-Scan) pra carta inerte |
-| `combat.md` §9 (status framework) | Worm reusa `Slow` já existente; Zip-bomb proposto reusa o padrão de `Silence` (bloqueio de jogar carta); backfire do urandom reusa status negativos já catalogados |
+| `combat.md` §10 (pipeline de cast + erros de compilação) | novo gate de bateria (§3.1) segue o padrão de "botão desabilitado" (Null-sem-Scan): a carta sem carga fica inerte e nunca gera `ERRO DE COMPILAÇÃO` |
+| `combat.md` §9 (status framework) | Worm soma espera extra à ação da carta (fator de ação de `combat.md` §4), sem status novo; Zip-bomb proposto reusa o padrão de `Silence` (bloqueio de jogar carta); backfire do urandom reusa status negativos já catalogados |
 | `combat.md` §13 (`IEnemyBrain`) | Backdoor pluga como sinal adicional em `CombatState` consumido por `UtilityBrain.score_action`, sem mudar a interface `IEnemyBrain` |
 | `combat.md` §16 (`CombatBus`/`PlayerBus`) | RunaDex é 100% observador de eventos já emitidos + eventos de aquisição/loadout (fora do combate); Worm emite `CardInfectionSpread` pro sistema de mundo (fora do combate) |
 | `reference_techmagic_engine_impl` (executor `techMagic`) | vírus/bateria NÃO viram `EffectKind` novo — envolvem o `resolve_use_card` inteiro (`CardHardwareLayer`, §1), agnóstico de COMUM vs ESPECIAL/SUPER |
@@ -585,17 +582,19 @@ on_cast_precondition_passed(card_instance, ctx):
 | AMB-07 | ~~Distribuição de probabilidade ENTRE os tipos de payload dado que infectou~~ **RESOLVIDA 2026-07-20: ponderado por classe, `economy-designer`, ver §5.1 / `cartas-numeros` §3a** | §5.1 |
 | AMB-08 | Conteúdo exato do "efeito ruim" do backfire do urandom pirata | §7.2 |
 | AMB-09 | Pool vazio no urandom (sorteou faixa sem carta correspondente na coleção): dissipa ou cai pra faixa vizinha? | §7.2 |
-| AMB-10 | urandom: o lado do alvo (self/inimigo) é sorteado independente do efeito, ou segue o alvo natural da carta sorteada? **One-way door de sensação.** | §7.2 |
+| AMB-10 | ~~urandom: o lado do alvo é sorteado independente do efeito, ou segue o alvo natural?~~ **RESOLVIDA 2026-07-18 (líder): independente do efeito, caótico, ver §7.2** | §7.2 |
 | AMB-11 | Skip do adware após 3ª exposição na sessão: adotar? Onde mora o contador? | §9 |
 | AMB-12 | Jogador pode cancelar durante a sequência de adware? | §9 |
+| AMB-T1 | **RESOLVIDA 2026-07-19 (líder): a falha de cura vira SUCATA, ver §6** | §6 |
+| AMB-UPLOAD-STERLING | **RESOLVIDA 2026-07-21 (líder): a cura do Turing é real e a carta curada sobe, ver §6.5** | §6.5 |
 | — | Falso-benigno (isca Bastiat) inteiro: bloqueado até a feat `EFEITOS-ADIADOS-OCULTOS` existir (decisão do líder, não autônoma) | §4.1.2 |
 
 ---
 
 ## 12. Handoff / próximos passos
 
-- **`backend-engineer`:** criar `cartas-spec-dados.md` definindo os records reais (`CardInstance` extensions, `BatteryItem`, enums `VirusPayloadKind`/`OriginKind`/`RunaDexEntryState`) a partir do contrato pedido em §2 deste doc.
-- **Líder:** resolver AMB-04 a AMB-12 (todas são decisões de sensação/balance, nenhuma é puramente técnica) + a feat bloqueante `EFEITOS-ADIADOS-OCULTOS` (Falso-benigno).
-- **`economy-designer`:** números finos que este doc deixou como `//PLAYTEST` implícito (magnitude do Slow do worm, `BACKDOOR_TARGETING_BIAS`, magnitude do backfire do urandom se AMB-08 resolver por status parametrizado).
+- **`backend-engineer`:** manter `cartas-spec-dados.md`, que define os records reais (`CardInstance` extensions, `BatteryItem`, enums `VirusPayloadKind`/`OriginKind`/`RunaDexEntryState`), alinhado ao contrato pedido em §2 deste doc.
+- **Líder:** resolver AMB-04, AMB-05, AMB-06, AMB-08, AMB-09, AMB-11 e AMB-12 (todas são decisões de sensação/balance, nenhuma é puramente técnica) + a feat bloqueante `EFEITOS-ADIADOS-OCULTOS` (Falso-benigno).
+- **`economy-designer`:** números finos que este doc deixou como `//PLAYTEST` implícito (espera extra do worm, `BACKDOOR_TARGETING_BIAS`, magnitude do backfire do urandom se AMB-08 resolver por status parametrizado).
 - **`gameplay_engineer` (implementação futura, quando a onda abrir):** este doc É o ponto de partida; TDD red→green por payload, um de cada vez, seguindo o padrão de verificação adversarial já usado no motor `techMagic` (`reference_techmagic_engine_impl`: implementer ≠ reviewer, mutation testing).
 - **`TODO.md`:** este doc não abre item novo na tabela de pendências (fora do escopo desta tarefa); recomendo ao orquestrador abrir `CARDS-HARDWARE-ENGINE` como item novo referenciando este spec quando a implementação for priorizada.

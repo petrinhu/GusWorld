@@ -27,6 +27,6 @@ Esta não é uma carta de mestre histórico — é "a carta-caos do Gus" (o prot
 
 ## Pontas soltas
 
-- **`urandom` não é um dos "20 mestres" no sentido narrativo do roster** (`_EFEITOS-ESCOLHIDOS.md` lista 20 mestres terminando em "Bastiat", que **não** aparece no catálogo de cartas implementado — e o catálogo implementado inclui `urandom`, que não é um mestre). As duas listas de "20" não são a mesma lista: uma é o roster narrativo de figuras históricas: Bastiat tem efeito e nome de carta desenhados ("Hidden-Cost") mas **nunca foi implementado** no registro de cartas; a outra é o catálogo de 20 cartas que o código de fato registra, que troca Bastiat por `urandom`. Este achado vale para o `_INDEX.md` desta pasta, não só para este arquivo.
+- **`urandom` não é um dos 20 mestres.** É a carta-caos à parte do roster narrativo (`_EFEITOS-ESCOLHIDOS.md`), que fecha os 20 com o Bastiat. As duas cartas existem no catálogo (decisão do líder de 25/08/2026); o Bastiat tem dado em `resources/cards/bastiat.gw.card` e ainda não tem programa.
 - A chave `CARD_EXEC_URANDOM_NAME` resolve para **"urandom"**, literal, minúsculo — o único nome de carta que não segue nem o padrão de figura (`cardExec-[nome real]`) nem o de alcunha técnica capitalizada das outras 19.
 - O mecanismo exato de escolha de tier dentro do redirecionamento (record-base vs. execução pelo motor de efeitos, conforme o tier sorteado) não está detalhado no material lido — o comentário-fonte descreve a existência do branch dedicado, não o algoritmo interno dele.

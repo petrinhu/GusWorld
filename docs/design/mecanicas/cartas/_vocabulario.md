@@ -7,7 +7,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 **Tipo Diátaxis:** Reference. **Audiência:** quem lê ou escreve qualquer `.gw.card`, ou o `.md` de qualquer carta individual. **Last-reviewed:** 22/12/2026. **Owner:** `technical-writer`, extraído do código do projeto anterior (`GusEngine/domain/include/gus/domain/cards/card_enums.hpp`, 344 linhas) sob GW-01 — **conhecimento, não código**: nenhuma linha de C++ aparece abaixo, só o significado de cada termo.
 
-> Este documento **não pertence a nenhuma carta**: é o átomo de vocabulário que todas as 25 compartilham (GW-33, "documento é átomo de assunto"). Cada carta aponta para cá em vez de repetir a definição de cada termo (GW-30).
+> Este documento **não pertence a nenhuma carta**: é o átomo de vocabulário que todas as 26 compartilham (GW-33, "documento é átomo de assunto"). Cada carta aponta para cá em vez de repetir a definição de cada termo (GW-30).
 
 ## 1. Por que este vocabulário existe
 
@@ -18,7 +18,7 @@ O projeto anterior modelava cada carta como um **programa**: uma lista ordenada 
 A identidade elemental de uma carta, usada pela roda de fraqueza do sistema de combate (fora do escopo desta extração — ver `combat.md` §6 quando existir neste projeto). Seis valores:
 
 - **`eletrico`**, **`bioquimico`**, **`sonico`**, **`cinetico`**, **`criptografico`** — as 5 famílias que competem na roda de fraqueza (fraco/resistente/imune contra as outras).
-- **`universal`** — família que **não** compete na roda: o multiplicador de fraqueza é sempre neutro, sem fraco/resistente/imune. No legado, cobre as cartas dos mestres que não têm origem eletromagnética clara (a maioria dos matemáticos, cientistas da computação e economistas) mais os efeitos utilitários que já eram "de qualquer família" (Shield, Regen, Haste, Slow). As ~7 cartas de domínio eletromagnético (Faraday, Maxwell, Tesla, Volta) ficam em `eletrico`; as ~13 restantes, em `universal`.
+- **`universal`** — família que **não** compete na roda: o multiplicador de fraqueza é sempre neutro, sem fraco/resistente/imune. No legado, cobre as cartas dos mestres que não têm origem eletromagnética clara (a maioria dos matemáticos, cientistas da computação e economistas) mais os efeitos utilitários que já eram "de qualquer família" (Shield, Regen, Haste, Slow). Dos 20 mestres, 5 ficam em `eletrico` (Faraday, Maxwell, Tesla, Volta e Euler), 1 em `cinetico` (Einstein) e os 14 restantes em `universal`, como também o `urandom`.
 
 ## 3. Tipo-base diegético (`base_type`)
 
@@ -47,7 +47,7 @@ Os 14 tipos de efeito que uma carta especial pode declarar. Cada um é um **marc
 
 ## 5. Identidade de status (`status`)
 
-Um status é um efeito temporário aplicável a qualquer combatente. Os primeiros 13 (`Stun` a `Slow`) são o conjunto genérico já usado pelas cartas comuns; do 13 em diante, cada um nasceu para servir a uma carta especial específica, mas nada impede reuso futuro.
+Um status é um efeito temporário aplicável a qualquer combatente. Os primeiros 13 (`Stun` a `Slow`) são o conjunto genérico já usado pelas cartas comuns; do 14º em diante, cada um nasceu para servir a uma carta especial específica, mas nada impede reuso futuro.
 
 | `status` | Efeito, em prosa |
 |---|---|

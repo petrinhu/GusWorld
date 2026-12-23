@@ -13,7 +13,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 `.gw.card` é o formato-fonte, próprio da casa (`docs/tech/convencao-formatos-gw.md`), para especificar os dados mecânicos de uma carta do GusWorld. **Fonte de build, não formato de runtime**: existe em texto dentro do repositório para ser lido, revisado e traduzido por humano; o jogo nunca lê `.gw.card` diretamente. Um gerador (ainda não escrito) compila estes arquivos no catálogo binário selado que a GW-18/GW-25 exigem. Nenhum código de leitura ou de gravação deste formato existe hoje (GW-01): este documento descreve o **contrato**, não uma implementação.
 
-**Desenhado para servir a mais que carta.** O líder já avisou que o formato vai reger outros tipos de conteúdo ("isso será estendido depois para todos os itens"). Por isso a seção 3 (blocos `@effect`) não assume nada específico de "carta" — um item de inventário com um efeito ao usar cabe na mesma gramática. A seção 4 é que é hoje específica de carta (família, forma de alvo); um tipo de conteúdo futuro pode precisar de uma seção 4 diferente, com o mesmo esqueleto de comentário + `#meta` + blocos.
+**Desenhado para servir a mais que carta.** O líder já avisou que o formato vai reger outros tipos de conteúdo ("isso será estendido depois para todos os itens"). Por isso a seção 5 (blocos `@effect`) não assume nada específico de "carta" — um item de inventário com um efeito ao usar cabe na mesma gramática. A seção 4 é que é hoje específica de carta (família, forma de alvo); um tipo de conteúdo futuro pode precisar de uma seção 4 diferente, com o mesmo esqueleto de comentário + `#meta` + blocos.
 
 ## 2. Gramática geral
 

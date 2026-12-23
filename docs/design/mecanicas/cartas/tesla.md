@@ -27,5 +27,5 @@ O comentário-fonte registra que o dano-base é "turbinável por item futuro" �
 
 ## Pontas soltas
 
-- **A chave de tradução em uso (`CARD_EXEC_TESLA_NAME`) resolve literalmente para "Tesla"** em `resources/translations/pt_br.md` — não para a alcunha de efeito "Coil-Arc" que `_EFEITOS-ESCOLHIDOS.md` §"Nomes dos efeitos" registra como o nome escolhido. É uma inconsistência real entre os dois documentos-fonte, não uma escolha desta extração: o padrão declarado em `cartas-technomagik.md` §8.1 é `cardExec-[figura]` usando o nome real do mestre, então "Tesla" bate com esse padrão — mas quebra o padrão paralelo da alcunha de efeito que todas as outras 19 especiais seguem (`CARD_EXEC_NEWTON_NAME` → "Force-Law", não "Newton"). Ver também `einstein.md`, mesma situação.
+- A chave `CARD_EXEC_TESLA_NAME` resolve para **"Coil-Arc"**.
 - O poder-base (8) e a retenção por salto (62%) estão marcados `//PLAYTEST`.

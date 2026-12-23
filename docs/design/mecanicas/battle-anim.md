@@ -6,7 +6,7 @@
 
 **Cross-ref:**
 - [`battle-screen.md`](battle-screen.md) (layout side-view, §5.2 pacing de 2 beats por turno de inimigo, §3.4 sprites PixelLab, camera estatica D7).
-- [`combat.md`](combat.md) (motor: FSM §3, fila CTB §4, 5 familias §6, formula de dano §11, canais FALHA/CRIT/COMUM).
+- [`combat.md`](combat.md) (motor: FSM §3, relogio de acao §4, 5 familias §6, formula de dano §11, canais FALHA/CRIT/COMUM).
 - [`../art/vfx-combate-familias.md`](../art/vfx-combate-familias.md) (VFX 2D das 5 familias: o projetil/cast real da magia sai daqui depois do placeholder circular).
 - [`locomotion.md`](locomotion.md) (sabor reusado: animacao data-driven, timing por evento, placeholder antes do sprite, sem flip Pillar 3).
 - [`animation-plan.md`](animation-plan.md) (matriz de anims por papel + pipeline PixelLab; ESTE doc detalha o timing/game-feel das anims de combate que aquele plano lista).
@@ -15,7 +15,7 @@
 
 ## 1. O ator na arena = sprite animado, NAO o retrato
 
-Decisao do criador (2026-06-25). Na arena side-view, cada combatente (party e inimigos) e um **sprite de corpo inteiro animado**, em pe, virado na direcao dos oponentes (idle de combate / battle-idle). O **retrato** vive SO no cockpit lateral (painel do ator ativo + celulas da fila CTB, battle-screen §2): retrato e HUD, sprite e ator de arena. Nao confundir os dois.
+Decisao do criador (2026-06-25). Na arena side-view, cada combatente (party e inimigos) e um **sprite de corpo inteiro animado**, em pe, virado na direcao dos oponentes (idle de combate / battle-idle). O **retrato** vive SO no cockpit lateral (painel do ator ativo, no cockpit lateral, e a faixa do relogio de acao no topo, battle-screen §2): retrato e HUD, sprite e ator de arena. Nao confundir os dois.
 
 - **Orientacao sem flip (Pillar 3):** party a esquerda usa a pose de batalha virada pra DIREITA; inimigos a direita usam a pose virada pra ESQUERDA. Desenhos distintos, nunca espelhados (locomotion.md §1: o hardware assimetrico do personagem nao pode trocar de lado).
 - **Tamanho fixo, pixel-perfect:** o sprite de arena respeita o slot de altura fixa `kActorSlotH` (battle-screen §5, D2/D3): sem escala dinamica por contagem de inimigos. Mini-boss ocupa mais por sprite-base maior, nao por escala.
@@ -53,7 +53,7 @@ O oponente atingido, **em magia E em melee**, executa a reacao de dano:
 2. **Movimentacao pra TRAS (knockback visual):** o sprite recua um tranco.
 3. **VOLTA a posicao de pe em repouso** (battle-idle).
 
-- **Knockback visual != knockback mecanico.** O recuo de hit-react e SEMPRE cosmetico (todo golpe que conecta empurra um tranco e volta). O status **Knockback** do Cinetico (combat.md §9, `ReorderActor(alvo, +1)`) e MECANICO e seu feedback principal e o retrato deslizando pra tras na FILA visivel (vfx-combate-familias.md, Cinetico). Os dois podem coincidir num golpe Cinetico, mas nao sao a mesma coisa: o tranco visual existe em qualquer hit; o reposicionamento na fila so quando o status Knockback e aplicado.
+- **Knockback visual != knockback mecanico.** O recuo de hit-react e SEMPRE cosmetico (todo golpe que conecta empurra um tranco e volta). O status **Knockback** do Cinetico (combat.md §9: soma ticks ao `next_action_at` do alvo) e MECANICO e seu feedback principal e o retrato recuando na faixa do relogio de acao (vfx-combate-familias.md, Cinetico). Os dois podem coincidir num golpe Cinetico, mas nao sao a mesma coisa: o tranco visual existe em qualquer hit; o recuo no relogio so quando o status Knockback e aplicado.
 - **Multimodalidade (Pillar 4):** a dor le por POSE + recuo + floater de dano + (quando ha) overlay de status na silhueta (vfx-combate-familias.md §5). Nunca so cor.
 - **FALHA (combat.md §11):** quando o golpe cai no canal FALHA (dano 0), NAO ha hit-react de sofrimento: o efeito se dissolve antes de tocar o alvo (vfx-combate-familias.md: assinatura corrompe em `#F43F5E`, `FALHA DE COMPILACAO`). O alvo permanece em battle-idle. Coerente com o anti-gore (Pillar 4): "compila erro e dissolve", nao acerta.
 
@@ -90,7 +90,7 @@ Tecnicas de juice a aplicar no CONTATO (Beat 2), por intensidade do golpe. Ja an
 | **CRIT amplificado** | canal CRIT | efeito ao maximo (mais ramos/aneis/densidade), `[CRITICO]` na cor da familia, hit-stop dobrado (vfx §3) |
 | **FALHA dissolve** | canal FALHA | sem hit-react, sem shake; assinatura corrompe em `#F43F5E` e dissolve (vfx §3); o "tropeço" e visual, nao impacto |
 
-Camera ESTATICA (battle-screen D7): screen-shake e um deslocamento curto do frame inteiro, nao um pan que segue o ator (pan enjoa no CTB e esconde fila/intents). Hit-pause e screen-shake sao de POLIMENTO: a base funcional (cast/melee/hit-react + floater) entra primeiro; o juice entra por cima sem refazer.
+Camera ESTATICA (battle-screen D7): screen-shake e um deslocamento curto do frame inteiro, nao um pan que segue o ator (pan enjoa e esconde a faixa do relogio e os intents). Hit-pause e screen-shake sao de POLIMENTO: a base funcional (cast/melee/hit-react + floater) entra primeiro; o juice entra por cima sem refazer.
 
 ---
 

@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Raiz Curativa (`raiz_cura`)
 
-**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 25/08/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
+**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 23/12/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
 
 Dado completo em [`resources/cards/raiz_cura.gw.card`](../../../../resources/cards/raiz_cura.gw.card).
 
@@ -25,4 +25,4 @@ O comentário-fonte marca só a classificação: "Bioquímico - Raiz: sem dano, 
 
 - Mana 2, Regen magnitude 8/2 turnos: `origem não documentada` no legado.
 - A chave `CARD_RAIZ_CURA_NAME` existe em `resources/translations/pt_br.md` e resolve para **"Raiz Curativa"**.
-- Por que o alvo é só o próprio conjurador (`Self`), e não também aliado, não está explicado no legado — é uma limitação, não uma escolha registrada.
+- O alvo só no próprio conjurador é escolha do líder (02/09/2026, `_INDEX.md`): a cura de aliado fica com a carta de Utilidade do Bioquímico nas 30 comuns (`cartas-comuns-statlines.md`, tabela do Bioquímico), e as duas não se excluem.

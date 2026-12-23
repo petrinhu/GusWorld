@@ -25,5 +25,5 @@ A tradução de "empurra a próxima ação dele pra depois do próximo turno da 
 
 ## Pontas soltas
 
-- **A chave de tradução em uso (`CARD_EXEC_EINSTEIN_NAME`) resolve literalmente para "Einstein"**, não para a alcunha de efeito "Time-Dilate" que `_EFEITOS-ESCOLHIDOS.md` registra — mesma situação da carta `tesla` (ver `tesla.md`, seção Pontas soltas, para a leitura completa da inconsistência).
+- A chave `CARD_EXEC_EINSTEIN_NAME` resolve para **"Time-Dilate"**.
 - A frase pedagógica canônica do Time-Dilate narra só o caso inimigo; falta a variante para o caso aliado (`_EFEITOS-ESCOLHIDOS.md`, addendum AMB-02) — pendência de conteúdo, não de código.

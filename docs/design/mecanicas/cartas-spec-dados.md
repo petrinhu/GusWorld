@@ -1,6 +1,6 @@
 # Cartas hardware/energia/pirataria — SPEC DO MODELO DE DADOS (POCO de domínio)
 
-**Status:** PROPOSTA — spec de design/engenharia, NÃO implementada. Escrita pelo `backend-engineer` a pedido do orquestrador, 2026-07-18. Aguarda revisão do líder + onda de implementação futura (referida hoje como `CARDS-HARDWARE` no backlog, ainda sem item formal em `TODO.md`). Nenhum código de produção foi tocado para produzir este documento.
+**Status:** PROPOSTA, spec de design/engenharia, NÃO implementada. Escrita pelo `backend-engineer` a pedido do orquestrador, 2026-07-18; as quatro ambiguidades do §8 já têm decisão do líder. Aguarda a onda de implementação futura (referida hoje como `CARDS-HARDWARE` no backlog, ainda sem item formal em `TODO.md`). Nenhum código de produção foi tocado para produzir este documento.
 
 **Cross-ref (leia antes, este doc não duplica):**
 
@@ -171,16 +171,16 @@ struct CardPhysicalState {
     // carta, já canônico — nenhum eixo novo). Modelado como DÉFICIT, não como
     // "carga_atual" absoluta, de propósito: o valor-zero (default de struct, e o
     // valor que um save V6 migrado ganha por não ter este campo) significa "bateria
-    // cheia" — o estado mais SEGURO/generoso pra retrocompatibilidade (§7).
+    // cheia", o estado mais SEGURO/generoso pra retrocompatibilidade (§10).
     std::uint32_t battery_charge_deficit = 0;
 
     // ---- Integridade / vírus (cartas-hardware-pirataria-energia.md §8/§9/§11) ----
 
     // OCULTO ao jogador por regra de design (nunca exposto cru na UI antes de
-    // is_diagnosed==true — ver §6 inv.6). Setado 1x, no momento da rolagem de
-    // contaminação na AQUISIÇÃO (fora deste doc, ver §7), OU pelo gatilho narrativo
-    // scriptado do Dante/arma-Sterling em CardTier::Especial (nunca por rolagem
-    // aleatória nessas — ver §8.2).
+    // is_diagnosed==true, ver §6 inv.3). Setado 1x, no momento da rolagem de
+    // contaminação na AQUISIÇÃO (§11), e nunca numa CardTier::Especial: a arma
+    // do Dante/Sterling queima a especial (is_burned_out), não a infecta
+    // (§6 inv.6, §8, AMB-DADOS-02).
     bool is_infected = false;
 
     // O Turing diagnosticou (ou o payload já disparou e se revelou sozinho). Controla
@@ -258,9 +258,9 @@ namespace gus::domain::deck {
 3. **`is_infected` nunca é lido cru pela UI antes de `is_diagnosed == true`.** Este é um contrato de FRONTEIRA (domain armazena a verdade; apresentação decide quando revelar), não um campo — não há como "esconder" tecnicamente o valor dentro do próprio struct (não é criptografado nem deveria ser, o save inteiro já é AEAD/HMAC). A obrigação é do consumidor de UI: renderizar `is_infected` como se fosse `false` sempre que `is_diagnosed == false`. Reforçar em code review / teste de UI quando a feature for implementada.
 4. **Cura consome o segredo, não o inverso:** uma tentativa de cura bem-sucedida (Turing, §11 doc-fonte) seta `is_infected=false, virus_kind=None, is_diagnosed=false` (volta ao estado limpo — não precisa mais "lembrar" que já foi diagnosticada, porque não há mais nada a diagnosticar). Uma tentativa **malsucedida** seta `is_burned_out=true` (chip morre) — `is_infected`/`virus_kind` ficam como estavam (carta agora inutilizável de qualquer forma; o vírus "morre junto" na prática porque a carta não roda mais, mas o dado não precisa ser limpo).
 5. **`CardTier::Especial` (catálogo real, não clone-falso) só existe com `origin == CardOrigin::OriginalRom`.** Nunca existe uma especial-de-catálogo-real com origem Homebrew/Pirata — a ÚNICA forma de algo "parecido com pirata" tocar uma especial é o clone-falso (§3, catálogo PRÓPRIO, tier Comum). Quem cria `CardInstance` de uma especial (Tavus-Eco, entrega narrativa) DEVE deixar `physical` no default (`CardPhysicalState{}`), nunca setar origin manualmente.
-6. **`is_infected` de uma `CardTier::Especial` só vira `true` por gatilho narrativo explícito** (a arma do Dante/Sterling contra a Gaiola de Faraday, doc-fonte §9), nunca pela rolagem genérica de contaminação por `HardwareClass` (essa rolagem, quando implementada, DEVE recusar operar sobre `CardTier::Especial` — 0% é canônico e não-RNG, não "RNG que sempre dá 0", ver AMB-DADOS-02). Reforça inv.9 do deck-mao-sistema.md (classe protegida) por um ângulo diferente: proteção não é só "não pode ir pro deck morto", é também "não pode ser sabotada por sorte".
+6. **Uma `CardTier::Especial` nunca é infectada por sorte.** A rolagem genérica de contaminação por `HardwareClass`, quando implementada, DEVE recusar operar sobre `CardTier::Especial`: 0% é canônico e não-RNG, não "RNG que sempre dá 0". O único golpe que atinge uma especial é narrativo e explícito, a arma do Dante/Sterling contra a Gaiola de Faraday (doc-fonte §9), e ele QUEIMA a carta (`is_burned_out=true`), não a infecta (AMB-DADOS-02, §8). A cura genérica do Turing não a restaura; só o branch de redenção do Dante a devolve. Se a marca da arma é um `VirusKind` de arma industrial ou uma flag dedicada fica para o modelo. Reforça inv.9 do deck-mao-sistema.md (classe protegida) por um ângulo diferente: proteção não é só "não pode ir pro deck morto", é também "não pode ser sabotada por sorte".
 7. **`battery_charge_deficit` nunca é decrementado por leitura, só por operação explícita de recarga/troca** (evita drift silencioso — mesmo espírito do `CardCollection` só mutar via API pública nomeada, nunca por acesso direto a campo).
-8. **`mimics_special_id` (catálogo) só é lido/setado no momento de CRIAR a entrada de catálogo** (dado estático, curadoria de conteúdo — como `display_name`), nunca em runtime de combate/save.
+8. **`mimics_special_id` (catálogo) só é setado no momento de CRIAR a entrada de catálogo** (dado estático, curadoria de conteúdo, como `display_name`); em runtime é só lido, por `hardware_class_of` na aquisição, e nunca alterado.
 
 ---
 
@@ -296,7 +296,7 @@ Novo arquivo `gus/domain/deck/card_hardware_constants.hpp`, mesmo padrão de `de
 - `kBatteryDegradationPerRechargeCyclePp = 13`, `kBatteryDeadSohFloorPercent = 21` (§1b, FECHADO, não escala por dificuldade).
 - `contamination_percent_for(HardwareClass) -> uint8_t` — tabela de `cartas-numeros-proposta.md` §3 (1/8/21/55%, Especial=0 fixo canônico), **não** parametrizada por dificuldade (FECHADO pelo líder — homebrew 55% é fixo em todo modo).
 - `kWormPropagationChancePercent = 13` (§3, propagação secundária por cast de carta já infectada).
-- `kEpromRewriteCyclesBeforeBurnout = 8` (§2, só relevante se AMB-DADOS-04 for resolvida a favor de reflash).
+- `kEpromRewriteCyclesBeforeBurnout = 8` (§2, número de lore sem consumidor de gameplay, AMB-DADOS-04, §8).
 - `kTuringCureSuccessPercent = 62`, `kTuringCureBurnoutPercent = 38` (§6 numeros-proposta, split usado na tentativa de cura).
 
 Nenhum destes valores é recopiado no corpo deste doc além do necessário para nomear a constante — a fonte é sempre `cartas-numeros-proposta.md`.
@@ -331,8 +331,6 @@ Default `{}` preserva TODO call-site existente hoje (aquisição legítima, sem 
 
 ## 12. Próximos passos (quem consome isso)
 
-1. **Líder:** revisar AMB-DADOS-01..04 (§8), principalmente 02 (destino final da Gaiola de Faraday no clímax — maior peso dramático).
-2. **`economy-designer`:** fechar o gap de AMB-DADOS-01 (capacidade de bateria do clone-falso) na próxima rodada de `cartas-numeros-proposta.md`.
-3. **`backend-engineer` (onda futura, após aprovação):** implementar `card_hardware.hpp`/`card_hardware_constants.hpp`, estender `Card`/`CardInstance`, migrator V6→V7, testes unit (invariantes de `validate()`) + integration (round-trip de save com fixture V6→V7, mesmo padrão de `save_v6_test.cpp`).
-4. **`gameplay_engineer` (onda futura, separada):** transações de aquisição-com-origem, rolagem de contaminação, gate de `is_burned_out`/bateria-vazia impedindo cast em combate, propagação de worm, novos `EffectKind` de payload de vírus.
-5. **`qa-engineer` (onda futura):** testes adversariais dos invariantes §6 (especialmente inv.6, "Especial só infecta por gatilho narrativo, nunca RNG genérico") e do migrator V6→V7 (round-trip, fixture legada não ganha nem perde integridade).
+1. **`backend-engineer` (onda futura, após aprovação):** implementar `card_hardware.hpp`/`card_hardware_constants.hpp`, estender `Card`/`CardInstance`, migrator V6→V7, testes unit (invariantes de `validate()`) + integration (round-trip de save com fixture V6→V7, mesmo padrão de `save_v6_test.cpp`).
+2. **`gameplay_engineer` (onda futura, separada):** transações de aquisição-com-origem, rolagem de contaminação, gate de `is_burned_out`/bateria-vazia impedindo cast em combate, propagação de worm, novos `EffectKind` de payload de vírus.
+3. **`qa-engineer` (onda futura):** testes adversariais dos invariantes §6 (especialmente inv.6, "Especial nunca se infecta por sorte; a arma do Dante a queima") e do migrator V6→V7 (round-trip, fixture legada não ganha nem perde integridade).

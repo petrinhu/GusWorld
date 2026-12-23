@@ -33,7 +33,7 @@ O **mercado negro** é o *lugar* onde os três circulam, misturados com usados l
 As cartas especiais são **únicas** (uma no jogo). Mas existe **imitação pirata** de especial: parece o poder raro, é falsificação degradada/instável/possível-vírus, e **NÃO é a única real** (não conta como a especial). Não quebra a unicidade e ensina "a cópia não é o original". O Sterling pode usar falsos; um vendedor pode te enganar com um "Faraday" pirata.
 
 ### Clone-falso de super (decisão do líder, 25/08/2026)
-O mesmo raciocínio vale, com um grau a mais de dificuldade, para a **SUPER**: existe uma original no jogo inteiro (`cartas-technomagik.md` §2.4), e ela **nunca é forjada nem craftada por ninguém** — é a peça original de Tusk, escrita em asmódico puro, num compilador que se perdeu (§15.2 abaixo). Qualquer coisa que saia de uma bancada tentando imitá-la é, por definição, uma cópia pirata, nunca a original. Tratamento completo em §15.
+O mesmo raciocínio vale, com um grau a mais de dificuldade, para a **SUPER**: existe uma original no jogo inteiro (`cartas-technomagik.md` §2.4), e ela **nunca é forjada nem craftada por ninguém** — é a peça original de Tusk, escrita em asmódico puro, num compilador que o mundo dá por perdido e que o próprio Tusk apagou (§15.2 e §15.6 abaixo). Qualquer coisa que saia de uma bancada tentando imitá-la é, por definição, uma cópia pirata, nunca a original. Tratamento completo em §15.
 
 ## 3. Física da carta (o que prova original × pirata × homebrew)
 
@@ -405,7 +405,7 @@ confirmação).
   entrega insuficiente do item 10, sem mudar o que acontece depois.
 - **(b) A degradação da bateria ganha efeito mecânico direto, e a curva JÁ TEM NÚMERO.** Cada recarga
   tira **13 pontos percentuais de SoH** (começa em 100%); abaixo de **21% SoH** a bateria é
-  considerada morta, só serve pra vender/reciclar no ferro-velho, dando **~6 recargas de vida útil**
+  considerada morta, só serve pra vender/reciclar no ferro-velho, dando **6 recargas saudáveis e uma 7ª, a última**,
   por bateria física (`cartas-numeros-proposta.md` §1b). O preço de recarga na estação também escala
   com o SoH entregue (base 3 cr, multiplicador 1,2×-2,0×, mesma fonte). Com a decisão de 02/09, o
   SoH deixa de ser só preço de recarga e passa a ser a grandeza que decide o teto de vazão de cada
@@ -634,7 +634,7 @@ do líder) é progressão. **O momento em que o personagem aprende a filtrar tem
 elenco — Brunus "Vetorial" Solveckt.** A forma se amplia de "mestre do roster" para "mentor do
 elenco" porque Brunus não pertence ao roster dos 21 análogos históricos (`docs/design/roster-analogos/`):
 é personagem próprio, boticário-médico-tecnólogo itinerante independente, com botica-laboratório,
-mentor-boticário do Gus para antídotos, reagentes e bio-ampolas (`CHARS.md` linha 86). O encaixe é
+mentor-boticário do Gus para antídotos, reagentes e bio-ampolas (`CHARS.md`, linha de Brunus "Vetorial" Solveckt). O encaixe é
 direto: quem filtra e destila no mundo do jogo é o boticário. O que não muda: continua sendo entrega
 por personagem, nunca marco de história nem requisito de nível.
 
@@ -822,7 +822,7 @@ Atravessar parede é o bug clássico de jogo (o *clip* de speedrun); num mundo o
 ## 14. Mercado negro
 
 ### Estrutura (três camadas, todas)
-- **Coração nos Ferrovelhos** (Periferia Industrial, setting #4, à sombra da **FIR**): o ecossistema de sucata onde convive a **tríade** — FIR oficial (monopólio-compadrio, caro) × **Sucata Honesta** (comércio livre honesto) × mercado negro (barato/livre/arriscado). Amarra Periferia + FIR + Dante + o descarte legal (§5/§10).
+- **Coração nos Ferrovelhos** (Periferia Industrial, setting #6, à sombra da **FIR**): o ecossistema de sucata onde convive a **tríade** — FIR oficial (monopólio-compadrio, caro) × **Sucata Honesta** (comércio livre honesto) × mercado negro (barato/livre/arriscado). Amarra Periferia + FIR + Dante + o descarte legal (§5/§10).
 - **Rede oculta espalhada:** vendedores clandestinos em várias áreas do mundo, acessados por senha/reputação/contato — o mercado negro não é um lugar só.
 - **Bazar noturno dedicado:** um hub concentrado e memorável.
 
@@ -853,7 +853,7 @@ Duas camadas que se combinam:
 | Mecanismo | compilação-no-cast (runtime) | progresso narrativo (Tavus-Eco do mestre, condicionado ao rádio do padre Landell sintonizado; para a SUPER, missão-capstone — mecanismo de entrega fechado em 03/09/2026, §15.6) | homebrew via RSB, gravado numa carta vazia, na bancada das oficinas do mercado negro/ferro-velho (§4 e §14 acima) |
 | Fidelidade | não se aplica — não há "original" separado da carta pra imitar, é sistema aberto por natureza | é a régua, 100% por definição | **teto de 20%** (§15.2) |
 
-O jogador nunca monta a original ESPECIAL ou SUPER numa bancada — ele monta, no máximo, uma **imitação**. É a mesma distinção que o anti-pillar do `gdd.md` já preservava para a COMUM (compilar ≠ inventar), estendida aqui: gravar uma cópia pirata de uma ESPECIAL ou da SUPER é **duplicar-tentando**, nunca criar (§3.6 acima).
+O jogador nunca monta a original ESPECIAL ou SUPER numa bancada — ele monta, no máximo, uma **imitação**. É a mesma distinção que o anti-pillar do `gdd.md` já preservava para a COMUM (compilar ≠ inventar), estendida aqui: gravar uma cópia pirata de uma ESPECIAL ou da SUPER é **duplicar-tentando**, nunca criar (§3, "Homebrew COPIA, não cria").
 
 ### 15.2 Por que a fidelidade tem teto: engenharia reversa impossível
 
@@ -888,7 +888,7 @@ A bancada onde a cópia é gravada é a mesma do §4 (terminal de bancada fixo, 
 
 ### 15.6 Como a party recebe a SUPER (decisão do líder, 03/09/2026, por `AskUserQuestion`)
 
-**O mecanismo já estava escrito, e o líder ratificou o canon existente: manter o canon, as vinte peças são a chave, a carta está inteira.** As vinte peças especiais que dão acesso à missão-capstone são a CHAVE que abre o caminho até a SUPER, nunca matéria-prima que a compõe. A carta é original, inteira, escrita de próprio punho por Helion Tusk num compilador que ele mesmo apagou; ninguém jamais a teve em punho tempo bastante para examiná-la, o que é a mesma razão que trava a engenharia reversa dela (§15.2). Mecanismo completo, com a cena do encaixe das vinte peças na bancada emprestada de Helion Tusk: `docs/narrative/deep/characters/mestre-cap-21-helion-tusk.md`, §6 (não repetido aqui, GW-30).
+**O mecanismo já estava escrito, e o líder ratificou o canon existente: manter o canon, as vinte peças são a chave, a carta está inteira.** As vinte peças especiais que dão acesso à missão-capstone são a CHAVE que abre o caminho até a SUPER, nunca matéria-prima que a compõe. A carta é original, inteira, escrita de próprio punho por Helion Tusk num compilador que ele mesmo apagou (o mundo conta essa perda como coisa "dos tempos", na fala do §15.2: escrita em asmódico puro, a carta parece mais antiga do que é, e quem procura o compilador no passado não o acha, porque o autor dele está vivo e o apagou de propósito); ninguém jamais a teve em punho tempo bastante para examiná-la, o que é a mesma razão que trava a engenharia reversa dela (§15.2). Mecanismo completo, com a cena do encaixe das vinte peças na bancada emprestada de Helion Tusk: `docs/narrative/deep/characters/mestre-cap-21-helion-tusk.md`, §6 (não repetido aqui, GW-30).
 
 ---
 

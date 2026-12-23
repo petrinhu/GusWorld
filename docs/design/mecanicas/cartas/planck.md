@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Quantum-Lock (`planck`)
 
-**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 25/08/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
+**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 23/12/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
 
 Dado completo em [`resources/cards/planck.gw.card`](../../../../resources/cards/planck.gw.card).
 
@@ -25,5 +25,5 @@ O nome vem direto da física: "A energia não vem em qualquer quantidade, só em
 
 ## Pontas soltas
 
-- Nenhum número aqui é `//PLAYTEST` — todos são "fechados pelo líder".
+- As chances 25/50/25 são fechadas pelo líder, não `//PLAYTEST`; os dois gastos de mana/bateria seguem pendentes (`_vocabulario.md` §9).
 - A chave `CARD_EXEC_PLANCK_NAME` resolve para **"Quantum-Lock"**.

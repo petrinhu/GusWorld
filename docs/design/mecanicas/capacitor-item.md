@@ -15,7 +15,7 @@ Encaixa na axiologia do loot (`project_repositorios_perdidos_canon`): não se ac
 | Eixo | Decisão |
 | :--- | :--- |
 | **Progressão** | **Tiers Mk.I / Mk.II / Mk.III.** O jogador acha capacitores de qualidade crescente; cada tier dá um bônus maior. Progressão de loot legível (upgrade de hardware). |
-| **Alcance do bônus** | **Todas as cartas elétricas** (Tesla + qualquer carta elétrica futura), não só o Tesla. Dá valor de longo prazo ao item sem inflar cada carta individualmente. |
+| **Alcance do bônus** | **Todas as cartas elétricas** (Tesla, Maxwell e qualquer carta elétrica futura com dano-base próprio), não só o Tesla. Dá valor de longo prazo ao item sem inflar cada carta individualmente. |
 | **Slots** | **3 slots na bolsa, mas só 2 podem ser ligados no circuito ao mesmo tempo.** O jogador carrega até 3 e escolhe quais 2 usar. |
 | **Configuração** | Os 2 capacitores ligados formam um **circuito**: **série** OU **paralelo**. O jogador escolhe a ligação conforme a vantagem que quer. |
 
