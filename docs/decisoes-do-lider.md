@@ -4029,3 +4029,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Falas do Gus em inglês: redator propõe, líder aprova em lotes por cena (assinatura uma a uma); sem aprovação, aparece o português.
 - Primeira fatia: **o redator propõe também as falas novas do Gus**, e o líder aprova.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 18:56 -0300 | Idiomas, itens 4 a 7
+- Revisão do inglês antes da venda: verbatim "voce revisa" (a sessão do Claude; sem falante nativo contratado).
+- Trocadilho: duas regras por tipo de fala; a frase do Cauã recebe proposta em inglês já.
+- Nomes em inglês: regra por classe e tabela nos dois idiomas aprovada pelo líder.
+- Carta de mestre: título no idioma do jogador na faixa e apelido menor na linha de tipo.
+- Decidiu: o líder.
