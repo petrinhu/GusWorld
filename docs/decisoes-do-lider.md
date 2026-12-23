@@ -3310,3 +3310,12 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 6: "achar todos" diz "todas", sem número nem contador.
 - 7: as regras gerais serão aprovadas uma a uma.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 13:02 -0300 | Conquistas, Steam e regras gerais
+- A Steam entra no jogo, e quem fala com ela é o **GlintFx** (a LEI ZERO fica inteira); pedido enviado pelo bus. A licença vai para a revisão jurídica.
+- Regras gerais aprovadas: 2 (sem premiar gasto, dívida ou derrota), 3 (nenhuma impossível no modo sem pressa), 5 (história escondida), 6 (enigma escondido), 7 (nada se perde por uma fala).
+- Regras **não marcadas**: 1 (sem horas, dias ou repetição) e 4 (sem comparar jogadores).
+- Decidiu: o líder.
