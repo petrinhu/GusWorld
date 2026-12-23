@@ -116,13 +116,26 @@ printf 'segredo em texto puro\n' > "$upper_plain/DOCS/_SECRET/x.md"
 git -C "$upper_plain" add -A
 expect "plaintext under DOCS/_SECRET (other case) rejects" 1 "$upper_plain"
 
+# index_as <repo> <path>: puts a git-crypt ciphertext blob at exactly <path> in the index,
+# whatever the filesystem does with case. On a case-folding clone (core.ignorecase=true),
+# "mkdir DOCS/_SECRET" lands in docs/_secret and "git add" records the canonical spelling,
+# so the non-canonical path never reaches the index and the case is never tested.
+index_as() {
+    local sha
+    sha="$(printf '\000GITCRYPT\000nonce-and-ciphertext' | git -C "$1" hash-object -w --stdin)"
+    git -C "$1" update-index --add --cacheinfo "100644,$sha,$2"
+    # The working file matches the index path, so a rejection can only come from its spelling.
+    mkdir -p "$1/$(dirname "$2")"
+    printf '\000GITCRYPT\000nonce-and-ciphertext' > "$1/$2"
+}
+
 # Bad: a protected area in another case that is git-crypt ciphertext is still rejected:
 # only the canonical spelling docs/_secret with the git-crypt filter is accepted.
 upper_enc="$(make_repo upper_enc)"
+git -C "$upper_enc" config --local core.ignorecase true
 printf 'DOCS/_SECRET/** filter=git-crypt diff=git-crypt\n' >> "$upper_enc/.gitattributes"
-mkdir -p "$upper_enc/DOCS/_SECRET"
-printf '\000GITCRYPT\000nonce-and-ciphertext' > "$upper_enc/DOCS/_SECRET/y.bin"
 git -C "$upper_enc" add -A
+index_as "$upper_enc" DOCS/_SECRET/y.bin
 expect "ciphertext under DOCS/_SECRET (non-canonical spelling) rejects" 1 "$upper_enc"
 
 if [ "$failures" -ne 0 ]; then
