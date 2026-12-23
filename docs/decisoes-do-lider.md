@@ -2723,3 +2723,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Edição de `cartas-comuns-statlines.md` feita por agente de C-level, contra a LEI ZERO: **aceitar e commitar**.
 - Portão de camadas (C14): **deixar como está**; os três contornos conhecidos ficam.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 07:15 -0300 | Folha 32: quatro respostas do líder
+- Q-1, idade de Rosaria Galp: **prodígio aos doze**, que a Ordem nunca chamou assim.
+- Q-2, "Nove anos" no cabeçalho da Carta VII: **manter, sem nota**. É conta que não fecha de propósito; nenhuma revisão deve corrigir.
+- Q-3, nascimento de GusWorld City: **valem as duas datas**, a cidade nasce em -150 e recebe a carta em -140.
+- Q-5, prefácio de -100: **duas mãos** (OS-11).
+- Decidiu: o líder.
