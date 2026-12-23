@@ -789,3 +789,17 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Custo de reverter: um commit que volta o caso no arquivo de teste
 - Decidiu: Narciso (CISO)
 - Fontes: https://texarkanine.github.io/slobac/taxonomy/pseudo-tested/, https://arxiv.org/html/2411.09846v1
+
+### 22/12/2026 23:31 -0300 | Gitleaks: saem as 3 entradas sem commit da allowlist | decisão do líder
+- Data: 22/12/2026 23:31 -0300
+- Pergunta: O portão de segredo tem 6 exceções aprovadas em 12/10, e as 3 sem commit deixam passar um segredo novo escrito na mesma linha. Tiro essas 3?
+- Verbatim (opção escolhida no AskUserQuestion): "Tirar as 3 (Recomendado)"
+- Regra: A allowlist fica com as 3 entradas com commit, e o número declarado passa de 6 para 3 no mesmo commit.
+- Decidiu: líder
+
+### 22/12/2026 23:31 -0300 | LEI ZERO: a isenção passa a valer para três arquivos exatos | decisão do líder
+- Data: 22/12/2026 23:31 -0300
+- Pergunta: O portão da LEI ZERO deveria isentar só o arquivo que pede, e três arquivos pedem. Como fica?
+- Verbatim (opção escolhida no AskUserQuestion): "Isentar os três (Recomendado)"
+- Regra: Isenção por caminho exato do guarda, do teste dele e da lista de termos; o resto de tools/security/ passa a ser varrido.
+- Decidiu: líder
