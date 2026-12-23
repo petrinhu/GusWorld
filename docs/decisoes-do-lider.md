@@ -3367,3 +3367,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Avisos públicos em duas partes, com chave para desligar o envio.
 - Classificação: **o jogo sobe para 14 anos** (substitui o "a partir de 12").
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 14:50 -0300 | Idade 14 e privacidade do colaborador menor
+- Com 14 anos: rever cenas (um escritor aponta o que poderia ficar mais forte; o líder decide).
+- Dados do filho: reduzir (ficam o apelido e "meu filho"; saem idade, ligação de aparência e gostos reais, daqui em diante; o histórico fica como está).
+- Conta dele na plataforma: manter (risco aceito).
+- Fato registrado: o canal local com o ajudante da loja será do GlintFx, sem data.
+- Decidiu: o líder.
