@@ -96,10 +96,15 @@ MODULE_FORM = "import ou declaracao de modulo C++ proibida nas camadas puras (o 
 # A module line starts with an optional `export`, then `import <name>` or `module <name>;`.
 # Word boundaries keep identifiers such as `important` or `module_name` out of the match.
 MODULE_LINE = re.compile(
-    r"^[ \t]*(?:export[ \t]+)?"
-    r"(?:import\b[ \t]*[A-Za-z_:<\"]|module\b[ \t]*(?:;|[A-Za-z_][\w.:]*[ \t]*;))",
+    r"^[ \t\f\v]*(?:export\s+)?"
+    r"(?:import\b\s*[A-Za-z_:<\"]"
+    r"|module\b\s*(?:;|[A-Za-z_][\w.:]*\s*(?:\[\[[^\]\n]*\]\]\s*)?;))",
     re.MULTILINE,
 )
+# A backslash, blanks and a newline is a line splice for the compiler too (GCC accepts blanks).
+LINE_SPLICE = re.compile(r"\\[ \t\f\v]*\r?\n")
+UTF8_BOM = b"\xef\xbb\xbf"
+RAW_DELIMITER_MAX = 16
 
 
 @dataclass(frozen=True)
@@ -251,14 +256,70 @@ def encoding_violation(real: str) -> str | None:
     return None
 
 
+def strip_non_code(text: str) -> str:
+    """Reads the text as the compiler does before matching: splices joined, comments turned
+    into one space, and string, char and raw string literals kept as they are (not code)."""
+    text = LINE_SPLICE.sub("", text)
+    out, index, size = [], 0, len(text)
+    while index < size:
+        char = text[index]
+        following = text[index + 1] if index + 1 < size else ""
+        if char == "/" and following == "/":
+            end = text.find("\n", index)
+            index = size if end == -1 else end
+            out.append(" ")
+        elif char == "/" and following == "*":
+            end = text.find("*/", index + 2)
+            index = size if end == -1 else end + 2
+            out.append(" ")
+        elif char == '"' and index > 0 and text[index - 1] == "R":
+            # A raw string spans lines, so its content could start a line with `import`:
+            # only the empty literal stays. Ordinary literals are one line and are kept.
+            index = raw_string_end(text, index)
+            out.append('""')
+        elif char in ('"', "'"):
+            if char == "'" and index > 0 and text[index - 1].isdigit():
+                out.append(char)  # digit separator, as in 1'000, not a char literal
+                index += 1
+                continue
+            end = quoted_end(text, index, char)
+            out.append(text[index:end])
+            index = end
+        else:
+            out.append(char)
+            index += 1
+    return "".join(out)
+
+
+def quoted_end(text: str, start: int, quote: str) -> int:
+    # Ends at the closing quote; a newline ends an unterminated literal (the compiler's error case).
+    index = start + 1
+    while index < len(text) and text[index] not in (quote, "\n"):
+        index += 2 if text[index] == "\\" else 1
+    return min(index + 1, len(text))
+
+
+def raw_string_end(text: str, start: int) -> int:
+    # start points at the opening quote of R"delim( ... )delim".
+    paren = text.find("(", start + 1)
+    if paren == -1 or paren - start - 1 > RAW_DELIMITER_MAX:
+        return quoted_end(text, start, '"')
+    closing = ")" + text[start + 1:paren] + '"'
+    end = text.find(closing, paren + 1)
+    return len(text) if end == -1 else end + len(closing)
+
+
 def module_text(data: bytes) -> str:
-    # UTF-16 is read as text, so a module line cannot hide in it. Files that are
-    # neither UTF-16 nor NUL-bearing are read as latin-1, which keeps every ASCII keyword.
+    # UTF-16 is read as text, so a module line cannot hide in it. A UTF-8 BOM is dropped
+    # first: it is not code, and left in place it would push the first line off the match.
+    # Other files are read as latin-1, which keeps every ASCII keyword.
     if data[:2] in UTF16_BOMS:
-        return data.decode("utf-16", errors="replace")
+        return strip_non_code(data.decode("utf-16", errors="replace"))
     if b"\x00" in data:
-        return data.decode("utf-16-le", errors="replace")
-    return data.decode("latin-1")
+        return strip_non_code(data.decode("utf-16-le", errors="replace"))
+    if data.startswith(UTF8_BOM):
+        data = data[len(UTF8_BOM):]
+    return strip_non_code(data.decode("latin-1"))
 
 
 def module_findings(root: Path) -> list[Finding]:
@@ -274,8 +335,6 @@ def module_findings(root: Path) -> list[Finding]:
                     continue
                 with open(full, "rb") as handle:
                     text = module_text(handle.read())
-                # A line continuation is removed first, so `imp\\` + `ort` is still one keyword.
-                text = re.sub(r"\\\r?\n", "", text)
                 if MODULE_LINE.search(text):
                     findings.append(Finding(relative(full, root), MODULE_FORM, "regra do modulo (C14)"))
     return findings

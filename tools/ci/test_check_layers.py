@@ -368,5 +368,40 @@ class TestModuleRule(LayerGateTest):
                                          b"// import glintfx is forbidden here\n"})
 
 
+class TestModuleRuleNormalisation(LayerGateTest):
+    # C14 review: the text must be read the way the compiler reads it. Comments
+    # become a space, a line continuation may have blanks after the backslash,
+    # a UTF-8 BOM is dropped, and an attribute after the module name is still a module.
+    def test_n01_import_after_empty_comment_rejected(self):
+        self.assert_flagged({**CLEAN_LAYERS, "core/a.cpp": b"/**/import glintfx;\n"},
+                            "core/a.cpp", "modulo")
+
+    def test_n02_comment_between_import_and_name_rejected(self):
+        self.assert_flagged({**CLEAN_LAYERS, "core/a.cpp": b"import/**/glintfx;\n"},
+                            "core/a.cpp", "modulo")
+
+    def test_n03_comment_between_export_and_import_rejected(self):
+        self.assert_flagged({**CLEAN_LAYERS, "domain/d.cpp": b"export/**/import glintfx;\n"},
+                            "domain/d.cpp", "modulo")
+
+    def test_n04_module_declaration_with_attribute_rejected(self):
+        self.assert_flagged({**CLEAN_LAYERS, "app/m.hpp": b"export module app.m [[deprecated]];\n"},
+                            "app/m.hpp", "modulo")
+
+    def test_n05_utf8_bom_does_not_hide_first_line_import(self):
+        self.assert_flagged({**CLEAN_LAYERS, "core/a.cpp": b"\xef\xbb\xbfimport glintfx;\n"},
+                            "core/a.cpp", "modulo")
+
+    def test_n06_continuation_with_blanks_after_backslash_rejected(self):
+        self.assert_flagged({**CLEAN_LAYERS, "app/e.cpp": b"imp\\ \t\nort glintfx;\n"},
+                            "app/e.cpp", "modulo")
+
+    def test_n07_comment_and_string_text_that_is_not_code_pass(self):
+        self.assert_clean({**CLEAN_LAYERS,
+                           "core/a.cpp": b'const char* s = "/* import glintfx; */";\n'
+                                         b"/* import glintfx */ int y = 1;\n"
+                                         b'const char* r = R"x(\nimport glintfx;\n)x";\n'})
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
