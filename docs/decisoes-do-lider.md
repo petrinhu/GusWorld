@@ -3949,3 +3949,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Novo caminho, verbatim: "Sequencia: você vai gerar prompts extensos para eu gerar um modelo 3D no tripo3d para usar como colecionável e colocar no livro e gerar na impressora 3d. Depois giro ele nas 4 pireções, salvo o print das 4 direcoes em pasta do cwd e você manda para o pixellab modificar para pixelado. Os prompts atuais que tem nas pastas sao inválidos pois são para enviar diretamente ao pixellab, sem passar pelo 3d antes. Depois vou apagar grande parte dos já gerados, pois tem muitas imagens erradas do projeto deprecado".
 - A emenda proposta à GW-26 ficou sem resposta: a lei continua como está.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 18:37 -0300 | Regras da casa, itens 3 a 6
+- Fila de decisões de diretor: **sem mexer na lei**; cada folha vira linha da tabela de pendências e as entradas perdem a marca de "a ratificar".
+- Canon, verbatim: "o canon deve ser decisao minha sempre". A lei do canon contraditório segue com "com o líder"; o alcance sobre a ordem de 22/12 (incongruências com os diretores) está em confirmação.
+- Porte máximo: constelação inteira **disponível**; chama o diretor cujo assunto aparece e, na dúvida, chama. Emenda da lei aprovada com o texto mostrado.
+- Liderança: uma tabela só, no manual de organização; o manual de teoria de liderança é declarado morto e sai, com as citações dele.
+- Decidiu: o líder.
