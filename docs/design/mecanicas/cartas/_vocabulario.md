@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Vocabulário compartilhado das cartas
 
-**Tipo Diátaxis:** Reference. **Audiência:** quem lê ou escreve qualquer `.gw.card`, ou o `.md` de qualquer carta individual. **Last-reviewed:** 25/08/2026. **Owner:** `technical-writer`, extraído do código do projeto anterior (`GusEngine/domain/include/gus/domain/cards/card_enums.hpp`, 344 linhas) sob GW-01 — **conhecimento, não código**: nenhuma linha de C++ aparece abaixo, só o significado de cada termo.
+**Tipo Diátaxis:** Reference. **Audiência:** quem lê ou escreve qualquer `.gw.card`, ou o `.md` de qualquer carta individual. **Last-reviewed:** 22/12/2026. **Owner:** `technical-writer`, extraído do código do projeto anterior (`GusEngine/domain/include/gus/domain/cards/card_enums.hpp`, 344 linhas) sob GW-01 — **conhecimento, não código**: nenhuma linha de C++ aparece abaixo, só o significado de cada termo.
 
 > Este documento **não pertence a nenhuma carta**: é o átomo de vocabulário que todas as 25 compartilham (GW-33, "documento é átomo de assunto"). Cada carta aponta para cá em vez de repetir a definição de cada termo (GW-30).
 
@@ -68,7 +68,7 @@ Um status é um efeito temporário aplicável a qualquer combatente. Os primeiro
 | `Resfriamento` | aumenta a velocidade e reduz o custo da próxima carta jogada |
 | `Reflect` | marca o portador para devolver uma fração do dano recebido |
 | `BlindagemEM` | imunidade a debuffs de origem elétrica; ao ser aplicado, também limpa os debuffs elétricos já ativos |
-| `NullProof` | guarda, no portador, a capacidade de forçar o próximo golpe seu contra um alvo resistente ou imune a acertar como se fosse neutro — e se consome nesse golpe |
+| `NullProof` | guarda, no portador, uma carga única que fura a defesa de um só alvo contra uma carta sua: no dano, o alvo resistente ou imune à roda é tratado como neutro; na aplicação de status, o status entra mesmo contra a `BlindagemEM` ou contra a imunidade de status que o registro do inimigo traz no catálogo. A carga cobre dano e status desse alvo no mesmo golpe e se consome no fim da resolução dele; contra alvo sem nada a furar, não se gasta (decisão do líder de 22/12/2026; detalhe em `godel.md`) |
 | `Scrying` | enquanto ativo em qualquer aliado vivo, revela a intenção prevista de cada inimigo a cada rodada |
 | `Eco` | ao fim de cada turno próprio do portador, reaplica uma fração do último dano que ele causou |
 | `Provocado` | reduz a defesa efetiva de quem o porta (fora do escopo desta extração de cartas: nasce de uma ação básica, não de uma carta) |
