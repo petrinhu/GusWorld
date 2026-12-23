@@ -3336,3 +3336,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Há uma única platina ("Tudo Compilado"); os itens sugeridos como platina descem para ouro.
 - Faltam candidatas para fechar as 144.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 14:17 -0300 | Economia, contradições achadas na aplicação
+- Queda de companheiros: **teto na soma**, nunca passa do preço da derrota total.
+- Leituras para dominar contra o teto do Hardcore: a folha de orçamento decide antes do código.
+- Desconto da carta pirata **continua por modo** (exceção ao "um botão só").
+- Luta marcada no mapa paga **uma vez só**.
+- Decidiu: o líder.
