@@ -1,0 +1,70 @@
+#!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# TODO item C15, GW-25. Proves that a clean clone (no git-crypt key, no git-crypt
+# configuration) receives every git-crypt area as ciphertext, and that the clone
+# carries no git-crypt filter configuration of its own.
+#
+# Usage: check.sh <repo>
+# Exit 0 only when every check passes. Prints analisados (tracked files) and
+# cifrados (files whose attribute filter is git-crypt), then the verdict.
+#
+# The areas are derived from the attributes (.gitattributes), never typed here.
+# Only the 10-byte git-crypt magic is read from each file, and no byte of content
+# is printed: a failure names the path only.
+set -eu
+
+repo="${1:?usage: check.sh <repo>}"
+
+fail() {
+    echo "FAIL: $1"
+    exit 1
+}
+
+git -C "$repo" rev-parse --is-inside-work-tree >/dev/null 2>&1 \
+    || fail "$repo is not a git work tree"
+
+# 1. Clean clone: no git-crypt filter configured anywhere. "git config --get-regexp"
+#    exits 1 when nothing matches, which is the expected case; any other failure stops.
+rc=0
+cfg="$(git -C "$repo" config --get-regexp '^filter\.git-crypt\.' 2>/dev/null)" || rc=$?
+case "$rc" in
+    0) fail "clone is not clean: git-crypt filter keys set: $(printf '%s\n' "$cfg" | cut -d' ' -f1 | tr '\n' ' ')" ;;
+    1) ;;
+    *) fail "git config could not be read (rc=$rc)" ;;
+esac
+
+# 2. Walk every tracked file and its filter attribute. NUL separators keep odd paths intact.
+analisados=0
+cifrados=0
+falhas=0
+expected_magic='00474954435259505400' # "\0GITCRYPT\0", the 10-byte header (git-crypt commands.cpp)
+
+while IFS= read -r -d '' path \
+    && IFS= read -r -d '' attr \
+    && IFS= read -r -d '' value; do
+    analisados=$((analisados + 1))
+    [ "$attr" = filter ] && [ "$value" = git-crypt ] || continue
+    cifrados=$((cifrados + 1))
+
+    work="$repo/$path"
+    if [ ! -f "$work" ]; then
+        echo "not checked out: $path"
+        falhas=$((falhas + 1))
+        continue
+    fi
+    magic="$(head -c 10 -- "$work" | od -An -tx1 | tr -d ' \n')"
+    if [ "$magic" != "$expected_magic" ]; then
+        echo "not ciphertext (plaintext in an encrypted area): $path"
+        falhas=$((falhas + 1))
+    fi
+done < <(git -C "$repo" ls-files -z | git -C "$repo" check-attr --stdin -z filter)
+
+echo "analisados=$analisados cifrados=$cifrados falhas=$falhas"
+
+# 3. Floor (L-36): a scan that finds no encrypted area is a broken scan, not a clean tree.
+[ "$cifrados" -gt 0 ] || fail "zero git-crypt areas found by the attributes"
+[ "$falhas" -eq 0 ] || fail "$falhas encrypted file(s) not ciphertext or not checked out"
+
+echo "PASS: $cifrados git-crypt file(s) arrive as ciphertext in a clean clone"

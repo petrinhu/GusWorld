@@ -140,6 +140,15 @@ jobs:
             exit 1
           fi
 
+      # C15 / GW-25: this clone has no git-crypt key and no git-crypt filter config (that
+      # config does not travel). The encrypted areas must arrive as ciphertext, and the
+      # build below must close on this clone. The self-test runs first, so a check that
+      # cannot go red fails here before it can pass.
+      - name: git-crypt areas arrive as ciphertext (C15)
+        run: |
+          bash tools/ci/git_crypt/selftest.sh
+          bash tools/ci/git_crypt/check.sh "$GITHUB_WORKSPACE"
+
       # Floor from the project's cmake_minimum_required(4.1). The version is
       # read from a file, not from a pipe, so a failing cmake cannot hide
       # behind the sed that follows it.
