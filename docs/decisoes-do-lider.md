@@ -4094,3 +4094,12 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 12: a primeira missão fica nos níveis de cima dos Dutos; o pilar grande fica para depois.
 - 16: verbatim "Gus dragon: 89 facil, prox fibonacci medio, dificil sem teto". Teto da caminhada de volta: 89 s no fácil, 144 s no médio, sem teto no difícil.
 - Decidiu: o líder (o 16, com o Gus Dragon).
+
+---
+
+
+### 2026-12-23 19:51 -0300 | GW-11, Hardcore e primeira luta
+- GW-11 emendada (texto mostrado): o diretor só recomenda em incongruência de canon, e o líder decide antes de o canon mudar. Verbatim da opção: "Emendar (Recomendado)".
+- Hardcore: sem teto na caminhada de volta.
+- A masmorra de abertura é um laço: a saída desemboca ao lado da entrada.
+- Decidiu: o líder.
