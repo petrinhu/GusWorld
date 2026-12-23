@@ -2499,3 +2499,117 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 
 ---
 
+
+
+### 2026-12-23 00:35 -0300 | D-01: a verdade do Einstein volta para debaixo da terra | a ratificar
+- Pergunta: `05-einstein.md:31` descreve a cicatriz do mundo e a liga ao Helíaco Vyr, à Catedral-Mãe, à Ordem Recursiva e à Verônica Atelaiá; o deep já foi velado no Nível 2 por decisão do líder (AMB-23 b, espelho do AMB-16), com grep de segredo igual a 0 nesses nomes.
+- Opções: (1) o design doc recua para o mesmo Nível 2: ele acha pela matemática uma descontinuidade herdada, não nomeia, não publica por inteiro, e o texto não liga a descoberta a nada; (2) deixar o design doc como está, porque o deep vence (X-12); (3) mover o parágrafo para a área cifrada.
+- Escolha: (1), com a frase pública que o deep já usa (:35), sem rótulo de nível, sem aviso de que há algo escondido e sem citar o Gödel. O resto do documento fica.
+- Gancho: o leitor do repositório sabe que o Einstein achou alguma coisa na geometria do mundo e não sabe o quê, nem quem mais achou.
+- Por quê: a (2) deixa a triangulação aberta num arquivo público; a (3) custa um split para um parágrafo que, velado, pode ficar público. O Nível 2 é do líder; o design doc só passa a obedecer.
+- Porta: mão dupla. Custo de reverter: uma linha. O texto antigo segue no histórico do git, e reescrever histórico é decisão do líder (L-28).
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (OBRA:481, `mestre-fis-01-einstein.md:35`).
+
+### 2026-12-23 00:35 -0300 | D-02: o teorema do Gödel não diz de quem fala | a ratificar
+- Pergunta: `10-godel.md:28-29` diz que a instância concreta do teorema "é a própria Patch-Zero", data a Anomalia em -820 e cita o protocolo de cinco camadas e oitenta e nove anos. O AMB-16 do líder pôs essa amarração no Nível 2 e vetou nomear a Patch-Zero.
+- Opções: (1) as duas linhas recuam ao Nível 2, com a frase que o deep já usa (contida por fora, nunca apagada por dentro), a :27 perde o parêntese do "vetor central", e a opção C da carta perde o "gancho Patch-Zero deste doc"; (2) só trocar o "cf. §6" por um caminho de arquivo; (3) deixar como está.
+- Escolha: (1), sem rótulo de nível e sem aviso de que há algo escondido. A Anomalia e a Patch-Zero como tipo de inimigo da opção C (:37 e :39) ficam, porque são design público de combate (`combat.md` as cita 15 vezes) e não a amarração do teorema.
+- Gancho: o mesmo da D-01, no outro cluster, e os dois docs juntos não confirmam nada (anti-triangulação).
+- Por quê: a (2) conserta a referência e deixa o spoiler; a (1) põe o design doc na regra que o líder já escolheu.
+- Porta: mão dupla. Custo de reverter: quatro trocas.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (OBRA:459-463, `mestre-mat-03-godel.md:39`, `cosmologia-formal-deep.md:63`, `combat.md`).
+
+### 2026-12-23 00:35 -0300 | D-04: o sangue do von Neumann chega à Linda pelo pai | a ratificar
+- Pergunta: 13:25 faz a Tamara "ancestral materna direta" da Linda; timeline:119 e CHARS:73-74 dizem linha paterna, pelo Otmar. E 13:30 lista os quatro engenheiros e os autores das outras linguagens de um jeito que parece dizer que os quatro engenheiros são Atelaiá, Tamara, Iremar e Anhuera.
+- Opções: (1) 13:25 passa a dizer linha paterna, pelo Otmar, e 13:30 ganha ponto e vírgula e a linguagem de cada autor; (2) só a primeira troca.
+- Escolha: (1).
+- Gancho: nenhum novo; o nome e o sangue chegam à Linda pelo mesmo lado, e a Brígida é Neumann só por casamento.
+- Por quê: duas trocas mecânicas que alinham o design doc ao canon.
+- Porta: mão dupla. Custo de reverter: duas trocas.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (timeline:113 e :119, CHARS:73-74 e :240-243, `mestre-cmp-03-von-neumann.md:47`).
+
+### 2026-12-23 00:35 -0300 | D-05: o Hayek escreveu contra a mesma Ordem que quebrou o Turing | a ratificar
+- Pergunta: 17:24 chama a Ordem Recursiva "consolidada" de coletivista e de planejamento central; 12:29 e `_RECONCILIACOES.md` #6 dizem que a Ordem do presente é plural e que a dura foi a de uma fase antiga.
+- Opções: (1) o contraste do Hayek passa a ser com a Ordem da fase mais dura, a mesma que perseguiu o Turing, e a do presente é o resultado tardio dela; (2) tirar a Ordem da frase e deixar só a Sterling.
+- Escolha: (1).
+- Gancho: o jogador que leu o Turing e depois o Hayek percebe que os dois falam da mesma instituição, um pela perda e o outro pela teoria, e nenhum dos dois documentos diz isso.
+- Por quê: a (2) apaga o par; a (1) amarra dois mestres do roster sem ordem temporal entre eles (a convenção 2 do loop de prosa proíbe "antes" e "depois").
+- Porta: mão dupla. Custo de reverter: uma troca.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (`_RECONCILIACOES.md` #6, 12:29, OBRA:485).
+
+### 2026-12-23 00:35 -0300 | D-06: a janela do Dee no próprio documento dele | a ratificar
+- Pergunta: 15:28 e :33 põem o Dee "décadas depois do Transbordamento (~-820)" e "depois do colapso de Neo-Sylvania (~-820)"; o JD1 e o deep (:11) o põem entre a Queda parcial (~-750) e o Êxodo (~-720), como o 14:27.
+- Opções: (1) aplicar o JD1 nas duas linhas; (2) só na :33.
+- Escolha: (1). A :33 também chamava de "colapso de Neo-Sylvania" o marco de -820, que a timeline põe em -700.
+- Gancho: nenhum novo.
+- Por quê: aplica decisão já tomada.
+- Porta: mão dupla. Custo de reverter: duas trocas.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (JD1, decisoes:403-429; `mestre-ocu-02-john-dee.md:11`; timeline:87-91).
+
+### 2026-12-23 00:35 -0300 | D-07: o Mercado da Sucata Honesta fica onde ninguém manda sozinho | a ratificar
+- Pergunta: 19:28 põe o Mercado "na Periferia Industrial de hoje"; PLACES:81 o põe na zona de charneira entre o Núcleo e a Periferia, e a Periferia Industrial é o Ferrovelhos.
+- Opções: (1) a linha passa a dizer a charneira; (2) mudar PLACES.
+- Escolha: (1). A feira em ruína de pátio do :45 é outro lugar e fica na Periferia Industrial.
+- Gancho: o eco vivo da troca livre que o Menger documentou funciona na faixa entre os dois bairros, a única que nenhum dos dois registra como sua.
+- Por quê: PLACES é o inventário; o design doc se alinha a ele.
+- Porta: mão dupla. Custo de reverter: uma troca.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (PLACES:81-82, OBRA:475 AMB-20 b).
+
+### 2026-12-23 00:35 -0300 | D-08: o sinal de save é sabedoria de rua herdada do Bastiat | a ratificar
+- Pergunta: 20:30 põe "olhar o menu de save" como hábito diegético dentro do mundo, o que quebra a quarta parede; em `save-por-local.md` §3 o menu é só confirmação e o sinal diegético é o do lugar.
+- Opções: (1) o hábito passa a ser ler o sinal que o lugar dá de si, se guarda o que se faz ali ou se deixa perder; (2) cortar a menção.
+- Escolha: (1), sem fixar a forma do sinal (luz, som ou estado do lugar), que `save-por-local.md:68` deixa para a camada `present/`.
+- Gancho: o jogo ensina a ler o lugar antes de confiar nele, e a rua já ensinava isso havia gerações, sem saber de quem veio.
+- Por quê: a (2) perde a ponte entre mecânica e lore; a (1) a mantém dentro da ficção.
+- Porta: mão dupla. Custo de reverter: uma troca.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (`save-por-local.md:62-68`, decisoes:197).
+
+### 2026-12-23 00:35 -0300 | D-09: quatro fatos reais corrigidos | a ratificar
+- Pergunta: quatro biografias reais erram data ou medida (Newton, Planck, Ada, Dee).
+- Opções: (1) corrigir as quatro pelas fontes do cabeçalho; (2) só as datas.
+- Escolha: (1). Gödel e Bastiat conferem e ficam.
+- Gancho: nenhum; é o §1 (figura real), fora da ficção.
+- Por quê: o OBRA promete pesquisa real auditável.
+- Porta: mão dupla. Custo de reverter: quatro trocas.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: as URLs do cabeçalho.
+
+### 2026-12-23 00:35 -0300 | D-10: a regra escrita do método passa a dizer o que o criador decidiu | a ratificar
+- Pergunta: a regra de limiares (OBRA:104-107 e :246-249) diz que centro é neutro, e o AMB-09 do criador fez de sete centros DIREITA pelo desempate de Authority e Tradition; a convergência (OBRA:100 e :242) é um mínimo, e o AMB-08 aceitou a mediana das rodadas do Hayek.
+- Opções: (1) a regra, nos dois idiomas, ganha uma frase com o desempate e outra com a mediana; (2) uma nota de exceção no fim de cada bloco.
+- Escolha: (1). Nenhuma classificação muda.
+- Gancho: nenhum; é metodologia.
+- Por quê: a regra escrita é o que um auditor lê primeiro, e as duas decisões já são do criador.
+- Porta: mão dupla. Custo de reverter: quatro trocas.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (OBRA:149, :291, :303-309, :420-430).
+
+### 2026-12-23 00:35 -0300 | D-11: o OBRA conta vinte mestres e um capstone, e diz o que é canon | a ratificar
+- Pergunta: OBRA:65 e :207 falam em "21 mestres"; OBRA:90 e :232 dizem que "nada no roster é canon até aprovação".
+- Opções: (1) as duas frases, nos dois idiomas, passam a seguir o X-27 e o X-12: 21 figuras, vinte mestres e um capstone, e a figura entra no canon pela aprovação do criador, que os vinte receberam em 12/07/2026, e o STATUS do design doc fala pelo documento, não pela figura; (2) só a contagem.
+- Escolha: (1). A frase não diz se o design doc cede ao deep, porque isso é a Q-10, aberta com o líder.
+- Gancho: nenhum.
+- Por quê: aplica X-12 e X-27 sem adiantar a Q-10.
+- Porta: mão dupla. Custo de reverter: quatro trocas.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL, canon interno (decisoes:403-429, CHARS:252).
+
+### 2026-12-23 00:35 -0300 | D-12: Maxwell e Volta sem fontes | a ratificar
+- Pergunta: `02-maxwell.md` e `04-volta.md` são os únicos dos vinte sem a lista de fontes do §1.
+- Opções: (1) um item no `TODO.md` para o `ux-researcher` ou o `narrative-designer` refazer a pesquisa e acrescentar a lista; (2) aceitar sem fontes.
+- Escolha: (1). Sem ordem de serviço aqui, porque o texto novo depende de pesquisa que esta folha não fez.
+- Gancho: nenhum.
+- Por quê: o OBRA promete fonte por figura; o TODO.md é a única lista de pendências (GW-30).
+- Porta: mão dupla. Custo de reverter: apagar o item.
+- Decidiu: Capitolino (CPO), autopilot.
+- Fontes: sem URL.
+
+---
+
