@@ -3768,3 +3768,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - A página da Jaci traz o nome falso que o cirurgião usa nas aldeias; a empresa não sabe quem ele é.
 - Trabalhos das cinco páginas extras aprovados.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 16:11 -0300 | Ratificação H2-35, H2-37 a H2-43
+- Menções, suspeita do padrinho, aniversário da Iara, datas e atas: aprovados.
+- Decidiu: o líder (todas as recomendadas).
