@@ -20,7 +20,7 @@ Foldback narrativo trata o foreshadow como crédito acumulado. O jogo banca quem
 
 ## Tabela mestre
 
-Ratio de leitura: ~70 entradas. ID formato F### sequencial. Categoria abreviada (DAN=Dante, END=Ending, STE=Sterling, PAT=Patch-Zero, COM-X=Companion X, E1/E2/E3=Lore Era 1/2/3, MEC=mecânico transversal). Status: GRAVADO (plant já consolidado em doc canônico) / PREVISTO (planejado em doc canônico mas a implementar em Fase 2) / PROPOSTA (sugestão autoral deste bloco, exige aprovação).
+Ratio de leitura: 130 entradas (F001 a F130). ID formato F### sequencial. Categoria abreviada (DAN=Dante, END=Ending, STE=Sterling, PAT=Patch-Zero, COM-X=Companion X, E1/E2/E3=Lore Era 1/2/3, MEC=mecânico transversal). Status: GRAVADO (plant já consolidado em doc canônico) / PREVISTO (planejado em doc canônico mas a implementar em Fase 2) / PROPOSTA (sugestão autoral deste bloco, exige aprovação).
 
 | # | Plant (onde / quando / forma) | Payoff (beat) | Cat. | Personagem-foco | Knowledge gate | Status | Path canônico |
 |---|---|---|---|---|---|---|---|
@@ -251,7 +251,7 @@ Aprendiz Beatriz Pólvora (F073) plantada como aprendiz reversa: Bento ensina el
 
 Wound canônico: batida Sterling Corp + FIR em -8 (toca-discos histórico Neumann apreendido). Plants: F056-derivada (agulha de toca-discos em pingente no pescoço de Linda como prop permanente visual); F034 (cartaz Sterling Sigma rasgado pelo Underground); F086 (doc 6, carta cifrada de Tiago: pai-figura escondido revelado retroativamente). F085 (Tiago era conhecido de Bartolo Penkin, doc 5 cross-link).
 
-Operação Espelho Acústico (F045): Sterling testou controle social por supressão sonora em -7 a -5, projeto abandonado por GRE. Plant Era 3 visível em hangar técnico subterrâneo Posto 7 com console piscando "Validação Pendente" há 19 anos. F046 (diagrama mostra faixa abaixo de 60Hz "atravessa"). Linda usa 47Hz Óxido em climax. Sterling subestimou frequências sub-graves. Ironia técnica: a empresa esqueceu que a operação existiu, e a câmara Neo-Sylvania (F065) descoberta acidentalmente em -3 por Joaquim cancela o cancelamento.
+Operação Espelho Acústico (F045): Sterling testou controle social por supressão sonora em -7 a -5, projeto abandonado por GRE. Plant Era 3 visível em hangar técnico subterrâneo Posto 7 com console piscando "Validação Pendente" desde -5, há cinco anos. F046 (diagrama mostra faixa abaixo de 60Hz "atravessa"). Linda usa 47Hz Óxido em climax. Sterling subestimou frequências sub-graves. Ironia técnica: a empresa esqueceu que a operação existiu, e a câmara Neo-Sylvania (F065) descoberta acidentalmente em -3 por Joaquim cancela o cancelamento.
 
 Última Frequência (F087): música composta pelos 8 técnicos desaparecidos antes da batida de -50, tradição anual Noite Calada. F088 (vinil partido em 3 pedaços, quebrou em -2 quando Mara soube de Polis-Vermelha). Eco geracional do trauma. Linda toca rádio analógica e ouve sussurros distorcidos de Polis-Vermelha (Patch-Zero canal 2, F052) em Ten do arco. Reveal: Sterling planeja transmitir pelas antenas o protocolo de reabsorção, sem saber que ele carrega o fragmento e espalharia o surto em larga escala.
 
@@ -399,18 +399,18 @@ Distribuição por categoria:
 
 | Categoria | Plants |
 |---|---|
-| Dante (DAN) | 31 (F001-F029, F080, F108-F109, F117-F120, F125, F126, F129) |
-| Sterling (STE) | 17 (F030-F048, F050, F110-F113, F116, F122-F123) |
-| Patch-Zero (PAT) | 16 (F049, F051-F060, F091, F095, F097-F099, F104, F126, F127, F130) |
+| Dante (DAN) | 39 (F001-F029, F080, F108-F109, F117-F120, F125, F126, F129) |
+| Sterling (STE) | 27 (F030-F048, F050, F110-F113, F116, F122-F123) |
+| Patch-Zero (PAT) | 20 (F049, F051-F060, F091, F095, F097-F099, F104, F126, F127, F130) |
 | Companion-Cauã (COM-CAU) | 6 (F074-F079) |
 | Companion-Iara (COM-IAR) | 6 (F081-F084, F114, F127) |
 | Companion-Bento (COM-BEN) | 8 (F070-F073, F098, F110-F111, F128) |
 | Companion-Linda (COM-LIN) | 7 (F085-F089, F046, F065) |
 | Companion-Jaci (COM-JAC) | 11 (F090-F096, F101-F102, F121, F124) |
-| Lore-Era1 (E1) | 7 (F054-F056, F060-F062, F065, F069, F121) |
+| Lore-Era1 (E1) | 9 (F054-F056, F060-F062, F065, F069, F121) |
 | Lore-Era2 (E2) | 8 (F066-F069, F074, F087, F107, F109) |
-| Lore-Era3 (E3) | 11 (F030-F034, F040, F041, F045, F047, F048, F106, F108, F123) |
-| End-gate (END) | 11 (F057, F063-F064, F077, F084, F094, F099-F101, F104-F105, F115, F125, F128) |
+| Lore-Era3 (E3) | 13 (F030-F034, F040, F041, F045, F047, F048, F106, F108, F123) |
+| End-gate (END) | 14 (F057, F063-F064, F077, F084, F094, F099-F101, F104-F105, F115, F125, F128) |
 | Mecânico transversal (MEC) | 1 (F013, embedded) |
 
 Categorias contam entradas multi-categoria múltiplas vezes (uma entrada pode contar como DAN+STE simultaneamente).

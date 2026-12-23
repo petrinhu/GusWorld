@@ -24,7 +24,7 @@ Filosoficamente, isto é o theme do arco ([[arco-principal]] §Theme: *A intelig
 
 Knowledge total é a **soma de categorias independentes**, cada uma com cap teórico próprio. A barra principal do HUD agrega; barras micro mostram cada categoria. Total teórico saturável: ~700-900 pontos cumulativos. Player Ouro real fica entre ~620-720; Prata ~380-580; Bronze tudo abaixo.
 
-### 2.1 As 12 categorias canônicas
+### 2.1 As 15 categorias canônicas (10 no agrupamento operacional)
 
 | # | Categoria | Cap teórico | Foco | Crescimento dominante |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@ Knowledge total é a **soma de categorias independentes**, cada uma com cap teó
 | 14 | **Cultural** | ~40 | Tradições, festas, comidas, cumprimentos, calendário, costumes ([[tradicoes-cultura]]). | Participação em festa + conversa com NPC ambient + observação de saudação local. |
 | 15 | **Mecânico-meta** | ~30 | Knowledge sobre o próprio sistema. Cross-references entre 2+ entries pelo player. Auto-leitura. | Cross-reference (cruzar 2 entries em janela de leitura) + insight de glossário + leitura repetida de doc em novo contexto. |
 
-> **Nota:** numeração textual lista 15 categorias, mas o agrupamento operacional é 12 (Companion-X em 6 sub-barras condensam no agregado "Companions", as restantes 9 são standalone). Decisão pragmática para HUD: 9 barras micro visíveis sob o agregado. Cap teórico total ~700-900 pontos (somatório, sem capping cruzado).
+> **Nota:** numeração textual lista 15 categorias, mas o agrupamento operacional é 10 (Companion-X em 6 sub-barras condensam no agregado "Companions", as restantes 9 são standalone). Decisão pragmática para HUD: 9 barras micro visíveis sob o agregado (a Mecânico-meta fica fora do HUD). Cap teórico total ~700-900 pontos (somatório, sem capping cruzado).
 
 ### 2.2 Por que multi-categoria, não score único
 
@@ -119,7 +119,7 @@ A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Sel
 
 ### 4.2 Prata (rota de confronto direto, médio-knowledge)
 
-**Threshold canônico:** Knowledge total **≥ 50% (~380 pontos)** AND **média de 3 companions ≥ 30 pontos** AND **Sterling/Patch-Zero ≥ 25 pontos**. Sem cap mínimo por categoria (apenas total + média companion + agregado antagonista).
+**Threshold canônico:** Knowledge total **≥ 50% (~380 pontos)** AND **média dos 3 companions com mais pontos ≥ 30** AND **Sterling/Patch-Zero ≥ 25 pontos**. Sem cap mínimo por categoria (apenas total + média companion + agregado antagonista).
 
 **Filosofia:** vitória limpa, ainda melancólica. Sterling derrotado em batalha direta. GRE desligado mas Selve sofre dano residual. Companions saem com 1-2 ferimentos sérios (incapacitação temporária, P4 contém; vão pro hospital pós-jogo).
 
@@ -181,7 +181,7 @@ Knowledge score numérico é **visível no HUD principal** (decisão macro fecha
 | HP         [████████░░] 80/100        STATUS: estável            |
 | AP/Turno   [█████░░░░░] 5/10          Tavus-Drive: 4 cargas      |
 |                                                                  |
-| KNOWLEDGE: 247 / ~700  [Prata ████████░░░░░░ ~62%]               |
+| KNOWLEDGE: 247 / ~700  [Bronze █████░░░░░░░░░ ~35%]              |
 |   E1: 32  E2: 21  E3: 28  Com: 84  S/PZ: 18                      |
 |   Mag: 22  Nat: 19  C/S: 14  Cul: 9                              |
 |                                                                  |
@@ -195,7 +195,7 @@ Knowledge score numérico é **visível no HUD principal** (decisão macro fecha
 ### 5.2 Layers visuais
 
 - **Layer principal (sempre visível):** HP + AP + Knowledge total. Compacto, canto superior esquerdo.
-- **Layer micro (expandível em pause):** 9 barras micro categorias + carta-mestria top 3 + status hardware (degradação rootkit Dante visível aqui; foreshadow F013).
+- **Layer micro (expandível em pause):** 9 barras micro categorias (a Mecânico-meta não aparece no HUD de propósito: é o critério do Ouro que o player não vê medido) + carta-mestria top 3 + status hardware (degradação rootkit Dante visível aqui; foreshadow F013).
 - **Layer Diário (separado):** abrir Diário = nova UI, abas, conteúdo narrativo. Knowledge não aparece como número aqui; aparece como estado de entry (texto borrado / parcial / cristalino / com sticky note conectivo).
 
 ### 5.3 Barras micro: comportamento
@@ -279,7 +279,7 @@ Estimativas por perfil de player observado em playtests internos hipotéticos (c
 
 ### 7.1 Player Bronze (Speed-runner / combat-focused)
 
-- Joga em ~4-5h. Skipa cutscenes pós-1ª. Mata o que precisa, ignora ambient.
+- Joga no ritmo mais curto dos quatro perfis. Skipa cutscenes pós-1ª. Mata o que precisa, ignora ambient.
 - **Knowledge total final:** ~220-300 pontos.
 - **Categorias plenas:** zero. Companions médios ~3-4 (os recrutados em arco direto). E1 / E2 / E3 baixos. Cultural quase zero.
 - **Endings disponíveis:** Bronze garantido. Prata bloqueado por categoria zerada.
@@ -287,7 +287,7 @@ Estimativas por perfil de player observado em playtests internos hipotéticos (c
 
 ### 7.2 Player Prata (Default explorador)
 
-- Joga em ~5-7h. Lê docs principais, conversa com NPCs, completa sub-quests óbvias. Não decifra todo cripto-glifo. Não cruza todos os documentos.
+- Joga num ritmo médio, sem pressa e sem varrer tudo. Lê docs principais, conversa com NPCs, completa sub-quests óbvias. Não decifra todo cripto-glifo. Não cruza todos os documentos.
 - **Knowledge total final:** ~400-550 pontos.
 - **Categorias plenas:** 2-3 (companions arco-âncora pessoal + uma das eras + setting principal).
 - **Endings disponíveis:** Prata garantido. Ouro bloqueado por 1-2 critérios (Mecânico-meta < 15, ou Magia < 45, ou ausência de plant específico).
@@ -295,15 +295,15 @@ Estimativas por perfil de player observado em playtests internos hipotéticos (c
 
 ### 7.3 Player Ouro (Detetive / completionist analítico)
 
-- Joga em ~6-8h. Decifra cripto-glifos. Completa sub-quests opcionais. Cruza documentos. Lê tudo. Conversa com NPCs ambient (Mateus Penkin, Almagre, Murch, Mara Bento, Mariana, Velhusto). Completa "Auditoria Cruzada" (F125) antes do climax.
+- Joga no ritmo mais longo dos quatro perfis. Decifra cripto-glifos. Completa sub-quests opcionais. Cruza documentos. Lê tudo. Conversa com NPCs ambient (Mateus Penkin, Almagre, Murch, Mara Bento, Mariana, Velhusto). Completa "Auditoria Cruzada" (F125) antes do climax.
 - **Knowledge total final:** ~620-720 pontos.
-- **Categorias plenas:** 4-5 (todas companions + 2 eras + Sterling/PZ + Magia).
+- **Categorias plenas:** 5 no agrupamento operacional (Companions agregado, 2 eras, Sterling/PZ e Magia).
 - **Endings disponíveis:** Ouro destravado. Bonus epilogue 4 cenas. Sub-quests pós-jogo limpas.
 - **Sentimento esperado:** "Eu vi como o mundo se compila. Sterling foi uma página, não a história inteira. A Selve respira. O Gus aprendeu."
 
 ### 7.4 Player que farma Bestiary sem ler
 
-- Joga em ~5-6h. Mata todos os inimigos repetidamente até cap. Ignora docs, ignora NPCs.
+- Joga num ritmo médio, gasto em combate repetido. Mata todos os inimigos repetidamente até cap. Ignora docs, ignora NPCs.
 - **Knowledge total final:** ~280-340 pontos (Bestiary cap Natureza + Magia mas Cultural / Eras quase zero).
 - **Endings disponíveis:** Bronze. A faixa fica abaixo do piso da Prata (~380), e mesmo um farmer extremo que passasse do piso ficaria no Bronze, porque quem ignora NPCs não atende a média de companions que a Prata exige (§4.2).
 - **Sentimento esperado:** o jogo entende e responde. **Ending Bronze é o espelho.**

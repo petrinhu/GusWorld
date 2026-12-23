@@ -37,7 +37,7 @@ Convenções de colunas:
 - **Sticky note**: cor (ver §3) ou "n/a" se não aplicável.
 - **Notas operacionais**: instruções específicas pro Diário (e.g. atualização double-layer pós-reveal, cross-link manual disponível).
 
-### 2.1 Dante traidor (F001-F029, F080, F108-F109, F117-F120, F125-F126, F129): 31 plants
+### 2.1 Dante traidor (F001-F029, F080, F108-F109, F117-F120, F125-F126, F129): 39 plants
 
 | F### | Cat. | Plant (resumo curto) | Tipo Diário | Entry ID Diário | Knowledge gate 2ª-passada | Sticky note | Notas |
 |---|---|---|---|---|---|---|---|
@@ -81,7 +81,7 @@ Convenções de colunas:
 | F126 | DAN/PAT | Sussurro canal 2 audível apenas com Dante na party em zona infectada | Manuscrito (Patch-Zero invasion ambient) + Ficha-Dante double-layer | M-PZ-04 + F-DAN-08 | Knowledge alta (cross-ref retroativa pós-climax) | **Vermelha** + **Cinza-prateado** | Áudio ambient diegético; cross-ref retroativa cresce sticky note pós-reveal. |
 | F129 | DAN/E2 | Ferro de solda antigo de Salviano "S.A." gravado, na bancada Alencar há 8 anos, Dante nunca tocou | Manuscrito + Mapa | M-028 + MAP-06-04 | Knowledge média (etiqueta) / alta (reflexão Bento) | **Vermelha** + **Verde** (Era 2 preservação) | Cross-link com F019 destrava sticky note dupla (apaga simbólico × preserva físico). |
 
-### 2.2 Sterling Locke (F030-F048, F050, F110-F113, F116, F122-F123): 17 plants
+### 2.2 Sterling Locke (F030-F048, F050, F110-F113, F116, F122-F123): 27 plants
 
 | F### | Cat. | Plant (resumo curto) | Tipo Diário | Entry ID Diário | Knowledge gate 2ª-passada | Sticky note | Notas |
 |---|---|---|---|---|---|---|---|
@@ -113,7 +113,7 @@ Convenções de colunas:
 | F122 | STE | Monóculo angular cromado com laser vermelho `#FF0000` (Sterling) | Ficha-Sterling | F-STE-01 (detalhe visual) | n/a (visual primário) | n/a | Único vermelho saturado fora de zonas Patch-Zero. |
 | F123 | STE/E3 | Janelarum 2.0 absorvido por Sterling em -10 (era plataforma independente) | Timeline | T-(-10) | n/a | **Cinza-prateado** | Cross-link com F031 e P-DOC05. |
 
-### 2.3 Patch-Zero (F049, F051-F060, F091, F095, F097-F099, F104, F126-F127, F130): 16 plants
+### 2.3 Patch-Zero (F049, F051-F060, F091, F095, F097-F099, F104, F126-F127, F130): 20 plants
 
 | F### | Cat. | Plant (resumo curto) | Tipo Diário | Entry ID Diário | Knowledge gate 2ª-passada | Sticky note | Notas |
 |---|---|---|---|---|---|---|---|
@@ -299,7 +299,7 @@ Lista exaustiva dos plants Dante e o que cada sticky revela na 2ª-passada (pós
 | F126 | M-PZ-04 + F-DAN-08 | "Patch-Zero canal 2: 'ele não compila ... interpretam por ele ... ele pertence ao outro.' Só audível com Dante na party. Patch-Zero sabia antes de mim." | Knowledge alta (cross-ref retroativa) |
 | F129 | M-028 + MAP-06-04 | "Ferro de solda 'S.A.' do Salviano. Dante nunca tocou. Apagou a placa. Preservou o ferro. Sabe quem é." | Knowledge média (etiqueta) / alta (reflexão Bento) |
 
-> **Total sticky note vermelha:** 35 plants Dante distribuídos por 8 settings + 4 categorias de entry. Player que percorre todas as sticky vermelhas pós-reveal reconstrói retroativamente a estrutura completa da traição; Chekhov rigoroso paga ([[foreshadowing]] §Princípio).
+> **Total sticky note vermelha:** 38 plants Dante distribuídos por 8 settings + 4 categorias de entry. Player que percorre todas as sticky vermelhas pós-reveal reconstrói retroativamente a estrutura completa da traição; Chekhov rigoroso paga ([[foreshadowing]] §Princípio).
 
 ---
 
@@ -345,7 +345,7 @@ Lista exaustiva:
 | F053 | Bug visual ambient: vermelho `#FF0000` em folhas Selve | Ambient shader glitch; ficha Patch-Zero F-PAT-03 registra abstratamente (snapshot), mas plant em si não gera manuscrito. Híbrido leve. |
 | F130 | NPC ambient voz mesma em 2 cidades-irmãs | Áudio diegético ambient; ficha Patch-Zero F-PAT-09 registra abstratamente (sample), mas plant em si é audível sem entry direta. Híbrido leve. |
 
-> **Total AMBIENT ONLY estrito:** 3 plants (F033, F042 sem cross-link, F053/F130 com cross-link mas plant central ambient). Decisão consciente: Diário do Gus não é log exaustivo; é caderno seletivo. Ambient permanece no mundo como atmosfera. Player percebe sem o Diário registrar; Knowledge cresce só quando há observação ativa registrável (scan, cross-link, decifragem).
+> **Total AMBIENT ONLY:** 5 plants na lista, 2 estritos (F033, F042) e 3 híbridos (F048, F053, F130), que o mapa ou a ficha registram sem página no manuscrito. Decisão consciente: Diário do Gus não é log exaustivo; é caderno seletivo. Ambient permanece no mundo como atmosfera. Player percebe sem o Diário registrar; Knowledge cresce só quando há observação ativa registrável (scan, cross-link, decifragem).
 
 ---
 
@@ -357,9 +357,9 @@ Verificação sistemática que cada plant F001-F130 está mapeado nesta tabela O
 
 | Bloco | Plants | Cobertura |
 |---|---|---|
-| §2.1 Dante (31 plants) | F001-F029, F080, F108-F109, F117-F120, F125-F126, F129 | 100% mapeado |
-| §2.2 Sterling (17 plants, contagem expandida com Era 3 cross) | F030-F048, F050, F110-F113, F116, F122-F123 | 100% mapeado (F033, F042 marcados AMBIENT ONLY) |
-| §2.3 Patch-Zero (16 plants) | F049, F051-F060, F091, F095, F097-F099, F104, F126-F127, F130 | 100% mapeado (F053, F130 híbridos AMBIENT + ficha abstrata) |
+| §2.1 Dante (39 plants) | F001-F029, F080, F108-F109, F117-F120, F125-F126, F129 | 100% mapeado |
+| §2.2 Sterling (27 plants, contagem expandida com Era 3 cross) | F030-F048, F050, F110-F113, F116, F122-F123 | 100% mapeado (F033, F042 marcados AMBIENT ONLY) |
+| §2.3 Patch-Zero (20 plants) | F049, F051-F060, F091, F095, F097-F099, F104, F126-F127, F130 | 100% mapeado (F053, F130 híbridos AMBIENT + ficha abstrata) |
 | §2.4 Companion-Cauã (6 plants) | F074-F079 | 100% mapeado |
 | §2.5 Companion-Iara (6 plants) | F081-F084, F114, F127 | 100% mapeado |
 | §2.6 Companion-Bento (8 plants) | F070-F073, F098, F110-F111, F128 | 100% mapeado |
@@ -376,7 +376,7 @@ Total mapeado: **130 plants** integralmente.
 - Fichas (personagem/facção): ~52 plants alimentam fichas (atualização incremental ou Memória formativa).
 - Mapa: ~38 plants viram marcador de mapa em algum dos 8 settings.
 - Timeline: ~7 plants geram entry timeline (eventos cronológicos canônicos).
-- AMBIENT ONLY estrito: 3 plants (F033, F042 parcialmente, mais o ambient core de F053/F130).
+- AMBIENT ONLY: 5 plants, 2 estritos (F033, F042) e 3 híbridos (F048, F053, F130).
 
 > Plants podem aparecer em múltiplas categorias de entry (e.g. F021 caixa zinco = Pickup + Mapa; F128 Beatriz = Manuscrito; F126 sussurro = Manuscrito Patch-Zero invasion + Ficha-Dante atualização). Total dos componentes excede 130 por design (multi-categoria).
 
@@ -385,7 +385,7 @@ Total mapeado: **130 plants** integralmente.
 Auditoria identifica zero plants frouxos / não-cobertos. Sistema de foreshadow Bloco I é integralmente refletido no Diário Bloco H.
 
 **FLAGs leves:**
-- F133 sticky-dourada (Mecânico-meta cross-ref) não é plant em si; é meta-feedback. Sem flag canônica; é UI feature.
+- A sticky dourada do Mecânico-meta não é plant nem tem ID (os plants vão de F001 a F130); é meta-feedback de interface, sem flag canônica.
 - AMBIENT ONLY estrito é decisão deliberada: Diário seletivo, não exaustivo.
 
 ---

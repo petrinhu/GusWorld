@@ -57,7 +57,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 | Signature | Compilação do Codex (3 tokens, 5 famílias, 6 tipos) |
 | Hardware-âncora | Óculos Táticos + Matriz Ortodôntica (antena UHF/VHF) + Tavus-Drive de pulso |
 | Cross-ref produção | [[characters/gus]] · `Resources/gusworld/character-spec-gus.md` |
-| Cross-ref Bloco I | foreshadow F-001 (Gus pausa 1s antes de falar), F-014 ("histórico é como a gente sabe pra onde a coisa vai") |
+| Cross-ref Bloco I | foreshadow sem ID no mestre (Gus pausa 1s antes de falar), F001 ("histórico é como a gente sabe pra onde a coisa vai") |
 
 **Bullets de auto-observação (cursiva margem):**
 - "frases curtas. processa em silêncio. (mãe percebeu primeiro.)"
@@ -122,7 +122,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 - Pais biológicos desconhecidos. Deixada aos 4 anos à porta de catedral menor anexa ao Mirage. Adotada formalmente pelo Cult aos 6 (Adila a treinou como "promessa artística").
 - Deserção aos 11 ao descobrir Operação Atualização Sensorial (festival = extração massiva de dados). Adila guarda rancor controlado.
 - Mentora paralela: Hierofante Florín Estopa (facção artista resistente). Conhecida desde infância de Sérgio Brimber (holografista jovem, [[05-setor-mirage|Mirage §6]]).
-- Sticky-note Bloco I: foreshadow F-038 (Iara aceita "Brilhe bem" só de adultos da facção artista; recusa silenciosamente quando vem de adepto pró-Sterling).
+- Sticky-note Bloco I: foreshadow sem ID no mestre (Iara aceita "Brilhe bem" só de adultos da facção artista; recusa silenciosamente quando vem de adepto pró-Sterling).
 
 **Pulled quote (Gus em margem):** "ela conferiu o reflexo dela duas vezes antes de me cumprimentar. eu também faço isso. mas eu pelo motivo oposto, eu acho."
 
@@ -152,14 +152,14 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 
 **Knowledge alta:**
 
-- Wound canônico: pai **Aldebrando Chevalier** (mestre Asmódico, 38) morto em -0.5 na Catedral Menor de Atelaiá, durante uma Vigília restrita de 12 mestres na qual caíram também Felippe Garante e três ou quatro mestres pró-Sterling. Causa oficial: queda em ruína. Causa real (entregue a Bento via Velhusto): eliminado pela Sterling Corp, que introduziu uma interferência ressonante calibrada para silenciá-lo depois que ele descobriu, nos cripto-glifos Era 1 profundos que copiava, o rastro precoce da própria Sterling. Diário pessoal preservado ([[entries-docs-descobriveis|doc 9]]).
+- Wound canônico: pai **Aldebrando Chevalier** (mestre Asmódico, 38) morto em -0.5 na Catedral Menor de Atelaiá, durante uma Vigília restrita de 12 mestres na qual caíram também Felippe Garante e três ou quatro mestres pró-Sterling. Causa oficial: queda em ruína. Causa real (entregue a Bento via Velhusto): eliminado pela Sterling Corp, que introduziu uma interferência ressonante calibrada para silenciá-lo depois que ele descobriu, nos cripto-glifos Era 1 profundos que copiava, o rastro precoce da própria Sterling. Diário pessoal preservado (P-DOC-ALDB, que a Ordem chama de Nono Caderno, fora do catálogo numerado de docs).
 - Trauma anterior: testemunhou aos 7 anos a contaminação Patch-Zero da Catedral Menor de Atelaiá em -7. Hilário Tepenkov (Mestre-Aprendiz, 14 na época) morto. Bento sobreviveu por estar perto do escudo do Mestre-Hierofante Velhusto.
 - Linhagem direta: Atelaiá Chevalier (-115, codificador-mãe Asmódico) → 5 gerações → Aldebrando → Bento.
 - Aprendiz atual: Beatriz Pólvora (16, [[03-catedrais-neo-sylvania|bancada da Beatriz]]). Bento ensina enquanto ele próprio se forma.
 - Ofício Asmódico: nunca diz que uma peça "está pronta"; diz que "até hoje ela não recusou". A recusa para no dente exato da instrução errada; o emperro para em qualquer lugar.
 - Pra ele, recuo com espaços é um vazio que só se mede contando; por isso o Asmódico prefere a tabulação ([[comic-reliefs/cena-02-tabulacoes-vs-espacos|comic-reliefs cena 2]]).
 - Diz que já riu por fora uma vez. Não diz quando.
-- Sticky-note Bloco I: foreshadow F-022 ("o cronômetro perdeu 1 segundo, eu sei porque o meu também"), F-067 (Bento fala mais latim quando a Ordem está rachada).
+- Sticky-note Bloco I: foreshadow sem ID no mestre ("o cronômetro perdeu 1 segundo, eu sei porque o meu também"), sem ID no mestre (Bento fala mais latim quando a Ordem está rachada).
 
 **Pulled quote (Gus em margem):** "ele anda lento mas a mecânica dele é a mais rígida do time. é teste de hipótese: previsibilidade ≠ lentidão."
 
@@ -192,7 +192,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 - Mãe **Brígida Neumann** (49), musicista (violão). Saúde frágil pós-batida. Hospeda versão antiga da Festa da Compilação ([[tradicoes-cultura]] §1).
 - Mentor: Padrinho Tiago Sevroski (55, coordenador atual Underground GusWorld City; mentor dela desde a infância; voltou ao posto de coordenação pós-queda Polis-Vermelha em -2).
 - Operadora intermediária: Mara Bento (28, sub-célula norte, [[07-zona-do-silencio|Diário Linda]]) tem cópia partida em 3 pedaços do vinil "Última Frequência".
-- Sticky-note Bloco I: foreshadow F-051 (Linda toca agulha do pingente quando precisa de coragem), F-052 (sussurros de Polis-Vermelha na rádio analógica → escalation Patch-Zero).
+- Sticky-note Bloco I: foreshadow sem ID no mestre (Linda toca agulha do pingente quando precisa de coragem), F052 (sussurros de Polis-Vermelha na rádio analógica → escalation Patch-Zero).
 
 **Pulled quote (Gus em margem):** "ela fala baixo. todo mundo se inclina. é controle por economia de volume. tenho que estudar isso."
 
@@ -229,7 +229,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 - Wound canônico real: aliciado em -5 por **Diretor Cassiano Vorto** (FIR, 50). Subordinado de fato a Sterling Locke. Handler: Vorto remotamente.
 - "Saída pública em rivalidade com a FIR" foi encenação. Dante continua reportando.
 - Mestor de Periferia: **Padim Tércio Almagre** (58, "tragédia silenciosa"; sente algo mas não verbaliza, [[06-periferia|Periferia §6]]). Vizinhos: **Mestre Hilário Murch** (64, cético) + **Senhor Mateus Penkin** (fofoqueiro).
-- Sticky-note Bloco I: foreshadow F-014 (Gus: "histórico é como a gente sabe pra onde a coisa vai"; payoff direto), F-076 (caminhão FIR Distrito V estacionado fora do horário, [[06-periferia|Periferia §3]]), F-093 (terminal extra a leste da oficina, lacrado), F-104 (Dante configura Tavus-Drive de Gus às 2h, "manutenção preventiva").
+- Sticky-note Bloco I: foreshadow F001 (Gus: "histórico é como a gente sabe pra onde a coisa vai"; payoff direto), F005 (caminhão FIR Distrito V estacionado fora do horário, [[06-periferia|Periferia §3]]), F002 (terminal extra a leste da oficina, lacrado), sem ID no mestre (Dante configura Tavus-Drive de Gus às 2h, "manutenção preventiva").
 - Memória formativa double-layer (Knowledge Ouro): aos 8, na semana entre o café e o pacto, Vorto leva Dante pra ver a demolição da oficina Alencar. Dante chora. Vorto diz "agora você é técnico do Distrito V. você não precisa mais perder nada." Dante para de chorar e, dias depois, assina. Aos 10 passa à operação encoberta; aos 11 vêm as primeiras missões.
 
 **Pulled quote (Gus em margem, pós-reveal):** "ele riu da minha piada de ponto-e-vírgula no segundo arco. eu lembro. eu não rio fácil. ele fez eu rir. (ele estava reportando aquilo também?)"
@@ -262,7 +262,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 - Wound canônico: pais **Lia Vanderbist** (farmacêutica do Pelicano Branco) + **Solano Vanderbist** (plantador de origem flamenga) mortos em -8 em "surto silencioso" do vilarejo. Causa oficial: anomalia botânica desconhecida. Causa real (ending Ouro): vetor experimental Sterling, testagem clandestina de bio-script DRE em vilarejo periférico. Jaci (3 anos) sobreviveu por estar em viagem com a avó Mariana.
 - Avó: **Anciã Mariana Vanderbist** (89), líder informal Pelicano Branco. Mentora. Desconfia de causa externa desde -8 e só aponta a Sterling em -2; nunca prova.
 - Linhagem direta: Anhuera Vanderbist (~-95, co-autora Pythia com Iremar Berenger) → Soraia (avó de Mariana) → Mariana → Lia → Jaci.
-- Sticky-note Bloco I: foreshadow F-029 (Jaci nota cor errada em folha biolúmen 3 settings antes da chegada ao vilarejo → escalation Patch-Zero), F-118 (rivalidade amigável com Vivendel Berenger, 14, [[08-selve-profunda|Selve Profunda §6]]).
+- Sticky-note Bloco I: foreshadow F053 (Jaci nota cor errada em folha biolúmen 3 settings antes da chegada ao vilarejo → escalation Patch-Zero), sem ID no mestre (rivalidade amigável com Vivendel Berenger, 14, [[08-selve-profunda|Selve Profunda §6]]).
 - NPCs satélite: **Helena Sirinhaém** (50, herborista júnior aliada). **Bito Caldeira** (60, prefeito informal). **Tatauín Branca** (22, caçadora-coletora). **Vivendel Berenger** (14, bio-hacker Pythia rival amigável).
 
 **Pulled quote (Gus em margem):** "ela compila Pythia em voz baixa. parece reza. mas é bio-script. não é reza. (é? não, não é.)"
@@ -301,7 +301,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 - Tese: "compilação é submissão ao hardware". Solução: máquina virtual universal interpretada que reescreve sintaxe em runtime. Lucro via licenciamento de "natureza on-demand" via Operação GRE (Global Runtime Environment).
 - Achou Patch-Zero em -3 e tentou domar. Falhou: o escape de -0.25 foi acidente. Finge publicamente que não existe ("comportamentos emergentes inesperados").
 - Tenentes nomeados: **Diretora Octávia Penedo** (55, Contenção, falhou Patch-Zero, [[entries-docs-descobriveis|doc 14]]); **Diretor Theodoro Calveri** (52, Aquisições); **Diretora Solange Vix** (46, Imagem Pública, [[entries-docs-descobriveis|doc 12]]).
-- Sticky-note Bloco I: foreshadow F-002 (logo Sterling em todo poste do ato 1; propaganda saturada), F-040 (saudação "runtime estável" repetida 7x antes do reveal), F-110 (Locke Core mencionado em diário Aldebrando Chevalier, [[entries-docs-descobriveis|doc 9]]).
+- Sticky-note Bloco I: foreshadow sem ID no mestre (logo Sterling em todo poste do ato 1; propaganda saturada), F006 (saudação "runtime estável" que sai uma vez da boca do Dante antes do reveal), F072 (Locke Core mencionado em diário Aldebrando Chevalier, P-DOC-ALDB).
 
 **Pulled quote (Gus, primeira margem, 1ª visita ao Setor Mirage):** "ele fala 'continue' em loop a cada 89 segundos. é áudio diegético. o áudio é a propaganda. a propaganda é o que ele acha que o mundo deve ser: continuar sem questionar."
 
@@ -372,7 +372,7 @@ não sou seu inimigo. ainda.
 | Setting | [[05-setor-mirage|Setor Mirage]] (Catacumbas Cult, Praça do Olho em festivais) |
 | Role | Mini-boss arco Iara |
 | Pulled quote (Gus margem) | "ela manipulou a Iara desde os 6. 'você tem dom para tornar mentiras belas.' (a Iara repetiu pra mim e tremeu na frase. eu anotei.)" |
-| Sticky-note Bloco I | F-058 (foto de Sonja num altar escondido nas Catacumbas, que não é da Adila: quem o mantém é a Filomena Garda, afastada por perguntar pela Sonja); F-082 (Adila evita pronunciar nome "Sonja") |
+| Sticky-note Bloco I | sem ID no mestre (foto de Sonja num altar escondido nas Catacumbas, que não é da Adila: quem o mantém é a Filomena Garda, afastada por perguntar pela Sonja); F083 (Adila evita pronunciar nome "Sonja") |
 
 **Lideranças menores pró-Sterling (Knowledge alta):**
 
@@ -411,8 +411,8 @@ Tabela operacional canônica. Cada NPC tem entry-stub no Diário após **convers
 | **Sérgio Brimber** | 24 | [[05-setor-mirage|Setor Mirage]] | holografista jovem talentoso; conhecido de Iara desde infância | Suporta facção artista clandestinamente | Sub-quest pós-arco Iara: entrega fita cassete Sonja. Eco pesado em Adila. |
 | **Yara Ducourt** | 32 | [[05-setor-mirage|Setor Mirage]] | performadora-artista da resistência (facção artista); ex-aprendiz de Marlena Aurora | Ateliê clandestino subterrâneo; dança holográfica em gradient violeta-magenta-cyan | Sub-quest Iara avançada, Knowledge alta: pista sobre a estrutura do Festival. |
 | **Mestre Hilário Murch** | 64 | [[06-periferia|Periferia Industrial]] | técnico C-Arcane veterano cético; ex-colega Bartolo Penkin (Apex-Data audit) | Cínico mas honesto | Sub-quest cross-arco Dante: Tiago via Hilário entrega pista. [[entries-docs-descobriveis|doc 5]] decifrável com ajuda dele. |
-| **Padim Tércio Almagre** | 58 | [[06-periferia|Periferia Industrial]] | mestre confiante em Dante (a tragédia silenciosa) | Sente algo mas não verbaliza | Subtexto puro. Sticky-note Bloco I F-076. |
-| **Senhor Mateus Penkin** | não fixada | [[06-periferia|Periferia Industrial]] | vizinho fofoqueiro quintal Alencar (vizinhança imediata Dante) | Antena no telhado (foreshadow cabo Sterling) | Cross-ref foreshadow F-093 (terminal extra lacrado oficina). |
+| **Padim Tércio Almagre** | 58 | [[06-periferia|Periferia Industrial]] | mestre confiante em Dante (a tragédia silenciosa) | Sente algo mas não verbaliza | Subtexto puro. Sticky-note Bloco I F005. |
+| **Senhor Mateus Penkin** | não fixada | [[06-periferia|Periferia Industrial]] | vizinho fofoqueiro quintal Alencar (vizinhança imediata Dante) | Antena no telhado (foreshadow cabo Sterling) | Cross-ref foreshadow F002 (terminal extra lacrado oficina). |
 | **Joaquim Bartolomeu** | 32 | [[07-zona-do-silencio|Zona do Silêncio]] | técnico analógico; reconstrói toca-discos artesanalmente; filho de luthiers | Mistura peças Era 2 + impressas em casa. Som "ligeiramente errado. funciona." | Sub-quest cross-arco Iara (extrai áudio fita Sonja). |
 | **Mara Bento** | 28 | [[07-zona-do-silencio|Zona do Silêncio]] | operadora rádio analógica sub-célula Norte | Guarda vinil "Última Frequência" partido em 3 pedaços | Tem dois filhos pequenos. Conhece transmissões Cidades-Gêmeas. |
 | **Helga Riza** | 45 | [[07-zona-do-silencio|Zona do Silêncio]] | escritora subterrânea; compila pichações Polis-Vermelha | Arquivo Underground | Cross-ref [[entries-docs-descobriveis|doc 11]]. |
@@ -471,7 +471,7 @@ Cada facção tem ficha visual + texto. Knowledge cresce em 3 estados como nos c
 | Slogan | "O que dura, dura. O que passa, passa." |
 | Knowledge baixa | "tradicionalistas. catedrais. cronômetros de latão." |
 | Knowledge média | "rachadura interna: tradicionalistas vs pró-modernização. Bento sucessor designado. -7 Hilário Tepenkov morto." |
-| Knowledge alta | "Atelaiá Chevalier (-115) codificou Asmódico. -80 Tragédia São Camilo. -3 saque São Vargas, Falke + Rui sumiram. -0.5 Aldebrando eliminado. -0.25 diário entregue Bento ([[entries-docs-descobriveis|doc 9]])." |
+| Knowledge alta | "Atelaiá Chevalier (-115) codificou Asmódico. -80 Tragédia São Camilo. -3 saque São Vargas, Falke + Rui sumiram. -0.5 Aldebrando eliminado. -0.25 diário entregue Bento (P-DOC-ALDB, o Nono Caderno)." |
 
 ### 4.3 FIR (Federação Industrial de Reciclagem)
 
@@ -663,7 +663,7 @@ Devolvo a escolha entre as duas para o líder.
 | Fraqueza | Eliminar nodes antes do central. Refração + EM combo destrava prioridade. |
 | Loot | Token DRE corrompido (NÃO usável; Gus arquiva como evidência) |
 | Companion-counter | **Iara** (refração detecta node real) + **Cauã** (EM derruba 2 nodes/turno) + **Linda** (silencia broadcast Locke Core) |
-| Cross-ref Bloco I | Sticky-note F-040 (saudação "runtime estável" pré-batalha), F-110 (Locke Core no diário Aldebrando) |
+| Cross-ref Bloco I | Sticky-note F006 (saudação "runtime estável" pré-batalha), F072 (Locke Core no diário Aldebrando) |
 
 #### Sterling Locke, Fase 2: Locke Core (climax)
 
@@ -676,7 +676,7 @@ Devolvo a escolha entre as duas para o líder.
 | Fraqueza | Compilação Reversa secreta (3 tokens específicos ordem invertida) restaura HP party. **Conjuro "Você é uma fechadura. Eu sou a chave."** ([[characters/gus]] pulled quote climax) destrava finale. |
 | Loot | Nenhum material; **resolução narrativa** |
 | Companion-counter | **Gus protagonista** (signature Compilação do Codex em pleno potencial); party 5 ativos buffam |
-| Cross-ref Bloco I | F-002 (logo Sterling presente desde ato 1; payoff visual: cúpula em ruínas), F-014 ("histórico é como a gente sabe pra onde a coisa vai"; payoff filosófico) |
+| Cross-ref Bloco I | sem ID no mestre (logo Sterling presente desde ato 1; payoff visual: cúpula em ruínas), F001 ("histórico é como a gente sabe pra onde a coisa vai"; payoff filosófico) |
 
 #### Patch-Zero: Boss climax 2 fases condicional (ending Prata/Ouro)
 
@@ -741,7 +741,7 @@ Ideia conjunta do criador supremo e do Gus Dragon, registrada em 06/09/2026.
 
 ### Docs descobríveis Bloco H ↔ Fichas
 - Docs 5 (audit Apex), 11 (pichações Polis-Vermelha), 13 (bilhete Davi) ↔ Underground + Cauã + Hilário Murch
-- Doc 9 (diário Aldebrando) ↔ Bento + Velhusto
+- P-DOC-ALDB (diário Aldebrando, o Nono Caderno) ↔ Bento + Velhusto
 - Doc 12 (Sterling Voice propaganda) ↔ Adila + Sterling Corp
 - Doc 14 (comunicação interna Sterling, escape Patch-Zero) ↔ Octávia Penedo + Sterling
 - Doc 15 (cripto-glifo Catedral-Mãe, gate Ouro) ↔ Hugo Tirol + Bento

@@ -31,11 +31,11 @@ A regra **mostre, não conte** vale duplamente aqui: os mapas mostram cidades in
 | **Landmarks visíveis catalogados** | ~36 (4-5 por mapa × 8 settings) |
 | **Landmarks ocultos Knowledge gate** | ~14 (1-2 por mapa × 8 settings) |
 | **Entries timeline Era 1** | ~8 |
-| **Entries timeline Era 2** | ~16 |
-| **Entries timeline Era 3 (pré-jogo)** | ~22 |
+| **Entries timeline Era 2** | 18 |
+| **Entries timeline Era 3 (pré-jogo)** | 33 |
 | **Entries timeline ano 0 (in-game beats)** | 8 obrigatórios (Kishōtenketsu) + dezenas opcionais (sidequests) |
 | **Entries pós-créditos** | 3 (stinger + 2 hooks) |
-| **Total timeline canônica catalogada** | **50+ eventos cross-eras** ([[timeline]] espelhado) |
+| **Total timeline canônica catalogada** | **70 eventos cross-eras** ([[timeline]] espelhado) |
 
 ---
 
@@ -72,8 +72,8 @@ Cada mapa segue padrão fixo:
 
 | Pin | Landmark | Trigger | Cross-ref |
 |---|---|---|---|
-| "?" laranja | **Cripto-glifo Era 1 sob asfalto rachado Praça da Compilação (7 nomes em pedra)** | Knowledge média + decodificação C-Arcane do Gus em colaboração Asmódico Bento OU isolado dificuldade alta | foreshadow F-018 (placa Era 2 lista 4 nomes; cripto-glifo Era 1 lista 7) · [[01-cidade-cyber-gotica|§5]] |
-| "?" laranja | **Cúpula Sterling** | Knowledge alta + progressão ato 3 destrava localização exata (eixo central do Núcleo Metropolitano) | foreshadow F-002 + F-110 · [[lore-bible|§5.2]] · climax 2 fases |
+| "?" laranja | **Cripto-glifo Era 1 sob asfalto rachado Praça da Compilação (7 nomes em pedra)** | Knowledge média + decodificação C-Arcane do Gus em colaboração Asmódico Bento OU isolado dificuldade alta | foreshadow sem ID no mestre (placa Era 2 lista 4 nomes; cripto-glifo Era 1 lista 7) · [[01-cidade-cyber-gotica|§5]] |
+| "?" laranja | **Cúpula Sterling** | Knowledge alta + progressão ato 3 destrava localização exata (eixo central do Núcleo Metropolitano) | foreshadow sem ID no mestre + F072 · [[lore-bible|§5.2]] · climax 2 fases |
 
 **Rotas canônicas Gus:**
 
@@ -92,10 +92,10 @@ Cada mapa segue padrão fixo:
 **Cross-ref Bloco I:**
 
 - F-001 (pausa de 1 segundo antes de falar; origem aula aos 7 anos, Diretora liga pra Gargi)
-- F-002 (logo Sterling em todo poste, propaganda saturada ato 1)
-- F-014 ("histórico é como a gente sabe pra onde a coisa vai")
-- F-018 (cripto-glifo Era 1 sob asfalto Praça da Compilação)
-- F-110 (Locke Core mencionado no diário Aldebrando doc 9 → Cúpula no horizonte)
+- sem ID no mestre (logo Sterling em todo poste, propaganda saturada ato 1)
+- F001 ("histórico é como a gente sabe pra onde a coisa vai")
+- sem ID no mestre (cripto-glifo Era 1 sob asfalto Praça da Compilação)
+- F072 (Locke Core mencionado no diário Aldebrando, P-DOC-ALDB → Cúpula no horizonte)
 
 ---
 
@@ -137,9 +137,9 @@ Cada mapa segue padrão fixo:
 
 **Cross-ref Bloco I:**
 
-- F-029 (Jaci nota cor errada em folha biolúmen; escalation Patch-Zero)
-- F-055 (raposa-fractal com pelo errado, Orla Recursiva)
-- F-099 (Patch-Zero plural "nós em Polis-Vermelha já são livres")
+- F053 (Jaci nota cor errada em folha biolúmen; escalation Patch-Zero)
+- F049 (raposa-fractal com pelo errado, Orla Recursiva)
+- F059 (Patch-Zero plural "nós em Polis-Vermelha já são livres")
 
 ---
 
@@ -164,7 +164,7 @@ Cada mapa segue padrão fixo:
 | Pin | Landmark | Trigger | Cross-ref |
 |---|---|---|---|
 | "?" laranja | **Subterrâneo lacrado (Selagem Asmódica protocolo Atelaiá -78)** | Knowledge alta + Asmódico Bento decodifica selo | possível expansão gratuita pós-jogo (`C-14`: sem compromisso de produzir) · não acessível G1 |
-| "?" laranja | **Catedral perdida (localização revelada pelo diário de Aldebrando)** | Knowledge alta + diário Aldebrando ([[entries-docs-descobriveis|doc 9]]) decodificado + cripto-glifo Hugo Tirol cruzado | gate Ouro · localização parcial revelada (não totalmente); não confundir com a Catedral Menor de Atelaiá, onde Aldebrando morreu |
+| "?" laranja | **Catedral perdida (localização revelada pelo diário de Aldebrando)** | Knowledge alta + diário Aldebrando (P-DOC-ALDB, o Nono Caderno) decodificado + cripto-glifo Hugo Tirol cruzado | gate Ouro · localização parcial revelada (não totalmente); não confundir com a Catedral Menor de Atelaiá, onde Aldebrando morreu |
 
 **Rotas Gus:**
 
@@ -182,9 +182,9 @@ Cada mapa segue padrão fixo:
 
 **Cross-ref Bloco I:**
 
-- F-022 ("o cronômetro perdeu 1 segundo, eu sei porque o meu também")
-- F-067 (Bento fala mais latim quando Ordem está rachada)
-- Doc 9 (diário Aldebrando)
+- sem ID no mestre ("o cronômetro perdeu 1 segundo, eu sei porque o meu também")
+- sem ID no mestre (Bento fala mais latim quando Ordem está rachada)
+- P-DOC-ALDB (diário Aldebrando, o Nono Caderno)
 
 ---
 
@@ -227,8 +227,8 @@ Cada mapa segue padrão fixo:
 
 **Cross-ref Bloco I:**
 
-- F-031 (estilo de liderança Cauã: lê "cooperação" antes de "liderança")
-- F-119 (cabo FIR improvisado nível 2-3 → Sterling presença oculta nos Dutos, payoff catalyst ato 2-3)
+- sem ID no mestre (estilo de liderança Cauã: lê "cooperação" antes de "liderança")
+- sem ID no mestre (cabo FIR improvisado nível 2-3 → Sterling presença oculta nos Dutos, payoff catalyst ato 2-3)
 
 ---
 
@@ -251,7 +251,7 @@ Cada mapa segue padrão fixo:
 
 | Pin | Landmark | Trigger | Cross-ref |
 |---|---|---|---|
-| "?" laranja | **Altar escondido nas Catacumbas com foto de Sonja Murmúrio, mantido pela Filomena Garda** | Knowledge média + arco Iara avançado | foreshadow F-058 + F-082 |
+| "?" laranja | **Altar escondido nas Catacumbas com foto de Sonja Murmúrio, mantido pela Filomena Garda** | Knowledge média + arco Iara avançado | foreshadow sem ID no mestre + F083 |
 | "?" laranja | **Sala de "reabilitação sensorial" onde Marlena Aurora está detida** | Knowledge alta + sub-quest pós-recrutamento Iara | resgate Marlena · facção artista libertada |
 
 **Rotas Gus:**
@@ -270,9 +270,9 @@ Cada mapa segue padrão fixo:
 
 **Cross-ref Bloco I:**
 
-- F-038 (Iara aceita "Brilhe bem" só de artistas)
-- F-058 (foto Sonja no altar escondido da Filomena)
-- F-082 (Adila evita pronunciar nome "Sonja")
+- sem ID no mestre (Iara aceita "Brilhe bem" só de artistas)
+- sem ID no mestre (foto Sonja no altar escondido da Filomena)
+- F083 (Adila evita pronunciar nome "Sonja")
 
 ---
 
@@ -290,14 +290,14 @@ Cada mapa segue padrão fixo:
 | azul | **Quintal Penkin (vizinhos imediatos)** | 3 quadras norte da oficina | Era 2 | [[06-periferia|§2]] · Senhor Mateus Penkin fofoqueiro |
 | azul | **Subestação 11** | Limite leste Periferia | Era 2 (construção) + Era 3 (gestão FIR/Sterling) | [[06-periferia|§2]] · paralelo Subestação 7 onde Davi morreu |
 | cinza | **Apartamento subsidiado Edilma Alencar** | 8 quadras sudoeste oficina | Era 3 | mãe de Dante; vive reclusa pós-Salviano morto |
-| cinza | **Antena no telhado Mateus Penkin** | Telhado casa Penkin | Era 2 (estrutura) + Era 3 (cabo Sterling agregado) | foreshadow F-093 |
+| cinza | **Antena no telhado Mateus Penkin** | Telhado casa Penkin | Era 2 (estrutura) + Era 3 (cabo Sterling agregado) | foreshadow F003 |
 
 **Landmarks ocultos (Knowledge alta) (2):**
 
 | Pin | Landmark | Trigger | Cross-ref |
 |---|---|---|---|
-| "?" laranja | **Terminal extra a leste da oficina, com porta ofuscada** | Knowledge média (1ª passada: "terminal a mais"); Knowledge Ouro (2ª passada: terminal Sterling-corporativo lacrado, cabo subindo até antena Penkin) | foreshadow F-093 catalyst Dante · [[06-periferia|§3]] |
-| "?" laranja | **Esconderijo do caminhão FIR Distrito V** | Knowledge alta + ato 2 noturno | foreshadow F-076 · handler Vorto |
+| "?" laranja | **Terminal extra a leste da oficina, com porta ofuscada** | Knowledge média (1ª passada: "terminal a mais"); Knowledge Ouro (2ª passada: terminal Sterling-corporativo lacrado, cabo subindo até antena Penkin) | foreshadow F002 catalyst Dante · [[06-periferia|§3]] |
+| "?" laranja | **Esconderijo do caminhão FIR Distrito V** | Knowledge alta + ato 2 noturno | foreshadow F005 · handler Vorto |
 
 **Rotas Gus:**
 
@@ -315,10 +315,10 @@ Cada mapa segue padrão fixo:
 
 **Cross-ref Bloco I:**
 
-- F-014 ("histórico é como a gente sabe pra onde a coisa vai")
-- F-076 (caminhão FIR Distrito V estacionado fora do horário)
-- F-093 (terminal extra a leste da oficina, lacrado)
-- F-104 (Dante configura Tavus-Drive de Gus às 2h)
+- F001 ("histórico é como a gente sabe pra onde a coisa vai")
+- F005 (caminhão FIR Distrito V estacionado fora do horário)
+- F002 (terminal extra a leste da oficina, lacrado)
+- sem ID no mestre (Dante configura Tavus-Drive de Gus às 2h)
 
 ---
 
@@ -342,7 +342,7 @@ Cada mapa segue padrão fixo:
 
 | Pin | Landmark | Trigger | Cross-ref |
 |---|---|---|---|
-| "?" laranja | **Transmissor corporativo Sterling oculto entre antenas mortas** | Knowledge alta + arco Linda climax | sabotagem ato 2 final · foreshadow F-052 (sussurros Polis-Vermelha → Patch-Zero escalation) |
+| "?" laranja | **Transmissor corporativo Sterling oculto entre antenas mortas** | Knowledge alta + arco Linda climax | sabotagem ato 2 final · foreshadow F052 (sussurros Polis-Vermelha → Patch-Zero escalation) |
 
 **Rotas Gus:**
 
@@ -361,8 +361,8 @@ Cada mapa segue padrão fixo:
 
 **Cross-ref Bloco I:**
 
-- F-051 (Linda toca agulha do pingente quando precisa de coragem)
-- F-052 (sussurros Polis-Vermelha na rádio analógica → escalation Patch-Zero)
+- sem ID no mestre (Linda toca agulha do pingente quando precisa de coragem)
+- F052 (sussurros Polis-Vermelha na rádio analógica → escalation Patch-Zero)
 - Doc 11 (pichações Polis-Vermelha, Helga Riza arquiva)
 
 ---
@@ -406,9 +406,9 @@ Cada mapa segue padrão fixo:
 
 **Cross-ref Bloco I:**
 
-- F-029 (Jaci nota cor errada em folha biolúmen; escalation Patch-Zero)
-- F-118 (rivalidade amigável Vivendel/Jaci)
-- F-099 (Patch-Zero plural)
+- F053 (Jaci nota cor errada em folha biolúmen; escalation Patch-Zero)
+- sem ID no mestre (rivalidade amigável Vivendel/Jaci)
+- F059 (Patch-Zero plural)
 - Doc 14, Doc 15
 
 ---
@@ -445,13 +445,13 @@ Cada mapa segue padrão fixo:
 
 **Cross-ref Bloco I:**
 
-- F-099 (Patch-Zero plural "nós em Polis-Vermelha já são livres" → reativação ato 2-3)
-- F-128 (stinger pós-créditos: célula pulsando em laboratório distante de cidade-irmã não nomeada)
-- F-119 (Sterling presença oculta nos Dutos → Sterling Corp presença oculta em cidades-irmãs)
+- F059 (Patch-Zero plural "nós em Polis-Vermelha já são livres" → reativação ato 2-3)
+- sem ID no mestre (stinger pós-créditos: célula pulsando em laboratório distante de cidade-irmã não nomeada)
+- sem ID no mestre (Sterling presença oculta nos Dutos → Sterling Corp presença oculta em cidades-irmãs)
 
 ---
 
-## §2. Timeline: Catálogo cronológico (50+ eventos)
+## §2. Timeline: Catálogo cronológico (70 eventos)
 
 Timeline auto-gerada. Cada entry tem: **ano**, **evento**, **trigger no jogo** (quando Gus aprende), **Knowledge contribuída** (fonte), **cross-ref entry visual** (mapa associado se houver). Knowledge baixa = entries esparsas; Knowledge alta = densificação.
 
@@ -466,7 +466,7 @@ Datas in-world (calendário Era 2, 12 meses 30-31 dias; ano 0 = presente do jogo
 | 1 | ~-1100 | Primeira documentação cripto-glífica da "linguagem da floresta" (em pedra). | Bento ensina em arco Bento (~30% campanha). | Ficha Bento + [[entries-docs-descobriveis|doc 3]] (diário Atelaiá). | Mapa 3 (Catedrais) + Mapa 2 (Trilha dos Pioneiros). |
 | 2 | ~-950 | Construção da Catedral-Mãe (localização desconhecida, provavelmente afundada região profunda Selve). | Doc 15 ([[entries-docs-descobriveis|gate Ouro]]) destrava menção. | Hugo Tirol decifra cripto-glífico parcial. | Mapa 8 (coordenadas parciais Knowledge Ouro). |
 | 3 | ~-870 | Auge Neo-Sylvania. Cooperação ecológica plena. Sementes-relíquia produzidas em massa, depositadas em catedrais. | Jaci explica origem sementes-relíquia farmacopeia (~40% campanha). | Ficha Jaci + Câmara Neo-Sylvania Mapa 8. | Mapa 8. |
-| 4 | ~-820 | **Anomalia Primeira** registrada em cripto-glifo: "o limite que escolheu falar". | Cripto-glifo lido por Gus + Bento em arco Bento (Knowledge alta destrava decifração completa). | Sticky-note F-099 (Patch-Zero plural). | Mapa 2 (cripto-glifo Trilha dos Pioneiros). |
+| 4 | ~-820 | **Anomalia Primeira** registrada em cripto-glifo: "o limite que escolheu falar". | Cripto-glifo lido por Gus + Bento em arco Bento (Knowledge alta destrava decifração completa). | Sticky-note F059 (Patch-Zero plural). | Mapa 2 (cripto-glifo Trilha dos Pioneiros). |
 | 5 | ~-800 | Coletivo de mestres-engenheiros propõe encapsulamento da anomalia. Tentativa documentada de "domesticar". | Bento cruza dado com diário Atelaiá ([[entries-docs-descobriveis|doc 3]]). | "história se repete"; Sterling como replay. | Mapa 3 (biblioteca Ordem). |
 | 6 | ~-750 | Queda parcial. Cidades menores colapsam. Catedral-Mãe lacrada por dentro pelos próprios habitantes. | Hugo Tirol pista cripto-glífica + doc 15 (Knowledge Ouro). | Lacre interno = aceitação de limite. | Mapa 8 (coordenadas Knowledge Ouro). |
 | 7 | ~-720 | Êxodo. Sobreviventes dispersam. Aldeias-fronteira atuais descendem desses sobreviventes (Pelicano Branco). | Anciã Mariana narra tradição oral arco Jaci. | Ficha Mariana + Pelicano Branco Mapa 8. | Mapa 8. |
@@ -489,12 +489,12 @@ Datas in-world (calendário Era 2, 12 meses 30-31 dias; ano 0 = presente do jogo
 | 15 | -110 | Desenvolvimento Óxido. Engenheira-mãe: **Tamara Neumann** (ancestral da Linda pelo lado do pai, Otmar; trisavó). | Linda comenta arco Linda. Cross-ref [[characters/linda-siren]]. | Linguagem de segurança nasce. Underground absorve séculos depois. | Mapa 7. |
 | 16 | -100 | Surge o **Tomo da Pilha Sobrecarregada**. Documentação coletiva começa. | Dia do Tomo (14 janeiro) institucional. NPCs Pilha falam casualmente. | Conhecimento aberto institucionalizado ([[comic-reliefs/cena-07-tomo-da-pilha-sobrecarregada|comic-reliefs cena 7]]). | Mapa 1. |
 | 17 | -95 | Desenvolvimento Pythia. Co-autoria: **Iremar Berenger** (ancestral Cauã) + **Anhuera Vanderbist** (ancestral Jaci). | Cauã + Jaci cruzam dados arco Cauã ou arco Jaci primeiro. | Aliança fundadora Berenger-Vanderbist. | Mapas 4 + 8. |
-| 18 | -80 | **Atelaiá Chevalier registra em diário pessoal:** queda parcial da Catedral Menor de São Camilo por anomalia recorrente (Patch-Zero pré-Sterling). 17 corpos em uma noite, 9 deles do grupo de 13 mestres; os outros 8 já estavam na câmara quando o grupo chegou. | Doc 3 ([[entries-docs-descobriveis|diário Atelaiá]]) destrava arco Bento. | Trauma fundador Ordem Recursiva. | Mapa 3 (Catedral Menor de São Camilo, visível ao longe). |
+| 18 | -80 | **Atelaiá Chevalier registra em diário pessoal:** queda parcial da Catedral Menor de São Camilo por anomalia recorrente (Patch-Zero pré-Sterling). 17 corpos em uma noite, 9 deles do grupo de 13 mestres; os outros 8 já estavam na câmara quando o grupo chegou. | Doc 3 ([[entries-docs-descobriveis|diário Atelaiá]]) destrava arco Bento. | Trauma fundador Ordem Recursiva. | Mapa 3 (Catedral Menor de São Camilo: é a "catedral principal" a partir da qual a legenda do Mapa 3 mede tudo, e a legenda não diz o nome dela). |
 | 19 | -78 | Ordem Recursiva decreta protocolo "Selagem Asmódica": catedrais menores recebem lacre cerimonial + cinético se anomalia detectada. | Bento aprende protocolo arco Bento. | Bento herda saber. | Mapa 3 (subterrâneo lacrado Knowledge alta). |
 | 20 | -50 | Fundação Federação Industrial de Reciclagem (FIR). Inicialmente cooperativa de boa-fé. | Hilário Murch contexto ato 2. Ironia: FIR começou útil. | Captura corporativa começa ~25 anos depois. | Mapa 6. |
 | 21 | -50 | **Batida na Casa das Antenas.** 14 técnicos presos, 6 ressurgem, 8 desaparecidos. Música "Última Frequência" composta antes; partitura preservada. Origem Noite Calada (8 agosto). | Padrinho Tiago narra arco Linda. | Trauma histórico Underground. | Mapa 7 (Casa das Antenas). |
 | 22 | -45 | Fundação vilarejo Pelicano Branco entidade comunitária formal. Anciã anterior: **Soraia Vanderbist** (avó Mariana, trisavó Jaci). | Anciã Mariana narra arco Jaci. | Linhagem materna Pelicano Branco consolidada. | Mapa 8. |
-| 23 | -45 | Tratado anônimo *Sobre o Comportamento Emergente dos Padrões Fechados* publicado. Atribuído hipoteticamente à **Verônica Atelaiá** (descendente Atelaiá Chevalier; última grande pensadora pré-Sterling). Teorizou Patch-Zero 40 anos antes. Ignorada. | Doc 10 ([[entries-docs-descobriveis|tratado anônimo]]) destrava arco Bento. | Sticky-note F-099 retroativo. | Mapa 3 (biblioteca Ordem). |
+| 23 | -45 | Tratado anônimo *Sobre o Comportamento Emergente dos Padrões Fechados* publicado. Atribuído hipoteticamente à **Verônica Atelaiá** (descendente Atelaiá Chevalier; última grande pensadora pré-Sterling). Teorizou Patch-Zero 40 anos antes. Ignorada. | Doc 10 ([[entries-docs-descobriveis|tratado anônimo]]) destrava arco Bento. | Sticky-note F059 retroativo. | Mapa 3 (biblioteca Ordem). |
 | 24 | -40 | Underground do Silêncio surge informalmente como movimento de proteção de antenas analógicas. Nome não cunhado ainda. | Padrinho Tiago contexto histórico arco Linda. | Pré-história Underground. | Mapa 7. |
 | 25 | -35 | Cult Mirage surge como movimento artístico genuíno. Co-fundadora: **Sonja Murmúrio** (mãe biológica Adila). | Sub-quest Sérgio Brimber fita cassete arco Iara. | Cult nasce ético. Degrada décadas depois. | Mapa 5 (altar escondido da Filomena, Knowledge alta: foto Sonja). |
 | 26 | -30 | Janelarum lançado v1.0 (sistema operacional comercial, ainda independente, não Sterling Corp; absorvido depois). | Terminal público da Tetra-Torre Janelarum. | Plataforma frágil que vira meme ([[comic-reliefs/cena-11-janelarum-travou-de-novo|comic-reliefs cena 11]] / [[comic-reliefs/cena-12-atualizacao-obrigatoria|cena 12]]). | Mapa 1 (Tetra-Torre). |
@@ -513,7 +513,7 @@ Datas in-world (calendário Era 2, 12 meses 30-31 dias; ano 0 = presente do jogo
 | 32 | -15 | Nexus-Cloud colapsa. Sterling sai com patentes de processamento por indução magnética. | Manuscrito Gus. | Tecnologia que sustenta drones Sterling Corp hoje. | n/a |
 | 33 | -14 | Sterling assume CEO da Core-Synth Bio-Tech. | Manuscrito Gus. | Última fase do canibalismo. | n/a |
 | 34 | -5 | **Davi Berenger morre na Subestação 7** (filho mais velho de Inácia, irmão Cauã, 16 anos; Cauã tinha 8), em circunstância classificada como acidente operacional, com laudo assinado pela FIR. Segunda perda da Inácia, depois do Salvador. Família silenciada com indenização irrisória. | Doc 13 ([[entries-docs-descobriveis|bilhete Davi]]) Knowledge Ouro. | Wound canônico Cauã. Confirmação tardia (Ouro): Davi não vítima negligência, alvo deliberado (documentava irregularidades FIR). | Mapa 6 (Subestação 11 paralelo Subestação 7). |
-| 35 | -12 | Core-Synth Bio-Tech liquidada. Sterling sai com protocolos cérebro-máquina (base Locke Core). | Doc 9 ([[entries-docs-descobriveis|diário Aldebrando]]) menciona. | Tecnologia base do Locke Core. | n/a |
+| 35 | -12 | Core-Synth Bio-Tech liquidada. Sterling sai com protocolos cérebro-máquina (base Locke Core). | P-DOC-ALDB (diário Aldebrando, o Nono Caderno) menciona. | Tecnologia base do Locke Core. | n/a |
 | 36 | -12 | Sterling consolida tudo em **Sterling Corp**. Inicia construção da Cúpula Sterling. | Lore-bible §3. Cúpula aparece Mapa 1 Knowledge alta. | Sede canônica nasce. | Mapa 1 + Mapa 9. |
 | 37 | -11 a -14 | Nascimentos canônicos companions: **Bento (-14, 14 no Ano 0)**, **Cauã (-13, 13 no Ano 0)**, **Iara (-12, 12)**, **Linda (-12, 12)**, **Dante (-13, 13)**, **Gus (-11, 11)**, **Jaci (-11, 11)**. | Fichas companions estabilizadas no recrutamento. | Idades canônicas consistentes. | Mapas correspondentes (setting home cada companion). |
 | 38 | -10 | Sterling Corp lança Janelarum 2.0 (versão "corporativa"). Absorve fabricante original. | Doc 12 ([[entries-docs-descobriveis|Sterling Voice]]) destrava, num poste do Setor Mirage, na primeira visita. | Janelarum vira ferramenta Sterling. | Mapa 1 (Tetra-Torre) + Mapa 5 (Setor Mirage). |
@@ -521,7 +521,7 @@ Datas in-world (calendário Era 2, 12 meses 30-31 dias; ano 0 = presente do jogo
 | 40 | -8 | **Cooperativa familiar Alencar** (oficina dos pais Dante) destruída por engenharia financeira FIR-Sterling. Salviano Alencar morre 6 meses depois, oficialmente por insuficiência cardíaca (comunidade suspeita que a causa real foi outra). | Padim Tércio Almagre tragédia silenciosa arco Dante. Reveal completo pós-catalyst. | Wound canônico Dante. Aliciamento começa ~-5. | Mapa 6 (Oficina Alencar). |
 | 41 | -8 | **Batida Sterling Corp + FIR em casa da família Neumann.** A ordem de batida, a mando direto do Vorto, alega "verificação de débito fiscal"; no termo de apreensão, o toca-discos histórico entra como "equipamento clandestino não-licenciado". Linda (4 anos) vê. Otmar salva agulha intacta; entrega à filha. | Linda narra arco Linda (Knowledge média). | Wound canônico Linda. Agulha vira pingente. | Mapa 7 (Apartamento Neumann). |
 | 42 | -8 | **Mãe e pai da Jaci morrem em surto silencioso no Pelicano Branco.** Causa registrada in-world: "anomalia botânica de origem desconhecida". Jaci (3 anos) sobrevive (em viagem com avó Mariana). | Anciã Mariana narra arco Jaci. Causa real (Ouro): vetor experimental Sterling (doc 14). | Wound canônico Jaci. Mariana suspeita; nunca prova até Knowledge Ouro. | Mapa 8 (vilarejo Pelicano Branco). |
-| 43 | -7 | **Acidente Patch-Zero off-screen na Catedral Menor de Atelaiá** (catedral nomeada em homenagem ao mestre fundador linhagem Bento), a primeira manifestação registrada oficialmente. Mestre-Aprendiz **Hilário Tepenkov** (14 anos) morre. Bento (7) sobrevive (perto escudo Velhusto). | Velhusto narra arco Bento. Doc 9 cruza dado. | Wound canônico Bento. Patch-Zero pré-existente confirmado. | Mapa 3 (Catedral Menor de Atelaiá visível ao longe). |
+| 43 | -7 | **Acidente Patch-Zero off-screen na Catedral Menor de Atelaiá** (catedral nomeada em homenagem ao mestre fundador linhagem Bento), a primeira manifestação registrada oficialmente. Mestre-Aprendiz **Hilário Tepenkov** (14 anos) morre. Bento (7) sobrevive (perto escudo Velhusto). | Velhusto narra arco Bento. O Nono Caderno do Aldebrando cruza dado. | Wound canônico Bento. Patch-Zero pré-existente confirmado. | Mapa 3 (Catedral Menor de Atelaiá visível ao longe). |
 | 44 | -6 | **Adila Murmúrio** consolida a liderança plena da Cult Mirage, que exercia nominalmente sob tutela transitória desde -34, e a ala dela já é pró-Sterling. Em -34, Sonja Murmúrio (mãe biológica) foi conduzida a um "retiro contemplativo", cujo lugar muda conforme quem conta, e morreu em circunstâncias nunca esclarecidas, com atestado só interno. | Sub-quest Sérgio Brimber fita cassete arco Iara. | Cult Mirage corrompe definitivamente. Adila guarda rancor paradoxal. | Mapa 5 (altar escondido da Filomena, Knowledge alta). |
 | 45 | -6 | Iara (idade 6) adotada formalmente por Cult Mirage. Adila a treina. | Iara narra arco Iara. | Início manipulação canônica Iara. | Mapa 5 (Catacumbas Cult). |
 | 46 | -5 | **Dante (8 anos) recrutado por Diretor Cassiano Vorto da FIR.** Inicialmente "aprendizado técnico subsidiado". Sterling supervisiona à distância. | Knowledge Ouro pós-catalyst Dante destrava memória double-layer. | Aliciamento canônico Dante. Mantido oculto. | Mapa 6 (Oficina Alencar). |
@@ -534,7 +534,7 @@ Datas in-world (calendário Era 2, 12 meses 30-31 dias; ano 0 = presente do jogo
 | 53 | -2 | **Padrinho Tiago** (53 anos na época) volta ao posto de coordenação, do qual se aposentara. Reorganiza célula local Underground GusWorld City. Já era mentor da Linda desde a infância dela. | Linda narra arco Linda. | Coordenador canônico atual Underground. | Mapa 7. |
 | 54 | -1 | **Operação Atualização Sensorial planejada** por Adila Murmúrio + Sterling Corp. Festival massivo para ano 0 no Setor Mirage. Iara (11 anos) descobre o esquema no dia da deserção, em dezessete minutos, numa pasta que a Adila esqueceu aberta. | Iara narra arco Iara. | Catalyst pessoal Iara. | Mapa 5. |
 | 55 | -1 | **Iara deserta do Cult Mirage** aos 11 anos. Sai pelo portão de serviço e passa a viver fora da Cult, com contato só indireto. Adila guarda rancor controlado. | Iara narra. | Iara entra estado canônico pré-arco. | Mapa 5 (portão de serviço). |
-| 56 | -0.5 | **Aldebrando Chevalier (pai Bento) morre** na Catedral Menor de Atelaiá, durante Vigília restrita de 12 mestres (Felippe Garante e três ou quatro mestres pró-Sterling também não voltam; os demais sobrevivem). Causa oficial: queda em ruína. Causa real (entregue a Bento via Velhusto + diário): eliminado pela Sterling Corp, que introduziu interferência ressonante calibrada para silenciá-lo depois que ele descobriu, nos cripto-glifos Era 1 profundos que copiava, o rastro precoce da própria Sterling. Diário pessoal preservado por Velhusto, entregue a Bento três meses antes do início do jogo. | Doc 9 ([[entries-docs-descobriveis|diário Aldebrando]]) destrava arco Bento. | Wound recente Bento. Pai ausente; Velhusto segue como mentor, sem nunca o tratar como filho. | Mapa 3 (Catedral Menor de Atelaiá Knowledge Ouro; diário decodificado mais tarde revela a catedral perdida da expedição). |
+| 56 | -0.5 | **Aldebrando Chevalier (pai Bento) morre** na Catedral Menor de Atelaiá, durante Vigília restrita de 12 mestres (Felippe Garante e três ou quatro mestres pró-Sterling também não voltam; os demais sobrevivem). Causa oficial: queda em ruína. Causa real (entregue a Bento via Velhusto + diário): eliminado pela Sterling Corp, que introduziu interferência ressonante calibrada para silenciá-lo depois que ele descobriu, nos cripto-glifos Era 1 profundos que copiava, o rastro precoce da própria Sterling. Diário pessoal preservado por Velhusto, entregue a Bento três meses antes do início do jogo. | P-DOC-ALDB (diário Aldebrando, o Nono Caderno) destrava arco Bento. | Wound recente Bento. Pai ausente; Velhusto segue como mentor, sem nunca o tratar como filho. | Mapa 3 (Catedral Menor de Atelaiá Knowledge Ouro; diário decodificado mais tarde revela a catedral perdida da expedição). |
 | 57 | -0.25 (3 meses antes) | **Patch-Zero escapa do laboratório central Sterling**, o segundo escape, depois de Polis-Vermelha. Vetor 4 ([[lore-bible]] §8.2). Patch-Zero começa a propagar livremente em GusWorld City e fronteira-Selve. | Doc 14 confirma escape. Glitch tipográfico no Diário ato 1. | **Catalyst macro do jogo.** | Mapa 1 + Mapa 2 + Mapa 8. |
 | 58 | -0.1 (1 mês antes) | Gus instala upgrade próprio na Matriz Ortodôntica que aumenta alcance significativamente. Começa a captar sinais anômalos sem entender. | Manuscrito Gus pós tutorial. | Antecede catalyst pessoal. | Mapa 1 (Edifício Vance). |
 | 59 | -0.02 (1 semana antes) | Anciã Mariana confirma o sinal de infecção Selve que vigiava desde -2 e envia a GusWorld City o mensageiro que decidira mandar três meses antes, alertando Ordem Recursiva. Mensagem entregue mas Velhusto ainda processa. | Anciã Mariana narra arco Jaci. | Setup ato 1. | Mapas 8 + 3. |
@@ -627,7 +627,7 @@ Cada wound canônico de companion = entry timeline + entry de ficha ([[entries-f
 - Doc 2 (terminal antigo Inácia) ↔ entry 29
 - Doc 3 (diário Atelaiá) ↔ entries 1, 5, 18
 - Doc 5 (audit Apex-Data) ↔ entry 31
-- Doc 9 (diário Aldebrando) ↔ entry 56
+- P-DOC-ALDB (diário Aldebrando, o Nono Caderno) ↔ entry 56
 - Doc 10 (tratado anônimo Verônica Atelaiá) ↔ entry 23
 - Doc 11 (pichações Polis-Vermelha) ↔ entries 12, 52
 - Doc 12 (Sterling Voice propaganda) ↔ entries 38, propaganda atual
@@ -639,17 +639,17 @@ Cada wound canônico de companion = entry timeline + entry de ficha ([[entries-f
 
 **Mapas com densidade alta de plants:**
 
-- **Mapa 1:** F-001, F-002, F-018, F-110 (≥4 plants principais)
-- **Mapa 6 (Periferia):** F-014, F-076, F-093, F-104 (≥4 plants; densidade máxima Dante traidor)
-- **Mapa 3 (Catedrais):** F-022, F-067, doc 9 (≥3 plants)
-- **Mapa 8 (Selve Profunda):** F-029, F-099, F-118, docs 14/15 (≥4 plants)
-- **Mapa 9 (Macro):** F-099, F-119, F-128 (sticky-notes meta; escalation cross-cidade)
+- **Mapa 1:** sem ID no mestre, sem ID no mestre, sem ID no mestre, F072 (≥4 plants principais)
+- **Mapa 6 (Periferia):** F001, F005, F002, sem ID no mestre (≥4 plants; densidade máxima Dante traidor)
+- **Mapa 3 (Catedrais):** dois plants sem ID no mestre (o cronômetro que perde um segundo e o latim do Bento), P-DOC-ALDB (≥3 plants)
+- **Mapa 8 (Selve Profunda):** F053, F059, sem ID no mestre, docs 14/15 (≥4 plants)
+- **Mapa 9 (Macro):** F059, sem ID no mestre, sem ID no mestre (sticky-notes meta; escalation cross-cidade)
 
 **Timeline com densidade alta de plants:**
 
-- Era 1 (entries 4, 5, 8): plants F-099 retroativo (Patch-Zero plural ancestral).
-- Era 2 (entry 23, tratado Verônica Atelaiá): plant F-099 explicitado.
-- Era 3 (entries 27-57): plants Sterling F-002, F-040, F-110; plants Dante F-014, F-076, F-093, F-104; plants Patch-Zero F-007, F-055, F-099, F-128.
+- Era 1 (entries 4, 5, 8): plants F059 retroativo (Patch-Zero plural ancestral).
+- Era 2 (entry 23, tratado Verônica Atelaiá): plant F059 explicitado.
+- Era 3 (entries 27-57): plants Sterling sem ID no mestre, F006, F072; plants Dante F001, F005, F002, sem ID no mestre; plants Patch-Zero sem ID no mestre, F049, F059, sem ID no mestre.
 
 ---
 
@@ -661,7 +661,7 @@ Cada wound canônico de companion = entry timeline + entry de ficha ([[entries-f
 - **Datas de nascimento companions consistentes:** Bento 14, Cauã 13, Dante 13, Iara 12, Linda 12, Gus 11, Jaci 11. Ordem cronológica respeitada.
 - **Mapa 9 (macro) tem responsabilidade especial:** representa que o problema é continental, não local. Cidades-irmãs em pinos diferenciados. Stinger pós-créditos exige Mapa 9 (entry 68).
 - **Knowledge Ouro destrava entries Era 1 + entries Era 3 com causas reais.** Especialmente entries 6 (queda parcial Catedral-Mãe), 34 (Davi alvo deliberado), 42 (mãe Jaci morre por vetor experimental Sterling), 56 (Aldebrando eliminado), 49 (Patch-Zero captura completa).
-- **Cursiva Gus margem nos mapas = subtexto via forma.** Anotações tornam-se mais técnicas conforme Knowledge cresce. Anotações tornam-se mais emocionais conforme arcos companion completam. Em mapa 6 (Periferia) pós-reveal Dante: cursiva tremida em sticky-note F-104.
+- **Cursiva Gus margem nos mapas = subtexto via forma.** Anotações tornam-se mais técnicas conforme Knowledge cresce. Anotações tornam-se mais emocionais conforme arcos companion completam. Em mapa 6 (Periferia) pós-reveal Dante: cursiva tremida em sticky-note sem ID no mestre.
 - **Pillar 4 obrigatório:** zero linguagem profana, zero "droga"/"merda" em anotações. Frustração de Gus aos 11 vira metáfora técnica ("vazamento de memória emocional", "stats degradados") ou silêncio na página.
 - **Acessibilidade:** mapa visual sempre tem versão texto alternativa em layer 2 ([[ui-spec]] §8). Pin colors funcionam em daltonismo via **forma + posição** além de cor (azul = círculo cheio, cinza = círculo vazio, laranja-âncora = quadrado, "?" = pin lápis irregular).
 
