@@ -2713,3 +2713,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Por quê: ler o comando de shell não cobre todas as formas de gravar; seguram hoje as ordens de serviço, a revisão e o CI. A opção (2) exige mudar a configuração do projeto, que só o líder muda.
 - Porta: mão dupla. Custo de reverter: um script e uma entrada de hook.
 - Decidiu: Caetano (CTO). Fontes: sem URL (ADR-026).
+
+---
+
+
+### 2026-12-23 07:12 -0300 | Quatro decisões do líder
+- Trecho de `cosmologia-formal-deep.md` que expunha no arquivo público matéria tratada como secreta: **tirar do público**.
+- `era-2-boom-tecnico.md`, documento selado: **aprovadas as ordens da folha 32** como escritas; as que tocam o Gus ou os Vance são perguntadas à parte.
+- Edição de `cartas-comuns-statlines.md` feita por agente de C-level, contra a LEI ZERO: **aceitar e commitar**.
+- Portão de camadas (C14): **deixar como está**; os três contornos conhecidos ficam.
+- Decidiu: o líder.
