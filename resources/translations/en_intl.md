@@ -246,8 +246,9 @@ Failed to load the save. The file may be corrupted.
 ## LOAD_MIGRATION_REQUIRED
 Save from an earlier version. Migrating...
 
-# decisão pendente do líder: forma em inglês do nome não fixada no canon; contrato-i18n §7 atribui a decisão a quem administra o canon. Valor vazio cai para pt_br (PLACES.md traz só 'Praça da Compilação')
+# forma em inglês decidida pelo líder em 23/12/2026 (contrato-i18n §7); PLACES.md traz só 'Praça da Compilação'
 ## LOCATION_PRACA_COMPILACAO
+Compilation Square
 
 ## LOCATION_UNKNOWN
 Unknown location
@@ -506,34 +507,40 @@ Choose:
 # decisão pendente do líder: fala original do Gus (GW-37); não traduzir nem alterar sem autorização nova do líder. Valor vazio cai para pt_br (contrato-i18n §3.2)
 ## DIALOGUE_GUS_INTRO_002
 
-### NPC Bertoldo (M7-DIALOGO, npc_intro): valores em inglês a preencher antes do lançamento da 1.0 (C-09 do GW-29)
+### NPC Bertoldo (M7-DIALOGO, npc_intro): falas aprovadas pelo líder em 23/12/2026 (proposta do CPO, D19a)
 
-# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
+# provisórias como no pt_br (polimento de voz pelo narrative-writer); se o pt_br mudar, refazer o inglês junto
 ## DIALOGUE_NPC_INTRO_N0_GREET
+Early to be out, young man. This city... never did learn to sleep right.
 
-# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
+# provisória como no pt_br; se o pt_br mudar, refazer o inglês junto
 ## DIALOGUE_NPC_INTRO_N1_HOOK
+That thing over there, nobody stops to look at it anymore. You stopped. That says something about you already.
 
-# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
+# voz do Gus (GW-37): fica vazia até o líder decidir; enquanto isso, valor vazio cai para pt_br
 ## DIALOGUE_NPC_INTRO_N1_HOOK_CHOICE_CURIOSO
 
-# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
+# voz do Gus (GW-37): fica vazia até o líder decidir; enquanto isso, valor vazio cai para pt_br
 ## DIALOGUE_NPC_INTRO_N1_HOOK_CHOICE_PRAGMATICO
 
-# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
+# voz do Gus (GW-37): fica vazia até o líder decidir; enquanto isso, valor vazio cai para pt_br
 ## DIALOGUE_NPC_INTRO_N1_HOOK_CHOICE_SECO
 
-# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
+# provisória como no pt_br; se o pt_br mudar, refazer o inglês junto
 ## DIALOGUE_NPC_INTRO_N2A_CURIOSO
+If I told you, it'd spoil the fun. Take a proper look, young man.
 
-# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
+# provisória como no pt_br; se o pt_br mudar, refazer o inglês junto
 ## DIALOGUE_NPC_INTRO_N2B_PRAGMATICO
+There's danger on every corner. Keep straight on and the rest will show itself.
 
-# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
+# provisória como no pt_br; se o pt_br mudar, refazer o inglês junto
 ## DIALOGUE_NPC_INTRO_N2C_SECO
+I'm not one for idle talk either. Go on.
 
-# a traduzir antes da 1.0 (C-09 do GW-29); enquanto isso, valor vazio cai para pt_br
+# provisória como no pt_br; se o pt_br mudar, refazer o inglês junto
 ## DIALOGUE_NPC_INTRO_N3_RECONVERGE
+Off you go. This square has seen too many people leave and not come back the way they went.
 
 ---
 
@@ -741,8 +748,9 @@ Then sit properly, because this takes a while.
 
 ### Inácia Berenger, Mercado da Sucata Honesta (D52)
 
-# decisão pendente do líder: fala nova do D52, com o texto em pt_br ainda em proposta a ratificar pelo líder; a forma em inglês do par mana e bateria também é decisão dele. Valor vazio cai para pt_br (contrato-i18n §3.2)
+# D52, balcão da Inácia (Mercado da Sucata Honesta). Forma em inglês aprovada pelo líder em 23/12/2026: mana e battery na mesma frase ensinam que é o mesmo recurso (C-16)
 ## DIALOGUE_INACIA_BATERIA_N01_POUCOMANA
+This battery's low on mana. Put it on charge.
 
 ## §7. Errors + system messages
 
@@ -871,11 +879,13 @@ Cauã
 ## ACTOR_JACI
 Jaci
 
-# decisão pendente do líder: forma em inglês do nome não fixada no canon; contrato-i18n §7 atribui a decisão a quem administra o canon. Valor vazio cai para pt_br (CHARS.md: 'Bertoldo Caím', 'Seu Bertoldo')
+# forma em inglês decidida pelo líder em 23/12/2026: "Mr." guarda o respeito de "Seu" (CHARS.md: 'Bertoldo Caím', 'Seu Bertoldo')
 ## ACTOR_BERTOLDO
+Mr. Bertoldo
 
-# decisão pendente do líder: forma em inglês do nome não fixada no canon; contrato-i18n §7 atribui a decisão a quem administra o canon. Valor vazio cai para pt_br (combat.md usa 'Sentinela-Bit')
+# forma em inglês decidida pelo líder em 23/12/2026, no padrão de 'Daemon Guard' (combat.md escreve 'Sentinela-Bit' com hífen; o catálogo sem)
 ## ACTOR_SENTINELA_BIT
+Sentinel Bit
 
 ## ACTOR_DAEMON_GUARD
 Daemon Guard
