@@ -1641,3 +1641,250 @@ D-9. O primeiro Conjuro da Ada ([L03-4], sem edição)
 
 ---
 
+
+
+### 2026-12-23 00:16 -0300 | Mão, cockpit e pacing da tela de batalha (A1, A4, A5, A6, A7) | a ratificar
+
+- **Pergunta:** a `battle-screen.md` ainda fala em mão de 15 cartas, AP no "painel da base", slot de ator de ~54px, cockpit de ~174px e Intro de 0.9s, contra a mão-loadout de 07/12, o cockpit lateral, o slot fixo de 64px (D3) e o Intro em HOLD (D13).
+- **Opções:** (1) alinhar o texto às decisões já tomadas; (2) deixar como histórico.
+- **Escolha:** (1). A mão vira "5 comuns + o espaço único de especial" (decisão do líder de 07/12/2026, linha 41); o AP vai para o cockpit lateral esquerdo; o slot passa a dizer 64px fixo (D3); o cockpit perde o número em pixels e fica "~1/4 da largura" (o 174 vinha da resolução antiga, e nenhum número novo é inventado); o Intro vira HOLD (D13). Gêmeo: `combat.md:940` ("deck em campo (15 cartas)").
+- **Gancho:** nenhum; é legibilidade de tela.
+- **Por quê:** quem monta a tela lê esse doc primeiro; um 15 solto reabre a mão grande que o líder fechou.
+- **Porta:** de duas mãos, texto.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `battle-screen.md:17, 50, 53, 71, 75, 267, 275-276`; `combat.md:940`; `deck-mao-sistema.md:139`; `docs/decisoes-do-lider.md:41`.
+
+### 2026-12-23 00:16 -0300 | Fila CTB e `ReorderActor` na `battle-anim.md` (A2) | a ratificar
+
+- **Pergunta:** a `battle-anim.md` ainda descreve a fila CTB e o Knockback como `ReorderActor(alvo, +1)`, que o relógio de ação (ADR-017) substituiu.
+- **Opções:** (1) trocar por relógio de ação e por "soma ticks ao `next_action_at`" (`combat.md` §4, linha do Knockback); (2) manter.
+- **Escolha:** (1). O feedback do Knockback passa a ser o retrato recuando na faixa do relógio de ação, no topo da arena (`battle-screen.md:51`).
+- **Gancho:** o recuo do retrato na faixa é o único sinal visível de que o golpe mexeu no tempo do alvo; fica mais claro que mover posição numa fila.
+- **Por quê:** o motor é o relógio; o texto antigo leva o animador a desenhar uma fila que não existe.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `battle-anim.md:9, 18, 56, 93`; `combat.md:163-164, 194-200`; `battle-screen.md:51`.
+
+### 2026-12-23 00:16 -0300 | Ponteiros de linha para `combat.md` na `arvores-de-habilidade.md` (A11) | a ratificar
+
+- **Pergunta:** vários "`combat.md`, linha N" apontam para a linha errada, porque a tabela de status desceu duas linhas e o Scan-ambiente mora no §18, não na linha 1113 (que é branca).
+- **Opções:** (1) corrigir os números; (2) trocar por âncora de seção e nome de linha da tabela.
+- **Escolha:** (2), porque `combat.md` muda toda rodada e número de linha volta a derivar. As conferidas: Duration, FamilyOrigin, Stun, Knockback, Decrypt, Regen e a expiração do Shield por `Duration` (§9), e o Scan-ambiente (§18). As demais (21, 35, 44, 126, 127, 251, 255, 299, 310, 312, 332, 693, 702, 704, 838, 845, 934, 1048, 1067-1072) o agente confere uma a uma e só converte se derivou.
+- **Gancho:** nenhum.
+- **Por quê:** a árvore cita o combate como prova; prova que aponta para a linha errada não prova.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `arvores-de-habilidade.md:29, 30, 57, 95, 116, 128, 220, 221, 242`; `combat.md:411-415, 423-432, 451-454, 1146, 1210-1214`.
+
+### 2026-12-23 00:16 -0300 | A Faraday queimada no modelo de dados (A3, A8, A9, A10) | a ratificar
+
+- **Pergunta:** a `cartas-spec-dados.md` diz, no inv.6 e no comentário do campo `is_infected`, que a arma do Dante/Sterling INFECTA a Faraday, contra a AMB-DADOS-02 resolvida pelo líder (18/07/2026): a arma QUEIMA a carta, e só a redenção do Dante a restaura. O comentário aponta para seções erradas, o inv.8 diz "nunca em runtime" de um campo que `hardware_class_of` lê, e o status e o §12 ainda pedem revisão do líder sobre AMBs já resolvidas.
+- **Opções:** (1) reescrever o inv.6 e o comentário pela decisão do líder; (2) manter a infecção e anotar a divergência.
+- **Escolha:** (1). Inv.6: especial nunca se infecta por sorte; o único golpe que a atinge é a arma, que a queima; a cura genérica do Turing não a restaura; só a redenção do Dante devolve; se a marca é um `VirusKind` de arma industrial ou uma flag, fica para o modelo. Inv.3 é quem guarda o segredo na UI; aquisição é §11; retrocompatibilidade é §10. Inv.8: setado só ao criar a entrada de catálogo, lido em runtime, nunca alterado. Status e §12 perdem os pedidos de revisão já atendidos. Gêmeos: `:299` (reflash, resolvido contra) e `:338` (frase do inv.6).
+- **Gancho:** a queima, e não a infecção, é o que dá peso ao clímax do arco Faraday: o jogador não "cura" a perda, ele precisa da redenção de quem a causou. A pergunta Q-27.4 propõe um gancho a mais, que depende do líder.
+- **Por quê:** é decisão do líder, de maior peso dramático do documento; o texto do modelo não pode contradizê-la.
+- **Porta:** de duas mãos no texto; a decisão de fundo é do líder e não muda.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-spec-dados.md:3, 174, 179-183, 239, 258, 261, 263, 273, 283, 287, 299, 334-338`.
+
+### 2026-12-23 00:16 -0300 | Dano-base próprio: Tesla e Maxwell (A12) | a ratificar
+
+- **Pergunta:** `cartas-technomagik.md:394` diz que a Tesla é "a única especial com dano-base próprio", e `capacitor-item.md:18` só pensa na Tesla; o Maxwell tem `power 5` (`_INDEX.md:32`, `:398`).
+- **Opções:** (1) "as duas especiais com dano-base próprio"; (2) tirar o `power` do Maxwell.
+- **Escolha:** (1). O capacitor passa a servir à Tesla, ao Maxwell e a qualquer carta elétrica futura com dano-base próprio.
+- **Gancho:** o capacitor ganha uma escolha real: turbinar a cadeia da Tesla (um alvo forte, saltos que decaem) ou a onda do Maxwell (todos os inimigos), o que dá ao jogador uma decisão de montagem em vez de um item de uma carta só.
+- **Por quê:** o dado do Maxwell já existe e foi entregue; o texto é que ficou para trás.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-technomagik.md:394, 398`; `capacitor-item.md:18`; `cartas/_INDEX.md:32`; `cartas/tesla.md:31`.
+
+### 2026-12-23 00:16 -0300 | Nomes das 30 comuns (B1, B2) | a ratificar, com pergunta ao líder
+
+- **Pergunta:** o status de `cartas-comuns-statlines.md` diz "Nomes = PROVISÓRIOS" e a lista de pendências pede o naming das 30, mas a seção "NOMES + frases pedagógicas" foi aprovada pelo líder em 2026-07-16 e supera os nomes das tabelas. Os rótulos das tabelas (Tavusa-, Erynin-, Lhinin-, Ondha-, Rimin-, Sylvesse-) seguem em uso em vários docs, e a Overclock aparece como "Tavus-" em `combat.md:310`, na própria statlines, na árvore e no spec de provocar, e como "Tavusa-" nas tabelas.
+- **Opções:** (1) corrigir só o que é falso hoje (status e pendência) e levar ao líder o papel dos rótulos e a grafia da Overclock; (2) decidir os rótulos aqui.
+- **Escolha:** (1). O status diz que os nomes estão aprovados na seção própria; a pendência vira "canonizar as frases pedagógicas com os nomes aprovados". Os rótulos e a grafia Tavus-/Tavusa- ficam com a Q-27.2, porque dar vida nova a um nome superado é palavra do líder, e corrigir só uma ocorrência da Overclock criaria divergência nova.
+- **Gancho:** a Q-27.2 propõe que os rótulos virem o nome de rua das cartas, o que o mercado e os NPCs falam, ao lado do nome que a carta mostra.
+- **Por quê:** o texto de status mente hoje (diz pendente o que foi aprovado); o resto é nome, e nome é do líder.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-comuns-statlines.md:3, 31, 268, 278, 449, 466, 491`; `combat.md:310`; `arvores-de-habilidade.md:232, 243`; `spec-provocar-soft-enrage-criterio-cap.md:527`.
+
+### 2026-12-23 00:16 -0300 | Números derivados que não fecham a conta (B3, B4, B5) | a ratificar
+
+- **Pergunta:** a escada de contaminação 1/8/21/55 diz usar a mesma razão de vizinhos do resto do doc (não usa: 1→8 é 8×); o payback do carregador solar diz ~14 recargas com custo médio de ~4 cr, quando o §1a dá ~4,8 cr; a vida da bateria diz "~6 recargas", e a conta dá 6 saudáveis e uma 7ª que a mata.
+- **Opções:** (1) corrigir a explicação, sem mexer em valor fechado; (2) mexer nos valores.
+- **Escolha:** (1), porque os valores estão adiados até haver batalha para medir (decisão do líder de 05/09/2026). Escada: de 8 em diante cada degrau pula um termo da sequência (~2,6×); o salto 1→8 é maior de propósito, porque procedência é diferença de qualidade, não de grau. Payback: ~11 recargas (55 ÷ ~4,8 cr). Bateria: 6 recargas com a bateria saudável e uma 7ª, a última, que a deixa abaixo do piso de 21%; a estação avisa antes de fazer a 7ª. Gêmeo: `cartas-hardware-pirataria-energia.md:408`.
+- **Gancho:** a 7ª recarga vira uma escolha consciente do jogador ("esta carga é a última desta bateria"), honesta, o avesso do produto da Sterling que esconde o fim da vida útil.
+- **Por quê:** número derivado errado ensina a conta errada; o aviso da 7ª não cria regra nova, só torna visível a que já existe.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-numeros-proposta.md:84, 127, 213` e §1a; `cartas-hardware-pirataria-energia.md:406-409`.
+
+### 2026-12-23 00:16 -0300 | Notas de status, método e ponteiros da proposta de números (B6, B7, B8) | a ratificar
+
+- **Pergunta:** o rodapé "Última revisão: 2026-07-18" traz um "Próximo passo: canonização formal" que a rodada 3 (05/09) revogou; a nota do topo cobre §9-§12 e não o §13 (SigKill), que também está pendente de medição; o método diz usar a escada 8..144, mas os pesos do `urandom` pirata são 7/2/1/0/5; os ponteiros do §12 derivaram.
+- **Opções:** (1) apagar o passo revogado, estender a nota do topo, declarar a exceção do método e realinhar os ponteiros; (2) reescrever o rodapé inteiro.
+- **Escolha:** (1). O rodapé velho vira "Rodada 2, 2026-07-18" (como a rodada 3 já é chamada) sem o passo revogado; a nota do topo ganha o §13; o método declara a exceção dos pesos do `urandom` pirata, reponderados para o backfire dar 1/3 exato, ponto fechado pelo líder; os ponteiros vão para `21-helion-tusk.md:193` e `cartas-hardware-pirataria-energia.md:359`, `:407`, `:286` e `:862` (conferidos). O ponteiro `:698-700` não foi conferido e fica.
+- **Gancho:** nenhum.
+- **Por quê:** "Próximo passo: canonizar" contradiz a ordem do líder de esperar a medição (GW-24 manda apagar); a exceção dos pesos é a única que o método não declara. Qualquer peso alternativo para a carta do Gus fica com o líder (Q-27.5).
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-numeros-proposta.md:5, 7, 36, 189, 343-351, 367, 388, 390`.
+
+### 2026-12-23 00:16 -0300 | O compilador da SUPER: o que o mundo conta e o que aconteceu (C1) | a ratificar
+
+- **Pergunta:** `cartas-hardware-pirataria-energia.md:860` traz a fala do líder de 25/08 ("compilador próprio que se perdeu ao longo dos tempos") e `:891` diz que o próprio Tusk o apagou; a linha 36 repete só a primeira versão. O achado diz que "ao longo dos tempos" não casa com um autor vivo.
+- **Opções:** (1) só repetir aqui a reconciliação que `cartas-technomagik.md:90` já faz (decisão do líder, 25/08, rodada 3); (2) mistério deliberado: as duas falas são verdadeiras em camadas diferentes.
+- **Escolha:** (2), apoiada na decisão da rodada 3. "Ao longo dos tempos" é como o mundo conta a perda: escrita em asmódico puro, a carta parece mais antiga do que é, e quem procura o compilador no passado não o acha, porque o autor dele está vivo e o apagou de propósito. A fala verbatim do líder (`:860`) fica intocada; a explicação entra no §15.6, na mesma linha, sem deslocar numeração; a linha 36 passa a dizer as duas coisas.
+- **Gancho:** o jogador que caça a "carta perdida dos antigos" está procurando no lugar errado; a pista certa aponta para um homem vivo. É um plot twist que já cabe no canon, sem fato novo além do enquadramento.
+- **Por quê:** transforma uma aparente contradição em camada de mistério, sem tocar na fala do líder nem no CHARS.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-hardware-pirataria-energia.md:36, 860, 891`; `cartas-technomagik.md:89-92`.
+
+### 2026-12-23 00:16 -0300 | Ponteiros e lugares do doc de hardware (C5, C6, C8) | a ratificar
+
+- **Pergunta:** os Ferrovelhos aparecem como "setting #4" (são o 6º, Distrito 2 da Periferia); o ponteiro "`CHARS.md` linha 86" cai no Padrinho Tiago, e o Brunus está duas linhas abaixo; "§3.6 acima" não existe.
+- **Opções:** (1) corrigir; (2) ancorar por nome em vez de número de linha.
+- **Escolha:** setting #6; o ponteiro do CHARS vira âncora por nome ("linha de Brunus "Vetorial" Solveckt"), porque o CHARS muda; "§3.6" vira "§3, "Homebrew COPIA, não cria"".
+- **Gancho:** nenhum.
+- **Por quê:** ponteiro errado manda o leitor ao personagem errado.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-hardware-pirataria-energia.md:76, 637, 825, 856`; `PLACES.md:26-28, 82`; `CHARS.md:86, 88`.
+
+### 2026-12-23 00:16 -0300 | As quatro sub-categorias das especiais (C3, C9, D3, D7) | a ratificar
+
+- **Pergunta:** o rascunho de statlines declara "fechado" um arcabouço de 3 sub-categorias com a Faraday fora de combate e o Turing passivo; `cartas-technomagik.md` §7.2 omite o Turing da exceção de slot e o §9 ainda conta 3 sub-categorias. O canon é: 4 sub-categorias (14/07), Faraday híbrida (15/07), Turing fora de combate com mana 0 (03/09).
+- **Opções:** (1) alinhar os quatro pontos; (2) apagar o rascunho.
+- **Escolha:** (1). O rascunho fica (GW-14: não o declaro morto sozinho; a sugestão de aposentá-lo vai na Parte 5), mas a linha do arcabouço, a contagem e as duas células de sub-categoria passam a bater com o canon, e o `_EFEITOS-ESCOLHIDOS.md` ganha o caminho relativo certo. Contagem dos 20 mestres: 6 ativas, 6 passivas, 5 híbridas, 3 fora de combate.
+- **Gancho:** nenhum.
+- **Por quê:** o rascunho manda não usar o conteúdo, mas declara o arcabouço "esse sim fechado"; arcabouço velho com selo de fechado é armadilha.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-statlines-rascunho.md:3, 5, 9, 20, 30`; `cartas-technomagik.md:69-77, 319, 384`; `cartas-hardware-pirataria-energia.md:500-505`; `docs/decisoes-do-lider.md:201-203`.
+
+### 2026-12-23 00:16 -0300 | Sobrecarga térmica: só SPD, relógio, ticks inteiros e contagem de status (D1, D8, D9, D10) | a ratificar
+
+- **Pergunta:** o §6 de `cartas-technomagik.md` diz que o throttle da Sobrecarga mexe em SPD "e/ou em Power", contra o §5.1 fechado ("SÓ SPD, NÃO mexe em Power"); três trechos dizem "recomputa fila", que o relógio de ação substituiu; o título e o texto do §5 e do §6 ainda contam "2 status novos", quando o §5 já tem BlindagemEM (§5.5) e SigKill (§5.7) e o NullProof vive no §2.3 e no §9; o rodapé é de 2026-07-12 e repete o "3 sub-categorias"; o "50/30/20 = 8/5/2" não fecha (20% de 15 é 3).
+- **Opções:** (1) alinhar ao §5.1 e ao relógio, contar os status sem número fixo, atualizar o rodapé e fazer dos ticks inteiros a regra; (2) mexer nos números.
+- **Escolha:** (1). Throttle só em SPD, que entra no reset do `next_action_at` (`combat.md` §4). O §5 passa a se chamar "os status novos". Os ticks 8 / 5 / 2 são a regra, e os percentuais viram glosa aproximada (cerca de 53/33/13%). Os valores não mudam (decisão do líder de 05/09/2026).
+- **Gancho:** nenhum; a regra "sem sobreposição de papéis" protege a identidade do Disrupt sônico.
+- **Por quê:** o §6 abria uma porta que o §5.1 fechou; a soma dos ticks inteiros é o que o jogo vai de fato aplicar.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-technomagik.md:182, 184, 192, 193, 195, 270, 272, 273, 382, 408`; `combat.md:121, 188, 200`.
+
+### 2026-12-23 00:16 -0300 | Famílias contadas dos vinte mestres (D11, E9) | a ratificar
+
+- **Pergunta:** `cartas-technomagik.md:81` e `_vocabulario.md:21` falam em "~7" elétricas e "~13" universais; a conta real dos vinte mestres é 5 Elétrico (Faraday, Maxwell, Tesla, Volta, Euler), 1 Cinético (Einstein) e 14 Universal, com o Bastiat dentro e o `urandom` fora.
+- **Opções:** (1) números exatos; (2) manter o "~".
+- **Escolha:** (1), com o Einstein nomeado como a exceção cinética.
+- **Gancho:** nenhum.
+- **Por quê:** a lista de nomes já desmente o "~7"; a roda de fraqueza depende da família exata.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-technomagik.md:81, 396`; `cartas/_vocabulario.md:21`; `cartas/_INDEX.md:22-41`.
+
+### 2026-12-23 00:16 -0300 | Carta sem carga: inerte, nunca erro de compilação (D4) | a ratificar
+
+- **Pergunta:** `cartas-spec-logica.md:568` diz que o gate de bateria usa o padrão `ERRO DE COMPILAÇÃO`; o §3.1 (`:144`) diz que a carta sem carga só fica inerte, sem erro.
+- **Opções:** (1) inerte, como o botão desabilitado do Null-sem-Scan; (2) erro de compilação.
+- **Escolha:** (1), e o parêntese do `:144` que fala em "fluxo de erro visível" passa a dizer "estado visível na carta".
+- **Gancho:** o erro de compilação fica reservado ao que de fato é falha de build; a bateria vazia fala a língua do hardware (a carta apagada), e o jogador aprende a diferença entre código ruim e pilha fraca.
+- **Por quê:** o `:144` é a regra; o `:568` é o resumo, e resumo não vence regra.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-spec-logica.md:27-35, 144, 568`.
+
+### 2026-12-23 00:16 -0300 | O que a spec de lógica diz que existe (D5, D16) | a ratificar
+
+- **Pergunta:** o status de `cartas-spec-logica.md` diz que a `cartas-spec-dados.md` está "a criar" (já existe) e o corpo cita entrega em `infection/turing_service.hpp`, `card_hardware.hpp`, testes e achados de QA que não existem neste repositório (conferido por busca de arquivo; vêm do projeto anterior, que a GW-01 trata como conhecimento, não base). A lista de AMBs e o handoff tratam AMB-07 e AMB-10 como abertas, e a AMB-T1 e a AMB-UPLOAD-STERLING não entram na lista.
+- **Opções:** (1) o doc diz o que é: proposta de lógica para este projeto, com as decisões do líder, sem citar entrega de outro projeto; (2) manter as citações.
+- **Escolha:** (1). Status atualizado; o bloco da AMB-T1 vira a decisão em três linhas; o cross-ref de QA vira o pré-requisito em prosa; a lista ganha AMB-10, AMB-T1 e AMB-UPLOAD-STERLING como resolvidas; o handoff pede ao líder só as abertas (04, 05, 06, 08, 09, 11 e 12) e ao backend que mantenha a spec de dados alinhada.
+- **Gancho:** nenhum.
+- **Por quê:** "implementado" num repositório sem esse código é a mentira que mais custa caro na hora de abrir a onda.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-spec-logica.md:3, 409-414, 431, 444, 491, 578-598`; busca `**/card_hardware*`, `**/infection/**`, `**/turing_service*`, `**/cards_hw_lifecycle*` sem resultado; `TODO.md` sem `CARDS-HW`.
+
+### 2026-12-23 00:16 -0300 | Worm: a espera recai na própria carta, e ele age oculto (D13, D14) | a ratificar
+
+- **Pergunta:** a tabela diz que o Worm aplica Slow "na própria carta-fonte"; o pseudocódigo aplica Slow ao dono; a propagação diz rolar só quando a carta é "já sabidamente infectada", mas a tabela e a state machine dizem que o Worm age mesmo oculto.
+- **Opções:** (1) Slow no ator dono; (2) a ação de jogar a carta infectada custa espera extra no relógio (`combat.md` §4, fator de ação), sem mudar a velocidade da carta; (3) mudar a velocidade da carta (rápida/lenta).
+- **Escolha:** (2). A (3) mexe no eixo da régua-lei, que é canon pétreo do §2; o próprio `combat-flavor.md` §2 lista "casas de espera" como remédio permitido. A (2) é honesta (um worm come ciclos de verdade) e põe a pista na carta, não no ator. A propagação de 13% rola com a carta infectada, diagnosticada ou não. Gêmeos: `cartas-numeros-proposta.md:129, 140` e `cartas-spec-logica.md:72, 569, 599`.
+- **Gancho:** o jogador percebe que, toda vez que usa aquela carta, o personagem volta mais tarde, e a carta é original; o mistério aponta para a própria carta até o Turing diagnosticar. O worm se espalha justamente enquanto ninguém sabe dele.
+- **Por quê:** a (1) espalha o sintoma pelo ator e apaga a pista; a (2) dá um "quase" legível que o jogador pode investigar.
+- **Porta:** de duas mãos; o valor da espera fica pendente da medição.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-spec-logica.md:72, 208, 216, 315, 319, 354-356, 569, 599`; `cartas-numeros-proposta.md:129, 140`; `combat.md:115-127`; `combat-flavor.md:57`.
+
+### 2026-12-23 00:16 -0300 | Falha de cura vira sucata também no diagrama (D15) | a ratificar
+
+- **Pergunta:** o diagrama de estados da cura diz "PERMANENTEMENTE destruída/perdida", e `cartas-numeros-proposta.md:203` diz "perdida/destruída", contra a AMB-T1 resolvida pelo líder (19/07): a carta fica na coleção como sucata.
+- **Opções:** (1) alinhar o diagrama e o gêmeo; (2) manter.
+- **Escolha:** (1).
+- **Gancho:** a sucata que fica na coleção é cicatriz e mercadoria do ferro-velho; some o castigo seco, entra a escolha de vender ou guardar.
+- **Por quê:** decisão do líder.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas-spec-logica.md:377-414`; `cartas-numeros-proposta.md:203`; `cartas-spec-dados.md:285`.
+
+### 2026-12-23 00:16 -0300 | O índice das 26 cartas e as pontas soltas já resolvidas (E1, E2, E12) | a ratificar
+
+- **Pergunta:** `cartas/_INDEX.md` indexa 25 cartas e põe o `urandom` entre "as 20 dos mestres", mas existem 26 `.gw.card`, com o `bastiat.gw.card` (o líder decidiu em 25/08/2026 manter as duas cartas). As pontas soltas de `tesla.md:30`, `einstein.md:28` e `_INDEX.md:46` dizem que as chaves de tradução resolvem para o nome real, mas `resources/translations/pt_br.md:965-969` já resolve para "Coil-Arc" e "Time-Dilate".
+- **Opções:** (1) índice de 26 em três blocos (5 comuns, os 20 mestres com o Bastiat, e o `urandom` à parte) e as pontas soltas trocadas pelo dado atual; (2) manter 25.
+- **Escolha:** (1). A linha do Bastiat aponta só para o dado (nenhum `.md` novo é criado); `_vocabulario.md:10` passa a 26; `urandom.md:30` deixa de dizer que o Bastiat não existe. Com as pontas soltas da Tesla e do Einstein apagadas, o "outras 19" de `urandom.md:31` fica correto e o E12 some. Nenhuma afirmação nova sobre o `urandom` contar ou não entre as 20 peças-chave.
+- **Gancho:** o Bastiat, a lente do "não-visto", é a carta que estava no roster e faltava no catálogo; ela entra com dado e sem programa, à espera da feat de efeitos adiados (decisão do líder de 18/07/2026).
+- **Por quê:** o índice é a porta de entrada da pasta; um índice que esconde uma carta e mantém uma inconsistência já corrigida engana quem chega.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas/_INDEX.md:6, 8, 20, 41, 45, 46`; `cartas/urandom.md:30-31`; `cartas/_vocabulario.md:10`; `cartas/tesla.md:30`; `cartas/einstein.md:28`; `resources/cards/bastiat.gw.card`; `resources/translations/pt_br.md:965-969, 992-993`; `docs/decisoes-do-lider.md:296, 407`.
+
+### 2026-12-23 00:16 -0300 | Fichas das cartas (E6, E7, E8, E10, E11, E13, E16) | a ratificar
+
+- **Pergunta:** o índice resume o Gödel sem a decisão de 22/12 (o NullProof fura também o portão de status); `raiz_cura.md:28` diz que o alvo só no conjurador "não é escolha registrada", e o índice registra a decisão do líder de 02/09; `_vocabulario.md:50` diz "do 13 em diante" (o 13º é o `Slow`, genérico); `eco_sonico.md` diz "o mais leve das 5" (a Raiz tem poder 0); `planck.md:28` diz "todos fechados" e a ficha diz os dois gastos pendentes; `FORMATO.md:16` diz que os blocos `@effect` são a seção 3 (são a 5); os carimbos Last-reviewed são anteriores às decisões que os arquivos citam.
+- **Opções:** (1) alinhar cada ficha; (2) deixar para a próxima extração.
+- **Escolha:** (1). Os arquivos editados por esta folha ganham Last-reviewed da data de aplicação; os outros do E6 só ganham o carimbo depois de lidos inteiros, e o agente relata, sem editar, o que achar de contradição.
+- **Gancho:** nenhum.
+- **Por quê:** ficha errada ensina regra errada a quem implementa a carta.
+- **Porta:** de duas mãos.
+- **Custo de reverter:** baixo.
+- **Decidiu:** Capitolino (CPO).
+- **Fontes:** `cartas/_INDEX.md:15, 27`; `cartas/godel.md:21-26`; `cartas/raiz_cura.md:28`; `cartas/_vocabulario.md:50-66`; `cartas/eco_sonico.md:14, 22`; `cartas/raiz_cura.md:14`; `cartas/planck.md:14, 28`; `cartas/FORMATO.md:16, 33, 55, 90`; carimbos Last-reviewed de `cartas/*.md`.
+
+### 2026-12-23 00:16 -0300 | Achados descartados, ou sem ordem de serviço, e o motivo de cada um | a ratificar
+
+- **C7 (Sucata Honesta nos Ferrovelhos):** falso. O texto fala do ecossistema de sucata, e a tríade FIR × Sucata Honesta × mercado negro convive como economia, sem afirmar que o mercado fica dentro dos Ferrovelhos. A Sucata Honesta vende na charneira e compra na sucata da Periferia.
+- **D6 (datas 02/09 contra 03/09, e 02/09 contra 31/08):** falso nas duas metades. Em cada uma o achado compara duas decisões diferentes: 02/09 é a passiva de dois gastos e 03/09 é a face passiva da híbrida (`docs/decisoes-do-lider.md:203` e o 03/09 de `cartas-hardware-pirataria-energia.md:500`); 31/08 é a subtração única e 02/09 é o teto pelo CCA (`decisoes:202`, `cartas-hardware-pirataria-energia.md:248-262`).
+- **D8, parte da nota datada (`cartas-technomagik.md:5`, "Atualização 2026-07-12"):** falso. A nota era verdadeira na data dela; o que muda são o título, o texto do §5, o §6 e o rodapé (entrada da Sobrecarga).
+- **D9, parte dos formatos de data:** sem OS. 07/12/2026 (dezembro) e 2026-07-12 (julho) estão os dois certos; o formato misto é convenção do corpus. O rodapé velho é tratado na entrada da Sobrecarga.
+- **E3 (Óxido `async` falha em compilação):** falso. O `combat-flavor.md:41` diz "Lenta (**interpretada**)"; a Óxido `async` é lenta porque compilar é lento (`:78`, canon pétreo), e falhar no canal de compilação é honesto.
+- **E4 e E5 (frases do acervo que nunca saem):** verdadeiros, mas sem OS. Trocar os rótulos `[C]`/`[R]` mentiria (segmentation fault nunca é erro de compilação, contra o §2.3), e a coluna "Falha" está dentro do canon pétreo do §2. Vão ao líder na Q-27.3.
+- **E14 (Dee com três faces contra "duas faces"):** sem OS. `cartas-technomagik.md:76` já alarga a categoria Híbrida para "carta com duas faces mecânicas" no sentido amplo; a terceira face do Dee (Espelho Negro) é um stub de mundo, como as faces de mundo da Faraday e do Maxwell.
+- **E15 (`charge_cost 0` nas passivas):** sem OS. É pendência declarada (`_vocabulario.md:100`, `_INDEX.md:34-38`), adiada até a medição (05/09).
+- **E17 (combat-flavor sem diacríticos):** sem OS. O arquivo inteiro é ASCII por convenção (`Decisoes`, `Convencao`), e `caua@pythia` é nome de usuário de terminal.
+- **C2, D2, D12 e E18 (forja e `CAP-21` no `CHARS.md`):** sem OS aqui; vão à Parte 4.
+- **C4 (Gus sem bancada):** vai ao líder (Q-27.1), porque envolve Gus e Pyotor.
+- **Decidiu:** Capitolino (CPO).
+
+---
+
