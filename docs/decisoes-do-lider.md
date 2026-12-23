@@ -3079,3 +3079,23 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 11:48 -0300 | Effort das revisões
 - Effort **xhigh** só na revisão técnica e na de plano e escopo; as demais em high.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 11:58 -0300 | Revisão da economia, itens 1 a 4
+- 1: depois do limite de vitórias o encontro paga zero; enquanto houver dívida no hospital, abate 3 créditos dela.
+- 2: fazer a folha de orçamento da campanha, com meta, antes do código da economia (teto de 8 tipos de inimigo por área; o comedido compra cerca de dois terços do opcional, o esbanjador um terço).
+- 3: reativar companheiro custa **21** (13 no Gus); a queda de um nunca custa mais que a de todos.
+- 4: a experiência só adianta pontos de árvore, some quando a árvore fecha, e sai a frase de que as lutas do fim compensam em experiência.
+- Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 12:02 -0300 | Revisão da economia, itens 5 a 8
+- 5: a dificuldade mexe em **um botão de dinheiro só**, o limite de vitórias pagas; bateria e prêmio grande iguais em todos os modos; nenhuma vantagem de conhecimento pede mais vitórias do que o modo conta.
+- 6: o limite vale **só para encontro repetível**; luta marcada no mapa sempre paga; prêmio de elite 34, mini-chefe 55, chefe pelo marco da história.
+- 7: a explosão continua em todos os vivos dos dois lados; a **vida da torre sobe de 13 para 21**.
+- 8: achado é **sempre objeto para vender**; 13 a 34 vira preço de venda dos pequenos; os grandes de masmorra valem 55, 89 e 144, preço igual em qualquer loja.
+- Decidiu: o líder.
