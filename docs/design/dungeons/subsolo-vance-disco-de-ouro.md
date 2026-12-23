@@ -129,6 +129,6 @@ acesso — a entrada pelo Edifício Vance sempre funciona sozinha. **Cabe.**
 - **Propagado:** `docs/design/mundo-topologia.md` §4, §4.1, §4.2 e a lista de conceitos já refletem
   esta dungeon, a fusão com o slot dos Dutos Infernais e a porta de três estados.
 - **Produção (fora deste documento, só quando a engine de mapa existir):** layout sala-a-sala, com
-  `level-designer` (`mundo-topologia.md` §10 item 1); conteúdo das duas áreas secretas (item 3 do
+  `level-designer` (`mundo-topologia.md` §10 item 1); conteúdo das duas áreas secretas pendentes do `D61`, com a A já escrita (item 3 do
   mesmo §10); redação em prosa da entrega do disco e da cena na Biblioteca Cintilante, por
   `narrative-writer`, só depois de aprovação deste conceito.

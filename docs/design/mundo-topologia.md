@@ -59,7 +59,7 @@ Nota: os **Dutos** são "enxuta" de população mas já **densos de enredo** (mi
 | Orla Recursiva | 1 | anomalia de fronteira |
 | Selve Sombria | 1 | entrada da floresta |
 | Catedrais Neo-Sylvania | 2 | várias catedrais |
-| Montadora Confluência | 0 | lugar de lore/quest, não-dungeon (encontro do Tusk, endgame). A **filial de distância média** ganha +1 **repositório leve** do mini-mapa M3 (VRAM), fora do cômputo das 13 — ver `mini-mapa.md` §0, PS-Y9 |
+| Montadora Confluência | 0 | lugar de lore/quest, não-dungeon (encontro do Tusk, endgame). A **filial de distância média** da Montadora fica nos **Ferrovelhos** e guarda o **repositório leve** do mini-mapa M3 (VRAM), fora do cômputo das 13 e dentro de uma das 2 vagas de lugar secreto dos Ferrovelhos (§5) — ver `mini-mapa.md` §0, PS-Y9 |
 | Selve Profunda | 1 | a dungeon final (Kola-SG3-12262)* |
 | Área faraday especial | 1 | ela mesma é a dungeon-segredo |
 | **Total** | **13** | padrão numérico velado no agregado |
@@ -113,11 +113,11 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
 
 1. **Dutos — aparato (abertura):** linear-curta; gimmick = roteamento de energia cooperativo (Gus lê o circuito, Cauã é a corrente), cadeia de 3 sub-circuitos; ensina o loop e apresenta a party. O 1º grande momento de gameplay.
 2. **Núcleo Metropolitano — subsolo do Edifício Vance (`D27`):** instalação de guarda esquecida sob a fundação do prédio; gimmick = selos formais (TechnoMagik camada 1) resolvidos por lógica/sequência, combate concentrado perto do fim; 8 espaços em trilha curta e linear e desvios opcionais com as 3 áreas secretas da exceção §4.1 (2 pendentes, D61) (triagem D66 de 22/12/2026, a ratificar); segunda entrada pelos Dutos Infernais, pela porta de três estados (§4 acima) — do lado dos Dutos, essa entrada É o laboratório FIR (ondas de guardas, terminais hackeáveis, payoff da Subestação 7 do arco do Cauã, que continua intacto); é o próprio Cauã quem acha a porta ao terminar aquele arco. A party sai da dungeon com o disco de ouro. Especificação completa: `docs/design/dungeons/subsolo-vance-disco-de-ouro.md`.
-3. **Setor Mirage — Festival:** labirinto-de-ilusões curto; gimmick = o scan distingue real × holográfico (parede/inimigo falso vs real); decifrar o padrão do Festival pra desligar a extração sensorial. Arco Iara. **Mecanismo de resolução de uma câmara-armadilha do Festival (decisão do líder, 12/09/2026): o piso mutilado** (ver nota abaixo). O gimmick de scan real×holográfico não é tocado por esta câmara: a saída verdadeira dela usa o mesmo verbo, só que sobre outra parede.
+3. **Setor Mirage — Festival:** labirinto-de-ilusões curto; gimmick = o scan distingue real × holográfico (parede/inimigo falso vs real); decifrar o padrão do Festival pra desligar a extração sensorial. Arco Iara. **Mecanismo de resolução de uma câmara-armadilha do Festival (decisão do líder, 12/09/2026): o piso mutilado** (ver nota abaixo). O gimmick de scan real×holográfico não é tocado por esta câmara: a saída verdadeira dela usa o mesmo verbo, só que sobre outra parede. **O Festival é também a Casa do Gambito** (`docs/design/mecanicas/puzzle-gambito.md`): o verbo prever patrulha, que o corredor dos Distritos Inferiores só ensaia, aqui se cobra por inteiro. Gancho de produção: se o tabuleiro dos Óculos passar a mostrar também patrulhas holográficas, separar a falsa da real é raciocínio do jogador, vira enigma do Festival e conta na coluna de enigmas dele (`docs/design/orcamento-de-conteudo.md`, seção 3, linha 3).
 4. **Periferia (residencial) — labirinto de vielas:** o bairro apertado da Praça do Compilador; gimmick = becos/portões/escadas que reconfiguram a rota; refugiados Tesla/Einstein nos cantos. **Mecanismo de resolução (decisão do líder, 12/09/2026): as Sete Pontes de Königsberg** (ver nota abaixo). O gimmick já existente é o próprio grafo que o puzzle resolve, não uma camada nova por cima dele.
 5. **Ferrovelhos (Periferia Industrial) — reduto do Dante (só batalhas):** arena em camadas de sucata (cobertura/armadilha), ondas até o núcleo; lar do Dante (tensão velada), FIR presente, e o mercado espontâneo dos economistas nos cantos.
 6. **Zona do Silêncio #1 — puzzle acústico:** câmaras ressonantes; gimmick = som não se propaga (silêncio mecânico); o Gus usa vibração/UHF (Matriz Ortodôntica) pra "ver" o que não ouve; puzzle de ressonância. Lar da Linda.
-7. **Zona do Silêncio #2 — mista:** linear com bolsões; gimmick = combate abafado (inimigos que só reagem a vibração) + pequenos puzzles acústicos. Respiro de variedade após a #1.
+7. **Zona do Silêncio #2 — mista:** linear com bolsões; gimmick = combate abafado (inimigos que só reagem a vibração) + pequenos puzzles acústicos. Respiro de variedade após a #1. Um dos bolsões, escondido sob a Torre Mater e sem tranca, é o esconderijo do arco do Tusk (`docs/design/roster-analogos/21-helion-tusk.md`, fluxo da missão, passo 2): quem já atravessou a #2 passou ao lado dele sem vê-lo.
 8. **Orla Recursiva — labirinto fractal:** forma auto-similar (salas que se repetem em escala); gimmick = ler a regra recursiva (a "semente" do padrão) pra não se perder; a flora fractal invade o concreto. A dobradiça cidade↔Selve.
 9. **Selve Sombria — mista:** trilha orgânica ramificada; gimmick = flora matemática (plantas em sequência — abrir caminho lendo o padrão de crescimento) + fauna-bug. Entrada da Selve, lar da Jaci. **Mecanismo de resolução (decisão do líder, 12/09/2026): o jardim, o Jogo da Vida de Conway** (ver nota abaixo).
 10. **Catedrais #1 — puzzle litúrgico:** vertical (nave + campanário); gimmick = engrenagens/carrilhões que o Gus sincroniza (a liturgia é um programa mecânico); a sequência abre a cripta. Lar do Bento, Ordem Recursiva. **Mecanismo de resolução do obstáculo que guarda a subida ao campanário (decisão do líder, 12/09/2026): as cordas emaranhadas** (ver nota abaixo). Convive com o gimmick de carrilhão acima, não o substitui.
@@ -315,9 +315,10 @@ Camada distinta das 13 dungeons (§4) e dos lugares secretos (§5): eventos ou e
 
 **Membros conhecidos desta categoria, hoje:**
 
-1. Os **20 interiores dos mestres do Codex** (§6, cada um com 1 puzzle + diálogo do Tavus-Eco).
+1. Os **19 interiores dos mestres do Codex** (§6, cada um com 1 puzzle + diálogo do Tavus-Eco); o vigésimo mestre, o Euler, não tem interior, porque a missão dele é a dungeon das vielas da Periferia.
 2. O **ritual do Núcleo Mandelbrot**, clímax do arco Jaci na Selve Profunda (`docs/narrative/deep/settings/08-selve-profunda.md` §4, "Climax na penetração ritual do Núcleo Mandelbrot"; sequência com a Kola-SG3-12262 fixada pelo líder em 05/09/2026, ver `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` §7). É um evento (a decisão de ending entre três rotas, Bronze/Prata/Ouro), não uma dungeon navegável: cabe no critério acima.
 3. A **Caverna dos Perdidos** (Selve Sombria, reveal do Dante; `PLACES.md:91`) (triagem D66 de 22/12/2026, a ratificar).
+4. A **Biblioteca Cintilante** (Selve Profunda, parada de um beat só da cadeia da Kola, onde o disco de ouro é autenticado; só o primeiro dos 3 níveis abre ao jogador, e os dois de baixo seguem selados; `PLACES.md:127`) (decisão do C-level de 22/12/2026, a ratificar).
 
 **Efeito no orçamento:** nenhum membro desta categoria consome slot do total fechado de 13 dungeons do §4. A Selve Profunda mantém o orçamento de 1 dungeon (a Kola-SG3-12262) intacto mesmo hospedando também o ritual do Núcleo Mandelbrot: as duas coisas grandes da área não competem pelo mesmo slot porque só uma delas é dungeon.
 
@@ -350,10 +351,10 @@ Hubs populados (cheias) têm poucos/zero; os ermos concentram (Zona do Silêncio
 
 ## 6. Interiores dos 20 mestres do Codex (superfície, não-bloqueantes)
 
-**Decisão do criador (2026-07-12):** cada um dos **20 mestres do Codex** (as 20 figuras históricas; Tusk é o capstone à parte) tem sua **área especial própria** — mas na **SUPERFÍCIE**, como **interior de casa / prédio / construção**, **NÃO bloqueante de passagem** (coerente com gdd §7.1). O jogador entra, resolve a missão/puzzle do mestre e, com o rádio do padre Landell já sintonizado no artefato, encontra o **Tavus-Eco** (o self compilado do mestre) e **ganha a carta** dele (cross-ref `technomagik.md` Tavus-Eco + AMB-24 + `MESTRES-TAVUS-ECO-ENCONTRO` + cartas especiais `cartas-technomagik.md`).
+**Decisão do criador (2026-07-12):** cada um dos **20 mestres do Codex** (as 20 figuras históricas; Tusk é o capstone à parte) tem sua **área especial própria** (todos menos o Euler, cuja missão é a dungeon das vielas da Periferia, decisão do líder de 12/09/2026) — mas na **SUPERFÍCIE**, como **interior de casa / prédio / construção**, **NÃO bloqueante de passagem** (coerente com gdd §7.1). O jogador entra, resolve a missão/puzzle do mestre e, com o rádio do padre Landell já sintonizado no artefato, encontra o **Tavus-Eco** (o self compilado do mestre) e **ganha a carta** dele (cross-ref `technomagik.md` Tavus-Eco + AMB-24 + `MESTRES-TAVUS-ECO-ENCONTRO` + cartas especiais `cartas-technomagik.md`).
 
 - Camada **distinta** das 13 dungeons e dos lugares secretos: são espaços-interiores de missão, não dungeons de exploração — critério completo e segundo membro da categoria (o ritual do Núcleo Mandelbrot) em §4.2.
-- **Custo:** MÉDIO no agregado (20 interiores), mas cada um é barato (interior + 1 puzzle + diálogo do Tavus-Eco); reusa moldura de puzzle e o mecanismo Tavus-Eco. Escala com o roster já desenhado.
+- **Custo:** MÉDIO no agregado (19 interiores), mas cada um é barato (interior + 1 puzzle + diálogo do Tavus-Eco); reusa moldura de puzzle e o mecanismo Tavus-Eco. Escala com o roster já desenhado.
 
 **Mapeamento TEMÁTICO POR CAMPO (criador, 2026-07-12):** cada área vira um "campus" de um campo — coerente, memorável e diegeticamente didático (o jogador aprende o campo pelo lugar). Os 10 mestres com lugar canônico seguem o canon; os 10 sem-lugar foram agrupados por campo. (Fonte da pesquisa de lugar: leitura do roster, 2026-07-12.)
 
@@ -366,7 +367,7 @@ Hubs populados (cheias) têm poucos/zero; os ermos concentram (Zona do Silêncio
 | **Catedrais Neo-Sylvania** — ciência sagrada da Era 1 | Giordano Bruno · John Dee · Pythagoras · Newton | Bruno/Dee canon Era 1; Pythagoras Era 1; Newton = eco Catedral Atelaiá |
 | **Orla Recursiva** — geometria fractal | Mandelbrot | canon (borda da Orla, Rio Verdor; eco Núcleo Mandelbrot na Selve Profunda) |
 
-Notas: (a) 6 das 13 áreas hospedam os interiores (as demais não têm mestre — concentração temática, ok); (b) **flag de canon a resolver:** o roster trata "Periferia Industrial" = "Ferrovelhos" (glossário lore-bible), mas o mapa atual os separa — decidir depois se Ferrovelhos é sub-distrito da Periferia ou área própria; (c) o Núcleo (5), as Catedrais e os Ferrovelhos (4), e os Dutos e a Periferia (3) são densos de interiores, coerente com serem campi.
+Notas: (a) 6 das 13 áreas hospedam os interiores (as demais não têm mestre — concentração temática, ok); (b) **flag de canon a resolver:** o roster trata "Periferia Industrial" = "Ferrovelhos" (glossário lore-bible), mas o mapa atual os separa — decidir depois se Ferrovelhos é sub-distrito da Periferia ou área própria; (c) o Núcleo (5), as Catedrais e os Ferrovelhos (4), e os Dutos (3) e a Periferia (2, mais o Euler nas vielas) são densos de interiores, coerente com serem campi.
 
 ## 7. Ecossistemas por área + contraste Pillar 5 (criador, 2026-07-12)
 
@@ -450,7 +451,7 @@ O gating é sempre por **dificuldade, nunca barreira dura** (§1). As **áreas e
 
 ## 10. Fios abertos (continuar brainstorm)
 
-Resolvidos em 2026-07-12: mapeamento dos 20 interiores (§6, temático por campo); distribuição dos lugares secretos (§5, total 21); conceitos das 13 dungeons (§4, "só conceito"); **reconciliação Periferia × Ferrovelhos** (§2 nota: duas zonas jogáveis do mesmo setting Periferia; Ferrovelhos = Periferia Industrial = lar do Dante).
+Resolvidos em 2026-07-12: mapeamento dos interiores dos mestres (§6, temático por campo); distribuição dos lugares secretos (§5, total 21); conceitos das 13 dungeons (§4, "só conceito"); **reconciliação Periferia × Ferrovelhos** (§2 nota: duas zonas jogáveis do mesmo setting Periferia; Ferrovelhos = Periferia Industrial = lar do Dante).
 
 Restam:
 

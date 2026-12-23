@@ -67,7 +67,7 @@ Eixo X para a direita (0..89), Y para baixo (0..59). Bordas do mapa (x=0, x=89, 
 | R14 | Pátio de Sucata | x1..14, y34..43 | Branch oeste com retorno: 2 cover boxes e espaço de manobra. Sem saída para a arena, de propósito (senão o choke perderia a função). |
 | **R15** | **Arena rebaixada** | **x34..56, y34..45** | **Encontro.** 23x12 células. Entrada norte (choke), flanco leste (rota do explorador), saída sul única. 4 cover boxes, 1 pilar central 2x2, 2 postes. |
 | R16 | Travessa Leste e flanco | x53..88, y36..38 | Coleta as **três** ruas do bairro leste e as despeja no flanco da arena. Entrada alternativa no combate, com ângulo de aproximação diferente. Canteiro em (72,37)/(73,37) para não virar reta limpa. **Toda descida pelo leste termina aqui**, ou seja, dentro da arena. Esta arena é luta posterior à abertura (volta pelos Dutos); o primeiro combate, em dupla, fica na saída dos Dutos (`docs/design/gus-abertura.md`, passo 8). |
-| R17 | Corredor-Puzzle | x42..48, y47..51 | 7x5 células exatas do board do Gambito. Bloqueio lógico da progressão. |
+| R17 | Corredor-Puzzle | x42..48, y47..51 | 7x5 células exatas do board do Gambito. Bloqueio lógico da progressão. É o ensaio do verbo prever patrulha, vigilância e não dungeon; a Casa do Gambito é o Festival do Setor Mirage (`docs/design/mundo-topologia.md` §4, conceito 3). |
 | R18 | Beco da Pichação | x4..20, y47..51 | Branch sudoeste: lore de parede ("Compila com a gente", canon). |
 | R19 | Pátio da FIR | x65..85, y47..51 | Branch sudeste: espaço de patrulha em rota fixa, 2 cover boxes, 1 poste. |
 | R20 | Antepraça do Portão | x30..60, y52..54 | Respiro antes da saída. |

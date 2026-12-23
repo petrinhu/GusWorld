@@ -89,7 +89,7 @@ Determinístico, sem RNG punitivo (Pillar 2). Sem twitch (Pillar 1: pressão é 
 
 ## 11. Fronteira com a GW-38 (enigma versus vigilância)
 
-O que os Óculos Táticos projetam aqui é ESTADO do mundo: onde cada patrulha está, para onde ela anda no seu ciclo, e o que o cone de visão dela alcança naquele tick. Isto nunca é a RESPOSTA de um enigma. A GW-38 (nenhum enigma cede por ferramenta do jogo em vez do jogador) continua valendo integralmente nesta dungeon para qualquer enigma de lógica que ela venha a ter.
+O que os Óculos Táticos projetam aqui é ESTADO do mundo: onde cada patrulha está, para onde ela anda no seu ciclo, e o que o cone de visão dela alcança naquele tick. Isto nunca é a RESPOSTA de um enigma. A GW-38 (nenhum enigma cede por ferramenta do jogo em vez do jogador) continua valendo integralmente na Casa do Gambito, o Festival do Setor Mirage (`docs/design/mundo-topologia.md` §4, conceito 3), e no corredor de ensaio dos Distritos Inferiores, que não é dungeon (`docs/design/levels/blockout-distritos-inferiores.md`, R17), para qualquer enigma de lógica que eles venham a ter.
 
 A linha que separa as duas coisas: mostrar estado observável é ferramenta legítima; resolver o raciocínio pelo jogador é o que a GW-38 proíbe. O Gambito-puzzle exige que o próprio jogador calcule, a partir do estado mostrado, a janela de passagem e a rota; os Óculos não calculam essa janela por ele, não indicam qual rota é a elegível, e não anunciam o passo certo. Decisão do líder, 12/09/2026, verbatim: "Prever patrulha é o verbo daquela dungeon, como apertar um botão é o verbo de outra. A lei nova proíbe apontar a resposta de um enigma de lógica, e ali não há enigma: há vigilância."
 
