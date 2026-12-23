@@ -3861,3 +3861,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Aprovados, menos J3-18: os desenhos de letra do visual de terminal são **pedidos ao GlintFx** (levar ao bus), não feitos pelo projeto.
 - T2-07: pedir a porta pública à sessão dona da ferramenta.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 17:36 -0300 | Ratificação T3, fim da fila
+- T3-01 a T3-14 aprovados. Com isso os grupos H, J e T da fila de ratificação estão respondidos.
+- Decidiu: o líder.
