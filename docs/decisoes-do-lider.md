@@ -4378,3 +4378,9 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Carta do tempo: vale o nome do mestre; a tradução é corrigida.
 - Diretor de receita: não ativar ainda.
 - Decidiu: o líder.
+
+### 2026-12-24 11:20 -0300 | Respostas ao acordar: áreas do mapa e tom
+- Códigos de área dos mapas: o jogo emite e guarda a lista; o editor a consome.
+- Regra de tom antiga com idade em cartas-technomagik: trocar por referência ao pilar de tom atual.
+- Caminhos da morte do Dante: levantar e perguntar.
+- Decidiu: o líder.
