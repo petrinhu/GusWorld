@@ -4391,3 +4391,8 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Nomes de perfil que diferem só em maiúscula ou acento são nomes diferentes.
 - Revisão das homenagens, verbatim: "ja foi feito".
 - Decidiu: o líder.
+
+### 2026-12-24 11:25 -0300 | Respostas ao acordar: destino do Dante
+- Ramo rápido unificado com a captura: o Dante fica incapacitado e é dado como morto, sem corpo.
+- Companheiro que vira traidor deixa de ser companheiro; a exceção à regra de "incapacitado, não morto" fica escrita.
+- Decidiu: o líder.
