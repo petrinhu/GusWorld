@@ -112,7 +112,7 @@ Ancorado no canon (`combat.md §6`): as 5 famílias = especialidades dos compani
   6. **Finalizador-sinérgico** (mana 3, bônus se o alvo JÁ tem o status da família — sinergia intra-família).
   7. (opcional por família.) Total = 5×6 = **30 comuns** de família, com um sétimo arquétipo opcional por família, mais as **6 do Dante** (`Universal`).
 - **Gus (universal):** a coleção dele pode cruzar famílias (companions ficam travados na sua), adquirida como todos (compra/loot/acha, compete por crédito); a MÃO é do mesmo tamanho (5 comuns + 1 espaço único de especial, este só do Gus) → **vantagem = versatilidade de coleção, não mais slots**. Flag `IsUniversalCompiler` (canon F2-E.10, `combat.md §6`).
-- **Dante (`Universal`):** as seis comuns dele seguem o mesmo molde, com os mesmos custos; como ele não tem status de família, o Golpe+status vira "a torre é o golpe" e o Finalizador cobra a sinergia com a torre do próprio Dante. O conteúdo das seis é **proposta, a ratificar pelo líder** (`cartas-comuns-statlines.md`, seção do Dante, item `D80`). Se a coleção do Gus, que cruza famílias, alcança também as seis do Dante: decisão pendente do líder.
+- **Dante (`Universal`):** as seis comuns dele seguem o mesmo molde, com os mesmos custos; como ele não tem status de família, o Golpe+status vira "a torre é o golpe" e o Finalizador cobra a sinergia com a torre do próprio Dante. O conteúdo das seis é **proposta, a ratificar pelo líder** (`cartas-comuns-statlines.md`, seção do Dante, item `D80`). O Gus não usa as cartas do Dante.
 
 RESTA: **números `//PLAYTEST`** (em parecer com o `economy-designer`, 2026-07-16) + o **conteúdo real** de cada arquétipo × família (statlines) + playtest N=3.
 

@@ -1,6 +1,6 @@
 # Orçamento de conteúdo: as 13 áreas e as 13 dungeons
 
-> **Status:** proposta, a ratificar pelo líder. Os tetos só valem depois da ratificação; os números medidos retratam o corpus de 22/12/2026. As 7 colisões resolvidas e a regra do plural foram ratificadas pelo líder em 22/12/2026, e os pontos de frase por área e o teto 3 da Periferia em câmaras e enigmas foram decididos por ele em 23/12/2026 (colisões 13 e 8), assim como o teto de 8 tipos de inimigo por área (decisão 9); o resto segue proposta.
+> **Status:** decidido pelo líder em 23/12/2026: regras de contagem, tetos das seções 2 e 3, áreas secretas no orçamento, pontos de frase e colisões (§9 e §10). Os números medidos retratam o corpus de 22/12/2026.
 >
 > **Item:** `D66` da `TODO.md`.
 >
