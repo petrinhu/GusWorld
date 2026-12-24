@@ -4583,3 +4583,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Aceitos os limites do editor: 16 MiB, 4096 áreas, nome até 128 bytes.
 - Decidiu: o líder.
 - A ratificar (CTO): aceitar a especificação; o jogo não ganha leitor de .gw.schema (o validador lê a fonte em texto); o gerador é ferramenta de build em Python; o arquivo nunca vai no pacote do jogador e segue a licença reservada dos assets.
+
+### 2026-12-24 18:48 -0300 | Valor que prende o save do Hardcore
+- O save do Hardcore prende-se a um valor do computador; o jogador é avisado, antes de começar o Hardcore, de que reinstalar o sistema ou trocar peça pode invalidar o save.
+- O GlintFx aceita o valor dado pelo jogo (resposta de 24/12 18:45).
+- Decidiu: o líder.
