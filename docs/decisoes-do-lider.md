@@ -4529,3 +4529,9 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Textos aprovados. Ao criar o jogo: "Depois, dá pra baixar a dificuldade, mas nunca subir. Se baixar, este save deixa de ganhar algumas conquistas." Ao baixar: "Baixar para [Fácil]? Depois não dá pra subir de novo. Este save deixa de ganhar as conquistas que pedem uma dificuldade maior. As de história e de coleta continuam. As que você já ganhou ficam no seu álbum." Botões Baixar e Cancelar, com o foco em Cancelar.
 - Ao sair do Difícil, o aviso diz também: "Este save também não vai mais destravar o Hardcore."
 - Decidiu: o líder.
+
+### 2026-12-24 17:43 -0300 | Arquivo de áreas em binário
+- O arquivo de áreas é binário. Palavras do líder: "Peça ao gwme que crie um padrão de binário para você usar e ele canonize".
+- É um 14º tipo da convenção de extensões do projeto.
+- Sobre as áreas secretas, a resposta foi: "Será um binário".
+- Decidiu: o líder.
