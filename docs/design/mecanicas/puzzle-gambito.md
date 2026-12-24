@@ -16,7 +16,7 @@ Materializa GDD §6.3 ("mesmo tabuleiro decifra movimento de patrulhas... e prev
 
 - **Estado inicial:** grade de células discretas (cidade = grid ortogonal). Gus em célula de entrada; objetivo em célula de saída; N entidades patrulhando em **ciclo fixo conhecido** (loop determinístico, sem RNG: Pillar 2).
 - **Transição:** o tempo do puzzle é **discreto por passos** ("ticks"). 1 passo do Gus = 1 passo de cada patrulha no seu ciclo. Tudo se move em lockstep e é totalmente previsível.
-- **Win-condition:** Gus alcança a célula-saída sem ser detectado (entrar na **célula-de-detecção** de uma patrulha = fail). Detecção = célula ocupada pela patrulha + cone/raio de visão dela naquele tick.
+- **Win-condition:** Gus alcança a célula-saída sem ser detectado (entrar na **célula-de-detecção** de uma patrulha = fail). Detecção = célula ocupada pela patrulha + leque de visão dela naquele tick: a casa à frente e as duas diagonais à frente, como a visão dos outros inimigos (`core-loop-exploracao.md` §4.1; forma e conferência em §8).
 - **Fail-condition:** ser detectado. Consequência mecânica = **reset suave** (D2 canon 2026-06-03): volta à entrada, patrulhas resetam, Gus sem dano. Puzzle 100% cognitivo.
 - **Solução única ou múltiplas rotas:** projetado para **múltiplas rotas válidas** (≥2 caminhos), com 1 rota "elegante" mais curta. Solução única vira tentativa-e-erro; múltiplas rotas premiam leitura de sistema (Pillar 1).
 
@@ -31,7 +31,7 @@ Materializa GDD §6.3 ("mesmo tabuleiro decifra movimento de patrulhas... e prev
 
 | Tipo | Setting | Comportamento | No VS? |
 |---|---|---|---|
-| **Patrulha** (NPC guarda/drone) | cidade | ciclo de ronda fixo + cone de visão | **SIM (VS usa este)** |
+| **Patrulha** (NPC guarda/drone) | cidade | ciclo de ronda fixo + leque de visão | **SIM (VS usa este)** |
 | Projétil ambiental | Selve | trajetória balística periódica (esporo/pólen-vírus) | fase posterior |
 | Hazard físico | cidade | feixe/porta/prensa em cadência fixa | fase posterior (camada de tempero) |
 
@@ -63,7 +63,7 @@ Design anti-confusão: vocabulário de UI distinto ("rota" / "ronda" / "passos",
 
 ## 8. Layout jogável de referência (blockout)
 
-Grid 7×5. `G`=Gus entrada, `X`=saída, `#`=parede, `.`=livre, `P1/P2`=patrulhas, `→/↑`=sentido inicial do ciclo. Ciclos: P1 vai-e-volta horizontal (cols 2-4, row 2); P2 vai-e-volta vertical (col 5, rows 1-3), começando em (5,3) olhando para cima, em vez de (5,1) olhando para baixo (proposta do C-level de 22/12/2026, a ratificar pelo líder). Casas em (col,row). Cone de visão em leque: a casa à frente e as diagonais à frente, apontando para onde o desenho do guarda olha, numa das quatro direções; o alcance se ajusta no playtest (decisão do líder de 07/12/2026). Convenção de passo (proposta do C-level de 22/12/2026, a ratificar pelo líder): a detecção é conferida depois do passo simultâneo de todos, troca de casas entre Gus e guarda conta como detecção, e o guarda olha para onde vai, inclusive na ponta da ronda, onde já olha para o passo seguinte.
+Grid 7×5. `G`=Gus entrada, `X`=saída, `#`=parede, `.`=livre, `P1/P2`=patrulhas, `→/↑`=sentido inicial do ciclo. Ciclos: P1 vai-e-volta horizontal (cols 2-4, row 2); P2 vai-e-volta vertical (col 5, rows 1-3), começando em (5,3) olhando para cima, em vez de (5,1) olhando para baixo (proposta do C-level de 22/12/2026, a ratificar pelo líder). Casas em (col,row). Leque de visão (decisão do líder de 24/12/2026, o mesmo leque dos outros inimigos, `core-loop-exploracao.md` §4.1): a casa à frente e as duas diagonais à frente, apontando para onde o desenho do guarda olha, numa das quatro direções cardeais. A largura do leque por fileira é dado de design e se ajusta no playtest (decisão do líder de 07/12/2026); a conferência abaixo vale para alcance 1, que é este leque de uma fileira. Convenção de passo (proposta do C-level de 22/12/2026, a ratificar pelo líder): a detecção é conferida depois do passo simultâneo de todos, troca de casas entre Gus e guarda conta como detecção, e o guarda olha para onde vai, inclusive na ponta da ronda, onde já olha para o passo seguinte.
 
 ```
 col→  0   1   2   3   4   5   6
@@ -75,6 +75,8 @@ row4  #   #   #   #   #   #   #
 ```
 
 Rota elegante (proposta do C-level de 22/12/2026, a ratificar pelo líder): esperar dois passos em (1,1) e então andar sem parar pela row1 até X, em cinco passos, chegando no 8º passo. A janela é uma só: Gus pisa em (4,1) quando P1 está logo abaixo, em (4,2), entra em (5,1) no passo em que P2 acaba de descer dela para (5,2) e pisa em X quando P2 chega a (5,3). Correr direto, sem esperar, é visto em (5,1) no 5º passo. Rota alternativa, pela row3: (1,1), (1,2), (1,3), (2,3), (3,3), (4,3), (4,2), (4,1), recuar a (3,1), voltar a (4,1), (5,1) e X, chegando no 12º passo. Level-designer pode reusar a grade trocando ciclos/janela para escalar (§5).
+
+Conferência de 24/12/2026, à mão, com o leque de alcance 1 (casa à frente e as duas diagonais à frente) e a convenção de passo acima: a rota elegante continua válida (nenhuma casa dela cai no leque do guarda no passo em que Gus está nela, e não há troca de casas), a rota pela row3 também continua válida, e a corrida direta continua sendo vista em (5,1) no 5º passo. O tabuleiro segue com solução. Não foi conferido alcance maior: se o playtest aumentar a largura do leque, esta conferência precisa ser refeita antes de o layout ser dado como resolvível.
 
 ## 9. Integração com o triângulo de hardware (Pillar 3)
 
