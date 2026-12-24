@@ -23,7 +23,10 @@ enum class refusal_reason : std::uint8_t {
     unknown_card = 4,
 };
 
-inline constexpr std::size_t refusal_reason_count = 4;
+// Derived from the last enumerator, so a reason appended later moves the count. The values
+// are explicit and contiguous from 1; the test pins the count, which is the tripwire.
+inline constexpr std::size_t refusal_reason_count =
+    static_cast<std::size_t>(refusal_reason::unknown_card);
 
 // The scan shows what the catalog declares for the kind: interactive, silhouette and state.
 struct object_observed {

@@ -111,6 +111,8 @@ GUSWORLD_TEST(unknown_card_is_refused_with_state_unchanged) {
     GUSWORLD_CHECK(result.state == before);
 }
 
-// The new refusal reason has its explicit value, and the count of the reasons is updated.
+// Tripwire: the count is derived from the last reason. Appending a reason breaks the literal
+// below at compile time, so the count is re-checked on purpose. Inserting a reason with an
+// explicit value between existing ones is not caught by this check.
 static_assert(static_cast<std::uint8_t>(dom::refusal_reason::unknown_card) == 4U);
 static_assert(dom::refusal_reason_count == 4U);

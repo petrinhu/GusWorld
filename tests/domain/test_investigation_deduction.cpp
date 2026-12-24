@@ -96,6 +96,13 @@ GUSWORLD_TEST(scan_output_does_not_depend_on_the_correct_answer) {
 
     GUSWORLD_CHECK(from_a.events == from_b.events);
     GUSWORLD_CHECK(from_a.state == from_b.state);
+
+    // The same reading with no deduction in the catalog at all gives the same output too.
+    auto without_deductions = make_catalog(1);
+    without_deductions.deductions.clear();
+    const auto from_none = dom::apply_command({}, dom::read_object{kind_id(1)}, without_deductions);
+    GUSWORLD_CHECK(from_a.events == from_none.events);
+    GUSWORLD_CHECK(from_a.state == from_none.state);
 }
 
 // A second right answer to a solved deduction is refused, with the state unchanged.
