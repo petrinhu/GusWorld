@@ -4341,3 +4341,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Homenagem à maçonaria: fica como está, sem nomear a instituição real.
 - Selo da Ordem: o Gus acha um selo mais velho com um quinto instrumento; nada é dito em palavras.
 - Decidiu: o líder.
+
+### 2026-12-24 09:00 -0300 | Respostas ao acordar: pedido de telas e cores
+- Sobre pedir telas e cores ao GlintFx antes de a tela existir, verbatim: "Não quebra. Se percebeu a necessidade, é uma falta". Pedido enviado pelo bus.
+- Menu de resoluções: as 13 mais comuns e a do jogador, se não estiver entre elas.
+- Tela menor que 1920x1080: encolher a imagem inteira, texto inclusive.
+- Resolução não aceita: tinta apagada ainda legível, com o motivo curto.
+- Decidiu: o líder.
