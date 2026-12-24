@@ -7,6 +7,9 @@
 # installed in a clone, is NOT checked here: a CI clone never carries hooks or
 # local config, so that check lives in item C7 (decision of the leader,
 # 12/10/2026).
+# Session 24/12/2026: the hermetic tests of the hook check and of the SessionStart
+# warning (tools/ci/local/test_check_hook.py) also run here, after a git >= 2.54 check.
+# The real install of the hooks in a clone is still NOT checked here.
 #
 # Facts behind this design. They are kept in this file because the planning
 # notes that produced it live outside the repository:
@@ -99,3 +102,16 @@ jobs:
           git status --porcelain -- tools/security/commit_gate.py tools/security/test_commit_gate.py
           git diff --exit-code -- tools/security/commit_gate.py tools/security/test_commit_gate.py
           echo "tracked gate files untouched by the red proof"
+
+      - name: Print git and require 2.54 or newer for the hook tests
+        run: |
+          set -eu -o pipefail
+          git --version
+          ver=$(git --version | sed -E 's/^git version ([0-9]+\.[0-9]+).*/\1/')
+          awk -v v="$ver" 'BEGIN { split(v, a, "."); exit !((a[1] > 2) || (a[1] == 2 && a[2] >= 54)) }' \
+            || { echo "git $ver < 2.54: hook config tests cannot run"; exit 1; }
+
+      - name: Hermetic tests of the local hook check and the SessionStart warning
+        run: |
+          set -eu -o pipefail
+          python3 tools/ci/local/test_check_hook.py

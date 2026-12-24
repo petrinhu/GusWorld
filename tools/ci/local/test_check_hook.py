@@ -12,6 +12,7 @@ Execução: python3 tools/ci/local/test_check_hook.py
 from __future__ import annotations
 
 import hashlib
+import json
 import os
 import shutil
 import stat
@@ -23,6 +24,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[3]
 CHECK = REPO / "tools" / "ci" / "local" / "check_hook.sh"
 INSTALL = REPO / "tools" / "git-hooks" / "install.py"
+SESSION = REPO / "tools" / "git-hooks" / "session_check.py"
 HOOKCHECK_KEY = "hook.gusworld-hookcheck"
 REAL_GIT = shutil.which("git") or "git"
 
@@ -265,6 +267,42 @@ class InstallEndToEndTests(unittest.TestCase):
         self.assertIn("2.54", p.stdout + p.stderr)
         events = git(self.repo, self.env, "config", "--get-all", f"{HOOKCHECK_KEY}.event").stdout.strip()
         self.assertEqual(events, "", "com git antigo a configuracao nao deveria ter sido gravada")
+
+
+class SessionCheckTests(unittest.TestCase):
+    """(h) o aviso de SessionStart: silencioso quando passa, JSON quando falha."""
+
+    def setUp(self) -> None:
+        self._tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self._tmp.name)
+        self.env = make_env(self.root, {"CLAUDE_PROJECT_DIR": str(self.root / "h")})
+        self.repo = make_repo(self.root, self.env, "h")
+        (self.repo / "tools" / "ci" / "local").mkdir(parents=True)
+        shutil.copy(CHECK, self.repo / "tools" / "ci" / "local" / "check_hook.sh")
+
+    def tearDown(self) -> None:
+        self._tmp.cleanup()
+
+    def run_session(self) -> subprocess.CompletedProcess:
+        return subprocess.run(
+            ["python3", str(SESSION)], cwd=self.repo,
+            env=self.env, capture_output=True, text=True, timeout=120,
+        )
+
+    def test_h_silent_when_hooks_pass_and_json_when_they_fail(self) -> None:
+        install_hooks_by_hand(self.repo)
+        ok = self.run_session()
+        self.assertEqual(ok.returncode, 0, ok.stdout + ok.stderr)
+        self.assertEqual(ok.stdout, "", "sem falha, o aviso deveria sair vazio")
+
+        (self.repo / ".git" / "hooks" / "commit-msg").unlink()
+        bad = self.run_session()
+        self.assertEqual(bad.returncode, 0, bad.stdout + bad.stderr)
+        out = json.loads(bad.stdout)
+        specific = out["hookSpecificOutput"]
+        self.assertEqual(specific["hookEventName"], "SessionStart")
+        self.assertTrue(specific["additionalContext"].strip())
+        self.assertIn("tools/git-hooks/install.py", out["systemMessage"])
 
 
 if __name__ == "__main__":

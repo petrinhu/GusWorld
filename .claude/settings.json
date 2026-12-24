@@ -12,6 +12,15 @@
             "command": "bash $HOME/IDrive/Documentos/projetos_claudebrain/gusworld_ia_autocomm/check-inbox-hook.sh gusworld"
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/tools/git-hooks/session_check.py\" || true",
+            "timeout": 90
+          }
+        ]
       }
     ],
     "UserPromptSubmit": [

@@ -228,6 +228,21 @@ cadeia, o commit falha com `does not chain`. Uma falha aparece como
 `HOOK CHECK FAILED`, e um sucesso como `HOOK CHECK PASSED`. Os testes estão em
 `tools/ci/local/test_check_hook.py` (`python3 tools/ci/local/test_check_hook.py`).
 
+### Aviso ao abrir o Claude (SessionStart)
+
+Ao abrir o Claude no projeto, `.claude/settings.json` roda
+`tools/git-hooks/session_check.py`, que executa a mesma conferência
+(`sh tools/ci/local/check_hook.sh .`) a partir de `$CLAUDE_PROJECT_DIR`. Se
+passar, não imprime nada. Se falhar, imprime um aviso com
+`systemMessage` (para o usuário) e `hookSpecificOutput` (para o modelo), mandando
+rodar `python3 tools/git-hooks/install.py`. O aviso **não instala nada** e
+sempre sai com código 0, então nunca bloqueia a sessão. O teste (h) de
+`tools/ci/local/test_check_hook.py` cobre esse contrato.
+
+Na CI, `.github/workflows/commit-gate.yml` exige git >= 2.54 e roda
+`test_check_hook.py`. Isso prova a lógica da conferência em repositórios
+temporários. Não prova a instalação real dos ganchos em um clone.
+
 ### Reversão, nesta ordem
 
 1. Remover primeiro a configuração, para o git deixar de chamar a conferência:
