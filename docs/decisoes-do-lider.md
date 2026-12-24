@@ -4222,3 +4222,16 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Custo de reverter: hoje, reescrever o §2.3 de `modos-morte.md` e um ADR; depois, um migrador de formato.
 - Decidiu: Caetano (CTO)
 - Fontes: https://developers.google.com/tink/bind-ciphertext, https://developers.google.com/tink/aead, https://developers.meta.com/horizon/documentation/native/ps-save-game-best-practices/, https://learn.microsoft.com/windows/win32/api/winbase/nf-winbase-replacefilew
+
+---
+
+
+### 2026-12-23 22:59 -0300 | Ordem de carga do mapa publicado com assinatura dentro do .gw.map | a ratificar
+- Pergunta: com a assinatura assimétrica dentro do `.gw.map`, sobre os elementos e não sobre os bytes, em que ordem o jogo abre, lê, confere e valida o mapa?
+- Opções: (1) abrir o pacote selado, ler pelo GlintFx, conferir a assinatura sobre o mesmo objeto lido, validar e montar o POCO dele; (2) conferir antes de ler, sobre os bytes; (3) pedir ao GlintFx uma chamada que leia e confira.
+- Escolha: (1). O objeto conferido é o consumido, sem segunda leitura; o jogo só lê conteúdo assinado; o empacotador segue a mesma ordem e recusa mapa sem assinatura.
+- Por quê: a (2) é impossível porque a assinatura cobre elementos. Ler antes de conferir é aceito porque o envelope autentica os bytes antes da leitura.
+- Porta: mão dupla.
+- Custo de reverter: uma seção do contrato de mapa.
+- Decidiu: Caetano (CTO)
+- Fontes: https://moxie.org/2011/12/13/the-cryptographic-doom-principle.html, https://www.w3.org/TR/2010/WD-xmldsig-bestpractices-20100204, https://source.android.com/docs/security/apksigning/v2
