@@ -4235,3 +4235,15 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Custo de reverter: uma seção do contrato de mapa.
 - Decidiu: Caetano (CTO)
 - Fontes: https://moxie.org/2011/12/13/the-cryptographic-doom-principle.html, https://www.w3.org/TR/2010/WD-xmldsig-bestpractices-20100204, https://source.android.com/docs/security/apksigning/v2
+
+---
+
+
+### 2026-12-23 23:22 -0300 | Ajustes do save Hardcore depois da revisão de segurança | a ratificar
+- Pergunta: como fechar as lacunas de gravação e de registro de morte do save Hardcore?
+- Opções: aplicar as correções da revisão no ADR-029 e no modos-morte §2.3; deixar o desenho como estava.
+- Escolha: aplicar. Na gravação normal a seção vai antes da âncora; a marca que tira uma chance vai antes à âncora; âncora ausente deixa a seção incarregável.
+- Por quê: queda de energia não pode punir o jogador nem reviver run morta.
+- Porta: mão dupla (sem código).
+- Custo de reverter: três documentos.
+- Decidiu: orquestrador, sobre revisão do security-engineer (autopilot)
