@@ -4384,3 +4384,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Regra de tom antiga com idade em cartas-technomagik: trocar por referência ao pilar de tom atual.
 - Caminhos da morte do Dante: levantar e perguntar.
 - Decidiu: o líder.
+
+### 2026-12-24 11:23 -0300 | Respostas ao acordar: ratificação, código e perfis de jogador
+- Ratificação das decisões dos C-levels: resumo por tema, aprovado em blocos.
+- Ratificadas as três escolhas da primeira fatia de código (arquivos agrupados; carta testada avisa mesmo sem pista nova; carta sem teste é "carta desconhecida").
+- Nomes de perfil que diferem só em maiúscula ou acento são nomes diferentes.
+- Revisão das homenagens, verbatim: "ja foi feito".
+- Decidiu: o líder.
