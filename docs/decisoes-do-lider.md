@@ -4348,3 +4348,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Tela menor que 1920x1080: encolher a imagem inteira, texto inclusive.
 - Resolução não aceita: tinta apagada ainda legível, com o motivo curto.
 - Decidiu: o líder.
+
+### 2026-12-24 09:05 -0300 | Respostas ao acordar: paletas, torre, pai e idoso
+- Paletas de referência para as amostras: só as que não batem com o que já está decidido.
+- Tetra-Torre: os andares escondidos são a antena do protocolo, e o grupo entra na torre e sobe (antena com invasão).
+- Pai do Gus: visitas discretas até outubro, que é a primeira volta às claras.
+- Idoso da Jaci: um morador novo que defende a recusa dela.
+- Decidiu: o líder.
