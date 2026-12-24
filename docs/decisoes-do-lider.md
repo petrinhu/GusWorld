@@ -4470,3 +4470,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Quebra-cabeça de prever patrulhas: a dificuldade segue o público de 14 anos; pode pedir mais passos, ajustados no teste com jogadores.
 - Gus parado: as vistas de costas e de lado são refeitas antes da demonstração pública. Gasto com ferramenta paga continua pedindo confirmação.
 - Decidiu: o líder.
+
+### 2026-12-24 15:53 -0300 | Vistas do Gus parado: usar como estão
+- Verbatim: "Vista do gus: use como está".
+- As vistas de costas e de lado não são refeitas; a demonstração pública sai com elas como estão. Substitui a escolha de refazer antes da demonstração, registrada mais cedo no mesmo dia.
+- Decidiu: o líder.
