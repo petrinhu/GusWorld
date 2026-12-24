@@ -58,7 +58,7 @@ O líder fechou a lista. **Um tipo por elemento de jogo**, e não um tipo genér
 
 **A lista veio do canon, não de invenção:** a **GW-04** nomeia *"carta, item, inimigo, efeito de status, diálogo, missão"*, e a **GW-18** acrescenta que *"'item' inclui o catálogo de conteúdo"*. O corte da **GW-29** que ainda elimina um candidato é o **C-12**: **afinidade romântica de companion** (medidor de afeto e simulador de namoro) continua fora. Afinidade de NPC como estado de reação social é outra coisa, e está dentro (GW-29, alcance corrigido em 25/08/2026); ela não é catálogo, é resultado de diálogo, e não abre tipo próprio aqui.
 
-O jogo **tem** conquistas, e a definição de cada uma vira o tipo `.gw.achv` (ver a tabela acima e a seção dedicada abaixo). O que ficou de fora foi só a integração com a Steam, por colisão de licença (SDK Steamworks e AGPL), e isso não é assunto de formato.
+O jogo **tem** conquistas, e a definição de cada uma vira o tipo `.gw.achv` (ver a tabela acima e a seção dedicada abaixo). A integração com a Steam entra no lançamento por ponte separada, fora do jogo e do GlintFx, só no pacote da loja (decisão do líder de 23/12/2026); a colisão de licença (SDK Steamworks e AGPL) vai para revisão jurídica. Isso não é assunto de formato.
 
 Receita não abre um décimo-terceiro tipo: **receita não vira tipo próprio porque o dado de criação passou a morar dentro do próprio `.gw.table`**, no ramo de criação (ver abaixo).
 
