@@ -23,7 +23,7 @@ Materializa GDD §6.3 ("mesmo tabuleiro decifra movimento de patrulhas... e prev
 ## 3. Mini-board holográfico (lookahead)
 
 - Ativar projeção mostra os próximos **K passos** de cada patrulha como rastro numerado (1, 2, 3, 5...).
-- **K (D1 canon 2026-06-03): K=2 base; K=3 via upgrade da Matriz Ortodôntica** (Pillar 3). K=2 no VS — simples, legível, prodígio de 11 anos. K=3 como recompensa de upgrade de hardware mid-game.
+- **K (D1 canon 2026-06-03): K=2 base; K=3 via upgrade da Matriz Ortodôntica** (Pillar 3). K=2 no VS: simples e legível. K=3 como recompensa de upgrade de hardware mid-game. A dificuldade segue o público de 14 anos: o puzzle pode pedir mais passos de previsão, ajustados no teste com jogadores (decisão do líder de 24/12/2026).
 - A projeção **não move o Gus**: é leitura. O movimento é input separado (verb "planejar a rota"). Isto separa cognitivamente leitura (Óculos) de ação (Tavus-Drive), Pillar 3.
 - Sem timer no planejamento (Pillar 1: sem twitch). A pressão é espacial/lógica, não de reflexo.
 
@@ -40,7 +40,7 @@ O VS entrega **só patrulha** (área-cidade canônica). Os outros tipos reusam o
 ## 5. Dificuldade e escalabilidade
 
 - **Eixo de complexidade:** (1) 1 patrulha → (2) 2 patrulhas independentes → (3) 2 patrulhas cujos ciclos se cruzam (janela de passagem curta) → (4) patrulha + hazard de cadência → (5) entidade que **reage** ao Gus (fase posterior; quebra determinismo puro com cuidado).
-- **Curva:** crescer por **adição de entidades e estreitamento de janela**, nunca por aumentar K exigido nem por velocidade. Mantém skill-floor baixo, skill-ceiling alto.
+- **Curva:** crescer por **adição de entidades, estreitamento de janela e mais passos de previsão**, estes ajustados no teste com jogadores, e nunca por velocidade. Mantém skill-floor baixo, skill-ceiling alto.
 - **No VS:** **nível 1-2** (1 patrulha de ensino → 1 puzzle real com 2 patrulhas e janela legível). 1 layout jogável (§8).
 
 ## 6. Distinção de combate (anti-sobreposição cognitiva)
@@ -85,7 +85,7 @@ Rota elegante (proposta do C-level de 22/12/2026, a ratificar pelo líder): espe
 
 ## 10. Restrições honradas
 
-Determinístico, sem RNG punitivo (Pillar 2). Sem twitch (Pillar 1: pressão é lógica). Hardware-triad presente (Pillar 3). Complexidade de 11 anos (K baixo, janelas legíveis, Pillar 4). Stealth aqui é **modo de puzzle pontual, não sistema obrigatório** (respeita corte GDD §9). No VS, caminho único (D4 canon 2026-06-03): todos N=3 testadores validam o Gambito-puzzle. Rota alternativa de combate no jogo final. Sem open-world. **"Sem crafting profundo" aqui descreve só este módulo de puzzle** (ele não usa crafting) — não é corte de escopo do jogo: o jogo TEM crafting, inclusive de cartas (ver `docs/design/gdd.md` §9 e `cartas-technomagik.md` §2.2-2.4).
+Determinístico, sem RNG punitivo (Pillar 2). Sem twitch (Pillar 1: pressão é lógica). Hardware-triad presente (Pillar 3). Dificuldade pelo público de 14 anos (janelas legíveis; o puzzle pode pedir mais passos de previsão, ajustados no teste com jogadores). Stealth aqui é **modo de puzzle pontual, não sistema obrigatório** (respeita corte GDD §9). No VS, caminho único (D4 canon 2026-06-03): todos N=3 testadores validam o Gambito-puzzle. Rota alternativa de combate no jogo final. Sem open-world. **"Sem crafting profundo" aqui descreve só este módulo de puzzle** (ele não usa crafting) — não é corte de escopo do jogo: o jogo TEM crafting, inclusive de cartas (ver `docs/design/gdd.md` §9 e `cartas-technomagik.md` §2.2-2.4).
 
 ## 11. Fronteira com a GW-38 (enigma versus vigilância)
 

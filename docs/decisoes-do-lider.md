@@ -4486,3 +4486,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - O golpe extra em turno seguinte não fura a proteção: uma carga vale um lançamento; o efeito que já entrou continua agindo.
 - Ratificou as duas decisões do CTO: nota de mapeamento para DOC-7b e VER-7, e a física da bateria em três tarefas (especificação, reindexação, números).
 - Decidiu: o líder.
+
+### 2026-12-24 16:21 -0300 | Fala do Estilhaçamento e nome Transbordamento
+- Fala aprovada: a do aposentado da mesa de dominó, na Praça do Compilador: "Aquilo de antigamente? Foi Estilhaçamento, rapaz, feito copo no chão! A história bonita é só pra ninguém fazer pergunta. Joga logo, que é sua vez!"
+- O nome Transbordamento existe dentro do mundo: personagens podem usá-lo. Sai a frase que dizia o contrário no documento da origem.
+- Decidiu: o líder.
