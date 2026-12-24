@@ -13,9 +13,20 @@ transition_result refuse(investigation_state state, refusal_reason reason) {
     return {std::move(state), {command_refused{reason}}};
 }
 
-bool already_recorded(const investigation_state &state, content::scannable_kind_id source) {
+bool already_recorded(const investigation_state &state, const clue_source &source) {
     return std::ranges::any_of(
-        state.record, [source](const clue_entry &entry) { return entry.source == source; });
+        state.record, [&source](const clue_entry &entry) { return entry.source == source; });
+}
+
+// The first time a source with clues is seen, it adds one line and one clue_recorded. Any
+// later time, it only observes: the record never repeats a line (T3).
+void record_clues_once(transition_result &result, const clue_source &source,
+                       const std::vector<content::clue_datum> &clues) {
+    if (clues.empty() || already_recorded(result.state, source)) {
+        return;
+    }
+    result.state.record.push_back(clue_entry{source, clues});
+    result.events.push_back(clue_recorded{source});
 }
 
 transition_result handle(investigation_state state, const read_object &command,
@@ -28,11 +39,7 @@ transition_result handle(investigation_state state, const read_object &command,
     transition_result result{
         std::move(state),
         {object_observed{command.kind, kind.interactive, kind.silhouette, kind.state}}};
-    if (kind.clues.empty() || already_recorded(result.state, command.kind)) {
-        return result;
-    }
-    result.state.record.push_back(clue_entry{command.kind, kind.clues});
-    result.events.push_back(clue_recorded{command.kind});
+    record_clues_once(result, clue_source{command.kind}, kind.clues);
     return result;
 }
 
@@ -51,6 +58,17 @@ transition_result handle(investigation_state state, const submit_answer &command
     }
     state.solved_deductions.insert(command.deduction);
     return {std::move(state), {deduction_solved{command.deduction}}};
+}
+
+transition_result handle(investigation_state state, const test_card &command,
+                         const content::investigation_catalog &catalog) {
+    const auto found = catalog.card_tests.find(command.card);
+    if (found == catalog.card_tests.end()) {
+        return refuse(std::move(state), refusal_reason::unknown_card);
+    }
+    transition_result result{std::move(state), {card_tested{command.card}}};
+    record_clues_once(result, clue_source{command.card}, found->second.clues);
+    return result;
 }
 
 } // namespace

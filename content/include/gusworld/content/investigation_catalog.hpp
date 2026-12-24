@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 #pragma once
 
+#include <gusworld/content/card_test.hpp>
 #include <gusworld/content/deduction.hpp>
 #include <gusworld/content/scannable_kind.hpp>
 
@@ -15,6 +16,7 @@ namespace gusworld::content {
 struct investigation_catalog {
     std::map<scannable_kind_id, scannable_kind> kinds;
     std::map<deduction_id, deduction> deductions;
+    std::map<card_id, card_test> card_tests;
 };
 
 } // namespace gusworld::content

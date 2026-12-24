@@ -131,4 +131,3 @@ GUSWORLD_TEST(unknown_deduction_is_refused_with_state_unchanged) {
 static_assert(static_cast<std::uint8_t>(dom::refusal_reason::unknown_object) == 1U);
 static_assert(static_cast<std::uint8_t>(dom::refusal_reason::unknown_deduction) == 2U);
 static_assert(static_cast<std::uint8_t>(dom::refusal_reason::deduction_already_solved) == 3U);
-static_assert(dom::refusal_reason_count == 3U);

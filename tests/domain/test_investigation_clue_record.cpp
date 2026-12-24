@@ -76,8 +76,8 @@ GUSWORLD_TEST(reading_records_each_kind_once_in_first_reading_order) {
     auto third = dom::apply_command(std::move(second.state), dom::read_object{kind_id(1)}, catalog);
 
     GUSWORLD_CHECK(third.state.record.size() == 2U);
-    GUSWORLD_CHECK(third.state.record[0].source == kind_id(1));
-    GUSWORLD_CHECK(third.state.record[1].source == kind_id(2));
+    GUSWORLD_CHECK(third.state.record[0].source == dom::clue_source{kind_id(1)});
+    GUSWORLD_CHECK(third.state.record[1].source == dom::clue_source{kind_id(2)});
     GUSWORLD_CHECK(count_clue_recorded(first.events) + count_clue_recorded(second.events) +
                        count_clue_recorded(third.events) ==
                    2U);

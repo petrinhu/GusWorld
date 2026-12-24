@@ -2,9 +2,11 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 #pragma once
 
+#include <gusworld/content/card_id.hpp>
 #include <gusworld/content/object_state_id.hpp>
 #include <gusworld/content/scannable_kind.hpp>
 #include <gusworld/content/silhouette_id.hpp>
+#include <gusworld/domain/clue_entry.hpp>
 
 #include <cstddef>
 #include <cstdint>
@@ -18,9 +20,10 @@ enum class refusal_reason : std::uint8_t {
     unknown_object = 1,
     unknown_deduction = 2,
     deduction_already_solved = 3,
+    unknown_card = 4,
 };
 
-inline constexpr std::size_t refusal_reason_count = 3;
+inline constexpr std::size_t refusal_reason_count = 4;
 
 // The scan shows what the catalog declares for the kind: interactive, silhouette and state.
 struct object_observed {
@@ -39,7 +42,7 @@ struct command_refused {
 
 // The first reading of a kind with clues adds one line to the record.
 struct clue_recorded {
-    content::scannable_kind_id source;
+    clue_source source;
     friend bool operator==(const clue_recorded &, const clue_recorded &) = default;
 };
 
@@ -56,7 +59,13 @@ struct answer_rejected {
     friend bool operator==(const answer_rejected &, const answer_rejected &) = default;
 };
 
+// The card was tested. It says nothing about the result beyond the record line it may add.
+struct card_tested {
+    content::card_id card;
+    friend bool operator==(const card_tested &, const card_tested &) = default;
+};
+
 using investigation_event = std::variant<object_observed, command_refused, clue_recorded,
-                                         deduction_solved, answer_rejected>;
+                                         deduction_solved, answer_rejected, card_tested>;
 
 } // namespace gusworld::domain
