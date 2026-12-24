@@ -1,6 +1,6 @@
 # Pipeline: Da Ideia ao Release 1.0 do GusWorld
 
-> Fases do pipeline aplicáveis a um **jogo FOSS single-player offline** (LEI ZERO do `GODS_LAWS.md`: liga só em GlintFx e no sistema operacional). Sem backend, sem API, sem mobile, sem conta de usuário, sem monetização. Quem lidera cada fase está na tabela única do `ORG.md`, seção 4. Hub: `Standards.md`.
+> Fases do pipeline aplicáveis a um **jogo FOSS single-player offline** (LEI ZERO do `GODS_LAWS.md`: liga só em GlintFx e no sistema operacional). Sem backend, sem API e sem mobile; o jogo não tem conta própria. O jogo é grátis sempre, em todo lugar, sem conteúdo adicional à venda (decisão do líder de 23/12/2026, `docs/decisoes-do-lider.md`; GW-29, `C-14`). Quem lidera cada fase está na tabela única do `ORG.md`, seção 4. Hub: `Standards.md`.
 
 ---
 
@@ -101,7 +101,7 @@ Substitui "Segurança e Compliance" genérico: não há LGPD/GDPR/HIPAA aplicáv
 
 ## Fase 9: Beta
 
-Playtesting interno (o próprio líder e, quando aplicável, o filho dele como "Gus Dragon", GW-16) substitui o beta fechado de usuários externos. Feedback do Gus Dragon chega pelo bus (GW-07), nunca por canal de suporte comercial.
+O teste em família substitui o beta fechado de usuários externos: três testadores da família jogam a missão de abertura em qualidade final, cada um sozinho e sem ajuda (decisão do líder de 07/12/2026, `docs/design/primeira-fatia-jogavel.md`). Feedback do Gus Dragon chega pelo bus (GW-07), nunca por canal de suporte comercial. Depois do teste em família e dos consertos, a missão de abertura vira a demonstração pública e grátis descrita na Fase 10 (decisão do líder de 23/12/2026).
 
 **Documentação para o jogador:** `README` com a ressalva de uso offline (GW-08), changelog público por release (GW-23).
 
@@ -109,7 +109,19 @@ Playtesting interno (o próprio líder e, quando aplicável, o filho dele como "
 
 ## Fase 10: Comunidade
 
-Substitui GTM comercial: sem pricing, sem funil pago, sem ASO. O que existe é comunicação simples de projeto FOSS (release notes no GitHub, resposta a issue) e o pipe de ideia do Gus Dragon (GW-07: absorver, ack automático, discutir viabilidade com o líder, postar resultado honesto, arquivar).
+Substitui o GTM comercial: sem preço, sem funil pago e sem ASO. O jogo é grátis sempre, em todo lugar, e o alcance vem da comunidade, da imprensa e do site, não da vitrine da loja. Continuam as release notes por versão (GW-23), a resposta a issue e o pipe de ideia do Gus Dragon (GW-07: absorver, ack automático, discutir viabilidade com o líder, postar resultado honesto, arquivar). Valem as decisões do líder de 23/12/2026, nas entradas "Dinheiro e lançamento", "Regras da casa e idade 14" e "Jurídico" de `docs/decisoes-do-lider.md`:
+
+- **Duas portas, e só duas.** A Steam, para o jogador comum, e o download direto na página de versões do projeto, com o botão no site, para quem não quer loja nem conta. As duas saem no mesmo dia, com o mesmo jogo; a versão direta só não fala com a loja. A versão da Steam fala com a loja por uma ponte separada, um programa fora do jogo e do GlintFx que só existe no pacote da loja. Outra porta só entra depois da primeira versão completa, uma de cada vez.
+- **Marca antes da página.** O pedido de registro da marca sai antes de a página da loja ir ao ar, com busca de nomes parecidos antes do pedido.
+- **Página da loja.** Abre só depois que a missão de abertura for aceita pelos três testadores, no dia da demonstração, como página "em breve" e com capturas reais do jogo. Nela não entram: nome de jogo ou de personagem alheio, que também fica fora das conquistas e da divulgação; número de horas de campanha antes de haver cena jogável que o meça (GW-29, `C-15`); promessa de que o save é impossível de editar (GW-25). A loja proíbe endereço de fora e código para a câmera do celular no texto e nas imagens da página: o endereço do site e o de rede social vão só nos campos próprios da página, e o botão de doação nunca entra nela.
+- **Demonstração.** Depois do teste em família e dos consertos, a missão de abertura sai como demonstração grátis, em português e em inglês, na página da loja e no download direto. No dia dela, a página abre, o site ganha o botão de baixar e a imprensa é procurada pela primeira vez. Cada publicação pede o aval do líder (`DEPLOY_CHECKLIST.md`).
+- **Público.** Dois públicos nomeados, nesta ordem: adolescentes e adultos que gostam de luta por turnos com cartas e de enigma de lógica, em especial quem programa; e pais e filhos de 14 anos ou mais que jogam juntos. A página nunca diz "para crianças". A mensagem central é uma só: aqui pensar vence força, e magia é código. A classificação do jogo é de 14 anos.
+- **O filho do líder.** Na divulgação ele aparece só nos créditos, pelo apelido (GW-16). Nenhuma peça usa a história de pai e filho como chamada: nada de foto, voz, idade, entrevista ou vídeo dele, na loja, no site, em rede social ou com jornalista. Uma frase do líder fica pronta para quando perguntarem.
+- **Inteligência artificial.** O projeto diz primeiro e com clareza, num parágrafo curto e igual na loja, no site e no `README.md`: o que foi gerado, o que foi feito à mão por cima, que nada é gerado enquanto se joga e que o jogo é grátis e de código aberto. As imagens da página saem de capturas do jogo, não de ilustração gerada à parte.
+- **Doação.** As regras do botão de doação e o destino do dinheiro estão na folha de custos (`docs/folha-de-custos.md`).
+- **Divulgação.** Três canais até a versão completa, e só três: o site, que é a casa; a página da loja e as notícias dela; e uma publicação por marco em dois lugares, uma comunidade brasileira de quem faz jogos e uma comunidade internacional de jogos em Linux e de código aberto. A imprensa é procurada duas vezes, na demonstração e na versão completa, com uma página de material pronta: marca, cinco capturas, um parágrafo e fatos. A aposta a testar é que o primeiro público vem do mundo Linux e de código aberto. A medida é o tamanho da lista de interesse (quem marcou o jogo na loja para ser avisado) e o número de downloads da demonstração, lidos no painel da loja uma vez por mês; a meta numérica só é fixada depois do primeiro mês.
+- **Conquistas na Steam.** O que a loja mostra das conquistas, como a porcentagem dos jogadores que tem cada uma, é da loja; o jogo em si nunca compara ninguém e não tem placar nem ranking entre jogadores (GW-29, `C-08`). Conquista falsificada na loja é aceita como em qualquer jogo sem servidor, e ninguém constrói defesa para isso.
+- **Console portátil da loja.** O projeto não pede avaliação, não promete nada na página e não muda o jogo por causa disso nesta fase (GW-29, `C-10`). Se a loja avaliar por conta própria, o resultado fica como vier.
 
 ---
 
@@ -117,7 +129,17 @@ Substitui GTM comercial: sem pricing, sem funil pago, sem ASO. O que existe é c
 
 **Versionamento:** `vA.B.C.D`, mesma convenção do GlintFx (GW-23). Tag e release exigem aval explícito do líder no contexto, sempre (GW-23).
 
-Detalhe completo do checklist de release irreversível em `DEPLOY_CHECKLIST.md`.
+**Ordem dos portões do lançamento** (decisão do líder de 23/12/2026, entrada "Dinheiro e lançamento, itens 10 a 13"). Nenhum portão tem data, e cada um só abre quando o anterior fecha. Cada portão vira item da tabela de pendências (`TODO.md`), que é onde se acompanha o andamento.
+
+1. As respostas do líder às revisões de 23/12/2026 e os itens jurídicos que ficaram abertos.
+2. A folha de idade e o pedido de marca.
+3. A missão de abertura aceita pelos três testadores.
+4. O cadastro na loja e a taxa.
+5. No mesmo dia: a página "em breve", a demonstração, o site no ar e o botão de doação.
+6. O conteúdo completo nos dois idiomas (GW-29, `C-09`).
+7. A versão completa, com o aval do líder.
+
+Detalhe completo do checklist de release irreversível em `DEPLOY_CHECKLIST.md`; o custo de cada portão está em `docs/folha-de-custos.md`.
 
 ---
 

@@ -1,6 +1,6 @@
 # DEPLOY_CHECKLIST.md - Checklist de Release Irreversível do GusWorld
 
-> **Não há banco de dados, servidor, ambiente de produção, blue-green ou canary neste projeto.** LEI ZERO do `GODS_LAWS.md`: o jogo liga só no GlintFx e no sistema operacional, e roda inteiro na máquina do jogador. O que é **irreversível** aqui é **publicar**: criar tag, publicar release pública, ou quebrar compatibilidade de save. Este checklist substitui o deploy de serviço web pelo equivalente real deste projeto. Hub: `Standards.md`.
+> **Não há banco de dados, servidor, ambiente de produção, blue-green ou canary neste projeto.** LEI ZERO do `GODS_LAWS.md`: o jogo liga só no GlintFx e no sistema operacional, e roda inteiro na máquina do jogador. O que é **irreversível** aqui é **publicar** (criar tag, publicar release pública, abrir a página da loja, publicar a demonstração), **pagar** a taxa da loja, que não tem reembolso, ou quebrar compatibilidade de save. Este checklist substitui o deploy de serviço web pelo equivalente real deste projeto. Hub: `Standards.md`.
 
 > Antes de executar qualquer operação marcada como irreversível, percorra **todos** os itens abaixo.
 
@@ -11,6 +11,8 @@
 - Quebra de compatibilidade de save sentida pelo jogador (sobe o componente **A** da versão, GW-23)
 - Mudança no formato do envelope binário de save, configuração, mapa ou catálogo (GW-25) sem caminho de migração
 - Criação de tag e publicação de release pública
+- Cadastro na loja e pagamento da taxa da loja, que não tem reembolso; o gasto é do líder, no momento dele (GW-11), e o valor está em `docs/folha-de-custos.md`
+- Abertura da página da loja e publicação da demonstração, no mesmo dia, só depois de a missão de abertura ser aceita pelos três testadores (decisão do líder de 23/12/2026)
 - Merge em `main`, push ao remoto público, ou qualquer ação visível em remoto: exige **autorização explícita do líder naquele contexto**, sempre - aprovação anterior não vale para sempre
 
 ---

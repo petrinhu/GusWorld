@@ -272,17 +272,18 @@ mas é assunto de `D10`/`D17`/catálogo, não deste contrato de formato).
 
 ### 7.2 Objeto interativo
 
-- **Identidade.** O objeto leva no canal de propriedades do mapa (§2.4) uma chave de tipo e um id estável, único dentro do mapa. O canal existe em mapa, objeto e marcador, nunca em célula.
+- **Identidade.** Para a identidade, o objeto leva no canal de propriedades do mapa (§2.4) só a chave de tipo. O id estável é o nativo do GlintFx: o UUID do objeto e o id do marcador; o jogo não cria id próprio (decisão do líder de 23/12/2026, `docs/decisoes-do-lider.md`, entrada "Mini-mapa, id no mapa, parede falsa e modo sem pressa"). O canal existe em mapa, objeto e marcador, nunca em célula.
 - **Quem nomeia.** O contrato do GlintFx diz que a lib guarda e devolve os bytes sem interpretar (§2.4). Os nomes das chaves e o conteúdo dos bytes são nossos. O contrato não fixa nome de chave.
-- **Gatilho.** O volume com `sensor` notifica a sobreposição sem bloquear (§2.1). O comando tipado de interagir recebe o alvo pelo id. Como o evento de sobreposição chega de GlintFx até `present/` não está especificado no contrato: `em aberto no contrato do GlintFx`, e vira pedido ao GlintFx se for preciso.
-- **Estado.** O estado do objeto mora no save, chaveado pelo UUID do mapa (§2.3) e pelo id do objeto. O arquivo de mapa não guarda estado de jogador.
+- **Gatilho.** O volume com `sensor` notifica a sobreposição sem bloquear (§2.1). O comando tipado de interagir recebe o alvo pelo id nativo. Como o evento de sobreposição chega de GlintFx até `present/` não está especificado no contrato: `em aberto no contrato do GlintFx`, e vira pedido ao GlintFx se for preciso.
+- **Estado.** O estado do objeto mora no save, chaveado pelo UUID do mapa (§2.3) e pelo id nativo do objeto. O arquivo de mapa não guarda estado de jogador.
 - **Encadeamento.** Uma alavanca que abre uma porta é dado, sem script. A decisão do CTO não diz em qual campo esse vínculo mora: a definir em `D10`.
+- **Parede falsa.** É parede que abre uma sala escondida no mesmo mapa (decisão do líder de 23/12/2026, entrada "Mini-mapa, id no mapa, parede falsa e modo sem pressa").
 - **Realce.** O realce de interativo é uniforme para todo elemento de um enigma. Ele nunca é filtrado pelo acerto e não aponta a resposta (GW-38). Tem teste permanente. O realce é apresentação, portanto vive em `present/`.
 
 ### 7.3 Spawn e inimigo derrotado
 
 - O spawn é marcador (§2.4) cujo valor aponta para o id do inimigo.
-- Inimigo derrotado é estado do save, chaveado pelo UUID do mapa e pelo id, a mesma chave da seção 7.2.
+- Inimigo derrotado é estado do save, chaveado pelo UUID do mapa e pelo id nativo, a mesma chave da seção 7.2.
 
 ### 7.4 Teleporte e ponto de save
 
@@ -294,6 +295,7 @@ mas é assunto de `D10`/`D17`/catálogo, não deste contrato de formato).
 
 - Forma do evento de sobreposição até `present/`: `em aberto no contrato do GlintFx`.
 - Campo de nome de marcador: `em aberto no contrato do GlintFx`.
+- Id nativo do objeto e do marcador, que a seção 7.2 usa: os pontos congelados do §2 não o fixam, e o UUID de instância aparece só no item revisável do §4; `em aberto no contrato do GlintFx`.
 - Onde mora o encadeamento de alavanca e porta: a definir em `D10`.
 
 ### 7.6 Conflitos registrados
