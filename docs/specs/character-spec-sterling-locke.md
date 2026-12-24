@@ -12,7 +12,7 @@
 - **Rosto:** perfeitamente simétrico, queixo poligonal pronunciado, expressão aristocrática de desprezo calculado.
 - **Paleta monocromática corporativa:** preto-graphene polido, branco-estéril fosco, cromo espelhado. Alta reflexividade metálica nas seções de armadura.
 - **Indumentária:** sobretudo monolítico rígido (armadura geométrica cônica até o solo, sem dobras orgânicas, só vincos mecânicos precisos).
-- **Acessório-assinatura:** monóculo ocular criptográfico no olho esquerdo, sub-divisões concêntricas douradas, linha de laser vermelho emissivo (`#FF0000` — única ocorrência desse vermelho saturado fora de zonas de anomalia/Patch-Zero).
+- **Acessório-assinatura:** monóculo ocular criptográfico no olho esquerdo, sub-divisões concêntricas douradas, linha de laser emissivo no vermelho do erro (`#F43F5E`, frio e rosado; os dois vermelhos do jogo estão em `docs/art/style-guide.md` §4.6).
 - **Etimologia:** Sterling (estrela > moeda > padrão de pureza indestrutível) + Locke (fechadura, criptografia, confinamento). Sonoridade ríspida monossilábica deliberada — contraste com "Gus Vector Tavus Vance" (musical, vetorial).
 - **Arco filosófico:** vilão puro (sem redenção — confirmado P4). Espelho filosófico do Gus (ambos lógicos), não etário ou peer-mirror. Vê natureza como "erro de sintaxe que precisa ser trancado" e monetizado.
 - **4º elemento proprietário:** Locke Core (implante neural cortical) + Rede Distribuída (enxame proxies/drones na cidade). Vantagem técnica que Gus NÃO terá nem copiará.
@@ -23,8 +23,8 @@
 ## Pendências — spec 2D detalhada (decisão do líder)
 
 - Resolução de sprite: DECIDIDO em 30/08/2026 — canônico **180×180** (ver `docs/art/style-guide.md` §8).
-- Profundidade de paleta: DECIDIDO em 30/08/2026 — paleta enxuta, junto do resto do elenco (só o Gus tem paleta rica); número exato não medido nesta decisão, ver `docs/art/style-guide.md` §9.
-- Nº de frames/direções de sprite: não definidos, ver `docs/art/style-guide.md`.
+- Profundidade de paleta: DECIDIDO em 23/12/2026 — uma técnica só para todo o elenco, cor chapada com contorno, com o teto de cores de `docs/art/style-guide.md` §9.
+- Nº de desenhos e direções de sprite: o número de desenhos por papel segue a escada enxuta de `docs/design/mecanicas/animation-plan.md` (decisão do líder de 23/12/2026); as direções são as quatro cardeais, cada uma desenhada, sem espelhar (GW-26).
 - Prompt PixelLab: não definido.
 - Como manter a "quebra deliberada do cômico SD" (que dependia de silhueta 3D angular) legível em pixel-art de baixa resolução: pendente — provavelmente o ponto mais sensível de tradução 3D→2D deste elenco, por ser central à ameaça do antagonista.
 

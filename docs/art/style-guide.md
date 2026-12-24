@@ -2,7 +2,7 @@
 
 **Visual vigente: 2D pixel-art via PixelLab** (pivô 3D→2D, ver CLAUDE.md).
 
-> As diretrizes de ARTE deste doc que são **agnósticas de dimensão** (paleta, HSL, shape language, color script, semiótica de silhueta) continuam canônicas. Duas peças da spec 2D detalhada já foram decididas pelo líder em 30/08/2026 — o **tamanho canônico do sprite** (§8) e a **profundidade de paleta por personagem** (§9). O restante da spec 2D (nº de frames/direções, orçamento de créditos PixelLab) segue **decisão pendente do criador supremo** — não foi inventada nesta atualização.
+> As diretrizes de ARTE deste doc que são **agnósticas de dimensão** (paleta, HSL, shape language, color script, semiótica de silhueta) continuam canônicas. Peças da spec 2D detalhada já decididas pelo líder: o **tamanho canônico do sprite** (§8, 30/08/2026), a **tela-base de 1920x1080** (§8, 23/12/2026), **uma técnica só para todo o elenco** (§9, 23/12/2026), o **número de desenhos por papel** (a escada enxuta de `docs/design/mecanicas/animation-plan.md`, 23/12/2026) e as **quatro direções** (GW-26). O orçamento de créditos PixelLab segue **decisão pendente do criador supremo**.
 
 Solo G1 indie, engine própria C++23 sobre GlintFx, **2D pixel-art estilizado via pipeline PixelLab** (não mais 3D). Documento vivo. Toda decisão visual valida contra `docs/design/pillars.md`.
 
@@ -14,28 +14,29 @@ Solo G1 indie, engine própria C++23 sobre GlintFx, **2D pixel-art estilizado vi
 
 ## 1. Vision statement
 
-GusWorld é **pixel-art estilizado** (pipeline PixelLab): silhuetas legíveis em poucos pixels, paleta restrita deliberada, cor saturada como foco de leitura. Duas paletas opostas (cidade neon ciano/magenta × floresta biolúmen verde/violeta) que nunca se misturam por preguiça — essa regra continua valendo em pixel art tanto quanto valia em 3D. O protagonista é o único ponto quente em paisagens frias.
+GusWorld é **pixel-art estilizado** (pipeline PixelLab): silhuetas legíveis em poucos pixels, paleta restrita deliberada, cor saturada como foco de leitura. Duas paletas opostas (cidade neon ciano/magenta × floresta biolúmen verde/violeta) que nunca se misturam por preguiça — essa regra continua valendo em pixel art tanto quanto valia em 3D. O laranja vivo do cabelo do Gus é só dele: nenhum cenário nem outro personagem usa essa faixa, e o cenário quente usa ferrugem escura e âmbar apagado (§4.3).
 
 ## 2. Referências canônicas
 
+Três âncoras de pixel art, por decisão do líder de 23/12/2026, por `AskUserQuestion`, verbatim *"Trocar (Recomendado)"*:
+
 | Ref | Por que importa |
 |---|---|
-| **Sea of Stars** (Sabotage, 2023) | Pipeline solo-ish: 2D pré-renderizado com 3D leve; readability cinematográfica em ângulo fixo-ish |
-| **Sable** (Shedworks, 2021) | Toon shader plano + outline ink + paleta limitada; prova que low-poly + flat color = AAA visual com solo team |
-| **Death's Door** (Acid Nerve, 2021) | 3/4 view com câmera fixa-rotacional; silhueta forte; mood gótico funcional com low-poly |
-| **Hyper Light Drifter** (Heart Machine, 2016) | Paleta restrita + neon accent + ambient fog; combat readability mesmo com cena densa |
-| **Tunic** (Andrew Shouldice, 2022) | Isometric-ish low-poly fofo + dungeon sombria; contraste tonal entre overworld e zona perigosa |
-| **The Last Night** (mockup) | Ciber-gótico neon noir; referência de city palette, NÃO de execução |
+| **CrossCode** (Radical Fish Games, 2018) | Grade quadrada vista de cima, ficção científica, muita coisa na tela e tudo legível |
+| **Eastward** (Pixpil, 2021) | Cidade decadente, com luz e cor fortes sobre desenho de pontos |
+| **Sea of Stars** (Sabotage Studio, 2023) | Cor e luz mudando por área |
+
+**Hyper Light Drifter** (Heart Machine, 2016) fica só como referência de paleta com neon.
 
 Anti-ref: Genshin (PBR + anime AAA, fora de orçamento); Octopath Traveler (HD-2D — sprites 2D compostos sobre ambiente 3D, com câmera de profundidade variável e desfoque tipo diorama/tilt-shift pra dar sensação de espaço). GusWorld não tem ambiente 3D em runtime, e a câmera é 3/4 fixa, sem giro nem órbita, sobre grade quadrada sem eixo de altura — não há profundidade nem plano de foco variável para esse efeito operar. (Decisão do líder, 06/09/2026.)
 
 ## 3. Pillars visuais
 
-1. **Cel-shading + outline.** — **Pendência de spec 2D.** A descrição original é 3D-específica (toon shading em bandas, outline inverted-hull, normal map em indumentária). Aguarda decisão: como shading/outline funcionam em pixel-art (o próprio PixelLab já resolve boa parte disso automaticamente — estilo de dithering, contorno, nº de tons por sprite é o que falta decidir).
+1. **Cor chapada + contorno.** Uma técnica só para todo o elenco, o Gus incluído: cor chapada com contorno e teto de cores por personagem (§9), sem segundo desenho por imagem para a luz (§5) (decisões do líder de 23/12/2026). Segue pendente o estilo de dithering.
 2. **Proporção SD 1:1:1 com extremidades ectomorfas.** — **Pendência de spec 2D.** O conceito de proporção "chibi/SD, cabeça grande, extremidades esguias, NÃO chibi inflado" é agnóstico de dimensão e continua valendo como diretriz de silhueta — mas a formulação exata em pixels (altura do sprite, proporção cabeça/corpo em pixel-grid) é decisão pendente.
 3. **Silhueta primeiro.** Cada personagem/inimigo passa silhouette test antes de detalhe. (Método de teste em 2D — quantos ângulos/direções — ver §7, também pendente na parte de execução.)
 4. **Duas paletas, zero ambiguidade.** Cidade e Selve são personagens opostos. Transição é set-piece. Vigente, agnóstico.
-5. **Protagonista é foco saturado.** Gus carrega o único laranja vibrante (`#FF6B1A`); cenário é tudo frio. Vigente, agnóstico.
+5. **Protagonista é foco saturado.** Gus carrega o único laranja vivo (`#FF6B1A`), numa faixa reservada a ele (§4.3); o cenário quente usa ferrugem escura e âmbar apagado. Vigente, agnóstico.
 6. **UI rúnica diegética.** HUD/menus são projeções dos óculos táticos — não overlay 2D abstrato. Vigente (a UI é co-own com `ux-ui-designer` via glintfx).
 
 ## 4. Paletas
@@ -73,7 +74,7 @@ Biolúmen vegetal, fractais visíveis, gótico-matemático. **Verde-azulado domi
 | Neutral cold | `#4A5D58` | 165° 11% 33% | Pedra, casca seca |
 | Biolumen green | `#34D399` | 158° 64% 52% | Fungo, seiva, sinal vivo |
 | Biolumen violet | `#A78BFA` | 254° 92% 76% | Esporo, fauna noctívaga |
-| Anomaly red | `#F43F5E` | 350° 89% 60% | Vírus, bug, corrupção |
+| Anomaly red | `#F43F5E` | 350° 89% 60% | Vírus, bug, corrupção: o vermelho do erro (§4.6) |
 | Fractal cyan | `#67E8F9` | 187° 92% 69% | Padrão matemático revelado |
 
 **Contraste medido (WCAG 2.1, 23/12/2026):** Anomaly red × BG mid = 3,9:1, que serve só a texto grande e ícone; texto comum em Anomaly red vai sobre o BG deep da Selve (5,1:1). Biolumen green é o "neon ciano da Selve" — equivalente funcional, paleta oposta.
@@ -82,14 +83,14 @@ Biolúmen vegetal, fractais visíveis, gótico-matemático. **Verde-azulado domi
 
 | Slot | Hex | Uso |
 |---|---|---|
-| Cabelo ruivo | `#FF6B1A` | Único laranja saturado no jogo. Sempre destaque. |
+| Cabelo ruivo | `#FF6B1A` | Laranja vivo reservado ao Gus: nenhum cenário nem outro personagem usa a faixa dele. Sempre destaque. |
 | Pele alva | `#F5E6D8` | Quase off-white quente |
 | Aparelho dental | `#C0D8E8` | Grafeno-tântalo, levemente azulado |
 | Óculos lentes | `#22D3EE` | Lentes ativas (mesmo cyan da cidade — link visual ao "modo scan") |
 | Roupa principal | `#2B3A55` | Azul-escuro pra contraste com cabelo |
 | Tavus-Drive glow | `#A78BFA` | Violeta — link visual à magia/Selve |
 
-**Regra-ouro:** Gus é o único objeto da cena com **laranja vibrante** + **dois neons simultâneos** (cyan óculos + violeta drive). Inimigos podem ter UM neon. Cenário tem zero.
+**Regra-ouro:** Gus é o único objeto da cena com **laranja vivo** na faixa do cabelo + **dois neons simultâneos** (cyan óculos + violeta drive). Inimigos podem ter UM neon. O cenário não usa a faixa do laranja do Gus, e o cenário quente usa ferrugem escura e âmbar apagado (decisão do líder de 23/12/2026). **Pendência:** os limites da faixa reservada ainda não foram fixados.
 
 ### 4.4 Regra de mistura entre famílias (reescreve a regra de não misturar)
 
@@ -119,9 +120,22 @@ A regra antiga, "cidade e Selve nunca se misturam até o ato 3", sai desta seç�
 
 **Conflito aberto (não resolvido aqui):** o ato 3 do color script (§6) pede mistura deliberada de cidade e Selve nas Catedrais de Silício, e `docs/design/pillars.md` Pillar 5 (linha 185) chama o cenário 8 de clímax do ato 3, com exterior híbrido de cidade e Selve; a §4.4 põe o clímax final na Selve Profunda e reprova mistura fora da fronteira e desse clímax. Decisão pendente do líder.
 
+### 4.6 Os dois vermelhos
+
+Decisão do líder de 23/12/2026: o jogo tem dois vermelhos, cada um com nome e papel, e nunca um no papel do outro.
+
+| Vermelho | Tom | Papel |
+|---|---|---|
+| Vermelho do dragão | quente, cor de brasa, vizinho do laranja do Gus | a marca do dragão e o dragão dentro do jogo |
+| Vermelho do erro | frio e rosado: o Anomaly red `#F43F5E` (§4.2) | erro, anomalia, vírus e corrupção, e o laser do vilão |
+
+A marca muda pouco de tom. **Pendência:** o hex do vermelho do dragão ainda não foi escolhido.
+
 ## 5. Lighting bible
 
-**Pendência de spec 2D:** como o jogo comunica "mood" por cena em pixel art — paleta-por-hora-do-dia? overlay de cor no glintfx (screen-space tint)? sprite variants pré-pintados por bioma? Decisão do líder, não assumida aqui. O **mapa emocional por ato** (§6, abaixo) continua vigente independente da resposta técnica.
+**Quem ilumina é o GlintFx (decisão do líder de 23/12/2026).** A luz sai do motor, em tempo de execução, sobre a imagem comum: nenhuma imagem leva segundo desenho para a luz, como mapa de relevo (normal map), e a arte não depende de desenho novo para a luz funcionar. A sombra no chão e a luz com volume sobre o sprite estão na §13.
+
+**Pendência de spec 2D:** como o jogo comunica "mood" por cena com essa luz — paleta por hora do dia? tom de cor do GlintFx sobre a cena? Decisão do líder, não assumida aqui. O **mapa emocional por ato** (§6, abaixo) continua vigente independente da resposta técnica.
 
 ## 6. Color script (3 atos)
 
@@ -144,18 +158,23 @@ Vigente, agnóstico de dimensão.
 - **Inimigos Selve:** fractal/orgânico, ramificação em razão recorrente visível. Curvas com pontas (cipó + espinho). Vigente.
 - **NPCs amigáveis:** silhueta arredondada, simetria estável. Quadrado/círculo dominante. Vigente.
 - **Figure/ground:** char sempre 2+ steps de value acima ou abaixo do BG imediato. Sem char ocupando o midtone do bioma. Vigente.
+- **Regra de chão (decisão do líder de 23/12/2026):** onde se anda, o chão usa o tom médio ou claro da área; o escuro profundo fica para parede, vão e fundo. Somada à sombra do motor nos pés, separa o corpo do personagem sem mexer em personagem. **Pendência:** quais tons de cada área contam como médio ou claro sai de amostras por área, validadas pelo `accessibility-specialist`.
 
 ## 8. Target poly budget
 
 **Resolução do sprite: DECIDIDO em 30/08/2026, pelo líder, por `AskUserQuestion`.** Tamanho canônico **180×180 para todo o elenco**, sem diferenciação por tier (hero/NPC/inimigo/boss/prop compartilham a mesma resolução lógica). Verbatim dele: *"todos 180, mas deixa para mudar o tamanho no glintfx, com o motor grafico, nao precisa regenerar"*. Os assets que hoje estão em 256×256 no disco (o Gus e parte do elenco, ver `docs/art/sprites-inventory.md`) **não são regerados**: o ajuste de tamanho é responsabilidade da camada de apresentação, em tempo de execução, pelo motor gráfico do GlintFx — não do pipeline de geração PixelLab. Isto abre uma exigência nova ao GlintFx, registrada no `TODO.md` (item `P4`); o pedido só vai ao bus quando `present/` esbarrar de fato na falta (GW-07).
 
-**Pendência de spec 2D, ainda em aberto:** nº de frames por animação e tamanho de atlas/spritesheet; orçamento de créditos PixelLab por asset. Decisão do líder, não assumida aqui.
+**Tela-base: DECIDIDO em 23/12/2026, pelo líder, por `AskUserQuestion`, verbatim *"1920x1080"*.** A tela-base do jogo é **1920x1080**, e o sprite segue em 180×180. Em monitor do tamanho da tela-base ou maior, o jogo usa o maior múltiplo inteiro que cabe, centrado, com moldura desenhada no tema, e oferece a opção de esticar para preencher (regra das telas em `docs/design/mecanicas/battle-screen.md`, D1). O tamanho da letra nessa tela está em `docs/design/pillars.md` (Pilar 4, seção "Acessibilidade").
+
+**Número de desenhos por papel:** a escada enxuta de `docs/design/mecanicas/animation-plan.md` (decisão do líder de 23/12/2026).
+
+**Pendência de spec 2D, ainda em aberto:** tamanho de atlas/spritesheet; orçamento de créditos PixelLab por asset. Decisão do líder, não assumida aqui.
 
 ## 9. Texture strategy
 
-**Profundidade de paleta por personagem: DECIDIDO em 30/08/2026, pelo líder, por `AskUserQuestion`.** Dois regimes, por decisão e não por acidente: o **protagonista (Gus) usa cor plena / paleta rica**; o **restante do elenco usa paleta enxuta**. É hierarquia visual intencional — o protagonista está sempre em tela, e carrega o peso de leitura que os companheiros não precisam carregar. Estado atual medido (via `identify`, 30/08/2026): Gus **12.987 cores únicas**, classificado `TrueColorAlpha`; Bento **58**, Iara **23**, Jaci **29**, Linda **41**, Dante **25**, todos classificados `PaletteAlpha`. A distância de ordem de grandeza entre o Gus e o resto do elenco é o dado que passa a sustentar a decisão, não um acidente de geração a ser corrigido depois.
+**Uma técnica só para todo o elenco: DECIDIDO em 23/12/2026, pelo líder, por `AskUserQuestion`, verbatim *"Uma só (Recomendado)"*.** Todos os personagens, o Gus incluído, em cor chapada com contorno, com teto de 34 cores por personagem e de 55 para o Gus. O destaque do Gus vem da cor, e não da técnica: o laranja do cabelo (§4.3) e os dois brilhos, o cyan dos óculos e o violeta do Tavus-Drive, continuam só dele. Nenhuma imagem leva segundo desenho para a luz (§5).
 
-**Pendência de spec 2D, ainda em aberto:** estilo de dithering; se haverá normal/emission map em pixel art (PixelLab suporta alguns desses recursos) ou se isso é abandonado de vez. Decisão do líder.
+**Pendência de spec 2D, ainda em aberto:** estilo de dithering. Decisão do líder.
 
 ## 10. Shader strategy
 
@@ -164,6 +183,8 @@ Vigente, agnóstico de dimensão.
 ## 11. VFX language
 
 A linguagem de cor/forma/movimento por família é **agnóstica de dimensão** e continua vigente. A implementação (partículas 3D vs. spritesheet de frames 2D) é **pendente** e não foi decidida aqui.
+
+**Efeito à parte (decisão do líder de 23/12/2026):** o personagem é desenhado limpo, parado, andando e lutando; raio, onda, magia e todo efeito são peças à parte, postas por cima pelo motor. Um mesmo efeito serve a vários personagens e obedece à opção de reduzir clarões (`docs/design/pillars.md`, Pilar 4, seção "Acessibilidade").
 
 ### 11.1 Rúnico / Holográfico (combat, UI)
 - Cor: cyan `#22D3EE` + violeta `#A78BFA`.
@@ -200,7 +221,7 @@ A linguagem de cor/forma/movimento por família é **agnóstica de dimensão** e
 - **Não é zona-híbrida-genérica.** Cidade e Selve só se misturam na fronteira e no clímax final (§4.4). Vigente.
 - **Não é HD-2D (Octopath).** Esse visual combina sprites 2D com ambiente 3D, câmera de profundidade variável e desfoque tipo diorama/tilt-shift pra dar sensação de espaço. GusWorld não tem ambiente 3D em runtime, e a câmera é 3/4 fixa, sem giro nem órbita, sobre grade quadrada sem eixo de altura — não há profundidade nem plano de foco variável para esse efeito operar. Vigente. (Decisão do líder, 06/09/2026.)
 - **Não é open-world.** Áreas curadas, navegação limitada por região. Vigente.
-- **Não é marketing visualmente diferente do jogo.** Key art final renderiza no engine + retoque mínimo. Sem bait. Vigente.
+- **Não é marketing visualmente diferente do jogo.** Key art final renderiza no engine + retoque mínimo. Sem bait. Vigente. A marca tem duas camadas (decisão do líder de 23/12/2026): fora do jogo (ícone, loja, vídeo), a marca do dragão pode ser lisa; dentro do jogo, ela aparece em versão de pontos, animada pelo motor. Imagem de loja e de capa mostra o jogo real, com a marca por cima. Pintura serve de ilustração de história, nunca de promessa de como o jogo é.
 
 ## 13. Don'ts visuais (checklist de rejeição em review)
 
@@ -208,32 +229,69 @@ A linguagem de cor/forma/movimento por família é **agnóstica de dimensão** e
 - Char com silhueta indistinguível em preto → reprovado. Vigente.
 - Char SEM proporção SD 1:1:1 (exceto NPCs adultos em 1:1:1.2) → **pendência de spec 2D** (ver §3.2).
 - Char com cabeça redonda inflada + bracinhos curtos gordos (chibi tradicional) → reprovado. SD ectomorfo é a regra. Vigente (semiótica de forma, agnóstica).
-- Texture com lighting baked (sombra desenhada) → reprovado. Vigente. **Decisão do líder, 01/09/2026: a proibição se mantém.** Sombra e luz sobre os sprites vêm do motor, em tempo de execução, nunca do desenho. A sombra no chão já existe no GlintFx v0.12.0.2 (resposta de 22/12/2026 no barramento, thread `gusworld-sombra-de-sprite`; pedido original de 01/09/2026, `inbox/glintfx/20260901-1650-gusworld-sombra-de-sprite.md`, repositório `petrinhu/gusworld_ia_autocomm`), então o trabalho de arte que depende de sombra no chão já pode seguir. A luz com volume sobre o sprite (lado iluminado e escuro) continua esperando o GlintFx, sem data. Ressalvas: a sombra que gira pode cintilar (risco já aceito pelo líder do GlintFx), e a linha de base do recorte da folha tem de ficar na linha dos pés, porque linhas transparentes abaixo dos pés afastam a sombra.
+- Texture com lighting baked (sombra desenhada) → reprovado. Vigente. **Decisão do líder, 01/09/2026: a proibição se mantém.** Sombra e luz sobre os sprites vêm do motor, em tempo de execução, nunca do desenho, e nenhuma imagem leva segundo desenho para a luz (§5). A sombra no chão já existe no GlintFx v0.12.0.2 (resposta de 22/12/2026 no barramento, thread `gusworld-sombra-de-sprite`; pedido original de 01/09/2026, `inbox/glintfx/20260901-1650-gusworld-sombra-de-sprite.md`, repositório `petrinhu/gusworld_ia_autocomm`), então o trabalho de arte que depende de sombra no chão já pode seguir. A luz com volume sobre o sprite (lado iluminado e escuro) continua esperando o GlintFx, sem data. Ressalvas: a sombra que gira pode cintilar (risco já aceito pelo líder do GlintFx), e a linha de base do recorte da folha tem de ficar na linha dos pés, porque linhas transparentes abaixo dos pés afastam a sombra.
 - Mistura cidade+Selve fora da fronteira (Orla Recursiva) e do clímax final → reprovado (§4.4). Vigente.
 - Outline em todos os assets (deve ser só chars + props hero) → **pendência**: o princípio ("outline seletivo, não universal") é agnóstico, mas se o PixelLab já aplica outline por padrão em todo asset, a regra pode precisar de reformulação técnica — pendente.
 - VFX usando família errada (ex: rúnico cyan dentro da Selve sem motivo) → reprovado. Vigente.
+- Efeito pintado dentro do personagem (raio, onda, magia), parado, andando ou lutando → reprovado: o efeito é peça à parte (§11). Vigente.
 - Gus com cabelo em qualquer hex ≠ `#FF6B1A` → reprovado. Vigente.
 - Gus com Tavus-Drive em pulso direito → reprovado (canônico: pulso ESQUERDO). Vigente.
 - Gus com mechas dominando lado esquerdo → reprovado (canônico: quadrante superior DIREITO). Vigente.
+
+## 14. Arte final: a ficha de 8 conferências
+
+Decisão do líder de 23/12/2026: arte final é a que passa nas oito conferências abaixo, e toda imagem nova é conferida por elas (§15).
+
+- Tamanho canônico (§8).
+- Fundo transparente.
+- Teto de cores (§9).
+- Pés na linha de baixo do recorte, onde fica a sombra do motor (§13).
+- Lado certo no nome do arquivo.
+- Mesmo rosto, roupa e acessório em todos os quadros.
+- Silhueta que se lê em preto (§7).
+- Leitura sobre o chão da área (§7, regra de chão).
+
+## 15. Produção de imagem
+
+Decisões do líder de 23/12/2026:
+
+- Toda imagem é aprovada pelo líder. Os agentes fazem tudo em volta: a lista de pedidos por lote, o texto do pedido já com o tamanho (§8) e o modelo, a conferência pela ficha de 8 conferências (§14), a medição e os nomes de arquivo.
+- Na primeira fatia mede-se o tempo por imagem aprovada, e esse número vai para a revisão de plano e escopo.
+- A ferramenta que já conta os arquivos de personagem, `tools/art/sprites_inventory_gen.py`, será estendida para medir o que a ficha tem de mensurável (fundo, tamanho, cores, pés) e listar o que foge, só para medir e avisar, sem bloquear nada.
+- A lista de arte da primeira fatia e a ordem de produção dela estão em `docs/design/primeira-fatia-jogavel.md` §5.5.
+
+**Conflito aberto (não resolvido aqui):** a decisão do líder de 23/12/2026 às 17:51 diz que só ele gera imagem, e a das 18:33 do mesmo dia põe o agente a mandar ao PixelLab as imagens que o líder salva. Quem dispara a etapa do PixelLab é decisão pendente do líder.
+
+## 16. Bancada de arte
+
+Decisão do líder de 23/12/2026: a bancada de arte (`ART-4`) tem duas etapas, com escopo fechado.
+
+- **Primeira etapa:** uma prancha fixa, montada a partir de uma lista de arquivos, que responde cinco perguntas: o personagem no tamanho real da tela e ampliado por 2, 3 e 4; o personagem sobre o chão de cada área; a fila de altura do elenco ao lado de uma porta; o ciclo de andar em repetição, com a sombra do motor nos pés; e a imagem de 256 encolhida pelo motor ao lado da desenhada no tamanho certo.
+- **Segunda etapa, quando o GlintFx tiver texto na tela:** trocar de quadro, de direção e de fundo, e ver em cinza e em preto. Teclado e mouse já existem no GlintFx desde a versão 0.14.0.0 (aviso do GlintFx de 23/12/2026).
+- Quem abre a janela da bancada é o líder, e a bancada nunca é mostrada como progresso do jogo.
+
+## 17. Abertura do monitor antigo
+
+Decisão do líder de 23/12/2026: a abertura do monitor antigo mantém a ideia do Gus Dragon, o monitor como fundo do menu inicial (`F7`), e troca a técnica: uma imagem só da moldura do monitor, e o texto escrito pelo motor, letra por letra, com a fonte do jogo e vindo do catálogo de textos, o que o deixa traduzível. Espera o texto na tela do GlintFx, sem contorno (LEI ZERO).
 
 ---
 
 ## Pendências consolidadas — spec 2D detalhada (decisão do líder)
 
-Nenhum destes pontos foi decidido nesta atualização; listados aqui pra virarem item de brainstorm de arte:
+Pontos da spec 2D detalhada; os que já têm decisão do líder dizem onde ela está:
 
 1. Formulação em pixel-grid da proporção "chibi/SD": a altura do canvas do sprite está fixada em 180px (DECIDIDO em 30/08/2026, ver §8); a razão cabeça/corpo dentro desse canvas segue pendente.
-2. Shading/outline: o que o PixelLab já resolve automaticamente vs. o que precisa de regra própria (nº de tons, estilo de dithering, contorno).
+2. Shading/outline: a técnica está DECIDIDA (cor chapada com contorno para todo o elenco, ver §9, 23/12/2026); segue pendente o que o PixelLab já resolve automaticamente vs. o que precisa de regra própria (nº de tons, estilo de dithering).
 3. Nº de direções de sprite por personagem: DECIDIDO pela GW-26 (12/09/2026), quatro cardeais desenhadas à mão, sem espelhamento.
-4. Abordagem de "lighting"/mood por cena em 2D (paleta por hora-do-dia? overlay de cor no glintfx? variantes de sprite pré-pintadas?).
-5. Orçamento de sprite: a **resolução** está DECIDIDA (180×180, canônico para todo o elenco, sem diferenciação por tier — ver §8, 30/08/2026); seguem pendentes nº de frames por animação, tamanho de spritesheet e orçamento de créditos PixelLab por asset.
-6. Profundidade de paleta indexada por personagem: DECIDIDA (dois regimes — Gus paleta rica, resto do elenco paleta enxuta — ver §9, 30/08/2026); segue pendente se normal/emission map em pixel art (suportado pelo PixelLab) é usado ou abandonado.
+4. Abordagem de "lighting"/mood por cena em 2D: quem ilumina é o GlintFx, sobre a imagem comum, sem segundo desenho por imagem (DECIDIDO, ver §5, 23/12/2026); segue pendente como o mood por cena usa essa luz (paleta por hora-do-dia? tom de cor do glintfx sobre a cena?).
+5. Orçamento de sprite: a **resolução** está DECIDIDA (180×180, canônico para todo o elenco, sem diferenciação por tier — ver §8, 30/08/2026), e o nº de desenhos por papel também (escada enxuta, `docs/design/mecanicas/animation-plan.md`, 23/12/2026); seguem pendentes tamanho de spritesheet e orçamento de créditos PixelLab por asset.
+6. Profundidade de paleta por personagem: DECIDIDA (uma técnica só para todo o elenco, com teto de cores — ver §9, 23/12/2026); mapa de relevo ou outro segundo desenho por imagem não há (§5).
 7. Escopo de shaders 2D remanescentes (glitch/anomalia, holograma) — quais migram pro glintfx como screen-space/sprite shader.
-8. Implementação de VFX (spritesheet de frames vs. sistema de partículas 2D).
+8. Implementação de VFX: o efeito é peça à parte, posta por cima pelo motor (DECIDIDO, ver §11, 23/12/2026); segue pendente spritesheet de frames vs. sistema de partículas 2D.
 
 **Revisão prevista:** após a primeira fatia jogável (`docs/design/primeira-fatia-jogavel.md`): a missão de abertura, dos Distritos Inferiores aos Dutos, com o primeiro combate em dupla e sem a floresta. Atualizar paletas/budgets com dados reais de perf das áreas que a fatia mostra.
 
 ---
 
-**Última revisão:** 2026-12-23: os oito ambientes sonoros aprovados pelo líder entram na coluna de som da §4.5.
+**Última revisão:** 2026-12-23: os oito ambientes sonoros aprovados pelo líder entram na coluna de som da §4.5; decisões de arte do líder de 23/12/2026: as três âncoras de referência (§2), a faixa do laranja do Gus (§1, §3, §4.3), os dois vermelhos (§4.6), a luz do GlintFx sem segundo desenho (§5), a regra de chão (§7), a tela-base de 1920x1080 (§8), uma técnica só para o elenco (§9), o efeito à parte (§11, §13), a marca em duas camadas (§12), a ficha de 8 conferências (§14), a produção de imagem (§15), a bancada de arte (§16) e a abertura do monitor antigo (§17).
 

@@ -296,6 +296,20 @@ disco**, não o canônico. Onde os dois coincidem (180×180), nenhuma nota é
 necessária. Onde divergem (o `bento_requiem`, e só na parte 256×256 dele), a
 tabela sinaliza.
 
+### Técnica, conferência e quem gera (decisões do líder, 23/12/2026)
+
+- Uma técnica só para todo o elenco: cor chapada com contorno, com teto de
+  cores (`docs/art/style-guide.md` §9).
+- Toda imagem nova é conferida pela ficha de 8 conferências
+  (`docs/art/style-guide.md` §14).
+- Toda imagem é aprovada pelo líder; os agentes fazem tudo em volta: lista de
+  pedidos por lote, texto do pedido, conferência pela ficha, medição e nomes de
+  arquivo (`docs/art/style-guide.md` §15, onde também está o conflito aberto
+  sobre quem dispara a etapa do PixelLab).
+- A ferramenta `tools/art/sprites_inventory_gen.py` será estendida para medir o
+  que a ficha tem de mensurável (fundo, tamanho, cores, pés) e listar o que
+  foge, só para medir e avisar, sem bloquear nada.
+
 ### Onde ficam
 
 Todos em **`resources/sprites/<slug>/`**, um diretório por personagem. Os PNGs são
@@ -365,21 +379,12 @@ personagens_inspirados/gus/
 │   │          `north`/`east`/`west` foram geradas em técnica de paleta enxuta
 │   │          (52 a 62 cores), diferente da cor plena do `south` (12.056
 │   │          cores) — ver tabela da PARTE MEDIDA acima. ⚠️ **DECISÃO DO
-│   │          LÍDER, 31/08/2026, por `AskUserQuestion`:** as três direções
-│   │          novas devem ser REGERADAS em cor plena, na mesma técnica do
-│   │          `south`. Razão que ele acolheu: a hierarquia de dois regimes
-│   │          visuais (protagonista em cor plena × elenco em paleta enxuta,
-│   │          decisão do líder de 30/08/2026) vale ENTRE o protagonista e o
-│   │          elenco, não DENTRO do protagonista — o Gus não pode trocar de
-│   │          técnica conforme a direção pra qual olha, porque isso aparece
-│   │          quando ele gira. **A regeração é trabalho do líder (GW-02) — o
-│   │          pipeline de arte não é tocado por agente.** Rastreado no
-│   │          `TODO.md` como `ART-2`, que nenhum agente deve executar.
-│   │          ⚠️ **O identificador `ARTE-RESP-4DIR`, citado em versões
-│   │          anteriores deste documento como se fosse item de backlog, NUNCA
-│   │          existiu no `TODO.md` nem em nenhum outro lugar do repositório**
-│   │          — só existia dentro deste próprio arquivo. Não procurar por ele
-│   │          de novo; o item real é `ART-2`.
+│   │          LÍDER, 23/12/2026, por `AskUserQuestion`:** uma técnica só
+│   │          para todo o elenco, o Gus incluído: cor chapada com contorno,
+│   │          com o teto de cores de `docs/art/style-guide.md` §9. O
+│   │          destaque do Gus vem da cor (o laranja do cabelo e os dois
+│   │          brilhos), e não da técnica. Toda imagem é aprovada pelo
+│   │          líder (`docs/art/style-guide.md` §15).
 │   ├── battle_idle/  cast/  attack_melee/  attack_melee_east/
 │   ├── defend/  hurt_magic/  hurt_physical/  ko/  revive/
 │   ├── run/  run_east/  run_west/  victory/  dragon_victory/

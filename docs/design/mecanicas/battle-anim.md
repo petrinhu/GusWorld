@@ -117,7 +117,7 @@ Notas pra o `audio-designer-composer` (quando entrar):
 
 ## 5. Briefing de sprites de batalha necessarios (pra a arte / PixelLab)
 
-Lista do que o sistema de animacao de combate PRECISA, por papel. Vira o briefing de arte futuro (pipeline PixelLab, battle-screen §3.4; matriz geral em animation-plan.md). **Sem flip (Pillar 3):** party usa a pose virada pra direita, inimigos a virada pra esquerda; desenhos distintos. Cada geracao reforca os tracos-assinatura canonicos do personagem (memoria `feedback_reforcar_caracteristicas_canonicas_geracao`: Gus = aparelho ortodontico + antena + computador de braço; Caua = glow cyan; etc).
+Lista do que o sistema de animacao de combate PRECISA, por papel. Vira o briefing de arte futuro (pipeline PixelLab, battle-screen §3.4; matriz geral em animation-plan.md). **Sem flip (Pillar 3):** party usa a pose virada pra direita, inimigos a virada pra esquerda; desenhos distintos. Cada geracao reforca os tracos-assinatura canonicos do personagem (memoria `feedback_reforcar_caracteristicas_canonicas_geracao`: Gus = aparelho ortodontico + antena + computador de braço; Caua = glow cyan; etc). **Personagem limpo** (decisao do lider de 23/12/2026, `docs/art/style-guide.md` §11): nenhuma pose traz efeito pintado (raio, onda, magia); o efeito e peca a parte, posta por cima pelo motor, e obedece a opcao de reduzir claroes.
 
 ### 5.1 Poses/anims por papel
 
@@ -129,20 +129,21 @@ Lista do que o sistema de animacao de combate PRECISA, por papel. Vira o briefin
 | **(deslocamento)** (correr ate o alvo e voltar) | locomocao de melee (§2.2) | sim | sim | REUSA o walk/run de batalha; pode partir do walk-leste/oeste ja planejado (locomotion.md). Nao e desenho novo se o run de batalha cobrir |
 | **hit-react** (sofrimento + recuo + volta) | reacao de dano (§2.3) | sim | sim | dor no contato; volta a battle-idle |
 | **victory** (comemoracao) | fim de combate (vitoria) | sim | nao | toca no BUILD SUCCEEDED (battle-screen §3.1); so party |
-| **KO / down** (derrotado) | incapacitacao / wipe | sim | sim | companion incapacitado (Pillar 4) / inimigo removido / party wipe -> hospital |
+| **KO / down** (derrotado) | incapacitacao / wipe | sim | nao: a derrota do inimigo e efeito do motor, sem quadro proprio | companion incapacitado (Pillar 4) / party wipe -> hospital |
 
 ### 5.2 Faseamento (minimo agora -> rico depois)
 
 Espelha a filosofia data-driven da locomocao (locomotion.md §5): comeca no MINIMO, suaviza por DADOS sem reescrever logica.
 
-- **Minimo pra o slice jogavel:** battle-idle + cast + attack-melee + hit-react, por party-membro e por inimigo do encontro. (`victory`, `KO` e a respiracao do idle entram logo depois.)
-- **Adiciona por dados:** mais quadros de cast/golpe, respiracao additive no battle-idle, signature/ultimate por membro (animation-plan.md; ex. Dragon Victory do Gus, aura cyan->vermelho, `docs/narrative/deep/dragon-victory-deep.md`). Nenhuma logica nova: so dados/sprite-sheet a mais.
+- **Escada enxuta (decisao do lider de 23/12/2026, animation-plan.md):** 13 desenhos de luta por party-membro; inimigo comum com 5 (parado 2, golpe 2, dor 1); chefe com 13.
+- **Minimo pra o slice jogavel:** battle-idle + cast + attack-melee + hit-react por party-membro, e parado + golpe + dor por inimigo do encontro. (`victory`, o `KO` da party e a respiracao do idle entram logo depois.)
+- **Adiciona por dados:** mais quadros de cast/golpe, respiracao additive no battle-idle, signature/ultimate por membro (animation-plan.md; ex. Dragon Victory do Gus, aura cyan->vermelho do dragao, `docs/art/style-guide.md` §4.6, `docs/narrative/deep/dragon-victory-deep.md`). Nenhuma logica nova: so dados/sprite-sheet a mais.
 - **Hit-react: 1 quadro de sofrimento basta no minimo** (a leitura vem de pose + recuo + floater); suavizar com mais quadros e direcao (light/heavy) e polimento.
-- **Inimigos:** so as anims de combate (battle-idle/cast/attack-melee/hit-react/KO); inimigo NAO precisa de walk/run de overworld nem victory (animation-plan.md ja decide isso).
+- **Inimigos:** na luta, so parado, golpe e dor (battle-idle, cast ou attack-melee, hit-react), e a derrota e efeito do motor, sem quadro proprio; no mapa, 4 desenhos; inimigo NAO precisa de run nem victory (animation-plan.md ja decide isso).
 
 ### 5.3 Direcao de batalha
 
-Uma direcao de batalha por ator (frente/3-4, virada pro oponente), conforme animation-plan.md (combate = 1 direcao de batalha, nao as 8 do splash). A arena side-view so precisa do par leste (party) / oeste (inimigo) sem flip; o turntable de 8 direcoes e do splash de apresentacao, fora da arena.
+Uma direcao de batalha por ator (frente/3-4, virada pro oponente), conforme animation-plan.md (combate = 1 direcao de batalha). A arena side-view so precisa do par leste (party) / oeste (inimigo) sem flip.
 
 ---
 
@@ -174,4 +175,4 @@ A regra canonica (battle-screen §6, combat.md): o motor (`domain/`, `core/`) pe
 
 ---
 
-**Última revisão:** 23/12/2026: opção "reduzir clarões e movimento" no flash de impacto, no CRIT e no screen-shake (§3.3), pela decisão de acessibilidade do líder de 23/12/2026.
+**Última revisão:** 23/12/2026: opção "reduzir clarões e movimento" no flash de impacto, no CRIT e no screen-shake (§3.3), pela decisão de acessibilidade do líder de 23/12/2026; escada enxuta, derrota do inimigo por efeito do motor, personagem limpo e vermelho do dragão na Dragon Victory (§5), pelas decisões de arte do líder de 23/12/2026.

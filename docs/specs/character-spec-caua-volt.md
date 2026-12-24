@@ -18,7 +18,7 @@
 ## Pendências — spec 2D detalhada (decisão do líder)
 
 - Resolução de sprite: DECIDIDO em 30/08/2026 — canônico **180×180** (ver `docs/art/style-guide.md` §8), já é o tamanho do arquivo em disco (`caua_volt`, a pasta ativa — ver `docs/art/sprites-inventory.md`).
-- Profundidade de paleta: DECIDIDO em 30/08/2026 — paleta enxuta, junto do resto do elenco (só o Gus tem paleta rica); número exato não medido nesta decisão, ver `docs/art/style-guide.md` §9.
-- Nº de frames/direções de sprite: não definidos, ver `docs/art/style-guide.md`.
+- Profundidade de paleta: DECIDIDO em 23/12/2026 — uma técnica só para todo o elenco, cor chapada com contorno, com o teto de cores de `docs/art/style-guide.md` §9.
+- Nº de desenhos e direções de sprite: o número de desenhos por papel segue a escada enxuta de `docs/design/mecanicas/animation-plan.md` (decisão do líder de 23/12/2026); as direções são as quatro cardeais, cada uma desenhada, sem espelhar (GW-26).
 - Prompt PixelLab: não definido.
 

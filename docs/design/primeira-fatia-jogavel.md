@@ -78,7 +78,20 @@ Nada nesta lista foi cortado por esta página: são partes que a missão de aber
 - **Texto e voz:** nenhum tutorial em parede de texto e nenhuma abertura cinematográfica com mais de noventa segundos (corte C-16); nenhuma voz (corte C-04).
 - **Som:** ambiente primeiro (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §1 e §4): no quarto do Gus e na rua dos Distritos Inferiores, o Relógio da Praça, o ambiente da cidade; nos Dutos, a Respiração do Duto. Tocam as duas músicas provisórias, a da cidade e a da arena, com origem declarada. Os sons da fatia esperam o visual da luta e o som do GlintFx (decisão do líder de 23/12/2026).
 - **Desempenho:** nenhum número de quadros, entidades ou partículas fixado antes de medir, com instrumento de medida desde a primeira cena, e o número medido alimenta a revisão do guia de arte (decisão técnica do CTO de 07/12, a ratificar).
-- **Arte:** qualidade final nas duas áreas, no quarto do Gus e em todo o elenco da missão, com uma paleta por área (decisão de 07/12, linha 29) e a sombra de sprite vinda do motor, em tempo de execução, nunca desenhada (`docs/art/style-guide.md` §13). Gerar e corrigir asset visual é trabalho do líder (`ART-2`).
+- **Arte:** qualidade final nas duas áreas, no quarto do Gus e em todo o elenco da missão, com uma paleta por área (decisão de 07/12, linha 29) e a sombra de sprite vinda do motor, em tempo de execução, nunca desenhada (`docs/art/style-guide.md` §13). Qualidade final é a da ficha de 8 conferências (`docs/art/style-guide.md` §14), e a lista de arte e a ordem de produção estão na §5.5 (decisões do líder de 23/12/2026). Toda imagem é aprovada pelo líder; os agentes preparam os pedidos por lote, conferem pela ficha, medem e dão nome aos arquivos, e o tempo por imagem aprovada, medido na fatia, vai para a revisão de plano e escopo (`docs/art/style-guide.md` §15).
+
+### 5.5 A lista de arte
+
+Decisão do líder de 23/12/2026: a lista de arte da fatia fica fechada, e cada peça é final quando passa na ficha de 8 conferências.
+
+- **Personagens, perto de 93 desenhos:** o Gus e o Cauã, com 12 desenhos de mapa e 13 de luta cada; a Doralice, com 4; três vizinhos, com 12 (o número de vizinhos se confirma pelo desenho da missão); o Sentinela-Bit, com 4 de mapa e 5 de luta; e dois inimigos fracos para as lutas livres do fim, com 18.
+- **Cenário:** três jogos de chão e parede: o quarto do Gus, a rua dos Distritos Inferiores e os Dutos.
+- **Objetos, uns 21:** os aparelhos possuídos em dois estados, o fragmento, o pilar, os destroços, o aparato com os nós em seus estados, a porta do save, os móveis e os postes.
+- **Efeitos, 13:** a família elétrica, o golpe básico, as seis cartas do Gus, o acerto, o crítico, a falha, a derrota do inimigo e a linha do scan.
+- **Retratos:** 8.
+- **Paleta dos Dutos:** amostra do diretor de arte, a aprovar pelo líder (`docs/art/style-guide.md` §4.5).
+
+Ordem de produção: régua (os tamanhos na tela, `docs/art/style-guide.md` §8), folhas de modelo, Gus e Cauã andando, quarto, rua, Dutos e luta.
 
 ## 6. Critérios de aceite
 
@@ -111,14 +124,13 @@ A janela, o laço principal, a entrada, o som e o desenho são do GlintFx, e a f
 
 | A fatia precisa de | Situação no GlintFx | Anotação |
 |---|---|---|
-| Teclado | fora da biblioteca; segue na trilha principal dele, a porta de entrada, que o sorteio em paralelo não para (resposta do GlintFx de 23/12/2026), e ele avisa pelo bus quando entrar no `main` com uma marca | pedido ao GlintFx: falta que ele já conhece |
 | Mapa, passo e colisão | fora da biblioteca; vale a onda W11a dele, depois dos controles da janela e da entrada, sem data. O leitor de mapa recebe os bytes já na memória, e o jogo abre o pacote selado. As consultas de passo, visão e caminho ainda não existem, só planejadas como núcleo puro (respostas do GlintFx de 23/12/2026). Os mapas da fatia esperam o editor de mapas completo, com janela (decisão do líder de 23/12/2026) | pedido ao GlintFx: respondido; sem contorno do GlintFx nem do editor de mapas |
 | Texto na tela | fora da biblioteca em 10/12/2026, sem ordem | pedido ao GlintFx: falta que ele já conhece |
 | Som, para a música, os efeitos e o ambiente | fora da biblioteca: o framework ainda não toca som. O GlintFx aceitou o pedido inteiro, antes da 1.0 e sem data: efeitos ao vivo (filtro, eco e reverberação, distorção, distância), o básico (repetir sem emenda, camadas começando juntas, volume e lado por som, altura por toque, som a partir de bytes na memória, arquivo longo tocado aos poucos) e a leitura de WAV e Ogg Vorbis, além de FLAC e MP3; no Linux, o som exige PipeWire (resposta do GlintFx de 23/12/2026) | pedido ao GlintFx: aceito |
 | Tradução de marcação de tela, para a tela de luta, o registro de pistas e o menu de save | ainda não existe, e até lá nenhuma interface se escreve (GW-27) | pedido ao GlintFx: vai com o uso real quando a fatia esbarrar |
 | Gerador de sorteio, para a mira, a variância e o replay | ainda não existe, sem cabeçalho nem código; começou em 23/12/2026 como trilha paralela dele (onda W9-D), sem data (resposta do GlintFx de 23/12/2026) | pedido ao GlintFx: respondido; primeiro da ordem |
 | Selo do envelope do save | sem data (`E1`) | pedido ao GlintFx: respondido |
-| Luz com volume sobre o sprite, para a arte final (a sombra no chão já existe na v0.12.0.2, resposta do GlintFx de 22/12/2026) | pedida em 01/09/2026, aceita lá como `R2D-SPRITE-SHADE`, sem data (`P6`) | pedido ao GlintFx: aceito |
+| Luz com volume sobre o sprite, para a arte final, sobre a imagem comum e sem mapa de relevo por imagem (decisão do líder de 23/12/2026; a sombra no chão já existe na v0.12.0.2, resposta do GlintFx de 22/12/2026) | pedida em 01/09/2026, aceita lá como `R2D-SPRITE-SHADE`, sem data (`P6`) | pedido ao GlintFx: aceito |
 
 Cada pedido com o uso real da fatia vai pelo bus quando o código esbarrar na falta, nunca por antecipação (GW-07), e sem classificar prioridade.
 
@@ -193,4 +205,4 @@ O alinhamento de cada documento é trabalho do `TODO.md`; esta tabela só regist
 
 ---
 
-**Última revisão:** 23/12/2026: o som da fatia segue as decisões do líder de 23/12/2026: as duas músicas provisórias no lugar da música final, os ambientes da rua e dos Dutos, e os sons à espera do visual da luta e do som do GlintFx (§5.2, §5.4, §7, §8, §9); ponteiro do modo seguro em `economia.md` realinhado; a descida pela boca do Pátio de Sucata, as leituras que apontam para marcos e a porta soterrada seguem as decisões do líder de 23/12/2026 sobre o mundo (§5.1, §11, §12). Página criada pelo item `D69`, a partir da decisão do líder de 07/12/2026 sobre a primeira fatia jogável.
+**Última revisão:** 23/12/2026: a arte da fatia segue as decisões de arte do líder de 23/12/2026: a ficha de 8 conferências, quem aprova imagem, a lista de arte e a ordem de produção (§5.4, §5.5), e a luz sem mapa de relevo por imagem (§7); o teclado sai das faltas do GlintFx, que o tem desde a versão 0.14.0.0 (§7); o som da fatia segue as decisões do líder de 23/12/2026: as duas músicas provisórias no lugar da música final, os ambientes da rua e dos Dutos, e os sons à espera do visual da luta e do som do GlintFx (§5.2, §5.4, §7, §8, §9); ponteiro do modo seguro em `economia.md` realinhado; a descida pela boca do Pátio de Sucata, as leituras que apontam para marcos e a porta soterrada seguem as decisões do líder de 23/12/2026 sobre o mundo (§5.1, §11, §12). Página criada pelo item `D69`, a partir da decisão do líder de 07/12/2026 sobre a primeira fatia jogável.
