@@ -4247,3 +4247,15 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Porta: mão dupla (sem código).
 - Custo de reverter: três documentos.
 - Decidiu: orquestrador, sobre revisão do security-engineer (autopilot)
+
+---
+
+
+### 2026-12-24 00:16 -0300 | Decisões técnicas da primeira fatia de código da missão (T1 a T6) | a ratificar
+- Pergunta: o que dá para escrever agora do MA1 (quarto e investigação pelo scan), e com que escolhas técnicas?
+- Opções: começar só o mecanismo, com dados de teste neutros; esperar o desenho completo.
+- Escolha: começar o mecanismo (fatias 1 a 4) no ramo onda-8, sem merge. T1: o objeto é identificado pela chave de tipo, sem id de instância próprio. T2: a leitura é um comando; alcance fica para a tela e o mapa. T3: reler não duplica o registro. T4: testes comparam com operator==. T5: app/ fica vazio. T6: sem ramo nem worktree novos.
+- Por quê: o mecanismo não depende do GlintFx nem de cânone em aberto.
+- Porta: mão dupla (T1 se revê no MA4).
+- Custo de reverter: poucos arquivos novos em content/, domain/ e tests/.
+- Decidiu: Caetano (CTO)
