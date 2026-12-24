@@ -4316,3 +4316,14 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Selo do Diário: continua laranja.
 - Bancada de testes visuais: um agente isolado pode abrir, fora da tela do líder.
 - Decidiu: o líder.
+
+### 2026-12-24 08:06 -0300 | Respostas ao acordar: mapa, chefes e pistas
+- Porta soterrada: trocar o trecho da lista de lugares para dizer que é só um atalho.
+- Ordem dos chefes: sorteada de novo a cada tentativa.
+- Prever e Scan, verbatim: "Último chefe bloqueia prever. Outros chefes atrapalham scan".
+- Abertura: trocar a frase que promete mundo aberto.
+- Cúpula: documento próprio.
+- Pista das saídas que ecoam: plantar um sinal no Núcleo.
+- Alçapão sob o tapete: achado no Ato 3, na missão.
+- O alçapão do conto do Pyotor é o mesmo.
+- Decidiu: o líder.
