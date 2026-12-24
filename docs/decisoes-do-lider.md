@@ -4371,3 +4371,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Espaços de save: seis manuais mais o automático.
 - "Abrir e avançar" do GlintFx no save: usar, mesmo podendo punir queda de energia. Revê, para esse caso, a decisão de 07/12 de que queda de energia não pune.
 - Decidiu: o líder.
+
+### 2026-12-24 11:19 -0300 | Respostas ao acordar: inventários, nomes e receita
+- CHARS.md e PLACES.md: um agente aplica os nomes novos e as decisões pendentes; o líder confere o diff antes de publicar.
+- Nomes compostos acompanham o nome novo do mestre.
+- Carta do tempo: vale o nome do mestre; a tradução é corrigida.
+- Diretor de receita: não ativar ainda.
+- Decidiu: o líder.
