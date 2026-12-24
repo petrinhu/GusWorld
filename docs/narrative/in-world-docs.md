@@ -88,7 +88,7 @@ Eu te amo. Cuida do Cauã onde tu tá.
                                     Mãe
 ```
 
-**Subtexto:** Inácia sabe que Davi não morreu por acidente. Tem prova. Não age — sabe que ela e Cauã morreriam também. Preserva o material para um dia que talvez chegue. Player descobre que existem "anotações". Doc 13 não as reproduz: diz onde estão, o armário da escola, e o player nunca sabe se a Inácia já foi lá.
+**Subtexto:** Inácia sabe que Davi não morreu por acidente. Tem prova. Não age — sabe que ela e Cauã morreriam também. Preserva o material para um dia que talvez chegue. Player descobre que existem "anotações". Doc 13 diz onde estão, o armário da escola, e reproduz um trecho delas.
 
 ---
 
@@ -564,6 +564,8 @@ Eu vou tentar voltar.
                                                        Davi
                                                        16 anos
 ```
+
+**Trecho das anotações:** o documento reproduz parte das anotações do Davi guardadas no armário da escola (os cabos da subestação 7, a lista de irregularidades); o texto do trecho cabe ao `narrative-writer`.
 
 **Subtexto:** Davi tinha 16 anos e sabia que estava indo morrer. Foi proteger a família. Manter Inácia silenciada salvou Cauã. Cauã, aos 13, descobrindo isso, recontextualiza tudo. O wound de Cauã se aprofunda mas também encontra dignidade — irmão não foi vítima passiva; foi escolha consciente.
 

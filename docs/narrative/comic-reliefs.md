@@ -50,7 +50,7 @@ Cenas de humor LucasArts-like (Monkey Island, Amazon Queen, Day of the Tentacle,
 |---|---|
 | Ato 1 (introdução cidade) | nenhuma |
 | Ato 2 (incursões companions, distribuídas conforme recrutamento) | 2 (tabs vs espaços, no capítulo do recrutamento do Bento), 1 (sexta-feira, no primeiro capítulo sem cena cômica depois do recrutamento do Bento), 3 (funciona no meu, Cauã), 5 (regex, após recrutar Iara), 6 (Sterling propaganda, depois do recrutamento da Linda e da primeira visita ao Setor Mirage, o que vier por último), 7 (Pilha Sobrecarregada), 9 (off-by-one, Jaci), 10 (cache, Cauã) |
-| Ato 2 (após 3 recrutamentos, ~60%) | 4 (force push, foreshadow Dante) |
+| Ato 2 (três recrutamentos depois da entrada do Dante) | 4 (force push, foreshadow Dante) |
 | Ato 2/3 transição | 8 (comentários latim, Bento) |
 
 Adicionar conforme o arco progride. Limite: máximo 1 cena cômica por capítulo (não saturar).

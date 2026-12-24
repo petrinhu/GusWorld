@@ -73,7 +73,7 @@ Crescimento por trigger único catalogado. Cada trigger tem ID de eventual no sa
 | Scan de prop ambient (óculos táticos) | Categoria do prop | +1 a +2 | Não por prop | Engrenagem-mestre de dentes em razão recorrente, Catedral (F069) = +2 a E1. |
 | Scan de fauna/flora Selve | Natureza-matemática | +1 | Não por espécie | 100% bestiary Selve = +60 cap categoria. |
 | Participar de festa/tradição | Cultural | +2 | Sim por tradição única | Festa da Compilação Era 2, Noite Calada Underground, etc. |
-| Combate boss (bestiary completo) | Magia + setting + Sterling/PZ se aplicável | +2 a +5 | Não | Boss Sterling Fase 2 = +5 a STE/PZ. |
+| Combate boss (bestiary completo) | Magia + setting + Sterling/PZ se aplicável | +2 a +5 | Não | Boss Sterling (Locke Core) = +5 a STE/PZ. |
 | Completar sub-quest opcional | Companion-X + Era apropriada | +5 a +10 | Não | "Auditoria Cruzada" (F125) = +8 a Companion-Dante + +3 a Sterling. |
 | Decifrar mensagem cifrada (rádio, código Pythia) | Magia + Cultural ou companion-âncora | +3 a +5 | Não por mensagem | Carta Tiago (F086) = +5 a Companion-Linda. |
 | Branching foldback escolha pesada | Companion-X envolvido | +2 | Não por branch | Não é farmar, e sim registrar que escolheu. |
@@ -93,9 +93,9 @@ Crescimento por trigger único catalogado. Cada trigger tem ID de eventual no sa
 
 ## 4. Gates dos 3 endings
 
-Endings em GusWorld são **gradiente knowledge-gated, não escolha binária** ([[arco-principal]] §Endings). O climax estrutural é o mesmo nos três casos. O que muda é a textura do epilogue + sub-cenas bonus + fechamento dos arcos companion + estado do mundo pós-jogo.
+Endings em GusWorld são **knowledge-gated, sem escolha moral binária** ([[arco-principal]] §Endings): o conhecimento abre as saídas, o jogador escolhe, e o Ouro exige resolver o padrão. A luta é a mesma para todos. O que muda é a textura do epilogue + sub-cenas bonus + fechamento dos arcos companion + estado do mundo pós-jogo.
 
-A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Selve Profunda, ato 3), onde 3 caminhos visíveis se apresentam (F100): leste (Bronze, fuga), norte (Prata, confronto direto), oeste (Ouro, compilação reversa), e os três levam à luta final na Cúpula Sterling. Knowledge baixa só consegue ler o caminho leste como opção real; Knowledge média lê leste e norte; Knowledge alta lê os três; na rota oeste, o diálogo com o Patch-Zero canal 3 no fim da Fase 1, na Cúpula (F099), oferece a terceira resposta, a negociação honesta, que destrava o quebra-cabeça da Fase 2.
+A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). Como a arena virou floresta, as três saídas aparecem ali, cada uma com a cara de uma rota (F100): leste (Bronze, fuga), norte (Prata, confronto direto), oeste (Ouro, compilação reversa), e ficam fechadas as que o jogador não abriu. Knowledge baixa só abre a saída leste; Knowledge média abre leste e norte; Knowledge alta abre as três. O final é escolhido andando. Antes, na luta do Sterling, o diálogo com o Patch-Zero canal 3 no fim da Rede Distribuída (F099) oferece, só com Knowledge alta, a terceira resposta, a negociação honesta, que destrava o quebra-cabeça de compilação reversa do Locke Core.
 
 ### 4.1 Bronze (rota de fuga, low-knowledge)
 
@@ -103,7 +103,7 @@ A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Sel
 
 **Filosofia:** vitória amarga, sobrevivência apertada. Sterling cai mas Patch-Zero quase escapa. Selagem parcial. GusWorld City beira o destino de Polis-Vermelha (foreshadow F113 paga como espelho).
 
-**Cena climax (rota leste):**
+**Cena do final (saída leste):**
 - Duração ~30 segundos. Narração curta.
 - Sterling cai e some da cadeira; no Bronze, o Diário anota o boato de que ele fugiu para um refúgio corporativo subterrâneo, sem confirmação; GRE continua em standby parcial.
 - Companions sobrevivem todos. Dante: como em todos os endings, morto ou dado como morto (na captura, em custódia, sem corpo; F105).
@@ -123,7 +123,7 @@ A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Sel
 
 **Filosofia:** vitória limpa, ainda melancólica. Sterling derrotado em batalha direta. GRE desligado mas Selve sofre dano residual. Companions saem com 1-2 ferimentos sérios (incapacitação temporária, P4 contém; vão pro hospital pós-jogo).
 
-**Cena climax (rota norte):**
+**Cena do final (saída norte):**
 - Duração ~60 segundos. Cena composta.
 - Sterling cai. Patch-Zero selado controlado (não destruído; coerência Pillar 2: caos irredutível existe).
 - Dante: morto ou dado como morto, conforme o branching #5.
@@ -139,11 +139,11 @@ A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Sel
 
 ### 4.3 Ouro (rota de compilação reversa, high-knowledge)
 
-**Threshold canônico:** Knowledge total **≥ 75% (~600 pontos)** AND **TODAS as 9 categorias agregadas ≥ 30 pontos** AND **Magia formal ≥ 45** AND **Cross-reference (Mecânico-meta) ≥ 15 pontos** AND **mínimo 3 plants F### específicos colhidos antes da escolha da rota na Selve Profunda**, entre: F021 (caixa zinco Galpão Cooperativo), F074 (caixa zinco Inácia Berenger), F077 (bilhete final Davi → Inácia, doc 13), F125 (Auditoria Cruzada completa, que destrava o memorando FIR Vorto→Dante, F025, e conta com ele). O F099 (negociação Patch-Zero terceira opção) não entra no gate: na rota Ouro, ele destrava o quebra-cabeça da Fase 2. O F128 (Cena 4 Beatriz) também não entra: é o payoff do epílogo.
+**Threshold canônico:** Knowledge total **≥ 75% (~600 pontos)** AND **TODAS as 9 categorias agregadas ≥ 30 pontos** AND **Magia formal ≥ 45** AND **Cross-reference (Mecânico-meta) ≥ 15 pontos** AND **mínimo 3 plants F### específicos colhidos antes da escolha da saída, na arena**, entre: F021 (caixa zinco Galpão Cooperativo), F074 (caixa zinco Inácia Berenger), F077 (bilhete final Davi → Inácia, doc 13), F125 (Auditoria Cruzada completa, que destrava o memorando FIR Vorto→Dante, F025, e conta com ele). O F099 (negociação Patch-Zero terceira opção) não entra no gate: com Knowledge alta, ele destrava o quebra-cabeça de compilação reversa do Locke Core. A saída do Ouro, além do gate, só abre se o jogador resolver o padrão com a própria cabeça; o jogo nunca aponta a resposta (GW-38). O F128 (Cena 4 Beatriz) também não entra: é o payoff do epílogo.
 
 **Filosofia:** vitória plena, esperança fundada. Doc 15 (F064) confirma linhagem Neo-Sylvania → Verônica → Gus: "selar, não erradicar". Sterling redirected pela própria DRE (auto-compilação reversa via diálogo + puzzle: Gus aplica o paradigma do inimigo contra ele mesmo, alegoria perfeita do theme). GRE desfeito limpo. Selve preserved.
 
-**Cena climax (rota oeste):**
+**Cena do final (saída oeste):**
 - Duração ~120 segundos. Composta + sequência de puzzle Knowledge-driven.
 - Sterling cai sem fala dramática. Cessa de operar. Cúpula apaga.
 - Patch-Zero selado em laboratório controlado pós-jogo (não solto). Cooperação internacional ativa (Cidades-Gêmeas + Heliópolis-Nova).
@@ -164,7 +164,7 @@ A decisão final ocorre no **limite externo do Núcleo Mandelbrot Interno** (Sel
 
 ### 4.4 Por que não escolha binária
 
-Repete o que [[arco-principal]] já estabelece e [[pillars]] §1 mandata: filosofia Pillar 1 (lógica vence força) + Theme (inteligência serve à vida) significam **quem aprende mais salva mais**. Mecânica recompensa investigação, leitura, scan, anotação. Player que farma Bestiário sem ler Diário não chega no Ouro. Player que joga atento, lê, decifra, ganha o ending pleno. **Sem moral-meter visível; flag silenciosa.**
+Repete o que [[arco-principal]] já estabelece e [[pillars]] §1 mandata: filosofia Pillar 1 (lógica vence força) + Theme (inteligência serve à vida) significam **quem aprende mais salva mais**. Mecânica recompensa investigação, leitura, scan, anotação. Player que farma Bestiário sem ler Diário não chega no Ouro. Player que joga atento, lê, decifra, enxerga as três saídas e escolhe; o Ouro ainda pede o padrão resolvido por ele. **Sem moral-meter visível; flag silenciosa.**
 
 Filosoficamente: ending knowledge-gated é o jogo confiando no player. Se o player **entende** o sistema (DRE de Sterling, C-Arcane de Gus, Patch-Zero como anti-padrão Neo-Sylvania ancestral, traição Dante como tragédia consentida não engano), ele ganha o ending que articula essa compreensão. Se não entende, ganha o ending que reflete a opacidade dele. Não é castigo; é espelho.
 
@@ -226,7 +226,7 @@ Notificação dura 3-4 segundos, fade. Não pausa o jogo. Não força abrir Diá
 Em pause menu, ao expandir Layer micro, aparece linha "Próximo gate". Exemplo Bronze caminhando pra Prata:
 
 ```
-Próximo gate: Prata (rota norte, Núcleo Mandelbrot)
+Próximo gate: Prata (saída norte)
   Faltam: ~135 pontos de Knowledge total
   + média Companions deve atingir 30 (atualmente 22)
   + Sterling/PZ deve atingir 25 (atualmente 18)
@@ -455,4 +455,4 @@ Aplicáveis a sistemas Knowledge:
 
 ---
 
-**Última revisão:** 2026-05-16. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).
+**Última revisão:** 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).

@@ -2,7 +2,7 @@
 
 > **Status:** Revisão 1 concluída em sessão colaborativa com criador supremo (2026-05-15). Substitui versão prévia (que tinha Iolanda como antagonista) integralmente. **Canônico.**
 >
-> **Escopo:** RPG turn-based + puzzle + aventura, escopo fechado e definido por conteúdo (sem número de horas fixado), solo indie G1. Lore densa o suficiente pra sustentar o arco principal (8 beats macro, 6 arcos companion, climax 2 fases) e três variações de ending knowledge-gated. **Não** é enciclopédia AAA.
+> **Escopo:** RPG turn-based + puzzle + aventura, escopo fechado e definido por conteúdo (sem número de horas fixado), solo indie G1. Lore densa o suficiente pra sustentar o arco principal (8 beats macro, 6 arcos companion, clímax em duas lutas seguidas na Cúpula) e três variações de ending knowledge-gated. **Não** é enciclopédia AAA.
 >
 > **Imutáveis cross-ref:** `sinopse.md`, `docs/design/pillars.md`, `characters/prelore_vilao.md`, `Resources/gusworld/_INDEX.md`.
 >
@@ -132,7 +132,7 @@ Os Dutos Infernais (setting Cauã, Pillar 5) **não são um distrito de superfí
 Sede de Sterling Corp. Visualmente é o mesmo setting com duas zonas opostas:
 
 - **Exterior (Catedrais de Silício corrompidas):** torres híbridas onde Sterling tentou fundir arquitetura cidade + biomassa Selve. Falhou. Resultado: estrutura morta-viva, mistura repulsiva e tecnicamente fascinante. Cresce como tumor entre o Núcleo Metropolitano e o Anel Verde.
-- **Interior (Cúpula Sterling):** santuário euclidiano estéril. Geometria perfeita, branco-cromo, sem qualquer traço orgânico. Espelhos. Servidores silenciosos. É onde Sterling vive. É onde o boss final acontece (2 fases: Rede Distribuída → Locke Core).
+- **Interior (Cúpula Sterling):** santuário euclidiano estéril. Geometria perfeita, branco-cromo, sem qualquer traço orgânico. Espelhos. Servidores silenciosos. É onde Sterling vive. É onde acontecem as duas lutas seguidas do fim do jogo, na arena: a do Sterling, em chão de cidade (Rede Distribuída → apagão e restauração → Locke Core), e, depois de um ponto de retomada, a do Patch-Zero, em chão de floresta, que é a última.
 
 ---
 
@@ -354,7 +354,7 @@ Zonas infectadas têm, misturado ao soundscape, um ruído baixo que lembra sussu
 
 #### Canal 3: Persona dialogável em boss arenas
 
-Em três encontros obrigatórios (o 1º no primeiro arco que o jogador fizer entre Bento e Jaci, o 2º no outro, o 3º na fase 1 do clímax), Patch-Zero **fala diretamente com Gus** via terminal projetado, espelho rachado, ou superfície reflexiva qualquer. Oferece propostas:
+Em três encontros obrigatórios (o 1º no primeiro arco que o jogador fizer entre Bento e Jaci, o 2º no outro, o 3º na luta do Sterling na Cúpula, no fim da Rede Distribuída), Patch-Zero **fala diretamente com Gus** via terminal projetado, espelho rachado, ou superfície reflexiva qualquer. Oferece propostas:
 
 - Trégua falsa ("eu te ajudo a derrotar Sterling se você me liberta na rede").
 - Provocação filosófica ("você é igual a ele, gus. ambos otimizam. apenas em direções opostas.").
@@ -368,13 +368,13 @@ Em zonas infectadas, o shader Perlin que rege flora/fauna **glitcha visualmente*
 
 ### 8.4 Relação com Sterling
 
-Sterling Corp **achou Patch-Zero em -3** e tentou domá-lo. Não conseguiu: o escape de -0.25 foi acidente, e a contenção massiva que veio depois também falhou. Agora finge publicamente que Patch-Zero não existe ("comportamentos emergentes inesperados"; ver `comic-reliefs/cena-06-bug-declarado-feature.md`).
+A data oficial é que a Sterling Corp **achou Patch-Zero em -3**, e é mentira: o Sterling persegue o Patch-Zero desde menino, e o jogador monta a data verdadeira juntando os documentos. A empresa tentou domá-lo. Não conseguiu: o escape de -0.25 foi acidente, e a contenção massiva que veio depois também falhou. Agora finge publicamente que Patch-Zero não existe ("comportamentos emergentes inesperados"; ver `comic-reliefs/cena-06-bug-declarado-feature.md`).
 
 Patch-Zero **odeia** Sterling especificamente. Sterling tentou capturar e domesticar; Patch-Zero não esquece. Em diálogos com Gus, Patch-Zero refere a Sterling como "o que tentou nos enjaular". Plural deliberado.
 
 ### 8.5 Destino narrativo
 
-Patch-Zero é **selado, não destruído**. No clímax, Gus consegue contenção parcial (Pillar 2, fronteira final = caos irredutível). Sterling cai. Patch-Zero adormece, mas continua existindo. Hook sequel: stinger pós-créditos (B.8) mostra célula pulsando em laboratório distante. Diário entry final: "Sinal anômalo detectado em [cidade-irmã]."
+Patch-Zero é **selado, não destruído**. Sterling cai na primeira luta da Cúpula, e então se revela que foi o Patch-Zero quem o restaurou no apagão; a arena vira floresta, e a última luta do jogo é contra o Patch-Zero, com os cinco. Gus consegue contenção parcial (Pillar 2, fronteira final = caos irredutível). Patch-Zero adormece, mas continua existindo. Hook sequel: stinger pós-créditos (B.8) mostra célula pulsando em laboratório distante. Diário entry final: "Sinal anômalo detectado em [cidade-irmã]."
 
 Detalhes técnicos completos em `docs/narrative/characters/patch-zero.md`.
 
@@ -509,9 +509,9 @@ Hospital cobra crédito por cura rápida (Pillar 4 / hospital + economia). Cura 
 - **-8**: *Surto silencioso no Pelicano Branco.* **Lia e Solano Vanderbist** (pais Jaci) morrem. Causa oficial: anomalia botânica. Causa real (ending Ouro): vetor experimental Sterling. Mariana suspeita; nunca prova.
 - **-7**: *Contaminação da Catedral Menor de Atelaiá.* Mestre-Aprendiz **Hilário Tepenkov** (companheiro estudos Bento) morre. Bento (7) presente; sobrevive por estar perto do escudo Velhusto. Patch-Zero pré-existente confirmado.
 - **-6**: **Adila Murmúrio** consolida tutela administrativa plena Cult Mirage pró-Sterling (passa de Hierofante nominal a operacional plena). Sonja Murmúrio, morta em -34 aos 33 anos (canon timeline:86 + CHARS:82 + factions:505), deixa o vínculo materno operando há vinte e oito anos como ausência calibrada.
-- **-5**: *Acidente da Subestação 7.* **Davi Berenger** (16, irmão Cauã) morre. Causa oficial: acidente operacional, pelo laudo assinado pela FIR; a carta que a FIR mandou à Inácia culpa a negligência do menor, e os dois papéis oficiais não contam a mesma morte. Causa real (ending Ouro): alvo deliberado por documentar irregularidades FIR. Bilhete final preservado por Inácia ([[in-world-docs]] doc 13). Cauã tinha 8 anos.
+- **-5**: *Acidente da Subestação 7.* **Davi Berenger** (16, irmão Cauã) morre. Causa oficial: acidente operacional, pelo laudo assinado pela FIR. Causa real (ending Ouro): alvo deliberado por documentar irregularidades FIR. Bilhete final preservado por Inácia ([[in-world-docs]] doc 13). Cauã tinha 8 anos.
 - **-5**: **Dante (8 anos) recrutado por Diretor Cassiano Vorto da FIR.** Aliciamento canônico começa.
-- **-3**: Sterling Corp localiza bug primordial Patch-Zero. Tentativa de captura. Falha parcial. **Catedral Menor de São Vargas saqueada** por Sterling Corp. Mestres **Ardenia Falke** e **Cândido Rui** desaparecem. Wound institucional Ordem Recursiva.
+- **-3**: Sterling Corp localiza bug primordial Patch-Zero, na data oficial, que é mentira (o Sterling o persegue desde menino). Tentativa de captura. Falha parcial. **Catedral Menor de São Vargas saqueada** por Sterling Corp. Mestres **Ardenia Falke** e **Cândido Rui** desaparecem. Wound institucional Ordem Recursiva.
 - **-2**: Cross-contamination via amostra Polis-Vermelha. **Polis-Vermelha cai.** **Padrinho Tiago** volta ao posto de coordenação do Underground.
 - **-1**: **Iara deserta do Cult Mirage** aos 11 anos.
 - **-0.5**: **Aldebrando Chevalier (pai Bento) morre** na Catedral Menor de Atelaiá, durante Vigília restrita de doze mestres: interferência ressonante calibrada que a Sterling Corp introduziu na câmara central para silenciá-lo, depois que ele descobriu o rastro precoce da corporação em cripto-glifo Era 1 profundo (na mesma operação morrem Felippe Garante e três ou quatro mestres pró-Sterling; os demais sobrevivem). Registro oficial: queda em ruína. Eliminação real atribuída a contrato Sterling Corp não verbalizado em fólio público. Diário pessoal de Aldebrando preservado por Velhusto, entregue a Bento três meses antes do início do jogo.
@@ -526,15 +526,17 @@ Personagens secundários canônicos com peso narrativo no arco principal ou side
 ### Aliados e mentores
 
 - **Anciã Mariana Vanderbist** (89), avó da Jaci. Líder informal Pelicano Branco. Lê Selve. Mentora cautelosa (não toma protagonismo).
-- **Mestre-Hierofante Velhusto** (70), líder Ordem Recursiva. Mentor distante Bento. Apoia tradicionalistas contra Sterling. Perdeu 3 aliados próximos no processo: a Ardenia e o Cândido, que a [[timeline]] registra, e um terceiro que ele nunca nomeia em voz alta.
+- **Brunus "Vetorial" Solveckt**, boticário-médico itinerante, mentor do Gus há poucas semanas quando some: o sumiço abre o jogo, e o pai do Gus sabe mais do que diz. Deixa rastros em cada região no Ato 2; o motivo é revelado na masmorra final; reaparece no Ato 3 em todos os caminhos. Ficha: [[characters/brunus-vetorial|brunus-vetorial]].
+- **Seu Bertoldo**, o velho da praça. Conhece o Gus e finge que não em público: observava o menino do xadrez e nunca se mostrou, e o motivo é mistério. É quem diz que os arcontes são ladrões de nomes, o fio que amarra a camada gnóstica à história. Ficha: [[characters/bertoldo-platao|bertoldo-platao]].
+- **Mestre-Hierofante Velhusto** (70), líder Ordem Recursiva. Mentor distante Bento. Apoia tradicionalistas contra Sterling. Perdeu 2 aliados próximos no processo: a Ardenia e o Cândido, que a [[timeline]] registra.
 - **Padrinho Tiago** (55), coordenador atual Underground em GusWorld City. Mentor da Linda desde a infância dela. Engenheiro telecom; aposentado só do posto de coordenação, ao qual voltou em -2.
 - **Inácia Berenger** (45), mãe Cauã. Técnica QA ex-Apex-Data. Vive contida. Sabe mais do que conta. Guarda documentos comprometedores de Davi.
-- **Gargi Vance** (43), mãe Gus. Técnica de bancada eletrônica. Trabalha em casa. Safe-base canônica Gus. Personagem âncora emocional, ofuscada deliberadamente (não toma protagonismo).
-- **Pyotor Vance** (46), pai Gus. Médico-cyber itinerante (medicina + bioengenharia + bioeletrônica + eng robótica + implantes) em rotação fronteira-Selve atendendo vilarejos pós-Êxodo (Pelicano Branco, Garça-Preta-Nova, Caracará-Cinza, Sabiá-de-Bronze). Hobby: programação. Separado amigavelmente de Gargi desde Gus aos 6 anos (ano -5). Cartas raras (3-4 no jogo total).
-- **Yakov Vance** (42), tio paterno do Gus, irmão mais novo de Pyotor (4 anos a menos). Um dos melhores engenheiros de software do reino, também geólogo; combina ambas formações na maior mineradora do reino. Stack canon de prospecção subterrânea não-invasiva em 5 tecnologias: (a) radar GPR de penetração subterrânea, (b) sísmica de reflexão por explosões controladas, (c) tomografia muônica passiva por raios cósmicos, (d) magnetotelúrica de condutividade por fluxo iônico, (e) espectrometria microbiana bioluminescente de sub-superfície. Inovação canon registrada: 89% de redução de mortalidade em prospecção subterrânea via fusão multi-sensor. Apresentará xadrez ao Gus em visita esporádica anos depois (complementar à programação de Pyotor).
+- **Gargi Vance** (43), mãe Gus. Técnica de bancada eletrônica. Trabalha em casa. Foi ela quem instalou o aparelho do Gus; quem o ajusta é um doutor, que some na hora certa, obra da empresa, e é assim que o Dante entra. Safe-base canônica Gus. Personagem âncora emocional, ofuscada deliberadamente (não toma protagonismo).
+- **Pyotor Vance** (46), pai Gus. Médico-cyber itinerante (medicina + bioengenharia + bioeletrônica + eng robótica + implantes) em rotação fronteira-Selve atendendo vilarejos pós-Êxodo (Pelicano Branco, Garça-Preta-Nova, Caracará-Cinza, Sabiá-de-Bronze). Conhecido nas aldeias, escondido da cidade. Hobby: programação. Separado amigavelmente de Gargi desde Gus aos 6 anos (ano -5). Cartas raras (3 ou 4 por ano). Chega em outubro, depois do fim do jogo.
+- **Yakov Vance** (42), tio paterno do Gus, irmão mais novo de Pyotor (4 anos a menos). Um dos melhores engenheiros de software do reino, também geólogo; combina ambas formações na maior mineradora do reino. Stack canon de prospecção subterrânea não-invasiva em 5 tecnologias: (a) radar GPR de penetração subterrânea, (b) sísmica de reflexão por explosões controladas, (c) tomografia muônica passiva por raios cósmicos, (d) magnetotelúrica de condutividade por fluxo iônico, (e) espectrometria microbiana bioluminescente de sub-superfície. Inovação canon registrada: 89% de redução de mortalidade em prospecção subterrânea via fusão multi-sensor. Um aparelho dele ajudou a empresa a achar o Patch-Zero, sem que ele saiba. Apresentou o xadrez ao Gus (complementar à programação de Pyotor): o Gus joga desde os 5 e, na praça, desde os 7.
 - **Atelaiana de Sevra Chevalier**, mãe biológica viva do Bento, irmã consanguínea de Mestre Lavínia Sevra. Partiu da Catedral três meses após o parto (canon R4 deep-lore).
 - **Irmão-aprendiz do Bento** (nome intencionalmente não-escrito; canon [[CHARS]] §2 e §5). Morto em zona Patch-Zero antes de -7. Wound primeiro Bento, antecede Hilário Tepenkov. Pulso na clavícula esquerda como marca canônica. Detalhes a definir em sequel.
-- **Edilma Alencar** (44), mãe Dante. Operária têxtil. Vive isolada em apartamento subsidiado pós-morte de Salviano, sem sequestro até o Ato 3: até lá, a chantagem sobre Dante é ameaça de fundo; no Ato 3 ela é levada à Caverna dos Perdidos. Interações mínimas no jogo: uma visita opcional no Ato 2, depois do recrutamento do Dante, com café servido pela porta entreaberta, e a cena em silêncio depois do reveal do Dante. Cross-ref [[characters/dante-grid]] (arco wound canônico).
+- **Edilma Alencar** (44), mãe Dante. Operária têxtil. Vive isolada em apartamento subsidiado pós-morte de Salviano, sem sequestro até o Ato 3: até lá, a chantagem sobre Dante é ameaça de fundo; no Ato 3 ela é levada à Caverna dos Perdidos. Interações mínimas no jogo: uma visita opcional no Ato 2, depois do recrutamento do Dante, com café servido pela porta entreaberta, e a cena em silêncio depois do reveal do Dante. Na Caverna se descobre a ameaça que o Dante escondia. Cross-ref [[characters/dante-grid]] (arco wound canônico).
 - **Otmar Neumann** (50), pai Linda. Engenheiro analógico. Vive em apartamento simples Zona do Silêncio.
 - **Brígida Neumann** (49), mãe Linda. Musicista (violão). Hospeda versão antiga da Festa da Compilação ([[tradicoes-cultura]] §1).
 
@@ -580,7 +582,7 @@ Personagens secundários canônicos com peso narrativo no arco principal ou side
 ### Acadêmicos/historiadores citados (lore-fundo)
 
 - **Verônica Atelaiá** (morta em -35, aos 43 anos canônicos, canon F5-BK.AUDIT T3-CR-16). Última grande pensadora pré-Sterling. Nasc -78, ativa -45. Primeira teorizadora Patch-Zero como anomalia ontológica genuína. Tratado anônimo classificado "anomalia folclórica" por Sterling Locke em -25 (post-mortem). Atribuída ao tratado anônimo doc 10. Morreu pobre, em registro institucional preservado pela linhagem matrilinear cronistas Atelaiá.
-- **Bartolo Penkin** (~50 quando desapareceu, em -12), engenheiro QA sênior Apex-Data. Atribuído ao relatório audit doc 5. Desaparecido pós-vazamento.
+- **Bartolo Penkin** (~50 quando desapareceu, em -12), engenheiro QA sênior Apex-Data. Atribuído ao relatório audit doc 5. Desaparecido pós-vazamento; o sumiço é ligado à Sterling Corp, no mesmo ano do implante do Sterling.
 
 ---
 
@@ -635,4 +637,4 @@ Cumprimentos variam por setting (Cidade: "Compila bem"; Catedrais: "A engrenagem
 
 ---
 
-**Última revisão:** 2026-12-23: o canal 2 de Patch-Zero (§8.3) segue a decisão do líder de 23/12/2026, sem voz humana no jogo. Revisão anterior: 2026-05-15. Lore-bible canônica (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23: o canal 2 de Patch-Zero (§8.3) segue a decisão do líder de 23/12/2026, sem voz humana no jogo; e, pelas decisões de história do mesmo dia, o clímax em duas lutas na Cúpula, a data oficial do achado do Patch-Zero, o laudo único do Davi, os dois aliados do Velhusto, o sumiço do Bartolo, a família Vance, o Brunus e o Seu Bertoldo. Revisão anterior: 2026-05-15. Lore-bible canônica (expansão Bloco G). Atualizações exigem aprovação do criador supremo.

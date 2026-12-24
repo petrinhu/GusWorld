@@ -85,6 +85,8 @@ A suspeita foi **desfeita por uma análise de complementaridade.** Compararam os
 
 ## Papel no jogo (Era 3)
 
+- **O sumiço que abre o jogo:** o Brunus é mentor do Gus há poucas semanas quando some, e o sumiço é o catalyst. O pai do Gus sabe mais do que diz.
+- **Sempre um passo à frente:** no Ato 2 deixa rastros em cada região; o motivo do sumiço é revelado na masmorra final, no coração da Selve Profunda; ele reaparece no Ato 3 em todos os caminhos.
 - **Mentor-boticário:** fornece ao Gus antídotos, reagentes e bio-ampolas. Fonte de cura/consumível e de conhecimento aplicado. Complementa a Jaci "Proxy" (bio-síntese de vilarejo) com a química-tecnologia de bancada e estrada.
 - **Guardião da memória do ancestral:** ancora o Gus à figura de Pyotor I sem entregar tudo. Solta meias-frases sobre "um Vance que ele conheceu, faz tempo", que soam metáfora ao Gus mas são literais. **Foreshadow do arco Dragon** sem queimá-lo.
 - **Voz da paciência:** para o prodígio de 11 anos que quer resolver tudo agora, Brunus é o contraponto do "isso leva tempo, e tempo tem valor". Ensina a preferência temporal sem nunca usar a palavra.
@@ -106,7 +108,7 @@ A suspeita foi **desfeita por uma análise de complementaridade.** Compararam os
 
 ## Arco no clímax (Dragon Victory), exclusivo do branch do perdão a Dante
 
-> **Precondição:** só ocorre se o Gus perdoa Dante. Quem rejeita o Dante não vê nada disto: a luta final segue normal, sem despertar de linhagem, sem Brunus na arena. Sem versão reduzida no branch sem perdão; a escolha tem peso real. Cross-ref: `docs/narrative/deep/dragon-victory-deep.md` (pré-condições e a fronteira entre a cutscene e a arena).
+> **Precondição:** só ocorre se o Gus perdoa Dante. Quem rejeita o Dante não vê nada disto: a luta do Sterling na Cúpula segue normal, sem despertar de linhagem, sem Brunus na arena (o reaparecimento dele no Ato 3, que vale para todos os caminhos, é fora desta luta). Sem versão reduzida no branch sem perdão; a escolha tem peso real. Cross-ref: `docs/narrative/deep/dragon-victory-deep.md` (pré-condições e a fronteira entre a cutscene e a arena).
 
 ### A exceção de uma vida
 
@@ -114,7 +116,7 @@ Setecentos anos de "some nos momentos-chave", o Flaw que o define desde o velór
 
 ### Papel na arena: escudo, nunca a espada
 
-Brunus não troca golpes ofensivos com o Sterling. Junto com Pyotor Vance, o ancestral espiritual e Yakov, ele assume a **defesa**: protege os seis companheiros de jornada (que se afastam a pedido da linhagem) e torna a arena sobrevivível para que o Gus, e só o Gus, desfira o golpe que derrota o Sterling (o Fireball, cem por cento certeiro). A família guarda; não vence por ele. Pillar 4 intacto: nenhum adulto resolve o clímax, o Gus resolve.
+Brunus não troca golpes ofensivos com o Sterling. Junto com Pyotor Vance, o ancestral espiritual e Yakov, ele assume a **defesa**: os cinco companheiros ficam em cena e seguram a linha junto com os adultos, e a arena fica sobrevivível para que o Gus, e só o Gus, desfira o golpe que derrota o Sterling (o Fireball, cem por cento certeiro), que sai quando ele decifra a fechadura do Locke Core. A família guarda; não vence por ele. Pillar 4 intacto: nenhum adulto resolve o clímax, o Gus resolve.
 
 Séculos de corpo bem cuidado e reflexo aguçado dão a Brunus uma capacidade de combate muito acima da de um homem comum, o suficiente para aguentar o que precisa aguentar, não para ofender.
 
@@ -128,7 +130,7 @@ Ao tomar a ampola, Brunus ganha a mesma assinatura visual do despertar do Gus (a
 
 ### O segredo, visto por quem importa
 
-A linhagem inteira, e o Gus, veem Brunus se transformar. Não é revelação pública: para o resto de GusWorld, o que aconteceu na arena fica como histeria de batalha, sem prova, sem manchete, e Brunus pode seguir incógnito depois, como sempre viveu. Mas para os que ele mais temeu perder, o filho do amigo e o neto do amigo, o segredo de setecentos anos finalmente se mostra, sem precisar de palavra. É o Need pago: Brunus não é a sombra de Pyotor I nem uma vida roubada do tempo. É o homem que apareceu de novo, por amizade, na hora que importava.
+A linhagem inteira, o Gus e os companheiros veem Brunus se transformar. A revelação do segredo de setecentos anos é do Yakov e dos companheiros, que não sabiam da longevidade. O Pyotor e o Gus já sabiam; para eles a surpresa é a ampola, que o Brunus disse ter destruído. Não é revelação pública: para o resto de GusWorld, o que aconteceu na arena fica como histeria de batalha, sem prova, sem manchete, e Brunus pode seguir incógnito depois, como sempre viveu. É o Need pago: Brunus não é a sombra de Pyotor I nem uma vida roubada do tempo. É o homem que apareceu de novo, por amizade, na hora que importava.
 
 ### O preço, e quem paga a dívida ao contrário
 
@@ -191,4 +193,4 @@ Na rota da fronteira-Selve, Brunus atende um médico itinerante ferido, descobre
 
 ---
 
-**Última revisão:** 2026-07-03. Adicionado o arco do clímax (Dragon Victory, exclusivo do branch do perdão a Dante); ver seção "Arco no clímax (Dragon Victory)". Canônico (revisado pelo criador supremo, 2026-07-03).
+**Última revisão:** 2026-12-23. Sumiço como catalyst, rastros no Ato 2, motivo na masmorra final, reaparecimento no Ato 3 e quem descobre o segredo na arena, pelas decisões de história do líder de 23/12/2026. Canônico (revisado pelo criador supremo).

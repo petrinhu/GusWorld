@@ -2,7 +2,7 @@
 
 > Parte de [Alívios Cômicos](../comic-reliefs.md).
 
-**Contexto:** Periferia Industrial (Ferrovelhos). Dante faz manutenção no aparelho ortodôntico do Gus. **Plantar suspeita**; dispara só após 3 recrutamentos de Ato 2 completos (~60%; conta só recrutamentos, não o retorno do Cauã) (D.1).
+**Contexto:** Periferia Industrial (Ferrovelhos). Dante faz manutenção no aparelho ortodôntico do Gus. **Plantar suspeita**; dispara só três recrutamentos depois da entrada do Dante (conta só recrutamentos, não o retorno do Cauã) (D.1).
 
 ```
 [OFICINA DE DANTE, bancada coberta de sucata. Gus deitado, boca

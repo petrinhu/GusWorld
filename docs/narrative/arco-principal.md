@@ -53,12 +53,13 @@ Este é um **corolário do theme central** acima ("a inteligência mais alta é 
 ## Tom e referências
 
 - **Tom dominante:** otimismo investigativo com camada gótica subjacente. *Chrono Trigger* (party leve, beats emocionais limpos, sem cinismo adulto) é referência primária. Atmosfera de *Hollow Knight* (lore por ambiente, melancolia contida) atravessa a Selve e a Cúpula Sterling.
-- **Pace alvo:**
-  - 50% otimismo curioso (recrutamento, descoberta, sidequest, comic relief).
-  - 30% tensão crescente (presença Sterling, infecção Selve, fricção party).
-  - 15% melancolia (Polis-Vermelha caída, foreshadow Dante, custo de cada vitória).
-  - 5% terror puro (Patch-Zero ativo, áudio ambient infectado).
-- **Público:** 11-15 anos. Tom analítico, não power-fantasy adulta. **Sem palavrão; "que horror" é o limite** (Pillar 4).
+- **Pace alvo (conta do tom):**
+  - 55% otimismo e humor (recrutamento, descoberta, sidequest, comic relief).
+  - 21% tensão crescente (presença Sterling, infecção Selve, fricção party).
+  - 13% melancolia (Polis-Vermelha caída, foreshadow Dante, custo de cada vitória).
+  - 8% terror (Patch-Zero ativo, áudio ambient infectado, medo perto de casa).
+  - 3% silêncio (cena sem música nem fala).
+- **Classificação:** indicado a partir de 14 anos. A frase única da classificação e as duas listas da regra (a proteção do Gus, fixa em qualquer idade; o que o mundo em volta mostra, que segue a classificação) moram na regra do protagonista de `docs/design/pillars.md` (Pillar 4). Tom analítico, não power-fantasy adulta. **Sem palavrão; "que horror" é o limite** (Pillar 4).
 
 ---
 
@@ -80,7 +81,7 @@ Detalhes em `characters/patch-zero.md`. Resumo:
 - **Natureza:** anti-padrão (rompe Knowledge Progression localmente) + consciência alien (planeja, fala, manipula).
 - **Origem multi-causal:** bug primordial da Selve + captura Sterling fracassada + amostra Polis-Vermelha + escape do laboratório.
 - **Manifestação multi-canal:** texto no Diário do Gus, áudio ambient, persona dialogável em bosses, bug visual ambient.
-- **Selado, não destruído**, no climax. Hook sequel.
+- **É a última luta do jogo**, na arena da Cúpula que vira floresta, com os cinco do lado do jogador. Selado, não destruído. Hook sequel.
 
 ### Dante "Grid" Alencar (traidor interno)
 
@@ -88,9 +89,10 @@ Ver `characters/party.md` para spec completa. Resumo:
 
 - **Companion funcional do ato 2 até o reveal.**
 - **Sterling o aliciou** anos antes do jogo (Renfield-like; sedução pragmática + admiração pela capacidade do vilão de dobrar a infraestrutura).
-- **Acesso de root nos implantes do Gus** (única pessoa autorizada a fazer manutenção da Matriz Ortodôntica). Instala rootkit gradual. Telemetria do Gus espelhada para o mainframe Sterling.
-- **Foreshadow narrativo + mecânico** (B.7 e D.1). Stats do Gus degradam visivelmente no late game.
-- Mini-boss intermediário no ato 3. Não participa do final boss (Sterling).
+- **Três camadas, na ordem em que o jogador as descobre:** primeiro ele parece vítima; na traição parece cínico, e é o que diz de si mesmo ("eu escolhi"); só na Caverna dos Perdidos o jogador descobre a ameaça à mãe, que ele escondia. Ele acha que escolheu, mas o caminho foi montado. O gesto final é calado.
+- **Acesso de root nos implantes do Gus.** A mãe instalou a Matriz Ortodôntica e um doutor a ajusta; o doutor some, obra da empresa. Na emboscada encenada pelo Vorto, uma peça do aparelho se quebra de propósito e o conserto pede os dedos modulares do Dante. O Gus aceita por necessidade, não por confiança. Instala rootkit gradual. Telemetria do Gus espelhada para o mainframe Sterling.
+- **Foreshadow narrativo + mecânico** (B.7 e D.1). Stats do Gus degradam visivelmente no late game. O Dante passa a escrever igual ao Gus, com as manias dele, porque copia do que rouba do aparelho, e o Bento nota que a letra não é a do Dante.
+- Mini-boss no início do ato 3, nas Catedrais de Silício. Não chega às lutas da Cúpula.
 
 ---
 
@@ -99,8 +101,8 @@ Ver `characters/party.md` para spec completa. Resumo:
 | Ato | Fatia da campanha (sem horas, C-15) | Função |
 |---|---|---|
 | **Ato 1 (Diagnóstico)** | 0-20% | Setup. Cidade. Sumiço do Brunus (catalyst). Missão solo de abertura recruta o Companion #1 (Cauã). |
-| **Ato 2 (Compilação)** | 20-75% | Cinco arcos companion novos (Iara, Bento, Linda, Dante, Jaci) + retorno de aprofundamento do Cauã. Sterling presente em todos; a primeira aparição dele é sempre no Setor Mirage (Arco Iara), e até ela as cenas Sterling dos outros arcos são propaganda corporativa sem o rosto dele. Knowledge cresce. Foreshadow Dante dispara após 3 recrutamentos completos (~60%). |
-| **Ato 3 (Decodificação)** | 75-100% | Catedrais de Silício corrompidas → Cúpula Sterling. Dante reveal e mini-boss. Boss final 2 fases. Triple hook pós-créditos. |
+| **Ato 2 (Compilação)** | 20-75% | Cinco arcos companion novos (Iara, Bento, Linda, Dante, Jaci) + retorno de aprofundamento do Cauã. Sterling presente em todos; a primeira aparição dele é sempre no Setor Mirage (Arco Iara), e até ela as cenas Sterling dos outros arcos são propaganda corporativa sem o rosto dele. Knowledge cresce. Foreshadow Dante dispara três recrutamentos depois da entrada do Dante. O Brunus está sempre um passo à frente: o jogador acha rastros dele em cada região. |
+| **Ato 3 (Decodificação)** | 75-100% | Catedrais de Silício (as torres em volta da Cúpula): reveal e mini-boss do Dante → Caverna dos Perdidos → masmorra final, no coração da Selve Profunda (fim da viagem) → subida pelas drenagens até debaixo da Cúpula → duas lutas seguidas na arena da Cúpula, a do Sterling com chão de cidade e, depois de um ponto de retomada, a do Patch-Zero com chão de floresta → o final se escolhe andando, na arena. Triple hook pós-créditos. |
 
 ---
 
@@ -113,13 +115,13 @@ Estrutura geral: setup + 6 arcos companion (1 beat principal cada) + clímax. Ca
 | 1 | **Setup** | Núcleo Metropolitano. Sumiço do Brunus (catalyst). Missão solo de abertura recruta o Companion #1 (Cauã). | 1 |
 | 2 | **Slot de Ato 2 (1º)** | Primeiro slot em ordem livre. | 2 |
 | 3 | **Slot de Ato 2 (2º)** | Segundo slot. | 2 |
-| 4 | **Slot de Ato 2 (3º)** | Terceiro slot. **Foreshadow Dante dispara após 3 RECRUTAMENTOS completos** (conta só recrutamentos, não o retorno do Cauã), se Dante ainda não recrutado. | 2 |
+| 4 | **Slot de Ato 2 (3º)** | Terceiro slot. | 2 |
 | 5 | **Slot de Ato 2 (4º)** | Quarto slot. | 2 |
 | 6 | **Slot de Ato 2 (5º)** | Quinto slot. | 2 |
 | 7 | **Slot de Ato 2 (6º)** | Sexto e último slot. Convergência iminente. | 2/3 |
-| 8 | **Climax (Decodificação Final)** | Dante reveal, mini-boss Dante, boss Sterling 2 fases, ending. | 3 |
+| 8 | **Climax (Decodificação Final)** | Dante reveal e mini-boss, Caverna dos Perdidos, masmorra final na Selve Profunda, lutas seguidas contra o Sterling e o Patch-Zero na Cúpula, ending escolhido na arena. | 3 |
 
-Os **6 slots de Ato 2** são: **5 arcos de recrutamento** novos (Iara, Bento, Linda, Dante, Jaci) + **1 retorno de aprofundamento do Cauã** (que já entrou na party na abertura). A ordem dos 6 é **livre** (B.6). Cada um funciona standalone. Foreshadow Dante não depende de ordem específica.
+Os **6 slots de Ato 2** são: **5 arcos de recrutamento** novos (Iara, Bento, Linda, Dante, Jaci) + **1 retorno de aprofundamento do Cauã** (que já entrou na party na abertura). A ordem dos 6 é **livre** (B.6). Cada um funciona standalone. Foreshadow Dante não tem slot fixo: dispara três recrutamentos depois da entrada do Dante (conta só recrutamentos, não o retorno do Cauã).
 
 Total de sub-beats internos: 6 slots × 4 (Kishōtenketsu) = **24 sub-beats** + setup + clímax = **~26 sub-beats jogáveis**.
 
@@ -129,7 +131,7 @@ Total de sub-beats internos: 6 slots × 4 (Kishōtenketsu) = **24 sub-beats** + 
 
 ### Estado inicial do mundo
 
-GusWorld City funciona aparentemente. Janelarum trava periodicamente, mas as pessoas convivem. Holografia Sterling Corp está em todo poste no Setor Mirage. Anel Verde tem checkpoints federais. A Selve está aparentemente calma. Gus tem 11 anos e mora num apartamento modesto no Núcleo Metropolitano.
+GusWorld City funciona aparentemente. Janelarum trava periodicamente, mas as pessoas convivem. Holografia Sterling Corp está em todo poste no Setor Mirage. Anel Verde tem checkpoints federais. A Selve está aparentemente calma. Gus tem 11 anos e mora num apartamento modesto no Núcleo Metropolitano. O jogo vai de 21 de fevereiro ao equinócio de setembro, nas estações do sul, e o pai chega em outubro. O calendário da cidade é uma contagem regressiva real até "o silêncio", e o jogo se passa quando a conta acaba: é o grande mistério de fundo, e o manual de menos 1 fica como pista.
 
 ### Setup
 
@@ -137,11 +139,11 @@ GusWorld City funciona aparentemente. Janelarum trava periodicamente, mas as pes
 |---|---|
 | **Opening Image** | Apartamento Vance, Núcleo Metropolitano. Gus na própria bancada, refinando o **software** do Tavus-Drive (não solda de hardware). Gameplay mínimo desde o primeiro segundo. Cenário conta o personagem sem monólogo: peças de reposição, jogo de xadrez do tio Yakov, retrato da família (separada mas afetuosa, sem clima de ruptura), um objeto antigo do Brunus plantado como Chekhov barato. Câmera 3/4. Estabelece: lar, lógica, ofício. Ver `docs/design/gus-abertura.md` §2. |
 | **Tutorial diegético** | Doméstico, **sem combate**. Gus ensina o jogador os verbos scan (§6.1 gdd) e compilação (§6.2 gdd) mexendo nos próprios objetos do quarto (peças, deck de cartas, foto da família) e testando uma carta-token no ar, sem alvo. Controles de movimento/câmera aprendidos andando pelo apartamento. O primeiro combate do jogo NÃO acontece aqui: é cooperativo, na saída da missão de abertura (ver Recrutamento Companion #1). Ver `gus-abertura.md` §2. |
-| **Catalyst** | **Sumiço do mentor Brunus Vetorial** (boticário itinerante, cf. `characters/brunus-vetorial.md`). Gus vai à botica-laboratório do Brunus e a encontra vazia, com sinais de partida apressada, não de violência. Investiga por lógica (reusa o scan), acha um **recado pessoal endereçado a ele**. O recado planta, velado, a "força antiga" que persegue quem sabe demais (segredo de origem, nunca nomeado). Beats detalhados em `gus-abertura.md` §3-§6. |
+| **Catalyst** | **Sumiço do mentor Brunus Vetorial** (boticário itinerante, cf. `characters/brunus-vetorial.md`). Gus vai à botica-laboratório do Brunus e a encontra vazia, com sinais de partida apressada, não de violência. Investiga por lógica (reusa o scan), acha um **recado pessoal endereçado a ele**. O recado planta, velado, a "força antiga" que persegue quem sabe demais (segredo de origem, nunca nomeado). O Brunus era mentor do Gus havia poucas semanas, e o pai sabe mais do que diz. Pagamento: no Ato 2 o Brunus está sempre um passo à frente, com rastros em cada região; o motivo da fuga se revela na masmorra final; no Ato 3 ele reaparece em todos os caminhos. Beats detalhados em `gus-abertura.md` §3-§6. |
 | **Mãe** | Gargi pode pedir pra Gus não ir, recontextualizado em torno da preocupação com o **Brunus** (não com uma anomalia). Não é briga; é cuidado contido. Beat curto e opcional (cf. `gus-abertura.md` §6, §9). A família Vance permanece base segura; ninguém dela é ferido ou ameaçado. |
 | **Recrutamento Companion #1** | **Fixo: Cauã "Volt"**, recrutado ainda na abertura via a missão solo "O Mistério dos Aparatos" (Distritos Inferiores → Dutos Infernais). Investigação solo (aparatos possuídos → scan + triangulação → fragmento antigo espalhado pela catadora Doralice → descida aos Dutos → aparato da Era 1 ainda ligado → puzzle cooperativo de roteamento de energia). Cauã aparece hostil, rivais viram aliados resolvendo o aparato juntos. Ver `gus-abertura.md` §13. Não há mais escolha de qual companion vem primeiro (ver Branching foldback #1). |
 | **Foreshadow Sterling** | **Não dispara no Ato 1.** Adiado para o Ato 2, na primeira visita ao Setor Mirage (Arco Iara), preservando a associação Sterling↔Setor Mirage. O trajeto fixo da abertura não passa por lá. |
-| **Foreshadow Dante** | Independente de ordem, cena 4 de `comic-reliefs/cena-04-force-push.md` ("Force Push") **não dispara ainda**. Dispara em ato 2 após **3 RECRUTAMENTOS completos** (~60%); conta só os 5 recrutamentos, o retorno de aprofundamento do Cauã NÃO conta pro gatilho (ver "Foreshadow Dante: timing detalhado"). |
+| **Foreshadow Dante** | Independente de ordem, cena 4 de `comic-reliefs/cena-04-force-push.md` ("Force Push") **não dispara ainda**. Dispara em ato 2, **três recrutamentos depois da entrada do Dante**; conta só os 5 recrutamentos, o retorno de aprofundamento do Cauã NÃO conta pro gatilho (ver "Foreshadow Dante: timing detalhado"). |
 | **Break into Two** | O cruzamento de limiar acontece dentro da própria missão de abertura (Distritos Inferiores → descida aos Dutos Infernais). O Ato 1 fecha quando Cauã se junta à party ao fim da missão. Câmera muda de paleta, trilha muda de chave. Ato 2 começa. |
 
 ---
@@ -150,7 +152,7 @@ GusWorld City funciona aparentemente. Janelarum trava periodicamente, mas as pes
 
 ### Estrutura de cada slot companion (Kishōtenketsu interno)
 
-Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + **1 retorno de aprofundamento do Cauã** (já recrutado na abertura). Cada slot ocupa aproximadamente **30-50 minutos** de gameplay e segue:
+Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + **1 retorno de aprofundamento do Cauã** (já recrutado na abertura). Cada arco de companion deixa uma perda sem volta. Cada slot segue:
 
 | Sub-beat | Função | Conteúdo padrão |
 |---|---|---|
@@ -181,7 +183,7 @@ Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + 
 
 - **Ki:** Bento é o herdeiro próximo da Ordem Recursiva. Outros mestres da Ordem propõem **negociar com Sterling Corp** (aceitar parceria comercial pra "modernizar" as catedrais). Bento se opõe. Rachadura interna.
 - **Sho:** Gus + Bento exploram catedrais profundas. Confronto pillar 2 visual: Asmódico vs C-Arcane. Conjuro novo: **Cronômetro Ressonante**. Gus descobre cripto-glifos Neo-Sylvania que conectam com Patch-Zero (canal 4, bug visual em vitrais).
-- **Ten:** Patch-Zero **estava lá**, dormente, na contaminação residual da Catedral Menor de Atelaiá, onde Garante e três ou quatro mestres pró-Sterling morreram em -0.5. Sterling Corp acorda sem querer. Cena Sterling: a Diretora Penedo aparece em holograma corporativo; o Sterling assiste ao desastre por terminal, fora de quadro; ouve-se só a voz dele, satisfeita: "teste útil". Quem ainda não foi ao Setor Mirage não reconhece a voz. Bento enfrenta o eco dos mortos, vestígios contaminados que reproduzem a voz e o padrão deles (estilizado, compilação erro coletiva; P4).
+- **Ten:** Patch-Zero **estava lá**, dormente, na contaminação residual da Catedral Menor de Atelaiá, onde Garante e três ou quatro mestres pró-Sterling morreram em -0.5. Sterling Corp acorda sem querer. Cena Sterling: a Diretora Penedo aparece em holograma corporativo; o Sterling assiste ao desastre por terminal, fora de quadro; ouve-se só a voz dele, satisfeita: "teste útil". Quem ainda não foi ao Setor Mirage não reconhece a voz. Bento enfrenta o eco dos mortos: a sala que o registro oficial dá por ruída está inteira, os mestres repetem a última aula para carteiras vazias, e na lista de nomes da Ordem pulam um, deixando um silêncio do tamanho de um nome. O Bento sabe de quem é.
 - **Ketsu:** Combate contra Patch-Zero localizado (manifestação canal 3: persona dialogável; é o 1º encontro obrigatório se o arco Bento vier antes do arco Jaci, o 2º se vier depois). Bento se junta. Ordem Recursiva oficialmente toma posição: contra Sterling. Logo depois dispara a Cena 2 (`comic-reliefs/cena-02-tabulacoes-vs-espacos.md`).
 
 #### Arco Linda (Zona do Silêncio)
@@ -193,8 +195,8 @@ Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + 
 
 #### Arco Dante (Periferia Industrial): arco do traidor
 
-- **Ki:** Dante mantém oficina independente na Periferia Industrial (cena cômica de ambiente: `comic-reliefs/cena-11-janelarum-travou-de-novo.md`). Vive em rivalidade com FIR (publicamente). Aceita fazer manutenção da Matriz Ortodôntica do Gus de graça ("senta aí, não vou cobrar"). Gus confia.
-- **Sho:** Mini-quest pré-recrutamento: Gus + Dante neutralizam patrulha FIR. Dante mostra habilidade técnica excepcional (instalação rápida de torres modulares). Cena cômica plant: `comic-reliefs/cena-04-force-push.md` NÃO dispara ainda. Foreshadow visual: expressão de Dante já tem 1-2 micro-momentos frios.
+- **Ki:** Dante mantém oficina independente na Periferia Industrial (cena cômica de ambiente: `comic-reliefs/cena-11-janelarum-travou-de-novo.md`). Vive em rivalidade com FIR (publicamente). Primeira camada: parece vítima.
+- **Sho:** Mini-quest pré-recrutamento: Gus + Dante neutralizam patrulha FIR, uma emboscada que o Vorto encena para o Dante "ser salvo". Na luta, uma peça da Matriz Ortodôntica do Gus se quebra de propósito; o doutor que ajustava o aparelho sumiu, obra da empresa, e o conserto pede os dedos modulares do Dante. O Dante conserta de graça ("senta aí, não vou cobrar"). O Gus aceita por necessidade, não por confiança. Dante mostra habilidade técnica excepcional (instalação rápida de torres modulares). Cena cômica plant: `comic-reliefs/cena-04-force-push.md` NÃO dispara ainda. Foreshadow visual: expressão de Dante já tem 1-2 micro-momentos frios.
 - **Ten:** Reveal aparente: FIR é vassala Sterling. Dante "descobre" isso junto com Gus (encenação; ele sempre soube). Indignação fingida. Cena Sterling: holograma corporativo (sem o rosto do Sterling até a visita ao Setor Mirage) diz que "talentos individuais da Periferia merecem reconhecimento corporativo".
 - **Ketsu:** Combate contra unidade FIR-Sterling. Dante se junta. Conjuro novo (técnico): **Torre Modular Anti-Aérea** (suporte tático). **A partir deste arco, telemetria do Gus começa a ser espelhada para Sterling Corp.** Sem que jogador saiba ainda.
 
@@ -203,7 +205,19 @@ Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + 
 - **Ki:** Jaci é farmacêutica jovem do vilarejo do Pelicano Branco (fronteira-Selve; EE-14 em `comic-reliefs/homenagens-diegeticas.md`). Vilarejo é alvo de "saneamento ecológico" Sterling Corp (eufemismo: extração de bio-amostras forçada). Jaci precisa sintetizar antídoto para um surto que **a Sterling Corp causou por negligência e escondeu** (vetor 4 do Patch-Zero, escape do laboratório).
 - **Sho:** Gus + Jaci entram na Orla Recursiva colhendo sementes-relíquia. Tutorial Selve (bestiário, padrões fractais, scan via óculos). Conjuro novo: **Antídoto Sintético** + **Bio-Sutura Rápida**.
 - **Ten:** No coração da Orla, encontram **Patch-Zero canal 3** (boss arena dialogável; é o 1º encontro obrigatório se o arco Jaci vier antes do arco Bento, o 2º se vier depois). Patch-Zero oferece a Jaci: "eu paro o surto se você me deixar passar pelo vilarejo." Jaci recusa horrorizada. Sterling Corp aparece via holograma drone, com o rosto da Diretora Penedo, e oferece "ajuda" pra debelar o surto (cobrando o vilarejo como propriedade).
-- **Ketsu:** Combate Patch-Zero local (instância pequena). Jaci se junta. Antídoto sintetizado. Vilarejo salvo, mas Patch-Zero escapou para zona mais profunda da Selve.
+- **Ketsu:** Combate Patch-Zero local (instância pequena). Jaci se junta. Antídoto sintetizado. O vilarejo é salvo menos um: o antídoto chega tarde para um ancião, e é a perda sem volta do arco. Dias depois o jogador repara nos sinais miúdos (a caçadora que conta as vigas do teto de trás para a frente, o reflexo do poço atrasado, as placas de latão viradas): o Patch-Zero passou pelo vilarejo assim mesmo, e a recusa da Jaci só lhe negou a permissão. Depois ele escapa para zona mais profunda da Selve.
+- **No capítulo dela**, no meio da história, a Jaci descobre que o médico que salvou o olho dela é o pai do Gus.
+
+### Fios que atravessam o Ato 2
+
+- **Brunus, um passo à frente:** rastros dele em cada região, até a masmorra final (ver Ato 3).
+- **"Deprecar" como palavra de escritório:** durante os Atos 1 e 2 o jogador lê a palavra como jargão da empresa e ri dela nas cenas de humor; ela vira no Ato 3.
+- **Medo perto de casa:** o medo do Patch-Zero chega a gente e lugares em que o jogador confia, sem corpo e sem rosto. Entre as entradas do Diário que ninguém escreveu, uma não é do Patch-Zero: é do Dante, na letra copiada do Gus, e o jogador só a reconhece relendo depois da Caverna. O texto da entrada é do líder.
+- **A casa dos Vance:** uma noite a casa recebe uma visita sem dano; o jogo dá três suspeitos, e a resposta vem no Ato 3.
+- **Polis-Vermelha:** parte das pichações da cidade caída entra no caminho normal; a filha que a Otília procura talvez seja a Iara, e a pergunta fica quase fechada, sem confirmação.
+- **Reorientação:** um conhecido do jogador volta da "reorientação" da empresa mudado, e não tem conserto até o fim do jogo. O procedimento nunca aparece, só o resultado.
+- **A morte do pai do Dante:** investigação em três peças, a terceira só no Ouro, sem fechar por completo; o Dante morre sem saber. Nenhuma peça sugere a leitura que o líder retirou.
+- **Camada gnóstica:** o Seu Bertoldo, que conhece o Gus e finge que não em público, planta desde os primeiros minutos que os arcontes são ladrões de nomes, e esse é o fio único que amarra a camada à história.
 
 ---
 
@@ -217,7 +231,7 @@ Estrutura **foldback + knowledge-gated**. Branches curtos divergem temporariamen
 | 2 | **Ato 2, Arco Iara, Ten** | Decisão: confrontar Sterling holograma direto (mais agressivo) OU sair em silêncio (preserva opção de retorno). Afeta 1-2 falas no próximo arco e flag no Diário. | Reconverge no Ketsu do próprio arco. |
 | 3 | **Ato 2, Arco Bento, Sho** | Decisão: aceitar Asmódico como linguagem secundária do Gus (3 tokens novos) OU rejeitar (mantém pureza C-Arcane, ganha bônus mestria). | Reconverge imediatamente; diferença mecânica permanente. |
 | 4 | **Ato 2, Arco Linda, Ten** | Decisão: alertar Cidades-Gêmeas imediatamente (corre risco de comprometer Underground local) OU manter sigilo (Underground sobrevive, Cidades-Gêmeas demoram a reagir). | Reconverge; afeta a Knowledge do ending: o alertar destrava o DD-011. |
-| 5 | **Ato 3, Dante reveal** | Decisão final: **executar** Dante (rápido, melancólico) / **capturar** (mais difícil mecanicamente, abre cena pós-combate) / **oferecer redenção forçada** (Dante sabotado por Sterling em tempo real; arriscado, alta chance de falha, abre a única possibilidade da Caverna dos Perdidos e do Dragon Victory). | Reconverge no boss final Sterling. |
+| 5 | **Ato 3, Dante reveal** | Decisão final em três ramos: **`[ramo rápido]`** (melancólico) / **capturar** (mais difícil mecanicamente, abre cena pós-combate) / **oferecer redenção forçada** (Dante sabotado por Sterling em tempo real; arriscado, alta chance de falha, abre a única possibilidade do Dragon Victory). | Reconverge na Caverna dos Perdidos, a etapa seguinte do Ato 3. |
 
 Três dos seis slots (Iara, Bento, Linda) têm branching curto interno. Três (retorno do Cauã, Dante, Jaci) são lineares (curados para tom + escopo).
 
@@ -227,7 +241,7 @@ Três dos seis slots (Iara, Bento, Linda) têm branching curto interno. Três (r
 
 Dante é traidor canônico desde o ato 1. **Antes do jogo começar**, Sterling já o aliciou.
 
-**Base de contagem (pós-reconciliação da abertura + calibragem do criador 2026-07-12):** o gatilho do foreshadow Dante mede-se **só sobre os 5 recrutamentos** do Ato 2 (Iara, Bento, Linda, Dante, Jaci). O **retorno de aprofundamento do Cauã NÃO conta** pro gatilho (é quest de retorno, não recrutamento). Dispara **após 3 recrutamentos completos (~60% do Ato 2)**, se o Dante ainda não foi recrutado. Racional: a suspeita gatilha pelo quanto a party cresceu, e nesse ponto o Dante provavelmente já está junto (recrutável cedo).
+**Base de contagem:** o gatilho do foreshadow Dante mede-se **só sobre os 5 recrutamentos** do Ato 2 (Iara, Bento, Linda, Dante, Jaci). O **retorno de aprofundamento do Cauã NÃO conta** pro gatilho (é quest de retorno, não recrutamento). A contagem começa na entrada do Dante: o gatilho dispara **três recrutamentos depois dela**, de modo que a sabotagem já existe quando o sinal aparece.
 
 ### Mecânica de foreshadow
 
@@ -235,9 +249,10 @@ Dante é traidor canônico desde o ato 1. **Antes do jogo começar**, Sterling j
 |---|---|---|
 | **Narrativo (dialogue)** | Falas de Dante com micro-distância emocional. Despreza histórico/tradição em momentos chave. | Toda a campanha |
 | **Narrativo (comportamento)** | Expressão facial progressivamente mais fria. Manchas de graxa migram para mãos limpas (recebe upgrade Sterling). | Spec visual Dante |
-| **Narrativo (ambient)** | Pontos discretos: Dante "atrasa" durante manutenções, espelha terminal por 2 segundos antes de fechar. | Após 3 recrutamentos (~60%) |
-| **Mecânico (degradação stats Gus)** | Após o gatilho da traição (3 recrutamentos), stats do Gus passam a ter **flutuação anormal**: -2% precisão, -1% mestria de carta. Telemetria comprometida. Visível no Diário do Gus subseção "Diagnóstico de Hardware". | Capítulos finais ato 2 e ato 3 |
-| **Narrativo (cena planted)** | `comic-reliefs/cena-04-force-push.md` ("Force Push") dispara **automaticamente** após 3 recrutamentos (~60%). Foreshadow forte. | Auto-trigger (3 recrutamentos) |
+| **Narrativo (ambient)** | Pontos discretos: Dante "atrasa" durante manutenções, espelha terminal por 2 segundos antes de fechar. | Depois do gatilho (três recrutamentos depois da entrada do Dante) |
+| **Narrativo (escrita)** | O Dante passa a escrever igual ao Gus, com as manias dele, porque copia do que rouba do aparelho. O Bento nota que a letra não é a do Dante. | Perto do fim do ato 2 |
+| **Mecânico (degradação stats Gus)** | Após o gatilho da traição, stats do Gus passam a ter **flutuação anormal**: -2% precisão, -1% mestria de carta. Telemetria comprometida. Visível no Diário do Gus subseção "Diagnóstico de Hardware". | Capítulos finais ato 2 e ato 3 |
+| **Narrativo (cena planted)** | `comic-reliefs/cena-04-force-push.md` ("Force Push") dispara **automaticamente** no gatilho. Foreshadow forte. | Auto-trigger (três recrutamentos depois da entrada do Dante) |
 | **Narrativo (Diário entry Patch-Zero)** | Patch-Zero comenta enigmaticamente em entry late ato 2: "alguém perto de você não compila. interpretam por você." | Após 75% |
 
 Reveal contextualiza retroativamente tudo. Player que prestou atenção: "ah." Player que não prestou: jogo permite re-leitura via Diário do Gus (Knowledge Progression destrava re-leitura cronológica do arco Dante).
@@ -254,39 +269,76 @@ Combate começa.
 
 ---
 
-## Climax: combate final em três etapas
+## Ato 3 e clímax: a sequência
 
-### Etapa 1: Mini-boss Dante
+O vilão que o jogador persegue o jogo inteiro é a porta, não o fim. A ordem do Ato 3 é fixa: Catedrais de Silício, Caverna dos Perdidos, masmorra final na Selve Profunda, subida pelas drenagens, e as duas lutas da Cúpula. A Selve Profunda é o fim da viagem; a Cúpula é a última luta.
 
-- **Arena:** entrada das Catedrais de Silício corrompidas. Estrutura híbrida instável (mistura cidade + Selve, falha técnica do Sterling).
+### Etapa 1: Catedrais de Silício, mini-boss Dante
+
+- **Arena:** entrada das Catedrais de Silício, as torres híbridas que crescem em volta da Cúpula e que a cidade chama de catedrais. Estrutura instável (falha técnica do Sterling).
 - **Mecânica:** Dante usa torres modulares Sterling-upgraded e implantes de root acelerados. Cada turno, ele tenta **explorar a degradação dos stats do Gus** (debuff que se acumula).
 - **Solução tática:** Gus precisa **desinstalar o rootkit** durante o combate via puzzle mid-combate (3 turnos de "desinstalação" durante os quais Gus fica vulnerável; party precisa cobrir).
 - **Resolução**, conforme o branching point #5 (em todos os ramos o Dante termina morto ou dado como morto):
-  - **Executar:** Dante cai. Cena curta, sem fala. Party segue.
+  - **`[ramo rápido]`:** Dante cai. Cena curta, sem fala. Party segue.
   - **Capturar:** Dante incapacitado (Pillar 4: companions imortais com incapacitação se aplica aqui também). Sterling o sabotará à distância no ato seguinte, e a FIR o dá como morto em custódia, sem corpo; o hook 3 de B.8, F105, deixa a dúvida.
-  - **Redenção forçada:** mini-puzzle de re-hacking. Sucesso = Dante volta como aliado até a Caverna dos Perdidos, antes da fase 2 Sterling (raro, requer Knowledge alta). Falha = morre tentando.
+  - **Redenção forçada:** mini-puzzle de re-hacking. Sucesso = Dante volta como aliado até a Caverna dos Perdidos (raro, requer Knowledge alta). Falha = morre tentando.
+- **Depois da traição:** por um trecho inteiro o jogo fica sem humor, e a primeira piada que volta vem de um companheiro, não do Gus.
 
-### Etapa 2: Sterling Fase 1: Rede Distribuída
+### Etapa 2: Caverna dos Perdidos
 
-- **Arena:** corredor de aproximação à Cúpula. Cromo espelhado, vazio.
-- **Mecânica:** combate contra **enxame de proxies/drones Sterling**. Sterling não aparece pessoalmente; opera remoto. Player precisa **derrotar a Rede primeiro**.
-- **Vantagem por Knowledge:** acumulação de Bestiário ajuda: drones têm padrões previsíveis se inimigo foi catalogado. Player Bronze (low Knowledge) sofre mais.
-- **Soundscape:** silêncio crescente. Patch-Zero ambient (canal 2) sussurra esporadicamente, mas é ruído residual.
-- **Patch-Zero, 3º encontro obrigatório (canal 3):** no corredor, oferece ao Gus acesso ao Locke Core em troca de uma janela aberta na Cúpula (F099).
+- A Sterling Corp leva a Edilma à Caverna no Ato 3, em todos os ramos. Aqui o jogador descobre a terceira camada do Dante: a ameaça à mãe, que ele escondia.
+- **Morte do Dante, em cena e calada** (ramo da redenção bem-sucedida): o tiro do Vorto era para o Gus, e o Dante se põe na frente. No instante do tiro a imagem vai para o rosto da mãe atrás da grade; quando volta, o Dante está no chão e entrega o cordão. Sem ferida à mostra, pouco sangue, dois segundos de silêncio. A caverna desaba e o corpo se perde. Nenhum discurso.
+- Depois da Caverna vem a escolha de perdoar o Dante, pré-condição do Dragon Victory (`deep/dragon-victory-deep.md` §1).
 
-### Etapa 3: Sterling Fase 2: Locke Core exposto
+### Etapa 3: Masmorra final, no coração da Selve Profunda
 
-- **Arena:** Cúpula Sterling interior. Geometria euclidiana perfeita. Branco-cromo. Sterling no centro.
-- **Mecânica:** Sterling exposto pessoalmente (Locke Core implant ativo: neural cortical). Combate **decodificação**. Gus precisa **quebrar a cifragem do Locke Core**, não infligir HP suficiente. Mecânica de puzzle: cada turno, Sterling apresenta cifragem nova (mini-puzzle 5-10 segundos). Solução correta = dano real. Erro = Sterling retalia.
-- **Cresce com Knowledge:** Diário entries acumuladas durante o jogo aparecem como **dicas in-combat** (entradas relevantes piscam). Jogador Ouro tem ~30% mais dicas.
-- **Patch-Zero ativo na arena:** canal 3 (persona) interfere periodicamente. Oferece ajuda ao Gus em troca de "sair pela porta" depois. Player pode aceitar (consequências) ou ignorar.
-- **Resolução:** Sterling cai sem fala dramática. Apenas cessa de operar. Cúpula apaga. Patch-Zero precisa ser selado (mini-puzzle final).
+- Fim da viagem e único lugar de fusão completa entre cidade e floresta (regra das cores).
+- O motivo da fuga do Brunus se revela aqui. Masmorra: `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md`.
+
+### Etapa 4: Subida pelas drenagens
+
+- Do coração da floresta o grupo sobe pelas drenagens e sai debaixo da Cúpula: é o caminho que o Patch-Zero fez na fuga, ao contrário, e o espaço conta isso sem texto. Trecho curto, sem volta até a luta acabar; depois vira atalho permanente.
+
+### Etapa 5: Cúpula, luta 1, Sterling (chão de cidade)
+
+- **Arena:** Cúpula Sterling, no eixo central do Núcleo. Geometria euclidiana perfeita. Branco-cromo. A Cúpula é a última luta e ainda não tem texto de ambiente.
+- **A Rede Distribuída:** combate contra **enxame de proxies/drones Sterling**; o Sterling opera remoto e o grupo precisa **derrubar a Rede primeiro**. Acumulação de Bestiário ajuda: drones têm padrões previsíveis se inimigo foi catalogado; player Bronze (low Knowledge) sofre mais. Soundscape: silêncio crescente, e o Patch-Zero ambient (canal 2) sussurra esporadicamente.
+- **Patch-Zero, 3º encontro obrigatório (canal 3):** no fim da Rede, logo antes do apagão, oferece ao Gus acesso ao Locke Core em troca de uma janela aberta na Cúpula (F099).
+- **Apagão e restauração:** a Rede cai, o Sterling fica sentado, de monóculo escuro, em silêncio, e é restaurado por algo que ninguém explica.
+- **Locke Core exposto:** combate de **decodificação**. Gus precisa **quebrar a fechadura do Locke Core**, não infligir HP suficiente. Cada turno, Sterling apresenta cifragem nova (mini-puzzle 5-10 segundos). Solução correta = dano real. Erro = Sterling retalia. O Patch-Zero interfere a cada três ou quatro turnos. Como todo chefe, a cada tentativa o Sterling repete as mesmas fases e os mesmos golpes, em ordem sorteada, e a carta de prever continua valendo (`docs/design/mecanicas/combat.md`).
+- **Dragon Victory** (só para quem perdoou o Dante): o fogo sai quando o Gus termina de decifrar a fechadura, e decifrar e queimar são o mesmo gesto. Os companheiros ficam em cena e seguram a linha junto com os adultos, e a expressão do Gus é de decisão. O Brunus entra na arena; a revelação do segredo dele é do Yakov e dos companheiros, e para o Pyotor e o Gus a surpresa é a ampola que ele disse ter destruído. Nos outros caminhos, o dragão olha e não vem. Corpo em `deep/dragon-victory-deep.md`.
+- **O Brunus no Ato 3:** reaparece em todos os caminhos, não só no do Dragão.
+- **Resolução:** o Gus quebra a fechadura e o Sterling cai sem fala dramática. Apenas cessa de operar.
+
+### Etapa 6: A revelação e a arena que vira floresta
+
+- Quando o Sterling cai, o jogador descobre o que o restaurou: o Patch-Zero, que subiu pelas drenagens da Cúpula, as mesmas que descem até a Selve.
+- A restauração aparece pelo comportamento, nunca pela carne: o Sterling repete um gesto da primeira luta, igual, como coisa que roda de novo, e a palavra dele volta contra ele, por escrito na tela: o Sterling é "deprecado".
+- Ponto de retomada e cena curta da arena mudando: a fusão de cidade e floresta chega à cidade só aqui, durante a última luta.
+
+### Etapa 7: Cúpula, luta 2, Patch-Zero (chão de floresta)
+
+- **Última luta do jogo**, com os cinco do lado do jogador. Quem perde volta ao começo desta luta, não da primeira.
+- Contra o Patch-Zero vale o caos novo a cada tentativa (`docs/design/mecanicas/combat.md`).
+- **Resolução:** a party sela a instância local, e o Patch-Zero fica selado, não destruído. Em seguida, o final se escolhe na própria arena (ver Endings).
+
+### O que o Ato 3 revela fora das lutas
+
+- **"Deprecar" vira:** um documento só, no caminho normal, faz o jogador reler a palavra que tomou por jargão de escritório; os itens deprecados são nomes que ele conhece. O Ouro ganha a lista completa, com datas. Nenhuma morte precisa ser mostrada.
+- **O catálogo de crianças da empresa:** treze páginas (as sete crianças do grupo, a página arrancada, quatro runners da turma do Cauã e a Solane, a menina das plantas do vilarejo da Jaci), cada uma dizendo exatamente qual é o trabalho; sempre trabalho, nunca nada de teor sexual. Cada página abre no dia de uma perda, sem explicar. No caminho normal o jogador vê a capa e a página do Dante; no Ouro, todas.
+  - Dante: a página-base, a única em serviço, com a tarefa em "protocolo à parte".
+  - Cauã: "o turno do irmão". Iara: leitora de plateia. Bento: guia de frente. Linda: afinadora. Jaci: guardiã do banco, com o nome falso que o cirurgião usa nas aldeias, porque a empresa não sabe quem ele é.
+  - Tao Berisi: sinaleiro. Bel Galvão: monitora. Pirilampo: iluminador. Tata Bruno: limpador de poços. Solane: contadora de espécies, com meta de 144.
+  - A página arrancada é a do irmão-aprendiz do Bento, e o nome nunca se lê.
+  - A do Gus não está no catálogo: é a de substituto do primeiro ativo, numa pasta pendente, achada à parte. O jogador primeiro pensa que a arrancada é a dele, e erra.
+  - Redação das páginas: `narrative-writer`.
+- **A visita à casa dos Vance:** a resposta sobre quem entrou chega no Ato 3.
 
 ---
 
 ## Endings: três variações knowledge-gated
 
-Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no local, Gus acompanha a Jaci ao vilarejo do Pelicano Branco no Retorno pós-clímax e depois volta pra casa). No Retorno pós-clímax, em todos os endings, a Mariana ata o cordão de 89 nós no pulso da Jaci, e a foto antiga mostra que a conta era carinho. **Três variações** determinadas por **Knowledge Progression total no Diário do Gus** (não por escolhas binárias; é gradiente).
+Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no local, Gus acompanha a Jaci ao vilarejo do Pelicano Branco no Retorno pós-clímax e depois volta pra casa). No Retorno pós-clímax, em todos os endings, a Mariana ata o cordão de 89 nós no pulso da Jaci, e a foto antiga mostra que a conta era carinho. **Três variações**, escolhidas andando, na arena, depois da luta 2: como a arena virou floresta, as três saídas aparecem ali, cada uma com a cara de uma rota, e ficam fechadas as que o jogador não abriu. A **Knowledge Progression total no Diário do Gus** abre as saídas (quem aprendeu pouco só enxerga uma; quem aprendeu muito enxerga as três), o jogador escolhe por qual sair, e a do Ouro só abre se ele resolver o padrão com a própria cabeça. A luta é a mesma para todos.
 
 ### Bronze (Knowledge baixo, abaixo de 50%)
 
@@ -322,9 +374,9 @@ Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no 
 - Dante: o Ouro depende só da Knowledge, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso ele morre na Caverna dos Perdidos salvando o Gus, e, se depois da Caverna o Gus o perdoa, o epílogo ganha a Oficina Alencar reaberta com o Almagre.
 - Diário entry final: "Sinal anômalo detectado em [cidade-irmã]." (Triple hook obrigatório, mesmo em Ouro; ameaça persiste.)
 
-### Por que knowledge-gated, não escolha binária
+### Por que knowledge-gated
 
-Filosofia Pillar 1 (lógica vence força) + Theme (inteligência serve à vida): **quem aprende mais salva mais**. Mecânica recompensa investigação, leitura, scan, anotação. Player que farma Bestiário sem ler Diário não chega no Ouro. Player que joga atento, lê, decifra, ganha o ending pleno. **Sem moral-meter visível**; flag silenciosa.
+Filosofia Pillar 1 (lógica vence força) + Theme (inteligência serve à vida): **quem aprende mais enxerga mais saídas e salva mais**. Mecânica recompensa investigação, leitura, scan, anotação. Player que farma Bestiário sem ler Diário não chega no Ouro. Player que joga atento, lê, decifra, enxerga as três saídas e decide; o Ouro ainda pede o padrão resolvido por ele (o jogo nunca aponta a resposta, GW-38). **Sem moral-meter visível**; flag silenciosa.
 
 ---
 
@@ -371,14 +423,16 @@ Toda decisão narrativa deve ter expressão mecânica.
 | Beat narrativo | Expressão mecânica |
 |---|---|
 | Gus respeita o substrato (theme central) | Compilação do Codex (mecânica-âncora #2): jogador otimiza tokens, não inflaciona força |
-| Sterling consome o substrato | Sterling Fase 1 tem proxies que **drenam Knowledge** do Gus se não desativados |
-| Inteligência serve à vida | Knowledge Progression: jogar atento = stats melhores, RNG menor, ending Ouro |
-| Sterling é decodificável, não destrutível | Fase 2 = puzzle de decifragem, não DPS-check |
+| Sterling consome o substrato | Na luta 1, a Rede Distribuída tem proxies que **drenam Knowledge** do Gus se não desativados |
+| Inteligência serve à vida | Knowledge Progression: jogar atento = stats melhores, RNG menor, mais saídas abertas na arena |
+| Sterling é decodificável, não destrutível | O Locke Core cai por decifragem, não DPS-check; no caminho do Dragão, decifrar e queimar são o mesmo gesto |
+| O vilão era a porta, não o fim | Duas lutas seguidas na mesma arena, com chão de cidade e depois de floresta, e um ponto de retomada entre elas |
 | Patch-Zero é antagonista-sistema | Manifestação multi-canal afeta UI, Diário, áudio (não só combate) |
-| Dante traidor | Stats Gus degradam visivelmente após o gatilho (3 recrutamentos): sinal mecânico real |
+| Dante traidor | Stats Gus degradam visivelmente após o gatilho (três recrutamentos depois da entrada do Dante): sinal mecânico real |
 | Companions imortais | HP=0 = incapacitado, vai pra hospital. Não há morte de companion na campanha. |
+| Consequência que fica | Três momentos da história, fora de luta comum, deixam marca que dura um capítulo; cada arco de companion deixa uma perda sem volta |
 | Foreshadow honesto | Cena 4 `comic-reliefs/cena-04-force-push.md` planta sinal antes do reveal (Chekhov) |
-| Ending knowledge-gated | Sem moral-meter visível; jogador é recompensado por entender |
+| Ending knowledge-gated | Conhecimento abre as saídas da arena, o jogador escolhe andando e o Ouro exige o padrão; sem moral-meter visível |
 
 **Dissonâncias intencionais:** zero deliberadas neste arco. Toda mecânica reforça a narrativa.
 
@@ -390,14 +444,20 @@ Toda decisão narrativa deve ter expressão mecânica.
 |---|---|---|---|---|---|
 | 1 | Holograma Sterling em todo poste Setor Mirage | Sterling antagonista revelado em arco Iara | Visual | Ato 2 (1ª visita ao Setor Mirage; adiado do Ato 1) | Ato 2 (Arco Iara) |
 | 2 | Janelarum trava (`comic-reliefs/cena-11-janelarum-travou-de-novo.md`) | Apex-Data Systems caiu de modo similar; reveal Sterling backstory | Diálogo | Ato 2 (Arco Dante) | Ato 2 (qualquer arco) |
-| 3 | Dante manutenção gratuita | Rootkit Sterling instalado | Mecânico + diálogo | Ato 2 (Arco Dante) | Ato 3 (reveal) |
-| 4 | Stats Gus degradam após 3 recrutamentos | Comprovação rootkit ativo | Mecânico (UI Diário) | Ato 2 mid | Ato 3 (reveal) |
-| 5 | `comic-reliefs/cena-04-force-push.md` "Force Push" | Dante despreza histórico = traidor | Diálogo cômico | Auto-trigger (3 recrutamentos) | Ato 3 (reveal) |
+| 3 | Peça do aparelho quebrada na emboscada encenada; conserto pelos dedos do Dante, de graça | Rootkit Sterling instalado | Mecânico + diálogo | Ato 2 (Arco Dante) | Ato 3 (reveal) |
+| 4 | Stats Gus degradam três recrutamentos depois da entrada do Dante | Comprovação rootkit ativo | Mecânico (UI Diário) | Ato 2 mid | Ato 3 (reveal) |
+| 5 | `comic-reliefs/cena-04-force-push.md` "Force Push" | Dante despreza histórico = traidor | Diálogo cômico | Auto-trigger (três recrutamentos depois da entrada do Dante) | Ato 3 (reveal) |
 | 6 | Ruído/padrão sutil e **não-nomeado** no aparato da Era 1 (missão solo de abertura, `gus-abertura.md` §13.3 passo 6). Distinto do gancho velado da "força antiga" (Patch-Zero ≠ segredo de origem) | Patch-Zero consciência alien | Texto/log | Ato 1 (missão de abertura) | Ato 2 + 3 |
 | 7 | Áudio sussurrante em Polis-Vermelha (Linda rádio) | Patch-Zero global, infecção transcontinental | Áudio | Ato 2 (Arco Linda) | Ato 3 |
 | 8 | Cripto-glifos Neo-Sylvania | Lore profunda; Gus ativa partes desconhecidas | Visual | Ato 2 (Arco Bento) | Ato 3 / pós-jogo |
 | 9 | Holograma corporativo diz "iniciativa da Federação" (Arco Cauã; sem o rosto do Sterling até a visita ao Setor Mirage) | FIR vassala Sterling, não rival | Diálogo | Ato 2 (Arco Cauã) | Ato 3 |
 | 10 | Patch-Zero oferece propostas | Patch-Zero não é simples bug; pensa | Canal 3 boss | Ato 2 mid | Climax |
+| 11 | Sumiço do Brunus e rastros dele em cada região | Motivo da fuga na masmorra final; reaparece no Ato 3 em todos os caminhos | Ambiente + objeto | Ato 1 (catalyst) e Ato 2 | Ato 3 |
+| 12 | O Dante escreve igual ao Gus; o Bento nota a letra | O Dante copiava do que roubava do aparelho | Visual (escrita) + diálogo | Fim do Ato 2 | Ato 3 (reveal) |
+| 13 | Entrada do Diário que ninguém escreveu | Era do Dante, na letra copiada | Texto (Diário) | Ato 2 | Releitura depois da Caverna |
+| 14 | "Deprecar" como jargão de escritório | A lista dos deprecados; o Sterling "deprecado" depois da luta 1 | Diálogo + documento | Atos 1-2 | Ato 3 |
+| 15 | Restauração do Sterling sem causa | O Patch-Zero o restaurou, subindo pelas drenagens | Combate + cena | Luta 1 da Cúpula | Fim da luta 1 |
+| 16 | O Seu Bertoldo: os arcontes são ladrões de nomes | Camada gnóstica amarrada à história | Diálogo | Ato 1 (abertura) | Atos 2-3 |
 
 ---
 
@@ -406,11 +466,11 @@ Toda decisão narrativa deve ter expressão mecânica.
 1. **Setup**: Núcleo Metropolitano, opening (Gus refina software em casa), catalyst (sumiço do Brunus), missão solo de abertura recruta o Companion #1 (Cauã).
 2. **Slot de Ato 2 (1º)**: Kishōtenketsu interno.
 3. **Slot de Ato 2 (2º)**: Kishōtenketsu interno.
-4. **Slot de Ato 2 (3º)**: Kishōtenketsu + foreshadow Dante auto-trigger (após 3 recrutamentos).
-5. **Slot de Ato 2 (4º)**: Kishōtenketsu interno. Os encontros 1 e 2 do Patch-Zero canal 3 caem nos slots dos arcos Bento e Jaci, na ordem do jogador; o 3º fica na fase 1 do clímax.
+4. **Slot de Ato 2 (3º)**: Kishōtenketsu interno. O foreshadow Dante dispara três recrutamentos depois da entrada do Dante, em qualquer slot.
+5. **Slot de Ato 2 (4º)**: Kishōtenketsu interno. Os encontros 1 e 2 do Patch-Zero canal 3 caem nos slots dos arcos Bento e Jaci, na ordem do jogador; o 3º fica na luta do Sterling, no fim da Rede Distribuída.
 6. **Slot de Ato 2 (5º)**: Kishōtenketsu + ambiente cresce (cidade fria, drones aumentam).
 7. **Slot de Ato 2 (6º)**: Kishōtenketsu + dialogue retroativo (Patch-Zero comenta Dante).
-8. **Climax**: Catedrais corrompidas → Cúpula. Dante reveal → mini-boss. Sterling fase 1 (Rede) → fase 2 (Locke Core). Patch-Zero selado. Triple hook.
+8. **Climax**: Catedrais de Silício (Dante reveal → mini-boss) → Caverna dos Perdidos → masmorra final na Selve Profunda → drenagens → Cúpula, luta 1 (Rede → restauração → Locke Core; Sterling cai) → revelação do Patch-Zero e arena que vira floresta → luta 2 (Patch-Zero, com os cinco; selado) → saídas na arena. Triple hook.
 
 ---
 
@@ -424,6 +484,8 @@ Toda decisão narrativa deve ter expressão mecânica.
 - **Fan-service edgy.** Toda escuridão serve propósito narrativo.
 - **Cutscene impulável > 90 segundos.** Tudo skippable após primeira vista. Cinemáticas chave têm "pular" disponível pós-1ª.
 - **Reveal Dante sem foreshadow.** Foreshadow planted é obrigatório (Chekhov).
+- **Dica que aponta a resposta.** No combate final nenhuma entrada do Diário pisca como dica; o jogo nunca aponta a resposta de um enigma (GW-38).
+- **Restauração do Sterling pela carne.** Ela aparece pelo comportamento e pela palavra "deprecado", nunca por corpo de máquina à mostra.
 
 ---
 
@@ -436,7 +498,11 @@ Toda decisão narrativa deve ter expressão mecânica.
 - Party: `characters/party.md`
 - Comic relief: `comic-reliefs.md`
 - Pillars: `docs/design/pillars.md`
+- Brunus: `characters/brunus-vetorial.md`
+- Dragon Victory: `deep/dragon-victory-deep.md`
+- Finais e gates: `diary/knowledge-gates.md`
+- Masmorra final: `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md`
 
 ---
 
-**Última revisão:** 2026-05-15. Arco principal canônico. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23. Ato 3, clímax e finais pelas decisões do líder de 23/12/2026 (última luta contra o Patch-Zero na arena da Cúpula, finais escolhidos na arena, Dante em três camadas, classificação 14). Arco principal canônico. Atualizações exigem aprovação do criador supremo.

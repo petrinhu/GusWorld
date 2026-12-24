@@ -8,7 +8,7 @@
 >
 > **Etimologia:** Italiano+BR, "Duradouro / Obstinado".
 >
-> **⚠️ TRAIDOR**: único com permissão de root físico nos dispositivos do Gus (Pillar 3). Rootkit progressivo via "manutenção rotineira" do aparelho ortodôntico.
+> **⚠️ TRAIDOR**: único com permissão de root físico nos dispositivos do Gus (Pillar 3). Rootkit progressivo via "manutenção rotineira" do aparelho ortodôntico. O acesso foi montado (ver "Função técnica como traidor").
 
 ---
 
@@ -22,10 +22,13 @@
   - **Sintaxe:** declarativa, contida. Raramente pergunta. Quando pergunta, é tática.
   - **Tic:** olha para o lado durante 1 segundo antes de afirmar algo importante (foreshadow: tá conferindo se Sterling concorda).
   - **Linguagem-âncora cômica (publicamente):** **Asmódico**. Despreza histórico ("histórico é peso morto", Cena 4 `comic-reliefs/cena-04-force-push.md`). **Mas é foreshadow:** Asmódico verdadeiro venera histórico. Dante usa o vocabulário sem o ethos. **Late game (~75%):** Dante começa a defender C-Arcane sem perceber. [[bento-requiem]] percebe (intuição). Player atento percebe.
+  - **Cópia do Gus:** o Dante passa a copiar o Gus, com as manias dele, inclusive na escrita; o Bento nota que a letra não é a do Dante (F133).
 
 ---
 
-## Interno (esquema duplo)
+## Interno (três camadas)
+
+O Dante se mostra em três camadas, na ordem em que o jogador as descobre: primeiro parece vítima; na traição parece cínico, e é isso que diz de si mesmo, "eu escolhi"; só na Caverna dos Perdidos o jogador descobre a ameaça à mãe, que o Dante escondeu até de si mesmo, porque admitir que foi forçado doía mais do que fingir que escolheu. O cinismo era a mentira. Ele acha que escolheu, mas o caminho foi montado. O gesto final continua calado, sem discurso.
 
 ### Camada aparente
 
@@ -42,6 +45,10 @@
 - **Flaw real:** racionalização. Justifica cada passo. Não admite ser traidor a si mesmo.
 - **Strength real:** competência técnica genuína. Mesmo como traidor, ajuda a party de verdade no curto prazo, o que torna a traição cortante.
 
+### Terceira camada (só na Caverna)
+
+- **O que ele escondia:** a ameaça à mãe. A Sterling Corp leva a Edilma à Caverna dos Perdidos no Ato 3, em todos os ramos, e é lá que o jogador descobre.
+
 ---
 
 ## Hero's Journey mini (subvertida)
@@ -50,7 +57,7 @@ Dante segue **a estrutura aparente**, mas cada beat é cobertura para a operaç�
 
 | Sub-beat | Conteúdo aparente | Camada oculta |
 |---|---|---|
-| **Chamado** | Patrulha FIR ameaça oficina | Encenação: handler Vorto coordenou patrulha pra Dante "ser salvo" e ganhar confiança Gus. |
+| **Chamado** | Patrulha FIR ameaça oficina | Encenação: handler Vorto coordenou patrulha pra Dante "ser salvo" e ganhar confiança Gus. Na emboscada encenada, uma peça do aparelho do Gus se quebra de propósito, e o conserto pede os dedos do Dante. |
 | **Recusa** | Resiste ajuda inicial ("não preciso") | Cumprimento de roteiro: parecer relutante. |
 | **Mentor** | [[gus]] prova competência via desativação coordenada de drones | Dante "aceita parceria" porque era o objetivo desde sempre. |
 | **Prova** | Combate com FIR; Dante salva Gus de uma armadilha (genuíno; precisa do Gus vivo) | Genuíno operacionalmente. Estratégia. |
@@ -60,7 +67,7 @@ Dante segue **a estrutura aparente**, mas cada beat é cobertura para a operaç�
 
 ## Mini-quest pré-recrutamento
 
-Gus + Dante neutralizam patrulha FIR. Dante demonstra habilidade técnica. Cena 4 `comic-reliefs/cena-04-force-push.md` ("Force Push") NÃO dispara ainda (auto-trigger após 3 recrutamentos completos do ato 2, ~60%; o retorno do Cauã não conta).
+Gus + Dante neutralizam patrulha FIR. Dante demonstra habilidade técnica. Cena 4 `comic-reliefs/cena-04-force-push.md` ("Force Push") NÃO dispara ainda (o alarme conta três recrutamentos depois da entrada do Dante; o retorno do Cauã não conta).
 
 ## Mini-quest pós-recrutamento (crise + reflexão)
 
@@ -68,7 +75,7 @@ Gus + Dante neutralizam patrulha FIR. Dante demonstra habilidade técnica. Cena 
 
 **Reflexão filosófica falsa:** Dante encena dúvida: "será que estou no caminho certo? a oficina é tudo?" Gus responde sinceramente. Dante absorve sem internalizar. **Player de Knowledge alta percebe a falsidade**; player normal não.
 
-**Resolução:** vitória aparente. Dante volta. **Telemetria do Gus sobe para ~50% espelhada.** Os 100% e a degradação visível dos stats (B.7 mecânico) chegam depois de três recrutamentos, ~60%.
+**Resolução:** vitória aparente. Dante volta. **Telemetria do Gus sobe para ~50% espelhada.** Os 100% e a degradação visível dos stats (B.7 mecânico) chegam três recrutamentos depois da entrada do Dante.
 
 Destrava: **upgrade dedos modulares** (capacidade de hack rápido em terminais; útil também para Gus, indiretamente: Dante facilita progresso, reforçando confiança).
 
@@ -104,11 +111,13 @@ Player decide. Três opções (detalhes em `arco-principal.md`):
 
 | Opção | Resultado |
 |---|---|
-| **Executar** | Rápido, melancólico. Dante cai. |
+| **`[ramo rápido]`** | Rápido, melancólico. Dante cai. Cena curta, sem fala. |
 | **Capturar** | Incapacitado. Sterling sabotará à distância (dado como morto em custódia pela FIR, sem corpo mostrado; o hook 3 de B.8, F105, deixa a dúvida). |
-| **Oferecer redenção forçada** | Mini-puzzle hacking. Sucesso = Dante volta como aliado até a Caverna dos Perdidos, antes da fase 2 Sterling. Falha = morre. **Único caminho para a Caverna e para o Dragon Victory; requer Knowledge alta + sucesso aqui. O Ouro depende só da Knowledge.** |
+| **Oferecer redenção forçada** | Mini-puzzle hacking. Sucesso = Dante volta como aliado até a Caverna dos Perdidos, a etapa seguinte do Ato 3, e morre lá. Falha = morre. **Único caminho para o Dragon Victory, que ainda pede o perdão depois da Caverna; requer Knowledge alta + sucesso aqui. O Ouro depende só da Knowledge.** |
 
-**Edilma Alencar em todos os ramos:** no Ato 3 ela é levada à Caverna dos Perdidos. Na redenção com sucesso, ela sai da Caverna com o Gus, antes da fase 2 (cena em `deep/characters/dante-grid.md` §6). Na execução, na captura e na redenção que falha, a party a liberta depois do clímax com a chave da cela que o Dante deixou na bancada da oficina antes do reveal, e quem conta a ela o que houve com o filho é o Gus. A chave prova que ele planejava soltá-la, em qualquer ramo.
+**Morte na Caverna (redenção com sucesso), em cena e calada:** o tiro do Vorto era para o Gus, e o Dante se põe na frente. No instante do tiro a imagem vai para o rosto da mãe atrás da grade; quando volta, o Dante está no chão e entrega o cordão. Sem ferida à mostra, pouco sangue, dois segundos de silêncio. A caverna desaba e o corpo se perde. Nenhum discurso.
+
+**Edilma Alencar em todos os ramos:** no Ato 3 ela é levada à Caverna dos Perdidos. Na redenção com sucesso, ela sai da Caverna com o Gus (cena em `deep/characters/dante-grid.md` §6). No ramo rápido, na captura e na redenção que falha, a party a liberta depois do clímax com a chave da cela que o Dante deixou na bancada da oficina antes do reveal, e quem conta a ela o que houve com o filho é o Gus. A chave prova que ele planejava soltá-la, em qualquer ramo.
 
 ---
 
@@ -116,14 +125,16 @@ Player decide. Três opções (detalhes em `arco-principal.md`):
 
 Reforçando: **único com permissão de root físico nos dispositivos do Gus** (Pillar 3, triângulo de hardware). Sterling Corp não consegue acessar Gus diretamente (Gus é cauteloso); Dante consegue via "manutenção rotineira".
 
+O acesso foi montado pela empresa: o médico que ajustava o aparelho do Gus some, e na emboscada encenada uma peça do aparelho se quebra de propósito, e o conserto pede os dedos do Dante.
+
 Rootkit progride em ondas:
 
 | Evento | Telemetria espelhada |
 |---|---|
 | Pré-recrutamento manutenção | ~5% (instalação básica) |
 | Pós-recrutamento manutenção | ~50% (instalação intermediária) |
-| Cena 4 `comic-reliefs/cena-04-force-push.md` (auto após 3 recrutamentos, ~60%) | ~80% (instalação avançada) |
-| Depois da Cena 4 (3 recrutamentos, ~60%) | 100% (instalação completa). **Stats começam a degradar visivelmente.** |
+| Cena 4 `comic-reliefs/cena-04-force-push.md` (auto, três recrutamentos depois da entrada do Dante) | ~80% (instalação avançada) |
+| Depois da Cena 4 | 100% (instalação completa). **Stats começam a degradar visivelmente.** |
 | Pós-reveal climax | Removido durante combate mini-boss (puzzle in-combat) |
 
 ---
@@ -141,7 +152,7 @@ Rootkit progride em ondas:
 
 ## Não fazer
 
-- Não dar a Dante backstory de "ele foi enganado/forçado". É escolha cínica adulta em criança 13 anos. Tragédia.
+- Não revelar antes da Caverna que o cinismo era a mentira. Ele diz "eu escolhi" e acha que escolheu, mas o caminho foi montado, e a ameaça à mãe que ele escondeu até de si mesmo só se descobre lá. Tragédia.
 - Não cena de catarse choro emocional Dante-Gus. Frieza permanece. (Pillar 4 contém.)
 - Não morte heroica épica do Dante. Se morre, morre quieto.
 - Não redenção verbal explícita. Se redime, é por ação, não por discurso.
@@ -161,7 +172,7 @@ Salviano deixa Dante mexer nas ferramentas. "Cuidado com a torquês: ela morde."
 
 #### Aos 5 anos, dia da destruição da cooperativa familiar (canônico -8)
 
-FIR aparece com "auditoria fiscal". Em 3 horas, fecham a oficina. Salviano não consegue articular. Edilma chora baixo. Dante vê tudo. Aos 6 meses, Salviano morre (oficialmente insuficiência cardíaca; vizinhos suspeitam suicídio). Edilma se isola. Dante (8) começa a passar tempo em garagem improvisada, sozinho. Aos 8, é "encontrado" por Diretor Vorto que oferece "oportunidade de aprendizado técnico subsidiado". Dante aceita. *Importa porque (aparente):* tragédia que justifica desconfiança institucional + necessidade pragmática de aceitar a única oferta disponível.
+FIR aparece com "auditoria fiscal". Em 3 horas, fecham a oficina. Salviano não consegue articular. Edilma chora baixo. Dante vê tudo. Aos 6 meses, Salviano morre (oficialmente, do coração). Edilma se isola. Dante (8) começa a passar tempo em garagem improvisada, sozinho. Aos 8, é "encontrado" por Diretor Vorto que oferece "oportunidade de aprendizado técnico subsidiado". Dante aceita. *Importa porque (aparente):* tragédia que justifica desconfiança institucional + necessidade pragmática de aceitar a única oferta disponível.
 
 ### CAMADA REVELADA: o que player com Knowledge alta cruza retroativamente
 
@@ -173,6 +184,15 @@ Cena que Dante apaga da memória aparente. Edilma soluçando. Dante quieto. Mas 
 
 Dante (10) é levado por Vorto a um escritório no andar superior da FIR. Sterling está lá (única vez que Dante o vê pessoalmente até o ato 3 do jogo). Sterling, sem cumprimentar: "você é Alencar." Dante: "sim." Sterling: "seu pai era ruim." Dante: "..." Sterling: "ruim no sentido técnico. cooperativa familiar é modelo obsoleto. ele faliria sozinho em 2 anos. nós só aceleramos por 6 meses. ele recebeu o que tinha que receber." Dante não responde. Sterling: "você pode ser diferente." Sai. Vorto fica. "Pensa." Dante pensa. Em 3 semanas, aceita ser "operativo júnior". *Importa porque (revelado):* Dante aceitou olhando nos olhos do destruidor da família. Não foi enganado. Foi convencido pelo cinismo aplicado a si mesmo (Sterling sabia que Dante valorizaria a honestidade rude mais que conforto). É a tragédia canônica: Dante sabe quem Sterling é, e mesmo assim apostou nele. Aos 13 anos no jogo, essa memória está sepultada; Dante racionaliza como "foi inteligente da minha parte". Quem ele evita perto do espelho.
 
+### A morte do pai: investigação em três peças (F144)
+
+Três leituras: a oficial (do coração), o engano de remédio e a suspeita da empresa. O "nós só aceleramos por 6 meses" do Sterling tem duas leituras, a falência ou a morte, e o Dante sempre ouviu a primeira. O jogador investiga em três peças, a terceira só no caminho de ouro, sem nunca fechar por completo. Quem investiga chega à Caverna sabendo o que o Dante não sabe: que ele serviu a quem o deixou órfão. O Dante morre sem saber. Nenhuma peça sugere outra causa além das três leituras.
+
+### Outras pistas que o jogador junta
+
+- **O Gus já tinha visto o Vorto (F141):** o Gus viu e ouviu o Vorto anos antes do jogo, sem ligar; a ligação vem quando o Vorto entra na história do Dante.
+- **A entrada do Diário que é do Dante (F134):** entre as entradas do Diário que ninguém escreveu, uma não é do Patch-Zero; era do Dante, na letra copiada do Gus, e o jogador só a reconhece relendo depois da Caverna. Texto da entrada: decisão do líder.
+
 ---
 
-**Última revisão:** 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-23. Três camadas, acesso montado, alarme contado da entrada do Dante, morte em cena e calada na Caverna, investigação em três peças e pistas do Ato 2, pelas decisões do líder de 23/12/2026. Canônico (expansão Bloco G).

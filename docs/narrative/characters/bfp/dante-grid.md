@@ -227,7 +227,7 @@ Sob pressão, ele não entra em pânico: "Mantenho a calma sob pressão" recebe 
 - **Conflito 6, cronologia do aliciamento.** Decidido (D6): funeral aos cinco anos e meio, formalização aos oito, operação encoberta aos dez. Usei: "o deep", com essa mesma cronologia. Confirma.
 - **Conflito 9, idade na queda da cooperativa e ano da morte do Salviano.** Decidido (D9): o Salviano morre em -7.5. Usei: "o deep". Confirma.
 - **Conflito 10, o funeral e o choro da mãe.** Decidido (D10): a versão da antologia é a memória apresentável que o Dante edita. Usei: "ficha e deep". Confirma.
-- **Conflito 11, causa da morte do pai.** Decidido (D11): ele sabe; foi suicídio mediado por overdose, acelerado pela Sterling. Usei: "ficha e deep: ele sabe". Confirma.
+- **Conflito 11, causa da morte do pai.** Decidido pelo líder (23/12): três leituras, a oficial (do coração), o engano de remédio e a suspeita da empresa, investigadas em três peças, a terceira só no Ouro, sem fechar por completo; o Dante morre sem saber.
 - **Conflito 12, linguagem-âncora pública.** Decidido (D12): o Asmódico em público, aprendido aos nove. Usei: "CHARS.md". Confirma.
 - **Conflito 13, quem é o Padim Tércio Almagre.** Decidido (D13): religioso de comunidade tradicional e mentor enganado. Usei: "CHARS.md: mentor enganado, vínculo afetivo sem sangue". Confirma.
 - **Conflito 14, dono da Oficina Alencar.** Decidido (D14): a oficina é dele. Usei: "deep e environments: a oficina é dele". Confirma.

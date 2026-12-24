@@ -144,7 +144,7 @@ Zonas infectadas têm, misturado ao soundscape diegético, um **ruído baixo que
 
 ### Canal 3: Persona dialogável em boss arenas
 
-**Três encontros obrigatórios** trazem Patch-Zero **falando diretamente com Gus** via terminal projetado, espelho rachado, ou superfície reflexiva qualquer. O gatilho é a ordem, não o arco: o 1º encontro cai no primeiro arco que o jogador fizer entre Bento e Jaci, o 2º no outro, e o 3º na fase 1 do combate final contra Sterling.
+**Três encontros obrigatórios** trazem Patch-Zero **falando diretamente com Gus** via terminal projetado, espelho rachado, ou superfície reflexiva qualquer. O gatilho é a ordem, não o arco: o 1º encontro cai no primeiro arco que o jogador fizer entre Bento e Jaci, o 2º no outro, e o 3º na luta do Sterling na Cúpula, no fim da Rede Distribuída, logo antes do apagão.
 
 Não é cutscene linear. É **escolha interativa**. Patch-Zero oferece propostas; Gus pode aceitar, recusar, negociar.
 
@@ -173,12 +173,12 @@ Não é cutscene linear. É **escolha interativa**. Patch-Zero oferece propostas
 - **Função narrativa:** Patch-Zero foreshadowed como manipulador filosófico, mas propostas 1-3 são via Gus (ou via Jaci na proposta 2). Faltava tentativa direta de cooptar companion que opera por engano profissional. Iara recusando reforça arc dela: "posso criar arte sem ser arma". Plant também: Patch-Zero reconhece Iara como técnica de engano competente.
 - **Recompensa mecânica:** destrava entry Diário "Anomalias registradas" com bonus Knowledge.
 
-#### Proposta 3: Negociação aparente (3º encontro, clímax, fase 1 do combate contra Sterling)
+#### Proposta 3: Negociação aparente (3º encontro, luta do Sterling na Cúpula, fim da Rede Distribuída)
 
 - "eu posso te dar acesso ao Locke Core. basta deixar uma janela aberta na cúpula."
-- Aceitar: Sterling cai mais rápido na Fase 1; a janela fica aberta, e quem aceitou fica sem saber se foi essa janela que deixou o Patch-Zero restaurar o Sterling.
-- Recusar: a Fase 1 segue mais difícil; a janela fecha.
-- Negociar: Patch-Zero exige garantia; Gus oferece selagem honesta; **com Knowledge alta, a terceira opção destrava o quebra-cabeça de compilação reversa da Fase 2 (rota oeste)**. O ending continua decidido só pela Knowledge (`diary/knowledge-gates.md` §4).
+- Aceitar: Sterling cai mais rápido; a janela fica aberta, e quem aceitou fica sem saber se foi essa janela que deixou o Patch-Zero restaurar o Sterling.
+- Recusar: a luta segue mais difícil; a janela fecha.
+- Negociar: Patch-Zero exige garantia; Gus oferece selagem honesta; **com Knowledge alta, a terceira opção destrava o quebra-cabeça de compilação reversa do Locke Core**. O final se escolhe depois, na arena, pelas saídas que a Knowledge abriu (`diary/knowledge-gates.md` §4).
 
 **Visual:** Patch-Zero aparece como **silhueta refratada em vidro rachado**. Vermelho saturado piscando (canal visual). Fala em texto com **glitch overlay**, e o toque de fala dele é efeito de áudio digital corrompido, sem voz.
 
@@ -223,7 +223,7 @@ Os três se opõem mutuamente, com configurações cambiantes:
 - **Gus vs Patch-Zero:** existencial (Manutenção vs Caos irredutível).
 - **Sterling vs Patch-Zero:** instrumental (Sterling perdeu controle; Patch-Zero quer vingança).
 
-No clímax, Gus enfrenta Sterling com Patch-Zero **interferindo na arena**. Triangulação cria opção tática: Patch-Zero "ajuda" se Gus deixa uma janela aberta na Cúpula; Sterling cai mais rápido na Fase 1, e fica a dúvida sobre quem restaurou o Sterling. O ending continua decidido só pela Knowledge.
+Na luta do Sterling, a primeira das duas da Cúpula, Gus enfrenta Sterling com Patch-Zero **interferindo na arena**. Triangulação cria opção tática: Patch-Zero "ajuda" se Gus deixa uma janela aberta na Cúpula; Sterling cai mais rápido, e quem aceitou fica sem saber se foi a janela que deixou o Patch-Zero restaurar o Sterling. Quando o Sterling cai, o jogador descobre que quem o restaurou foi o Patch-Zero, subindo pelas drenagens da Cúpula: o vilão perseguido o jogo inteiro era a porta, não o fim. A última luta do jogo é contra o Patch-Zero, na arena que vira floresta, com os cinco.
 
 ---
 
@@ -297,7 +297,7 @@ em gusworld decidimos.
 
 ### Diálogo boss canal 3
 
-- Três encontros obrigatórios, disparados pela ordem (1º e 2º nos arcos de Bento e Jaci, na ordem em que o jogador os fizer; 3º na fase 1 do clímax), + um opcional (Arco Jaci tem outro pequeno, condicional).
+- Três encontros obrigatórios, disparados pela ordem (1º e 2º nos arcos de Bento e Jaci, na ordem em que o jogador os fizer; 3º na luta do Sterling, no fim da Rede Distribuída), + um opcional (Arco Jaci tem outro pequeno, condicional).
 - Cada escolha afeta:
   - Flag temporária de capítulo (3-5 flags/cap, E.2).
   - Token destravável após combate.
@@ -319,11 +319,13 @@ em gusworld decidimos.
 
 ---
 
-## Selagem final (climax)
+## A última luta e a selagem
+
+Depois da queda do Sterling e da revelação, ponto de retomada; a arena da Cúpula vira floresta e vem a última luta do jogo, contra o Patch-Zero, com os cinco do lado do jogador. Quem perde volta ao começo desta luta, não da primeira. Ele é selado, não destruído.
 
 ### Estrutura mecânica
 
-Após combate Sterling Fase 2, mini-puzzle de selagem:
+A selagem que fecha a última luta:
 
 - **3 etapas curtas** (~2-3 minutos totais).
 - Cada etapa: padrão de cifragem que Gus precisa **estabilizar** com 3 tokens. Combinação criptográfica + sônica + cinética (família + modificador + alvo, ver `lore-bible.md` §7.5).
@@ -420,4 +422,4 @@ verificar amanhã.
 
 ---
 
-**Última revisão:** 2026-12-23: os canais 2 e 3 soam sem voz humana, com a fala em texto, o ruído que lembra sussurro e o toque de fala digital corrompido, pela decisão de som do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23: o Patch-Zero como quem restaurou o Sterling e a última luta do jogo, contra ele, na arena que vira floresta, pelas decisões de história do líder de 23/12/2026; e os canais 2 e 3 soam sem voz humana, com a fala em texto, o ruído que lembra sussurro e o toque de fala digital corrompido, pela decisão de som do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico. Atualizações exigem aprovação do criador supremo.

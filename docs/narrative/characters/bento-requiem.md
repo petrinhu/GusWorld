@@ -81,7 +81,7 @@ Destrava: **upgrade escudo-catedral** (modo "barreira gravitacional aliada" em c
 - "Se eu morrer amanhã, quem vai entender este código?" (Cena 8)
 - "Que os Anciões do Asmódico te abençoem, garoto." (Cena 1)
 - (sobre Dante, intuição) "Algo nele não compila. Não sei o quê. Sinto."
-- (climax, antes da fase 2 Sterling) "Eu sou o portátil agora. Vamos compilar o que ele não pode interpretar."
+- (luta do Sterling na Cúpula, no apagão, antes do Locke Core) "Eu sou o portátil agora. Vamos compilar o que ele não pode interpretar."
 
 ---
 

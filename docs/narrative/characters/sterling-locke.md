@@ -36,6 +36,7 @@ Detalhes integrais em `Resources/gusworld/character-spec-sterling-locke.md`. Res
 - **Sterling:** prata esterlina, padrão de pureza indestrutível. Também: estrela, moeda. Sonoridade ríspida monossilábica.
 - **Locke:** **fechadura, criptografia, confinamento.** O nome é o método.
 - **Nome adotado:** "Locke" é o nome que ele escolheu em -24, quando apagou o sobrenome do pai, e o jogo nunca diz qual era; a transcrição da defesa de -25 já assina "Locke" porque é memória que ele mesmo reescreveu. No Ouro, a capa original do Documento 1 mostra o sobrenome paterno riscado a ponto de não se ler.
+- **A casa do pai:** dinastia antiga de verdade, com um selo sem nome. Na Era 1 era ela quem cercava o Castelo Vance, e o selo está no estandarte. A genealogia fica no acervo Atelaiá e só aparece no melhor final; o parentesco com os Vance é só eco e nunca se confirma.
 
 Contraste etimológico com Gus:
 
@@ -157,7 +158,7 @@ Para isso, ele precisa de uma chave de descriptografia que mapeie a Selve como �
 
 > "Continue. O substrato dele já é nosso. Só falta a casca."
 
-#### Confronto final (ato 3, fase 2)
+#### Confronto na Cúpula (ato 3, Locke Core)
 
 > "Você decodifica. Honra. Mas a fechadura não cede a quem decodifica: cede a quem detém. E eu detenho mais que você."
 
@@ -277,7 +278,7 @@ Pillar 3: triângulo de hardware do Gus = Óculos Táticos + Matriz Ortodôntica
 
 ### Combate final implicação
 
-Gus não consegue copiar Locke Core. Não tem implante cortical. Não tem rede massiva de proxies. Combate-o por **decodificação acumulativa** (puzzle, Knowledge Progression). Pillar coerente: lógica vence força. Inteligência distribuída acumulada de Gus + 6 companions decifra Locke Core; nenhum deles isoladamente teria conseguido.
+Gus não consegue copiar Locke Core. Não tem implante cortical. Não tem rede massiva de proxies. Combate-o por **decodificação acumulativa** (puzzle, Knowledge Progression). Pillar coerente: lógica vence força. Inteligência distribuída acumulada de Gus e dos companions decifra Locke Core; nenhum deles isoladamente teria conseguido.
 
 ### Por que Gus não copia
 
@@ -287,9 +288,11 @@ Gus não consegue copiar Locke Core. Não tem implante cortical. Não tem rede m
 
 ---
 
-## Combate final: 2 fases
+## A luta do Sterling: a primeira das duas lutas seguidas da Cúpula
 
-### Fase 1: Rede Distribuída (corredor de aproximação à Cúpula)
+A party chega à Cúpula pelas drenagens, vinda da Selve Profunda. Na arena vêm duas lutas seguidas, com ponto de retomada entre elas: a do Sterling, em chão de cidade, descrita aqui, e a última do jogo, contra o Patch-Zero, em chão de floresta (`characters/patch-zero.md`). Os chefes variam dentro da fase: mesmas fases e golpes, em ordem sorteada, e a carta de prever continua valendo.
+
+### Rede Distribuída (corredor de aproximação à arena)
 
 - **Arena:** corredor cromo espelhado, vazio, geometricamente perfeito.
 - **Sterling:** ausente fisicamente; comanda à distância.
@@ -297,35 +300,37 @@ Gus não consegue copiar Locke Core. Não tem implante cortical. Não tem rede m
 - **Recompensa por Knowledge:** Bestiário acumulado = -20% RNG hostile, +10% precisão Gus.
 - **Soundscape:** silêncio crescente. Patch-Zero canal 2 sussurra esporádico, e no fim da fase o canal 3 aparece para o terceiro encontro obrigatório, a negociação do acesso ao Locke Core (`characters/patch-zero.md`, Proposta 3).
 
-### Entre as fases: apagão e restauração
+### O apagão e a restauração
 
-Derrubada a Rede Distribuída, a Cúpula apaga e o monóculo do avatar holográfico que comandava a Rede escurece pela primeira vez. Uma força restaura Sterling, e a causa fica ambígua entre as três hipóteses de `deep/antagonists/sterling-locke-deep.md` §6: fragmento de Patch-Zero hospedado no Locke Core, protocolo de continuidade Core-Synth instalado em -12, ou os dois juntos. O jogo nunca esclarece.
+Derrubada a Rede Distribuída, a Cúpula apaga e o monóculo do avatar holográfico que comandava a Rede escurece pela primeira vez. Algo que ninguém explica restaura Sterling. O jogador só descobre o que foi quando ele cai, no fim desta luta.
 
-### Fase 2: Locke Core exposto (interior da Cúpula)
+### Locke Core exposto (arena da Cúpula, chão de cidade)
 
 - **Arena:** Cúpula Sterling interior. Branco-cromo. Geometria euclidiana perfeita. Espelhos. Servidores silenciosos. Sterling no centro, monóculo brilhando.
 - **Locke Core contaminado:** halo de ruído estático ao redor do monóculo, vermelho atravessado por filamentos de corrupção; os proxies que ressurgem com ele voltam corrompidos pelo halo, mais imprevisíveis.
 - **Mecânica de combate:** **decodificação**, não DPS-check.
 - **Sterling apresenta cifras** a cada turno: pequenos puzzles de 5-10 segundos (relação sintática, padrão de criptografia, sequência matemática). Solução correta = dano real ao Locke Core. Erro = Sterling retalia com conjuro DRE proprietário (alto dano).
-- **Diário entries acumuladas** durante o jogo aparecem como **dicas in-combat**. Player Ouro vê ~30% mais dicas. Player Bronze enfrenta cifras quase às escuras.
+- **O Diário acumulado** durante o jogo fica à mão para consulta e nunca aponta a resposta (GW-38). Player Bronze enfrenta cifras quase às escuras.
 - **Patch-Zero ativo na arena:** canal 3 (persona dialogável) interfere a cada 3-4 turnos. Oferece ajuda em troca de "abrir uma porta". Player pode aceitar (consequências mistas), recusar (combate mais difícil), ou ignorar.
-- **Companions ativos:** party completa. Cada companion contribui com habilidade específica anti-Sterling:
+- **Companions ativos:** os cinco companheiros (o Dante não chega às lutas da Cúpula). Cada companion contribui com habilidade específica anti-Sterling:
   - Cauã: pulso EM concêntrico desativa proxies residuais.
   - Iara: decoy lumen confunde sensores Sterling.
   - Bento: cronômetro ressonante atrasa retaliação 1 turno.
   - Linda: eco do cânion quebra cifras sônicas.
   - Jaci: antídoto neutraliza efeito DRE em aliados.
-  - Dante (se redenção ato 3): hack root reverte rootkit do próprio Gus em tempo real, restaurando stats.
+- **Dragon Victory** (só no ramo do perdão ao Dante): o fogo sai quando o Gus decifra a fechadura, e o grupo fica em cena (`deep/dragon-victory-deep.md`).
 
 ### Resolução
 
 Locke Core decodificado. Cúpula apaga pela segunda vez. Sterling **não pronuncia fala dramática**. Apenas para de operar. Sentado, olho monocular escurecido de novo. Silêncio.
 
-Patch-Zero canal 3 aparece uma última vez no espelho rachado: "ele perdeu. agora o que vão fazer comigo?"
+Patch-Zero canal 3 aparece no espelho rachado: "ele perdeu. agora o que vão fazer comigo?"
 
-Gus + party selam Patch-Zero (puzzle final curto; 2-3 minutos). Selagem completa = ending Prata mínimo; com Knowledge suficiente = Ouro disponível.
+Então o jogador descobre o que restaurou o Sterling: o Patch-Zero, que subiu pelas drenagens da Cúpula. A restauração se mostra pelo comportamento, nunca pela carne: o Sterling repete um gesto da luta, igual, como coisa que roda de novo, e o Patch-Zero usa nele a palavra dele: na tela, por escrito, o Sterling é "deprecado". O vilão perseguido o jogo inteiro era a porta, não o fim.
 
-Sterling fica lá, sentado, enquanto a party sela o Patch-Zero; quando o Gus se vira, a cadeira está vazia. Vivo? Morto? Não importa narrativamente. O jogo deixa ambíguo. **Funcionalmente: Sterling Corp desmoronou**. A pessoa Sterling é irrelevante a partir daqui.
+Ponto de retomada. A arena vira floresta, e vem a última luta do jogo, contra o Patch-Zero, com os cinco; ele é selado, não destruído. Os finais se escolhem depois, na própria arena.
+
+Sterling fica lá, sentado, enquanto a party luta contra o Patch-Zero; quando o Gus se vira, a cadeira está vazia. Vivo? Morto? Não importa narrativamente. O jogo deixa ambíguo. **Funcionalmente: Sterling Corp desmoronou**. A pessoa Sterling é irrelevante a partir daqui.
 
 (Hook sequel: deixar ambíguo permite revisitar se quisermos. G1 fecha aqui.)
 
@@ -381,4 +386,4 @@ Sterling fica lá, sentado, enquanto a party sela o Patch-Zero; quando o Gus se 
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23. A luta do Sterling como a primeira das duas lutas da Cúpula, a restauração revelada como obra do Patch-Zero e a última luta contra o Patch-Zero, pelas decisões do líder de 23/12/2026. Canônico. Atualizações exigem aprovação do criador supremo.

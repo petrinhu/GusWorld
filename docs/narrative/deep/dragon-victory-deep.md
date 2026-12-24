@@ -8,25 +8,27 @@
 
 ## §1. Codinome e linhagem
 
-**Codinome de clímax: "Dragon".** Canon Dragon Victory (2026-05-19). O codinome refere-se à dinastia perdida da casa Vance Era 1: **Pyotor I Draco Vance** (dragonrider ancestral, sobrenome "Draco" perdido ao longo das gerações) montado em **Vyrdragon** (dragão alado europeu vermelho carmesim, defensor do Castelo Vance Era 1 contra cerco). O sangue dragon, adormecido por gerações sob a tecnologia, reacorda no clímax da batalha final de segunda fase contra Sterling Locke, condicionado a três pré-requisitos:
+**Codinome de clímax: "Dragon".** Canon Dragon Victory (2026-05-19). O codinome refere-se à dinastia perdida da casa Vance Era 1: **Pyotor I Draco Vance** (dragonrider ancestral, sobrenome "Draco" perdido ao longo das gerações) montado em **Vyrdragon** (dragão alado europeu vermelho carmesim, defensor do Castelo Vance Era 1 contra cerco). No começo do jogo o Gus não sabe disso: o apelido nasceu da carta vermelha que ele sempre escolhe no jogo de cartas, e só depois ele descobre que o nome já era dele. O sangue dragon, adormecido por gerações sob a tecnologia, reacorda na primeira das duas lutas da Cúpula, a do Sterling Locke, condicionado a três pré-requisitos:
 
 1. **Gus perdoou Dante** (escolha binária canônica em cena pós-Caverna dos Perdidos). Se rejeitou, Dragon Victory não ocorre e a luta segue por rota alternativa.
-2. **Sterling em segunda fase** (a primeira é vencida pela party; força sobrenatural restaura o vilão).
-3. **Trigger expandido:** Sterling em 10% de HP, ou Gus em menos de 3% de HP, ou party inteira KO exceto Gus, ou três combos consecutivos da party em sequência.
+2. **Sterling no Locke Core** (a Rede Distribuída cai antes; no apagão, algo que ninguém explica restaura o vilão, e só quando ele cai se descobre que foi o Patch-Zero).
+3. **Gatilho:** o fogo sai quando o Gus decifra a fechadura do Locke Core.
 
-*(Fonte: `sinopse.md`, bloco do Pillar 3, movido verbatim.)*
+Nos outros caminhos o Dragon Victory ecoa sem acontecer: o dragão olha e não vem.
+
+*(Mesmo texto em `sinopse.md` §3.)*
 
 ## §2. A cutscene
 
-A cutscene resultante é autônoma e ininterrompível: visão ancestral do céu medieval Era 1 com dragões em formação, ancestral Vance armado de cota de malha e capa vermelha cavalgando Vyrdragon, fogo solto pelas mãos do ancestral e pela boca do dragão sobre os cercadores do Castelo Vance. Retorno a Gus em pose ofensiva, corpo marcado de batalha, aura gradient cyan-para-vermelho (cyan dos óculos, vermelho do sangue ancestral). Fireball decisivo, 100% certeiro, tira 100% do HP restante de Sterling. Sterling escapa por canon ambíguo, espaço aberto para sequel. **HP de Gus restaurado a 110% durante o despertar.**
+A cutscene resultante é autônoma e ininterrompível: visão ancestral do céu medieval Era 1 com dragões em formação, ancestral Vance armado de cota de malha e capa vermelha cavalgando Vyrdragon, fogo solto pelas mãos do ancestral e pela boca do dragão sobre os cercadores do Castelo Vance. Retorno a Gus em pose ofensiva, corpo marcado de batalha, aura gradient cyan-para-vermelho (cyan dos óculos, vermelho do sangue ancestral). Fireball decisivo, 100% certeiro, tira 100% do HP restante de Sterling. Sterling cai, e o destino final dele fica em aberto, espaço para sequel. **HP de Gus restaurado a 110% durante o despertar.**
 
-*(Fonte: `sinopse.md`, movido verbatim. O dado do HP restaurado a 110% não existe em nenhum outro documento do corpus; este parágrafo é hoje a única fonte dele.)*
+*(O dado do HP restaurado a 110% não existe em nenhum outro documento do corpus; este parágrafo é hoje a única fonte dele.)*
 
 ## §3. A mesma cena, contada do lado de Sterling: o cordão de oitenta e nove nós
 
-Dragon Victory canon condicional. Se Gus perdoou Dante na cena pós-Caverna dos Perdidos, se o cordão de oitenta e nove nós que Dante entregou está no pulso esquerdo de Gus, e se o trigger emocional aciona durante a segunda fase (Locke abaixo de dez por cento HP ou Gus abaixo de três por cento HP ou party em estado de last man standing ou três combos consecutivos da party em sequência), então o sangue ancestral Pyotor I Draco Vance acorda. Cutscene autônoma ininterrompível. Visão Era 1, dragões em formação, ancestral em armadura emblema casa Vance, dragão vermelho alado, fogo. Retorno a Gus em pose ofensiva, aura cyan transitando para vermelho, expressão de ódio justo. Fireball gigante, cem por cento certeiro, cem por cento do HP restante de Locke convertido em dano resolvido. Locke colapsa.
+Dragon Victory canon condicional. Se Gus perdoou Dante na cena pós-Caverna dos Perdidos, se o cordão de oitenta e nove nós que Dante entregou está no pulso esquerdo de Gus, e se o Gus decifra a fechadura do Locke Core, então o sangue ancestral Pyotor I Draco Vance acorda. Cutscene autônoma ininterrompível. Visão Era 1, dragões em formação, ancestral em armadura emblema casa Vance, dragão vermelho alado, fogo. Retorno a Gus em pose ofensiva, aura cyan transitando para vermelho, expressão de decisão. Fireball gigante, cem por cento certeiro, cem por cento do HP restante de Locke convertido em dano resolvido. Locke colapsa.
 
-*(Fonte: `docs/narrative/deep/antagonists/sterling-locke-deep.md` §6, movido verbatim. O detalhe que este parágrafo acrescenta aos §1-§2 é o cordão de oitenta e nove nós no pulso esquerdo de Gus como parte física da pré-condição; a origem do cordão, entregue por Dante moribundo, está em `docs/narrative/deep/characters/dante-grid.md`, apontado no §5 abaixo.)*
+*(Mesmo texto em `docs/narrative/deep/antagonists/sterling-locke-deep.md` §6. O detalhe que este parágrafo acrescenta aos §1-§2 é o cordão de oitenta e nove nós no pulso esquerdo de Gus como parte física da pré-condição; a origem do cordão, entregue por Dante moribundo, está em `docs/narrative/deep/characters/dante-grid.md`, apontado no §5 abaixo.)*
 
 ## §4. Manifestação do codinome e matriz de reativação pós-jogo
 
@@ -38,7 +40,7 @@ Conteúdo cifrado, não reproduzido aqui: a origem do codinome do dragão herdad
 
 **Dentro da cutscene** (§2 e §3 acima) estão só duas coisas: a visão ancestral (o céu medieval Era 1, os dragões em formação, o ancestral Vance montado em Vyrdragon, o fogo sobre os cercadores do castelo) e o retorno de Gus (a pose ofensiva, a aura cyan-para-vermelho, o fireball decisivo).
 
-**Em volta da cutscene, na arena real**, quatro figuras sustentam o combate para que ela possa acontecer: Pyotor Vance (o pai), o ancestral Pyotor I Draco Vance em forma espiritual materializada, o tio Yakov, e Brunus, que quebra pela única vez em setecentos anos o próprio padrão de nunca entrar numa luta. Os quatro assumem a defesa da arena, protegem os seis companheiros de jornada (que se afastam a pedido da linhagem) e tornam o espaço sobrevivível para que só o Gus desfira o golpe que derrota Sterling. Nenhum dos quatro ataca; nenhum resolve o clímax por ele. Detalhe completo do papel de Brunus: `docs/narrative/characters/brunus-vetorial.md`, seção "Arco no clímax (Dragon Victory)".
+**Em volta da cutscene, na arena real**, quatro figuras sustentam o combate para que ela possa acontecer: Pyotor Vance (o pai), o ancestral Pyotor I Draco Vance em forma espiritual materializada, o tio Yakov, e Brunus, que quebra pela única vez em setecentos anos o próprio padrão de nunca entrar numa luta. Os quatro assumem a defesa da arena junto com os cinco companheiros de jornada, que ficam em cena e seguram a linha com eles, e tornam o espaço sobrevivível para que só o Gus desfira o golpe que derrota Sterling. Nenhum dos quatro ataca; nenhum resolve o clímax por ele. Detalhe completo do papel de Brunus: `docs/narrative/characters/brunus-vetorial.md`, seção "Arco no clímax (Dragon Victory)".
 
 As duas coisas são verdadeiras ao mesmo tempo e descrevem momentos diferentes da mesma cena: uma é o que a câmera mostra na cutscene autônoma, a outra é o que acontece ao redor dela na arena. Sem este parágrafo escrito, o risco medido é alguém desenhar Brunus, Pyotor Vance, o ancestral espiritual ou Yakov dentro da visão ancestral, onde eles nunca estiveram.
 
@@ -58,4 +60,4 @@ Estas seções não têm o texto copiado para cá; a fatia de cada uma pertence 
 
 **Nota de proveniência.** Duas datas de canonização compõem este evento: **19/05/2026**, o Dragon Victory em si (linhagem, pré-condições, cutscene, cordão de oitenta e nove nós); **03/07/2026**, o arco de Brunus na arena, acrescentado depois. Este documento passa a ser o destino de duas citações órfãs que o corpus fazia a fontes inexistentes ou ainda não escritas: a referência em `docs/narrative/deep/magic/glyph-token-conjuro-codex-deep.md:96` (que já dizia "ver `dragon-victory-deep.md` para detalhes" antes de este arquivo existir) e as referências espalhadas pelo corpus a `memory/project_dragon_victory_canon`, memória que nunca existiu neste projeto.
 
-**Última revisão:** 2026-09-01. Canônico. Não modificar sem aprovação do criador supremo.
+**Última revisão:** 2026-12-23. Gatilho na fechadura do Locke Core, grupo em cena, expressão de decisão e o eco nos outros caminhos, pelas decisões do líder de 23/12/2026. Canônico. Não modificar sem aprovação do criador supremo.

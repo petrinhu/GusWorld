@@ -221,7 +221,7 @@ Cada mapa segue padrão fixo:
 **Anotações Gus (margem):**
 
 - "Hosvaldo: 'doze de fluxo, garoto. era ousado.' (Cauã não respira por quase um minuto durante.) anotei: improviso técnico Pythia Pillar 1." (Knowledge média)
-- "carne-de-rato-cinético: principal sustento dos runners. caça coletiva ritual informal. (Tao explicou. ele faz careta com gosto.)" (Knowledge média)
+- "carne-de-rato-cinético: principal sustento dos runners. caça coletiva ritual informal. (Tao Berisi explicou. ele faz careta com gosto.)" (Knowledge média)
 - "compartilhar carregador: runner sem bateria pede pra outro. ninguém cobra. lealdade técnica primitiva. é a coisa mais bonita que eu vi nos Dutos." (Knowledge alta)
 - "calixto Rivaz: ala radical. atacou FIR. morreu. Cauã ficou em silêncio por 2 dias." (Knowledge alta)
 

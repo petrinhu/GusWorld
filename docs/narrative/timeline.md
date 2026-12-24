@@ -157,7 +157,7 @@ Sterling Locke publica tese DRE (Dynamic-Runtime Evaluation). Migra para setor p
 | **-13** | **Dante Alencar nasce** (idade 13 no Ano 0). Pais: **Salviano Alencar** (mestre cooperativo da Era 2, cooperativa de treze famílias) + **Edilma Alencar** (operária têxtil). | Cooperativa familiar destruída por engenharia financeira Sterling Corp em -8. |
 | **-12** | Core-Synth Bio-Tech liquidada. Sterling sai com protocolos cérebro-máquina. | Tecnologia base do Locke Core (implante neural cortical). |
 | **-12** | Sterling consolida tudo em **Sterling Corp**. Inicia construção da Cúpula Sterling no eixo central do Núcleo Metropolitano. | Sede canônica nasce. |
-| **-12** | **Bartolo Penkin desaparece** (engenheiro QA sênior ex-Apex-Data, ~50 anos, atribuído ao relatório audit doc 5 vazado em -16). Pós-vazamento, manteve perfil baixo por 4 anos; eliminado em -12. Identificação oficial nunca confirmada in-world. | Underground preserva audit. Cordão 89 nós herdado por sobrinho Mateus Penkin (Periferia). |
+| **-12** | **Bartolo Penkin desaparece** (engenheiro QA sênior ex-Apex-Data, ~50 anos, atribuído ao relatório audit doc 5 vazado em -16). Pós-vazamento, manteve perfil baixo por 4 anos; eliminado em -12. O sumiço é ligado à Sterling Corp, no mesmo ano do implante do Sterling. Identificação oficial nunca confirmada in-world. | Underground preserva audit. Cordão 89 nós herdado por sobrinho Mateus Penkin (Periferia). |
 | **-12** | **Iara Koslov nasce** (idade canônica no Ano 0: 12). Pais biológicos desconhecidos in-world; aos 4 anos (-8), deixada à porta de catedral menor anexa a Setor Mirage e encontrada por Sérgio Brimber, então com 16. | Adila adota formalmente aos 6 anos (-6). |
 | **-12** | **Linda Neumann nasce** (idade canônica no Ano 0: 12). Pais: **Otmar Neumann** (engenheiro analógico, herdeiro do toca-discos histórico da família) e **Brígida Neumann** (musicista, que o tocava). | Família Underground tradicional. |
 | **-11** | **Gus Vance nasce** (idade canônica no Ano 0: 11). Pais: **Gargi Vance** (mãe, técnica de bancada eletrônica; trabalha em casa) + **Pyotor Vance** (pai, médico-cyber itinerante). Tio paterno **Yakov Vance** (~31 na época, engenheiro e geólogo na maior mineradora do reino, irmão mais novo de Pyotor em 4 anos). | Família canônica Gus. Pyotor vivo, separado amigavelmente de Gargi desde -5; presença narrativa via cartas raras e visitas em rotações. Yakov visita esporádica; apresentará xadrez ao Gus anos depois. |
@@ -170,13 +170,15 @@ Sterling Locke publica tese DRE (Dynamic-Runtime Evaluation). Migra para setor p
 | **-8** | **Mãe e pai da Jaci morrem por surto silencioso no Pelicano Branco.** Causa registrada in-world: "anomalia botânica de origem desconhecida". Jaci (3 anos na época) sobrevive por estar em viagem com a avó Mariana. Causa real (revelada ending Ouro): vetor experimental Sterling, testagem clandestina de bio-script DRE em vilarejo periférico. Mariana suspeita; nunca consegue provar. | Wound canônico Jaci. Anciã Mariana assume guarda. |
 | **-8** | **Catedral Menor de São Camilo saqueada por Sterling Corp.** O edifício já estava vazio: avisada a tempo por alguém que nenhum fólio nomeia, a Ordem tinha levado o acervo crítico para o anexo-retaguarda do Núcleo Metropolitano, e o nome São Camilo foi junto com ele. | Sede exilada da Ordem Recursiva, debaixo do nariz da Sterling ([[PLACES]]). |
 | **-7** | **Acidente Patch-Zero off-screen na Catedral Menor de Atelaiá** (catedral nomeada em homenagem ao mestre fundador da linhagem Bento), a primeira manifestação registrada oficialmente. Mestre-Aprendiz **Hilário Tepenkov** (companheiro de estudos de Bento, 14 anos na época) morre na contaminação. Bento (7 anos na época) presente; sobrevive ao chegar ao alcance do escudo de [[bento-requiem|Mestre-Hierofante Velhusto]], e o registro da Ordem não diz como ele chegou até lá. | Wound canônico Bento (testemunhar cedo). Patch-Zero pré-existente confirmado nesta era. |
+| **-7** | A irmã da Vespa Calderón morre numa batida da FIR. | Ver [[environments/04-dutos-infernais]]. |
 | **-6** | Adila Murmúrio consolida tutela administrativa plena do Cult Mirage pró-Sterling iniciada em -34; passa de Hierofante nominal a Hierofante operacional plena. | Marco operacional, não institucional (institucional foi em -34). |
 | **-6** | Iara (idade 6) adotada formalmente por Cult Mirage. Adila a treina como "promessa artística". | Início da manipulação canônica Iara. |
 | **-5** | **Davi Berenger morre na Subestação 7** (filho mais velho de Inácia e irmão de [[caua-volt]], 16 anos na época; nasceu ~-21), em circunstância classificada como acidente operacional, com laudo assinado pela FIR. É a segunda perda da Inácia, depois do Salvador. Cauã tinha 8 anos. Sterling já é CEO. Família Berenger silenciada com indenização irrisória. | Wound canônico Cauã. Confirmação tardia (ending Ouro): Davi não foi vítima negligência, e sim alvo deliberado (Davi tinha começado a documentar irregularidades FIR; bilhete final preservado por Inácia, ver [[in-world-docs]] doc 13). |
 | **-5** | **Dante (8 anos) recrutado por Diretor Cassiano Vorto da FIR.** Inicialmente "aprendizado técnico subsidiado". Sterling supervisiona à distância, segundo o registro oficial; Vorto reporta progresso. | Pacto formal do aliciamento, que começou no funeral do Salviano, em -7.5. Mantido oculto. |
 | **-4** | **Cauã (9 anos) frequenta os Dutos Infernais, mas ainda não lidera os runners juvenis.** Após a notícia da morte do irmão (-5), Cauã passou cinco dias quase sem falar e desceu aos Dutos pela primeira vez no 6º dia; descer aos Dutos foi forma de processar. A liderança informal só nasce em -3, quando salva Inês Marçal. | Comunidade canônica Dutos. |
 | **-4** | Departamento de Contenção Sterling Corp criado, com **Octávia Penedo** à frente, sem o título de diretora e respondendo ao CTO; ela conduzia a contenção em caráter informal desde o recrutamento, em -11, e só é ratificada Diretora, com linha direta ao Sterling, na semana seguinte ao segundo escape (-0.25). | Departamento que vai falhar com Patch-Zero. As falhas parciais de -3 e de -1 caem num departamento sem diretora no papel, e o título só chega depois da falha final: a medalha vem junto com a coleira. |
-| **-3** | **Sterling Corp localiza bug primordial Patch-Zero** em região profunda do Núcleo Mandelbrot Interno. Captura tentada via expedição armada. Falha inicial: 4 técnicos contaminados, isolados em ala hermética. Amostra parcial trazida ao Departamento de Contenção em GusWorld City. | Vetor 2 do Patch-Zero ([[lore-bible]] §8.2). |
+| **-3** | **Sterling Corp localiza bug primordial Patch-Zero** em região profunda do Núcleo Mandelbrot Interno: é a data oficial, e é mentira, porque o Sterling persegue o Patch-Zero desde menino. Captura tentada via expedição armada. Falha inicial: 4 técnicos contaminados, isolados em ala hermética. Amostra parcial trazida ao Departamento de Contenção em GusWorld City. | Vetor 2 do Patch-Zero ([[lore-bible]] §8.2). O jogador monta a data verdadeira juntando os documentos. |
+| **-3** | O marido da Mara Bento morre num acidente de obra que provavelmente foi sabotagem da FIR. | Ver [[environments/07-zona-do-silencio]]. |
 | **-3** | **Catedral Menor de São Vargas saqueada por Sterling Corp.** Mestre-Hierofante Velhusto resiste em sessão fechada; quem se opõe em público são dois aliados próximos dele, os mestres **Ardenia Falke** e **Cândido Rui**, que desaparecem em circunstâncias suspeitas. Velhusto cala-se publicamente para proteger restante da Ordem. | Wound institucional Ordem Recursiva. |
 | **-3** | **Catedral Menor de Atelaiá saqueada por Sterling Corp.** O saque quebra a subroutine de irrigação; a água nunca mais para, e o Pântano de Markov começa a afogar. Depois do saque a Ordem volta a usar a catedral nas Vigílias restritas. A ata do saque lista o que foi levado e não lista o que ficou. | Origem da corrupção do Pântano ([[environments/02-selve-sombria]] §11). Palco da Vigília de -0.5. |
 | **-2** | **Laboratório Sterling em Polis-Vermelha captura outra amostra** do Patch-Zero: a mesma entidade, em outro corpo. Importa para GusWorld City. Cross-contamination ocorre em transporte. | Vetor 3 ([[lore-bible]] §8.2). |
@@ -198,12 +200,14 @@ Sterling Locke publica tese DRE (Dynamic-Runtime Evaluation). Migra para setor p
 
 - Gus solo no Núcleo Metropolitano. Catalyst. Recrutamento companion #1.
 - Propaganda corporativa da Sterling Corp cresce, sem o rosto dele; os hologramas do próprio Sterling começam no ato 2, no Setor Mirage.
-- Festa da Compilação (1º setembro) pode coincidir narrativamente com ato 1 (se o jogo começa em agosto); propaganda corporativa sobre o evento, sem o rosto do Sterling, aparece como ambient.
+- O jogo vai de 21 de fevereiro ao equinócio de setembro, nas estações do sul; o pai do Gus chega em outubro. A Festa da Compilação (1º setembro) cai dentro desse intervalo; propaganda corporativa sobre o evento, sem o rosto do Sterling, aparece como ambient.
+- O calendário da cidade é contagem regressiva real até "o silêncio", e o jogo se passa quando a conta acaba (grande mistério de fundo; o manual de menos 1 fica como pista).
 
 ### Ato 2 (~três a seis meses in-world)
 
 - Seis arcos companion: cinco recrutamentos em ordem livre e o retorno do Cauã aos Dutos, de aprofundamento (`docs/design/gus-abertura.md` §13.9). Tempo in-world subjetivo: cada arco ocupa 2-4 semanas in-world (compressão narrativa).
-- Foreshadow Dante dispara automaticamente após 3 recrutamentos completos (~60%; o retorno do Cauã não conta).
+- Foreshadow Dante dispara automaticamente três recrutamentos completos depois da entrada do Dante (o retorno do Cauã não conta).
+- O Brunus deixa rastros em cada região.
 - Patch-Zero canal 3 em três encontros chave.
 - Festival Atualização Sensorial (arco Iara) sabotado.
 - Catedral Menor de Atelaiá contaminada novamente (arco Bento). Bento enfrenta o eco dos mestres pró-Sterling mortos em -0.5, Garante entre eles.
@@ -212,9 +216,12 @@ Sterling Locke publica tese DRE (Dynamic-Runtime Evaluation). Migra para setor p
 ### Ato 3 (~uma a duas semanas in-world)
 
 - Convergência todos companions.
-- Dante reveal + mini-boss.
-- Sterling Fase 1 (Rede) + Fase 2 (Locke Core).
-- Selagem Patch-Zero.
+- Dante reveal + mini-boss, nas Catedrais de Silício.
+- Caverna dos Perdidos.
+- Masmorra final no coração da Selve Profunda (fim da viagem); motivo do Brunus revelado.
+- Subida pelas drenagens até debaixo da Cúpula.
+- Na arena da Cúpula, duas lutas seguidas: Sterling (Rede, apagão e restauração, Locke Core) em chão de cidade; ponto de retomada; Patch-Zero em chão de floresta, a última luta, com os cinco.
+- Selagem Patch-Zero. Finais escolhidos na arena, depois da luta.
 
 ---
 
@@ -245,10 +252,10 @@ Detalhes em cada [[CHARS]].
 | **Vanderbist (Pelicano Branco)** | Anhuera Vanderbist (~-95) → Soraia (avó de Mariana) → mãe da Mariana (sem nome canonizado) → Mariana (Anciã atual, **nasc -89, 89 anos no ano 0, terminal**, ver [[CHARS]] §4) → Lia (morta -8) → Jaci | [[jaci-proxy]] |
 | **Berenger (Pythia + Dutos)** | Iremar Berenger (~-95, geração zero) → 3 gerações intermediárias → Salvador (4ª geração, morto -13 acidente tráfego Periferia) + Inácia (mãe viva, ex-Apex-Data demitida -19) → Davi (5ª geração, nascido -21, morto -5 aos 16) e Cauã (5ª geração, nascido -13) | [[caua-volt]] |
 | **Neumann (Óxido + Underground)** | Tamara Neumann (~-110) → 2 gerações intermediárias → Otmar (vivo; a Brígida, viva, é Neumann por casamento) → Linda | [[linda-siren]] |
-| **Vance (Gus)** | Linhagem Vance modesta sem prestígio acadêmico. Avó paterna **Belinor Vance** mencionada por Gargi como "a que dizia que toda lógica começa numa horta" ([[comic-reliefs/homenagens-diegeticas|comic-reliefs EE-13]]). Avô morto antes de Gus nascer. | [[gus]] |
+| **Vance (Gus)** | Linhagem fundadora que caiu: a cidade leva o nome dela e ninguém liga o nome à pessoa; a empresa liga. Avó paterna **Belinor Vance** mencionada por Gargi como "a que dizia que toda lógica começa numa horta" ([[comic-reliefs/homenagens-diegeticas|comic-reliefs EE-13]]). Dois avôs: um sem nome, morto antes de Gus nascer, que é o nome que a família esconde (ela conta sete gerações, e a lista tem oito nomes), e o materno, que guardou a antena. | [[gus]] |
 | **Koslov (Iara)** | Pais biológicos desconhecidos. Sobrenome Koslov atribuído por registro civil Cult Mirage (origem eslava obscura). Lacuna deliberada: sidequest opcional ending Ouro pode parcialmente preencher (não totalmente). | [[iara-lumen]] |
 | **Alencar (Dante)** | Cooperativa familiar Alencar (3 gerações de mecânicos cooperativistas). Salviano (morto -7.5) + Edilma (viva reclusa) → Dante. | [[dante-grid]] |
-| **Sterling (pseudo-linhagem)** | Sem família declarada. Linhagem corporativa: Apex-Data → Nexus-Cloud → Core-Synth → Sterling Corp. | [[sterling-locke]] |
+| **Sterling (casa antiga)** | A família do pai é uma dinastia antiga de verdade, com um selo sem nome: na Era 1 era ela quem cercava o Castelo Vance (o selo está no estandarte). A genealogia fica no acervo Atelaiá e só aparece no melhor final. O parentesco com os Vance é só eco e nunca se confirma. Linhagem corporativa: Apex-Data → Nexus-Cloud → Core-Synth → Sterling Corp. | [[sterling-locke]] |
 | **Murmúrio (Cult Mirage)** | Sonja Murmúrio (segunda hierofante, que se disse co-fundadora na fundação de -35; morta -34 aos 33) → Adila (filha biológica nasc -40, hierofante atual, ~40 anos ano 0). | Adila Murmúrio (NPC antagonista intermediária) |
 
 ---
@@ -279,4 +286,4 @@ Detalhes em cada [[CHARS]].
 
 ---
 
-**Última revisão:** 2026-09-05. Canônico. Acrescenta a pré-história (Era Lendária) e o sistema de datação de duas contagens, decisão do líder de 29/08/2026. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23. Canônico. Ato 3 em duas lutas na Cúpula, calendário do jogo, data oficial do achado do Patch-Zero, duas mortes da FIR, sumiço do Bartolo, casas Vance e Sterling, pelas decisões de história do líder de 23/12/2026. Atualizações exigem aprovação do criador supremo.

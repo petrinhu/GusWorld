@@ -1,7 +1,7 @@
 # Sinopse de GusWorld
 
 > **Status:** canon. Imutável sem aprovação do criador supremo.
-> **Revisão:** 2 (2026-05-23). Pós Bloco G + Pillars reformulados v1 (2026-05-15).
+> **Revisão:** 3 (2026-12-23). Decisões de história do líder de 23/12/2026 (clímax em duas lutas na Cúpula, finais na arena, Dante em três camadas, camada gnóstica, calendário).
 > **Escopo:** documento-âncora de superfície. Síntese cerimonial dos eixos canônicos. Para detalhamento, consultar `docs/narrative/lore-bible.md`, `docs/narrative/factions.md`, `docs/narrative/characters/`, `docs/narrative/deep/`, `CHARS.md` e `PLACES.md`.
 
 ---
@@ -13,6 +13,8 @@ GusWorld é um mundo de **reconstrução tecnológica sobre ruínas litúrgicas*
 Antes das duas, uma pré-história sem eventos hoje documentados: a **Era Lendária** (nome público, canon 29/08/2026), cujo colapso fecha a era e abre o intervalo que leva à Era Pré-Código. Data exata do colapso, deslocamento entre as duas contagens de calendário e o que a dungeon final da Selve Profunda revela sobre essa era ficam em área cifrada; o esqueleto histórico público está em `docs/narrative/timeline.md`.
 
 A cosmovisão é **pós-apocalíptica sem meta-simulação**. Não há universo dentro do universo. Há, sim, uma estratificação geológica de civilizações: Neo-Sylvania sob a Era do Compilador, e a Era do Compilador sob a Era Sterling. O presente é o último estrato visível; os anteriores afloram por descoberta, escavação, ou ruína exposta (Catedrais Neo-Sylvania ainda de pé, pilares Era 1 esculpidos nos Dutos Infernais, placas de latão Era 2 ao longo das trilhas da Selve).
+
+O calendário da cidade é uma contagem regressiva real até "o silêncio", e o jogo se passa quando a conta acaba: é o grande mistério de fundo (o manual de menos 1 fica como pista). O jogo vai de 21 de fevereiro ao equinócio de setembro, nas estações do sul; o pai do Gus chega em outubro.
 
 O mapa canônico se organiza em torno de duas âncoras opostas (Pillar 5 reformulado: **setting multipolar com duas âncoras**):
 
@@ -64,26 +66,30 @@ Domínios cognitivos: programação arcana em baixo nível, lógica estocástica
 
 **Linguagem profana zero.** "Que horror" é o palavrão máximo do registro de Gus.
 
-**Codinome de clímax: "Dragon".** Canon Dragon Victory (2026-05-19). Linhagem completa (Pyotor I Draco Vance, Vyrdragon, Castelo Vance Era 1) e a cutscene: ver `docs/narrative/deep/dragon-victory-deep.md`. O sangue dragon, adormecido por gerações sob a tecnologia, reacorda no clímax da batalha final de segunda fase contra Sterling Locke, condicionado a três pré-requisitos:
+**Codinome de clímax: "Dragon".** Canon Dragon Victory (2026-05-19). Linhagem completa (Pyotor I Draco Vance, Vyrdragon, Castelo Vance Era 1) e a cutscene: ver `docs/narrative/deep/dragon-victory-deep.md`. No começo do jogo o Gus não sabe do antepassado nem do dragão: o apelido nasceu da carta vermelha que ele sempre escolhe no jogo de cartas, e só depois ele descobre que o nome já era dele. O sangue dragon, adormecido por gerações sob a tecnologia, reacorda na primeira das duas lutas da Cúpula, a do Sterling Locke, condicionado a três pré-requisitos:
 
 1. **Gus perdoou Dante** (pré-condição; escolha binária canônica em cena pós-Caverna dos Perdidos). Consequência da rejeição e detalhe completo: ver `docs/narrative/deep/dragon-victory-deep.md`.
-2. **Sterling em segunda fase** (a primeira é vencida pela party; força sobrenatural restaura o vilão).
-3. **Trigger expandido:** Sterling em 10% de HP, ou Gus em menos de 3% de HP, ou party inteira KO exceto Gus, ou três combos consecutivos da party em sequência.
+2. **Sterling no Locke Core** (a Rede Distribuída cai antes; no apagão, algo que ninguém explica restaura o vilão).
+3. **Gatilho:** o fogo sai quando o Gus decifra a fechadura do Locke Core.
+
+O grupo fica em cena, e a expressão do Gus é de decisão. Nos outros caminhos o dragão olha e não vem.
 
 Foreshadow plant: Gus tem desde os sete anos sonho recorrente com dragão vermelho sobre castelo medieval e fogo nas próprias mãos sem queimar. Nunca articula em voz alta. Pyotor, seu pai, teve a mesma série de sonhos juvenis e nunca mencionou ao filho (last dragon-keeper silencioso).
 
 ## §4. Família Vance
 
-Quatro figuras canon, estrutura familiar descentralizada funcional (axiologia canônica: **boa evolução libertário-empresarial**).
+Quatro figuras canon, estrutura familiar descentralizada funcional: casas separadas, com a porta da cozinha aberta (axiologia canônica: **boa evolução libertário-empresarial**). Os Vance são fundadores caídos: a cidade leva o nome deles e ninguém repara; a empresa repara.
 
-- **Pyotor Vance** (46 anos, pai de Gus). Médico-cyber itinerante, formação combinada de medicina, bioengenharia, bioeletrônica, engenharia robótica e implantes. Rotação contínua de fronteira-Selve atendendo vilarejos descendentes do Êxodo de -720 (Pelicano Branco, Garça-Preta-Nova, Caracará-Cinza, Sabiá-de-Bronze). Hobby: programação. Foi quem apresentou Gus à linguagem; Gus ultrapassou o pai cedo e hoje Pyotor pede ajuda técnica ao filho (inversão pedagógica wholesome canônica). Cartas raras, três ou quatro no jogo todo. Separado amigavelmente de Gargi desde Gus aos seis anos (ano -5 da timeline), neutro-cordial.
-- **Gargi Vance** (43 anos, mãe de Gus). Técnica de bancada eletrônica, conserta placa-mãe à noite na sala do apartamento Vance (Edifício Vance, 6º andar, lado leste do Núcleo). Safe base canônica do protagonista. Separada amigavelmente de Pyotor, presença cotidiana primária do filho.
-- **Yakov Vance** (42 anos, tio paterno de Gus, irmão mais novo de Pyotor por quatro anos). Engenheiro de software e geólogo, combina ambas as formações na maior mineradora do reino. Cria softwares para robôs, implantes cyber, veículos. Inovação canon: maior sistema de segurança contra acidentes em minas com veículos, com mortalidade reduzida em 89%. Stack de prospecção solo não-invasiva em cinco camadas (radar GPR, escuta sísmica de explosões controladas, tomografia muônica passiva, magnetotelúrica de fluxo iônico, espectrometria microbiana bioluminescente). Pragmático-libertário pequeno-empresário-corporativo. Tio acessível de Gus: apresentou o xadrez (complementar à programação do pai), passa hardware velho da mineradora.
+- **Pyotor Vance** (46 anos, pai de Gus). Médico-cyber itinerante, formação combinada de medicina, bioengenharia, bioeletrônica, engenharia robótica e implantes. Rotação contínua de fronteira-Selve atendendo vilarejos descendentes do Êxodo de -720 (Pelicano Branco, Garça-Preta-Nova, Caracará-Cinza, Sabiá-de-Bronze): conhecido nas aldeias, escondido da cidade. Hobby: programação. Foi quem apresentou Gus à linguagem; Gus ultrapassou o pai cedo e hoje Pyotor pede ajuda técnica ao filho (inversão pedagógica wholesome canônica). Cartas raras, três ou quatro por ano. Separado amigavelmente de Gargi desde Gus aos seis anos (ano -5 da timeline), neutro-cordial.
+- **Gargi Vance** (43 anos, mãe de Gus). Técnica de bancada eletrônica, conserta placa-mãe à noite na sala do apartamento Vance (Edifício Vance, 6º andar, lado leste do Núcleo). Foi ela quem instalou o aparelho do Gus; quem o ajusta é um doutor. Safe base canônica do protagonista. Separada amigavelmente de Pyotor, presença cotidiana primária do filho.
+- **Yakov Vance** (42 anos, tio paterno de Gus, irmão mais novo de Pyotor por quatro anos). Engenheiro de software e geólogo, combina ambas as formações na maior mineradora do reino. Cria softwares para robôs, implantes cyber, veículos. Inovação canon: maior sistema de segurança contra acidentes em minas com veículos, com mortalidade reduzida em 89%. Stack de prospecção solo não-invasiva em cinco camadas (radar GPR, escuta sísmica de explosões controladas, tomografia muônica passiva, magnetotelúrica de fluxo iônico, espectrometria microbiana bioluminescente). Pragmático-libertário pequeno-empresário-corporativo. Tio acessível de Gus: apresentou o xadrez (complementar à programação do pai; o Gus joga desde os 5 e, na praça, desde os 7), passa hardware velho da mineradora. Um aparelho dele ajudou a empresa a achar o Patch-Zero, sem que ele saiba.
 - **Belinor Vance** (avó morta, mãe biológica de Pyotor e Yakov). Frases canônicas herdadas: "toda lógica começa numa horta", "errei muito, ainda planto". Encarna empreendedorismo familiar resiliente.
+
+O Gus tem dois avôs fora das quatro figuras: um sem nome, morto antes de ele nascer, e o materno, que guardou a antena. O sem nome é o nome que a família esconde: ela conta sete gerações de propósito, e a lista tem oito nomes.
 
 ## §5. Companions de party
 
-Seis canônicos, peers de Gus entre 11 e 14 anos. Recrutamento livre (Pillar 4: nenhum adulto na party). Cada companion é arena mecânica de um setting.
+Seis canônicos, peers de Gus entre 11 e 14 anos. O Cauã entra na missão de abertura; os outros cinco, em ordem livre (Pillar 4: nenhum adulto na party). Cada companion é arena mecânica de um setting, e cada arco deixa uma perda sem volta. O Gus e o Bento são primos distantes, e nenhum dos dois sabe: isso só aparece no caminho de ouro.
 
 | Codinome | Nome | Idade | Função | Linguagem | Setting | Wound canônica |
 |---|---|---|---|---|---|---|
@@ -94,7 +100,7 @@ Seis canônicos, peers de Gus entre 11 e 14 anos. Recrutamento livre (Pillar 4: 
 | **"Grid"** | Dante Alencar | 13 | Suporte/fortificação (Asmódico migrando para C-Arcane late game) | Asmódico → C-Arcane | Periferia | Pai Salviano Alencar morto, cooperativa Alencar destruída por engenharia financeira Sterling em -8; Dante recrutado por Diretor Cassiano Vorto (FIR) aos 8 anos. **Traidor canon da party** |
 | **"Proxy"** | Jaci Vanderbist | 11 | Healer biológica | Pythia (bio-hacking) | Selve Sombria (vilarejo Pelicano Branco) | Pais Lia e Solano mortos no surto silencioso de -8; criada pela avó Anciã Mariana Vanderbist |
 
-A traição de Dante segue arquitetura canon. Abordado por Vorto aos cinco anos e meio, no funeral do pai Salviano, em -7,5, e recrutado formalmente aos oito, em -5, opera como mole interno da party sob a ameaça à mãe, Edilma Alencar, presente e isolada na Periferia; no Ato 3 a Sterling Corp a leva à **Caverna dos Perdidos** (subterrânea profunda Selve Sombria, nordeste do Pântano Markov, abaixo de raízes ancestrais, passagem secreta conhecida só por Sterling brass). O reveal ocorre no Ten, no início do Ato 3, na entrada das Catedrais de Silício; a degradação visível do hardware do Gus começa antes, depois de três recrutamentos, por volta de 60% da campanha. No ramo da redenção com sucesso, a cena de morte de Dante (sacrifício redentor, intercepta tiro de Vorto destinado a Gus, soterrado pela queda parcial da Caverna) entrega a Gus o **cordão de 89 nós**, que Gus carrega no pulso esquerdo dali em diante. A escolha binária subsequente (perdoar ou rejeitar) condiciona o Dragon Victory.
+A traição de Dante segue arquitetura canon. Abordado por Vorto aos cinco anos e meio, no funeral do pai Salviano, em -7,5, e recrutado formalmente aos oito, em -5, opera como mole interno da party sob a ameaça à mãe, Edilma Alencar, presente e isolada na Periferia; no Ato 3 a Sterling Corp a leva à **Caverna dos Perdidos** (subterrânea profunda Selve Sombria, nordeste do Pântano Markov, abaixo de raízes ancestrais, passagem secreta conhecida só por Sterling brass). O jogador o vê em três camadas: primeiro parece vítima; na traição, cínico ("eu escolhi"); só na Caverna se descobre a ameaça à mãe, que ele escondia. Ele acha que escolheu, mas o caminho foi montado. O acesso ao aparelho do Gus vem de uma coincidência fabricada: o doutor que ajusta o aparelho some, obra da empresa, e na emboscada encenada uma peça se quebra de propósito, e o conserto pede os dedos do Dante. Com o tempo ele passa a copiar o Gus, com as manias dele, e o Bento nota que a letra não é a do Dante. O reveal ocorre no Ten, no início do Ato 3, na entrada das Catedrais de Silício; a degradação visível do hardware do Gus começa antes, três recrutamentos depois da entrada do Dante. No ramo da redenção com sucesso, o Dante morre em cena, calado: entra na frente do tiro de Vorto destinado a Gus; no instante do tiro a imagem vai para o rosto da mãe atrás da grade e, quando volta, ele está no chão, sem ferida à mostra, e entrega a Gus o **cordão de 89 nós**, que Gus carrega no pulso esquerdo dali em diante. A caverna desaba e o corpo se perde. A escolha binária subsequente (perdoar ou rejeitar) condiciona o Dragon Victory.
 
 ## §6. Antagonistas
 
@@ -106,7 +112,7 @@ Acadêmico dissidente que se tornou predador corporativo. Em -25, sua tese sobre
 
 Sterling NÃO é capitalismo livre. É **capitalismo de compadrio** (canon axiológico): mau não por ser empresarial, mas por distorcer o livre mercado via captura regulatória (FIR como vassalo institucional), engenharia financeira coercitiva (destruição de cooperativa Alencar em -8, mais doze operações similares documentadas), e aparato legal predatório. Hardware proprietário canônico: **Locke Core** (implante neural cortical) mais **Rede Distribuída** (drones e proxies), quarto vértice que Gus não possui e contra o qual precisa engenhar resposta.
 
-Estética: geometria angular monolítica, vidro escuro, branco corporativo estéril, ausência de textura orgânica. Combate final em duas fases: primeira (Rede Distribuída), segunda (Locke Core ativado pós-restauração sobrenatural). Derrota canon ambígua: escape por sequel hooks.
+Estética: geometria angular monolítica, vidro escuro, branco corporativo estéril, ausência de textura orgânica. A luta dele é a primeira das duas lutas seguidas na arena da Cúpula, em chão de cidade: primeiro a Rede Distribuída; no apagão, algo que ninguém explica o restaura, e vem o Locke Core, duelo de cifra que o Gus vence quando quebra a fechadura. Os chefes variam dentro da fase: mesmas fases e golpes, em ordem sorteada, e a carta de prever continua valendo. Quando ele cai, descobre-se que quem o restaurou foi o Patch-Zero: o vilão perseguido o jogo inteiro era a porta, não o fim. Derrota canon ambígua: escape por sequel hooks.
 
 ### Patch-Zero (antagonista-sistema não-humano)
 
@@ -115,9 +121,10 @@ Não-pessoa. Anti-padrão estrutural mais consciência alien emergente. Anti-Pil
 Origem canônica multi-causal:
 
 - **-820:** primeiro registro, três linhas em cripto-glifo na margem de um manuscrito da catedral perdida, achável na expedição do arco de Bento. A origem fica hipótese, e a mais citada é um bug primordial deixado pela queda parcial de Neo-Sylvania.
-- **-8:** surto silencioso no Pelicano Branco (mortes Vanderbist), que o Underground atribui ao Patch-Zero. A causa real, que aparece no Ouro do arco de Jaci, são testes clandestinos de bio-script DRE que cutucaram um fragmento dormente, primeira pista do que levou a Sterling a procurá-lo e achá-lo em -3.
+- **-8:** surto silencioso no Pelicano Branco (mortes Vanderbist), que o Underground atribui ao Patch-Zero. A causa real, que aparece no Ouro do arco de Jaci, são testes clandestinos de bio-script DRE que cutucaram um fragmento dormente, uma das pistas de que a Sterling o procurava muito antes da data oficial.
 - **-7:** surto na Catedral Atelaiá (morte Hilário Tepenkov, sobrevivência Bento aos 7), a primeira manifestação registrada oficialmente.
-- **-0.25:** Patch-Zero escapa por acidente da contenção Sterling, no laboratório da Cúpula, onde uma equipe herdada da Core-Synth tentava domá-lo desde o achado de -3.
+- **-3:** a data oficial do achado. É mentira: o Sterling persegue o Patch-Zero desde menino, e o jogador monta a data verdadeira juntando os documentos. O Cauã desconfia, sem prova.
+- **-0.25:** Patch-Zero escapa por acidente da contenção Sterling, no laboratório da Cúpula, onde uma equipe herdada da Core-Synth tentava domá-lo desde o achado oficial.
 
 Manifestação multi-canal canônica em quatro vetores:
 
@@ -126,7 +133,11 @@ Manifestação multi-canal canônica em quatro vetores:
 3. Persona dialogável que aparenta interlocução (atrai e confunde).
 4. Bug de Perlin noise em zonas específicas da Selve Profunda (ruído determinístico vira ruído genuíno).
 
-A função narrativa de Patch-Zero é ontológica: confronta o pressuposto canônico de que tudo é computável. O ending principal sela Patch-Zero (não o destrói); a variação Ouro entrega contenção mais limpa, a Bronze deixa fissura aberta para sequel.
+A função narrativa de Patch-Zero é ontológica: confronta o pressuposto canônico de que tudo é computável. O nome "Patch-Zero" é do Gus; a empresa usa só um código. É a última luta do jogo: quando o Sterling cai, a arena da Cúpula vira floresta, e o grupo enfrenta o Patch-Zero com os cinco. O ending principal sela Patch-Zero (não o destrói); a variação Ouro entrega contenção mais limpa, a Bronze deixa fissura aberta para sequel.
+
+### A camada gnóstica (um fio só)
+
+O Yaldabaoth, os arcontes, o Pleroma e a Barbelo ficam no jogo, amarrados à história principal por um fio só: o Seu Bertoldo, o velho da praça, é a pista plantada desde os primeiros minutos, e é ele quem diz que os arcontes são ladrões de nomes, que carregam nomes que não são deles. O jogo deixa claro que a criança enfrenta o usurpador, não o dono do nome. O Seu Bertoldo conhece o Gus e finge que não em público: observava o menino do xadrez e nunca se mostrou, e o motivo é mistério. Detalhe em `docs/narrative/deep/antagonists/` (demiurgo, arcontes, pleroma-setiano, barbelo) e `docs/narrative/characters/bertoldo-platao.md`.
 
 ## §7. Cidades, settings, Catedrais
 
@@ -146,18 +157,18 @@ A função narrativa de Patch-Zero é ontológica: confronta o pressuposto canô
 5. **Periferia** + Dante. Cooperativismo familiar destruído pela Sterling; sub-locais canon: Subestação 11, Oficina Alencar (abandonada funcional, usada pelo Dante como disfarce).
 6. **Zona do Silêncio** + Linda. Distrito acusticamente morto (Operação Espelho Acústico Sterling). Estação Espelho Acústico (Posto 7), Câmara do Equinócio Acústico (descoberta por Joaquim Bartolomeu em -3).
 7. **Selve Sombria** + Jaci. Floresta tecnorgânica. Sub-locais: Vilarejo Pelicano Branco, Trilha dos Pioneiros (50 placas de latão Era 2), Caverna dos Perdidos (cela da Edilma no Ato 3; morte do Dante no ramo da redenção com sucesso).
-8. **Selve Profunda** (climax ato 3). Núcleo Mandelbrot Interno, três rotas knowledge-gated (Bronze, Prata, Ouro). Orla Recursiva como faixa de transição (Rio Verdor, Rio Vesperal, Rio Lentíssimo, todos com coastline fractal Mandelbrot).
+8. **Selve Profunda** (fim da viagem no Ato 3: a última masmorra fica no coração dela). Núcleo Mandelbrot Interno. Orla Recursiva como faixa de transição (Rio Verdor, Rio Vesperal, Rio Lentíssimo, todos com coastline fractal Mandelbrot). A volta é pelas drenagens, que depois viram atalho, até debaixo da Cúpula, onde é a última luta.
 
 ### Catedrais Neo-Sylvania (canon §2 deep-lore)
 
-Estrutura Era 1 (origem -950) com seis catedrais canônicas, das quais quatro funcionalmente ativas no presente:
+Estrutura Era 1 (origem -950) com seis catedrais canônicas, das quais quatro funcionalmente ativas no presente. Cada catedral menor tem uma face na cidade e uma raiz na floresta, ligadas por baixo:
 
 - **São Camilo** (subroutine acústica): catedral menor ativa, sede primaz da Ordem Recursiva no presente.
 - **Quarta** (subroutine archive lítico, nome próprio perdido em inscrição parcial): sede informal Ordem.
 - **Quinta** (subroutine calendário, nome próprio perdido em inscrição parcial): sede informal Ordem.
 - **Atelaiá** (subroutine irrigação): saqueada por operação Sterling em -3.
 - **São Vargas** (subroutine sementeira): saqueada por operação Sterling em -3.
-- **Catedral-Mãe** (mainframe litúrgico, lacrada por dentro em -750): submersa, lendária (adjetivo comum, distinto do nome próprio **Era Lendária** — ver §1 e `docs/narrative/timeline.md`), possivelmente afundada. Cristal piezo pareado Boca-da-Funda preservado em câmara central (calibrado originalmente pelo Helíaco Vyr, Primeiro Cantor-de-Pedras Era 1).
+- **Catedral-Mãe** (mainframe litúrgico, lacrada por dentro em -750; havia gente vivendo dentro dela, e os Vance são os que saíram): submersa, lendária (adjetivo comum, distinto do nome próprio **Era Lendária** — ver §1 e `docs/narrative/timeline.md`), possivelmente afundada. Cristal piezo pareado Boca-da-Funda preservado em câmara central (calibrado originalmente pelo Helíaco Vyr, Primeiro Cantor-de-Pedras Era 1).
 
 ## §8. Famílias-Pilastra (axiologia binária)
 
@@ -208,6 +219,8 @@ Uma sequência numérica recorrente (1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144) 
 
 Iconografia litúrgica derivada do Selo dos Quatro Instrumentos manifesta-se em superfícies visuais e numéricas. Pavimentação tesselada de pátios cerimoniais (xadrez quadrado preto e branco), ashlar bruto e ashlar polido lado a lado em paredes de catedrais (pedra rude e pedra trabalhada como símbolo de progressão de ofício), degraus em séries de 3-5-7 em entradas de templos, referências à 47ª proposição de Euclides em diagramas de Codex, cordão de 89 nós como objeto litúrgico (no ramo da redenção com sucesso, o Gus o carrega no pulso esquerdo desde a morte do Dante; Vespa Calderón guarda o de Calixto Rivaz; Mara Bento, Helga Riza, Lazar Tovrov, Joaquim Bartolomeu ostentam variações), acaceiro de tronco vermelho como árvore-âncora em vilarejos descendentes do Êxodo, coluna quebrada em representações da Catedral-Mãe submersa, Colunas Boróstoma e Janor como par fundador em pórticos cerimoniais. O Helíaco Vyr (Primeiro Cantor-de-Pedras Era 1, calibrador do par Boca-da-Funda) ecoa o arquétipo lendário fundador como personagem-pivô da camada.
 
+Esses sinais, espalhados por todas as facções, são o que sobrou de uma irmandade mais velha que todas elas: é o segundo grande mistério do jogo. O Gus, que usa a grade de nove casas e a bússola sem saber, é quem pode lê-los. Os sinais entram na lista de pistas (`docs/narrative/foreshadowing.md`, F138 e F139), e onde cada um se paga ainda não foi escolhido.
+
 ## §11. Era Sterling (timeline -25 a 0)
 
 Cronologia compacta do antagonismo central. Datas em ano relativo ao presente do jogo.
@@ -231,13 +244,13 @@ Cronologia compacta do antagonismo central. Datas em ano relativo ao presente do
 
 ## §12. Arco principal (síntese)
 
-Estrutura canon de três atos sobre oito beats Kishōtenketsu, recrutamento livre de companions em B.6.
+Estrutura canon de três atos sobre oito beats Kishōtenketsu, com o Cauã recrutado na abertura e os outros companions em ordem livre em B.6.
 
-**Ato 1 (setup).** Gus opera scripts locais a partir do apartamento Vance, do Setor Tavus, do Mercado da Sucata Honesta. Primeiros contatos com a Selve via hack de perímetro. Descobre o silêncio sistemático nas Catedrais saqueadas (Atelaiá, São Vargas) e o eco off-screen da queda de Polis-Vermelha como sinal de algo maior. Primeiro companion recrutado (ordem livre); padrão de operação Sterling começa a se desenhar pela soma dos casos individuais (Davi Berenger, batida Neumann, Cooperativa Alencar).
+**Ato 1 (setup).** Gus opera scripts locais a partir do apartamento Vance, do Setor Tavus, do Mercado da Sucata Honesta. O sumiço do Brunus, mentor de poucas semanas, abre o jogo; o pai sabe mais do que diz. Na missão de abertura, nos Dutos, o Gus conhece o Cauã, o primeiro companion. Descobre o silêncio sistemático nas Catedrais saqueadas (Atelaiá, São Vargas) e o eco off-screen da queda de Polis-Vermelha como sinal de algo maior; padrão de operação Sterling começa a se desenhar pela soma dos casos individuais (Davi Berenger, batida Neumann, Cooperativa Alencar).
 
-**Ato 2 (confronto).** Quatro a cinco companions recrutados em rota livre. Cada arco de companion abre um setting (Catedrais via Bento, Dutos via Cauã, Setor Mirage via Iara, Zona via Linda, Periferia via Dante, Selve via Jaci). Sterling Corp emerge como antagonista articulado, FIR como vassalo regulatório, Cult Mirage como culto manipulador, Underground do Silêncio como rede aliada descentralizada. Patch-Zero manifesta em quatro canais (texto, áudio, persona, bug Perlin) sem ser nomeado pela maioria da população. A telemetria do Gus degrada depois de três recrutamentos, e o Gus culpa o Patch-Zero.
+**Ato 2 (confronto).** Os outros cinco companions recrutados em rota livre. Cada arco de companion abre um setting (Catedrais via Bento, Dutos via Cauã, Setor Mirage via Iara, Zona via Linda, Periferia via Dante, Selve via Jaci) e deixa uma perda sem volta. O Brunus está sempre um passo à frente: deixa rastros em cada região. Sterling Corp emerge como antagonista articulado, FIR como vassalo regulatório, Cult Mirage como culto manipulador, Underground do Silêncio como rede aliada descentralizada. Patch-Zero manifesta em quatro canais (texto, áudio, persona, bug Perlin) sem ser nomeado pela maioria da população. A telemetria do Gus degrada três recrutamentos depois da entrada do Dante, e o Gus culpa o Patch-Zero.
 
-**Ato 3 (resolução).** Reconvergência nas Catedrais de Silício: reveal do Dante traidor e mini-boss; no ramo da redenção com sucesso, a Caverna dos Perdidos, a morte do Dante e o cordão de 89 nós entregue ao Gus, seguidos da escolha perdoar ou rejeitar. Clímax em duas paradas: no limite externo do Núcleo Mandelbrot Interno, na Selve Profunda, os três caminhos decidem a rota (Bronze, Prata, Ouro); a luta final, em duas fases, é na Cúpula Sterling, cujas drenagens descem até o mesmo micélio por onde o Patch-Zero escapou. Combate final em duas fases contra Sterling, resolvido por **Dragon Victory** quando as pré-condições batem (ver `docs/narrative/deep/dragon-victory-deep.md`). Patch-Zero **selado** (não destruído); variação Ouro entrega contenção mais limpa, variação Bronze deixa fissura aberta.
+**Ato 3 (resolução).** Nas Catedrais de Silício, o reveal do Dante traidor e o mini-boss. Na Caverna dos Perdidos, a ameaça à mãe que o Dante escondia; no ramo da redenção com sucesso, a morte do Dante e o cordão de 89 nós entregue ao Gus, seguidos da escolha perdoar ou rejeitar. A viagem termina na Selve Profunda, na masmorra final, onde se revela o motivo do Brunus, que reaparece no Ato 3 em todos os caminhos. A volta é pelas drenagens até debaixo da Cúpula Sterling, e na arena vêm duas lutas seguidas, com ponto de retomada entre elas: a do Sterling, em chão de cidade, resolvida por **Dragon Victory** quando as pré-condições batem (ver `docs/narrative/deep/dragon-victory-deep.md`); e, quando ele cai e se descobre que o Patch-Zero o restaurou, a arena vira floresta e vem a última luta, contra o Patch-Zero, com os cinco. Patch-Zero **selado** (não destruído). Os finais se escolhem depois da luta, na própria arena: as três saídas aparecem ali, cada uma com a cara de uma rota, e ficam fechadas as que o jogador não abriu. O conhecimento abre as saídas, o jogador escolhe, e o Ouro exige resolver o padrão. Variação Ouro entrega contenção mais limpa, variação Bronze deixa fissura aberta.
 
 **Triple hook pós-créditos canon:** stinger Patch-Zero ativo em rede paralela, entrada de diário sugerindo cidade-irmã ainda viva, uma voz que pode ser a do Dante, ou de alguém que poderia ser (F105, ambíguo deliberado).
 
