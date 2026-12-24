@@ -4556,3 +4556,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Carta inimiga de efeito atrasado escondido: "Depende do nível de dificuldade" (falta dizer em quais).
 - A carta que força a troca de alvo tira o alvo atual do novo sorteio.
 - Decidiu: o líder.
+
+### 2026-12-24 17:52 -0300 | Carta escondida, patrulhas, enredo e contas da luta
+- A carta inimiga de efeito escondido existe só no Difícil e no Hardcore.
+- No quebra-cabeça das patrulhas a visão do guarda vira leque; o tabuleiro é conferido para continuar com solução.
+- O texto principal do enredo é reescrito com o que já foi decidido, o que falta fica marcado como aberto, e o texto volta ao líder para aprovação.
+- As escolhas técnicas do combate (escolha da ação, mira, carta atrasada e regras da torre) estão ratificadas.
+- Decidiu: o líder.
