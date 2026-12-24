@@ -4306,3 +4306,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Tela de luta em 1920x1080: redesenhar.
 - Cores, verbatim: "Olhe na web. Quero combinações de cores chamativas e bonitas e outras tenebrosas. Avise glintfx para ter essa capacidade."
 - Decidiu: o líder.
+
+### 2026-12-24 08:03 -0300 | Respostas ao acordar: arte
+- Vermelho do dragão, verbatim: "Faça 3 mocks e mostre no firefox".
+- Laranja do Gus: amostra medida, com aprovação.
+- Chão: clarear só o piso.
+- Quadrado do mapa: decidir depois de ver amostra (16, 32 e 48 pixels).
+- Respiração na apresentação: feita pelo motor.
+- Selo do Diário: continua laranja.
+- Bancada de testes visuais: um agente isolado pode abrir, fora da tela do líder.
+- Decidiu: o líder.
