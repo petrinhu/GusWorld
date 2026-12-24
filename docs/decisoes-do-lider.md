@@ -4588,3 +4588,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - O save do Hardcore prende-se a um valor do computador; o jogador é avisado, antes de começar o Hardcore, de que reinstalar o sistema ou trocar peça pode invalidar o save.
 - O GlintFx aceita o valor dado pelo jogo (resposta de 24/12 18:45).
 - Decidiu: o líder.
+
+### 2026-12-24 18:51 -0300 | Ritual de Bento e porcentagens dos finais
+- Na captura do Dante, Bento faz o ritual sem o corpo, quando chega a notícia da morte.
+- As porcentagens de conhecimento abrem as saídas: Bronze sempre; Prata com 50%; Ouro com 75%. A saída escolhida decide o final.
+- Decidiu: o líder.
