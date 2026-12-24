@@ -4449,3 +4449,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Obstáculo de navegação não pede nada do jogo além do GlintFx.
 - O validador recusa marca de anotação que deixaria chave do jogo fora da assinatura.
 - Decidiu: o CTO. Pesquisa abaixo das dez fontes pedidas.
+
+### 2026-12-24 15:47 -0300 | Sorteio do GlintFx, agente à espera da resposta, decisões de 20/11 e montagem no Windows
+- O GlintFx entra já na primeira fatia de regras, só com o sorteio visível às regras, com a trava das camadas conferindo e a tela desligada. Isso revê a confirmação de 23/12 de que ele só entraria com a camada de tela.
+- O caso do agente que esperava ver a resposta do líder vira lição do projeto, sem mexer em lei.
+- Ratificou as cinco decisões técnicas do CTO de 20/11 ainda pendentes (itens 1, 2, 3, 8-D1 e 8-D3).
+- Windows: exceção provisória à ferramenta única de montagem; volta depois que a missão de abertura passar.
+- Decidiu: o líder.
