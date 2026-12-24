@@ -4364,3 +4364,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Perda da Linda: a fita da cidade caída se apaga.
 - Perda do arco do Dante: a peça do aparelho soldada pela mãe.
 - Decidiu: o líder.
+
+### 2026-12-24 09:51 -0300 | Respostas ao acordar: save Hardcore
+- Apagamento do save Hardcore por sobrescrita: exceção à GW-25 (gravação atômica) aceita, só para esse caso.
+- Texto ao jogador: troca "irrecuperável" por dizer que o jogo não consegue mais carregar o save.
+- Espaços de save: seis manuais mais o automático.
+- "Abrir e avançar" do GlintFx no save: usar, mesmo podendo punir queda de energia. Revê, para esse caso, a decisão de 07/12 de que queda de energia não pune.
+- Decidiu: o líder.
