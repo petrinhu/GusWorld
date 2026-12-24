@@ -4604,3 +4604,7 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Aceitas as recusas: Linux sem Wayland, som sem PipeWire, tela cheia exclusiva.
 - Enredo principal: aprovadas as 12 mudanças da reescrita de 24/12, apresentadas uma a uma.
 - Decidiu: o líder.
+
+### 2026-12-24 19:17 -0300 | Cores da interface por área
+- Pedir ao GlintFx um jeito direto de trocar as cores da interface por área com o jogo aberto.
+- Decidiu: o líder.
