@@ -176,13 +176,13 @@ Hardcore continua presa à chave de máquina e à âncora depois dela.
   inteiro ficaria preso à máquina, contra a GW-25.
 - **Âncora por perfil.** A âncora da run Hardcore guarda o identificador da run, a sequência, a
   marca de run morta e a de quebra-cabeça usado (Camada 1 e §2.3a), e é uma por perfil, fora do
-  arquivo. Onde fica o bit de destravamento depende da resposta do líder (Pendentes do líder,
-  abaixo).
+  arquivo. O destravamento do Hardcore é por perfil e não acompanha o perfil para outro computador
+  (decisão do líder de 24/12, 16:45).
 - **Identificador de run.** Sorteado a cada run nova, com os bytes aleatórios do GlintFx, ele vai
   na âncora e no selo da seção Hardcore, e uma seção de outra run é recusada. A alternativa, uma
-  sequência que nunca volta dentro do perfil, depende de a âncora nunca ser refeita, e o perfil
-  recriado com o mesmo nome, pendente do líder, pode refazê-la; o identificador sorteado não depende
-  disso.
+  sequência que nunca volta dentro do perfil, depende de a âncora nunca ser refeita. O perfil
+  apagado e recriado com o mesmo nome não herda morte nem destravamento (decisão do líder de
+  24/12, 07:25); o identificador sorteado não depende disso.
 - **Gravação normal do Hardcore**, nesta ordem: a seção com a sequência N+1 vai pela escrita
   atômica; só depois a âncora avança para N+1, com descarga forçada ao disco (fsync ou o equivalente
   de cada sistema). Na carga, a seção vale com sequência igual à âncora, ou igual à âncora mais um:
@@ -224,9 +224,8 @@ Hardcore continua presa à chave de máquina e à âncora depois dela.
   carregado: a âncora já marca a run como morta antes dela, então qualquer estado que uma queda
   deixe (nada sobrescrito, metade ou tudo) mantém a seção Hardcore incarregável; ela escreve só nos
   blocos da seção Hardcore, alinhados a 4 KiB, longe das seções normais; e a reescrita atômica do
-  passo 3 vem logo depois, retomada na carga se faltar. A leitura de que a GW-25 pede escrita
-  atômica para gravar dado, e não para destruir um selo, é do líder e fica pendente; este ADR não
-  muda a GW-25.
+  passo 3 vem logo depois, retomada na carga se faltar. A exceção à GW-25 foi aceita pelo líder, só
+  para o apagamento do save Hardcore (decisão de 24/12, 09:51); este ADR não muda a GW-25.
 
 ### Ferramenta de inspeção e re-selo
 
