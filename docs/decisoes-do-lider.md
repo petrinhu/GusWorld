@@ -4456,3 +4456,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Ratificou as cinco decisões técnicas do CTO de 20/11 ainda pendentes (itens 1, 2, 3, 8-D1 e 8-D3).
 - Windows: exceção provisória à ferramenta única de montagem; volta depois que a missão de abertura passar.
 - Decidiu: o líder.
+
+### 2026-12-24 15:50 -0300 | Objeto da porta, citações do livro, pendência sem alvo e fala do Estilhaçamento
+- A descrição pública do objeto que abre a porta fica como está: a decisão de 20/11 vale para ela.
+- A sessão do livro conserta as duas citações: aponta a seção certa das linhagens e apaga a citação da seção de bestiário que nunca existiu.
+- A pendência do rótulo inexistente no sabor de combate sai da lista, com a busca como prova.
+- Terá uma fala curta de um personagem exaltado com o termo Estilhaçamento; ele aprova antes de entrar.
+- Decidiu: o líder.
