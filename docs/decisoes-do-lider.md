@@ -4642,3 +4642,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Boato de fuga do Sterling no diário do final Bronze: manter.
 - "conjuntos de Mandelbrot" e "fractal Mandelbrot": o termo matemático fica; só o mestre dentro do mundo é Kernbrot.
 - Decidiu: o líder.
+
+### 2026-12-24 20:43 -0300 | Catedral perdida do documento e Vento Sereno
+- O documento das coordenadas vem de uma das duas catedrais perdidas, sem dizer qual.
+- Vento Sereno: segue saque fantasma, só nas placas; tirar a dúvida "ou se é a sexta".
+- Decidiu: o líder.
