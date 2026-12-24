@@ -31,11 +31,11 @@ Acreditamos que a missão de abertura, jogada do começo ao fim em qualidade fin
 
 ## 5. Escopo
 
-A fatia começa no quarto do Gus, ligado à descida dos Distritos Inferiores por uma passagem curta (decisão do líder de 23/12/2026), e termina quando a dupla vence o primeiro combate e sai dos Dutos (fim do passo 8).
+A fatia começa no quarto do Gus, ligado à rua dos Distritos Inferiores pela escada do prédio e pela porta da rua, em uma tela, com a volta para casa sempre aberta (decisões do líder de 23/12/2026), e termina quando a dupla vence o primeiro combate e sai dos Dutos (fim do passo 8).
 
 ### 5.1 Dentro, por decisão do líder
 
-1. **A descida dos Distritos Inferiores até os Dutos.** O Gus desce da rua aos Dutos Infernais pela boca do Pátio de Sucata, na metade norte do bairro, sem salto de cena e sem trava dura (passos 1 e 6; decisão do líder de 23/12/2026). No caminho dos Dutos ficam o Pilar Era 1 e os destroços da Subestação 7; diante dos destroços, o Cauã reage mal ao lugar, e nada se explica (`gus-abertura.md` §13.6). Depois do recrutamento, o Cauã segue o Gus em fila, pelo rastro dos passos dele, sem desviar de obstáculo por conta própria, e fala frases curtas em pontos marcados do mapa (decisão de 07/12, linha 35). Desenho: `gus-abertura.md` §13.1, §13.2 e §13.6; `mundo-topologia.md` §4, onde esta é a primeira aresta do grafo; `PLACES.md`. Itens: `D72`, `D74`.
+1. **A descida dos Distritos Inferiores até os Dutos.** O Gus desce da rua aos Dutos Infernais pela boca do Pátio de Sucata, na metade norte do bairro, sem salto de cena e sem trava dura (passos 1 e 6; decisão do líder de 23/12/2026). A missão fica nos níveis de cima dos Dutos, e o pilar grande da Era 1, no quinto nível, fica para depois (decisão do líder de 23/12/2026); no caminho ficam o pilar menor da mesma obra, onde está o aparato, e os destroços da Subestação 7; diante dos destroços, o Cauã reage mal ao lugar, e nada se explica (`gus-abertura.md` §13.6). Depois do recrutamento, o Cauã segue o Gus em fila, pelo rastro dos passos dele, sem desviar de obstáculo por conta própria, e fala frases curtas em pontos marcados do mapa (decisão de 07/12, linha 35). Desenho: `gus-abertura.md` §13.1, §13.2 e §13.6; `mundo-topologia.md` §4, onde esta é a primeira aresta do grafo; `PLACES.md`. Itens: `D72`, `D74`.
 
 2. **Investigação pelo scan.** Os aparatos dos vizinhos começam a agir como possuídos. O Gus lê cada um com o scan dos óculos, cada leitura dá um dado (a hora, a direção do sinal, o tipo de corrupção), a direção aponta para um marco do bairro e nunca para um ponto cardeal (decisão do líder de 23/12/2026), e o jogador cruza os dados até achar o foco. A trilha leva ao fragmento que a Doralice desenterrou e espalhou vendendo sucata; conter o fragmento não para o defeito, porque a fonte ainda transmite de baixo (passos 2 a 5). As leituras ficam registradas para o jogador consultar, e a forma dessa tela espera a GW-27. Desenho: `gus-abertura.md` §13.3 e §13.4; `core-loop-exploracao.md`; `pillars.md`. Itens: `D74`, `D72`.
 
@@ -47,7 +47,7 @@ A fatia começa no quarto do Gus, ligado à descida dos Distritos Inferiores por
 
 6. **Morte só no modo Médio.** O jogo novo nasce em Médio, a dificuldade padrão, que é a única da fatia; por isso a fatia não tem a tela de escolha de dificuldade. Quando a morte dispara, o Gus acorda no Hospital com a perda do Médio; o gatilho é a pendência 2, e o que esse hospital mínimo tem e onde ele fica é a pendência 3. Fechar o jogo não é morrer. Desenho: `modos-morte.md` §1 e §2.1; `economia.md` §3.3; `pillars.md`, seção "Game over"; `save-por-local.md` §1.3. Itens: `D70`, `D75`.
 
-7. **O quarto do Gus.** Só o quarto, o beat 1 da abertura, com o scan nos objetos e o teste da carta, ligado à descida por uma passagem curta (decisão do líder de 23/12/2026). É onde o primeiro teste mede a meta dos cinco minutos. Desenho: `gus-abertura.md` §2; `onboarding-vs.md` §2. Item: `D71`.
+7. **O quarto do Gus.** Só o quarto, o beat 1 da abertura, com o scan nos objetos e o teste da carta, ligado à rua pela escada do prédio e pela porta da rua, em uma tela, com a volta sempre aberta (decisões do líder de 23/12/2026). É onde o primeiro teste mede a meta dos cinco minutos. Desenho: `gus-abertura.md` §2; `onboarding-vs.md` §2. Item: `D71`.
 
 ### 5.2 Fora, por decisão do líder
 

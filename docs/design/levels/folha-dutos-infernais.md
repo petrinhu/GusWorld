@@ -1,0 +1,91 @@
+# Folha de área: Dutos Infernais
+
+**Status:** proposta do level designer de 23/12/2026, a aprovar pelo líder. O formato, uma página por área antes de qualquer desenho no editor, é decisão do líder de 23/12/2026; o conteúdo desta folha é proposta. O que depende de decisão aberta está marcado **a decidir**.
+
+**Fontes:** as decisões do líder de 23/12/2026 sobre a revisão do mundo, itens 1 a 19, e sobre a revisão do desenho do jogo, itens 1, 3 a 7 e 12; `docs/design/gus-abertura.md` §13; `docs/design/primeira-fatia-jogavel.md`; `docs/narrative/environments/04-dutos-infernais.md`; `docs/design/dungeons/areas-secretas/01-dutos-aparato-abertura.md`; `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` §4; `docs/design/mecanicas/save-por-local.md`; `docs/design/mecanicas/proposta-tabela-de-ligacoes.md`. Esta folha não é mapa: não traz casa, coordenada nem medida, e todo mapa sai do editor de mapas (GW-05). Na câmera fixa, sem eixo de altura (GW-26), descer de nível é trocar de mapa, e a profundidade se lê pela luz e pelo som.
+
+## Por que o jogador vem
+
+Na primeira missão, a fonte do defeito transmite de baixo. O Gus desce pela boca do Pátio de Sucata aos níveis de cima, acha o aparato da Era 1 num pilar menor da mesma obra antiga, encontra o Cauã hostil, desliga o aparato com ele e luta na saída. Depois, os Dutos são o lar do Cauã, a volta de aprofundamento do arco dele (a disputa dos runners, o laboratório FIR e o payoff da Subestação 7) e o caminho até o pilar grande do nível 5, que fica para depois (decisão do líder de 23/12/2026).
+
+## Marcos dos níveis de cima, vistos de longe na tela
+
+1. **A luz do dia na boca do Pátio**, às costas de quem desce: o "de onde eu vim".
+2. **A Turbina Principal Setor-3**, no nível 2, que se ouve antes de se ver.
+3. **O pilar menor da Era 1**, de pedra com veios que acendem: o objetivo, visto pelo brilho.
+4. **Os destroços da Subestação 7**, com o batente da porta soterrada.
+5. **O Posto FIR**, no nível 1, visto de longe e não usado: a entrada oficial, com os guardas e o drone de vigilância.
+
+Para visitas posteriores: o QG dos Runners, no nível 3, e o pilar grande, no nível 5. A Brecha do Setor 4-Norte é passagem escondida, não marco.
+
+## Saídas
+
+| Saída | Leva a | Estado |
+|---|---|---|
+| Boca do Pátio de Sucata | os Distritos Inferiores | aberta desde o início, com volta (decisão do líder de 23/12/2026) |
+| Posto FIR, no nível 1 | o Núcleo Metropolitano | credencial, painel hackeado na sub-quest de Knowledge Bronze, ou a Brecha, que o Cauã ensina e que vira atalho permanente depois do arco dele (`04-dutos-infernais.md` §2.2, §2.4, §7) |
+| Porta soterrada | a masmorra de 8 níveis sob o Edifício Vance, no Núcleo | visível desde o início, soterrada, abre quando o Cauã termina o arco dele e depois fica aberta dos dois lados (decisão do líder de 23/12/2026); o lugar nos destroços da Subestação 7, onde o laboratório FIR ficou sob os escombros, é proposta |
+| Duto Periférico Norte | o Setor Mirage | só o Cauã conhece (`04-dutos-infernais.md` §9) |
+| Boca de inspeção | a Zona do Silêncio | só o Cauã conhece (`04-dutos-infernais.md` §9; `07-zona-do-silencio.md` §9) |
+
+## Caminho principal da primeira missão
+
+| # | Momento | Tensão | O que o espaço faz |
+|---|---|---|---|
+| 1 | A descida | média | Da luz da rua para a luz fluorescente fria do acesso de cima. |
+| 2 | A porta da masmorra de abertura | baixa, respiro | O ponto de save, antes do primeiro trecho tenso (pendência 4 da primeira fatia). |
+| 3 | A busca da fonte | média, subindo | A turbina se ouve antes de se ver, e o brilho do pilar menor puxa o olho. De longe, do outro lado de um vão, os destroços e o batente da porta soterrada aparecem antes de se chegar a eles. |
+| 4 | O aparato e o Cauã | alta | O Cauã aparece hostil. Os três circuitos (ordem, evitar o nó corrompido, redirecionar) são o primeiro enigma que tranca o caminho, já com o Cauã (revisão do desenho do jogo, item 5). |
+| 5 | A volta pelo laço | baixa, com peso | O caminho de volta passa rente aos destroços, e o Cauã reage mal ao lugar, sem explicação. A porta soterrada se vê de perto: a fechadura antes da chave. Desvio opcional: a sala escondida do quarto cano, com a pista de que existe um pilar maior lá embaixo (revisão do mundo, item 12). |
+| 6 | O corredor de saída | alta | O autômato corrompido bloqueia o corredor à vista, a poucos passos do ponto de retomada, porque a saída do laço desemboca ao lado da entrada (decisão do líder de 23/12/2026). |
+| 7 | As lutas livres | média, em ondas | De três a cinco lutas livres no fim da fatia (revisão do desenho do jogo, item 3), com inimigo visível que se pode evitar (item 7). |
+| 8 | A boca do Pátio | baixa, resolução | De volta à luz da rua. A fatia termina aqui. |
+
+Enigma (GW-38): *"qualquer solução em que o jogo aponte a resposta contradiz esta decisão"*. O scan mostra a topologia do circuito, nunca a ordem.
+
+## Encontros fixos
+
+| # | Onde | Inimigos | Vê antes | Desvia | Chão | Save mais perto |
+|---|---|---|---|---|---|---|
+| 1 | corredor de saída do laço | o Sentinela-Bit, um inimigo fraco só, pela regra do tutorial | sim | não: é a luta da missão | sem efeito (proposta) | a porta da masmorra, a poucos passos |
+| 2 a 6 | trecho atrás da grade de manutenção (proposta) | dois tipos de inimigo, uma das lutas contra dois | sim | sim: o caminho da ida segue aberto | **a decidir** | a porta da masmorra, ponto fixo antes do trecho |
+
+Uma coisa nova por luta: a primeira ensina jogar carta e examinar, a segunda prever, a terceira combo (revisão do desenho do jogo, item 4). O chão sem efeito segue o item 6 da mesma revisão: na primeira área, só carta, carga do turno, fraqueza e examinar. Proposta para o trecho das lutas livres: uma grade de manutenção fechada na ida abre quando o aparato cai, para que nenhuma luta livre venha antes da primeira; o motivo na ficção é **a decidir** pela narrativa. Inimigo vencido não volta. Os níveis fundos, escuros, são onde o sorteio de encontro pode caber (item 7); os de cima, iluminados, usam só inimigo visível.
+
+## Onde se salva
+
+- **Masmorra de abertura:** masmorra de intensidade fraca. O save manual vale em qualquer ponto, e carregar devolve o Gus à porta de entrada (`save-por-local.md` §1.2).
+- **O resto da área:** área aberta perigosa (proposta da tabela de ligações), com ponto fixo antes de cada trecho tenso. Na primeira missão, a porta da masmorra serve aos dois papéis.
+- **QG dos Runners:** lugar seguro (proposta).
+- **Teto da volta depois de um erro:** 89 s no Fácil, 144 s no Médio, sem teto no Difícil e no Hardcore (decisão do líder de 23/12/2026). Na masmorra de abertura, o laço põe a primeira luta a poucos passos da porta, e um erro nos três circuitos recomeça o circuito ali mesmo (proposta), dentro de qualquer teto.
+- **Morte no Médio:** o Gus acorda no Hospital (pendência 3 da primeira fatia). Se o teto de 144 s do Médio vale também para a volta do Hospital até a luta, o Hospital fica a até 144 s dela: **a decidir**.
+
+## Fluxo da missão (desenho de intenção, não é mapa)
+
+```
+boca do Pátio → descida → porta da masmorra (save)
+                               ↓
+                   busca da fonte (turbina, brilho, destroços de longe)
+                               ↓
+                   pilar menor: o Cauã e os três circuitos
+                               ↓
+                   volta pelo laço (destroços, porta soterrada) ⇄ sala escondida (opcional)
+                               ↓
+                   corredor de saída: primeira luta, ao lado da porta da masmorra
+                               ↓
+        grade de manutenção: lutas livres ⇄ caminho da ida (para quem desvia)
+                               ↓
+                   boca do Pátio → Distritos Inferiores
+```
+
+## A decidir
+
+1. Onde fica a Subestação 7: o texto de ambiente a põe fora dos Dutos, ligada ao QG por um túnel curto (`04-dutos-infernais.md` §9), e o catálogo a registra como sub-local dos Dutos; daí sai se a porta soterrada fica nos destroços dela.
+2. Se a porta soterrada entra na fatia como cenário: fechada por canon, ela não finge nada (pendência 7 da primeira fatia).
+3. Os dois tipos de inimigo das lutas livres e o número de inimigos por luta, que espera a conta da duração da luta (revisão do desenho do jogo, item 1). As lutas livres não cabem na folga de encontros de nenhuma linha do orçamento (`orcamento-de-conteudo.md`).
+4. O chão da primeira luta, a reconciliar com a pendência 6 da primeira fatia.
+5. Se o teto de 144 s do Médio vale também para a volta do Hospital depois da morte, o que fixa onde fica o Hospital, lugar que é do líder.
+
+## No teste
+
+A pergunta "você soube para onde ir?" (decisão do líder de 23/12/2026) se faz ao sair dos Dutos. Nas lutas livres, o teste olha sem perguntar se o testador entra na luta seguinte por vontade, se muda de jogada entre uma e outra e quanto dura cada luta (revisão do desenho do jogo, item 3). O plano de teste é do `qa-engineer`.

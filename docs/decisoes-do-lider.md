@@ -4138,3 +4138,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Guia de estilo, glossário e tabela de nomes da primeira missão: aprovados como estão.
 - Frase do Cauã em inglês: "Volt isn't just voltage. A circuit needs a way back."
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 21:32 -0300 | Mini-mapa, id no mapa, parede falsa e modo sem pressa
+- Mini-mapa: sai a assinatura em crédito para marcar pontos; funciona igual em todos os modos.
+- Objeto de mapa: só o identificador do GlintFx; não criamos o nosso. Revisa o item ratificado em 07/12.
+- Parede falsa: parede que abre uma sala escondida no mesmo mapa.
+- Modo sem pressa: quando o tempo de missão cronometrada estoura, perde só o bônus.
+- Decidiu: o líder.

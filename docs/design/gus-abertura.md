@@ -284,19 +284,19 @@ Encaixa **imediatamente após o Beat 5** (§6): o Gus sai do apartamento Vance, 
 | Casa do Gus | **Edifício Vance**, apartamento Vance, 6º andar lado leste, Núcleo Metropolitano | `PLACES.md` §5 (linha "Edifício Vance"); `sinopse.md` §4 | 100% dos assets já em produção |
 | Bairro do mistério (vizinhança da Doralice) | **Distritos Inferiores** (área-âncora do Vertical Slice; o bairro baixo logo abaixo da Praça da Compilação, que é do Núcleo, decisão do líder de 23/12/2026) | `PLACES.md` §5 (linha "Distritos Inferiores"); `blockout-distritos-inferiores.md`; `environments/01-cidade-cyber-gotica.md` | 100% dos assets já em produção |
 | A descida | A boca dos Dutos no Pátio de Sucata, na metade norte dos Distritos Inferiores (decisão do líder de 23/12/2026) → **Dutos Infernais** (subterrâneo industrial-arcano) | `PLACES.md` L26; `environments/04-dutos-infernais.md` | topologia cidade-em-cima → subterrâneo já canônica |
-| A fonte (aparato Era 1) | Sub-local **"Pilar Era 1 (canal esculpido)"** nos Dutos (vestígio Era 1 já canônico) | `PLACES.md` §5 (linha "Pilar Era 1 (canal esculpido)") | cenário-vestígio já previsto |
+| A fonte (aparato Era 1) | Um pilar menor da mesma obra do **"Pilar Era 1 (canal esculpido)"**, nos níveis de cima dos Dutos; o pilar grande, no quinto nível, fica para uma visita posterior (decisão do líder de 23/12/2026) | `PLACES.md` §5 (linha "Pilar Era 1 (canal esculpido)"), que ainda não registra o pilar menor | cenário-vestígio já previsto |
 | Peso temático do Cauã | **Subestação 7** (destruída pelo Sterling, morte de Davi Berenger, Cauã tinha 8) fica nos Dutos | `PLACES.md` §5 (linha "Subestação 7"); `characters/caua-volt.md` | encontrar o Cauã no lar-ferido dele carrega sentido de graça |
 
 ### 13.3. Espinha da missão (7 passos)
 
 | # | Passo | Pillar / função | Custo de produção |
 |---|---|---|---|
-| 1 | Gus sai de casa (Edifício Vance, Núcleo Metropolitano) e desce à rua dos Distritos Inferiores (sozinho, pós-sumiço do Brunus) | Cruza o limiar; continuidade com Beat 5 | BARATO (reuso) |
+| 1 | Gus sai de casa (Edifício Vance, Núcleo Metropolitano) e desce à rua dos Distritos Inferiores pela escada do prédio, em uma tela, com a volta sempre aberta (sozinho, pós-sumiço do Brunus; decisão do líder de 23/12/2026) | Cruza o limiar; continuidade com Beat 5 | BARATO (reuso) |
 | 2 | Os **aparatos pessoais dos vizinhos** começam a se comportar "possuídos" (ferramenta que liga sozinha, implante que fala); os adultos acham defeito solto | Pillar 2 (anomalia = bug/vírus); Pillar 4 (o Gus vê o padrão que os adultos não veem) | **BARATO**: cada "possessão" = troca de estado de sprite + SFX + linha de diálogo. Zero VFX |
 | 3 | Gus faz **scan + triangulação** com os óculos táticos: cada aparato lido dá um dado (hora, direção do "sinal", tipo de corrupção), e a direção aponta para um marco do bairro, nunca para um ponto cardeal (decisão do líder de 23/12/2026); ele cruza pra deduzir o foco | Pillar 3 (hardware do Gus) + Pillar 4 (lógica); reusa o verbo scan do Beat 1 | **BARATO**: interação com objeto + caderno de pistas no HUD + 1 dedução (escolher a resposta) |
 | 4 | A trilha leva a um **fragmento antigo** que um **catador dos Ferrovelhos** desenterrou e espalhou pelo bairro (vendendo sucata) | Raiz do mistério; teia com Ferrovelhos/FIR canon | BARATO (ver §13.4) |
 | 5 | Conter o caco **não para** o defeito — a **fonte ainda transmite de baixo**. Escala a aposta e amarra no gancho da força antiga (algo grande sob o mundo) | Foreshadow velado (§5); motiva a descida | BARATO (é lore + reação) |
-| 6 | Gus **desce aos Dutos** e acha a fonte: um **aparato da Era 1 ainda ligado** no Pilar Era 1. Dentro dele, um **ruído/padrão sutil e não-nomeado** (foreshadow velado do Patch-Zero — ver §13.9) | Conecta à tecnologia perdida da Era 1 (mundo dos mestres do Codex), velando o segredo grande; planta o Patch-Zero sem nomear | BARATO-MÉDIO: 1 objeto-cenário destacado + 1 linha de Diário/log |
+| 6 | Gus **desce aos Dutos** e acha a fonte nos níveis de cima: um **aparato da Era 1 ainda ligado** num pilar menor da mesma obra do Pilar Era 1, cujo pilar grande fica para depois (decisão do líder de 23/12/2026). Dentro dele, um **ruído/padrão sutil e não-nomeado** (foreshadow velado do Patch-Zero — ver §13.9) | Conecta à tecnologia perdida da Era 1 (mundo dos mestres do Codex), velando o segredo grande; planta o Patch-Zero sem nomear | BARATO-MÉDIO: 1 objeto-cenário destacado + 1 linha de Diário/log |
 | 7 | **Cauã "Volt"** aparece **hostil** (forasteiro mexendo no lar dele → acha que o Gus causou o defeito) → atrito → resolvem o aparato **juntos** → primeiro companion | Introdução do companion #1 (rivais→amigos); complementaridade lógica+energia | BARATO (diálogo) + o puzzle de §13.5 |
 | 8 | **Na saída, juntos:** um **autômato corrompido** (drône de manutenção "possuído" pelo mesmo sinal) bloqueia um **corredor estreito** — o **primeiro combate do jogo, COOPERATIVO** (Gus + Cauã), não solo | Ensina combate no primeiro momento em que ele é narrativamente necessário, já com a party; amarra o combate ao mistério (não à Sterling) | BARATO-MÉDIO: 1 encontro de combate reusando o inimigo-autômato |
 
@@ -327,7 +327,7 @@ Encaixa **imediatamente após o Beat 5** (§6): o Gus sai do apartamento Vance, 
 
 - **Estética: "pedra com veios tecno" (híbrido).** Um **ashlar** de pedra lavrada **atravessado por veios metálicos/cristal** que acendem — a Era 1 onde a **cantaria e o circuito eram a mesma coisa** (pedra sagrada = máquina). Sintetiza os dois pilares (magia + tecnologia) num objeto só.
 - **Fragmento:** um caco pequeno dessa pedra-veio, com cripto-glifos gravados; vela o conjunto arquitetural-ritual do projeto (ashlar/cripto-glifo).
-- **Aparato da Era 1:** o **Pilar Era 1 (canal esculpido)** já canônico nos Dutos — o mesmo material em escala de console/pilar, com os veios formando o "circuito" que o puzzle percorre.
+- **Aparato da Era 1:** um pilar menor da mesma obra do **Pilar Era 1 (canal esculpido)**, nos níveis de cima dos Dutos (decisão do líder de 23/12/2026): o mesmo material em escala de console/pilar, com os veios formando o "circuito" que o puzzle percorre.
 - **Custo:** BARATO-MÉDIO — sprite um pouco mais detalhado (pedra + veios) + 1 pulse de brilho de 2 frames. Zero partícula/shader.
 
 ### 13.6. Introdução do Cauã (rivais → amigos)

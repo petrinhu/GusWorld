@@ -1,0 +1,77 @@
+# Folha de área: Distritos Inferiores
+
+**Status:** proposta do level designer de 23/12/2026, a aprovar pelo líder. O formato, uma página por área antes de qualquer desenho no editor, é decisão do líder de 23/12/2026; o conteúdo desta folha é proposta. O que depende de decisão aberta está marcado **a decidir**.
+
+**Fontes:** as decisões do líder de 23/12/2026 sobre a revisão do mundo, itens 1 a 19, e sobre a revisão do desenho do jogo, itens 3 a 7 e 12; `docs/design/gus-abertura.md` §13; `docs/design/primeira-fatia-jogavel.md`; `docs/narrative/environments/01-cidade-cyber-gotica.md`; `docs/design/mecanicas/save-por-local.md`; `docs/design/mecanicas/proposta-tabela-de-ligacoes.md`. O rascunho `docs/design/levels/blockout-distritos-inferiores.md` e a grade dele valem como referência de intenção, e o mapa se redesenha no editor (decisão do líder de 23/12/2026). Esta folha não é mapa: não traz casa, coordenada nem medida, e todo mapa sai do editor de mapas (GW-05).
+
+## Por que o jogador vem
+
+Na primeira missão, é a rua dos vizinhos. Os aparelhos deles começam a agir como possuídos, o Gus lê cada um com o scan, cruza as leituras até achar o foco, encontra a Doralice e o caco, e entende que a fonte ainda transmite de baixo. Depois da missão, o bairro baixo é a passagem entre a casa do Gus, a Praça da Compilação, que é do Núcleo, e os Dutos; mais tarde, pela metade sul, também a Periferia.
+
+## Marcos, vistos de longe na tela
+
+1. **A fachada do Edifício Vance**, de tijolo cinza, com a antena de rádio caseira no telhado e a janela acesa da bancada no sexto andar. É o "de onde eu vim" e a volta para casa.
+2. **O holograma da Sterling Corp na esquina mais vista**, sem rosto, dizendo "continue".
+3. **A escadaria da Praça**, que sobe do bairro baixo ao Núcleo. A fonte fica na Praça, fora deste mapa; aqui, a leitura que apontaria para a fonte aponta para a escadaria.
+4. **O monte de sucata da Doralice**, alto, no portão do Pátio de Sucata, na ponta da rua oposta à porta do Vance.
+
+As leituras da investigação dão a direção do sinal por um dos marcos 1 a 3, nunca pelo 4 nem pelo foco, de dois jeitos: "para o lado de" um marco que, visto do aparelho, fica além do Pátio, ou "do lado oposto a" um marco que fica atrás do aparelho, como a fachada do Vance para quem está na rua. Cada leitura sozinha dá uma direção, e só o cruzamento de duas ou mais leva ao Pátio. Isso é regra de disposição para o editor: seguida a partir do aparelho, cada direção passa pelo Pátio, e os aparelhos ficam longe o bastante um do outro para que as direções se cruzem nele, e não antes. Enigma e investigação (GW-38): *"qualquer solução em que o jogo aponte a resposta contradiz esta decisão"*.
+
+## Saídas
+
+Cada saída é sinalizada no próprio cenário, sempre do mesmo jeito (decisão do líder de 23/12/2026). O desenho do sinal é da direção de arte: **a decidir**.
+
+| Saída | Leva a | Estado |
+|---|---|---|
+| Porta da rua do Vance | a escada do prédio, em uma tela, e o quarto do Gus, no Núcleo | aberta sempre, com volta (decisão do líder de 23/12/2026) |
+| Boca dos Dutos, no Pátio de Sucata, na metade norte | os níveis de cima dos Dutos Infernais | aberta desde o início, com volta (decisão do líder de 23/12/2026) |
+| Escadaria da Praça | a Praça da Compilação, no Núcleo | proposta; na fatia, **a decidir** na pendência 7 da primeira fatia |
+| Portão sul, pela metade sul (arena e corredor) | a Periferia | depois da primeira missão; se passa pelo Mercado, **a decidir** |
+
+## Caminho principal da primeira missão
+
+| # | Momento | Tensão | O que o espaço faz |
+|---|---|---|---|
+| 1 | A escada do Vance | baixa | No patamar, o aparelho de um vizinho já age errado: a primeira leitura fora de casa e o motivo para descer. |
+| 2 | A rua dos vizinhos | média | A porta da rua abre para o holograma da esquina e para três a cinco aparelhos agindo errado ao longo da rua, com os adultos achando que é defeito solto. |
+| 3 | As leituras | média, subindo | Cada aparelho lido dá a hora, a direção do sinal, dita por um marco, e o tipo de corrupção. As leituras ficam registradas para consulta. |
+| 4 | O pé da escadaria | baixa, respiro | Um canto calmo, sem aparelho com defeito, de onde se veem os marcos das leituras: o lugar de cruzar os dados. |
+| 5 | O Pátio de Sucata | alta, sem ameaça | O cruzamento leva ao pátio, à Doralice e ao caco. Conter o caco não para o defeito, porque a fonte ainda transmite de baixo. |
+| 6 | A boca dos Dutos | média, subindo | No mesmo pátio, a boca: a luz fria que vem de baixo e o som dos Dutos chegando. É o limiar da primeira masmorra. |
+| 7 | A rua depois | baixa | Depois da missão, os aparelhos calam: o bairro mudou, e voltar por ele tem motivo. Fica fora da fatia, que termina na saída dos Dutos. |
+
+A ordem vem da geometria, não de tranca: o Pátio fica na ponta da rua oposta à porta do Vance, e o caminho natural passa pelos aparelhos antes dele. Nenhuma dedução fecha a boca dos Dutos: o primeiro enigma que tranca vem só mais adiante, já com o Cauã (decisão do líder de 23/12/2026, revisão do desenho do jogo, item 5).
+
+## Encontros fixos
+
+Nenhum na primeira missão. A primeira área não tem falha total e tem pouca variação (revisão do desenho do jogo, item 12), e a metade sul, com a arena e o corredor do Gambito, fica para depois (decisão do líder de 23/12/2026). Nos encontros da metade sul, o espaço decide só três coisas: se o inimigo se vê antes, se dá para desviar dele e em que chão se luta (decisão do líder de 23/12/2026). Caixas de proteção e flanco ficam só como cenário.
+
+## Onde se salva
+
+Lugar seguro: salva onde quiser. O tipo é proposta da tabela de ligações; os três tipos de lugar são decisão do líder de 23/12/2026. Na fatia, a pendência 4 da primeira fatia recomenda nenhum save na rua, e a decisão é do líder.
+
+## Fluxo da missão (desenho de intenção, não é mapa)
+
+```
+quarto do Gus → escada do Vance → porta da rua
+                                      ↓
+             rua dos vizinhos: aparelhos e leituras ⇄ pé da escadaria (respiro) → Praça (Núcleo)
+                                      ↓
+                      Pátio de Sucata: a Doralice e o caco
+                                      ↓
+                      boca dos Dutos → Dutos Infernais, níveis de cima
+
+             metade sul: arena, corredor, portão sul → Periferia (depois da missão)
+```
+
+## A decidir
+
+1. O que muda para quem desce aos Dutos antes de achar a Doralice, já que a descida não tranca (narrativa).
+2. Se o holograma mostra a Cúpula já no primeiro ato, e com que nome, já que o foreshadow da Sterling fica para o segundo ato (`gus-abertura.md` §13.9).
+3. As bordas da fatia: a escadaria da Praça e o portão sul (pendência 7 da primeira fatia).
+4. De que área é o Mercado, que fica entre o Núcleo e a Periferia.
+5. O sinal das saídas, igual no jogo inteiro (direção de arte), e o som como guia de caminho (frente de som).
+
+## No teste
+
+A pergunta "você soube para onde ir?" (decisão do líder de 23/12/2026) vale aqui duas vezes: depois da rua e depois dos Dutos. O teste mede também se cada um dos três testadores achou o Pátio cruzando leituras ou por eliminação dos marcos; se foi por eliminação, o monte de sucata deixa de ser marco. O plano de teste é do `qa-engineer`.

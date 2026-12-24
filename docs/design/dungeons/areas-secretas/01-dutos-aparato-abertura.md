@@ -5,8 +5,8 @@
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 1 (conceito da dungeon), `docs/design/mecanicas/save-por-local.md`
 > §1.2 (esta é a ÚNICA das 13 dungeons com save de intensidade **fraca**: autosave desligado, mas
 > save manual em qualquer ponto, decisão do líder de 30/08/2026) e §2.1 (o Emissor do Tesla).
-> Companion: **Cauã "Volt"**, recrutado nesta mesma dungeon (`CHARS.md`). Sub-local canônico:
-> "Pilar Era 1 (canal esculpido)" (`PLACES.md`), vestígio da Era 1 visível dentro dos Dutos.
+> Companion: **Cauã "Volt"**, recrutado nesta mesma dungeon (`CHARS.md`). Nos níveis de cima dos
+> Dutos, um pilar menor da mesma obra do "Pilar Era 1 (canal esculpido)" (`PLACES.md`), cujo pilar grande, no quinto nível, fica para depois (decisão do líder de 23/12/2026).
 
 ## Por que só 1, e por que ela é a mais gentil de todas
 
@@ -33,8 +33,8 @@ puzzle é o convite.
 até o ponto em que ele mergulha numa parede que, ao contrário das outras, tem uma superfície
 raspada e desgastada de mão, não lisa como o resto do concreto dos Dutos.
 
-**O que guarda:** categoria: um fragmento de lore da Era 1 (o vestígio "Pilar Era 1", já
-canônico neste mesmo setting) e um recurso barato (sucata/carga de bateria avulsa), coerente com
+**O que guarda:** categoria: um fragmento de lore da Era 1, a pista de que existe um pilar maior
+lá embaixo, o "Pilar Era 1" do quinto nível (decisão do líder de 23/12/2026), e um recurso barato (sucata/carga de bateria avulsa), coerente com
 o caráter de baixo risco/baixo custo do tutorial. Conteúdo exato: produção.
 
 **O que conta:** o jogador aprende, sem uma linha de diálogo, que os Dutos já existiam antes da
