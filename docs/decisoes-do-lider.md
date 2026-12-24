@@ -4613,3 +4613,15 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Verbatim: "Esqueca ubuntu 24.04".
 - Retirado do pedido ao GlintFx a prova no Ubuntu 24.04.
 - Decidiu: o líder.
+
+### 2026-12-24 19:28 -0300 | Pontos em aberto do enredo
+- Caverna dos Perdidos, na redenção bem-sucedida: antes da luta com o Sterling.
+- Edilma nesse ramo: o Dante leva a chave da bancada e a entrega ao Gus na Caverna.
+- Invasão da Tetra-Torre: fim do ato 2.
+- Patch-Zero em laboratório controlado: no final Prata.
+- Ritual do Núcleo Kernbrot: clímax do arco Jaci no ato 3, cura a Selve e não decide o final.
+- O vilão declara o Gus alvo pessoal no começo do ato 2.
+- Saídas da arena fechadas por falta de conhecimento podem existir: são portas de final, não áreas; a C-02 não muda.
+- Sinal que as saídas ecoam: o redator traz três propostas e o líder escolhe.
+- A fala do Patch-Zero "oi gus. oi vector. não sou seu inimigo. ainda." volta ao enredo.
+- Decidiu: o líder.
