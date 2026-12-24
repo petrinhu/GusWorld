@@ -44,3 +44,4 @@ docs/book/** filter=git-crypt diff=git-crypt
 # puro ELA seria o vazamento). Ja registrado na tabela dos quatro caminhos
 # cifrados da GODS_LAWS.md GW-25. Ver docs/security/commit-gate.md.
 tools/security/termos_proibidos.txt filter=git-crypt diff=git-crypt
+*.gw.schema binary

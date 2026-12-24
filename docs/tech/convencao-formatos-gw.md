@@ -36,7 +36,7 @@ O líder determinou que os arquivos de mapa do GusWorld usem a extensão **`.gw.
 
 **Por que isto importa na prática, e não é formalidade:** a sessão do `gusworld_mapeditor` está construindo o editor **sobre o formato do GlintFx**, declarando-se *"implementador de referência do escritor"*. Um formato paralelo nosso criaria dois formatos incompatíveis — o que o editor escreve e o que o jogo lê — e o editor de mapas do projeto deixaria de servir ao jogo. Como o formato do GlintFx é tratado lá como **API pública e contrato de compatibilidade binária**, com revisão dedicada e versionamento, um formato próprio também jogaria fora esse trabalho e recriaria em casa o que a LEI ZERO manda pedir ao framework.
 
-## Os treze tipos, fixados em 25/08/2026
+## Os catorze tipos, fixados em 25/08/2026 (o décimo quarto, `.gw.schema`, em 24/12/2026)
 
 O líder fechou a lista. **Um tipo por elemento de jogo**, e não um tipo genérico — é a **GW-04** aplicada ao nome do arquivo: *"cada elemento do jogo é um átomo com POCO próprio"*.
 
@@ -55,6 +55,7 @@ O líder fechou a lista. **Um tipo por elemento de jogo**, e não um tipo genér
 | `.gw.bag` | o que o personagem carrega | **nós** | a criar |
 | `.gw.box` | recipiente que fica no mundo | **nós** | a criar |
 | `.gw.table` | mesa que **transforma** item | **nós** | a criar |
+| `.gw.schema` | lista de áreas do jogo e esquema das chaves `gw.`; **binário**, versão 1 | **editor de mapas** (formato criado e canonizado por ele); o gerador do jogo grava | especificado (decisão do líder de 24/12/2026, spec no barramento `gusworld_ia_autocomm`); gerador a criar |
 
 **A lista veio do canon, não de invenção:** a **GW-04** nomeia *"carta, item, inimigo, efeito de status, diálogo, missão"*, e a **GW-18** acrescenta que *"'item' inclui o catálogo de conteúdo"*. O corte da **GW-29** que ainda elimina um candidato é o **C-12**: **afinidade romântica de companion** (medidor de afeto e simulador de namoro) continua fora. Afinidade de NPC como estado de reação social é outra coisa, e está dentro (GW-29, alcance corrigido em 25/08/2026); ela não é catálogo, é resultado de diálogo, e não abre tipo próprio aqui.
 
