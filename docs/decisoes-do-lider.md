@@ -4628,3 +4628,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 
 ### 2026-12-24 20:03 -0300 | Chip de segurança (resposta do GlintFx)
 - Informado pelo GlintFx no bus (20261224-2003): o líder decidiu lá "Manter sem o chip". O save segue preso ao valor que o jogo entrega; devolver uma cópia antiga no mesmo computador continua passando.
+
+### 2026-12-24 20:29 -0300 | Sinal das saídas, declaração do vilão, sinopse e Caverna
+- Sinal visto no Núcleo e reencontrado nas saídas da arena: desenho no musgo.
+- Declaração do vilão no começo do ato 2, verbatim: "ele encontra um bilhete ameaçador".
+- Atualizar a sinopse quanto à Caverna dos Perdidos.
+- Caverna: depois do ritual e antes da subida para as lutas, confirmado.
+- Decidiu: o líder.
