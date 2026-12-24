@@ -4535,3 +4535,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - É um 14º tipo da convenção de extensões do projeto.
 - Sobre as áreas secretas, a resposta foi: "Será um binário".
 - Decidiu: o líder.
+
+### 2026-12-24 17:46 -0300 | Áreas secretas legíveis e três regras de luta
+- O arquivo binário de áreas sem cifra pode mostrar os nomes das áreas secretas: aceito.
+- Quem perde a vez atordoado paga só a espera mínima, igual a quem passa.
+- Se o alvo anunciado cai ou a ação fica impossível, o inimigo escolhe de novo pela mesma regra e a tela mostra o novo alvo.
+- O dano aproximado da leitura grátis aparece como faixa de números.
+- Decidiu: o líder.

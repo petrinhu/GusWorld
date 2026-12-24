@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Conquistas (GusWorld): especificação `.gw.achv`
 
-> **Origem:** item `D18` do `TODO.md` (as sete conquistas do corpus, §1 e §2) e as decisões do líder de 23/12/2026 sobre o catálogo inteiro (`docs/decisoes-do-lider.md`, entradas de 23/12/2026 das 12:59, 13:02, 13:07, 14:14, 14:42, 14:50, 15:05, 15:11, 18:24 e 18:51), aplicadas na §5 (regras do catálogo) e na §6 (catálogo aprovado), e as decisões do líder de 24/12/2026 sobre a oferta do Fácil, a dificuldade que baixa, a dificuldade mínima das conquistas de vencer luta e onde fica a conquista ganha (entradas "Respostas ao acordar: conquistas, catedrais, final e save", "Dificuldade: baixar, Hardcore e luta final", "Baixar quantas vezes quiser, e aviso do GlintFx sobre o mapa" e "Medalhas de luta pedem nível mínimo"), aplicadas na §0, na §5.4, na §5.8, na §5.11 e na §5.12.
+> **Origem:** item `D18` do `TODO.md` (as sete conquistas do corpus, §1 e §2) e as decisões do líder de 23/12/2026 sobre o catálogo inteiro (`docs/decisoes-do-lider.md`, entradas de 23/12/2026 das 12:59, 13:02, 13:07, 14:14, 14:42, 14:50, 15:05, 15:11, 18:24 e 18:51), aplicadas na §5 (regras do catálogo) e na §6 (catálogo aprovado), e as decisões do líder de 24/12/2026 sobre a oferta do Fácil, a dificuldade que baixa, a dificuldade mínima das conquistas de vencer luta e onde fica a conquista ganha (entradas "Respostas ao acordar: conquistas, catedrais, final e save", "Dificuldade: baixar, Hardcore e luta final", "Baixar quantas vezes quiser, e aviso do GlintFx sobre o mapa", "Medalhas de luta pedem nível mínimo" e "Dificuldade mínima das conquistas de luta e textos de aviso"), aplicadas na §0, na §5.4, na §5.8, na §5.11, na §5.12 e nas linhas do catálogo da §6.5, da §6.6 e da §6.10.
 >
 > **Ponteiros (GW-30):** `docs/narrative/comic-reliefs/homenagens-diegeticas.md` (catálogo EE-N) e `docs/narrative/comic-reliefs.md` (tabela "Distribuição expandida pelos atos") · `docs/tech/convencao-formatos-gw.md` (definição de `.gw.achv`, seção "Conquista tem duas naturezas, e elas não moram juntas") · `docs/narrative/comic-reliefs/idcodes_ee.md` e `codigos-classicos_ee.md` (os códigos que dão os selos do §6.1). Não há item do `TODO.md` para o catálogo inteiro.
 >
@@ -273,7 +273,11 @@ Aceitar a oferta do Fácil conta como **luta pulada**, não como luta vencida (2
 
 ### 5.12 Conquistas de vencer luta (24/12)
 
-A conquista de vencer luta, como as nº 37, 38, 41, 42, 43, 46 e 53 da §5.11, pede uma **dificuldade mínima** do jogo salvo: o jogo salvo baixado abaixo dela não a ganha (24/12, entrada "Medalhas de luta pedem nível mínimo"). Conta a dificuldade do jogo salvo no instante da vitória, que, como ela nunca sobe, é a mais baixa usada até ali (§5.8). As conquistas de história e as de coleta continuam valendo depois de baixar. A conquista ganha antes de baixar continua no álbum da máquina e, jogando pela Steam, na Steam (§5.4). A dificuldade mínima de cada conquista de vencer luta ainda é proposta, a aprovar pelo líder.
+A conquista de vencer luta pede uma **dificuldade mínima** do jogo salvo (24/12, entradas "Medalhas de luta pedem nível mínimo" e "Dificuldade mínima das conquistas de luta e textos de aviso"). Conta a dificuldade do jogo salvo no instante da vitória, que, como ela nunca sobe, é a mais baixa usada até ali (§5.8): o jogo salvo abaixo do mínimo não a ganha, tenha começado nessa dificuldade ou baixado até ela. As conquistas de história e as de coleta continuam valendo depois de baixar. A conquista ganha antes de baixar continua no álbum da máquina e, jogando pela Steam, na Steam (§5.4).
+
+- **Médio**, para as de vencer luta grande: nº 37, 38, 41, 42, 43, 46 e 53.
+- **Fácil**, para a de aprender a trocar as cartas da mão e a de variar o grupo: nº 44 e 87. Como o Fácil é a dificuldade mais baixa, as duas acontecem em qualquer dificuldade, e a luta pulada pela oferta do Fácil não conta para elas (§5.11).
+- **Proposta: Médio, a ratificar pelo líder:** nº 45 e 58. A entrada que decidiu os mínimos não cita números, e as duas não estão na lista de conquistas de vencer a luta da §5.11: a 45 é uma vitória rápida contra inimigo de elite, e a 58 é uma dungeon de batalhas seguidas, não uma luta só.
 
 ---
 
@@ -344,16 +348,16 @@ Premiam o que o jogo quer ensinar: ler, planejar, combinar.
 | 34 | Pilha Cheia | bronze | não | encher as três posições da pilha de cartas num turno e resolver o combo | `combat.md` §10 |
 | 35 | Primeiro Segredo | prata | sim | descobrir o primeiro combo secreto | lê a marca que abre a página do Diário |
 | 36 | Receituário Secreto | ouro | sim | descobrir todos os combos secretos | diz "todos" (§5.6); o número de combos secretos está como "de 5 a 10" (`combat.md` §10) |
-| 37 | Sem Arranhão | prata | não | vencer um inimigo de elite ou um mini-chefe sem ninguém do grupo perder vida | se alguém consegue, só a simulação diz |
-| 38 | Sem Avisos | ouro | não | vencer um chefe sem ninguém do grupo cair | a dificuldade real pede simulação |
+| 37 | Sem Arranhão | prata | não | vencer um inimigo de elite ou um mini-chefe sem ninguém do grupo perder vida | se alguém consegue, só a simulação diz; dificuldade mínima: Médio (§5.12) |
+| 38 | Sem Avisos | ouro | não | vencer um chefe sem ninguém do grupo cair | a dificuldade real pede simulação; dificuldade mínima: Médio (§5.12) |
 | 39 | Xeque | prata | não | usar o Gambito para anular um golpe que tiraria alguém da luta | compara o dano previsto com a vida do alvo no instante do Gambito |
 | 40 | Roda Completa | prata | não | acertar a fraqueza das cinco famílias de carta, ao menos uma vez cada, no mesmo jogo salvo | cinco marcas |
-| 41 | Especialista | prata | não | vencer um chefe com as cinco cartas comuns da mão da mesma família | se é viável contra todo chefe, só a simulação diz |
-| 42 | Generalista | prata | não | vencer um chefe com cinco cartas comuns de cinco famílias diferentes | lê a mão no começo da luta |
-| 43 | Só o Básico | ouro | não | vencer um mini-chefe sem carta especial equipada | a dificuldade real pede simulação |
-| 44 | Troca de Plano | bronze | não | trocar a mão no meio de uma luta e vencer | |
-| 45 | Compilação Limpa | prata | não | ganhar o rótulo de vitória rápida contra um inimigo de elite | o corte do que é rápido vem do balanceamento e conta turnos, não relógio (`battle-screen.md` §3.1) |
-| 46 | Passiva no Bolso | prata | não | vencer um chefe com uma especial passiva no espaço de especial | pode influenciar a medição, no teste com jogadores, de quem equipa passiva por vontade própria |
+| 41 | Especialista | prata | não | vencer um chefe com as cinco cartas comuns da mão da mesma família | se é viável contra todo chefe, só a simulação diz; dificuldade mínima: Médio (§5.12) |
+| 42 | Generalista | prata | não | vencer um chefe com cinco cartas comuns de cinco famílias diferentes | lê a mão no começo da luta; dificuldade mínima: Médio (§5.12) |
+| 43 | Só o Básico | ouro | não | vencer um mini-chefe sem carta especial equipada | a dificuldade real pede simulação; dificuldade mínima: Médio (§5.12) |
+| 44 | Troca de Plano | bronze | não | trocar a mão no meio de uma luta e vencer | dificuldade mínima: Fácil (§5.12) |
+| 45 | Compilação Limpa | prata | não | ganhar o rótulo de vitória rápida contra um inimigo de elite | o corte do que é rápido vem do balanceamento e conta turnos, não relógio (`battle-screen.md` §3.1); dificuldade mínima proposta: Médio, a ratificar pelo líder (§5.12) |
+| 46 | Passiva no Bolso | prata | não | vencer um chefe com uma especial passiva no espaço de especial | pode influenciar a medição, no teste com jogadores, de quem equipa passiva por vontade própria; dificuldade mínima: Médio (§5.12) |
 | 47 | Rota Pensada | prata | não | cumprir no prazo uma missão com relógio passando por um atalho que você mesmo abriu | continua possível com o modo sem pressa: fora da luta o relógio corre e o prazo de cada dificuldade não muda (`missoes-cronometradas.md`) |
 
 ### 6.6 Quase impossíveis
@@ -367,12 +371,12 @@ Nenhuma pede repetir luta.
 | 50 | Cabeça Fria | ouro | sim | resolver o quebra-cabeça de última chance do Hardcore | enigma (§5.7); fica no álbum mesmo se o jogo salvo for destruído depois (§5.4) |
 | 51 | Nenhum Pânico | diamante | sim | terminar o Hardcore sem nunca precisar da última chance | lê a marca de última chance usada, que o Hardcore já guarda (`modos-morte.md` §2.3a); conquista de dificuldade (§5.8) |
 | 52 | Poupador até o Fim | ouro | não | terminar o jogo, no Médio ou acima, sem nunca contrair dívida no hospital | no Fácil, perder só devolve ao último jogo salvo, e a dívida nem aparece; lê o histórico que a reputação já usa, em que acordar de graça por falta de crédito conta igual a dívida (`economia.md` §3.3.1); conquista de dificuldade (§5.8) |
-| 53 | Intocado | ouro | não | vencer um chefe sem o grupo sofrer dano nenhum | pode ser impossível contra algum chefe; a simulação precisa dizer |
+| 53 | Intocado | ouro | não | vencer um chefe sem o grupo sofrer dano nenhum | pode ser impossível contra algum chefe; a simulação precisa dizer; dificuldade mínima: Médio (§5.12) |
 | 54 | Enciclopédia Viva | diamante | não | completar o Bestiário inteiro, todas as espécies até a última etapa que cada uma permite | o catálogo vai a 144 espécies (§2.9) |
 | 55 | Todas as Portas | ouro | sim | achar todos os lugares secretos do mundo e todas as áreas secretas das dungeons | diz "todos" e "todas", sem número nem contador (§5.6) |
 | 56 | Mente Quieta | ouro | sim | resolver todos os enigmas do jogo | enigma (§5.7); diz "todos" (§5.6) |
 | 57 | Tudo Compilado | platina | não | ter todas as outras conquistas, menos as de diamante e as presas a data | a única platina (§5.1); §3, pergunta 6 |
-| 58 | Jejum de Remédio | ouro | não | atravessar uma dungeon só de batalhas sem usar item de cura | contador de uso de cura por dungeon; a dificuldade real pede simulação |
+| 58 | Jejum de Remédio | ouro | não | atravessar uma dungeon só de batalhas sem usar item de cura | contador de uso de cura por dungeon; a dificuldade real pede simulação; dificuldade mínima proposta: Médio, a ratificar pelo líder (§5.12) |
 
 ### 6.7 Exploração e segredos
 
@@ -423,7 +427,7 @@ Premiam a constância de quem poupa. Nenhuma olha o saldo de um instante, porque
 |---|---|---|---|---|---|
 | 85 | Ninguém Fica para Trás | bronze | sim | levar ao hospital, pela primeira vez, um companheiro que caiu | |
 | 86 | Assunto Pessoal | bronze e ouro | sim | concluir a missão pessoal de um companheiro; depois, de todos os que têm uma | alguma missão pessoal pode fechar para sempre conforme a história anda; conferir quando forem escritas (§5.7) |
-| 87 | Todo Mundo Joga | prata | não | vencer chefes tendo levado ao grupo, somando as lutas, cinco companheiros diferentes | cinco, e não todos, porque a história pode tirar um companheiro do grupo |
+| 87 | Todo Mundo Joga | prata | não | vencer chefes tendo levado ao grupo, somando as lutas, cinco companheiros diferentes | cinco, e não todos, porque a história pode tirar um companheiro do grupo; dificuldade mínima: Fácil (§5.12) |
 | 88 | A Intenção Vale | bronze | sim | oferecer conserto ao barco do velho marujo, mesmo com a recusa dele | marca na conversa |
 | 89 | Horta da Avó | bronze | sim | plantar no terreno do vilarejo e colher na manhã seguinte | |
 | 90 | Boas Risadas | bronze | sim | assistir a 8 das cenas de humor do grupo | há 19 cenas escritas, no máximo uma por capítulo, e depois da traição o humor some até voltar por um companheiro (decisão do líder de 23/12/2026); conferir se 8 cabem num jogo só |
@@ -449,6 +453,6 @@ Ajudam o jogador a parar, em vez de prender.
 
 ---
 
-**Última revisão:** 24/12/2026: a oferta do Fácil aceita contando como luta pulada (§5.11); a dificuldade que o jogador baixa quantas vezes quiser, nunca sobe e não baixa no save Hardcore (§5.8); a dificuldade mínima das conquistas de vencer luta (§5.12); e a conquista ganha no álbum da máquina e no jogo salvo e, jogando pela Steam, também na Steam (§0, §5.4), pelas decisões do líder de 24/12/2026; as perguntas abertas da §3 numeradas de 1 a 9.
+**Última revisão:** 24/12/2026: a oferta do Fácil aceita contando como luta pulada (§5.11); a dificuldade que o jogador baixa quantas vezes quiser, nunca sobe e não baixa no save Hardcore (§5.8); a dificuldade mínima das conquistas de vencer luta, Médio para as de luta grande e Fácil para a nº 44 e a nº 87, com a nº 45 e a nº 58 propostas no Médio, a ratificar (§5.12 e as linhas delas na §6); e a conquista ganha no álbum da máquina e no jogo salvo e, jogando pela Steam, também na Steam (§0, §5.4), pelas decisões do líder de 24/12/2026; as perguntas abertas da §3 numeradas de 1 a 9.
 
 **Revisão anterior:** 23/12/2026: regras do catálogo (§5) e catálogo aprovado (§6); as sete do corpus com nível, gatilho e marca de escondida (§1, §2); perguntas abertas (§3), pelas decisões do líder de 23/12/2026 sobre conquistas.

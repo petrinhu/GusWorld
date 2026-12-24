@@ -41,15 +41,24 @@ A dificuldade é escolhida na criação do save, e o jogo nunca a muda sozinho (
 
 > *"Essa escolha vale pra sempre nesse jogo salvo. Depois de começar, não dá pra trocar de dificuldade aqui — só criando um save novo."*
 
-**Aviso #2 — splash de confirmar/cancelar**, disparado ao selecionar uma dificuldade (ANTES de criar o save de fato). Reusa o componente `.confirm-pill`/`.confirm-title` já estabelecido (mesma família visual do "comecar novo jogo?" do `title_menu.hpp` e do "sobrescrever save?" do `save_load_menu.hpp`) — variante **informativa**, não `danger` (não é uma ação destrutiva, é uma decisão permanente mas positiva):
+**Aviso #2 — splash de confirmar/cancelar**, disparado ao selecionar uma dificuldade (ANTES de criar o save de fato). Reusa o componente `.confirm-pill`/`.confirm-title` já estabelecido (mesma família visual do "comecar novo jogo?" do `title_menu.hpp` e do "sobrescrever save?" do `save_load_menu.hpp`) — variante **informativa**, não `danger` (não é uma ação destrutiva, é uma decisão positiva):
 
 > **Título:** "Confirmar dificuldade: [Médio]"
-> **Corpo:** "Você não vai poder trocar de dificuldade nesse jogo salvo depois de começar. Se quiser jogar de outro jeito mais tarde, é só começar um save novo."
+> **Corpo:** "Depois, dá pra baixar a dificuldade, mas nunca subir. Se baixar, este save deixa de ganhar algumas conquistas."
 > **Botões:** `[Confirmar]` `[Cancelar]`
 
 `Cancelar` volta pra tela de seleção (não pra tela de título). `Confirmar` grava a dificuldade escolhida no `SaveData` novo (§3.2) e prossegue pro jogo.
 
-**Pendente do líder (GW-13):** a copy aprovada dos avisos #1 e #2 diz que a dificuldade não muda depois de começar, e a regra acima deixa o jogador baixá-la. Um escritor propõe os textos novos dos avisos #1 e #2 e o do aviso de baixar, e eles entram aqui depois da aprovação do líder (decisão do líder de 24/12/2026, 16:45).
+**Aviso de baixar: confirmação quando o jogador pede para baixar a dificuldade.** Não aparece no save Hardcore, em que a dificuldade não baixa. `[Fácil]` é o lugar do nome da dificuldade para a qual o save baixa.
+
+> **Título:** "Baixar para [Fácil]?"
+> **Corpo:** "Depois não dá pra subir de novo. Este save deixa de ganhar as conquistas que pedem uma dificuldade maior. As de história e de coleta continuam. As que você já ganhou ficam no seu álbum."
+> **Ao sair do Difícil, o aviso diz também:** "Este save também não vai mais destravar o Hardcore."
+> **Botões:** `[Baixar]` `[Cancelar]`, com o foco em `Cancelar`
+
+O corpo do aviso #2 e o aviso de baixar, com a linha a mais ao sair do Difícil, são os textos aprovados pelo líder em 24/12/2026 (`docs/decisoes-do-lider.md`, entrada "Dificuldade mínima das conquistas de luta e textos de aviso"). A linha a mais acompanha o §2.3b: o save que sai do Difícil antes do fim não destrava o Hardcore. A variante visual do aviso de baixar, informativa ou de perigo, ainda não foi decidida.
+
+**Pendente do líder (GW-13):** a copy aprovada do aviso #1 diz que a dificuldade não muda depois de começar, e a regra acima deixa o jogador baixá-la; o texto novo do aviso #1 espera a aprovação do líder (decisão do líder de 24/12/2026, 16:45). O corpo aprovado do aviso #2 diz que dá pra baixar depois, mas o Fácil já é a dificuldade mais baixa, e quem o escolhe fica sem as conquistas de dificuldade mínima Médio (`conquistas.md` §5.12): o corpo do aviso #2 no Fácil também espera o líder.
 
 **Descrições curtas por opção** (texto de apoio na própria lista, uma linha por modo — proposta de copy, `narrative-designer`/líder pode polir depois):
 
@@ -270,6 +279,6 @@ Trecho hoje vigente em `pillars.md` (citado sem alteração):
 
 ---
 
-**Última revisão:** 24/12/2026: a dificuldade escolhida na criação do save, que o jogador pode baixar quantas vezes quiser, com aviso e confirmação, e nunca subir, e que no save Hardcore não muda (§2.2, §3.2), pelo corte `C-06` emendado em 24/12/2026 e pelas decisões do líder de 23/12/2026 e de 24/12/2026; as duas lutas finais fora da oferta do Fácil e a oferta aceita contando como luta pulada (§1); o destravamento do Hardcore por perfil e o perfil recriado com o mesmo nome sem herdar morte nem destravamento (§1, §2.3, §2.3b), os três backups em arquivos ao lado do primário e os nomes de perfil que diferem só em maiúscula ou acento (§2.3), o "abrir e avançar" do GlintFx (§2.3, Camada 1) e o item (2) do aviso do Hardcore (§2.3a), pelas decisões do líder de 24/12/2026; a exceção à escrita atômica no apagamento (§2.3, Camada 3), pela emenda da GW-25 de 24/12/2026; o destravamento do Hardcore que fica na máquina em que foi ganho e que não sai de jogo salvo que começou no Difícil e baixou (§1, §2.3, §2.3b) e os textos novos dos avisos de dificuldade, que um escritor propõe e o líder aprova (§2.2), pelas decisões do líder de 24/12/2026; o trecho vigente do `pillars.md` no §4.
+**Última revisão:** 24/12/2026: a dificuldade escolhida na criação do save, que o jogador pode baixar quantas vezes quiser, com aviso e confirmação, e nunca subir, e que no save Hardcore não muda (§2.2, §3.2), pelo corte `C-06` emendado em 24/12/2026 e pelas decisões do líder de 23/12/2026 e de 24/12/2026; as duas lutas finais fora da oferta do Fácil e a oferta aceita contando como luta pulada (§1); o destravamento do Hardcore por perfil e o perfil recriado com o mesmo nome sem herdar morte nem destravamento (§1, §2.3, §2.3b), os três backups em arquivos ao lado do primário e os nomes de perfil que diferem só em maiúscula ou acento (§2.3), o "abrir e avançar" do GlintFx (§2.3, Camada 1) e o item (2) do aviso do Hardcore (§2.3a), pelas decisões do líder de 24/12/2026; a exceção à escrita atômica no apagamento (§2.3, Camada 3), pela emenda da GW-25 de 24/12/2026; o destravamento do Hardcore que fica na máquina em que foi ganho e que não sai de jogo salvo que começou no Difícil e baixou (§1, §2.3, §2.3b) e os textos novos dos avisos de dificuldade, que um escritor propõe e o líder aprova, com o corpo do aviso #2 e o aviso de baixar já aprovados (§2.2), pelas decisões do líder de 24/12/2026; o trecho vigente do `pillars.md` no §4.
 
 **Revisão anterior:** 23/12/2026: oferta do Fácil depois de três derrotas na mesma luta (§1), pela decisão de acessibilidade do líder de 23/12/2026, com a vitória sem prêmio que ainda entrega o que a história exige, pela decisão do líder do mesmo dia; slot Hardcore no arquivo único do perfil, `[hash16].gw.sv` (§2.3), pelas decisões do líder de 23/12/2026 sobre os arquivos de save; o arquivo do perfil em seções seladas em separado (§2.3: isolamento, Camadas 1 a 3, nível de detalhe), pela decisão técnica do CTO de 23/12/2026 e pela revisão de segurança do mesmo dia, a ratificar pelo líder (`ADR-029`).
