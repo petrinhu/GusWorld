@@ -4175,3 +4175,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 21:41 -0300 | Extensão dos saves
 - Verbatim: "os arquivos de save terão extensão gw.sv". Os arquivos de save usam a extensão `.gw.sv`.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 21:42 -0300 | Nome dos arquivos de save
+- Verbatim: "os arquivos de save terão extensão [user hash16].gw.sv". O nome do arquivo leva um hash de 16 do usuário antes de `.gw.sv`.
+- Decidiu: o líder.
