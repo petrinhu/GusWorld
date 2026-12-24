@@ -293,7 +293,7 @@ As quatro opções da entrada do CTO, com o texto dela entre aspas:
 
 **Riscos / pontos de atenção:**
 
-- A Camada 1 mira quem copia a pasta de saves para restaurar depois. Pela resposta do GlintFx, quem
+- A Camada 1 mira quem copia a pasta de saves para restaurar depois. As três cópias do save ficam em arquivos ao lado do principal (decisão do líder de 24/12/2026, 07:25), então copiam-se junto com ele. Pela resposta do GlintFx, quem
   copia de volta a pasta de dados inteira passa pela recusa de cópia antiga. A âncora precisa ficar
   fora do que o jogador copia para restaurar os saves; onde ela fica é do `security-engineer`
   (`modos-morte.md`, §5, item 6), junto do lugar dos backups, que está com o líder.

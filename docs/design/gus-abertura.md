@@ -168,7 +168,7 @@ Cruzar o limiar (Story Circle) / Break into Two (Save the Cat), mas **sem** recr
 ### Conteúdo estrutural
 
 - Gus, sozinho, com o recado (fisicamente carregado ou registrado no Tavus-Drive) e o peso da ameaça velada, decide sair para investigar.
-- **Sem gating artificial hard** (cf. `gdd.md` §7.1): a cena termina abrindo o mundo, não uma porta trancada com aviso de "área liberada". O jogador sai da botica/apartamento para a rua, e a partir daí o mundo aberto responde por dificuldade e não por trava.
+- **Sem gating artificial hard** (cf. `gdd.md` §7.1): não há porta trancada com aviso de "área liberada". O jogador sai da botica/apartamento para a rua.
 - **Enxuto por design:** este beat não introduz o primeiro companion nem a primeira área de setting. Esses dois elementos são responsabilidade do documento `MUNDO-TOPOLOGIA` (que decide onde o Gus vai primeiro e quem encontra), consistente com a estrutura já existente em `arco-principal.md` §Ato 1 ("Recrutamento Companion #1: ... dependendo de onde Gus vai primeiro").
 - **Opcional, a considerar em brainstorm futuro, não decidido aqui:** uma despedida curta com a Gargi, ecoando o "Mãe pede pra Gus não ir" já presente em `arco-principal.md` (ver §10), mas recontextualizada em torno da ameaça ao Brunus, não da anomalia genérica antiga.
 

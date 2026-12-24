@@ -4522,3 +4522,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 ### 2026-12-24 17:13 -0300 | Uma área pode ter vários arquivos de mapa
 - Uma área é identificada pelo código dela, na lista do jogo, e pode ter vários arquivos de mapa; cada arquivo tem o seu próprio identificador.
 - Decidiu: o líder.
+
+### 2026-12-24 17:26 -0300 | Dificuldade mínima das conquistas de luta e textos de aviso
+- Conquistas de vencer luta grande pedem o Médio como dificuldade mínima do jogo salvo.
+- A de aprender a trocar as cartas da mão e a de variar o grupo pedem o Fácil.
+- Textos aprovados. Ao criar o jogo: "Depois, dá pra baixar a dificuldade, mas nunca subir. Se baixar, este save deixa de ganhar algumas conquistas." Ao baixar: "Baixar para [Fácil]? Depois não dá pra subir de novo. Este save deixa de ganhar as conquistas que pedem uma dificuldade maior. As de história e de coleta continuam. As que você já ganhou ficam no seu álbum." Botões Baixar e Cancelar, com o foco em Cancelar.
+- Ao sair do Difícil, o aviso diz também: "Este save também não vai mais destravar o Hardcore."
+- Decidiu: o líder.

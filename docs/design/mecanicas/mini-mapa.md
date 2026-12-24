@@ -16,7 +16,7 @@
 | **2** | Um **repositório perdido** (ver §0.1) com código compilável | a **skill de marcar pontos** no mapa (os marcadores/POIs) | média | média |
 | **3** | **VRAM extra** (chip minúsculo, montado a partir do repositório) | acaba o **OOM** da GPU que renderiza o mapa → **desliga o glitch/fog** de área distante | **média** (filial da Montadora) | maior |
 
-- **Todas já destravadas (mundo aberto, gdd §7.1):** a ordem 1→2→3 tem distância+dificuldade crescentes, mas NÃO é obrigatório seguir a ordem.
+- **Todas já destravadas (corte C-02 em `GODS_LAWS.md`: não há mundo aberto; o motivo do destrave ainda não está decidido):** a ordem 1→2→3 tem distância+dificuldade crescentes, mas NÃO é obrigatório seguir a ordem.
 - **Lotação nos repositórios existentes (decisão do criador 2026-07-14):** as 3 são a recompensa especial de 3 pontos do mapa (reuso, barato):
   - **M1 (implante) → Ferrovelhos** (T2): ferro-velho onde se cata hardware usado; um implante de visão salvado. **É um LUGAR SECRETO do Ferrovelhos (puzzle de reparo + diálogo), NÃO a dungeon de batalha "reduto do Dante" (achado PS-Y10):** a dungeon principal do Ferrovelhos é só-batalhas; o M1 fica à parte, coerente com "repositório leve = lugar secreto".
   - **M2 (código dos marcadores) → Zona do Silêncio** (T3): zona morta/abandonada = repositório de código perdido, silencioso e corrompido.
