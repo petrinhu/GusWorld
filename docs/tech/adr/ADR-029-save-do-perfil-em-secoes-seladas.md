@@ -244,27 +244,12 @@ também é por seção. A ferramenta é de desenvolvimento e não vai no execut�
 
 ### Pendentes do líder
 
-- **Onde ficam os três backups** do arquivo do perfil.
-- **O alcance do destravamento do Hardcore:** por perfil ou por máquina. Por perfil, o destravamento
-  cabe na âncora do perfil, como o §2.3b descreve. Por máquina, ele vale para todos os perfis da
-  máquina e não cabe na âncora de um perfil só, então pede um registro próprio, com a mesma
-  proteção. Nos dois casos ele fica fora de arquivo editável, como o §2.3b manda.
-- **A exceção à escrita atômica:** se a GW-25 admite a sobrescrita no lugar do apagamento (Hardcore,
-  acima).
 - **O envelope único da GW-25:** este ADR lê o "envelope binário único" como um formato único de
   envelope, o do item `E1`, repetido em cada seção, e não como um envelope por arquivo. O alcance de
   uma lei é decisão do líder.
 - **O que conta como nome de perfil repetido** (maiúscula, acento, espaço). A identidade dentro do
   selo e o hash16 usam essa mesma forma do nome; com formas diferentes, dois perfis aceitos como
   diferentes poderiam cair no mesmo arquivo.
-- **Perfil recriado com o mesmo nome:** se a âncora e o destravamento do perfil antigo valem para o
-  novo.
-- **A copy aprovada do aviso do Hardcore** diz "save apagado irrecuperável na morte"
-  (`modos-morte.md`, §2.3a), e a GW-25 só deixa prometer detecção. Este ADR não muda a copy.
-- **O "abrir e avançar" do GlintFx** (a geração sobe ao carregar): este ADR não o usa, porque,
-  conforme a forma exata, ele pode fazer uma queda de energia entre a carga e a gravação seguinte
-  recusar a run, contra a decisão do líder de 07/12/2026 de que a queda não pune. Usá-lo é escolha
-  do líder.
 
 ## Opções consideradas
 

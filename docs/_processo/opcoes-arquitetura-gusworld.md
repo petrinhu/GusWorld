@@ -24,7 +24,7 @@ Premissas fechadas pelo líder nesta sessão (não reabertas aqui): jogo 2D pixe
 **INFERÊNCIA.** Em termos de engenharia, isso é um **simulador determinístico de regras discretas sobre dados imutáveis de conteúdo + estado mutável de jogador**, com uma casca de apresentação em tempo real. Três massas de dado bem distintas:
 
 1. **Conteúdo** (catálogo): centenas de cartas, inimigos, receitas, diálogos, mapas, statlines. Imutável em jogo, versionado no repo, balanceável (`//PLAYTEST` em `deck-mao-sistema.md` §8c).
-2. **Estado de jogador** (save): coleção, progresso, knowledge, crédito, dificuldade fixa por save. Mutável, serializável, protegido (itens 25-26).
+2. **Estado de jogador** (save): coleção, progresso, knowledge, crédito, dificuldade escolhida na criação, que pode baixar quantas vezes o jogador quiser e nunca sobe (o Hardcore não muda). Mutável, serializável, protegido (itens 25-26).
 3. **Estado efêmero de sessão** (combate corrente, cena corrente). Derivado dos dois acima + comandos do jogador.
 
 E dois regimes de tempo bem distintos:

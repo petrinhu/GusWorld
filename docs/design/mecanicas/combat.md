@@ -1350,7 +1350,7 @@ Leitura de design: conforme o jogador domina o inimigo, o "rodar sozinho" evolui
 `Resolver sem encarar` e o auto-kill aplicam **somente a inimigos Trash**. Boss, mini-boss, elite e qualquer luta scriptada de história **sempre encaram**, sem opção de pular. Mesma fronteira do auto-kill original (só-trash) e do Flee (§14: bloqueado em mini-boss/boss). Em lutas não-trash o verbo simplesmente não existe na abertura.
 
 - **Por que:** elite usa `UtilityBrain` (intent complexo, multi-AP §13.1) e boss é onde o sistema brilha e a narrativa pesa; deixar pular esvaziaria o tier de maior Challenge e seria absurdo narrativo. Coerente com 3 sistemas já canônicos.
-- **A oferta do Fácil é outra regra** (decisões do líder de 23/12/2026; `docs/design/mecanicas/modos-morte.md` §1): só no Fácil, depois de três derrotas na mesma luta, o jogo oferece seguir a história como se o jogador tivesse vencido, sem prêmio, e essa vitória sem prêmio ainda entrega o que a história exige; a luta final fica fora. Ela não abre pulo na abertura: a luta foi encarada antes.
+- **A oferta do Fácil é outra regra** (decisões do líder de 23/12/2026 e de 24/12/2026, tarde; `docs/design/mecanicas/modos-morte.md` §1): só no Fácil, depois de três derrotas na mesma luta, o jogo oferece seguir a história como se o jogador tivesse vencido, sem prêmio, e essa vitória sem prêmio ainda entrega o que a história exige; as duas lutas finais (Sterling e Patch-Zero) ficam fora. Ela não abre pulo na abertura: a luta foi encarada antes.
 
 ### 19.4 Fluxo de UX (Opção 1B + abertura-espera-input, canon 2026-06-25)
 
