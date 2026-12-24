@@ -184,3 +184,13 @@ option(GUSWORLD_SANITIZER_FIXTURES "Build the deliberate-defect fixtures of the 
 if(GUSWORLD_SANITIZER_FIXTURES)
   add_subdirectory(fixtures/sanitizers)
 endif()
+
+# Domain rules (MA1): pure transitions over the domain POCOs, no window and no GlintFx.
+add_executable(gusworld_domain_tests
+  harness/main.cpp
+  domain/test_investigation_read_object.cpp)
+target_link_libraries(gusworld_domain_tests PRIVATE gusworld_test_harness gusworld_domain)
+gusworld_apply_compile_options(gusworld_domain_tests)
+
+add_test(NAME domain_tests
+  COMMAND gusworld_domain_tests)
