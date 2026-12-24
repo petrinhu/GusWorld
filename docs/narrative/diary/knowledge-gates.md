@@ -215,7 +215,7 @@ Quando Knowledge cruza threshold de gate (50% e 75%), notificação discreta can
 ```
 ┌─────────────────────────────────────────┐
 │ ✓ Gate Prata acessível (rota norte)     │
-│   Núcleo Mandelbrot, entrada destravada │
+│   Núcleo Kernbrot, entrada destravada   │
 └─────────────────────────────────────────┘
 ```
 

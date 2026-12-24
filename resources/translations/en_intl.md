@@ -969,7 +969,7 @@ Barter
 Coil-Arc
 
 ## CARD_EXEC_EINSTEIN_NAME
-Time-Dilate
+Zweistein
 
 ## CARD_EXEC_PLANCK_NAME
 Quantum-Lock

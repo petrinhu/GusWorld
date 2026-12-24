@@ -25,5 +25,5 @@ A tradução de "empurra a próxima ação dele pra depois do próximo turno da 
 
 ## Pontas soltas
 
-- A chave `CARD_EXEC_EINSTEIN_NAME` resolve para **"Time-Dilate"**.
+- A chave `CARD_EXEC_EINSTEIN_NAME` resolve para **"Zweistein"**.
 - A frase pedagógica canônica do Time-Dilate narra só o caso inimigo; falta a variante para o caso aliado (`_EFEITOS-ESCOLHIDOS.md`, addendum AMB-02) — pendência de conteúdo, não de código.

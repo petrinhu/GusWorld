@@ -76,7 +76,7 @@ A porta soterrada tranca só esse atalho: a masmorra de oito níveis se entra pe
 
 Especificação completa da dungeon (os 8 níveis, a segunda entrada, o objeto no fundo): `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` (`D27`).
 
-\* A Selve Profunda também hospeda o **ritual do Núcleo Mandelbrot**, clímax do arco Jaci
+\* A Selve Profunda também hospeda o **ritual do Núcleo Kernbrot**, clímax do arco Jaci
 (`docs/narrative/deep/settings/08-selve-profunda.md` §4), posterior à Kola-SG3-12262 na mesma área
 (sequência fixada pelo líder, 05/09/2026, `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md`
 §7). **O ritual não consome slot de dungeon**: é cena de clímax de área, categoria definida em §4.2
@@ -310,7 +310,7 @@ números são Fibonacci, e essa é a razão da escolha, não coincidência: 21 +
 
 ## 4.2 Cenas de clímax de área — critério que as separa de dungeon de exploração (decisão do líder, 05/09/2026)
 
-Camada distinta das 13 dungeons (§4) e dos lugares secretos (§5): eventos ou espaços fixos de missão que hospedam **um** momento narrativo central, não uma sequência de salas navegáveis com puzzle/combate em série. Já nomeada em §6 como "espaços-interiores de missão"; esta seção fixa o critério que separa essa categoria de uma dungeon, e por que ela não entra no orçamento fechado de 13: resposta à contradição aparente entre o orçamento de 1 dungeon da Selve Profunda (§4) e o ritual do Núcleo Mandelbrot, clímax daquela área desde maio de 2026 (`docs/narrative/deep/settings/08-selve-profunda.md` §4).
+Camada distinta das 13 dungeons (§4) e dos lugares secretos (§5): eventos ou espaços fixos de missão que hospedam **um** momento narrativo central, não uma sequência de salas navegáveis com puzzle/combate em série. Já nomeada em §6 como "espaços-interiores de missão"; esta seção fixa o critério que separa essa categoria de uma dungeon, e por que ela não entra no orçamento fechado de 13: resposta à contradição aparente entre o orçamento de 1 dungeon da Selve Profunda (§4) e o ritual do Núcleo Kernbrot, clímax daquela área desde maio de 2026 (`docs/narrative/deep/settings/08-selve-profunda.md` §4).
 
 **Critério (decide qual das duas categorias um espaço novo é):**
 
@@ -320,11 +320,11 @@ Camada distinta das 13 dungeons (§4) e dos lugares secretos (§5): eventos ou e
 **Membros conhecidos desta categoria, hoje:**
 
 1. Os **20 interiores dos mestres do Codex** (§6, cada um com 1 puzzle + diálogo do Tavus-Eco).
-2. O **ritual do Núcleo Mandelbrot**, clímax do arco Jaci na Selve Profunda (`docs/narrative/deep/settings/08-selve-profunda.md` §4, "Climax na penetração ritual do Núcleo Mandelbrot"; sequência com a Kola-SG3-12262 fixada pelo líder em 05/09/2026, ver `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` §7). É um evento, não uma dungeon navegável: cabe no critério acima. Os finais se escolhem na arena da Cúpula Sterling, depois da última luta (decisão do líder de 23/12/2026; §11).
+2. O **ritual do Núcleo Kernbrot**, clímax do arco Jaci na Selve Profunda (`docs/narrative/deep/settings/08-selve-profunda.md` §4, "Climax na penetração ritual do Núcleo Kernbrot"; sequência com a Kola-SG3-12262 fixada pelo líder em 05/09/2026, ver `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` §7). É um evento, não uma dungeon navegável: cabe no critério acima. Os finais se escolhem na arena da Cúpula Sterling, depois da última luta (decisão do líder de 23/12/2026; §11).
 3. A **Caverna dos Perdidos** (Selve Sombria, reveal do Dante; `PLACES.md:91`) (triagem D66 de 22/12/2026, ratificada pelo líder em 22/12/2026).
 4. A **Biblioteca Cintilante** (Selve Profunda, parada de um beat só da cadeia da Kola, onde o disco de ouro é autenticado; só o primeiro dos 3 níveis abre ao jogador, e os dois de baixo seguem selados; `PLACES.md:127`) (decisão do C-level de 22/12/2026, ratificada pelo líder em 23/12/2026).
 
-**Efeito no orçamento:** nenhum membro desta categoria consome slot do total fechado de 13 dungeons do §4. A Selve Profunda mantém o orçamento de 1 dungeon (a Kola-SG3-12262) intacto mesmo hospedando também o ritual do Núcleo Mandelbrot: as duas coisas grandes da área não competem pelo mesmo slot porque só uma delas é dungeon.
+**Efeito no orçamento:** nenhum membro desta categoria consome slot do total fechado de 13 dungeons do §4. A Selve Profunda mantém o orçamento de 1 dungeon (a Kola-SG3-12262) intacto mesmo hospedando também o ritual do Núcleo Kernbrot: as duas coisas grandes da área não competem pelo mesmo slot porque só uma delas é dungeon.
 
 **Orçamento da dungeon de 8 níveis sob o Subsolo do Edifício Vance (`D27`):** é dungeon de exploração de verdade (level design sala-a-sala, não uma cena única) pelo critério acima, e está orçada em `Núcleo Metropolitano` na tabela do §4 — a mesma estrutura subterrânea dos Dutos Infernais, ligada por uma porta (nota após a tabela do §4). Especificação completa: `docs/design/dungeons/subsolo-vance-disco-de-ouro.md`.
 
@@ -357,7 +357,7 @@ Hubs populados (cheias) têm poucos/zero; os ermos concentram (Zona do Silêncio
 
 **Decisão do criador (2026-07-12):** cada um dos **20 mestres do Codex** (as 20 figuras históricas; Tusk é o capstone à parte) tem sua **área especial própria** (o Euler também, numa casa vazia de propósito, com um enigma e o eco, decisões do líder de 23/12/2026; a carta dele segue saindo da dungeon das vielas da Periferia, decisões do líder de 12/09/2026 e de 23/12/2026) — mas na **SUPERFÍCIE**, como **interior de casa / prédio / construção**, **NÃO bloqueante de passagem** (coerente com gdd §7.1). O jogador entra, resolve a missão/puzzle do mestre e, com o rádio do padre Landell já sintonizado no artefato, encontra o **Tavus-Eco** (o self compilado do mestre) e **ganha a carta** dele (cross-ref `technomagik.md` Tavus-Eco + AMB-24 + `MESTRES-TAVUS-ECO-ENCONTRO` + cartas especiais `cartas-technomagik.md`).
 
-- Camada **distinta** das 13 dungeons e dos lugares secretos: são espaços-interiores de missão, não dungeons de exploração — critério completo e segundo membro da categoria (o ritual do Núcleo Mandelbrot) em §4.2.
+- Camada **distinta** das 13 dungeons e dos lugares secretos: são espaços-interiores de missão, não dungeons de exploração — critério completo e segundo membro da categoria (o ritual do Núcleo Kernbrot) em §4.2.
 - **Custo:** MÉDIO no agregado (20 interiores), mas cada um é barato (interior + 1 puzzle + diálogo do Tavus-Eco); reusa moldura de puzzle e o mecanismo Tavus-Eco. Escala com o roster já desenhado.
 
 **Mapeamento TEMÁTICO POR CAMPO (criador, 2026-07-12):** cada área vira um "campus" de um campo — coerente, memorável e diegeticamente didático (o jogador aprende o campo pelo lugar). Os 10 mestres com lugar canônico seguem o canon; os 10 sem-lugar foram agrupados por campo. (Fonte da pesquisa de lugar: leitura do roster, 2026-07-12.)
@@ -369,7 +369,7 @@ Hubs populados (cheias) têm poucos/zero; os ermos concentram (Zona do Silêncio
 | **Ferrovelhos** — economia austríaca | Menger · Haineck · Mises · Bastiat | Menger = Mercado da Sucata Honesta (canon; nota PS-G5 2026-07-14: o Mercado é geograficamente a charneira Núcleo↔Periferia, `PLACES.md`, mas é tratado como parte do "campus Ferrovelhos" por tema; o ícone do interior do Menger fica na borda Ferrovelhos↔charneira); ordem espontânea emerge do mercado de sucata |
 | **Periferia** — cientistas-refugiados cooperativos | Tesla · Zweistein · Euler | Tesla e Zweistein morreram na Era 2: "refugiados Tesla/Zweistein" é como o bairro chama as oficinas que descendem das que acolheram os dois, donde vêm a memória e o artefato; o Zweistein foi expulso de um enclave administrativo, e o patrono do Tesla retirou o selo sem briga (deep de cada um); a Praça do Compilador é a âncora (F067, F068); o Euler entra pela missão das vielas, as sete pontes de um distrito de passarelas sem nome próprio (decisão do líder de 12/09/2026; nota R13 22/12/2026, a ratificar: transposição sem cidade real, como no deep do Euler) |
 | **Catedrais Neo-Sylvania** — ciência sagrada da Era 1 | Giordano Bruno · John Dee · Pythagoras · Newton | Bruno/Dee canon Era 1; Pythagoras Era 1; Newton = eco Catedral Atelaiá |
-| **Orla Recursiva** — geometria fractal | Kernbrot | canon (borda da Orla, Rio Verdor; eco Núcleo Mandelbrot na Selve Profunda) |
+| **Orla Recursiva** — geometria fractal | Kernbrot | canon (borda da Orla, Rio Verdor; eco Núcleo Kernbrot na Selve Profunda) |
 
 Notas: (a) 6 das 13 áreas hospedam os interiores (as demais não têm mestre — concentração temática, ok); (b) **flag de canon a resolver:** o roster trata "Periferia Industrial" = "Ferrovelhos" (glossário lore-bible), mas o mapa atual os separa — decidir depois se Ferrovelhos é sub-distrito da Periferia ou área própria; (c) o Núcleo (5), as Catedrais e os Ferrovelhos (4), e os Dutos e a Periferia (3) são densos de interiores, coerente com serem campi.
 

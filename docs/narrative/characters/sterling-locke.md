@@ -250,7 +250,7 @@ Envelopar a Selve Sombria em máquina virtual universal interpretada.
 
 ### Falha estrutural do GRE
 
-Sterling **subestima caos genuíno** (Pillar 2 final). O GRE assume que toda realidade é interpretável. Mas a Selve tem regiões de caos irredutível (Núcleo Mandelbrot, fronteira final). Esses não compilam em AST. Vão crashar a máquina virtual.
+Sterling **subestima caos genuíno** (Pillar 2 final). O GRE assume que toda realidade é interpretável. Mas a Selve tem regiões de caos irredutível (Núcleo Kernbrot, fronteira final). Esses não compilam em AST. Vão crashar a máquina virtual.
 
 Patch-Zero é o primeiro sintoma desse crash inevitável. Sterling lê como bug; é estrutural.
 

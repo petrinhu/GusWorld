@@ -31,7 +31,7 @@ A flora da Selve cumpre a sequência com obediência tão constante que os croni
 
 ### 2.3 Terreno Perlin
 
-A elevação topográfica da Selve não é caótica; é **ruído coerente determinístico seedable**, em três oitavas sobrepostas. A primeira oitava, de baixa frequência, define as cadeias montanhosas; a segunda, intermediária, os vales e platôs; a terceira, alta, a microtopografia de cada clareira. A fauna passiva (cervos-Mandelbrot, salamandras-Perlin) caminha exatamente pelo gradient do ruído, descendo o vetor de maior decaimento de elevação durante a noite, subindo no calor do meio-dia. Quem domina o cálculo vetorial prevê o movimento dos rebanhos com erro inferior a 8 metros.
+A elevação topográfica da Selve não é caótica; é **ruído coerente determinístico seedable**, em três oitavas sobrepostas. A primeira oitava, de baixa frequência, define as cadeias montanhosas; a segunda, intermediária, os vales e platôs; a terceira, alta, a microtopografia de cada clareira. A fauna passiva (cervos-Kernbrot, salamandras-Perlin) caminha exatamente pelo gradient do ruído, descendo o vetor de maior decaimento de elevação durante a noite, subindo no calor do meio-dia. Quem domina o cálculo vetorial prevê o movimento dos rebanhos com erro inferior a 8 metros.
 
 ### 2.4 Voronoi das clareiras
 
@@ -49,7 +49,7 @@ Cinco espécies-pedra da Orla e do Pântano, cada uma derivando seu padrão vis�
 
 Padrão de pelagem reproduz o conjunto de Mandelbrot literal em escala dorsal; a cada estação, o padrão **rotaciona** em incrementos de 8 graus, permitindo aos cronistas datar avistamentos por foto. Comportamento territorial em recursão de quatro níveis (cada matilha-mãe gera matilhas-filhas em até 3 gerações antes de dispersar). HP 21, dano 8, no exemplar saudável; o scan revela a iteração corrente. A raposa corrompida cai para HP 11 no Bestiário (`entries-fichas-bestiary.md` §5.2), fora da sequência, como a pelagem que não fecha em três iterações (`patch-zero-deep.md`).
 
-### 3.2 Coruja-Mandelbrot (*Strix iterata*)
+### 3.2 Coruja-Kernbrot (*Strix iterata*)
 
 A face é literalmente uma espiral fractal aninhada; ornitólogos da Era 2 levaram 13 anos para aceitar que o padrão não era ilusão de óptica, e sim biologia. O scan dos óculos táticos retorna a equação paramétrica da espiral facial como string legível em cyan, com erro inferior a 0,001 em parâmetro fractal. HP 13, dano 5, no exemplar saudável da Orla. O exemplar do Pântano de Markov, tocado pelo loop, sobe para HP 16 no Bestiário (`entries-fichas-bestiary.md` §5.2), fora da sequência: a mesma periodicidade sem base recursiva do piscar dele. Caça em silêncio total; sua presença é detectável apenas pelo padrão Perlin da brisa que ela perturba ao planar.
 
@@ -108,7 +108,7 @@ A matemática rígida da Selve carrega, embutidos no próprio tecido descritivo,
 
 **Árvores marco** distribuem-se pela Orla Recursiva em alturas escalonadas: 3, 5, 8, 13, 21 metros. Cada altura corresponde a uma idade canônica do bosque, e os cronistas usam essas árvores como marcadores de cartografia temporal. **Fauna em grupos numéricos recorrentes**: já abordada no bestiário (§3), mas é estrutural à ecologia da região, não decoração.
 
-**A escalada 3-5-7** aplica-se a marker biológico canônico: três indivíduos juvenis para raposa-fractal são unidade familiar mínima; cinco corujas-Mandelbrot adultas formam parlamento de caça; sete símios anciãos constituem conselho de bando-mãe. A escalada 3-5-7 não é coincidência; é o esqueleto cardinal das transições de fase ecológica da Selve.
+**A escalada 3-5-7** aplica-se a marker biológico canônico: três indivíduos juvenis para raposa-fractal são unidade familiar mínima; cinco corujas-Kernbrot adultas formam parlamento de caça; sete símios anciãos constituem conselho de bando-mãe. A escalada 3-5-7 não é coincidência; é o esqueleto cardinal das transições de fase ecológica da Selve.
 
 **A 47ª proposição** de Euclides (pitágoras, três por quatro por cinco) aplica-se literalmente em medições cronistas. Atelaiá Chevalier usou-a 21 vezes em seu catálogo, sempre nomeada in-world como "proposição da bandeja", em referência à bandeja de medição que os cronistas Era 2 levavam a campo. Hoje a expressão é coloquial: "puxa a bandeja" significa "mede direito antes de afirmar".
 

@@ -99,11 +99,11 @@ Cada mapa segue padrão fixo:
 
 ---
 
-### Mapa 2: Selve Sombria (Orla Recursiva + Pântano Markov + Núcleo Mandelbrot Externo)
+### Mapa 2: Selve Sombria (Orla Recursiva + Pântano Markov + Núcleo Kernbrot Externo)
 
-> *Visual:* traçado mais orgânico. Sem grid. Trilhas em padrão **L-system** visível (Gus desenhou explicitamente ramificações em ângulo de razão recorrente, 3 vezes recursivo). Pântano de Markov representado em malha estocástica (Gus rascunhou em lápis fraco: "nada aqui é determinístico em pequena escala, mas é em larga escala. é só esperar."). Núcleo Mandelbrot Externo: clareira com geometria sutilmente não-euclidiana (desenho falha de propósito; canto da página dobrado pra "encaixar"; piada visual diegética).
+> *Visual:* traçado mais orgânico. Sem grid. Trilhas em padrão **L-system** visível (Gus desenhou explicitamente ramificações em ângulo de razão recorrente, 3 vezes recursivo). Pântano de Markov representado em malha estocástica (Gus rascunhou em lápis fraco: "nada aqui é determinístico em pequena escala, mas é em larga escala. é só esperar."). Núcleo Kernbrot Externo: clareira com geometria sutilmente não-euclidiana (desenho falha de propósito; canto da página dobrado pra "encaixar"; piada visual diegética).
 
-**Topologia.** Floresta densa biolúmen ciano-verde (Orla); brejo com névoa probabilística (Pântano); clareira geometricamente impossível (Mandelbrot Externo). Gateway natural a partir do Anel Verde (Mapa 1).
+**Topologia.** Floresta densa biolúmen ciano-verde (Orla); brejo com névoa probabilística (Pântano); clareira geometricamente impossível (Kernbrot Externo). Gateway natural a partir do Anel Verde (Mapa 1).
 
 **Landmarks visíveis (5):**
 
@@ -111,22 +111,22 @@ Cada mapa segue padrão fixo:
 |---|---|---|---|---|
 | azul | **Orla Recursiva (entrada)** | Logo passado Anel Verde, fronteira leste cidade | cross-eras (Selve existe nas 3 eras) | [[02-selve-sombria|§2]] |
 | azul | **Trilha dos Pioneiros** | Caminho Era 2 marcado por mestres Asmódico/herboristas Pelicano Branco | Era 2 | Hugo Tirol cartografa em -42 e agora |
-| cinza | **Pântano de Markov** | Meio-caminho entre Orla e Núcleo Mandelbrot | cross-eras | [[02-selve-sombria|§2]] · gateway Tatauín Branca |
-| cinza | **Clareira do Mandelbrot Externo** | Profundidade Selve antes do Núcleo Interno | cross-eras | [[02-selve-sombria|§2]] · paisagem não-euclidiana suave |
+| cinza | **Pântano de Markov** | Meio-caminho entre Orla e Núcleo Kernbrot | cross-eras | [[02-selve-sombria|§2]] · gateway Tatauín Branca |
+| cinza | **Clareira do Kernbrot Externo** | Profundidade Selve antes do Núcleo Interno | cross-eras | [[02-selve-sombria|§2]] · paisagem não-euclidiana suave |
 | cinza | **Cripto-glifo da Anomalia Primeira** | Pedra basáltica em ponto profundo Trilha dos Pioneiros | Era 1 (~-820) | [[lore-bible|§13]] · "o limite que escolheu falar" · foreshadow Patch-Zero ancestral |
 
 **Landmarks ocultos (Knowledge alta) (1):**
 
 | Pin | Landmark | Trigger | Cross-ref |
 |---|---|---|---|
-| "?" laranja | **Acesso lateral ao Núcleo Mandelbrot Interno** | Knowledge alta + arco Jaci completo + decifração cripto-glífica Hugo Tirol | gate ato 3 / climax · [[entries-docs-descobriveis|doc 15]] |
+| "?" laranja | **Acesso lateral ao Núcleo Kernbrot Interno** | Knowledge alta + arco Jaci completo + decifração cripto-glífica Hugo Tirol | gate ato 3 / climax · [[entries-docs-descobriveis|doc 15]] |
 
 **Rotas canônicas Gus:**
 
 - Anel Verde → Orla Recursiva (arco Jaci, ato 2).
 - Orla → Pântano (mid ato 2, Tatauín Branca aliada).
-- Pântano → Mandelbrot Externo (late ato 2).
-- Mandelbrot Externo → Núcleo Interno (ato 3, climax Patch-Zero).
+- Pântano → Kernbrot Externo (late ato 2).
+- Kernbrot Externo → Núcleo Interno (ato 3, climax Patch-Zero).
 
 **Anotações Gus (margem):**
 
@@ -367,11 +367,11 @@ Cada mapa segue padrão fixo:
 
 ---
 
-### Mapa 8: Selve Profunda (Pelicano Branco + Núcleo Mandelbrot Interno)
+### Mapa 8: Selve Profunda (Pelicano Branco + Núcleo Kernbrot Interno)
 
-> *Visual:* página mais densa cross-temporal. Gus usou múltiplas camadas (sticky-notes coladas em sobreposição: vilarejo no centro, Câmara Neo-Sylvania ao norte, Núcleo Mandelbrot Interno ao sul/sudoeste com geometria desenhada deliberadamente errada; Gus reconhece e aceita o erro como dado). Margem: "aqui as 3 eras estão todas vivas simultaneamente. é o único setting onde Era 1 não é ruína."
+> *Visual:* página mais densa cross-temporal. Gus usou múltiplas camadas (sticky-notes coladas em sobreposição: vilarejo no centro, Câmara Neo-Sylvania ao norte, Núcleo Kernbrot Interno ao sul/sudoeste com geometria desenhada deliberadamente errada; Gus reconhece e aceita o erro como dado). Margem: "aqui as 3 eras estão todas vivas simultaneamente. é o único setting onde Era 1 não é ruína."
 
-**Topologia.** Vilarejo do Pelicano Branco (sub-comunidades em ferradura ao redor da praça central) + fronteira-Selve Profunda + Núcleo Mandelbrot Interno (gateway acesso climax Patch-Zero).
+**Topologia.** Vilarejo do Pelicano Branco (sub-comunidades em ferradura ao redor da praça central) + fronteira-Selve Profunda + Núcleo Kernbrot Interno (gateway acesso climax Patch-Zero).
 
 **Landmarks visíveis (5):**
 
@@ -387,7 +387,7 @@ Cada mapa segue padrão fixo:
 
 | Pin | Landmark | Trigger | Cross-ref |
 |---|---|---|---|
-| "?" laranja | **Núcleo Mandelbrot Interno (epicentro Patch-Zero)** | Knowledge alta + arco Jaci completo + decifração doc 15 | climax ato 3 · selagem Patch-Zero |
+| "?" laranja | **Núcleo Kernbrot Interno (epicentro Patch-Zero)** | Knowledge alta + arco Jaci completo + decifração doc 15 | climax ato 3 · selagem Patch-Zero |
 | "?" laranja | **Coordenadas parciais Catedral-Mãe (Era 1, lacrada por dentro -750)** | Knowledge Ouro + doc 15 ([[entries-docs-descobriveis|doc 15]]) + cruzamento cripto-glifo Hugo Tirol no painel norte da Câmara | gate Ouro ending · localização incompleta |
 
 **Rotas Gus:**
@@ -395,7 +395,7 @@ Cada mapa segue padrão fixo:
 - Pântano de Markov (Mapa 2) → fronteira Selve Profunda.
 - Vilarejo do Pelicano Branco → Câmara Neo-Sylvania (sub-quest cripto-glífica Knowledge média).
 - Vilarejo → estação retransmissora Sterling (detecção EM Cauã, sub-quest Knowledge alta).
-- Selve Profunda → Núcleo Mandelbrot Interno (climax ato 3, Patch-Zero selagem).
+- Selve Profunda → Núcleo Kernbrot Interno (climax ato 3, Patch-Zero selagem).
 
 **Anotações Gus (margem):**
 
@@ -527,7 +527,7 @@ Datas in-world (calendário Era 2, 12 meses 30-31 dias; ano 0 = presente do jogo
 | 46 | -5 | **Dante (8 anos) recrutado por Diretor Cassiano Vorto da FIR.** Inicialmente "aprendizado técnico subsidiado". Sterling supervisiona à distância. | Knowledge Ouro pós-catalyst Dante destrava memória double-layer. | Aliciamento canônico Dante. Mantido oculto. | Mapa 6 (Oficina Alencar). |
 | 47 | -4 | **Cauã (9 anos) começa liderar grupo informal de runners juvenis Dutos Infernais.** | Hosvaldo Pinhão contextualiza arco Cauã. | Comunidade canônica Dutos consolida. | Mapa 4 (QG Runners). |
 | 48 | -4 | Departamento de Contenção Sterling Corp criado. Diretora: **Octávia Penedo**. | Doc 14 cita Octávia. | Departamento que vai falhar com Patch-Zero. | Mapa 1 (Cúpula Sterling Knowledge alta). |
-| 49 | -3 | **Sterling Corp localiza bug primordial Patch-Zero** em região profunda Núcleo Mandelbrot Interno. Captura tentada via expedição armada. Falha inicial: 4 técnicos contaminados, isolados em ala hermética. Amostra parcial trazida ao Departamento de Contenção em GusWorld City. | Doc 14 confirma vetor 2 ([[lore-bible]] §8.2). | Vetor 2 Patch-Zero. | Mapa 8 (Núcleo Mandelbrot Externo/Interno). |
+| 49 | -3 | **Sterling Corp localiza bug primordial Patch-Zero** em região profunda Núcleo Kernbrot Interno. Captura tentada via expedição armada. Falha inicial: 4 técnicos contaminados, isolados em ala hermética. Amostra parcial trazida ao Departamento de Contenção em GusWorld City. | Doc 14 confirma vetor 2 ([[lore-bible]] §8.2). | Vetor 2 Patch-Zero. | Mapa 8 (Núcleo Kernbrot Externo/Interno). |
 | 50 | -3 | **Catedral Menor de São Vargas saqueada por Sterling Corp.** Mestre-Hierofante Velhusto resiste em sessão fechada. Em público, quem se opõe são **Mestre Ardenia Falke** e **Mestre Cândido Rui**, que desaparecem ("transferidos pra Heliópolis-Nova"). Velhusto cala publicamente. | Velhusto narra arco Bento Knowledge alta. | Wound institucional Ordem Recursiva. | Mapa 3. |
 | 51 | -2 | Laboratório Sterling em Polis-Vermelha captura outra amostra do Patch-Zero: a mesma entidade, em outro corpo. Importa para GusWorld City. Cross-contamination em transporte. | Doc 14. | Vetor 3 ([[lore-bible]] §8.2). | Mapa 9 (Polis-Vermelha). |
 | 52 | -2 | **Polis-Vermelha cai.** Infecção massiva em 3 semanas. Sterling Corp impõe quarentena. Underground residual transmite fragmentos. | Doc 11 ([[entries-docs-descobriveis|pichações Polis-Vermelha]]) arco Linda. | Lição visível canônica. A quarentena conta como o primeiro escape do Patch-Zero. Linda começa captar transmissões fragmentadas rádio analógica. | Mapa 9 + Mapa 7 (transmissões fragmentadas Polis-Vermelha rádio Linda). |
@@ -554,7 +554,7 @@ Cada beat de [[arco-principal]] = 1 entry timeline obrigatório. Auto-fill confo
 | 64 | Dia ~100-130 | **B.5, Ten (転): Reviravolta (arcos companion 4-6)** | Três arcos restantes. Knowledge ~70%. Ao fim deste beat, os encontros 1 e 2 do Patch-Zero Canal 3 já aconteceram nos arcos Bento e Jaci, na ordem em que o jogador os fez. Catedral Menor de Atelaiá contaminada novamente; Bento enfrenta o eco dos mestres pró-Sterling mortos em -0.5. | Mapas restantes. |
 | 65 | Dia ~135 | **B.6, Catalyst Dante (reveal traidor ato 3 entrada)** | Convergência companions. Dante reveal + mini-boss. Stats Gus degradados. | Mapa 6 (oficina Alencar, confronto). |
 | 66 | Dia ~140 | **B.7, Ketsu (結): Conclusão Fase 1 climax (Rede Distribuída Sterling)** | Boss Sterling Fase 1. Patch-Zero Canal 3 encontro 3. | Mapa 1 (Cúpula Sterling). |
-| 67 | Dia ~145 | **B.8, Ketsu Fase 2 + Selagem Patch-Zero** | Locke Core (climax). Selagem Patch-Zero (4 linguagens em sincronia). Ending Bronze/Prata/Ouro. | Mapas 1 + 8 (Núcleo Mandelbrot Interno). |
+| 67 | Dia ~145 | **B.8, Ketsu Fase 2 + Selagem Patch-Zero** | Locke Core (climax). Selagem Patch-Zero (4 linguagens em sincronia). Ending Bronze/Prata/Ouro. | Mapas 1 + 8 (Núcleo Kernbrot Interno). |
 
 ---
 

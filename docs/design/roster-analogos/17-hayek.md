@@ -25,7 +25,7 @@
 
 ## 2. Identidade GusWorld
 
-- **Nome no jogo:** Hayek.
+- **Nome no jogo:** Haineck.
 - **Era/lugar:** Era 2 (Era do Compilador), a era técnica, mesmo período de circulação de Faraday, Maxwell, Tesla e Volta. Não é uma das Famílias-Pilastra, é uma figura ADICIONAL que não contradiz a timeline existente.
 - **Origem tecida na história própria:** um teórico errante que circula pelos entrepostos, feiras técnicas e guildas artesãs da Era 2, sem cargo, sem exército, sem trono, apenas observando. Não decreta a ordem que vê, ele a DOCUMENTA: percebe que as trocas livres entre artesãos independentes, guildas rivais e as Famílias-Pilastra emergentes produzem, sozinhas, uma coordenação mais eficiente e mais resiliente do que qualquer tentativa anterior de um só senhor decidir tudo pra todos. Escreve isso num tratado que sobrevive, fragmentado, até o presente do jogo.
 - **Papel:** o teórico da ordem espontânea. É a figura que dá NOME e ARGUMENTO ao padrão que a Era 2 já vivia sem saber explicar: por que uma rede de trocas livres funciona melhor do que um comando único. O tratado dele é encontrado hoje como um manuscrito raro e citado por facções da boa evolução como fundamento intelectual.

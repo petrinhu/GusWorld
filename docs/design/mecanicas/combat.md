@@ -492,7 +492,7 @@ Desenho do CTO ratificado pelo líder (`docs/decisoes-do-lider.md`, entrada de 2
 
 Casos com o campo:
 
-- **Zumbi-elite do Pântano de Markov (Coruja-Mandelbrot):** `{Family(Sônico), DebuffOnly}`. Bloqueia os debuffs de origem Sônico, entre eles o `SigKill` (`cartas-technomagik.md` §5.7), o Disrupt e o Silence.
+- **Zumbi-elite do Pântano de Markov (Coruja-Kernbrot):** `{Family(Sônico), DebuffOnly}`. Bloqueia os debuffs de origem Sônico, entre eles o `SigKill` (`cartas-technomagik.md` §5.7), o Disrupt e o Silence.
 - **Fibortorrinco-Zeckendorf:** `{AllCardStatus}`, sem polaridade: imune a todo status aplicado por carta (decisão do líder de 06/09/2026, `entries-fichas-bestiary.md` §5.5).
 - Nos dois casos a imunidade é só de aplicação, nunca de dano: o dano Sônico no zumbi-elite é Neutro, o dano no Fibortorrinco-Zeckendorf segue a roda (§6), e nenhuma das duas entradas usa o tier `Imune` (`multFraqueza = 0.0`).
 
@@ -1061,7 +1061,7 @@ public readonly record struct StatusImmunityEntry(
 
 // dentro do registro conceitual do inimigo (EnemyTemplate, §20), só este campo:
 IReadOnlyList<StatusImmunityEntry> status_immunity = [];   // vazio por padrão: não bloqueia nada
-// zumbi-elite do Pântano de Markov (Coruja-Mandelbrot): [ (Family, Sonico, DebuffOnly) ]
+// zumbi-elite do Pântano de Markov (Coruja-Kernbrot): [ (Family, Sonico, DebuffOnly) ]
 // Fibortorrinco-Zeckendorf:                             [ (AllCardStatus, null, null) ]
 
 // NOTA (2026-06-22, M5-DMG): o snippet abaixo é a forma C# ANTIGA do protótipo (morre no M8).

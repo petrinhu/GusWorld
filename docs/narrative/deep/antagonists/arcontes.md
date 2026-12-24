@@ -181,7 +181,7 @@ Os tiers são os de `docs/design/mundo-topologia.md` §2 (tabela, linhas 19 a 26
 | Selve Sombria | 4 | SE-1 Athoth (presença) | fauna: o rosto de ovelha |
 | Catedrais Neo-Sylvania | 4 | OF-1 Yaldabaoth (já vaga, `demiurgo.md` §4), SE-6 Adonin (presença) | liturgia repetida: o macaco que imita |
 | Montadora Confluência | 4 | OF-3 Sabaoth (combate) | ferro, fábrica e guerra: Marte |
-| Selve Profunda | 5 | SE-4 Yao (presença) | a serpente de sete cabeças. Convive com o ritual do Núcleo Mandelbrot sem vínculo escrito (ponta P25) |
+| Selve Profunda | 5 | SE-4 Yao (presença) | a serpente de sete cabeças. Convive com o ritual do Núcleo Kernbrot sem vínculo escrito (ponta P25) |
 | Área faraday | especial | nenhum | por desenho: presença aqui seria sinal de pista num enigma (GW-38) |
 
 **Conta por área:** nenhuma área passa de dois encaixes. Dutos Infernais, Catedrais Neo-Sylvania e Distritos Inferiores chegam a dois, sendo o de Distritos a exceção de contagem da seção 6.3.

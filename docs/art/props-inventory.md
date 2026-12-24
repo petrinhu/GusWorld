@@ -21,7 +21,7 @@ conceito** — distinto dos sprites de jogo direcionais (esses estão em
 | Pasta | Qtd | O que é |
 |---|---|---|
 | `flora/` | 6 | plantas fractais: carvalho recursão, eucalipto fractal, girassol sombrio, samambaia L-system, erva de pedra, acaceiro tronco vermelho |
-| `fauna/` | 6 | criaturas matemáticas: coruja Mandelbrot, raposa fractal, salamandra Perlin, tartaruga Voronoi, símio Fibonacci, fungo relógio |
+| `fauna/` | 6 | criaturas matemáticas: coruja Kernbrot, raposa fractal, salamandra Perlin, tartaruga Voronoi, símio Fibonacci, fungo relógio |
 | `architecture/` | 9 | colunas Boróstoma/Janor/quebrada, ashlar stones, pavimento tesselado, mármore São Vargas, catedral mãe, boca da funda (+detail) |
 | `consumables/` | 7 | comida/poção: bolo de bit, café de neurônio, feijão computacional, pão de engrenagem, sopa 7 raízes, semente relíquia, ampola |
 | `runic_cards/` | 5 | as 5 cartas-família: electric, sonic, biochemical, cryptographic, kinetic |

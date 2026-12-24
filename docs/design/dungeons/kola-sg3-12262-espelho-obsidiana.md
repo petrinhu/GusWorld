@@ -242,15 +242,15 @@ líder já registradas, e a 1 fechou em 06/09 (triagem D66 de 22/12/2026, a rati
 
 ---
 
-## 7. Sequência com o clímax do Núcleo Mandelbrot (resolvido pelo líder, 05/09/2026)
+## 7. Sequência com o clímax do Núcleo Kernbrot (resolvido pelo líder, 05/09/2026)
 
 **Achado desta fatia (29/08/2026):** `docs/narrative/deep/settings/08-selve-profunda.md`, revisado
 em 19/05/2026 e marcado "não modificar sem aprovação do criador supremo", já descreve o clímax do
-Ato 3 da Selve Profunda como a penetração ritual do **Núcleo Mandelbrot** por Mariana, Jaci e Gus,
+Ato 3 da Selve Profunda como a penetração ritual do **Núcleo Kernbrot** por Mariana, Jaci e Gus,
 com a decisão de ending tomada em uma de três rotas (Bronze/Prata/Ouro; ver também `PLACES.md:96`,
-"Núcleo Mandelbrot Interno"). Essa cena não menciona a Kola-SG3-12262, o espelho de obsidiana, nem
+"Núcleo Kernbrot Interno"). Essa cena não menciona a Kola-SG3-12262, o espelho de obsidiana, nem
 qualquer elemento desta dungeon. Nenhum dos dois documentos de apuração de 29/08/2026
-(captura-bruta ou conferência de canon) cita `08-selve-profunda.md` ou o Núcleo Mandelbrot em
+(captura-bruta ou conferência de canon) cita `08-selve-profunda.md` ou o Núcleo Kernbrot em
 nenhum momento — a conferência de canon checou orçamento de dungeons, geografia, personagens e
 cortes, mas não cruzou com o clímax já canonizado desta mesma área. `mundo-topologia.md:63` (triagem D66 de 22/12/2026, a ratificar) orça
 exatamente **uma** dungeon para a Selve Profunda, e este documento a preenche com a Kola-SG3-12262;
@@ -258,13 +258,13 @@ exatamente **uma** dungeon para a Selve Profunda, e este documento a preenche co
 com outro elenco e outro mecanismo.
 
 **Decisão do líder, 05/09/2026, por `AskUserQuestion`: os dois climaxes são sequência, e a
-Kola-SG3-12262 vem ANTES do ritual do Núcleo Mandelbrot.** Nenhum dos dois substitui o outro; são
+Kola-SG3-12262 vem ANTES do ritual do Núcleo Kernbrot.** Nenhum dos dois substitui o outro; são
 dois eventos jogáveis distintos, na mesma área, em ordem fixa. Esta decisão está registrada como
 canon nos dois documentos: aqui, e em `docs/narrative/deep/settings/08-selve-profunda.md` (nota de
 sequência ao final daquele documento, que não altera mais nada do texto já aprovado em 19/05/2026).
 
 **Consequência resolvida pelo líder em 05/09/2026, por `AskUserQuestion`:** o ritual do Núcleo
-Mandelbrot **não conta contra o total de 13 dungeons**. Ele é cena de clímax de área, categoria que
+Kernbrot **não conta contra o total de 13 dungeons**. Ele é cena de clímax de área, categoria que
 `docs/design/mundo-topologia.md` já reservava para os interiores de missão (secão 6 daquele
 documento) e que agora tem critério explícito e um segundo membro (secão 4.2 daquele documento): o
 jogador vive um evento central, o ritual, não navega uma sequência de salas com desafios em série,
@@ -311,7 +311,7 @@ Este documento fecha o `D21`. Trabalho seguinte, cada um seu próprio átomo:
 - `D30` (propagação a `CHARS.md`, `sinopse.md`, `docs/design/technomagik.md`,
   `docs/narrative/arco-principal.md`, este no `D51` desde 06/09/2026).
 - Redação em prosa final de qualquer beat desta cadeia: `narrative-writer`, só depois de as
-  especificações técnicas acima existirem; a sequência com o clímax do Núcleo Mandelbrot já está
+  especificações técnicas acima existirem; a sequência com o clímax do Núcleo Kernbrot já está
   resolvida (secão 7), o orçamento de dungeons da Selve Profunda fechou em 05/09 (secão 7;
   mundo-topologia §4.2), e a `D27` está orçada no Núcleo desde 06/09 (mundo-topologia §4), sem
   bloqueio de orçamento sobre a redação (triagem D66 de 22/12/2026, a ratificar).

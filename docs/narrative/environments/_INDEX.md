@@ -21,13 +21,13 @@ Cada doc segue template fixo (10 seções, padrão estável cross-settings). Pla
 | # | Setting | Era predominante | Ato | Companion home | Status |
 |---|---|---|---|---|---|
 | 01 | [[01-cidade-cyber-gotica|GusWorld City (Núcleo Metropolitano + cross-distritos)]] | Era 3 (sobre ruínas Era 1+2) | Ato 1 (hub persistente todos atos) | [[gus]] | **DONE** |
-| 02 | [[02-selve-sombria|Selve Sombria (Orla Recursiva + Pântano Markov + Núcleo Mandelbrot)]] | Cross-eras (existe nas 3) | Ato 1-3 (cross-act) | n/a (cross-companion; [[jaci-proxy]] em Selve Profunda) | **DONE** |
+| 02 | [[02-selve-sombria|Selve Sombria (Orla Recursiva + Pântano Markov + Núcleo Kernbrot)]] | Cross-eras (existe nas 3) | Ato 1-3 (cross-act) | n/a (cross-companion; [[jaci-proxy]] em Selve Profunda) | **DONE** |
 | 03 | [[03-catedrais-neo-sylvania|Catedrais Neo-Sylvania (Nave + Biblioteca + Capela do Sino Asmódico)]] | Era 1 (estrutura) + Era 2 (Ordem) | Ato 2 (arco Bento) | [[bento-requiem]] | **DONE** |
 | 04 | [[04-dutos-infernais|Dutos Infernais (Turbinas + Posto FIR + QG Runners + Pilar Era 1)]] | Era 1 + Era 2 (infra) + Era 3 (reconfig Sterling) | Ato 2 (arco Cauã) | [[caua-volt]] | **DONE** |
 | 05 | [[05-setor-mirage|Setor Mirage (Praça do Olho + Caleidoscópio + Catacumbas Cult)]] | Era 3 (predominante) sobre vestígios Era 2 | Ato 2 (arco Iara) | [[iara-lumen]] | **DONE** |
 | 06 | [[06-periferia|Periferia (Oficinas C-Arcane + Subestação 11 + Quintal Penkin)]] | Era 2 (oficinas) + Era 3 (FIR vassalo) | Ato 2 (arco Dante, foreshadow traidor) | [[dante-grid]] | **DONE** |
 | 07 | [[07-zona-do-silencio|Zona do Silêncio]] | Era 2 (antenas) sob abandono Era 3, sobre câmaras Era 1 | Ato 2 (arco Linda) | [[linda-siren]] | **DONE** |
-| 08 | [[08-selve-profunda|Selve Profunda (Pelicano Branco + Núcleo Mandelbrot)]] | Cross-temporal (3 eras densas) | Ato 2 (arco Jaci) + fim da viagem do Ato 3 (última masmorra) | [[jaci-proxy]] | **DONE** |
+| 08 | [[08-selve-profunda|Selve Profunda (Pelicano Branco + Núcleo Kernbrot)]] | Cross-temporal (3 eras densas) | Ato 2 (arco Jaci) + fim da viagem do Ato 3 (última masmorra) | [[jaci-proxy]] | **DONE** |
 
 **Última luta do ato 3 (Cúpula Sterling e Catedrais de Silício, no Núcleo Metropolitano):** a arena da Cúpula vira floresta, as duas lutas seguidas acontecem nela, a do Sterling em chão de cidade e a do Patch-Zero em chão de floresta, e os finais se escolhem ali, depois da luta; o lugar ganha texto de ambiente (decisão do líder de 23/12/2026). As três rotas dos finais passam a esse texto, como a cara de cada saída da arena (decisão do líder de 23/12/2026); até ele existir, ficam descritas em [[08-selve-profunda]] §7. A forma desse texto, variação operacional do setting 01 ou doc próprio anexo, segue a decidir (mesmas coordenadas urbanas, **2 zonas opostas** [[pillars]] §Pillar 5 tabela).
 

@@ -146,7 +146,7 @@ Ecossistema sobrevivente da Era 1. Auto-organizado em padrões matemáticos. Hos
 |---|---|---|---|---|
 | 1 | **Orla Recursiva** | L-systems, ramificação fractal | Floresta densa, biolúmen verde-ciano, copa cerrada | Tutorial / primeira incursão |
 | 2 | **Pântano de Markov** | Cadeias estocásticas, transições probabilísticas | Brejo, névoa, criaturas que mudam estado | Meio-jogo, primeiros bosses-vírus |
-| 3 | **Núcleo Mandelbrot** | Fractais aninhados infinitos | Clareira geometricamente impossível, paisagem não-euclidiana suave | Climax-âncora do Patch-Zero |
+| 3 | **Núcleo Kernbrot** | Fractais aninhados infinitos | Clareira geometricamente impossível, paisagem não-euclidiana suave | Climax-âncora do Patch-Zero |
 
 Jaci nasceu numa aldeia da fronteira-Selve (vilarejo do Pelicano Branco, EE-14 em `comic-reliefs/homenagens-diegeticas.md`). Ela navega esses três terrenos como quem caminha em casa.
 
@@ -325,7 +325,7 @@ A coexistência dos dois aspectos é deliberada. Patch-Zero não é "monstro" ne
 
 Patch-Zero não foi criado por uma fonte só. Quatro vetores convergiram:
 
-1. **Bug primordial do Sistema**: emergiu na Selve Sombria sozinho, antes de Sterling. Era pequeno, contido em uma região do Núcleo Mandelbrot Interno. Pré-existente.
+1. **Bug primordial do Sistema**: emergiu na Selve Sombria sozinho, antes de Sterling. Era pequeno, contido em uma região do Núcleo Kernbrot Interno. Pré-existente.
 2. **Captura corporativa**: Sterling Corp localizou o bug e **tentou domesticar** em laboratório. Quis transformá-lo em arma proprietária, para soltar em redes inimigas e derrubar a concorrência. Falhou em conter.
 3. **Amostra importada**: laboratórios Sterling Corp em uma cidade-irmã (ver §9) capturaram amostra adicional e enviaram para a sede. Cross-contamination.
 4. **Escape**: Patch-Zero escapou do laboratório central três meses antes do jogo. Agora se propaga sozinho. Foge do controle de Sterling e do controle de qualquer um.
@@ -358,7 +358,7 @@ Em três encontros obrigatórios (o 1º no primeiro arco que o jogador fizer ent
 
 - Trégua falsa ("eu te ajudo a derrotar Sterling se você me liberta na rede").
 - Provocação filosófica ("você é igual a ele, gus. ambos otimizam. apenas em direções opostas.").
-- Negociação aparente ("eu posso te dar acesso ao núcleo mandelbrot. basta deixar uma janela aberta.").
+- Negociação aparente ("eu posso te dar acesso ao núcleo kernbrot. basta deixar uma janela aberta.").
 
 Gus pode aceitar, recusar, negociar. **Todas as opções têm consequência mas nenhuma é "boa"**: Patch-Zero mente sobre uma porcentagem variável das próprias afirmações.
 

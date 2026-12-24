@@ -49,7 +49,7 @@ Patch-Zero não foi criado por uma fonte só. Quatro vetores convergiram. Cada u
 
 ### Vetor 1: Bug primordial do Sistema
 
-Pré-existente. Patch-Zero (em estado embrionário) **já existia na Selve Sombria antes do início do jogo, antes de Sterling, antes da Era 3**. Era pequeno. Contido a uma região profunda do Núcleo Mandelbrot Interno.
+Pré-existente. Patch-Zero (em estado embrionário) **já existia na Selve Sombria antes do início do jogo, antes de Sterling, antes da Era 3**. Era pequeno. Contido a uma região profunda do Núcleo Kernbrot Interno.
 
 In-world hipótese arqueológica: Patch-Zero pode ser **resíduo da queda de Neo-Sylvania**. Algo que a civilização anterior produziu (intencional ou acidentalmente) e que sobreviveu encapsulado por séculos. Nunca confirmado.
 
@@ -141,7 +141,7 @@ Zonas infectadas têm, misturado ao soundscape diegético, um **ruído baixo que
   - "... abram ... abram ... abram ..."
 - **Frequência:** baixa, contínua. Player com fone percebe melhor que com auto-falante (sutileza de design sonoro).
 - **Par visual (decisão do líder de 23/12/2026):** o próprio ruído tem par na tela, tão discreto quanto o som e sempre ligado (`docs/design/pillars.md`, Pillar 4, "Som que informa"). O par aparece só quando o ruído toca, nas mesmas condições dele (o sussurro condicional do Dante, abaixo, só com o Dante na party), nunca forma frase inteira, não diz de onde o som vem e nunca fica mais legível que o próprio som. A forma (onda, ícone ou texto curto) fica com o `art-director` e o `audio-designer-composer`, e quem a desenha é o GlintFx.
-- **Sussurro condicional, Dante em zona infectada (F126).** Quando Dante está fisicamente presente na party e atravessa zona infectada por Patch-Zero (Selve Profunda arco Jaci, catedral contaminada durante arco Bento, Núcleo Mandelbrot externo), um sussurro adicional se sobrepõe ao soundscape. Frase fragmentada, em texto curto e apagado na tela, sobre o ruído que lembra sussurro em volume baixíssimo (somente perceptível com fone + atenção), sem voz: "*ele não compila ... interpretam por ele ... ele pertence ao outro.*" Inaudível em qualquer outra composição de party na mesma zona. Patch-Zero reconhece Dante como vetor antes do player. Registrado no Diário como "anomalia" não-explícita (entry curta, sem identificar o referente). Knowledge alta cruza retroativamente após reveal climax Etapa 1.
+- **Sussurro condicional, Dante em zona infectada (F126).** Quando Dante está fisicamente presente na party e atravessa zona infectada por Patch-Zero (Selve Profunda arco Jaci, catedral contaminada durante arco Bento, Núcleo Kernbrot externo), um sussurro adicional se sobrepõe ao soundscape. Frase fragmentada, em texto curto e apagado na tela, sobre o ruído que lembra sussurro em volume baixíssimo (somente perceptível com fone + atenção), sem voz: "*ele não compila ... interpretam por ele ... ele pertence ao outro.*" Inaudível em qualquer outra composição de party na mesma zona. Patch-Zero reconhece Dante como vetor antes do player. Registrado no Diário como "anomalia" não-explícita (entry curta, sem identificar o referente). Knowledge alta cruza retroativamente após reveal climax Etapa 1.
 
 ### Canal 3: Persona dialogável em boss arenas
 
@@ -288,7 +288,7 @@ em gusworld decidimos.
 ### Shader glitch ambient
 
 - Toggle por flag de capítulo. Aumenta intensidade conforme progressão.
-- Zonas afetadas: Núcleo Mandelbrot inteiro (sempre); Catedrais Neo-Sylvania durante e após arco Bento (parcial); cidade após 75% (Pillar 5: hub evolui visualmente).
+- Zonas afetadas: Núcleo Kernbrot inteiro (sempre); Catedrais Neo-Sylvania durante e após arco Bento (parcial); cidade após 75% (Pillar 5: hub evolui visualmente).
 
 ### Entry fantasma no Diário
 

@@ -343,7 +343,7 @@ Não tem porta-voz oficial. Tem aldeias humanas na fronteira (vilarejo do Pelica
 - **Anciões-tradutores:** humanos idosos das aldeias que sabem ler Selve.
 - **Sem hierarquia formal.** Reputação ganha por contribuição prática.
 - **Conhecimento herdado:** sementes-relíquia preservadas em bancos clandestinos (cooperação parcial com Ordem Recursiva; alguns bancos são em catedrais Neo-Sylvania).
-- **Fauna como vetor de comunicação:** alguns animais carregam padrões reconhecíveis (raposa-fractal, coruja-Mandelbrot, etc.); aldeias leem os comportamentos.
+- **Fauna como vetor de comunicação:** alguns animais carregam padrões reconhecíveis (raposa-fractal, coruja-Kernbrot, etc.); aldeias leem os comportamentos.
 
 ### Figura central
 

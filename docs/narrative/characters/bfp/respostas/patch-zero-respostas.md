@@ -596,7 +596,7 @@ Em ordem de importância para o enredo e para o leitor. Ordem de autoridade usad
 
 18. **O laboratório: quanto tempo e onde.**
     - Ficha:60: "quase três anos consecutivos"; deep:55: "três turnos contínuos durante seis anos".
-    - Lugar: deep:55 ("níveis subterrâneos da Cúpula Sterling, especificamente nos andares menos três e menos cinco") e doc 14 ("contenção K-7") contra environments/08-selve-profunda.md:111 (a "Câmara K-7" fica "aproximadamente cinco quilômetros a leste do Núcleo Mandelbrot Interno"), sinopse:119 e :227 ("Core-Synth Bio-Tech") e timeline.md:177 ("Departamento de Contenção em GusWorld City").
+    - Lugar: deep:55 ("níveis subterrâneos da Cúpula Sterling, especificamente nos andares menos três e menos cinco") e doc 14 ("contenção K-7") contra environments/08-selve-profunda.md:111 (a "Câmara K-7" fica "aproximadamente cinco quilômetros a leste do Núcleo Kernbrot Interno"), sinopse:119 e :227 ("Core-Synth Bio-Tech") e timeline.md:177 ("Departamento de Contenção em GusWorld City").
     - Usado: não sustentou nota nem delimitou a janela.
     - Resolução: decidido pelo C-level em 22/12/2026 (PZ-18): o estudo durou quase três anos, de -3 a -0.25, em três turnos; o laboratório e a contenção K-7 ficam nos andares menos três e menos cinco da Cúpula, a "Câmara K-7" da Selve Profunda é o afloramento do vetor quatro, que a Contenção cercou com o mesmo código, e a equipe veio da extinta Core-Synth.
 

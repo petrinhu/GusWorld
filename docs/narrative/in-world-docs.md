@@ -306,7 +306,7 @@ Que a próxima geração escute o fungo melhor que a minha.
 [à margem, em outra letra e tinta mais nova: Lia. Solano.]
 ```
 
-**Subtexto:** o "lugar onde a floresta se esquece" é referência ao Núcleo Mandelbrot / Patch-Zero antigo. Pelicano Branco sempre soube. Soraia escreveu o fragmento 47 em -45 sem nomes; "Lia" e "Solano", na margem, são da letra da Mariana, que completou a profecia por luto depois das mortes de -8, e o jogo nunca diz se a Soraia previu ou se a neta encaixou o texto na dor. A Jaci percebe as duas letras no Sho do arco dela, quando lê o documento.
+**Subtexto:** o "lugar onde a floresta se esquece" é referência ao Núcleo Kernbrot / Patch-Zero antigo. Pelicano Branco sempre soube. Soraia escreveu o fragmento 47 em -45 sem nomes; "Lia" e "Solano", na margem, são da letra da Mariana, que completou a profecia por luto depois das mortes de -8, e o jogo nunca diz se a Soraia previu ou se a neta encaixou o texto na dor. A Jaci percebe as duas letras no Sho do arco dela, quando lê o documento.
 
 ---
 

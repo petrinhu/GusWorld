@@ -9,7 +9,7 @@
 | # | Ponta | Severidade | Bloqueia canonização de |
 |---|---|---|---|
 | 1 | von Neumann ↔ linhagem Neumann/Óxido | Média-alta (decisão de execução) | só o pacote 13 |
-| 2 | Núcleo Mandelbrot: origem do nome | Cosmética | nada (já reconhecida como aberta no próprio doc) |
+| 2 | Núcleo Kernbrot: origem do nome | Cosmética | nada (já reconhecida como aberta no próprio doc) |
 | 3 | Menger ↔ origem do Crédito vs. "crédito gerido por Sterling Corp" (lore-bible §11.4) | Média | nada, se resolvida com 1 frase adicional |
 | 4 | Giordano Bruno: fogueira vs. ostracismo (tom do final) | Baixa (decisão de sabor já sinalizada no próprio doc) | nada, doc já assume leitura default |
 | 5 | John Dee: espelho ouve ecos do Estilhaçamento (flourish opcional) | Baixa (explicitamente opcional) | nada |
@@ -64,11 +64,11 @@ Bloqueia a canonização do **pacote 13 especificamente** até a reescrita (a de
 
 ---
 
-## 2. Núcleo Mandelbrot: origem do nome
+## 2. Núcleo Kernbrot: origem do nome
 
 ### (a) Conflito exato
 
-`08-mandelbrot.md` já se autodeclara "RECONCILIAÇÃO SINALIZADA" na própria nota de escopo (linha 5): o Núcleo Mandelbrot já é lugar canônico fechado (`PLACES.md` linha 94: "Núcleo Mandelbrot Interno | Sub-local (Selve Profunda) | Cross-eras (3 GRE) | Coração Selve Profunda | ✅ canônico (climax ato 3, 3 rotas Bronze/Prata/Ouro)"; `environments/08-selve-profunda.md` linhas 44-48 e 158-162 descrevem a estrutura e as 3 rotas sem nunca explicar a origem do NOME). Busquei em todo `docs/narrative/deep/` por qualquer menção de data ou ato de nomeação do Núcleo em homenagem a alguém: **não existe nenhuma.** O nome é usado desde a primeira vez que o lugar aparece no canon, sem etimologia fixada. Ou seja, não há, tecnicamente, um "fato" para contradizer, só uma lacuna que o pacote 08 propõe preencher.
+`08-mandelbrot.md` já se autodeclara "RECONCILIAÇÃO SINALIZADA" na própria nota de escopo (linha 5): o Núcleo Kernbrot já é lugar canônico fechado (`PLACES.md` linha 94: "Núcleo Kernbrot Interno | Sub-local (Selve Profunda) | Cross-eras (3 GRE) | Coração Selve Profunda | ✅ canônico (climax ato 3, 3 rotas Bronze/Prata/Ouro)"; `environments/08-selve-profunda.md` linhas 44-48 e 158-162 descrevem a estrutura e as 3 rotas sem nunca explicar a origem do NOME). Busquei em todo `docs/narrative/deep/` por qualquer menção de data ou ato de nomeação do Núcleo em homenagem a alguém: **não existe nenhuma.** O nome é usado desde a primeira vez que o lugar aparece no canon, sem etimologia fixada. Ou seja, não há, tecnicamente, um "fato" para contradizer, só uma lacuna que o pacote 08 propõe preencher.
 
 ### (b) Resoluções propostas
 
