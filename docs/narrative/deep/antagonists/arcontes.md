@@ -105,12 +105,66 @@ Doze nomes, em passagem separada da dos sete. Uma fonte diz que são doze ao tod
 
 **Por que as doze ficam como lore nesta proposta.** As fontes consultadas nomeiam as doze e não descrevem a função de cada uma. Encaixar uma em área, sem função confirmada, seria inventar canon. A ordem de trabalho é pesquisar primeiro e planejar depois (L-22 do GODS_LAWS global): o encaixe das doze espera a edição crítica (ponta P26).
 
-**Caim e Abel: decisão do líder de 24/12/2026** (`docs/decisoes-do-lider.md`, entrada de 24/12/2026 às 15:52). A história de origem entra com a morte, contada de forma calada, como a do Dante.
+**Caim e Abel: decisões do líder de 24/12/2026** (`docs/decisoes-do-lider.md`, entradas de 24/12/2026 às 15:52 e às 16:22). A história de origem entra com a morte, contada de forma calada, como a do Dante.
 
 - **Regra:** a história de origem dos dois entra no jogo com a morte: Caim mata Abel.
-- **Como se conta:** de forma calada, como a morte do Dante (`docs/narrative/characters/dante-grid.md`, parágrafo "Morte na Caverna").
-- **O texto que conta a morte:** espera a aprovação do líder antes de entrar (ponta P21).
-- **Encaixe:** presença conjunta em Distritos Inferiores (seção 8.1), sem combate e sem fala. O desafeto aparece como sinal de ambiente (seção 8.1).
+- **Como se conta:** de forma calada, como a morte do Dante (`docs/narrative/characters/dante-grid.md`, parágrafo "Morte na Caverna"): uma cena curta e muda corta no instante e, quando a imagem volta, Abel está no chão; depois, a bancada como fica.
+- **O texto que conta a morte:** a cena (seção 5.1) e a bancada depois dela (seção 5.2).
+- **Forma na cena:** os dois irmãos têm figura humana comum, como os moradores do bairro.
+- **Encaixe:** presença conjunta em Distritos Inferiores (seção 8.1), sem combate e sem fala. Depois da cena, a presença é só pelos postos da bancada: o de Caim em uso, o de Abel parado, sem figura.
+
+### 5.1 A cena da morte de Abel (sem fala, pulável)
+
+Gatilho: na primeira vez que o jogador para diante da bancada, depois da primeira missão.
+
+1. Os dois irmãos nos seus postos. Cada um termina uma peça e a põe na prateleira de cima.
+2. A luz cai sobre a peça de Abel. A de Caim fica no escuro, e Caim a vira para a parede.
+3. Caim abre o portão dos fundos. Abel pousa a ferramenta no tampo, no meio do serviço, e vai atrás.
+4. No terreno baldio, os dois ficam de frente. No instante, a imagem vai para a peça de Abel, sozinha na prateleira iluminada.
+5. Quando a imagem volta, Abel está no chão do terreno baldio, quieto. Sem ferida à mostra, pouco sangue. Dois segundos de silêncio.
+6. Caim volta pelo portão, sozinho, senta no posto dele e retoma o trabalho. Não olha para o outro posto.
+7. Fim da cena: o posto de Abel parado, a lâmpada apagada. O controle volta ao jogador. O corpo não aparece mais: depois da cena, o terreno baldio está vazio.
+
+Sem voz e sem música por cima do silêncio.
+
+### 5.2 A bancada dos irmãos depois da cena (entrada de ambiente)
+
+**Bancada dos irmãos (Distritos Inferiores, metade sul).** Bancada de trabalho comprida, de madeira Era 2 escurecida de óleo, encostada no muro de um beco sem saída, sob uma marquise de latão que perdeu metade das telhas. Dois postos, cada um com seu torno, sua lâmpada e uma plaquinha de nome pregada na borda do tampo: CAIM num, ABEL no outro.
+
+O posto de Caim está em uso. A lâmpada fica acesa a qualquer hora, as ferramentas ficam ao alcance da mão, o tampo tem o desgaste fundo de anos de serviço, e sempre há uma peça presa no torno. Ninguém é visto trabalhando ali.
+
+O posto de Abel está parado. A ferramenta ficou pousada no tampo no meio do serviço, a peça ainda presa no torno, a lâmpada apagada, e o pó cobre tudo por igual. Nada ali foi mexido desde que ele saiu.
+
+Na prateleira de cima, duas peças prontas. A de Abel está num suporte, de frente, limpa. A de Caim está virada para a parede.
+
+Atrás da bancada, um portão baixo e aberto dá para um terreno baldio de terra batida. É o único chão descoberto do bairro onde o mato das rachaduras não nasce.
+
+No bairro em que a sucata some de um dia para o outro, ninguém tira nada da bancada. O cobre foi arrancado das paredes do beco inteiro, e o fio das duas lâmpadas continua no lugar. No posto de Caim, acima da plaquinha, há um sinal riscado fundo na madeira.
+
+*Primeira impressão:* um beco depenado até o cobre e, no fundo dele, a única coisa inteira: uma bancada de dois postos, com uma lâmpada acesa e outra apagada.
+
+### 5.3 Como cada detalhe conta a história (nota de desenho, não vai à tela)
+
+- **As duas ofertas:** a peça aceita fica à vista; a recusada, virada para a parede.
+- **O campo:** o terreno baldio atrás do portão.
+- **"Onde está o teu irmão?":** o posto parado. Ninguém pergunta em voz alta; quem pergunta é o jogador.
+- **O chão que não dá mais fruto a Caim:** o único terreno do bairro onde o mato não nasce.
+- **O sinal que protege Caim:** o risco na madeira, e o bairro que depena tudo e não toca na bancada.
+- **A errância:** depois da cena, Caim nunca mais é visto; o posto dele trabalha sem ele à vista.
+- **A presença conjunta:** depois da cena, a presença de Caim é o posto em uso, e a de Abel é o posto parado. Os dois só aparecem em figura dentro da cena, e o par segue num encaixe (seção 6.3).
+
+### 5.4 Regras de produção da cena e da bancada
+
+- **Lugar:** na metade sul dos Distritos Inferiores, que fica para depois da primeira missão (`docs/design/levels/folha-distritos-inferiores.md`, "Encontros fixos"). Fica fora da missão de abertura e da demonstração pública, longe do corredor do Gambito e fora do caminho da investigação dos aparelhos. A casa exata é do level designer, no editor.
+- **Enigma (GW-38):** a bancada não é enigma nem pista. Fora o gatilho da cena, nada nela responde ao botão de ação, e nada aponta caminho.
+- **Gatilho de cena:** pelo desenho de eventos de roteiro do CPO (cutscene leve, pulável; `docs/decisoes-do-lider.md`, decisões técnicas de 07/12/2026, a ratificar).
+- **Nomes nas plaquinhas (GW-39):** CAIM e ABEL são texto que chega ao jogador. Saem do catálogo por chave e se traduzem (Cain e Abel em inglês), em vez de ficarem pintados na arte. Como o nome aparece na tela é decisão de interface; este documento só pede que o jogador consiga ler os dois nomes.
+- **Voz (corte C-04):** nenhuma voz humana. Fora da cena, o som é o zumbido da lâmpada acesa e o ambiente do bairro.
+- **Fala:** a bancada não é ponto marcado de fala dos companheiros (decisão do líder de 07/12/2026 sobre frases curtas em pontos marcados do mapa). Ninguém comenta, nem durante nem depois da cena.
+- **Arte (GW-02):** a descrição é escrita; a forma visual é do líder. As fontes não dão forma às doze, e a dos dois irmãos na cena é a figura humana comum decidida acima.
+- **Orçamento de conteúdo por área (GW-29, corte C-15, seção 6.3):** a bancada e o terreno baldio cabem no encaixe de ambiente único do par; a cena é o custo a mais.
+- **Classificação:** a partir de 14 anos, sem ferida à mostra, pouco sangue, e o corpo não aparece depois da cena.
+- **Bestiário:** se Caim e Abel tiverem entrada no Bestiário (ponta P19), o texto é da voz do Gus e fica fora deste documento; ele não pode desmentir a morte.
 
 ---
 
@@ -144,7 +198,7 @@ Cada nomeado consome conteúdo da área onde vive (GW-29, corte C-15: orçamento
 | Categoria | Quantos | Quais | Consequência em jogo |
 |---|---|---|---|
 | **Combate nomeado** | 6 | OF-2 a OF-7 | inimigo em área, com intent de combate (seção 9) |
-| **Presença nomeada** | 9 | SE-1 a SE-7, DZ-6 (Caim) e DZ-7 (Abel) | sem combate, sem fala; sinal de ambiente (seção 8) |
+| **Presença nomeada** | 9 | SE-1 a SE-7, DZ-6 (Caim) e DZ-7 (Abel) | sem combate, sem fala; sinal de ambiente (seção 8); Caim e Abel têm também uma cena curta e muda (seção 5.1) |
 | **Lore** | 10 | DZ-1 a DZ-5 e DZ-8 a DZ-12 | só em texto de bestiário e de cosmologia; DZ-1 e DZ-5 remetem ao que o jogo já tem |
 | **Moldura** | 2 | FR-1 e FR-2 | não são entidade nem inimigo (seção 8.2) |
 
@@ -169,7 +223,7 @@ Os tiers são os de `docs/design/mundo-topologia.md` §2 (tabela, linhas 19 a 26
 
 | Área | Tier (`mundo-topologia.md` §2) | Nomeados | Razão de desenho (encaixe de desenho, não doutrina) |
 |---|---|---|---|
-| Distritos Inferiores | 1 | SE-3 (presença), DZ-6 Caim e DZ-7 Abel (presença conjunta, um encaixe de ambiente) | rua suja e carniça: o rosto de hiena lê-se no próprio lugar. Os irmãos ocupam uma bancada de trabalho: dois postos, cada um com a ferramenta do outro empurrada para a borda. Sinal de desafeto, sem fala e sem combate. Se o líder preferir sóbrio, o encaixe fica e o detalhe da bancada sai |
+| Distritos Inferiores | 1 | SE-3 (presença), DZ-6 Caim e DZ-7 Abel (presença conjunta, um encaixe de ambiente) | rua suja e carniça: o rosto de hiena lê-se no próprio lugar. A bancada dos irmãos fica no fundo de um beco da metade sul: dois postos e, atrás do portão, um terreno baldio. Na primeira vez que o jogador para diante dela, depois da primeira missão, uma cena curta e muda, pulável, conta a morte de Abel; depois da cena, a presença dos dois é só pelos postos, o de Caim em uso e o de Abel parado (seção 5). Sem fala e sem combate |
 | Núcleo Metropolitano | 1 | SE-5 (presença) | cidade vertical e corporativa: a figura de poder do dragão |
 | Dutos Infernais | 2 | OF-4 Adonai (combate), SE-7 (presença) | calor, energia e brilho: o Sol e o fogo ficam no subterrâneo industrial |
 | Setor Mirage | 2 | OF-6 Ailoaios (combate) | comunicação e engano: o mensageiro e a ilusão do Festival |
@@ -240,7 +294,7 @@ Qualquer solução em que o jogo aponte a resposta contradiz esta decisão. Deci
 - Não atribui função doutrinal às doze.
 - Não altera arquivo existente: `demiurgo.md`, `pleroma-setiano.md`, `mundo-topologia.md`, `CHARS.md`, `PLACES.md`, `TODO.md` e o `combat.md` ficam como estão.
 - Não cita nem sugere conteúdo de `docs/_secret/`.
-- Não conta a morte de Abel fora do modo calado da seção 5, e não escreve o texto que a conta: ele espera o líder (ponta P21).
+- Não conta a morte de Abel fora do modo calado da seção 5, e não mostra ferida nem o instante da morte.
 - Não cita o filho do líder (GW-16).
 - Não descreve os seres do Pleroma: eles estão em `pleroma-setiano.md`.
 - Não escreve fala final: nenhum nomeado tem fala nesta proposta (L-76 global).
@@ -253,7 +307,7 @@ Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção re
 
 - **P19. Homônimos em jogo.** Recomendado: nome único em jogo, com o rótulo de tradição no bestiário (ex.: "Sabaoth (tradição A)"), e as duas entradas nunca são fundidas. Alternativa: nome de jogo com a tradição no próprio nome.
 - **P20. Sequência da escada.** Recomendado: periferia para o interior, leitura de Orígenes e Welburn (seção 3.2). Alternativa: ordem ascendente, leitura do estudo australiano, que inverte a escada.
-- **P21. Caim e Abel.** Decidido pelo líder em 24/12/2026: a história de origem entra com a morte, contada de forma calada, como a do Dante (seção 5). Ficam pendentes: o texto que conta a morte, que o líder aprova antes de entrar; a contradição entre a morte de Abel e a presença conjunta dos dois na bancada (seções 5, 6.3, 7 e 8.1), registrada pela GW-13 e aberta com o líder; o detalhe de ambiente da bancada em Distritos Inferiores; e a exceção de contagem da seção 6.3, para ratificação junto com a seção 8.1.
+- **P21. Caim e Abel.** Decidido pelo líder em 24/12/2026: a história de origem entra com a morte, contada de forma calada, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum; depois da cena, a presença dos dois é só pelos postos da bancada (seção 5). Fica pendente a exceção de contagem da seção 6.3, para ratificação junto com a seção 8.1.
 - **P22. Ajuste em `demiurgo.md` §8.** Recomendado: uma linha dizendo que os arcontes invocados pelo Yaldabaoth são os servos anônimos deste documento (seção 6.2). Este documento não edita `demiurgo.md`.
 - **P23. Os seis inimigos.** Recomendado: aprovar a lista OF-2 a OF-7 como combate nomeado. Alternativa: reduzir para menos inimigos e passar os demais para presença.
 - **P24. Leviatã e Behemoth.** Recomendado: moldura da cosmologia, sem entidade no jogo (seção 8.2). Alternativa: presença de fronteira visível no mapa-mundo.
@@ -264,4 +318,4 @@ Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção re
 
 ---
 
-**Última revisão:** 2026-12-24. Caim e Abel: a história de origem entra com a morte, contada de forma calada, como a do Dante, pela decisão do líder de 24/12/2026 (seção 5). Aguarda o líder no texto que conta a morte e na contradição com a presença conjunta (P21), nas pontas P19, P20 e P22 a P28, e na ratificação da exceção de contagem (seção 6.3). Revisão anterior: 2026-10-11. Proposta N4.
+**Última revisão:** 2026-12-24. Caim e Abel: a história de origem entra com a morte, contada de forma calada, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum, e depois da cena a presença dos dois é só pelos postos da bancada, pelas decisões do líder de 24/12/2026 (seção 5). Aguarda o líder nas pontas P19, P20 e P22 a P28 e na ratificação da exceção de contagem (seção 6.3, ponta P21). Revisão anterior: 2026-10-11. Proposta N4.

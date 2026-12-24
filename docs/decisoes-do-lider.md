@@ -4497,3 +4497,11 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Os dois irmãos têm figura humana comum na cena.
 - Depois da cena, a presença é só pelos postos: o de Caim em uso, o de Abel parado, sem figura.
 - Decidiu: o líder.
+
+### 2026-12-24 16:45 -0300 | Baixar a dificuldade uma única vez, destrave preso ao computador e avisos
+- Verbatim: "opcao um. E não sobe mais. Só pode mudar a dificuldade uma vez, para baixo, perde as conquistas e depois não pode mudar para nenhuma outra dificuldade nem maior nem menor."
+- Avisos de dificuldade: um escritor propõe os textos novos, inclusive o de baixar, e o líder aprova.
+- O destravamento do Hardcore não acompanha o perfil para outro computador.
+- Quem começou no Difícil e baixou antes do fim não destrava o Hardcore.
+- A emenda do corte C-06 (baixar uma única vez) espera a confirmação do líder.
+- Decidiu: o líder.
