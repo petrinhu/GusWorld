@@ -125,7 +125,7 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 
 **Cena do final (saída norte):**
 - Duração ~60 segundos. Cena composta.
-- Sterling cai. Patch-Zero selado controlado (não destruído; coerência Pillar 2: caos irredutível existe).
+- Sterling cai. Patch-Zero selado e adormecido em laboratório controlado (não destruído; coerência Pillar 2: caos irredutível existe).
 - Dante: morto ou dado como morto, conforme o branching #5.
 
 **Estado do mundo:**
@@ -146,7 +146,7 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 **Cena do final (saída oeste):**
 - Duração ~120 segundos. Composta + sequência de puzzle Knowledge-driven.
 - Sterling cai sem fala dramática e parece morrer, mas o texto do narrador deixa a morte ambígua, como gancho para continuação. Cúpula apaga.
-- Patch-Zero selado em laboratório controlado pós-jogo (não solto). Cooperação internacional ativa (Cidades-Gêmeas + Heliópolis-Nova).
+- Patch-Zero sob selagem reforçada pós-jogo (não solto). Cooperação internacional ativa (Cidades-Gêmeas + Heliópolis-Nova).
 - Dante: o Ouro não depende do ramo do Dante, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso ele morre na Caverna dos Perdidos salvando o Gus, e, se depois da Caverna o Gus o perdoa, o epílogo ganha a Oficina Alencar reaberta com o Almagre; a Cena 4 (F128) não depende do Dante.
 
 **Estado do mundo:**
@@ -455,4 +455,4 @@ Aplicáveis a sistemas Knowledge:
 
 ---
 
-**Última revisão:** 2026-12-24. A saída leste abre sempre e o gate negativo só fecha as outras (§4.1), o Ouro não depende do ramo do Dante e a morte do Sterling fica ambígua (§4.3), pelas decisões do líder de 24/12/2026. Revisão anterior: 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).
+**Última revisão:** 2026-12-24. A saída leste abre sempre e o gate negativo só fecha as outras (§4.1), o Ouro não depende do ramo do Dante e a morte do Sterling fica ambígua (§4.3), pelas decisões do líder de 24/12/2026; o Patch-Zero em laboratório controlado no Prata (§4.2), pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo, e no Ouro a selagem reforçada de `characters/patch-zero.md` (§4.3). Revisão anterior: 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).

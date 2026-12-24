@@ -44,7 +44,7 @@ A linha de tempo canônica da Selve Profunda registra sete nós principais.
 - **-0.5**: Tatauín reporta a Mariana relato técnico seco da primeira incursão pós-degradação ao Núcleo Kernbrot. Reflexo do poço sai com meio segundo de atraso. Pulsação dos cogumelos sentintes começa a fugir do padrão estável de oitenta e nove ciclos canônicos.
 - **Ano -0.25**: Escape de Patch-Zero do laboratório central Sterling (canon timeline, três meses antes do início do jogo). Propagação inicial via micélio subterrâneo começa silenciosa.
 - **-0.02 (uma semana antes do Ano 0)**: Mariana envia mensageiro à GusWorld City com três entradas selecionadas do caderno-semente e uma amostra de tecido de raposa-fractal corrompida lacrada em cera de abelha.
-- **Ano 0**: Surto Patch-Zero atinge Selve em frequência reconhecível por Mariana. Sementes-relíquia roubadas; quantas voltam depende do final. Arco Jaci. Climax na penetração ritual do Núcleo Kernbrot com Mariana e Gus. A decisão de ending vem depois, na arena da Cúpula Sterling, ao fim da última luta, por uma das três saídas que se abrem ali.
+- **Ano 0**: Surto Patch-Zero atinge Selve em frequência reconhecível por Mariana. Sementes-relíquia roubadas; quantas voltam depende do final. Arco Jaci. Climax na penetração ritual do Núcleo Kernbrot com Mariana e Gus, que é o clímax do arco, no Ato 3, e cura a Selve sem decidir o final (decisão do líder de 24/12/2026). A decisão de ending vem depois, na arena da Cúpula Sterling, ao fim da última luta, por uma das três saídas que se abrem ali.
 
 ## 5. Camadas materiais cross-era
 
@@ -98,4 +98,4 @@ Os números canônicos da Profunda, levantados sem cerimônia em ordem de citaç
 > com critério completo em `docs/design/mundo-topologia.md` §4.2. O orçamento de 1 dungeon para a
 > Selve Profunda e o total de 13 áreas ficam intactos.
 
-**Última revisão:** 2026-12-24: o final se escolhe na arena da Cúpula, depois da última luta, pela decisão do líder de 23/12/2026, e quantas sementes-relíquia voltam depende do final, como em `docs/narrative/diary/knowledge-gates.md` §4 (§4, §7). Revisão anterior: 2026-05-19. Canônico deep-lore. Não modificar sem aprovação criador supremo.
+**Última revisão:** 2026-12-24: o final se escolhe na arena da Cúpula, depois da última luta, pela decisão do líder de 23/12/2026, e quantas sementes-relíquia voltam depende do final, como em `docs/narrative/diary/knowledge-gates.md` §4 (§4, §7); o ritual do Núcleo Kernbrot como clímax do arco Jaci, no Ato 3, que cura a Selve sem decidir o final, pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo (§4). Revisão anterior: 2026-05-19. Canônico deep-lore. Não modificar sem aprovação criador supremo.

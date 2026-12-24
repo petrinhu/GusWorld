@@ -104,8 +104,8 @@ Ver `characters/party.md` para spec completa. Resumo:
 | Ato | Fatia da campanha (sem horas, C-15) | Função |
 |---|---|---|
 | **Ato 1 (Diagnóstico)** | 0-20% | Setup. Cidade. Sumiço do Brunus (catalyst). Missão solo de abertura recruta o Companion #1 (Cauã). |
-| **Ato 2 (Compilação)** | 20-75% | Cinco arcos companion novos (Iara, Bento, Linda, Dante, Jaci) + retorno de aprofundamento do Cauã. Sterling presente em todos; a primeira aparição dele é sempre no Setor Mirage (Arco Iara), e até ela as cenas Sterling dos outros arcos são propaganda corporativa sem o rosto dele. Knowledge cresce. Foreshadow Dante dispara três recrutamentos depois da entrada do Dante. O Brunus está sempre um passo à frente: o jogador acha rastros dele em cada região. |
-| **Ato 3 (Decodificação)** | 75-100% | Catedrais de Silício (as torres em volta da Cúpula): reveal e mini-boss do Dante → masmorra final, no coração da Selve Profunda (fim da viagem) → ritual do Núcleo Kernbrot → subida pelas drenagens até debaixo da Cúpula → duas lutas seguidas na arena da Cúpula, a do Sterling com chão de cidade e, depois de um ponto de retomada, a do Patch-Zero com chão de floresta → o final se escolhe andando, na arena, e a saída escolhida manda. Na redenção bem-sucedida do Dante, a cena da Caverna dos Perdidos entra entre o reveal e a luta do Sterling, em momento **[em aberto]**; nos outros caminhos, o grupo só chega à Caverna depois do clímax, para soltar a Edilma. Triple hook pós-créditos. |
+| **Ato 2 (Compilação)** | 20-75% | Cinco arcos companion novos (Iara, Bento, Linda, Dante, Jaci) + retorno de aprofundamento do Cauã. No começo do Ato 2, o vilão declara o Gus alvo pessoal (decisão do líder de 24/12/2026; o canal da declaração, já que o rosto dele só aparece no Setor Mirage: **[em aberto]**). Sterling presente em todos; a primeira aparição dele é sempre no Setor Mirage (Arco Iara), e até ela as cenas Sterling dos outros arcos são propaganda corporativa sem o rosto dele. No fim do Ato 2, o grupo invade a Tetra-Torre Janelarum, a antena do protocolo (ver Arco Linda). Knowledge cresce. Foreshadow Dante dispara três recrutamentos depois da entrada do Dante. O Brunus está sempre um passo à frente: o jogador acha rastros dele em cada região. |
+| **Ato 3 (Decodificação)** | 75-100% | Catedrais de Silício (as torres em volta da Cúpula): reveal e mini-boss do Dante → masmorra final, no coração da Selve Profunda (fim da viagem) → ritual do Núcleo Kernbrot, clímax do arco Jaci → subida pelas drenagens até debaixo da Cúpula → duas lutas seguidas na arena da Cúpula, a do Sterling com chão de cidade e, depois de um ponto de retomada, a do Patch-Zero com chão de floresta → o final se escolhe andando, na arena, e a saída escolhida manda. Na redenção bem-sucedida do Dante, a cena da Caverna dos Perdidos entra antes da luta do Sterling, depois do ritual e antes da subida pelas drenagens; nos outros caminhos, o grupo só chega à Caverna depois do clímax, para soltar a Edilma. Triple hook pós-créditos. |
 
 ---
 
@@ -122,7 +122,7 @@ Estrutura geral: setup + 6 arcos companion (1 beat principal cada) + clímax. Ca
 | 5 | **Slot de Ato 2 (4º)** | Quarto slot. | 2 |
 | 6 | **Slot de Ato 2 (5º)** | Quinto slot. | 2 |
 | 7 | **Slot de Ato 2 (6º)** | Sexto e último slot. Convergência iminente. | 2/3 |
-| 8 | **Climax (Decodificação Final)** | Dante reveal e mini-boss, masmorra final na Selve Profunda e ritual do Núcleo Kernbrot, lutas seguidas contra o Sterling e o Patch-Zero na Cúpula, ending escolhido na arena. Caverna dos Perdidos: na redenção bem-sucedida, em momento **[em aberto]**; nos outros caminhos, depois do clímax. | 3 |
+| 8 | **Climax (Decodificação Final)** | Dante reveal e mini-boss, masmorra final na Selve Profunda e ritual do Núcleo Kernbrot, lutas seguidas contra o Sterling e o Patch-Zero na Cúpula, ending escolhido na arena. Caverna dos Perdidos: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax. | 3 |
 
 Os **6 slots de Ato 2** são: **5 arcos de recrutamento** novos (Iara, Bento, Linda, Dante, Jaci) + **1 retorno de aprofundamento do Cauã** (que já entrou na party na abertura). A ordem dos 6 é **livre** (B.6). Cada um funciona standalone. Foreshadow Dante não tem slot fixo: dispara três recrutamentos depois da entrada do Dante (conta só recrutamentos, não o retorno do Cauã).
 
@@ -195,7 +195,7 @@ Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + 
 - **Sho:** Gus + Linda decifram mensagem usando ressonância sônica + óculos táticos. Cena cômica possível.
 - **Ten:** Mensagem revela: Sterling Corp planeja transmitir pela rede de antenas o **protocolo de reabsorção**, certa de que vai conter o Patch-Zero; a Linda e o Underground descobrem que o protocolo carrega o fragmento e **espalharia o surto em larga escala**. A Sterling não sabe. Cidades-Gêmeas estão monitorando há meses, prestes a soar alarme global. Linda em choque: Underground tem cobertura mas pouca força. Na fita decodificada, o Patch-Zero canal 2 fica audível pela primeira vez (sussurros distorcidos de Polis-Vermelha). Cena Sterling: pronunciamento em áudio pelas antenas, com o selo da Sterling Corp no lugar do rosto, minimizando "boatos sobre vírus digital"; o roteiro da Vix é o mesmo do pronunciamento de -3.
 - **Ketsu:** Combate. Sabotagem de transmissor corporativo. Linda se junta. Cena melancólica: Linda toca rádio analógico e volta a ouvir os sussurros de Polis-Vermelha. Depois do recrutamento, nos dois ramos do branching #4, vêm a crise da Linda (o texto de cada ramo está na ficha, `characters/linda-siren.md`) e a defesa da Zona; depois da defesa, no treino com o Cauã, destrava o conjuro novo: **Eco do Cânion**. A perda sem volta do arco: a fita da cidade caída se apaga.
-- **A antena do protocolo:** são os andares escondidos da Tetra-Torre Janelarum, e o grupo entra na torre e sobe (antena com invasão; decisão do líder de 24/12/2026). Em que ponto da história entra essa invasão: **[em aberto]**.
+- **A antena do protocolo:** são os andares escondidos da Tetra-Torre Janelarum, e o grupo entra na torre e sobe (antena com invasão; decisão do líder de 24/12/2026). A invasão entra no fim do Ato 2, qualquer que seja a ordem dos slots (decisão do líder de 24/12/2026).
 
 #### Arco Dante (Periferia Industrial): arco do traidor
 
@@ -216,6 +216,7 @@ Os 6 slots são **5 arcos de recrutamento** (Iara, Bento, Linda, Dante, Jaci) + 
 
 - **Brunus, um passo à frente:** rastros dele em cada região, até a masmorra final (ver Ato 3).
 - **"Deprecar" como palavra de escritório:** durante os Atos 1 e 2 o jogador lê a palavra como jargão da empresa e ri dela nas cenas de humor; ela vira no Ato 3.
+- **A primeira entrada do Patch-Zero:** cedo no Ato 2, em qualquer ordem de slots, a primeira entrada do Patch-Zero no Diário do Gus (canal 1) aparece sem que ninguém a escreva: "oi gus. oi vector. não sou seu inimigo. ainda." (`characters/patch-zero.md`, Canal 1; gatilho do F051 em `diary/foreshadow-links.md`).
 - **Medo perto de casa:** o medo do Patch-Zero chega a gente e lugares em que o jogador confia, sem corpo e sem rosto. Entre as entradas do Diário que ninguém escreveu, uma não é do Patch-Zero: é do Dante, na letra copiada do Gus, e o jogador só a reconhece relendo depois da Caverna. O texto da entrada é do líder.
 - **A casa dos Vance:** uma noite a casa recebe uma visita sem dano; o jogo dá três suspeitos, e a resposta vem no Ato 3.
 - **Polis-Vermelha:** parte das pichações da cidade caída entra no caminho normal; a filha que a Otília procura talvez seja a Iara, e a pergunta fica quase fechada, sem confirmação.
@@ -235,7 +236,7 @@ Estrutura **foldback + knowledge-gated**. Branches curtos divergem temporariamen
 | 2 | **Ato 2, Arco Iara, Ten** | Decisão: confrontar Sterling holograma direto (mais agressivo) OU sair em silêncio (preserva opção de retorno). Afeta 1-2 falas no próximo arco e flag no Diário. | Reconverge no Ketsu do próprio arco. |
 | 3 | **Ato 2, Arco Bento, Sho** | Decisão: aceitar Asmódico como linguagem secundária do Gus (3 tokens novos) OU rejeitar (mantém pureza C-Arcane, ganha bônus mestria). | Reconverge imediatamente; diferença mecânica permanente. |
 | 4 | **Ato 2, Arco Linda, Ten** | Decisão: alertar Cidades-Gêmeas imediatamente (corre risco de comprometer Underground local) OU manter sigilo (Underground sobrevive, Cidades-Gêmeas demoram a reagir). | Reconverge; afeta a Knowledge do ending: o alertar destrava o DD-011. |
-| 5 | **Ato 3, Dante reveal** | Decisão final em dois ramos: **capturar** (abre cena pós-combate; o Dante fica incapacitado e é dado como morto, sem corpo) / **oferecer redenção forçada** (Dante sabotado por Sterling em tempo real; arriscado, alta chance de falha, abre a única possibilidade do Dragon Victory). | Reconverge na sequência do Ato 3. Na redenção bem-sucedida, o Dante segue aliado até a cena da Caverna dos Perdidos, em momento **[em aberto]**; nos outros caminhos, o grupo vai à Caverna depois do clímax, para soltar a Edilma. |
+| 5 | **Ato 3, Dante reveal** | Decisão final em dois ramos: **capturar** (abre cena pós-combate; o Dante fica incapacitado e é dado como morto, sem corpo) / **oferecer redenção forçada** (Dante sabotado por Sterling em tempo real; arriscado, alta chance de falha, abre a única possibilidade do Dragon Victory). | Reconverge na sequência do Ato 3. Na redenção bem-sucedida, o Dante segue aliado até a cena da Caverna dos Perdidos, antes da luta do Sterling; nos outros caminhos, o grupo vai à Caverna depois do clímax, para soltar a Edilma. |
 
 Três dos seis slots (Iara, Bento, Linda) têm branching curto interno. Três (retorno do Cauã, Dante, Jaci) são lineares (curados para tom + escopo).
 
@@ -279,7 +280,7 @@ Combate começa.
 
 O vilão que o jogador persegue o jogo inteiro é a porta, não o fim. O que está fixo na ordem do Ato 3: ele começa nas Catedrais de Silício; a masmorra final, no coração da Selve Profunda, vem antes do ritual do Núcleo Kernbrot (decisão do líder de 05/09/2026); do coração da floresta o grupo sobe pelas drenagens até as duas lutas da Cúpula; e o final se escolhe na arena. A Selve Profunda é o fim da viagem; a Cúpula é a última luta.
 
-**Em que momento entra a cena da Caverna dos Perdidos: [em aberto].** A cena é da redenção bem-sucedida, e o que já está decidido só a prende entre dois pontos: depois do reveal do Dante, porque nesse ramo ele segue como aliado até ela, e antes da luta do Sterling, porque perdoar o Dante depois da Caverna é pré-condição do Dragon Victory. Nos outros caminhos, o grupo só chega à Caverna depois do clímax, para soltar a Edilma (`characters/dante-grid.md`). Por isso ela fica sem número na sequência abaixo.
+**A cena da Caverna dos Perdidos** é da redenção bem-sucedida e entra antes da luta do Sterling (decisão do líder de 24/12/2026), o mais perto dela que a sequência deixa: depois do ritual do Núcleo Kernbrot e antes da subida pelas drenagens, que não tem volta até a luta acabar. Nos outros caminhos, o grupo só chega à Caverna depois do clímax, para soltar a Edilma (`characters/dante-grid.md`). Por ser de um ramo só, ela fica sem número na sequência abaixo, entre as Etapas 3 e 4.
 
 ### Etapa 1: Catedrais de Silício, mini-boss Dante
 
@@ -290,15 +291,6 @@ O vilão que o jogador persegue o jogo inteiro é a porta, não o fim. O que est
   - **Capturar:** Dante incapacitado e dado como morto, sem corpo. Depois, o Sterling o sabota à distância, e a FIR o dá como morto em custódia; o hook 3 de B.8, F105, deixa a dúvida. Quando chega a notícia da morte, o Bento faz o ritual sem o corpo (decisão do líder de 24/12/2026).
   - **Redenção forçada:** mini-puzzle de re-hacking. Sucesso = Dante volta como aliado até a Caverna dos Perdidos (raro, requer Knowledge alta). Falha = morre tentando.
 - **Depois da traição:** por um trecho inteiro o jogo fica sem humor, e a primeira piada que volta vem de um companheiro, não do Gus.
-
-### Caverna dos Perdidos (sem número: momento [em aberto])
-
-- A Sterling Corp leva a Edilma à Caverna no Ato 3, em todos os ramos, e a cela dela só abre com a chave da bancada (decisão do líder de 24/12/2026). Aqui o jogador descobre a terceira camada do Dante: a ameaça à mãe, que ele escondia.
-- **Morte do Dante, em cena e calada** (ramo da redenção bem-sucedida): o tiro do Vorto era para o Gus, e o Dante se põe na frente. No instante do tiro a imagem vai para o rosto da mãe atrás da grade; quando volta, o Dante está no chão e entrega o cordão. Sem ferida à mostra, pouco sangue, dois segundos de silêncio. A caverna desaba e o corpo se perde. Nenhum discurso.
-- **O cordão:** o de 89 nós que o Dante entrega ao Gus e o da Mariana são dois, atados pela mesma mão, que dá o último nó ao contrário; o jogo não diz de quem é a mão (decisão do líder de 22/12/2026).
-- **As cinco falas da morte do Dante:** o líder mandou pôr as cinco na cena (decisão de 24/12/2026). O texto delas, de quem são e como cabem numa morte calada, sem discurso, não estão neste documento: **[em aberto]**.
-- **A saída da Edilma:** nos caminhos sem redenção bem-sucedida, ela sai depois do clímax, com a chave da cela que o Dante deixou na bancada da Oficina Alencar (`deep/characters/dante-grid.md`). No ramo da redenção bem-sucedida, a ficha do Dante (`characters/dante-grid.md`) a faz sair da Caverna com o Gus; como, se a cela só abre com essa chave: **[em aberto]**.
-- Depois da Caverna vem a escolha de perdoar o Dante, pré-condição do Dragon Victory (`deep/dragon-victory-deep.md` §1).
 
 ### Etapa 2: Masmorra final, no coração da Selve Profunda
 
@@ -311,7 +303,17 @@ O vilão que o jogador persegue o jogo inteiro é a porta, não o fim. O que est
 ### Etapa 3: O ritual do Núcleo Kernbrot
 
 - Cena de clímax de área da Selve Profunda, no Núcleo Kernbrot Interno, depois da masmorra final (`docs/design/mundo-topologia.md` §4.2; ordem fixada pelo líder em 05/09/2026). É um evento, não uma masmorra.
-- **[em aberto]:** o que o ritual faz agora que os finais se escolhem na arena da Cúpula; quem está nele (um texto da Selve Profunda dá a Mariana e o Gus, outros incluem a Jaci); e se ele é o clímax do arco Jaci, que é um slot do Ato 2, ou um momento do Ato 3. A posição antes da subida pelas drenagens vem da geografia (a Selve Profunda é o fim da viagem, e as drenagens não têm volta até a luta acabar), não de decisão própria.
+- É o clímax do arco Jaci, no Ato 3: o ritual cura a Selve e não decide o final, que se escolhe na arena da Cúpula (decisão do líder de 24/12/2026). A Jaci está nele; quem mais está: **[em aberto]**. A Selve Profunda põe na cena a Mariana e o Gus (`deep/settings/08-selve-profunda.md` §4 e §6), e `deep/characters/jaci-proxy.md` §6 põe a ajuda da Linda.
+- A posição antes da subida pelas drenagens vem da geografia (a Selve Profunda é o fim da viagem, e as drenagens não têm volta até a luta acabar), não de decisão própria.
+
+### Caverna dos Perdidos (sem número: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax)
+
+- A Sterling Corp leva a Edilma à Caverna no Ato 3, em todos os ramos, e a cela dela só abre com a chave da bancada (decisão do líder de 24/12/2026). Aqui o jogador descobre a terceira camada do Dante: a ameaça à mãe, que ele escondia.
+- **Morte do Dante, em cena e calada** (ramo da redenção bem-sucedida): o tiro do Vorto era para o Gus, e o Dante se põe na frente. No instante do tiro a imagem vai para o rosto da mãe atrás da grade; quando volta, o Dante está no chão e entrega o cordão. Sem ferida à mostra, pouco sangue, dois segundos de silêncio. A caverna desaba e o corpo se perde. Nenhum discurso.
+- **O cordão:** o de 89 nós que o Dante entrega ao Gus e o da Mariana são dois, atados pela mesma mão, que dá o último nó ao contrário; o jogo não diz de quem é a mão (decisão do líder de 22/12/2026).
+- **As cinco falas da morte do Dante:** o líder mandou pôr as cinco na cena (decisão de 24/12/2026). O texto delas, de quem são e como cabem numa morte calada, sem discurso, não estão neste documento: **[em aberto]**.
+- **A saída da Edilma:** nos caminhos sem redenção bem-sucedida, ela sai depois do clímax, com a chave da cela que o Dante deixou na bancada da Oficina Alencar (`deep/characters/dante-grid.md`). No ramo da redenção bem-sucedida, o Dante leva a chave da bancada e a entrega ao Gus na Caverna, e a Edilma sai da Caverna com o Gus (decisão do líder de 24/12/2026; `characters/dante-grid.md`).
+- Depois da Caverna vem a escolha de perdoar o Dante, pré-condição do Dragon Victory (`deep/dragon-victory-deep.md` §1).
 
 ### Etapa 4: Subida pelas drenagens
 
@@ -358,7 +360,7 @@ O vilão que o jogador persegue o jogo inteiro é a porta, não o fim. O que est
 
 ## Endings: três variações knowledge-gated
 
-Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no local, Gus acompanha a Jaci ao vilarejo do Pelicano Branco no Retorno pós-clímax e depois volta pra casa). No Retorno pós-clímax, em todos os endings, a Mariana ata o cordão de 89 nós no pulso da Jaci, e a foto antiga mostra que a conta era carinho. **Três variações**, escolhidas andando, na arena, depois da luta 2: como a arena virou floresta, as três saídas aparecem ali, cada uma com a cara de uma rota, e ficam fechadas as que o jogador não abriu (se uma saída fechada fica fora da C-02: **[em aberto]**). A **Knowledge Progression total no Diário do Gus** abre as saídas (quem aprendeu pouco só enxerga uma; quem aprendeu muito enxerga as três): a do Bronze abre sempre, a da Prata com 50% e a do Ouro com 75% (decisão do líder de 24/12/2026). O jogador escolhe por qual sair, e a do Ouro só abre se ele resolver o padrão com a própria cabeça. Qualquer solução em que o jogo aponte a resposta contradiz esta decisão (GW-38). A luta é a mesma para todos. **A saída escolhida manda no final, e a selagem do Patch-Zero acompanha a saída** (decisão do líder de 24/12/2026). Limiares de cada saída: `diary/knowledge-gates.md` §4.
+Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no local, Gus acompanha a Jaci ao vilarejo do Pelicano Branco no Retorno pós-clímax e depois volta pra casa). No Retorno pós-clímax, em todos os endings, a Mariana ata o cordão de 89 nós no pulso da Jaci, e a foto antiga mostra que a conta era carinho. **Três variações**, escolhidas andando, na arena, depois da luta 2: como a arena virou floresta, as três saídas aparecem ali, cada uma com a cara de uma rota, e ficam fechadas as que o jogador não abriu. Uma saída fechada é porta de final, não área, e fica fora da C-02, que não muda (decisão do líder de 24/12/2026). A **Knowledge Progression total no Diário do Gus** abre as saídas (quem aprendeu pouco só enxerga uma; quem aprendeu muito enxerga as três): a do Bronze abre sempre, a da Prata com 50% e a do Ouro com 75% (decisão do líder de 24/12/2026). O jogador escolhe por qual sair, e a do Ouro só abre se ele resolver o padrão com a própria cabeça. Qualquer solução em que o jogo aponte a resposta contradiz esta decisão (GW-38). A luta é a mesma para todos. **A saída escolhida manda no final, e a selagem do Patch-Zero acompanha a saída** (decisão do líder de 24/12/2026). Limiares de cada saída: `diary/knowledge-gates.md` §4.
 
 ### Bronze (saída leste, que todos enxergam)
 
@@ -374,7 +376,7 @@ Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no 
 
 **Tom:** vitória limpa, ainda melancólica.
 
-- Sterling cai. Patch-Zero selado (não destruído; coerência P2: caos irredutível na fronteira).
+- Sterling cai. Patch-Zero selado e adormecido em laboratório controlado (não destruído; coerência P2: caos irredutível na fronteira; decisão do líder de 24/12/2026).
 - Polis-Vermelha começa recuperação lenta. Cidades-Gêmeas estabilizadas. Vilarejo seguro.
 - Dante: morto ou dado como morto, conforme o branching #5.
 - Cena final: Gus na bancada. Mãe entra. Janela: holografia Sterling apagou, neon de volta ao tom otimista. Som distante de pássaro mecânico (Catedrais Neo-Sylvania).
@@ -384,7 +386,7 @@ Um único ending canônico estrutural (Sterling derrotado, Patch-Zero selado no 
 
 **Tom:** vitória plena, esperança fundada.
 
-- Sterling cai. Patch-Zero selado em laboratório controlado (não solto); em `characters/patch-zero.md`, o laboratório controlado é do Prata: **[em aberto]**. Cooperação internacional ativa.
+- Sterling cai. Patch-Zero sob selagem reforçada (não solto; `characters/patch-zero.md`, "Resultado por saída"). Cooperação internacional ativa.
 - Cidades-irmãs salvas: Cidades-Gêmeas e Heliópolis-Nova se libertam de Sterling Corp em cascata pós-jogo. Polis-Vermelha em recuperação acelerada.
 - **Bonus epilogue (3-4 cenas adicionais):**
   - Cena 1: vilarejo do Pelicano Branco em festival. Jaci com avó. Jaci, com o cordão no pulso, dá o primeiro nó num cordão novo de cipó e o entrega à criança mais nova do vilarejo, contando a mesma história ("cada nó é um inverno"). A Mariana olha e não diz nada: a tradição passou de mão.
@@ -491,7 +493,7 @@ Toda decisão narrativa deve ter expressão mecânica.
 5. **Slot de Ato 2 (4º)**: Kishōtenketsu interno. Os encontros 1 e 2 do Patch-Zero canal 3 caem nos slots dos arcos Bento e Jaci, na ordem do jogador; o 3º fica na luta do Sterling, no fim da Rede Distribuída.
 6. **Slot de Ato 2 (5º)**: Kishōtenketsu + ambiente cresce (cidade fria, drones aumentam).
 7. **Slot de Ato 2 (6º)**: Kishōtenketsu + dialogue retroativo (Patch-Zero comenta Dante).
-8. **Climax**: Catedrais de Silício (Dante reveal → mini-boss) → masmorra final na Selve Profunda → ritual do Núcleo Kernbrot → drenagens → Cúpula, luta 1 (Rede → restauração → Locke Core; Sterling cai e parece morrer) → revelação do Patch-Zero, arena que vira floresta e ponto de retomada → luta 2 (Patch-Zero; do lado do jogador, o Gus e os quatro companheiros que ele escolhe; selagem em três etapas) → saídas na arena, e a escolhida manda. Na redenção bem-sucedida, a cena da Caverna dos Perdidos entra entre o reveal e a luta 1, em momento **[em aberto]**; nos outros caminhos, o grupo chega à Caverna depois do clímax. Triple hook.
+8. **Climax**: Catedrais de Silício (Dante reveal → mini-boss) → masmorra final na Selve Profunda → ritual do Núcleo Kernbrot → drenagens → Cúpula, luta 1 (Rede → restauração → Locke Core; Sterling cai e parece morrer) → revelação do Patch-Zero, arena que vira floresta e ponto de retomada → luta 2 (Patch-Zero; do lado do jogador, o Gus e os quatro companheiros que ele escolhe; selagem em três etapas) → saídas na arena, e a escolhida manda. Na redenção bem-sucedida, a cena da Caverna dos Perdidos entra antes da luta 1, depois do ritual e antes das drenagens; nos outros caminhos, o grupo chega à Caverna depois do clímax. Triple hook.
 
 ---
 
@@ -513,20 +515,15 @@ Toda decisão narrativa deve ter expressão mecânica.
 
 ## O que está em aberto
 
-O que segue falta decidir ou escrever. Cada item, menos o 9, que ainda não tem lugar no arco, está marcado **[em aberto]** também no corpo acima.
+O que segue falta decidir ou escrever. Cada item está marcado **[em aberto]** também no corpo acima.
 
-1. **O momento da cena da Caverna dos Perdidos**, no ramo da redenção bem-sucedida. Fica entre o reveal do Dante e a luta do Sterling; o ponto exato não foi decidido.
+1. **O canal da declaração do vilão no começo do Ato 2.** O momento está decidido; o rosto do Sterling só aparece na primeira visita ao Setor Mirage, e o arco Iara pode vir em qualquer slot.
 2. **As cinco falas da morte do Dante.** O líder mandou pô-las na cena; o texto delas, de quem são e como cabem numa morte calada, sem discurso, não estão neste documento.
-3. **A saída da Edilma no ramo da redenção bem-sucedida**, já que a cela só abre com a chave da bancada.
-4. **O ritual do Núcleo Kernbrot:** o que ele faz agora que os finais se escolhem na arena; quem está nele; e se é o clímax do arco Jaci ou um momento do Ato 3. A posição dele antes das drenagens vem da geografia, não de decisão própria.
-5. **A frase do narrador** que deixa ambígua a morte do Sterling.
-6. **O documento próprio da Cúpula**, com o texto de ambiente e a cara das três saídas.
-7. **O sinal plantado no Núcleo** que as saídas da arena ecoam: qual sinal e em que lugar.
-8. **A invasão da Tetra-Torre Janelarum**, a antena do protocolo: em que ponto da história ela entra.
-9. **O momento em que o vilão declara o Gus alvo pessoal:** aprovado pelo líder em 23/12/2026, ainda sem lugar neste arco.
-10. **O confronto final da masmorra e as lutas da Cúpula:** se o confronto da metade cifrada da masmorra final é uma das lutas da Cúpula ou outro evento; só quem tem acesso à metade cifrada pode conferir.
-11. **As saídas fechadas e a C-02:** confirmar que uma saída fechada na arena fica fora da C-02, que proíbe trava dura no acesso às áreas.
-12. **Onde o Patch-Zero fica em laboratório controlado:** aqui, no Ouro; em `characters/patch-zero.md`, no Prata.
+3. **Quem está no ritual do Núcleo Kernbrot, além da Jaci.** A Selve Profunda põe na cena a Mariana e o Gus; `deep/characters/jaci-proxy.md` põe a ajuda da Linda.
+4. **A frase do narrador** que deixa ambígua a morte do Sterling.
+5. **O documento próprio da Cúpula**, com o texto de ambiente e a cara das três saídas.
+6. **O sinal plantado no Núcleo** que as saídas da arena ecoam: qual sinal e em que lugar. O redator traz três propostas, e o líder escolhe (decisão de 24/12/2026).
+7. **O confronto final da masmorra e as lutas da Cúpula:** se o confronto da metade cifrada da masmorra final é uma das lutas da Cúpula ou outro evento; só quem tem acesso à metade cifrada pode conferir.
 
 ---
 
@@ -556,4 +553,4 @@ O que segue falta decidir ou escrever. Cada item, menos o 9, que ainda não tem 
 
 ---
 
-**Última revisão:** 2026-12-24. Ato 3, clímax e finais pelas decisões do líder de 23/12 e 24/12/2026 (última luta contra o Patch-Zero na arena da Cúpula, com o Gus e os quatro companheiros que o jogador escolhe; final pela saída escolhida, com a selagem acompanhando, e saídas que abrem com a Knowledge, a do Bronze sempre, a da Prata com 50% e a do Ouro com 75%; Dante em três camadas e dois ramos, com o ritual do Bento sem o corpo na captura; Sterling que parece morrer, com a morte ambígua; perda de cada arco; classificação 14). Arco principal canônico. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-24. Ato 3, clímax e finais pelas decisões do líder de 23/12 e 24/12/2026 (última luta contra o Patch-Zero na arena da Cúpula, com o Gus e os quatro companheiros que o jogador escolhe; final pela saída escolhida, com a selagem acompanhando, e saídas que abrem com a Knowledge, a do Bronze sempre, a da Prata com 50% e a do Ouro com 75%; Dante em três camadas e dois ramos, com o ritual do Bento sem o corpo na captura; Sterling que parece morrer, com a morte ambígua; perda de cada arco; classificação 14). Pelas decisões do líder de 24/12/2026 sobre os pontos em aberto do enredo: a Caverna dos Perdidos antes da luta do Sterling na redenção bem-sucedida, com o Dante levando a chave da bancada e entregando-a ao Gus na Caverna; a invasão da Tetra-Torre no fim do Ato 2; o Patch-Zero em laboratório controlado no Prata; o ritual do Núcleo Kernbrot como clímax do arco Jaci no Ato 3, que cura a Selve e não decide o final; a declaração do vilão no começo do Ato 2; as saídas fechadas da arena como portas de final, fora da C-02, que não muda; e a fala da primeira entrada do Patch-Zero no Diário (F051). Arco principal canônico. Atualizações exigem aprovação do criador supremo.

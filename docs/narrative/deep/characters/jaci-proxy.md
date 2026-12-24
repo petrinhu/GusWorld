@@ -95,7 +95,7 @@ Diferença canon entre Pythia de Jaci e Pythia de Cauã (cross-ref `docs/narrati
 
 **Resolução (sub-quest).** Recuperação de subset das sementes em base Sterling abandonada (recuperam aproximadamente sessenta por cento; perdem quarenta por cento permanentemente). A perda é aceita. Replantio futuro é planejado em conselho conjunto entre os quatro anciões (Berenice, Otília, Bartolomeu, Mariana), primeiro conselho desde -45.
 
-**Climax do arco.** Expedição ao Núcleo Kernbrot (eco diegético da Catedral-Mãe submersa de Era 1, canon `docs/narrative/deep/factions/pelicano-branco.md` §7), onde Patch-Zero manifesta canal 4 (sussurro coletivo em frequência inaudível mas corporalmente registrável). Jaci aplica a única intervenção que serve: traduz o sussurro em pulso bio-acústico contra-fase, usando hardware Pythia + colaboração Linda (Crowd Control sônico) + base C-Arcane do Gus para sincronização temporal. O canal 4 é contido (não destruído; canon Patch-Zero é "contível, não destrutível"). Jaci sai do climax com upgrade pneumático (ampolas de buffer múltiplo) destravado, e com a primeira certeza interna do arco: ela não cura tudo, e está tudo bem.
+**Climax do arco.** No Ato 3, o ritual do Núcleo Kernbrot, que cura a Selve e não decide o final, escolhido depois na arena da Cúpula (decisão do líder de 24/12/2026). Expedição ao Núcleo Kernbrot (eco diegético da Catedral-Mãe submersa de Era 1, canon `docs/narrative/deep/factions/pelicano-branco.md` §7), onde Patch-Zero manifesta canal 4 (sussurro coletivo em frequência inaudível mas corporalmente registrável). Jaci aplica a única intervenção que serve: traduz o sussurro em pulso bio-acústico contra-fase, usando hardware Pythia + colaboração Linda (Crowd Control sônico) + base C-Arcane do Gus para sincronização temporal. O canal 4 é contido (não destruído; canon Patch-Zero é "contível, não destrutível"). Jaci sai do climax com upgrade pneumático (ampolas de buffer múltiplo) destravado, e com a primeira certeza interna do arco: ela não cura tudo, e está tudo bem.
 
 **Retorno pós-clímax.** Vilarejo salvo. Mariana sobrevive o ciclo. Os quarenta por cento de sementes que não voltam ficam como cicatriz institucional canônica que vai pesar nas décadas seguintes. Jaci aceita o cordão de oitenta e nove nós, que Mariana usou até a expedição ao Núcleo. O ciclo se fecha sem catarse explosiva; canon prefere catarse de baixa amplitude e longa duração.
 
@@ -135,4 +135,4 @@ Boa raiz.
 
 ---
 
-**Última revisão:** 2026-05-19. Canônico deep-lore Fase 1 R4 Characters. Não modificar sem aprovação criador supremo.
+**Última revisão:** 2026-12-24. O clímax do arco é o ritual do Núcleo Kernbrot, no Ato 3, que cura a Selve e não decide o final, pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo (§6). Revisão anterior: 2026-05-19. Canônico deep-lore Fase 1 R4 Characters. Não modificar sem aprovação criador supremo.

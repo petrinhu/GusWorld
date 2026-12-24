@@ -112,11 +112,11 @@ Player decide. Duas opções (detalhes em `arco-principal.md`):
 | Opção | Resultado |
 |---|---|
 | **Capturar** | Incapacitado e dado como morto, sem corpo. Sterling sabotará à distância, e a FIR o dá como morto em custódia; o hook 3 de B.8, F105, deixa a dúvida. Quando chega a notícia da morte, o Bento faz o ritual sem o corpo. |
-| **Oferecer redenção forçada** | Mini-puzzle hacking. Sucesso = Dante volta como aliado até a Caverna dos Perdidos, a etapa seguinte do Ato 3, e morre lá. Falha = morre. **Único caminho para o Dragon Victory, que ainda pede o perdão depois da Caverna; requer Knowledge alta + sucesso aqui. O Ouro não depende do ramo do Dante.** |
+| **Oferecer redenção forçada** | Mini-puzzle hacking. Sucesso = Dante volta como aliado até a Caverna dos Perdidos, que no Ato 3 vem antes da luta do Sterling, e morre lá. Falha = morre. **Único caminho para o Dragon Victory, que ainda pede o perdão depois da Caverna; requer Knowledge alta + sucesso aqui. O Ouro não depende do ramo do Dante.** |
 
 **Morte na Caverna (redenção com sucesso), em cena e calada:** o tiro do Vorto era para o Gus, e o Dante se põe na frente. No instante do tiro a imagem vai para o rosto da mãe atrás da grade; quando volta, o Dante está no chão e entrega o cordão. Sem ferida à mostra, pouco sangue, dois segundos de silêncio. A caverna desaba e o corpo se perde. Nenhum discurso.
 
-**Edilma Alencar em todos os ramos:** no Ato 3 ela é levada à Caverna dos Perdidos. Na redenção com sucesso, ela sai da Caverna com o Gus (cena em `deep/characters/dante-grid.md` §6). Na captura e na redenção que falha, a party a liberta depois do clímax com a chave da cela que o Dante deixou na bancada da oficina antes do reveal, e quem conta a ela o que houve com o filho é o Gus. A chave prova que ele planejava soltá-la, em qualquer ramo.
+**Edilma Alencar em todos os ramos:** no Ato 3 ela é levada à Caverna dos Perdidos. Na redenção com sucesso, o Dante leva a chave da bancada e a entrega ao Gus na Caverna, e ela sai da Caverna com o Gus (cena em `deep/characters/dante-grid.md` §6). Na captura e na redenção que falha, a party a liberta depois do clímax com a chave da cela que o Dante deixou na bancada da oficina antes do reveal, e quem conta a ela o que houve com o filho é o Gus. A chave prova que ele planejava soltá-la, em qualquer ramo.
 
 ---
 
@@ -194,4 +194,4 @@ Três leituras: a oficial (do coração), o engano de remédio e a suspeita da e
 
 ---
 
-**Última revisão:** 2026-12-24. Duas opções no destino do Dante, com a captura em que ele fica incapacitado e é dado como morto, sem corpo, e o ritual do Bento sem o corpo quando chega a notícia da morte, pelas decisões do líder de 24/12/2026. Revisão anterior: 2026-12-23. Três camadas, acesso montado, alarme contado da entrada do Dante, morte em cena e calada na Caverna, investigação em três peças e pistas do Ato 2, pelas decisões do líder de 23/12/2026. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-24. A Caverna dos Perdidos antes da luta do Sterling e a chave da bancada que o Dante leva e entrega ao Gus na Caverna, na redenção com sucesso, pelas decisões do líder de 24/12/2026 sobre os pontos em aberto do enredo. Duas opções no destino do Dante, com a captura em que ele fica incapacitado e é dado como morto, sem corpo, e o ritual do Bento sem o corpo quando chega a notícia da morte, pelas decisões do líder de 24/12/2026. Revisão anterior: 2026-12-23. Três camadas, acesso montado, alarme contado da entrada do Dante, morte em cena e calada na Caverna, investigação em três peças e pistas do Ato 2, pelas decisões do líder de 23/12/2026. Canônico (expansão Bloco G).

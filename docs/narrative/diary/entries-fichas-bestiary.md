@@ -342,7 +342,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 - 3 encontros canônicos Canal 3 (Persona dialogável): arco Bento (Trégua falsa); arco Jaci (Provocação filosófica "você é igual a ele, gus"); ato 3 (Negociação aparente). Cada um com 3 opções (aceitar / recusar / negociar); todas têm consequência mas nenhuma é "boa" (Patch-Zero mente em porcentagem variável).
 - Odeia Sterling especificamente ("o que tentou nos enjaular"; plural deliberado).
 - Destino narrativo canônico: selado, não destruído. Pós-créditos stinger (B.8 [[arco-principal]]).
-- Sticky-note Bloco I: foreshadow F051 (1º glitch texto Diário ato 1 sem trigger player), F049 (raposa-fractal com pelo errado, [[02-selve-sombria|Orla Recursiva]]), F059 (Patch-Zero chama si próprio "nós em Polis-Vermelha já são livres"), F104 (pós-créditos: sinal anômalo no Diário, depois do stinger da célula pulsando em laboratório distante).
+- Sticky-note Bloco I: foreshadow F051 (1º glitch texto Diário cedo no ato 2 sem trigger player), F049 (raposa-fractal com pelo errado, [[02-selve-sombria|Orla Recursiva]]), F059 (Patch-Zero chama si próprio "nós em Polis-Vermelha já são livres"), F104 (pós-créditos: sinal anômalo no Diário, depois do stinger da célula pulsando em laboratório distante).
 
 **Pulled quote (Patch-Zero falando, transcrição direta entry):**
 ```
@@ -764,4 +764,4 @@ Ideia conjunta do criador supremo e do Gus Dragon, registrada em 06/09/2026.
 
 ---
 
-**Última revisão:** 2026-05-16. Canônico Bloco H Tipo 3. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-24. O F051 cedo no Ato 2, na primeira entrada do Patch-Zero no Diário, como no arco principal e em `diary/foreshadow-links.md`, com a fala do Patch-Zero no enredo pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo. Revisão anterior: 2026-05-16. Canônico Bloco H Tipo 3. Atualizações exigem aprovação do criador supremo.
