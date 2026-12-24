@@ -356,8 +356,9 @@ também forma uma opinião sobre O JOGADOR.
 O terceiro patamar recebe rótulo localizado próprio, não tradução literal: **`VidaLoka`** em
 pt-br e **`YOLO`** em en-intl (equivalência cultural deliberada, ecoa a frase que abriu esta
 doutrina no mesmo dia: "a dúvida da humanidade: prudência × yolo"). Rótulo **separado** de
-Bronze/Prata/Ouro (esse trio fica reservado para Knowledge Progression e o gate do auto-resolve;
-a reputação de prudência tem vocabulário próprio, por decisão do líder).
+Bronze/Prata/Ouro: a reputação de prudência tem vocabulário próprio, por decisão do líder. Os
+metais nomeiam os níveis das conquistas (`conquistas.md`), e os selos de domínio do Bestiário se
+chamam Visto, Conhecido e Dominado (decisões do líder de 23/12/2026).
 
 > **Nota para o `i18n-l10n-specialist`:** as chaves `economia.reputacao.imprudente` (nome
 > provisório) entram no catálogo com valores **divergentes de propósito** entre pt-br
@@ -509,3 +510,7 @@ tem uma célula pendente: o momento M1 do Boss final, que aguarda o líder. Os M
 8) seguem PROPOSTA de forma, pendente de aprovação item a item; os números exatos de cada um
 (pesos de F1-F8, duração e bateria do Firewall, limiares de patamar) ficam `//PLAYTEST`, a fechar
 com dados de simulação, igual ao resto do balanceamento do motor.
+
+---
+
+**Última revisão:** 23/12/2026: §6.2, os metais nomeiam os níveis das conquistas e os selos de domínio do Bestiário se chamam Visto, Conhecido e Dominado, pela decisão do líder de 23/12/2026.

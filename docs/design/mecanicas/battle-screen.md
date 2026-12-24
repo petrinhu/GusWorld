@@ -259,8 +259,8 @@ O playtest pegou que o combate sem RITMO atropela tudo (inimigos agem antes do j
 - **D12 Log narra a CONSEQUENCIA:** nao so "X atacou", mas "X atacou Y: Y recebeu N de dano" e o status ("Y ficou com Stun"). A apresentacao monta a linha completa a partir do dano + status que o motor ja entrega. E com o pacing, o log nao rola rapido demais (uma linha por evento no ritmo).
 - **D13 Estado de HOLD na abertura + verbo "Resolver sem encarar" (canon 2026-06-25, combat.md §19; SO TRASH).** O estado parado do D10 e um HOLD que espera o input. Opcoes apresentadas:
   - **[Encarar] (Enter):** inicia o combate normal (caminho ja descrito em D10). Custo ZERO de atrito (default; 99% das lutas).
-  - **[Resolver sem encarar] (tecla dedicada):** SO aparece para TRASH com selo de dominio Bronze+ (gate de onboarding; combat.md §19.2). Ao apertar, abre o **aviso de consequencias** com o **rotulo de risco** (LOW / MEDIUM / HIGH, lido do Knowledge; HIGH adverte explicitamente que pode mandar a party pro Hospital). Confirmar -> roda o auto-resolve headless (`AutoResolveBrain`, combat.md §19.6) -> terminal de resultado `-O0` (§3.1). Voltar -> encara.
-  - Em luta NAO-trash ou sem selo, o verbo NAO aparece; o HOLD ainda espera [Encarar] (Enter) para iniciar (o hold de abertura e universal; o verbo de pular e condicional ao tier Trash + selo Bronze+).
+  - **[Resolver sem encarar] (tecla dedicada):** SO aparece para TRASH com selo de dominio Visto ou acima (gate de onboarding; combat.md §19.2). Ao apertar, abre o **aviso de consequencias** com o **rotulo de risco** (LOW / MEDIUM / HIGH, lido do Knowledge; HIGH adverte explicitamente que pode mandar a party pro Hospital). Confirmar -> roda o auto-resolve headless (`AutoResolveBrain`, combat.md §19.6) -> terminal de resultado `-O0` (§3.1). Voltar -> encara.
+  - Em luta NAO-trash ou sem selo, o verbo NAO aparece; o HOLD ainda espera [Encarar] (Enter) para iniciar (o hold de abertura e universal; o verbo de pular e condicional ao tier Trash + selo Visto ou acima).
   - O atalho global para pular em massa e o **toggle "Auto-resolver" do HUD de 3 estados** (Encarar tudo / Auto so dominado [default] / Auto maximo; combat.md §19.5). O verbo per-luta e o override pontual no estado default.
   - Consequencia arquitetural: o `PacingDirector` ganha o estado de HOLD inicial esperando input (ja existe `WaitingPlayerInput`; aqui e um hold de abertura ANTES do 1o turno, com o menu [Encarar]/[Resolver sem encarar]). O auto-resolve em si nao usa a BattleScene (roda a FSM headless); so o resultado volta pro terminal.
 
@@ -299,4 +299,4 @@ A regra canonica: o motor (`domain/`, `core/`) permanece POCO puro; a BattleScre
 
 ---
 
-**Última revisão:** 23/12/2026: opção "reduzir clarões" na entrada da luta (§3.3) e registro da luta que só avança quando o jogador aperta, com o modo sem pressa ligado (D8, §5.2), pelas decisões de acessibilidade do líder de 23/12/2026.
+**Última revisão:** 23/12/2026: selo de domínio com o nome Visto no D13, pela decisão do líder de 23/12/2026 sobre os níveis das conquistas (`conquistas.md`); opção "reduzir clarões" na entrada da luta (§3.3) e registro da luta que só avança quando o jogador aperta, com o modo sem pressa ligado (D8, §5.2), pelas decisões de acessibilidade do líder de 23/12/2026.

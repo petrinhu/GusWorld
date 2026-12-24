@@ -75,7 +75,7 @@ Isto é **knowledge-gate**, no mesmo padrão já canônico do projeto (ex.: "Kno
 | C-05 (mocap) | Não se aplica. |
 | **C-06 (dificuldade dinâmica adaptativa)** | O gate é **conhecimento** (flag de progresso), nunca desempenho do jogador; não é dificuldade adaptativa. Conferido com atenção por ser o corte mais próximo do risco aqui. |
 | C-07 (mod/editor) | Não se aplica. |
-| C-08 (placar/ranking) | A conquista oculta proposta (§8) é interna, não ranking entre jogadores; o corte proíbe ranking, não conquista interna (o próprio texto do corte abre essa exceção). |
+| C-08 (placar/ranking) | A conquista oculta (§8) não é placar nem ranking entre jogadores. Ela vai também à Steam (`conquistas.md` §5.5); a redação do corte, que fala em "internal achievements", está na pergunta 10 da `conquistas.md` §3. |
 | C-09 (PT+EN completo) | Sem impacto; texto novo entra nos dois idiomas quando escrito. |
 | C-10 (certificação console) | Não se aplica. |
 | C-11/C-12 (romance) | Não se aplica; Inácia é NPC adulto, sem enredo romântico. |
@@ -83,9 +83,9 @@ Isto é **knowledge-gate**, no mesmo padrão já canônico do projeto (ex.: "Kno
 | C-15 (duração fixa) | Conteúdo opcional dentro do escopo fechado por conteúdo; não fixa hora nenhuma. |
 | **C-16 (tutorial parede de texto)** | Verificado com atenção: a fala de Inácia (§3) é bark curto, não aula; a lei nunca é explicada em tela nem em pop-up. |
 
-## 8. Conquista oculta (nome e gatilho provisórios, mesmo padrão de `conquistas.md`)
+## 8. Conquista oculta (nível ouro; nome e gatilho provisórios)
 
-Nome de exibição e dica são prosa/asset (GW-08), pendente de `narrative-writer`. Gatilho de domínio, provisório: destrava quando o jogador confirma corretamente, usando só o padrão numérico (sem outro sinal de reputação já revelado), qual vendedor do Mercado é o fraudador. `id` provisório (`snake_case`, GW-22): `achv_nose_never_lies`. **Não fechado**, é sugestão; o líder decide o nome final junto com o texto (mesmo processo de `conquistas.md` §3).
+A conquista entra no catálogo no nível **ouro**, escondida, por decisão do líder de 23/12/2026 (`conquistas.md` §6.1, nº 4). Nome de exibição e dica são prosa/asset (GW-08), pendente de `narrative-writer`. Gatilho de domínio, provisório: destrava quando o jogador confirma corretamente, usando só o padrão numérico (sem outro sinal de reputação já revelado), qual vendedor do Mercado é o fraudador. `id` provisório (`snake_case`, GW-22): `achv_nose_never_lies`. Nome e gatilho **não estão fechados**: o líder decide o nome final junto com o texto, e a margem do que conta como suspeito continua pendente (§10.2).
 
 ## 9. Como Inácia guarda isto no CHARS.md
 
@@ -101,4 +101,4 @@ Aplicado nesta mesma fatia (canon do líder, não invenção de agente): `CHARS.
 
 ---
 
-**Última revisão:** 23/12/2026. Canon do mecanismo, decisão do líder; margem de suspeito e prosa final continuam pendentes (§10.2, §10.3).
+**Última revisão:** 23/12/2026. Canon do mecanismo, decisão do líder; a conquista entra no catálogo no nível ouro, escondida, e vai também à Steam, pelas decisões do líder de 23/12/2026 sobre conquistas (§8 e linha do C-08); margem de suspeito e prosa final continuam pendentes (§10.2, §10.3).

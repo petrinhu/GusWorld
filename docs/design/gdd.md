@@ -149,8 +149,12 @@ Plano de medição: `docs/qa/playtest_plan_vs.md`.
 - Console port no MVP (Linux v1; Windows export template preparado mas ship pós-v1).
 - **Tradução:** inglês entra no lançamento; conteúdo em pt-br e inglês na 1.0, com a estrutura de internacionalização (de pé desde F2-S.11) já em uso pleno. Ver `B9`/`D19` no `TODO.md`.
 - Mod support / in-game editor.
-- **Achievements:** o jogo tem conquistas internas; **placar e ranking entre jogadores continuam cortados** (`C-08`, `GODS_LAWS.md`) — o jogo é single-player e offline (`C-01`), um ranking não teria com quem comparar. **O que continua de fora, por ora:** integração com a Steam, por depender do SDK proprietário do Steamworks, incompatível com a AGPL-3.0 herdada do GlintFx; decidida quando a distribuição for real.
+- **Achievements:** o jogo tem conquistas (`mecanicas/conquistas.md`), e **placar e ranking entre jogadores continuam cortados** (`C-08`, `GODS_LAWS.md`; o jogo é single-player, `C-01`). A conquista ganha fica no álbum da máquina, no jogo salvo e na Steam. Quem fala com a Steam é uma ponte separada: um programa fora do jogo e fora do GlintFx, que vai só no pacote da loja; uma chave nas opções desliga o envio (decisões do líder de 23/12/2026).
 - Tutorial wall-of-text / cinemática de abertura > 90s.
 - Número de horas fixado para a campanha: o escopo se fecha por conteúdo, no orçamento de cada área e de cada dungeon, e a campanha é longa por desenho, na ordem de meses de jogo (corte C-15 do GW-29).
 
 Crafting não é corte, mas carta não se fabrica, só se copia (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 42): as estações do grupo fazem só poções, cartuchos, calibrações e implantes (`mecanicas/economia.md` §7), carta vem de loja, saque e achado (`mecanicas/deck-mao-sistema.md` §6.1), e a cópia caseira ou pirata de carta fica na bancada do mercado negro (`mecanicas/cartas-hardware-pirataria-energia.md` §15; `mecanicas/cartas-technomagik.md` §2.2 a §2.4). Economia de cidade também não é corte, mas é conteúdo a especificar, não prometido no escopo (`economia.md` §0.3).
+
+---
+
+**Última revisão:** 23/12/2026: §9, linha das conquistas: álbum da máquina, jogo salvo e Steam, com a ponte separada e a chave que desliga o envio, pelas decisões do líder de 23/12/2026.
