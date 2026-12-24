@@ -99,6 +99,7 @@ A regra antiga, "cidade e Selve nunca se misturam até o ato 3", sai desta seç�
 - **Fronteira (Orla Recursiva):** mostra a mistura de cidade e floresta sempre. Ela muda com a profundidade: começa construída e vai ficando natural conforme o jogador desce (`mundo-topologia.md` §4). É a única área de transição.
 - **Fusão plena de paletas:** só no clímax final, na Selve Profunda (decisão do líder de 23/12/2026).
 - **Demais áreas:** uma paleta limpa, sem híbrido espalhado. Mistura visual de cidade com Selve fora da fronteira e do clímax é reprovada.
+- **Exceção permitida (Catedrais de Silício):** as Catedrais de Silício podem misturar cidade e Selve, como mais uma exceção permitida (decisão do líder de 24/12/2026).
 - **Gus:** a paleta de §4.3 vale em todas as áreas, sem mudança por família.
 
 ### 4.5 Famílias de cenário, ambientes sonoros e pendências
@@ -117,8 +118,6 @@ A regra antiga, "cidade e Selve nunca se misturam até o ato 3", sai desta seç�
 **Decisões do líder de 23/12/2026:** a Orla Recursiva não tem família própria e é a mistura das famílias 1 e 7 (§4.4); a Montadora Confluência entra na família 4, a Área faraday na 6, a Selve Profunda na 7 e a família 8 no Núcleo Metropolitano. As paletas das famílias 2 a 6 e 8 saem de amostras do diretor de arte, uma imagem por família com a variação de cada área, e o líder aprova uma por uma.
 
 **Ambientes sonoros:** um por família, com variação por área, conforme a decisão de 07/12/2026. Os oito, com nome e desenho, foram aprovados pelo líder em 23/12/2026, e o desenho de cada um (o que soa sempre, o que soa de vez em quando e o silêncio dele) está em `docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §4. Na Orla Recursiva, o som mistura o 1 e o 7, como a paleta (§4.4).
-
-**Conflito aberto (não resolvido aqui):** o ato 3 do color script (§6) pede mistura deliberada de cidade e Selve nas Catedrais de Silício, e `docs/design/pillars.md` Pillar 5 (linha 185) chama o cenário 8 de clímax do ato 3, com exterior híbrido de cidade e Selve; a §4.4 põe o clímax final na Selve Profunda e reprova mistura fora da fronteira e desse clímax. Decisão pendente do líder.
 
 ### 4.6 Os dois vermelhos
 

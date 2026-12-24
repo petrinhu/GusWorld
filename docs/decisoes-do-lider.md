@@ -4572,3 +4572,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 ### 2026-12-24 18:38 -0300 | Mistura de cidade e Selve no ato 3
 - As Catedrais de Silício podem misturar cidade e Selve, como mais uma exceção permitida.
 - Decidiu: o líder.
+
+### 2026-12-24 18:41 -0300 | Save do Hardcore preso ao computador
+- Pedir ao GlintFx a opção de ligar o save do Hardcore a um valor de hardware, ou outra forma.
+- Palavras: "Peça a opção de ligar o save do hardcore a algum valor de hardware ou outra forma?"
+- Decidiu: o líder.
