@@ -4209,3 +4209,16 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Marca, verbatim: "depois resolvo".
 - Advogado, verbatim: "esqueça isso".
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 22:35 -0300 | Save do perfil em seções seladas em separado | a ratificar
+- Pergunta: com um único `[hash16].gw.sv` por perfil, como manter as garantias do Hardcore (saves normais nunca tocados; só o slot Hardcore preso à máquina; apagamento por trechos sem apagar o perfil) e as linhas T1.1 e T1.2 do ADR-007?
+- Opções: (1) seções seladas em separado, uma por espaço de save, com índice selado, chave de máquina só no Hardcore e cadeia de backup por seção; (2) um selo único sobre o arquivo, que quebra as três garantias; (3) os seis slots normais num bloco e o Hardcore à parte, em que um byte podre perde os seis; (4) Hardcore em arquivo separado, o que só o líder pode escolher.
+- Escolha: (1). Cada seção é um envelope próprio, alinhado a 4 KiB, com perfil, slot, tipo e geração dentro do conteúdo selado; gravar um slot reescreve só a seção dele; a falha de uma seção não derruba o perfil; o apagamento do Hardcore age só na seção Hardcore dos exemplares, sem remover arquivo; a âncora fora do arquivo é por perfil; criptografia só do GlintFx. Ficam com o líder: onde ficam os 3 backups e se o destravamento do Hardcore vale por perfil ou por máquina.
+- Por quê: é a única opção que mantém as garantias com o arquivo único que o líder decidiu, sem enfraquecer proteção.
+- Porta: mão dupla até o primeiro save de jogador; depois, mão única.
+- Custo de reverter: hoje, reescrever o §2.3 de `modos-morte.md` e um ADR; depois, um migrador de formato.
+- Decidiu: Caetano (CTO)
+- Fontes: https://developers.google.com/tink/bind-ciphertext, https://developers.google.com/tink/aead, https://developers.meta.com/horizon/documentation/native/ps-save-game-best-practices/, https://learn.microsoft.com/windows/win32/api/winbase/nf-winbase-replacefilew
