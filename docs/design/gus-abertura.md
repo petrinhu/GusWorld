@@ -75,7 +75,7 @@ Quebrar o dia comum. Catalyst (Save the Cat) / chamado à aventura que ainda nã
 
 ### Conteúdo estrutural
 
-O mentor **Brunus Vetorial** (boticário itinerante, ~700 anos, cf. `brunus-vetorial.md`) **desaparece**. O sumiço precisa ser sentido, não anunciado por HUD. Três mecanismos candidatos de descoberta foram considerados, estruturalmente equivalentes:
+O mentor **Brunus Vetorial** (boticário itinerante, ~700 anos, cf. `brunus-vetorial.md`) **desaparece**. Ele é mentor do Gus há poucas semanas quando some, e o pai do Gus sabe mais do que diz (decisão do líder de 23/12/2026). O sumiço precisa ser sentido, não anunciado por HUD. Três mecanismos candidatos de descoberta foram considerados, estruturalmente equivalentes:
 
 | Opção | Mecanismo | Prós | Contras |
 |---|---|---|---|
@@ -150,8 +150,8 @@ O recado insinua que:
 | # | Setup (beat/cena) | Payoff alvo | Tipo | Status |
 |---|---|---|---|---|
 | ABERTURA-1 | Beat 4, recado do Brunus, menção velada à "força antiga" | Endgame (reveal ligado a Dragon Victory / lore de origem, beat exato TBD em `arco-principal.md`) | Diálogo/texto | plantado, payoff a determinar |
-| ABERTURA-2 | Beat 4, "Brunus sabia de algo perigoso" | Reveal futuro do que o Brunus de fato sabia/fez (não necessariamente o Dragon Victory; pode ser lore intermediária a definir) | Diálogo/texto | plantado, payoff a determinar |
-| ABERTURA-3 (opcional) | Objeto plantado no beat 1 (item do Brunus no quarto do Gus) | Reencontro ou reconhecimento do mesmo objeto em cena futura com o Brunus (se/quando reaparecer) | Visual/mecânico | plantado, payoff a determinar |
+| ABERTURA-2 | Beat 4, "Brunus sabia de algo perigoso" | O motivo da fuga do Brunus se revela na masmorra final, no coração da Selve Profunda, depois dos rastros dele em cada região no Ato 2; no caminho do Dragão, a revelação do segredo dele, na Cúpula, é do Yakov e dos companheiros (decisões do líder de 23/12/2026; `arco-principal.md`, Ato 3, Etapas 3 e 5) | Diálogo/texto | plantado, payoff decidido |
+| ABERTURA-3 (opcional) | Objeto plantado no beat 1 (item do Brunus no quarto do Gus) | Reencontro ou reconhecimento do mesmo objeto em cena futura com o Brunus, que reaparece no Ato 3 em todos os caminhos (decisão do líder de 23/12/2026); a cena exata segue a determinar | Visual/mecânico | plantado, payoff a determinar |
 
 ### [A BRAINSTORMAR]
 
@@ -254,7 +254,7 @@ O documento `arco-principal.md` (canônico, Revisão 1) já contém um rascunho 
 6. Se há ou não beat de despedida com a Gargi no beat 5, e seu conteúdo exato.
 7. Suporte físico do recado (papel vs outro meio) e se há puzzle leve para encontrá-lo.
 8. Local canônico da botica-laboratório do Brunus em `PLACES.md` (ainda não cadastrado).
-9. Ponto exato de payoff das entradas ABERTURA-1/2/3 do foreshadowing tracker (§5) em `arco-principal.md`.
+9. Ponto exato de payoff das entradas ABERTURA-1 e ABERTURA-3 do foreshadowing tracker (§5) em `arco-principal.md`; o da ABERTURA-2 está decidido (§5; decisões do líder de 23/12/2026).
 10. Sincronização formal de `arco-principal.md` §Ato 1 Setup com este esqueleto (§10).
 
 ---
@@ -296,7 +296,7 @@ Encaixa **imediatamente após o Beat 5** (§6): o Gus sai do apartamento Vance, 
 | 3 | Gus faz **scan + triangulação** com os óculos táticos: cada aparato lido dá um dado (hora, direção do "sinal", tipo de corrupção), e a direção aponta para um marco do bairro, nunca para um ponto cardeal (decisão do líder de 23/12/2026); ele cruza pra deduzir o foco | Pillar 3 (hardware do Gus) + Pillar 4 (lógica); reusa o verbo scan do Beat 1 | **BARATO**: interação com objeto + caderno de pistas no HUD + 1 dedução (escolher a resposta) |
 | 4 | A trilha leva a um **fragmento antigo** que um **catador dos Ferrovelhos** desenterrou e espalhou pelo bairro (vendendo sucata) | Raiz do mistério; teia com Ferrovelhos/FIR canon | BARATO (ver §13.4) |
 | 5 | Conter o caco **não para** o defeito — a **fonte ainda transmite de baixo**. Escala a aposta e amarra no gancho da força antiga (algo grande sob o mundo) | Foreshadow velado (§5); motiva a descida | BARATO (é lore + reação) |
-| 6 | Gus **desce aos Dutos** e acha a fonte nos níveis de cima: um **aparato da Era 1 ainda ligado** num pilar menor da mesma obra do Pilar Era 1, cujo pilar grande fica para depois (decisão do líder de 23/12/2026). Dentro dele, um **ruído/padrão sutil e não-nomeado** (foreshadow velado do Patch-Zero — ver §13.9) | Conecta à tecnologia perdida da Era 1 (mundo dos mestres do Codex), velando o segredo grande; planta o Patch-Zero sem nomear | BARATO-MÉDIO: 1 objeto-cenário destacado + 1 linha de Diário/log |
+| 6 | Gus **desce aos Dutos** e acha a fonte nos níveis de cima: um **aparato da Era 1 ainda ligado** num pilar menor da mesma obra do Pilar Era 1, cujo pilar grande fica para depois (decisão do líder de 23/12/2026). Dentro dele, um **ruído/padrão sutil e não-nomeado** (foreshadow velado do Patch-Zero — ver §13.9), com par visual tão discreto quanto o som, sempre ligado e também não-nomeado (decisão do líder de 23/12/2026; `docs/narrative/characters/patch-zero.md`, canal 2) | Conecta à tecnologia perdida da Era 1 (mundo dos mestres do Codex), velando o segredo grande; planta o Patch-Zero sem nomear | BARATO-MÉDIO: 1 objeto-cenário destacado + 1 linha de Diário/log |
 | 7 | **Cauã "Volt"** aparece **hostil** (forasteiro mexendo no lar dele → acha que o Gus causou o defeito) → atrito → resolvem o aparato **juntos** → primeiro companion | Introdução do companion #1 (rivais→amigos); complementaridade lógica+energia | BARATO (diálogo) + o puzzle de §13.5 |
 | 8 | **Na saída, juntos:** um **autômato corrompido** (drône de manutenção "possuído" pelo mesmo sinal) bloqueia um **corredor estreito** — o **primeiro combate do jogo, COOPERATIVO** (Gus + Cauã), não solo | Ensina combate no primeiro momento em que ele é narrativamente necessário, já com a party; amarra o combate ao mistério (não à Sterling) | BARATO-MÉDIO: 1 encontro de combate reusando o inimigo-autômato |
 

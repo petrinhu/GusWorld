@@ -25,8 +25,9 @@ divergência. Há **duas bancadas** no Edifício Vance: a da **Gargi Vance**, at
 apartamento, 6º andar**, visível da rua (`sinopse.md:80`; `CHARS.md:47`) — **não** é o acesso; e a
 de **Pyotor Vance, herdada pelo Gus**, no **Subsolo do Edifício Vance**, sub-local distinto do
 apartamento, na base do prédio (`PLACES.md:84`), sob um alçapão coberto por carpete que o próprio
-Gus nunca notou (`docs/narrative/environments/01-cidade-cyber-gotica.md:50-51`). **É este** o
-acesso à dungeon.
+Gus nunca notou (`docs/narrative/environments/01-cidade-cyber-gotica.md:28` e `:53`). **É este** o
+acesso à dungeon: a masmorra de oito níveis se entra pelo alçapão sob o tapete do Gus (decisão do
+líder de 23/12/2026).
 
 Gêmeos verificados por busca literal (`D27`, "disco de ouro", "Subsolo do Edifício Vance",
 "alçapão"): **encontrados 8 arquivos, analisados 8, falharam 0**, sem contradição entre eles.
@@ -123,9 +124,11 @@ da porta (entre `N1` e `N2`) não muda com este canon.**
 
 ## 5. Cortes da GW-29 atravessados
 
-Nenhum corte é contradito. **C-02** (gating nunca é trava dura): a porta é atalho, nunca único
-acesso — a entrada pelo Edifício Vance sempre funciona sozinha. **Cabe.** A única trava dura do
-jogo é a cadeia da última masmorra (decisão do líder de 23/12/2026; `mundo-topologia.md` §1).
+Nenhum corte é contradito. **C-02** (gating nunca é trava dura): a porta soterrada tranca só um
+atalho, nunca o único acesso — a masmorra se entra pelo alçapão sob o tapete do Gus, e a entrada
+pelo Edifício Vance sempre funciona sozinha (decisão do líder de 23/12/2026). **Cabe.** A cadeia da
+última masmorra segue como a única trava dura do jogo (decisão do líder de 23/12/2026;
+`mundo-topologia.md` §1).
 
 ## 6. Handoff
 

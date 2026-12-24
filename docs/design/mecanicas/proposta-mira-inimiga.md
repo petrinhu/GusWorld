@@ -196,9 +196,9 @@ de origem: o jogador ouve a promessa, vê a intenção, e entende a IA sem preci
 
 | # | Momento | Quem declara | Alvo | Âncora canônica |
 |---|---|---|---|---|
-| **M1** | Confronto com o antagonista adulto | Sterling Locke | Gus | `sterling-locke.md`; ele é predador corporativo e o conflito é pessoal |
+| **M1** | Confronto com o antagonista adulto, na luta do Sterling na Cúpula, antes da última luta, contra o Patch-Zero (decisões do líder de 23/12/2026) | Sterling Locke | Gus | `sterling-locke.md`; ele é predador corporativo e o conflito é pessoal |
 | **M2** | Emboscada de facção a uma desertora | Cult | Iara | `iara-lumen.md`: ela é **desertora do Cult**; desertor é alvo prioritário por definição |
-| **M3** | Após a traição | Dante | quem ele conhece melhor | `dante-grid.md`: ele foi da party, sabe as fraquezas, a vendeta é dele *contra* vocês |
+| **M3** | Após a traição | Dante | quem ele conhece melhor | `dante-grid.md`: ele foi da party, sabe as fraquezas, a vendeta é dele *contra* vocês. Na traição ele se mostra cínico ("eu escolhi"), e a frase dele não revela a ameaça à mãe, que ele esconde e que só aparece na Caverna dos Perdidos (decisão do líder de 23/12/2026) |
 | **M4** | Facção ofendida por escolha do jogador | facção da quest | quem tomou a decisão | consequência de escolha, não roteiro fixo |
 | **M5** | Boss revisitado | o boss derrotado antes | quem deu o golpe final | rancor acumulado; premia memória de jogo |
 | **M6** | Anomalia / Patch-Zero | ninguém | — | **exceção deliberada**: o Patch-Zero é caótico por canon (`is_chaotic`), não declara nem cumpre promessa. O contraste com todos os outros é o que faz ele assustar. Pela decisão do líder de 07/12/2026, o caos dele sai novo a cada tentativa, mesmo depois de recarregar (`combat.md` §13). |

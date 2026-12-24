@@ -140,6 +140,7 @@ Zonas infectadas têm, misturado ao soundscape diegético, um **ruído baixo que
   - "... ele mente ... ele também mente ... ambos mentem ..."
   - "... abram ... abram ... abram ..."
 - **Frequência:** baixa, contínua. Player com fone percebe melhor que com auto-falante (sutileza de design sonoro).
+- **Par visual (decisão do líder de 23/12/2026):** o próprio ruído tem par na tela, tão discreto quanto o som e sempre ligado (`docs/design/pillars.md`, Pillar 4, "Som que informa"). O par aparece só quando o ruído toca, nas mesmas condições dele (o sussurro condicional do Dante, abaixo, só com o Dante na party), nunca forma frase inteira, não diz de onde o som vem e nunca fica mais legível que o próprio som. A forma (onda, ícone ou texto curto) fica com o `art-director` e o `audio-designer-composer`, e quem a desenha é o GlintFx.
 - **Sussurro condicional, Dante em zona infectada (F126).** Quando Dante está fisicamente presente na party e atravessa zona infectada por Patch-Zero (Selve Profunda arco Jaci, catedral contaminada durante arco Bento, Núcleo Mandelbrot externo), um sussurro adicional se sobrepõe ao soundscape. Frase fragmentada, em texto curto e apagado na tela, sobre o ruído que lembra sussurro em volume baixíssimo (somente perceptível com fone + atenção), sem voz: "*ele não compila ... interpretam por ele ... ele pertence ao outro.*" Inaudível em qualquer outra composição de party na mesma zona. Patch-Zero reconhece Dante como vetor antes do player. Registrado no Diário como "anomalia" não-explícita (entry curta, sem identificar o referente). Knowledge alta cruza retroativamente após reveal climax Etapa 1.
 
 ### Canal 3: Persona dialogável em boss arenas
@@ -422,4 +423,4 @@ verificar amanhã.
 
 ---
 
-**Última revisão:** 2026-12-23: o Patch-Zero como quem restaurou o Sterling e a última luta do jogo, contra ele, na arena que vira floresta, pelas decisões de história do líder de 23/12/2026; e os canais 2 e 3 soam sem voz humana, com a fala em texto, o ruído que lembra sussurro e o toque de fala digital corrompido, pela decisão de som do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23: o Patch-Zero como quem restaurou o Sterling e a última luta do jogo, contra ele, na arena que vira floresta, pelas decisões de história do líder de 23/12/2026; e os canais 2 e 3 soam sem voz humana, com a fala em texto, o ruído que lembra sussurro e o toque de fala digital corrompido, pela decisão de som do líder de 23/12/2026; o ruído do canal 2 ganha par visual tão discreto quanto o som, pela decisão do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico. Atualizações exigem aprovação do criador supremo.

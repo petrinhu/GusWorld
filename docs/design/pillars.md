@@ -72,7 +72,7 @@ QTE; real-time twitch; HP-sponge boss; dano inflacionado por level; "spam habili
   - Maioria da Selve: **caos determinístico** (parece caos, é Mandelbrot).
   - **Fronteira final / Patch-Zero**: caos genuíno irredutível — limite do conhecimento, núcleo de terror narrativo.
   - **Caos novo por tentativa** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`): contra o Patch-Zero, o comportamento caótico sai diferente a cada nova luta, mesmo que o jogador repita as escolhas depois de recarregar. É a única exceção à regra de que recarregar repete o resultado, e a gravação da partida continua reproduzindo tudo exatamente (`combat.md` §13).
-  - **Contraste no combate:** o Sterling é a fechadura que se decora; o Patch-Zero é o caos que não se decora (`combat.md` §13).
+  - **Contraste no combate:** o Sterling, como todo chefe, repete a cada tentativa as mesmas fases e os mesmos golpes, com a ordem sorteada dentro da fase, e a carta de prever continua valendo; o Patch-Zero é o caos que sai novo a cada tentativa (decisões do líder de 07/12/2026 e de 23/12/2026; `combat.md` §13).
 
 ### Antagonista coerente
 
@@ -104,7 +104,7 @@ QTE; real-time twitch; HP-sponge boss; dano inflacionado por level; "spam habili
 
 ### Antagonista coerente
 
-**Sterling Locke tem 4º elemento proprietário (Locke Core + Rede Distribuída)** que Gus NÃO TEM nem terá. Vantagem corporativa: implante neural cortical (Locke Core) + enxame de drones/proxies (Rede). Gus combate **decodificando**, não copiando — coerência etimológica "Locke = fechadura". Boss final 2 fases: derrota Rede → expõe Locke Core → decodifica via knowledge farming.
+**Sterling Locke tem 4º elemento proprietário (Locke Core + Rede Distribuída)** que Gus NÃO TEM nem terá. Vantagem corporativa: implante neural cortical (Locke Core) + enxame de drones/proxies (Rede). Gus combate **decodificando**, não copiando — coerência etimológica "Locke = fechadura". Luta do Sterling na Cúpula, em 2 fases: derrota Rede → expõe Locke Core → decodifica via knowledge farming. Quando ele cai, a última luta é contra o Patch-Zero, que o restaurou, com os cinco, na arena que vira floresta (decisões do líder de 23/12/2026).
 
 ### Anti-mecânicas
 
@@ -137,7 +137,7 @@ Arc clássica de iniciação heroica: perde → recupera → integra.
 
 A morte de Gus tem consequência mecânica distinta por nível (default = **Médio**; dificuldade **fixa por save**; detalhe canônico em `docs/design/mecanicas/modos-morte.md`, decisões do líder 2026-07-03/10):
 
-- **Fácil**: HP=0 → reload do último save (game over JRPG clássico). Depois de três derrotas na mesma luta, o jogo oferece seguir a história como se o jogador tivesse vencido, sem prêmio; quem recusa continua tentando, e a luta final fica fora da oferta (decisão do líder de 23/12/2026; detalhe em `docs/design/mecanicas/modos-morte.md` §1). É uma oferta que o jogador aceita ou recusa, e a dificuldade não muda sozinha (corte `C-06`).
+- **Fácil**: HP=0 → reload do último save (game over JRPG clássico). Depois de três derrotas na mesma luta, o jogo oferece seguir a história como se o jogador tivesse vencido, sem prêmio, e essa vitória sem prêmio ainda entrega o que a história exige; quem recusa continua tentando, e a luta final fica fora da oferta (decisões do líder de 23/12/2026; detalhe em `docs/design/mecanicas/modos-morte.md` §1). É uma oferta que o jogador aceita ou recusa, e a dificuldade não muda sozinha (corte `C-06`).
 - **Médio** *(default)*: HP=0 → whiteout no Hospital com perdas (economia Fibonacci, `economia.md` §3).
 - **Difícil**: HP=0 → respawn deslocado + stats quase-zero (Selve Sombria se criatura matou / casa destruída se humano), recuperação por marcos. Enquadramento **técnico** (fail-safe corrompido, log glitchado, sem testemunha nem reconhecimento de "quase-morte") — protege a exclusividade do Dragon Victory.
 - **Hardcore/Hell** *(unlock pós-zerar o Difícil, preso à máquina)*: HP=0 → **kernel panic puzzle** como ÚLTIMA CHANCE (resolve = sobrevive; falha = **permadeath** real). Save isolado, cifrado+selado, destruído de forma irrecuperável na morte (wipe seguro).
@@ -151,7 +151,13 @@ A morte de Gus tem consequência mecânica distinta por nível (default = **Méd
 
 ### Temas dark calibrados
 
-**SIM:** morte de NPCs off-screen ou estilizada (compila erro + dissolve); vício digital não-glorificado; exploração corporativa de crianças órfãs (subtema Sterling); traição íntima (Dante); bullying / isolamento como backstory. **Sangue:** **pouco** em batalha (gota leve, não jato) + indicador "ferido" andando (postura, mancando).
+**Classificação, numa frase só (decisão do líder de 23/12/2026):** indicado a partir de 14; protagonista de 11; feito para jogar junto. A regra se parte em duas listas.
+
+**A proteção do Gus, fixa em qualquer idade:** não mata gente, não vira soldado, sem carne à mostra nele, sem romance, sem palavrão ("que horror" é o limite, `sinopse.md`).
+
+**O que o mundo em volta mostra, que segue a classificação (hoje 14):**
+
+**SIM:** morte de NPCs off-screen ou estilizada (compila erro + dissolve); a morte do Dante em cena e calada: no tiro, a câmera vai para a mãe, ele entrega o cordão, sem ferida à mostra, e "executar" continua fora (decisão do líder de 23/12/2026); vício digital não-glorificado; exploração corporativa de crianças órfãs (subtema Sterling); traição íntima (Dante); bullying / isolamento como backstory. **Sangue:** **pouco** em batalha (gota leve, não jato) + indicador "ferido" andando (postura, mancando).
 
 **NÃO:** suicídio; abuso físico explícito; sexualidade entre crianças; drogas reais; gore; **linguagem profana zero** (nem "droga"/"merda" — limpa total); fan-service edgy.
 
@@ -162,7 +168,7 @@ Indicador de HP baixo é **multimodal**: sangue + animação de postura + ícone
 Regras do jogo inteiro, decididas pelo líder em 23/12/2026 (`docs/decisoes-do-lider.md`, "Acessibilidade, itens 1 a 4", "Acessibilidade, itens 1 (confirmação), 6 a 8", "Acessibilidade, itens 10 a 13", "Som, itens 9, 10, 11, 13 e 14; duas conquistas" e "Dor auditiva, letra, glossário e frase do Cauã"):
 
 - **Clarões e movimento:** por padrão, os efeitos ficam como estão desenhados. A opção "reduzir clarões e movimento" troca o clarão por um escurecimento suave e desenha o tremor de tela e a falha de imagem na versão calma, e um aviso curto sobre clarões aparece na primeira abertura do jogo, na tela de proteções. Onde o clarão mora: `mecanicas/battle-anim.md` §3.3, `mecanicas/battle-screen.md` §3.3, `mecanicas/core-loop-exploracao.md` §4 e `docs/art/vfx-combate-familias.md`, princípio 6.
-- **Som que informa:** todo som que informa tem par na tela, sempre ligado: uma onda, um ícone ou um texto curto, desenhado pelo GlintFx. Nenhuma pista depende de o som vir da esquerda ou da direita, e a Zona do Silêncio se resolve inteira pelo que se vê. No menu de opções, "descrever sons" serve à música e ao som de ambiente que só dão clima; o menu não tem "legendas", porque o jogo não tem voz (corte `C-04`).
+- **Som que informa:** todo som que informa tem par na tela, sempre ligado: uma onda, um ícone ou um texto curto, desenhado pelo GlintFx. Nenhuma pista depende de o som vir da esquerda ou da direita, e a Zona do Silêncio se resolve inteira pelo que se vê. O sussurro do Patch-Zero também tem par na tela, tão discreto quanto o som (decisão do líder de 23/12/2026; `docs/narrative/characters/patch-zero.md`, canal 2). No menu de opções, "descrever sons" serve à música e ao som de ambiente que só dão clima; o menu não tem "legendas", porque o jogo não tem voz (corte `C-04`).
 - **Dor auditiva de propósito:** a cena da revelação da traição do Dante tem dor auditiva de propósito, na sobreposição das duas versões do tema dele (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §2). Um aviso na abertura do jogo diz que há momentos de som desconfortável de propósito. Nas configurações, a opção de manter a dor auditiva vem ligada por padrão, e desligá-la suaviza a sobreposição.
 - **Cor nos enigmas:** em todo enigma, nenhuma peça se distingue só pela cor; no vitral das quatro cores, cada cor de vidro tem também a sua textura gravada no próprio vidro (`docs/design/dungeons/areas-secretas/catedrais-vitral-quatro-cores.md` §1). O que distingue a peça é estado do mundo, à vista de todos, e não aponta a resposta (GW-38).
 - **Letra:** na tela-base de 1920x1080, o tamanho base da letra é o dobro do tamanho natural da fonte, e todo texto fica nesse tamanho base ou no dobro dele, nunca menor. A opção "letra grande" dobra as falas, o Diário e o texto de carta.
@@ -194,7 +200,7 @@ Romance; gore explícito centrado no Gus; fan-service edgy; dilema moral cínico
 | 5 | **Setor Mirage** (entretenimento) | Iara "Lumen" | Holo-publicidade sobreposta, refração instável, desorientação espacial. |
 | 6 | **Zona do Silêncio** (antenas mortas) | Linda "Siren" | Cânion tecnológico, silêncio gótico, ruído branco estático. |
 | 7 | **Selve Sombria** (fronteira tecnorgânica) | Jaci "Proxy" | Biomassa programada, padrões numéricos recorrentes visíveis, esporos sintéticos, fauna biocibernética. |
-| 8 | **Catedrais de Silício + Cúpula Sterling** (ato 3) (canon Pillar 5 setting 8 = climax ato 3 Sterling, NÃO confundir com environments/08-selve-profunda.md que é setting Selve Profunda Jaci) | Sterling Locke | **Mesmo setting, 2 zonas opostas**: exterior = híbrido corrompido (Sterling tentou fundir cidade+Selve, falhou); interior = estéril euclidiano perfeito (santuário negacionista). |
+| 8 | **Catedrais de Silício + Cúpula Sterling** (ato 3) (canon Pillar 5 setting 8 = a Cúpula, palco das duas últimas lutas do ato 3, a do Sterling e a do Patch-Zero; NÃO confundir com environments/08-selve-profunda.md, que é o setting Selve Profunda da Jaci e o fim da viagem) | Sterling Locke | **Mesmo setting, 2 zonas opostas**: exterior = híbrido corrompido (Sterling tentou fundir cidade+Selve, falhou); interior = estéril euclidiano perfeito (santuário negacionista). Na última luta, a arena da Cúpula vira floresta (decisões do líder de 23/12/2026). |
 
 ### Mecânicas que servem
 
@@ -208,7 +214,7 @@ Romance; gore explícito centrado no Gus; fan-service edgy; dilema moral cínico
 
 - **Ato 1**: cidade (Gus solo + introdução ao mundo + 1-2 recrutamentos).
 - **Ato 2**: incursões radiais (recruta resto dos companions, explora 5-7 settings).
-- **Ato 3**: Catedrais de Silício corrompidas → Cúpula Sterling estéril (todos reconvergem; Dante revela traição; combate final em 2 fases — Rede + Locke Core).
+- **Ato 3**: Catedrais de Silício corrompidas (todos reconvergem; Dante revela traição) → Caverna dos Perdidos → masmorra final na Selve Profunda, o fim da viagem → subida pelas drenagens → duas lutas seguidas na Cúpula Sterling: a do Sterling, em 2 fases (Rede + Locke Core), em chão de cidade, e, depois do ponto de retomada, a do Patch-Zero, a última, com os cinco, em chão de floresta. Os finais se escolhem na arena, depois da luta (decisões do líder de 23/12/2026; `docs/narrative/arco-principal.md`, Ato 3).
 
 ### Paletas e soundscape
 
@@ -287,4 +293,4 @@ D híbrido (P3 / narrative):
 - **Anti-pillars são checklist de rejeição** em design review.
 - **Sistemas-âncora** ganham doc próprio assim que entrarem em produção; este aqui é o índice de referência.
 
-**Última revisão:** 23/12/2026: decisões de acessibilidade do líder de 23/12/2026 no modo sem pressa (Pilar 1), na oferta do Fácil ("Game over") e nas regras da seção "Acessibilidade" do Pilar 4, com o tamanho base da letra no dobro do natural na tela-base de 1920x1080 e a opção de manter a dor auditiva, ligada por padrão; decisões de economia do líder de 23/12/2026 na XP e na trava contra a repetição do Knowledge Progression (Sistemas-âncora). Próxima revisão prevista: após vertical slice (três testadores da família, sem ajuda, pela decisão do líder de 07/12/2026 sobre a primeira fatia, + dados de perf).
+**Última revisão:** 23/12/2026: decisões de acessibilidade do líder de 23/12/2026 no modo sem pressa (Pilar 1), na oferta do Fácil ("Game over") e nas regras da seção "Acessibilidade" do Pilar 4, com o tamanho base da letra no dobro do natural na tela-base de 1920x1080 e a opção de manter a dor auditiva, ligada por padrão; decisões de economia do líder de 23/12/2026 na XP e na trava contra a repetição do Knowledge Progression (Sistemas-âncora); a vitória sem prêmio da oferta do Fácil ainda entrega o que a história exige ("Game over"), pela decisão do líder de 23/12/2026. Próxima revisão prevista: após vertical slice (três testadores da família, sem ajuda, pela decisão do líder de 07/12/2026 sobre a primeira fatia, + dados de perf).

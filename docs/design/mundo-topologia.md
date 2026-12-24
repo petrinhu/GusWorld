@@ -29,6 +29,8 @@ Mundo **sem gate duro de acesso às áreas, por design**, e sem mundo aberto (co
 
 > **Nota de canon (Periferia × Ferrovelhos, reconciliado 2026-07-12):** os dois são **duas zonas jogáveis do MESMO setting canônico "Periferia"** — **Periferia** (residencial oeste; Praça do Compilador, refugiados Tesla/Einstein) + **Ferrovelhos = "Periferia Industrial", distrito 2** (lore-bible §5.1: ferro-velho, oficinas, **lar do Dante**, atuação da FIR, economistas austríacos). Contíguos no mundo, divididos em dois mapas por gameplay.
 
+> **Nota de canon (as catedrais menores, decisão do líder de 23/12/2026):** cada catedral menor das Catedrais Neo-Sylvania tem uma face na cidade e uma raiz na floresta, ligadas por baixo (`sinopse.md`, Catedrais Neo-Sylvania). Em que área da cidade fica cada face, e se a ligação por baixo é passagem que o jogador anda, segue a decidir (`docs/design/mecanicas/proposta-tabela-de-ligacoes.md` §4, item 7).
+
 ## 3. Densidade (5 cheias + 8 enxutas = 13)
 
 Eixo de **população/quests** (independente da contagem de dungeons do §4):
@@ -69,6 +71,8 @@ Nota: os **Dutos** são "enxuta" de população mas já **densos de enredo** (mi
 1. **Fechada e invisível do lado do Edifício Vance.** Quem desce pelo alçapão do subsolo do Vance não a vê nem interage com ela.
 2. **Visível do lado dos Dutos Infernais desde o início, e soterrada.** O jogador vê a fechadura antes da chave, e a porta só abre quando o Cauã termina o arco dele; é de lá que a party a abre pela primeira vez (decisão do líder de 23/12/2026).
 3. **Depois de aberta uma vez, visível e utilizável dos dois lados, para sempre** — vira caminho alternativo entre as duas áreas, no mesmo padrão de atalho já canônico (§9: encurta entre dois pontos já alcançáveis, nunca é o único acesso).
+
+A porta soterrada tranca só esse atalho: a masmorra de oito níveis se entra pelo alçapão sob o tapete do Gus, no subsolo do Edifício Vance, e a cadeia da última masmorra segue como a única trava dura do jogo (§1) (decisão do líder de 23/12/2026).
 
 Especificação completa da dungeon (os 8 níveis, a segunda entrada, o objeto no fundo): `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` (`D27`).
 

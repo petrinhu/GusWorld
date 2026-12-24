@@ -142,13 +142,12 @@ Nenhuma personagem nova entra neste documento. Não há proposta pendente de pes
 **A bancada é a ativa da Gargi, e não a do subsolo do Edifício Vance.** A família tem duas bancadas, e o canon as fixa assim:
 
 - **Bancada ativa da Gargi:** na sala do apartamento Vance. A Gargi é técnica de bancada eletrônica e conserta placa-mãe à noite nessa sala (`sinopse.md`, seção de família; `CHARS.md`, §4).
-- **Bancada herdada do Pyotor:** no subsolo do Edifício Vance, sobre um piso coberto de carpete, com um alçapão sob o carpete cujo conteúdo o canon não define (`PLACES.md`, linha 84). (PLACES.md:84 registra uso atual pelo Gus; a conciliação fica para o líder) (revisão 22/12/2026)
+- **Bancada herdada do Pyotor:** no subsolo do Edifício Vance, sobre um piso coberto de carpete (`PLACES.md`, linha 84), com um alçapão sob o carpete por onde se entra na masmorra de oito níveis do subsolo (decisão do líder de 23/12/2026; `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` §1). (PLACES.md:84 registra uso atual pelo Gus; a conciliação fica para o líder) (revisão 22/12/2026)
 
-A escolha da bancada da Gargi tem três razões:
+A escolha da bancada da Gargi tem duas razões:
 
 1. Segundo este documento, ela é a bancada em uso; a pendência sobre o uso registrado está na bancada herdada, acima. Um ajuste ao vivo pede ferramenta espalhada, energia e alguém trabalhando ao lado, e a sala da Gargi é o lugar onde isso acontece todas as noites.
 2. Ela fica no apartamento, que é a safe base do Gus. A cena de ajuste fica no lugar que o jogador já conhece.
-3. A bancada do subsolo deixa em aberto o que há sob o alçapão. Usá-la para o ajuste traria uma pergunta de canon que este documento não pode decidir.
 
 ## 9. Quem foi Pellegrino Ernetti
 
@@ -195,7 +194,7 @@ Estas seis questões não foram decididas por agente. Não se resolvem sem o lí
 2. **Dungeon do pagamento:** a escolha de vielas da Periferia é recomendação deste documento, com as razões de §6. O líder decide.
 3. **Coexistência com a peça 4 do rádio:** a Periferia tem a peça 4 na mesma área das vielas. O líder confirma que a coexistência é aceitável.
 4. **Lugar da entrega da placa:** proposta de que o Joaquim espere no apartamento Vance, o mesmo lugar do ajuste, para fechar a cena. O líder decide.
-5. **Lista de cenas do Cronovisor:** ainda não existe. Quando existir, precisa de aprovação do líder e de revisão do designer do puzzle daquele mestre.
+5. **Lista de cenas do Cronovisor:** ainda não existe. A composição é decisão do líder de 23/12/2026: uma cena pesada por região e uma cena impossível. A regra do §3 se mantém: nenhuma cena ajuda a resolver enigma, e o peso de cada cena segue o que o mundo pode mostrar na classificação (`docs/design/pillars.md`, Pillar 4). Quando a lista existir, com o que conta como região, qual é a cena impossível e o que a torna impossível, precisa de aprovação do líder e de revisão do designer do puzzle daquele mestre.
 6. **Nomes da família de placas (§4.1):** a tabela é proposta. O líder escolhe os nomes, ou o critério (geração, porte ou fabricante).
 
 **Decisões do líder de 11/10/2026, já aplicadas no documento:**
@@ -204,6 +203,11 @@ Estas seis questões não foram decididas por agente. Não se resolvem sem o lí
 - A visita acontece depois do rádio montado: §5.
 - A família de placas existe: §4.1.
 - O espelhamento é defeito do aparelho, com a regra de não virar pista: §4.2 e §3.
+
+**Decisões do líder de 23/12/2026, já aplicadas no documento:**
+
+- Uma cena pesada por região e uma cena impossível, sem nenhuma cena que ajude a resolver enigma: §12, ponta 5.
+- O alçapão sob o carpete do subsolo é a entrada da masmorra de oito níveis: §8.
 
 ---
 
