@@ -4518,3 +4518,7 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - A conquista ganha fica no álbum da máquina e, se o jogo for jogado pela Steam, também na Steam.
 - O nível mínimo de cada medalha ainda é proposta a aprovar.
 - Decidiu: o líder.
+
+### 2026-12-24 17:13 -0300 | Uma área pode ter vários arquivos de mapa
+- Uma área é identificada pelo código dela, na lista do jogo, e pode ter vários arquivos de mapa; cada arquivo tem o seu próprio identificador.
+- Decidiu: o líder.
