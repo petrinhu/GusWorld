@@ -4463,3 +4463,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - A pendência do rótulo inexistente no sabor de combate sai da lista, com a busca como prova.
 - Terá uma fala curta de um personagem exaltado com o termo Estilhaçamento; ele aprova antes de entrar.
 - Decidiu: o líder.
+
+### 2026-12-24 15:52 -0300 | Ficha da Ordem, Caim e Abel, Gambito e vistas do Gus
+- Ficha secreta da Ordem: os cinco trechos ambíguos são o acervo que a Ordem salvou no anexo; a relojoaria do prédio vizinho segue funcionando.
+- Caim e Abel: a história de origem volta com a morte, contada de forma calada, como a do Dante. Revoga a regra de outubro de que aparecem sem morte.
+- Quebra-cabeça de prever patrulhas: a dificuldade segue o público de 14 anos; pode pedir mais passos, ajustados no teste com jogadores.
+- Gus parado: as vistas de costas e de lado são refeitas antes da demonstração pública. Gasto com ferramenta paga continua pedindo confirmação.
+- Decidiu: o líder.
