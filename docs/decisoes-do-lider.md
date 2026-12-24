@@ -4480,3 +4480,9 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Verbatim: "Quem vai gerar as imagens 3d sou eu".
 - Nenhum agente gera imagem 3D nem envia pedido à ferramenta de 3D; o que depender de modelo 3D espera o líder entregar.
 - Decidiu: o líder.
+
+### 2026-12-24 15:57 -0300 | Carga de anulação, golpe extra e duas decisões técnicas sobre a tabela
+- Status gasto num gatilho único emite o aviso de efeito acabado, como o escudo esgotado. Aprovado para a lista protegida do combate.
+- O golpe extra em turno seguinte não fura a proteção: uma carga vale um lançamento; o efeito que já entrou continua agindo.
+- Ratificou as duas decisões do CTO: nota de mapeamento para DOC-7b e VER-7, e a física da bateria em três tarefas (especificação, reindexação, números).
+- Decidiu: o líder.
