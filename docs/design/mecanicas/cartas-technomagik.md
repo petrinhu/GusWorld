@@ -104,7 +104,7 @@ O `card-frame-spec.md` e `_IDS-CARTAS.md` já usam um marcador de raridade visua
 
 ### 3.1 Diegese
 
-Poção = **nanobots**, nanomedicina. Um enxame programável entra no corpo (ou sistema) do alvo e executa uma rotina específica: religar um processo travado, recarregar um buffer de energia, neutralizar uma subrotina hostil, ou fazer overclock temporário. Anti-body-horror deliberado (Pillar 4: protagonista de 11 anos, tom nunca visceral): a forma visual e narrativa do enxame é benigna e limpa (ampola, brilho, dissolução suave), nunca inseto/víscera/invasão explícita.
+Poção = **nanobots**, nanomedicina. Um enxame programável entra no corpo (ou sistema) do alvo e executa uma rotina específica: religar um processo travado, recarregar um buffer de energia, neutralizar uma subrotina hostil, ou fazer overclock temporário. Anti-body-horror deliberado (tom segue o pilar de temas dark calibrados, `docs/design/pillars.md`, Pilar 4, "Temas dark calibrados"): a forma visual e narrativa do enxame é benigna e limpa (ampola, brilho, dissolução suave), nunca inseto/víscera/invasão explícita.
 
 ### 3.2 Injetor (equipamento permanente, obrigatório)
 
