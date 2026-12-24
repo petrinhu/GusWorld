@@ -4635,3 +4635,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Atualizar a sinopse quanto à Caverna dos Perdidos.
 - Caverna: depois do ritual e antes da subida para as lutas, confirmado.
 - Decidiu: o líder.
+
+### 2026-12-24 20:36 -0300 | Catedral-Mãe, sementes, boato e termo matemático
+- Catedral-Mãe: fica fora das oito; é a origem, submersa em lugar desconhecido.
+- Sementes-relíquia: depende do final (Bronze nenhuma, Prata 60%, Ouro todas). Ratifica a M-12.
+- Boato de fuga do Sterling no diário do final Bronze: manter.
+- "conjuntos de Mandelbrot" e "fractal Mandelbrot": o termo matemático fica; só o mestre dentro do mundo é Kernbrot.
+- Decidiu: o líder.
