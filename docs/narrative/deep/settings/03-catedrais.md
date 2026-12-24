@@ -58,7 +58,7 @@ Cripto-glifos espiralados gravados nos doze pilares de nave principal resistem �
 
 ## 6. Trecho in-character
 
-*Anotação privada de Mestre-Hierofante Velhusto, biblioteca da Catedral de São Camilo, três meses após o funeral de Aldebrando Chevalier, cerimônia de transferência do diário ao filho Bento Chevalier, ano -0.25:*
+*Anotação privada de Mestre-Hierofante Velhusto, biblioteca da sede exilada de São Camilo, no anexo do Núcleo, três meses após o funeral de Aldebrando Chevalier, cerimônia de transferência do diário ao filho Bento Chevalier, ano -0.25:*
 
 > *Entreguei hoje o diário ao menino. Ele tem catorze anos, a idade que Hilário tinha quando perdemos Hilário; a coincidência me incomoda menos do que eu esperava. O fólio que abriu primeiro foi o de número três, em que Aldebrando registra a primeira suspeita de interferência precoce, mão firme ainda, tinta sépia que ele preparava ele mesmo, sem pedir a Lavínia. Bento leu quatro páginas, fechou o caderno, e me pediu meia hora de silêncio. Eu concedi. Ashlar polido cheira a cera fria depois de meia hora sozinho, e essa é informação que não está em fólio nenhum.*
 >
