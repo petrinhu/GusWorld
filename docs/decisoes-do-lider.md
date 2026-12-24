@@ -4647,3 +4647,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - O documento das coordenadas vem de uma das duas catedrais perdidas, sem dizer qual.
 - Vento Sereno: segue saque fantasma, só nas placas; tirar a dúvida "ou se é a sexta".
 - Decidiu: o líder.
+
+### 2026-12-24 20:54 -0300 | Desenhos das trilhas, sementes no Bronze e bilhete
+- Desenhos no musgo: um por trilha; reaparece na saída dela.
+- Os desenhos são os símbolos que o lore já tem nas rochas musgosas do Núcleo.
+- Bronze: as sementes recuperadas na missão do ato 2 perdem-se depois, no desfecho.
+- Bilhete do vilão: o redator traz três propostas (texto, lugar, assinatura) para o líder escolher.
+- Decidiu: o líder.
