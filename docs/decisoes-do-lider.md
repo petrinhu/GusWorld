@@ -4625,3 +4625,6 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Sinal que as saídas ecoam: o redator traz três propostas e o líder escolhe.
 - A fala do Patch-Zero "oi gus. oi vector. não sou seu inimigo. ainda." volta ao enredo.
 - Decidiu: o líder.
+
+### 2026-12-24 20:03 -0300 | Chip de segurança (resposta do GlintFx)
+- Informado pelo GlintFx no bus (20261224-2003): o líder decidiu lá "Manter sem o chip". O save segue preso ao valor que o jogo entrega; devolver uma cópia antiga no mesmo computador continua passando.
