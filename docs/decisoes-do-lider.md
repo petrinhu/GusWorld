@@ -4273,3 +4273,14 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Hardcore: destravado por perfil; abre só depois de terminar no Difícil (revê a resposta de 23/12 sobre qualquer dificuldade).
 - Perfil apagado e recriado com o mesmo nome não herda morte nem destravamento.
 - Decidiu: o líder.
+
+### 2026-12-24 07:45 -0300 | Respostas ao acordar: missão, mapas, save e testes
+- Resposta da investigação: o jogador combina pistas que ele mesmo anotou.
+- Contra tentar tudo: muitas combinações, sem castigo.
+- Enquanto esperam o framework e o editor: só o preparo da primeira missão, depois parar.
+- O GlintFx entra na pasta do jogo antes da camada de desenho; as regras enxergam só o sorteio.
+- Mapas da primeira missão, verbatim: "Um agente e eu reviso. Nos objetos do cenário ficam placeholders (funcao do mapeditor)."
+- As três camadas de proteção do save ficam prontas já na demo.
+- Lutas livres: depois da missão, fora do aceite.
+- Terceiro testador: alguém que nunca viu o jogo; a conta do tamanho do jogo é refeita depois da missão aceita.
+- Decidiu: o líder.
