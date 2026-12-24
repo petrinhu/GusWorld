@@ -17,9 +17,15 @@
 #
 # Usage: check_hook.sh <repository-directory>
 # Exit 0 only when every hook passes. Writes only a probe directory under TMPDIR (or
-# /var/tmp). The probe directory is not removed here: its path is printed, and it is
-# removed by hand.
+# /var/tmp), and removes it on exit, pass or fail.
 set -eu
+
+# Git exports the repository variables (GIT_DIR, GIT_INDEX_FILE, ...) to hooks and to child
+# processes. Under them, the probe's `git init` and the lookups below would act on another
+# repository, so they are dropped before the first git call.
+for var in $(git rev-parse --local-env-vars); do
+  unset "$var"
+done
 
 repo="${1:?repository directory missing}"
 HOOKS="commit-msg pre-commit"
@@ -64,7 +70,8 @@ echo "core.hooksPath is set: $hooks_path"
 base="${TMPDIR:-/var/tmp}"
 [ -d "$base" ] || base=/tmp
 probe=$(mktemp -d "$base/gw-hookprobe.XXXXXX") || fail "cannot create the probe directory under $base"
-echo "probe repository (remove by hand when done): $probe"
+trap 'rm -rf -- "$probe"' EXIT INT TERM
+echo "probe repository: $probe"
 git init -q "$probe" || fail "cannot init the probe repository"
 msg="$probe/msg.txt"
 echo "probe" > "$msg"

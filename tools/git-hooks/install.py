@@ -22,6 +22,7 @@ Uso:
 from __future__ import annotations
 
 import os
+import re
 import shutil
 import stat
 import subprocess
@@ -29,6 +30,12 @@ import sys
 from pathlib import Path
 
 HOOKS = ["commit-msg", "pre-commit"]
+
+# Ganchos por configuracao (hook.<nome>.event/command) existem a partir do git 2.54.
+MIN_GIT = (2, 54)
+HOOKCHECK_KEY = "hook.gusworld-hookcheck"
+HOOKCHECK_EVENT = "pre-commit"
+HOOKCHECK_COMMAND = "sh tools/ci/local/check_hook.sh ."
 
 
 def git_common_dir(repo_root: Path) -> Path:
@@ -44,6 +51,29 @@ def git_common_dir(repo_root: Path) -> Path:
     return caminho
 
 
+def git_version() -> tuple[int, int]:
+    saida = subprocess.run(
+        ["git", "--version"], capture_output=True, text=True, check=True
+    ).stdout
+    m = re.search(r"(\d+)\.(\d+)", saida)
+    if not m:
+        raise RuntimeError(f"versao do git nao reconhecida: {saida.strip()!r}")
+    return int(m.group(1)), int(m.group(2))
+
+
+def install_hookcheck(repo_root: Path) -> None:
+    # --replace-all mantem um unico evento e um unico comando, mesmo em reinstalacao.
+    for chave, valor in (
+        (f"{HOOKCHECK_KEY}.event", HOOKCHECK_EVENT),
+        (f"{HOOKCHECK_KEY}.command", HOOKCHECK_COMMAND),
+    ):
+        subprocess.run(
+            ["git", "-C", str(repo_root), "config", "--local", "--replace-all", chave, valor],
+            check=True,
+        )
+        print(f"install_hooks: configurado {chave}={valor}")
+
+
 def main() -> int:
     repo_root = Path(__file__).resolve().parent.parent.parent
     src_dir = repo_root / "tools" / "git-hooks"
@@ -52,6 +82,20 @@ def main() -> int:
         dst_dir = git_common_dir(repo_root) / "hooks"
     except (subprocess.CalledProcessError, FileNotFoundError) as exc:
         print(f"install_hooks: nao consegui localizar o repositorio git: {exc}", file=sys.stderr)
+        return 1
+
+    try:
+        versao = git_version()
+    except (subprocess.CalledProcessError, FileNotFoundError, RuntimeError) as exc:
+        print(f"install_hooks: nao consegui ler a versao do git: {exc}", file=sys.stderr)
+        return 1
+    if versao < MIN_GIT:
+        print(
+            f"install_hooks: git {versao[0]}.{versao[1]} e menor que "
+            f"{MIN_GIT[0]}.{MIN_GIT[1]}; a conferencia por configuracao (hook.*) nao existe nele. "
+            "Atualize o git e rode de novo. Nada foi instalado.",
+            file=sys.stderr,
+        )
         return 1
 
     dst_dir.mkdir(parents=True, exist_ok=True)
@@ -66,6 +110,8 @@ def main() -> int:
         modo_atual = os.stat(dst).st_mode
         os.chmod(dst, modo_atual | stat.S_IEXEC | stat.S_IXGRP | stat.S_IXOTH)
         print(f"install_hooks: instalado {dst}")
+
+    install_hookcheck(repo_root)
 
     print(
         "install_hooks: pronto. O gate roda a partir do proximo "

@@ -206,3 +206,38 @@ Este gate cobre **mensagem de commit**. Ele não varre o **conteúdo** de
 arquivo (isso é papel do `gitleaks` e de revisão humana), não cobre nome
 de branch, nem título de pull request. Se o mesmo termo precisar de
 proteção nesses outros lugares, é trabalho separado.
+
+## Conferência automática dos ganchos (AUD-6)
+
+Um gancho instalado em `.git/hooks/` só protege se o git de fato o executa.
+Um `core.hooksPath` global que não encadeia para o repositório desliga o gate
+sem aviso. Para fechar essa lacuna, `python3 tools/git-hooks/install.py` grava
+no `.git/config` local, com `--replace-all`, dois valores:
+
+- `hook.gusworld-hookcheck.event=pre-commit`
+- `hook.gusworld-hookcheck.command=sh tools/ci/local/check_hook.sh .`
+
+São ganchos por configuração, que existem a partir do **git 2.54**. Com git
+menor, o instalador para com erro e não grava nada. Rodar o instalador de novo
+não duplica o evento.
+
+A cada `git commit`, `check_hook.sh` confere que `commit-msg` e `pre-commit`
+existem e são executáveis, e que `core.hooksPath`, se houver, encadeia para o
+repositório (uma sonda em `TMPDIR` com ganchos-marcador, removida ao sair). Sem
+cadeia, o commit falha com `does not chain`. Uma falha aparece como
+`HOOK CHECK FAILED`, e um sucesso como `HOOK CHECK PASSED`. Os testes estão em
+`tools/ci/local/test_check_hook.py` (`python3 tools/ci/local/test_check_hook.py`).
+
+### Reversão, nesta ordem
+
+1. Remover primeiro a configuração, para o git deixar de chamar a conferência:
+
+   ```
+   git config --local --unset-all hook.gusworld-hookcheck.event
+   git config --local --unset hook.gusworld-hookcheck.command
+   ```
+
+2. Só depois reverter o código (`tools/ci/local/check_hook.sh`,
+   `tools/git-hooks/install.py` e `tools/ci/local/test_check_hook.py`). Se o
+   código sair antes da configuração, todo commit passa a falhar, porque o
+   comando configurado aponta para um arquivo que não existe mais.
