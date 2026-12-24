@@ -4412,3 +4412,7 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Autorização do líder, verbatim: "autorizo push/merge/tag".
 - AUD6-01: a conferência do gancho de commit passa a rodar sozinha na máquina; depois fecha a onda 8, junta na main e marca v0.0.0.3.
 - Decidiu: o líder.
+
+### 2026-12-24 12:03 -0300 | Imagens do CI iguais às do framework
+- O jogo compila no CI com as mesmas imagens travadas do GlintFx, em todos os sistemas; a troca entra depois da versão v0.0.0.3.
+- Decidiu: o líder.
