@@ -4433,3 +4433,19 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - A oferta não vale em nenhuma das duas lutas finais.
 - O texto da emenda do C-06 ainda espera a aprovação dele.
 - Decidiu: o líder.
+
+### 2026-12-24 15:44 -0300 | Emendas do C-06 e da GW-25; mapas: anotações, versão e peça provisória
+- Aprovou, com o texto mostrado, a emenda do C-06 (nenhuma oferta vale nas duas lutas finais) e a frase da GW-25 sobre o apagamento do Hardcore.
+- Ratificou: o jogo ignora as anotações do editor e carrega na ordem abrir o pacote, ler pelo GlintFx, conferir a assinatura, validar e montar. O resto da proposta de chaves continua aberto.
+- Versão de mapa: o jogo lista a versão exata aceita de cada mapa e a montagem recusa outra.
+- Peça provisória em teste e demonstração: o jogo desenha o retângulo com cor e nome; a versão final recusa mapa que ainda a tenha.
+- Decidiu: o líder.
+
+### 2026-12-24 15:44 -0300 | Chaves de mapa: seis escolhas técnicas do CTO (a ratificar)
+- A montagem não tira nada do mapa selado.
+- Lista de áreas e esquema das chaves num arquivo só, somente leitura para o editor.
+- Código de área zero reservado como não definida.
+- Chave nova gw.art para a arte de cada objeto.
+- Obstáculo de navegação não pede nada do jogo além do GlintFx.
+- O validador recusa marca de anotação que deixaria chave do jogo fora da assinatura.
+- Decidiu: o CTO. Pesquisa abaixo das dez fontes pedidas.

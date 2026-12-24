@@ -217,8 +217,10 @@ Protect the CONTENT, never the POSITION: qualify as a protected footer only the 
 
 ## GW-25
 
+**Data:** emenda de 24/12/2026, pela LEI DAS LEIS, aprovada pelo líder às 15:44 com o texto mostrado, para o apagamento do Hardcore por sobrescrita, exceção à gravação atômica que ele aceitou em 24/12/2026, só para esse caso. A redação é do agente.
+
 - Promise in public communication only reliable detection of tampering in save, configuration, map or catalog, never the impossibility of editing, recovering or cheating.
-- Put those four kinds of data in a single binary envelope with a cryptographic seal, versioned binary serialization, atomic writing with a chain of backups and two-level validation (seal and semantic validator) on load.
+- Put those four kinds of data in a single binary envelope with a cryptographic seal, versioned binary serialization, atomic writing with a chain of backups and two-level validation (seal and semantic validator) on load. The only write outside atomic writing is the in-place overwrite that wipes the Hardcore slot when its run dies.
 - Advance the protection phases in order (sealed envelope; compiled catalog with a hybrid save verifiable by re-execution; anti-rollback anchor through the hardware security chip, optional), and do not let any of them keep the game from running without that chip.
 - Do not take content text into distribution: keep the source in structured text inside the repository, read only by the generator at build time.
 - Bind only the Hardcore slot to the machine.
@@ -246,7 +248,7 @@ Ask the leader before downloading, installing, removing or updating any package,
 
 ## GW-29
 
-**Data:** `C-15` decidido pelo líder em 11/10/2026, verbatim: *"Ele achou muito pouco 8h e concordo com ele. Esse jogo é pra ser longo, para meses de jogo, não horas"*; o "ele" é o Gus Dragon, que levantou a questão na issue 11 do barramento.
+**Data:** `C-15` decidido pelo líder em 11/10/2026, verbatim: *"Ele achou muito pouco 8h e concordo com ele. Esse jogo é pra ser longo, para meses de jogo, não horas"*; o "ele" é o Gus Dragon, que levantou a questão na issue 11 do barramento. Emenda do `C-06` de 24/12/2026, pela LEI DAS LEIS, aprovada pelo líder às 15:44 com o texto mostrado, para as decisões dele de 23/12/2026 sobre baixar a dificuldade e sobre a oferta do Fácil. A redação é do agente.
 
 Do not let a proposal of a feature, system or scope cross the fence below without becoming an explicit exception request to the leader, cited by the cut's number. Do not reuse or renumber a revoked cut number (`C-03`, `C-13`): leave the gap in the table.
 
@@ -256,7 +258,7 @@ Do not let a proposal of a feature, system or scope cross the fence below withou
 | **C-02** | Do not make an open world or a persistent world. Follow the geography of the world topology document (thirteen areas in a graph), not a shape dictated by this cut, and do not make any gating a hard lock: the player may try to reach any area from the start. |
 | **C-04** | Do not put voice in the game, not even in the assistive reading of the Diário (the in-game diary); dubbing only as post-launch additional content, outside this fence. |
 | **C-05** | Do not use motion capture. |
-| **C-06** | Do not make adaptive dynamic difficulty: only difficulty chosen and fixed per save. |
+| **C-06** | Do not make adaptive dynamic difficulty: the game never changes the difficulty by itself. The player chooses it when creating the save and may lower it at any time, with a warning and confirmation, but never raise it; the Hardcore slot never changes difficulty. Apart from the consequence each difficulty sets for a defeat, the only help that depends on how many times the player lost is the Easy offer: only in Easy, after three defeats in the same fight, the game offers to go on with the story without reward, and the player accepts or refuses it; the two final fights stay outside the offer. |
 | **C-07** | Do not support mods or put an editor inside the game. |
 | **C-08** | Do not make a scoreboard or ranking between players; internal achievements stay outside this cut. |
 | **C-09** | Do not launch without complete content in Portuguese and in English. |
