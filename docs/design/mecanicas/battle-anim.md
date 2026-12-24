@@ -92,6 +92,8 @@ Tecnicas de juice a aplicar no CONTATO (Beat 2), por intensidade do golpe. Ja an
 
 Camera ESTATICA (battle-screen D7): screen-shake e um deslocamento curto do frame inteiro, nao um pan que segue o ator (pan enjoa e esconde a faixa do relogio e os intents). Hit-pause e screen-shake sao de POLIMENTO: a base funcional (cast/melee/hit-react + floater) entra primeiro; o juice entra por cima sem refazer.
 
+Com a opção "reduzir clarões e movimento" ligada, o flash de impacto e o do CRIT viram um escurecimento suave, e o screen-shake sai na versão calma; por padrão, tudo fica como na tabela (decisão do líder de 23/12/2026; regra geral em `docs/design/pillars.md`, Pilar 4, seção "Acessibilidade").
+
 ---
 
 ## 4. Tabela de sons (3.x) - PENDENTE, FAZER SO APOS O VISUAL E O SOM DO GLINTFX
@@ -169,3 +171,7 @@ Uma direcao de batalha por ator (frente/3-4, virada pro oponente), conforme anim
 5. **qa-engineer**: valida o checklist (§6) no encontro turn-based jogavel (3-segundo readability test, separacao das 5 familias, responsividade < 100ms).
 
 A regra canonica (battle-screen §6, combat.md): o motor (`domain/`, `core/`) permanece POCO puro; a animacao vive em `app/` e so LE o estado + drena os eventos com timing. Nenhuma anim toca a fórmula de dano nem a FSM.
+
+---
+
+**Última revisão:** 23/12/2026: opção "reduzir clarões e movimento" no flash de impacto, no CRIT e no screen-shake (§3.3), pela decisão de acessibilidade do líder de 23/12/2026.

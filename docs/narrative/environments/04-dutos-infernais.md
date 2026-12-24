@@ -203,6 +203,10 @@ Diário entry destrava sobre Pythia em situação real + improviso técnico Pill
 
 ## 9. Conexões cross-setting
 
+- **Para os Distritos Inferiores:** a boca do Pátio de Sucata, na metade norte do bairro, é a descida da primeira missão (decisão do líder de 23/12/2026).
+
+- **Para a masmorra sob o Edifício Vance (Núcleo Metropolitano):** a porta entre os dois lados do mesmo subterrâneo se vê do lado dos Dutos desde o início, soterrada, e só abre quando o Cauã termina o arco dele (decisão do líder de 23/12/2026; `docs/design/mundo-topologia.md` §4).
+
 - **Para Periferia Industrial (FIR, [[factions]] §3):** Dutos são propriedade nominal FIR. Hierarquia mafiosa FIR opera por cima dos runners; Vorto sabe da existência da comunidade (ele participou pessoalmente da decisão de "não atritar com crianças órfãs por agora" em -4). Cauã odeia Vorto sem ter conhecido pessoalmente; intuição de gato. Caminhões FIR carregam matéria-prima extraída via Dutos diariamente.
 
 - **Para Subestação 7 antiga (área fora dos Dutos):** túnel curto do QG conecta ao corredor que leva à subestação 7, onde Davi morreu em -5. Cauã passa por aí toda vez que sai do QG pra cidade. Mural lateral é a lápide informal. Em sub-quest Knowledge Ouro (após Gus recebe doc 13, bilhete final de Davi, de Inácia), Cauã pode levar Gus à subestação 7 in person. Cena emocional contida. Pillar 4, sem catarse.
@@ -239,4 +243,4 @@ Diário entry destrava sobre Pythia em situação real + improviso técnico Pill
 
 ---
 
-**Última revisão:** 2026-12-23: o som dos Dutos segue as decisões de som do líder de 23/12/2026: nenhuma voz humana (§2) e o ambiente sonoro Respiração do Duto, com a camada da turbina que todo aparelho toca (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F, environmental storytelling). Expansão futura: paleta detalhada em Fase 2 com `art-director`. Sub-rotina Pythia exemplo da Vinheta B deve ser validada por `engine-graphics-programmer` / `lead-game-designer` na implementação real (hoje é prosa narrativa, não código rodável).
+**Última revisão:** 2026-12-23: o som dos Dutos segue as decisões de som do líder de 23/12/2026: nenhuma voz humana (§2) e o ambiente sonoro Respiração do Duto, com a camada da turbina que todo aparelho toca (§4); a boca do Pátio de Sucata e a porta soterrada seguem as decisões do líder de 23/12/2026 sobre o mundo (§9). Revisão anterior: 2026-05-15. Canônico (Bloco F, environmental storytelling). Expansão futura: paleta detalhada em Fase 2 com `art-director`. Sub-rotina Pythia exemplo da Vinheta B deve ser validada por `engine-graphics-programmer` / `lead-game-designer` na implementação real (hoje é prosa narrativa, não código rodável).

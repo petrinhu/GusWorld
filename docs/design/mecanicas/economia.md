@@ -80,7 +80,7 @@ tier de periculosidade, e seeds de entrega narrativa: ver `proposta-economia-com
 | Encontro vencido (inimigo comum) | **8 cr fixos por luta**, do começo ao fim do jogo (renda fixa, §2.2; sem `mult(zona)`) | no encontro repetível, teto de vitórias por tipo e dificuldade (§2.2); depois do teto o encontro se resolve sozinho e paga zero, e só abate 3 cr da dívida do Hospital, se houver (decisões do líder de 23/12/2026) |
 | Achado (objeto para vender) | achado pequeno: **13 a 34 cr** de preço de venda; objeto grande de masmorra: **55 / 89 / 144 cr**; preço igual em qualquer loja (decisão do líder de 23/12/2026) | o achado é sempre objeto para vender, nunca crédito direto (`mini-mapa.md` §0.1); curatorado, não farmável |
 | Marco narrativo (beat de capítulo) | **55 / 89 / 144 cr** | sequência recorrente; determinístico; não repetível |
-| Luta marcada no mapa (história, masmorra) | inimigo comum **8 cr**; elite **34 cr**; mini-chefe **55 cr**; chefe pelo marco da história, linha acima (decisão do líder de 23/12/2026) | sempre paga, fora do teto por tipo (§2.2) |
+| Luta marcada no mapa (história, masmorra) | inimigo comum **8 cr**; elite **34 cr**; mini-chefe **55 cr**; chefe pelo marco da história, linha acima (decisões do líder de 23/12/2026) | paga uma vez só, fora do teto por tipo (§2.2) |
 
 ### §2.1 Recompensa de missão-capstone (Helion Tusk)
 
@@ -95,7 +95,7 @@ A missão-capstone do Helion Tusk (a carta 21, "A Carta Perdida de Tusk") paga u
 **Status:** decisões do líder de 07/12/2026 (`docs/decisoes-do-lider.md` linhas 38 e 40) e de 23/12/2026. Os números por dificuldade são `//PLAYTEST`: entram pela folha de orçamento da campanha (§2.3) e se confirmam na simulação (D14) e no playtest.
 
 - **Renda fixa:** a vitória contra inimigo comum rende **8 cr** do começo ao fim do jogo, sem `mult(zona)`. O crédito poupado cedo mantém o valor (doutrina do comedimento, §0). A renda cresce só pelos marcos da história, pelos prêmios das lutas marcadas e pela venda dos achados (§2). Os preços da loja não precisam inflar.
-- **Teto por tipo:** no encontro que pode se repetir à vontade, como o aleatório (`encontros-aleatorios.md`), cada tipo de inimigo tem um teto de vitórias que rendem crédito, experiência e conhecimento; a luta marcada no mapa, de história ou de masmorra, sempre paga (decisão do líder de 23/12/2026). O teto fica menor quanto maior a dificuldade. Contagem de vitórias = Fibonacci, pela régua numérica do projeto. O teto por tipo e por dificuldade é a única trava contra a repetição, também para o conhecimento (decisão do líder de 23/12/2026).
+- **Teto por tipo:** no encontro que pode se repetir à vontade, como o aleatório (`encontros-aleatorios.md`), cada tipo de inimigo tem um teto de vitórias que rendem crédito, experiência e conhecimento; a luta marcada no mapa, de história ou de masmorra, fica fora do teto e paga uma vez só (decisões do líder de 23/12/2026). O teto fica menor quanto maior a dificuldade. Contagem de vitórias = Fibonacci, pela régua numérica do projeto. O teto por tipo e por dificuldade é a única trava contra a repetição, também para o conhecimento (decisão do líder de 23/12/2026).
 - **Depois do teto:** o encontro ainda acontece e se resolve sozinho, sem abrir a tela de luta, como a vitória automática do selo Ouro, e paga zero crédito e zero experiência; enquanto o grupo deve ao Hospital, cada encontro desses abate 3 cr da dívida, e só da dívida: quitou, parou de pagar (decisões do líder de 23/12/2026). Avançar rende; repetir não.
 
 | Dificuldade | Teto de vitórias por tipo, no encontro repetível | Status |
@@ -105,7 +105,7 @@ A missão-capstone do Helion Tusk (a carta 21, "A Carta Perdida de Tusk") paga u
 | Difícil | `//PLAYTEST` | candidato de partida 8 (Fibonacci), a confirmar pela simulação |
 | Hardcore | `//PLAYTEST` | candidato de partida 5 (Fibonacci), a confirmar pela simulação |
 
-**Dificuldade e dinheiro** (decisão do líder de 23/12/2026): na economia de crédito, a dificuldade mexe no teto desta tabela; a capacidade da bateria (`cartas-numeros-proposta.md` §1a) e o prêmio grande (§2.1) são iguais em todos os modos, e nenhuma vantagem de conhecimento pede mais vitórias do que o teto do modo conta (`knowledge-progression.md` §2).
+**Dificuldade e dinheiro** (decisões do líder de 23/12/2026): na economia de crédito, a dificuldade mexe num botão de dinheiro só, o teto desta tabela, com uma exceção declarada: o desconto da carta pirata continua por modo (`cartas-numeros-proposta.md` §7.2). A capacidade da bateria (`cartas-numeros-proposta.md` §1a) e o prêmio grande (§2.1) são iguais em todos os modos, e nenhuma vantagem de conhecimento pede mais vitórias do que o teto do modo conta (`knowledge-progression.md` §2; o acerto com o teto do Hardcore sai da folha, §2.3).
 
 ### §2.3 Folha de orçamento da campanha (decisões do líder de 23/12/2026)
 
@@ -113,7 +113,7 @@ A missão-capstone do Helion Tusk (a carta 21, "A Carta Perdida de Tusk") paga u
 - **Meta:** o jogador comedido compra cerca de dois terços de tudo o que é opcional; o esbanjador, cerca de um terço.
 - **Tipos de inimigo:** no máximo 8 por área (`orcamento-de-conteudo.md`, seção 1.3), porque a renda das lutas cresce com o número de tipos.
 - **Número em tabela, regra congelada:** todo número da economia mora em tabela que se troca sem mexer nas regras; o que se congela agora são as regras, não os números.
-- **Entram pela folha:** a unidade de experiência (`arvores-de-habilidade.md` §7) e a recarga de bateria de base 8 (`cartas-numeros-proposta.md` §1b).
+- **Entram pela folha:** a unidade de experiência (`arvores-de-habilidade.md` §7), a recarga de bateria de base 8 (`cartas-numeros-proposta.md` §1b) e o acerto entre as vitórias que dominar um tipo pede e o teto do Hardcore (`knowledge-progression.md` §2): a folha decide esse acerto antes do código (decisão do líder de 23/12/2026).
 
 ---
 
@@ -122,7 +122,7 @@ A missão-capstone do Helion Tusk (a carta 21, "A Carta Perdida de Tusk") paga u
 ### 3.1 Cura paga (instantânea)
 - HP faltando: **1 cr por 3 HP** (arredonda pra cima). Quem apanhou pouco paga pouco.
 - Reativar incapacitado: **21 cr** por companheiro e **13 cr** para o Gus (decisão do líder de 23/12/2026). Consequência real, reversível.
-- **A queda de um nunca custa mais que a queda de todos** (decisão do líder de 23/12/2026): a conta de quem caiu nunca passa da cura da derrota total (§3.3).
+- **A queda de um nunca custa mais que a queda de todos** (decisões do líder de 23/12/2026): a soma das contas dos companheiros que caíram tem teto no preço da derrota total (§3.3) e nunca passa dele.
 
 ### 3.2 Cura grátis (tempo diegético — NUNCA N encontros)
 - HP: recovery ao cruzar **1 beat narrativo** (nó de mapa / gate de área).
@@ -441,7 +441,7 @@ Anti-grind: ingredientes raros/épicos vêm de Knowledge-gated drops (inimigos-m
 
 ---
 
-**Última revisão:** 23/12/2026: §0.5, §2, §2.1, §2.2, §2.3, §3.1, §3.3 e §3.5 pelas decisões do líder de 23/12/2026 sobre a revisão da economia; pela mesma revisão, a dívida máxima de ~72 cr quitada em ~18 vitórias (§3.3.2) e o preço maior em crédito (§5, §7.7); antes, no mesmo dia, §2, §2.2 e §7.1. Revisão anterior: 2026-08-25, mesma data, mais uma rodada (§5.5 extraída inteira para
+**Última revisão:** 23/12/2026: §2, §2.2, §2.3 e §3.1 pelas decisões do líder de 23/12/2026 sobre as contradições achadas na aplicação (a luta marcada no mapa paga uma vez só; o desconto da carta pirata segue por modo, exceção ao botão único da dificuldade; a folha decide o acerto entre dominar um tipo e o teto do Hardcore; a queda dos companheiros tem teto na soma); antes, no mesmo dia, §0.5, §2, §2.1, §2.2, §2.3, §3.1, §3.3 e §3.5 pelas decisões do líder de 23/12/2026 sobre a revisão da economia; pela mesma revisão, a dívida máxima de ~72 cr quitada em ~18 vitórias (§3.3.2) e o preço maior em crédito (§5, §7.7); e, mais cedo, §2, §2.2 e §7.1. Revisão anterior: 2026-08-25, mesma data, mais uma rodada (§5.5 extraída inteira para
 `comidas-ingredientes-craft.md`, GW-33: economia de crédito e sistema de comida mudam por razão
 diferente; decisão do líder sobre a forma da extração, verbatim: "opcao um e deixe o ponteiro no
 economia.md para o novo arquivo". Nenhuma outra seção deste documento foi renumerada ou tocada;

@@ -41,6 +41,20 @@ path = "resources/fonts/**"
 SPDX-FileCopyrightText = "Jayvee Enaguas (HarvettFox96)"
 SPDX-License-Identifier = "CC0-1.0"
 
+# Third-party art, not a reserved asset of the holder: the four files below
+# come from Dialogue Manager, by Nathan Hoad, MIT. Kept as an unused archive
+# of the previous project (leader decision, 23/12/2026). Placed after
+# resources/** so it wins: the last matching table applies (REUSE Spec 3.3).
+[[annotations]]
+path = [
+  "resources/images/legado/banner.png",
+  "resources/images/legado/icon.svg",
+  "resources/images/legado/responses_menu.svg",
+  "resources/images/legado/update.svg",
+]
+SPDX-FileCopyrightText = "2022-present Nathan Hoad and Dialogue Manager contributors"
+SPDX-License-Identifier = "MIT"
+
 # Catalogo de conteudo em formato proprio (.gw.<tipo>): NUMERO E REGRA de jogo,
 # nao asset. Decisao do lider em 25/08/2026, resolvendo uma contradicao que o
 # comentario de resources/** acima ja declarava sem que regra nenhuma a

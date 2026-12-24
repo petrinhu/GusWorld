@@ -13,7 +13,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 Os assets próprios do GusWorld (arte, música, texto in-game) estão sob todos os direitos reservados (ver [ASSETS-LICENSE.md](../../ASSETS-LICENSE.md)). Para o criador poder reservar os direitos sobre um asset, ele precisa primeiro ter o direito de fazê-lo, isto é, ser o titular do copyright daquele asset. Quando o asset nasce de uma ferramenta de IA generativa de terceiro, esse direito depende dos Termos de Serviço daquela ferramenta (planos gratuitos costumam reter direitos de uso comercial ou de titularidade; planos pagos costumam ceder a titularidade ao usuário). Este documento rastreia, por asset ou lote, qual ferramenta gerou o conteúdo, quando, sob qual tier/plano, e qual é a base legal que sustenta o CC-BY-SA sobre aquele asset.
 
-Este doc cobre apenas conteúdo **gerado por IA de terceiro**. Assets curados de bancos de terceiros já livres de direitos (ex.: kit de áudio CC0 do Kenney/OpenGameArt em `assets/AUDIO_KIT_PROVISORIO.md`) não são gerados por IA e não entram aqui; a proveniência deles vive no próprio doc de origem e, quando aplicável, em [THIRD-PARTY-LICENSES.md](../../THIRD-PARTY-LICENSES.md).
+A tabela deste doc cobre apenas conteúdo **gerado por IA de terceiro**; a ficha de origem, na seção logo depois da tabela, vale para todo arquivo que vai ao jogo. Assets curados de bancos de terceiros já livres de direitos (ex.: kit de áudio CC0 do Kenney/OpenGameArt em `assets/AUDIO_KIT_PROVISORIO.md`) não são gerados por IA e não entram aqui; a proveniência deles vive no próprio doc de origem e, quando aplicável, em [THIRD-PARTY-LICENSES.md](../../THIRD-PARTY-LICENSES.md).
 
 ---
 
@@ -27,6 +27,31 @@ Este doc cobre apenas conteúdo **gerado por IA de terceiro**. Assets curados de
 | `resources/images/catedral_mae.png` (establishing shot da Catedral-Mãe, 2816x1536, ~6,6 MB; candidata a key art; prompt em [`resources/prompts_images/feitos/CATEDRAL_MAE_IMAGEPROMPT.md`](../../resources/prompts_images/feitos/CATEDRAL_MAE_IMAGEPROMPT.md), que abre com "image prompt (nano banana)") | **Gemini 2.5 Flash Image ("nano banana")** — identificado por **C2PA assinado pelo Google embutido no PNG** (`Claim Generator Info Name: Google C2PA Core Generator Library`; `Actions Description: "Created by Google Generative AI. Applied imperceptible SynthID watermark."`), com **watermark SynthID** e um ingredient `parentOf` (fluxo gerar→editar do próprio Gemini). Sem qualquer marcador de xAI/Grok. | 2026-05-25 (mtime do arquivo) | **plano pago, confirmado pelo criador em 2026-07-12** (mesma ferramenta/conta da linha do Gemini acima; herda aquela confirmação, não é declaração nova) | ToS do provedor (Google Gemini): uso comercial do conteúdo gerado incluso no plano pago da conta do criador. Mesma base legal da linha `gus_vector.png`/`vance_dragon_glyph.png`. |
 | `resources/images/card-frame-tests/**` (4 arquivos versionados: `pixellab-frame-clean-v1.png`, `clean-eletromag.png`, `faraday-cage-t.png`, `cards/CARTA-gaiola-faraday-amostra.png`; texturas base + figura interior da moldura de carta, `docs/design/card-frame-spec.md`) | PixelLab (`create_ui_asset` / geração de figura) | 2026-07-09 | **PRO Tier 1, confirmado pelo criador em 2026-07-12** | Mesma base do lote de sprites acima (PixelLab ToS, titularidade do usuário no plano pago). |
 | `assets/music/Arena_GusWorld.mp3` (tema de batalha/arena, único trecho musical gerado por IA no kit de áudio atual) | Suno | 2026-07-03 | **plano pago (Pro/Premier), confirmado pelo criador em 2026-07-12** | Suno ToS: no plano pago há atribuição (assignment) da titularidade do áudio gerado ao usuário. |
+
+## Modelo da ficha de origem (uma por arquivo que vai ao jogo)
+
+Decisão do líder de 23/12/2026: todo arquivo que vai ao jogo, seja feito à mão, gerado por ferramenta ou de terceiro, ganha uma ficha de origem própria, e a música gerada por ferramenta só entra com o comprovante do plano pago. A tabela acima dá a visão por lote; a ficha registra cada arquivo.
+
+```text
+Arquivo:               <caminho no repositório>
+SHA-256:               <hash do arquivo na versão que vai ao jogo>
+Tipo:                  <sprite, textura, música, efeito sonoro, texto ou outro>
+Origem:                <feito à mão, gerado por ferramenta ou de terceiro>
+Autor ou ferramenta:   <quem fez, ou a ferramenta e o modelo usados>
+Plano e data:          <plano da conta no dia (gratuito ou o nome do plano pago) e data da criação ou da geração>
+Termos de uso:         <endereço dos termos, data da versão, data da leitura e o trecho curto que dá o direito de uso, copiado entre aspas>
+Comprovante:           <onde está guardado o comprovante do plano pago e do download, fora do repositório; ou "não se aplica">
+Referência usada:      <imagem em domínio público, com endereço e o motivo do domínio público; ou "descrição escrita"; ou "nenhuma">
+Trabalho humano:       <o que foi feito à mão depois, por quem e quando>
+Material de terceiro:  <autor, licença e endereço; ou "nenhum">
+Licença (REUSE):       <identificador SPDX do arquivo, como LicenseRef-GusWorld-Assets-Reserved>
+Preenchida por:        <nome ou apelido público de quem preencheu, e a data>
+```
+
+- O comprovante de pagamento nunca entra no repositório, porque traz dado pessoal e de cobrança; a ficha diz só onde ele está guardado.
+- Música gerada por ferramenta só vai ao jogo com o comprovante do plano pago no dia da geração e do download.
+- Imagem de referência só serve de modelo se estiver em domínio público; sem ela, o arquivo nasce de descrição escrita.
+- Arquivo alterado pede ficha nova, porque o hash muda.
 
 ---
 

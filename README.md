@@ -73,15 +73,7 @@ GusWorld é um **projeto solo** e não aceita pull requests externos nesta fase 
 
 ## Apoie o projeto
 
-GusWorld é **freeware**: de graça pra jogar, para sempre, sem intenção comercial alguma. Se você curte o projeto e quer ajudar a manter o desenvolvimento (inclusive os tokens de IA que ajudam a construir o jogo):
-
-[![Buy me a coffee and some AI tokens](resources/buymecoffe.png)](https://www.paypal.com/donate/?business=9XNZQ4RND67KL&no_recurring=0&currency_code=BRL)
-
-**Buy me a coffee and some AI tokens.** Via [PayPal](https://www.paypal.com/donate/?business=9XNZQ4RND67KL&no_recurring=0&currency_code=BRL) *(totalmente opcional, nunca obrigatório)*.
-
-Ou aponte a câmera do celular no QR Code:
-
-![QR Code de doação PayPal](resources/QRCode.png)
+GusWorld é **de graça para jogar, para sempre**, em todo lugar onde for distribuído. O projeto pode vender objetos ligados ao jogo, e nenhum produto vendido leva o nome ou o rosto de uma pessoa real. Doar é opcional, e o botão de doação aparece junto com a demonstração pública do jogo.
 
 ## Licença
 

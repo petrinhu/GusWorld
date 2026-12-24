@@ -44,7 +44,7 @@ O jogo guia sem travar. Nunca um modal "você precisa fazer X"; sempre o espaço
 - **Gate de scan-combate (degrau 6):** o inimigo aparece com a silhueta **visualmente borrada/glitchada** e a barra de fraqueza marcada `???`. Atacar funciona (dano subtrativo básico sempre disponível, combat.md §11), mas o feedback visual de "alvo ilegível" convida ao Scan. O jogador PODE atacar às cegas, só não otimiza. Corredor, não muro (Pillar 1: info, não obrigação).
 - **Gate de combo (degrau 8):** a pipeline (combat.md §10) fica visível e vazia; ao soltar a 1ª carta num slot, a UI destaca o 2º slot disponível. Affordance, não instrução.
 - **Puzzle de patrulha:** não está na primeira fatia (`primeira-fatia-jogavel.md` §5.3). O gate dele vale onde a patrulha aparece na campanha (puzzle-gambito §7 e §8).
-- **Anti-skip sem trava:** nenhum degrau exige um botão secreto. Todos são a ação mais natural dado o que o espaço apresenta. Acessibilidade: com o modo sem pressa ligado, toda escolha com tempo espera o jogador (pillars.md, Pillar 1); o onboarding não tem escolha com tempo. Num jogo novo, o jogo pergunta pelo modo sem pressa ao começar, e a escolha muda depois nas opções (decisão do líder de 23/12/2026).
+- **Anti-skip sem trava:** nenhum degrau exige um botão secreto. Todos são a ação mais natural dado o que o espaço apresenta. Acessibilidade: com o modo sem pressa ligado, toda escolha com tempo espera o jogador (pillars.md, Pillar 1); o onboarding não tem escolha com tempo. Num jogo novo, o jogo pergunta pelo modo sem pressa ao começar, e a escolha muda depois nas opções (decisão do líder de 23/12/2026). Na primeira vez que o jogo abre no computador, antes do logo, vem a tela curta de proteções, com as quatro escolhas de acessibilidade (decisão do líder de 23/12/2026; `docs/design/pillars.md`, Pilar 4, seção "Acessibilidade").
 
 ## 4. O 1º encontro como tutorial (luva-de-pelica)
 
@@ -134,4 +134,6 @@ One-way doors ratificados pelo criador supremo.
 
 ---
 
-**Última revisão:** 23/12/2026, item `D71`: meta dos cinco minutos até a primeira dedução em casa, combate como meta secundária medida à parte e roteiro sem ensino de câmera, pela decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 48).
+**Última revisão:** 23/12/2026: tela de proteções da primeira abertura (§3), pela decisão de acessibilidade do líder de 23/12/2026.
+
+**Revisão anterior:** 23/12/2026, item `D71`: meta dos cinco minutos até a primeira dedução em casa, combate como meta secundária medida à parte e roteiro sem ensino de câmera, pela decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 48).

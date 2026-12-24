@@ -120,7 +120,7 @@ Fios das 3 MISSÕES resolvidos 2026-07-14: lotação (M1 Ferrovelhos / M2 Zona d
 
 Restam:
 - O **repositório perdido** + **loot** como mecânica geral (o que é, como se compila; tipos+valores de hardware; inventário de códigos/algoritmos: quantos, quais, nomes, efeitos).
-- Números (economy-designer): preço de recompra do implante/skills + custo da assinatura Hard + preços de venda do loot.
+- Números (economy-designer): preço de recompra do implante/skills + custo da assinatura Hard.
 - Arte concreta: os glífos de cada marcador + o slot de VRAM (trilhas de cobre); paleta acessível (daltonismo).
 - Diálogo canônico da fala da VRAM ("uns chips de vram aqui…") — redação final via `narrative-writer`.
 - Interação com a venda: se vender o implante, o que acontece com a VRAM/skill já compiladas (perde tudo? só o mapa?).

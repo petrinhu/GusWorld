@@ -29,7 +29,7 @@ aqui = a curva do Eixo A + o Scan passivo + a ponte entre os dois.
 
 `varianceFactor = max(0.05, 0.30 × e^(-knowledgeKills × 0.10))` (combat.md §11, canônica). Crossover natural ~18 kills.
 A trava contra o farm é o teto de vitórias por tipo e dificuldade (economia.md §2.2), que vale só no encontro repetível
-e é a única, também para o conhecimento; a luta marcada no mapa fica fora do teto. Invariante: o limiar de cada vantagem de conhecimento, como o do Scan passivo, fica menor ou igual ao teto de vitórias que o modo conta; o número que fecha isso em cada modo sai da folha de orçamento, economia.md §2.3 (decisões do líder de 23/12/2026).
+e é a única, também para o conhecimento; a luta marcada no mapa fica fora do teto e paga uma vez só. Invariante: o limiar de cada vantagem de conhecimento, como o do Scan passivo, fica menor ou igual ao teto de vitórias que o modo conta; o número que fecha isso em cada modo sai da folha de orçamento, economia.md §2.3, que decide antes do código o acerto entre as vitórias para dominar um tipo e o teto do Hardcore (decisões do líder de 23/12/2026).
 
 | Tier | Kills p/ dominar (variância ±5%, "Vector mode") | Kills p/ Scan passivo | Brain (combat.md §13) |
 |---|---|---|---|
@@ -121,7 +121,7 @@ alinhada à curva §5, e confirma o tom (Pillar 4).
 
 | Risco de degeneração | Trava nesta spec |
 |---|---|
-| Grind por repetição | Teto de vitórias por tipo e dificuldade (economia.md §2.2), a única trava, limita crédito, XP e Knowledge do encontro repetível; a luta marcada no mapa fica fora do teto (decisão do líder de 23/12/2026). Os encontros aleatórios não têm fim (encontros-aleatorios.md §2), então o teto é o que segura o farm. XP↓ + variância↓ + Knowledge-cap convergem (§4). |
+| Grind por repetição | Teto de vitórias por tipo e dificuldade (economia.md §2.2), a única trava, limita crédito, XP e Knowledge do encontro repetível; a luta marcada no mapa fica fora do teto e paga uma vez só (decisões do líder de 23/12/2026). Os encontros aleatórios não têm fim (encontros-aleatorios.md §2), então o teto é o que segura o farm. XP↓ + variância↓ + Knowledge-cap convergem (§4). |
 | Hiper-especialista trivializa TODOS de um tipo cedo demais | Cada tipo para no teto de vitórias por tipo e dificuldade (economia.md §2.2). Boss SEMPRE ±30% (kill único). |
 | Scan passivo vira "Scan grátis pra tudo" | Threshold POR TIPO (não global): cada novo tipo recomeça em "Scan custa 1 AP". Conhecimento não transfere. |
 | Catch-up / pity artificial | NENHUM. A curva é monotônica e determinística; não há rubber-band. Pillar 1 (sem aleatoriedade punitiva, mas também sem muleta). |

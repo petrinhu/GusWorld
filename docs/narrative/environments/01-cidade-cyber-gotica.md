@@ -108,7 +108,7 @@ A câmera começa em telhado do Edifício Vance. Uma antena caseira improvisada 
 - **Para Zona do Silêncio ([[07-zona-do-silencio.md|setting 07]]):** antenas mortas começam a aparecer no lado norte do Núcleo (boundary). Padrinho Tiago atravessa daqui pra lá regularmente. Versão antiga da Festa da Compilação acontece em quintal Neumann ali (Brígida hospeda).
 - **Para Anel Verde / Selve ([[02-selve-sombria.md|setting 02]]):** portal canônico de saída pelo Anel Verde. Caminhões de coleta forçada FIR usam essa rota. Folha biolúmen no para-choque sinaliza retorno.
 - **Para Catedrais Neo-Sylvania ([[03-catedrais-neo-sylvania.md|setting 03]]):** vestígios Neo-Sylvania na cidade (vitrais, cronômetro fonte, cripto-glifos chão) são amostra pequena. Catedrais reais ficam dentro da Selve. Bento atravessa daqui pra lá. Universidade Pública mantém pequena ala de estudos Asmódico no átrio.
-- **Para Cúpula Sterling (ato 3, setting 08 variação):** Cúpula é geográfica entre Núcleo e Anel Verde. Crescimento da Cúpula visível como skyline tumoral conforme jogo progride (Pillar 5: hub evolui).
+- **Para Cúpula Sterling (ato 3, setting 08 variação):** Cúpula é geográfica entre Núcleo e Anel Verde. O crescimento da Cúpula e do skyline tumoral conforme o jogo progride se mostra com o que a câmera fixa de cima consegue: a sombra dela no chão do Núcleo, maior a cada ato; cartazes e hologramas com o desenho dela; e de três a cinco mirantes pelo mundo, com uma ilustração parada da vista, a Cúpula maior a cada visita (decisão do líder de 23/12/2026; Pillar 5: hub evolui).
 
 ## 10. Cross-refs Bloco G
 
@@ -120,4 +120,4 @@ A câmera começa em telhado do Edifício Vance. Uma antena caseira improvisada 
 
 ---
 
-**Última revisão:** 2026-12-23: o som da cidade segue as decisões de som do líder de 23/12/2026: nenhuma voz humana, com a propaganda dos postes em texto na tela, o jingle da Sterling Corp e, depois do Mirage, o toque de fala de Sterling Locke (§1, §2, §4, §5); ambiente sonoro Relógio da Praça (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23: o som da cidade segue as decisões de som do líder de 23/12/2026: nenhuma voz humana, com a propaganda dos postes em texto na tela, o jingle da Sterling Corp e, depois do Mirage, o toque de fala de Sterling Locke (§1, §2, §4, §5); ambiente sonoro Relógio da Praça (§4); o crescimento da Cúpula se mostra pela sombra, pelos cartazes e hologramas e pelos mirantes, pela decisão do líder de 23/12/2026 sobre o mundo (§9). Revisão anterior: 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo.

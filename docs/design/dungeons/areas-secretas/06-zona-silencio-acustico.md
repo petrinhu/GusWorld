@@ -14,6 +14,13 @@ Verbo: usar vibração/UHF pra "ver" o que não se ouve, porque o som não se pr
 aqui. As 3 áreas exploram essa regra de formas diferentes, casando com o peso 3 de "puzzle
 puro", cada uma ensina uma leitura distinta da ausência de som.
 
+**Tudo o que a Matriz capta aparece na tela (decisão do líder, 23/12/2026).** Cada vibração,
+eco ou ressonância que a Matriz Ortodôntica capta tem par na tela, sempre ligado: uma onda, um
+ícone ou um texto curto, desenhado pelo GlintFx, com a mesma informação do som, inclusive a
+intensidade que cresce na Área B. A zona se resolve inteira pelo que se vê, e nenhuma pista
+depende de o som vir da esquerda ou da direita (regra geral em `docs/design/pillars.md`, Pilar 4,
+seção "Acessibilidade").
+
 ## Área secreta A: O painel que não deveria vibrar
 
 **Pista:** numa câmara ressonante, um painel de parede, aparentemente idêntico aos vizinhos,
@@ -65,3 +72,8 @@ na Câmara), ou recurso. Conteúdo exato: produção.
 **O que conta:** alguém já usou essa planta de propósito antes do jogador chegar, um sinal de
 que outra pessoa já decifrou parte do mistério acústico da zona, plantando uma pista física em
 vez de deixar um bilhete.
+
+---
+
+**Última revisão:** 23/12/2026: par na tela para tudo o que a Matriz Ortodôntica capta, pela
+decisão de acessibilidade do líder de 23/12/2026.

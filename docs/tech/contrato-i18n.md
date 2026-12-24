@@ -413,6 +413,11 @@ máquina, com idioma falso 40% mais longo."* Na opção que ele escolheu, cada t
 mora, a conferência reprova o que estoura, em qualquer idioma, e os limites são fechados com quem
 desenha as telas, depois da decisão do tamanho de letra.
 
+A regra de tamanho já está decidida (decisão de acessibilidade do líder de 23/12/2026;
+`docs/design/pillars.md`, Pilar 4, seção "Acessibilidade"): todo texto fica no tamanho natural da
+fonte ou no dobro, nunca menor, e a opção "letra grande" dobra as falas, o Diário e o texto de
+carta.
+
 - A caixa é dado da chave, no formato que `B9` desenhar; o limite é dado do tipo de caixa.
 - A conferência quebra a linha pela mesma regra do jogo. Quem mede e escreve texto na tela é o
   GlintFx (LEI ZERO), e a conferência usa a mesma regra de quebra dele. A fonte não tem o hífen

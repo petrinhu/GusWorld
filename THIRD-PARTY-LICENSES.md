@@ -7,6 +7,7 @@ Este arquivo lista as dependências de terceiros do GusWorld e suas licenças.
 | GlintFx | AGPL-3.0-or-later | petrinhu | https://github.com/petrinhu/GlintFx |
 | Pixel Operator Mono (fonte) | CC0 1.0 (domínio público) | Jayvee Enaguas (HarvettFox96) | https://creativecommons.org/licenses/zero/1.0/ |
 | 8values (fork/port em `docs/design/roster-analogos/8values-engine/`) | MIT | 8values | https://github.com/8values/8values.github.io |
+| Dialogue Manager (4 imagens em `resources/images/legado/`, sem uso) | MIT | Nathan Hoad e contribuidores do Dialogue Manager | https://github.com/nathanhoad/godot_dialogue_manager |
 
 O GusWorld assenta sobre o framework GlintFx (ver `GODS_LAWS.md`, Lei Zero). O executável final do GusWorld, ao linkar com o GlintFx, é obra combinada sob os termos da AGPL-3.0 (ver `GODS_LAWS.md` GW-08 e `ASSETS-LICENSE.md`).
 
@@ -25,3 +26,9 @@ Ela **já era canon deste projeto antes de existir no repositório**: `docs/desi
 **Esta ferramenta NÃO é dependência de produto.** Ela nunca roda em runtime e nunca é linkada ao binário do jogo, então cai do lado permitido da régua da LEI ZERO/`GODS_LAWS.md` GW-05: *"se o arquivo sumisse da máquina do JOGADOR, o jogo deixaria de rodar? Sim → é dependência, e está proibida. Não → é ferramenta, e é permitida."* Ela entra nesta tabela por completude de atribuição, não porque compõe a obra combinada do executável.
 
 A atribuição completa (autor e projeto original, o que foi transcrito verbatim do 8values, o que o GusWorld acrescentou, e a licença de cada arquivo da pasta) vive em `docs/design/roster-analogos/8values-engine/ATTRIBUTION.md`; o texto integral da MIT License original está em `docs/design/roster-analogos/8values-engine/LICENSE_8VALUES_ORIGINAL.txt`. Este arquivo aponta para lá em vez de duplicar.
+
+## Nota sobre as imagens do Dialogue Manager
+
+`resources/images/legado/banner.png`, `icon.svg`, `responses_menu.svg` e `update.svg` são arte do addon **Dialogue Manager**, de Nathan Hoad, extensão de diálogo do motor do projeto anterior: os quatro arquivos vêm da pasta `addons/dialogue_manager/assets/` da linha 3.x do addon (presentes na tag `v3.10.5`). A licença é a **MIT**, com o aviso *"Copyright (c) 2022-present Nathan Hoad and Dialogue Manager contributors."*; o texto da licença está em `LICENSES/MIT.txt`, e a declaração por arquivo, em `REUSE.toml`.
+
+Não são dependência nem asset do jogo: nenhuma tem uso, e as quatro ficam no repositório como arquivo do projeto anterior, por decisão do líder de 23/12/2026. Se alguma for reaproveitada, leva junto o aviso de copyright e o texto da licença MIT. O `banner.png` mostra o nome e a arte de um jogo do mesmo autor; a licença MIT trata de direito autoral e não concede direito sobre esse nome nem sobre outra marca.

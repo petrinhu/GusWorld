@@ -114,12 +114,12 @@ Sem level numérico estilo "Gus Lv 47". Progressão por **módulos de hardware**
 
 ### 7.1 Topologia de acesso ao mundo (princípio canônico, criador 2026-07-12)
 
-**O mundo não tem barreiras artificiais hard.** Nada de parede de pedra sem explicação, hitbox invisível, ou mensagem quebra-4ª-parede tipo "área liberada no nível X": os personagens nunca sabem que estão num jogo. Gating é sempre por dois mecanismos, nunca por trava dura:
+**O mundo não tem barreiras artificiais hard.** Nada de parede de pedra sem explicação, hitbox invisível, ou mensagem quebra-4ª-parede tipo "área liberada no nível X": os personagens nunca sabem que estão num jogo. O acesso a cada área é sempre por dois mecanismos, nunca por trava dura:
 
 - **Gating por DIFICULDADE:** áreas mais distantes da origem são mais perigosas (ecossistema + inimigos mais duros), não trancadas. O jogador pode tentar chegar a qualquer área desde o início; o risco escala com a distância, não uma porta fechada.
 - **Gating por ÁREA ESPECIAL CONTORNÁVEL:** algumas passagens só se abrem com algo diferenciado (item/carta/habilidade). Uma vez destravadas, essas passagens viram **atalhos** entre dois pontos: elas NUNCA são o único caminho pra alcançar o resto do mundo, só encurtam ou facilitam uma rota que já era alcançável de outro jeito.
 
-Cross-ref: seed `MUNDO-TOPOLOGIA-AREAS` #7 (`docs/design/brainstorm-backlog.md`, "Topologia de acesso: tudo acessível desde o começo, dificuldade por distância"). Aplica a toda área principal do jogo (cf. §7 acima); exemplo em uso: a dungeon da Zona do Silêncio no arco Helion Tusk (`docs/design/roster-analogos/21-helion-tusk.md`) soft-gateia por dificuldade, e o lockdown estilo Faraday dentro dela é contornável por item, não trava dura de progresso.
+Cross-ref: seed `MUNDO-TOPOLOGIA-AREAS` #7 (`docs/design/brainstorm-backlog.md`, "Topologia de acesso: tudo acessível desde o começo, dificuldade por distância"). Aplica a toda área principal do jogo (cf. §7 acima); exemplo em uso: a dungeon da Zona do Silêncio no arco Helion Tusk (`docs/design/roster-analogos/21-helion-tusk.md`) soft-gateia por dificuldade, e o lockdown estilo Faraday dentro dela é contornável por item, não trava dura de progresso. **A única trava dura do jogo fica dentro da última masmorra** (decisão do líder de 23/12/2026): a cadeia de idas e vindas da Kola-SG3-12262, na Selve Profunda, tranca o avanço dentro daquela masmorra, nunca o acesso a uma área. Cada fechadura da cadeia é mostrada antes da chave, e cada perna concluída ganha um atalho permanente (`docs/design/mundo-topologia.md` §1 e §9).
 
 ---
 

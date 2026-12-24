@@ -4128,3 +4128,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - A voz da Linda soa num teremim. O lugar da Cúpula usa o tom da voz pública da Sterling Corp.
 - Suavizar a dor auditiva, verbatim: "nao suavize dor auditiva" (alcance em confirmação).
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 21:14 -0300 | Dor auditiva, letra, glossário e frase do Cauã
+- Dor auditiva, verbatim: "deixe a opcao nas configuracoes do jogo. Mas fica ligado por default manter a dor auditiva". A opção de manter a dor fica nas configurações, ligada por padrão.
+- Tamanho base da letra na tela de 1920x1080: o dobro do natural.
+- Guia de estilo, glossário e tabela de nomes da primeira missão: aprovados como estão.
+- Frase do Cauã em inglês: "Volt isn't just voltage. A circuit needs a way back."
+- Decidiu: o líder.

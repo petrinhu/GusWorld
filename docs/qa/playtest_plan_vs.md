@@ -76,6 +76,8 @@ Regra de ouro (GDD §8 / onboarding §8): durante a run, **não interferir, não
 - **Trata a investigação ou o enigma dos circuitos como mecânica nova** (hesita, não reconhece que é "o mesmo decifrar", onboarding §6) -> carga cognitiva mal-encadeada.
 - **Spam de `COMPILE_ERROR` do mesmo tipo** -> a regra não está sendo ensinada pelo erro, precisa de affordance melhor (não de texto).
 
+**Acessibilidade no primeiro teste (decisão do líder de 23/12/2026; régua em `docs/design/pillars.md`, Pilar 4, seção "Acessibilidade"):** um dos três testadores joga um trecho com uma mão só e outro trecho sem som, e as telas passam por um filtro de daltonismo.
+
 ## 6. Hipótese falseável + critério de REFAZER onboarding (GDD §8, onboarding §8)
 
 **Hipótese primária (falseável):** "Um jogador novato (Gus Dragon / [Iagows](https://github.com/iagows) / Petrus, sem briefing) chega à primeira dedução que funciona, ainda em casa, com o scan nos objetos do quarto e o teste da carta, em ≤ 5:00 de gameplay real, sem que nenhum modal de texto seja necessário."
@@ -113,4 +115,4 @@ Só DEPOIS de encerrada a run (nunca durante):
 
 ---
 
-**Última revisão:** 23/12/2026, item `D71`: quarto do Gus na fatia, alvo da meta secundária e inimigo da luta, pelas decisões do líder de 23/12/2026. Revisão anterior: 22/12/2026, item `D71`: métrica primária até a primeira dedução em casa, primeiro combate como meta secundária medida à parte e qualidade final no gate de disparo, pelas decisões do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linhas 32 e 48).
+**Última revisão:** 23/12/2026, item `D71`: quarto do Gus na fatia, alvo da meta secundária e inimigo da luta, pelas decisões do líder de 23/12/2026; trecho com uma mão só, trecho sem som e filtro de daltonismo (§5), pela decisão de acessibilidade do líder de 23/12/2026. Revisão anterior: 22/12/2026, item `D71`: métrica primária até a primeira dedução em casa, primeiro combate como meta secundária medida à parte e qualidade final no gate de disparo, pelas decisões do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linhas 32 e 48).

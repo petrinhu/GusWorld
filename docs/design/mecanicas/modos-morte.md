@@ -23,6 +23,8 @@
 | **Difícil** | Gus HP=0 | **Respawn deslocado + stats quase-zero**, local depende de quem deu o golpe final: criatura → Selve Sombria; humano → casa destruída. Recuperação por marcos (§2.4) | Sistema de dificuldade (§2.2) + detecção criatura/humano (§3.1) + locais reais (level design) |
 | **Hardcore/Hell** | Gus HP=0 (só destravado pós-vitória Difícil) | **Kernel-panic puzzle como última chance** (RESOLVIDO 2026-07-10, §2.3a): resolve = sobrevive; falha = **permadeath**. Save isolado, anti-rollback offline (âncora out-of-band + machine-binding) + wipe por trechos (§2.3) | Vitória final no Difícil (conteúdo de fim-de-jogo, bem à frente no roadmap) |
 
+**Oferta do Fácil (decisão do líder de 23/12/2026; regra geral em `docs/design/pillars.md`, Pilar 4, seção "Game over"):** só no Fácil, depois de três derrotas na mesma luta, o jogo oferece seguir a história como se o jogador tivesse vencido, sem prêmio. Quem recusa continua tentando, com a volta ao último save de sempre. A luta final fica fora da oferta. É uma oferta que o jogador aceita ou recusa, à vista, e a dificuldade não muda sozinha (corte `C-06`).
+
 ---
 
 ## §2. Decisões do líder (2026-07-10) — congeladas, incorporadas
@@ -237,3 +239,7 @@ Trecho hoje vigente em `pillars.md` (citado sem alteração):
 5. **Magnitude dos percentuais do Difícil (5% / 34% / 89% / 100%, §2.4) e N=3 passadas do reforço opcional do wipe (§2.3a Camada 3)** são PROPOSTA minha — **marcadas explicitamente pra fixar na onda de balanceamento** (`economy-designer` + playtest), não canon fechado.
 6. **Mecanismo exato da âncora out-of-band, do bit de unlock dentro dela, e da chave de machine-binding (§2.3)** — o QUÊ e o PORQUÊ estão fixados nesta spec (decisão do líder), o COMO fica a cargo do `security-engineer` (cifra AEAD, com a primitiva vinda do GlintFx — GW-25) — não é uma decisão que eu (lead-game-designer) deva ou possa fechar sozinho.
 7. **Detalhe do "sobrevive" no kernel-panic puzzle (§2.3a)**: proponho HP/stats no mesmo piso de 5% do respawn do Difícil (reusa o número, §2.4) em vez de inventar uma 2ª magnitude — mas é proposta, não fechada; também cabe na onda de balanceamento do item 5.
+
+---
+
+**Última revisão:** 23/12/2026: oferta do Fácil depois de três derrotas na mesma luta (§1), pela decisão de acessibilidade do líder de 23/12/2026.

@@ -10,7 +10,7 @@
 
 ## 1. Princípio de acesso (canon, gdd §7.1)
 
-Mundo **sem gate duro por design**, e sem mundo aberto (corte C-02 do GW-29): as 13 áreas formam um grafo com charneiras, e todas as áreas principais são alcançáveis desde o começo. Gating **nunca** por barreira dura — só por **dificuldade** (mais longe da origem = ecossistema + inimigos mais duros) e por **áreas especiais contornáveis** (destravam com item/carta/habilidade e viram atalhos, nunca o único caminho). A origem do grafo é os **Distritos Inferiores**: a primeira área de exploração livre, não a casa do Gus (ver nota em §2).
+Mundo **sem gate duro de acesso às áreas, por design**, e sem mundo aberto (corte C-02 do GW-29): as 13 áreas formam um grafo com charneiras, e todas as áreas principais são alcançáveis desde o começo. O acesso às áreas **nunca** passa por barreira dura: só por **dificuldade** (mais longe da origem = ecossistema + inimigos mais duros) e por **áreas especiais contornáveis** (destravam com item/carta/habilidade e viram atalhos, nunca o único caminho). A origem do grafo é os **Distritos Inferiores**: a primeira área de exploração livre, não a casa do Gus (ver nota em §2). **A única trava dura do jogo fica dentro da última masmorra** (decisão do líder de 23/12/2026): a cadeia de idas e vindas da Kola-SG3-12262, na Selve Profunda (§4, conceito 12), tranca o avanço dentro daquela masmorra, nunca o acesso a uma área; cada fechadura da cadeia é mostrada ao jogador antes da chave, e cada perna concluída ganha um atalho permanente (§9). Orientação e ligações entre as áreas: §12.
 
 ## 2. As 13 áreas (híbrido ancorado no canon) + gradiente de dificuldade
 
@@ -22,10 +22,10 @@ Mundo **sem gate duro por design**, e sem mundo aberto (corte C-02 do GW-29): as
 | 2 — média | **Dutos Infernais** · **Setor Mirage** · **Periferia** · **Ferrovelhos** |
 | 3 — média-alta | **Zona do Silêncio** · **Orla Recursiva** (charneira Cidade↔Selve) |
 | 4 — difícil (Selve) | **Selve Sombria** · **Catedrais Neo-Sylvania** · **Montadora Confluência** |
-| 5 — clímax | **Selve Profunda** |
+| 5 — fim da viagem | **Selve Profunda** (a última masmorra; a última luta é na Cúpula Sterling, no Núcleo: §11) |
 | especial | **Área "faraday" secreta** (contornável, vira atalho; ela mesma é dungeon-segredo) |
 
-> **Nota de canon (rótulo de partida × casa do Gus, decisão do líder 30/08/2026):** o rótulo **"start"** dos Distritos Inferiores designa a primeira área de **exploração livre** do grafo de 13 áreas, não o lugar onde a campanha abre, e não a casa do Gus. A campanha abre dentro de casa, no **Edifício Vance** (Núcleo Metropolitano, `PLACES.md`); o Gus desce aos Distritos Inferiores como primeira incursão, ver `gus-abertura.md` §13. A casa do Gus nunca fica nos Distritos Inferiores.
+> **Nota de canon (rótulo de partida × casa do Gus, decisão do líder 30/08/2026):** o rótulo **"start"** dos Distritos Inferiores designa a primeira área de **exploração livre** do grafo de 13 áreas, não o lugar onde a campanha abre, e não a casa do Gus. A campanha abre dentro de casa, no **Edifício Vance** (Núcleo Metropolitano, `PLACES.md`); o Gus desce aos Distritos Inferiores como primeira incursão, ver `gus-abertura.md` §13. A casa do Gus nunca fica nos Distritos Inferiores. A Praça da Compilação é do Núcleo Metropolitano, e os Distritos Inferiores são o bairro baixo logo abaixo dela: a rua dos vizinhos, a catadora e a descida aos Dutos Infernais, cuja boca fica no Pátio de Sucata, na metade norte do bairro (decisão do líder de 23/12/2026).
 
 > **Nota de canon (Periferia × Ferrovelhos, reconciliado 2026-07-12):** os dois são **duas zonas jogáveis do MESMO setting canônico "Periferia"** — **Periferia** (residencial oeste; Praça do Compilador, refugiados Tesla/Einstein) + **Ferrovelhos = "Periferia Industrial", distrito 2** (lore-bible §5.1: ferro-velho, oficinas, **lar do Dante**, atuação da FIR, economistas austríacos). Contíguos no mundo, divididos em dois mapas por gameplay.
 
@@ -67,7 +67,7 @@ Nota: os **Dutos** são "enxuta" de população mas já **densos de enredo** (mi
 **A porta entre o Núcleo Metropolitano e os Dutos Infernais (decisão do líder, 06/09/2026, verbatim: "os dois se interligam, mas a porta é invisível do lado do edf Vance. Só será vista quando aberta do lado dos dutos infernais, se tornando um caminho alternativo. Quando aberta a porta da primeira vez, ela será vista pelos dois lados normalmente.").** O subsolo do Edifício Vance e os Dutos Infernais são o MESMO subterrâneo; uma única dungeon (orçada uma vez, no Núcleo Metropolitano) tem duas entradas. A porta entre as duas tem três estados, nesta ordem exata:
 
 1. **Fechada e invisível do lado do Edifício Vance.** Quem desce pelo alçapão do subsolo do Vance não a vê nem interage com ela.
-2. **Visível e destrancável do lado dos Dutos Infernais**, desde o início. É de lá que a party a abre pela primeira vez.
+2. **Visível do lado dos Dutos Infernais desde o início, e soterrada.** O jogador vê a fechadura antes da chave, e a porta só abre quando o Cauã termina o arco dele; é de lá que a party a abre pela primeira vez (decisão do líder de 23/12/2026).
 3. **Depois de aberta uma vez, visível e utilizável dos dois lados, para sempre** — vira caminho alternativo entre as duas áreas, no mesmo padrão de atalho já canônico (§9: encurta entre dois pontos já alcançáveis, nunca é o único acesso).
 
 Especificação completa da dungeon (os 8 níveis, a segunda entrada, o objeto no fundo): `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` (`D27`).
@@ -112,7 +112,7 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
 **Conceitos de dungeon (só conceito — tema + gimmick + forma; level design fino fica pra produção com a engine + `level-designer`; criador aprovou "só conceito" 2026-07-12):**
 
 1. **Dutos — aparato (abertura):** linear-curta; gimmick = roteamento de energia cooperativo (Gus lê o circuito, Cauã é a corrente), cadeia de 3 sub-circuitos; ensina o loop e apresenta a party. O 1º grande momento de gameplay.
-2. **Núcleo Metropolitano — subsolo do Edifício Vance (`D27`):** instalação de guarda esquecida sob a fundação do prédio; gimmick = selos formais (TechnoMagik camada 1) resolvidos por lógica/sequência, combate concentrado perto do fim; 8 espaços em trilha curta e linear e desvios opcionais com as 3 áreas secretas da exceção §4.1 (2 pendentes, D61) (triagem D66 de 22/12/2026, a ratificar); segunda entrada pelos Dutos Infernais, pela porta de três estados (§4 acima) — do lado dos Dutos, essa entrada É o laboratório FIR (ondas de guardas, terminais hackeáveis, payoff da Subestação 7 do arco do Cauã, que continua intacto); é o próprio Cauã quem acha a porta ao terminar aquele arco. A party sai da dungeon com o disco de ouro. Especificação completa: `docs/design/dungeons/subsolo-vance-disco-de-ouro.md`.
+2. **Núcleo Metropolitano — subsolo do Edifício Vance (`D27`):** instalação de guarda esquecida sob a fundação do prédio; gimmick = selos formais (TechnoMagik camada 1) resolvidos por lógica/sequência, combate concentrado perto do fim; 8 espaços em trilha curta e linear e desvios opcionais com as 3 áreas secretas da exceção §4.1 (2 pendentes, D61) (triagem D66 de 22/12/2026, a ratificar); segunda entrada pelos Dutos Infernais, pela porta de três estados (§4 acima) — do lado dos Dutos, essa entrada É o laboratório FIR (ondas de guardas, terminais hackeáveis, payoff da Subestação 7 do arco do Cauã, que continua intacto); a porta se vê do lado dos Dutos desde o início, soterrada, e é o próprio Cauã quem a abre ao terminar aquele arco. A party sai da dungeon com o disco de ouro. Especificação completa: `docs/design/dungeons/subsolo-vance-disco-de-ouro.md`.
 3. **Setor Mirage — Festival:** labirinto-de-ilusões curto; gimmick = o scan distingue real × holográfico (parede/inimigo falso vs real); decifrar o padrão do Festival pra desligar a extração sensorial. Arco Iara. **Mecanismo de resolução de uma câmara-armadilha do Festival (decisão do líder, 12/09/2026): o piso mutilado** (ver nota abaixo). O gimmick de scan real×holográfico não é tocado por esta câmara: a saída verdadeira dela usa o mesmo verbo, só que sobre outra parede. **O Festival é também a Casa do Gambito** (`docs/design/mecanicas/puzzle-gambito.md`): o verbo prever patrulha, que o corredor dos Distritos Inferiores só ensaia, aqui se cobra por inteiro. Gancho de produção: se o tabuleiro dos Óculos passar a mostrar também patrulhas holográficas, separar a falsa da real é raciocínio do jogador, vira enigma do Festival e conta na coluna de enigmas dele (`docs/design/orcamento-de-conteudo.md`, seção 3, linha 3).
 4. **Periferia (residencial) — labirinto de vielas:** o bairro apertado da Praça do Compilador; gimmick = becos/portões/escadas que reconfiguram a rota; refugiados Tesla/Einstein nos cantos. **Mecanismo de resolução (decisão do líder, 12/09/2026): as Sete Pontes de Königsberg** (ver nota abaixo). O gimmick já existente é o próprio grafo que o puzzle resolve, não uma camada nova por cima dele.
 5. **Ferrovelhos (Periferia Industrial) — reduto do Dante (só batalhas):** arena em camadas de sucata (cobertura/armadilha), ondas até o núcleo; lar do Dante (tensão velada), FIR presente, e o mercado espontâneo dos economistas nos cantos.
@@ -122,7 +122,7 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
 9. **Selve Sombria — mista:** trilha orgânica ramificada; gimmick = flora matemática (plantas em sequência — abrir caminho lendo o padrão de crescimento) + fauna-bug. Entrada da Selve, lar da Jaci. **Mecanismo de resolução (decisão do líder, 12/09/2026): o jardim, o Jogo da Vida de Conway** (ver nota abaixo).
 10. **Catedrais #1 — puzzle litúrgico:** vertical (nave + campanário); gimmick = engrenagens/carrilhões que o Gus sincroniza (a liturgia é um programa mecânico); a sequência abre a cripta. Lar do Bento, Ordem Recursiva. **Mecanismo de resolução do obstáculo que guarda a subida ao campanário (decisão do líder, 12/09/2026): as cordas emaranhadas** (ver nota abaixo). Convive com o gimmick de carrilhão acima, não o substitui.
 11. **Catedrais #2 — só batalhas:** claustro-arena; gimmick = guardiões-autômatos da catedral; o pavimento tesselado dá buffs posicionais; onda até o altar.
-12. **Selve Profunda (final) — mista (clímax):** culminante longa; gimmick = tudo junto (puzzle + labirinto + batalha), paletas fundidas (recompensa ato 3), rumo ao confronto final. O ápice.
+12. **Selve Profunda (final) — mista (clímax):** culminante longa; gimmick = tudo junto (puzzle + labirinto + batalha), paletas fundidas (recompensa ato 3), rumo ao confronto final. O ápice. É o fim da viagem; a cadeia dela é a única trava dura do jogo (§1), e a última luta é na Cúpula Sterling, depois da volta pelas drenagens (§11).
 13. **Área faraday — puzzle EM (contornável/atalho):** câmara blindada; gimmick = dentro da gaiola o scan/HUD "cega" (sinal morto) — o Gus resolve às escuras, por dedução pura. **Mecanismo de resolução (decisão do líder, 12/09/2026): a espiral de Ulam** — ver nota abaixo. Guarda carta/item-chave (§9).
 
 **Nota de resolução (as cordas emaranhadas, decisão do líder, 12/09/2026):**
@@ -316,7 +316,7 @@ Camada distinta das 13 dungeons (§4) e dos lugares secretos (§5): eventos ou e
 **Membros conhecidos desta categoria, hoje:**
 
 1. Os **20 interiores dos mestres do Codex** (§6, cada um com 1 puzzle + diálogo do Tavus-Eco).
-2. O **ritual do Núcleo Mandelbrot**, clímax do arco Jaci na Selve Profunda (`docs/narrative/deep/settings/08-selve-profunda.md` §4, "Climax na penetração ritual do Núcleo Mandelbrot"; sequência com a Kola-SG3-12262 fixada pelo líder em 05/09/2026, ver `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` §7). É um evento (a decisão de ending entre três rotas, Bronze/Prata/Ouro), não uma dungeon navegável: cabe no critério acima.
+2. O **ritual do Núcleo Mandelbrot**, clímax do arco Jaci na Selve Profunda (`docs/narrative/deep/settings/08-selve-profunda.md` §4, "Climax na penetração ritual do Núcleo Mandelbrot"; sequência com a Kola-SG3-12262 fixada pelo líder em 05/09/2026, ver `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` §7). É um evento, não uma dungeon navegável: cabe no critério acima. Os finais se escolhem na arena da Cúpula Sterling, depois da última luta (decisão do líder de 23/12/2026; §11).
 3. A **Caverna dos Perdidos** (Selve Sombria, reveal do Dante; `PLACES.md:91`) (triagem D66 de 22/12/2026, ratificada pelo líder em 22/12/2026).
 4. A **Biblioteca Cintilante** (Selve Profunda, parada de um beat só da cadeia da Kola, onde o disco de ouro é autenticado; só o primeiro dos 3 níveis abre ao jogador, e os dois de baixo seguem selados; `PLACES.md:127`) (decisão do C-level de 22/12/2026, ratificada pelo líder em 23/12/2026).
 
@@ -389,7 +389,7 @@ Cada área tem **UMA paleta clara** (barato: uma paleta por área, sem híbridos
 | Selve Profunda | núcleo denso da Selve, fractal — **fusão PLENA de paletas (recompensa do ato 3)** |
 | Área faraday | malha metálica, sinal morto, "cego" ao scan (blindagem EM) |
 
-**Regra de contraste (Pillar 5 canon):** cidade = frio/neon/gótico; Selve = orgânico/biolum/quente. **Única transição = Orla Recursiva**; fusão plena só na **Selve Profunda** (ato 3). Custo BARATO (uma paleta por área).
+**Regra de contraste (Pillar 5 canon):** cidade = frio/neon/gótico; Selve = orgânico/biolum/quente. **Única transição = Orla Recursiva**; fusão plena só na **Selve Profunda** (ato 3), e na cidade só na arena da Cúpula Sterling, que vira floresta na última luta (decisão do líder de 23/12/2026; §11). Custo BARATO (uma paleta por área).
 
 **Detalhe de UX/UI (decisão do criador):** os **menus/HUD mudam de cor conforme a paleta da área atual** — imersão diegética. Custo BARATO na stack: é trocar as variáveis de cor do **RCSS** por área (UI servida pelo glintfx; cross-ref `reference_glintfx_api`). Um tema RCSS por paleta de área, aplicado ao entrar na área.
 
@@ -439,7 +439,7 @@ Quantos por área, decisão do líder de 23/12/2026 (`docs/design/orcamento-de-c
 
 ## 9. Itens-chave e atalhos (seed #7, decisões do líder 2026-07-18)
 
-O gating é sempre por **dificuldade, nunca barreira dura** (§1). As **áreas especiais contornáveis** viram **atalhos** — encurtam entre dois pontos **já alcançáveis pelo caminho longo**, NUNCA são o único acesso. O que destrava um atalho vem de **três fontes misturadas**:
+O acesso às áreas é sempre por **dificuldade, nunca barreira dura** (§1); a única trava dura do jogo é a cadeia da última masmorra, e cada perna dela concluída ganha um atalho permanente (decisão do líder de 23/12/2026). As drenagens entre o coração da Selve Profunda e o subsolo da Cúpula Sterling são caminho de ida só, até a última luta acabar, e depois atalho permanente (decisão do líder de 23/12/2026; §11). A proposta de atalho por perna e da tabela de ligações está em `docs/design/mecanicas/proposta-tabela-de-ligacoes.md`. As **áreas especiais contornáveis** viram **atalhos** — encurtam entre dois pontos **já alcançáveis pelo caminho longo**, NUNCA são o único acesso. O que destrava um atalho vem de **três fontes misturadas**:
 
 1. **Cartas do roster** com efeito temático que serve de chave: **Euler** (atalho/grafo, ver abaixo), **Newton** (gravidade: puxar-se / atravessar um vão), **Tesla** (pulso EM: desligar uma barreira eletrônica), **Mandelbrot** (fractal: navegar o labirinto da Orla Recursiva), **Turing** (decifrar uma fechadura cifrada), **Faraday** (anti-PEM: a área faraday, §2/§4). As cartas já existem no Codex; alguns efeitos **duplicam como chave de mundo**.
 2. **Upgrades de hardware do Gus** (triângulo Pillar 3): óculos táticos (scan/revelar), Matriz Ortodôntica (UHF/vibração: "ver" ou ressoar o que não se ouve, ex.: Zona do Silêncio), exo-botas / mobilidade.
@@ -458,3 +458,18 @@ Restam:
 1. **Layout FINO de cada dungeon** (level design sala-a-sala) — fase de PRODUÇÃO, com o `level-designer` + a engine de mapa. NÃO fazer antes da engine (retrabalho).
 2. **`ENGINE-MAPA-ONDA`** — onda de implementação do loader/compilador de mapa (`convencao-formatos-gw.md`), pré-req de tudo isto virar jogável.
 3. Detalhe: qual carta/item-chave cada lugar secreto e a área faraday guardam (liga a `cartas-technomagik.md` + FARADAY-DUNGEON-ITENS). **O princípio e os tipos de chave já estão fechados em §9 (seed #7); resta só o CONTEÚDO específico por lugar, fase de produção.**
+
+## 11. Fim da viagem e última luta (decisão do líder de 23/12/2026)
+
+Os dois clímax valem. A Selve Profunda é o fim da viagem, com a última masmorra (§4, conceito 12); a última luta é na Cúpula Sterling, no Núcleo Metropolitano, numa arena que vira floresta, e o lugar ganha texto de ambiente.
+
+- **Duas lutas seguidas:** a do Sterling em chão de cidade e a do Patch-Zero em chão de floresta, com ponto de retomada entre elas.
+- **A volta da floresta:** do coração da Selve Profunda, o grupo sobe pelas drenagens por onde o Patch-Zero fugiu e sai debaixo da Cúpula. As drenagens depois viram atalho permanente (§9).
+- **Os finais:** escolhidos na arena, depois da luta.
+- **A Cúpula vista antes:** a câmera fixa não mostra horizonte (GW-26), e a Cúpula se mostra com o que a câmera consegue mostrar: a sombra dela no chão do Núcleo, maior a cada ato; cartazes e hologramas com o desenho dela; e de três a cinco mirantes pelo mundo, com uma ilustração parada da vista, a Cúpula maior a cada visita.
+
+## 12. Orientação e ligações entre as áreas (decisões do líder de 23/12/2026)
+
+- **Sem mapa no começo:** cada área tem de três a cinco marcos que se veem de longe na tela; cada saída de área é sinalizada no próprio cenário, sempre do mesmo jeito; na primeira missão, as leituras apontam para marcos, nunca para um ponto cardeal; e o teste com jogadores pergunta "você soube para onde ir?".
+- **A tabela de ligações:** cada ligação entre áreas, com a porta, o que a abre, se tem volta e o tipo de lugar para salvar de cada área e interior, é aprovada pelo líder antes de qualquer mapa. A proposta que espera essa aprovação está em `docs/design/mecanicas/proposta-tabela-de-ligacoes.md`.
+- **Uma folha por área:** uma página por área antes de qualquer desenho no editor, com o motivo de o jogador vir, os marcos, o caminho principal em cinco a oito momentos alternando tensão e descanso, os encontros fixos, onde se salva e para onde dão as saídas. As duas primeiras, propostas, são as da primeira missão, em `docs/design/levels/`.

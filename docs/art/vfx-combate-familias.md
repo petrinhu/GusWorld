@@ -36,6 +36,8 @@
 
 5. **Status persistente sempre multimodal.** Ícone mais cor mais animação de partícula mais (quando aplicável) marca na silhueta do alvo mais mudança no retrato da fila de turno. Nunca cor sozinha (Pillar 4: HP/status multimodal canônico).
 
+6. **Opção "reduzir clarões e movimento"** (decisão do líder de 23/12/2026; regra geral em `docs/design/pillars.md`, Pilar 4, seção "Acessibilidade"). Por padrão, os efeitos desta tabela ficam como estão. Com a opção ligada, todo clarão, inclusive o branco dobrado e o hex que enche a tela no CRIT, vira um escurecimento suave, e o tremor de tela e a falha de imagem saem na versão calma. A família continua legível sem o clarão, pela forma, pelo movimento e pela assinatura (princípio 4).
+
 ---
 
 ## Nota de implementação (VFX 2D)
@@ -47,5 +49,7 @@
 - **Marca na silhueta do alvo** (Corrode, Break, Expose) é um overlay alpha aplicado por cima do sprite do inimigo na cor do status, persistente enquanto Duration > 0; reaproveita o pipeline de status-icon, sem geometria nova.
 
 ---
+
+**Última revisão:** 23/12/2026: princípio 6, a opção "reduzir clarões e movimento", pela decisão de acessibilidade do líder de 23/12/2026.
 
 **Revisão prevista:** após o primeiro encontro turn-based jogável do vertical slice, com VFX reais em tela (validar 3-segundo readability test e separação das 5 famílias em combate denso). Atualizar timings de frame e densidade de glyph com dados de playtest.

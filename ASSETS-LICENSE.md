@@ -45,6 +45,8 @@ Cobre:
 
 Parte destes assets nasce de ferramentas de IA generativa de terceiro (PixelLab, Tripo3D, Suno, Gemini/Grok); nesses casos, os direitos reservados acima valem na medida em que os Termos de Serviço daquela ferramenta cedem a titularidade do conteúdo gerado ao criador.
 
+O que o projeto anterior publicou sob a licença Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0), até 31/07/2026, continua sob essa licença para quem o recebeu, nos termos dela, porque ela não pode ser revogada; esta frase só reconhece essa oferta passada e não concede licença nova: todo asset novo, publicado depois dessa data, e toda versão nova de um asset antigo ficam sob os direitos reservados acima.
+
 ---
 
 ## Fronteira do catálogo (número e regra vs. texto de sabor)
@@ -98,7 +100,7 @@ Monetização padrão de plataforma (anúncios do YouTube/Twitch no vídeo do cr
 
 ## Atribuições de terceiros
 
-Bibliotecas e fontes de terceiros têm licenças próprias, listadas em [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md).
+Bibliotecas, fontes e imagens de terceiros têm licenças próprias, listadas em [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md).
 
 ---
 

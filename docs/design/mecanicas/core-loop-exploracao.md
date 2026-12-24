@@ -40,7 +40,7 @@ Scan é **passivo-ambiente contínuo** fora de combate (não consome AP, que só
 
 ## 4. Gatilho de combate
 
-Aproximação física ao nó de combate dentro de um raio de contato dispara a transição para a FSM de combate (combat.md §3, `SetupPhase`). Feedback de transição < 150ms (flash de HUD + congelamento + wipe para a arena). Regra de vantagem é DECISÃO ABERTA (ver §10).
+Aproximação física ao nó de combate dentro de um raio de contato dispara a transição para a FSM de combate (combat.md §3, `SetupPhase`). Feedback de transição < 150ms (flash de HUD + congelamento + wipe para a arena); com a opção "reduzir clarões e movimento" ligada, o flash de HUD vira um escurecimento suave (decisão do líder de 23/12/2026; regra geral em `docs/design/pillars.md`, Pilar 4, seção "Acessibilidade"). Regra de vantagem é DECISÃO ABERTA (ver §10).
 
 - Inimigo tem **cone de detecção visível** (Óculos pintam o cone no chão). O cone se abre em leque, com as casas diagonais à frente, e aponta sempre para onde o desenho do inimigo olha (§4.1). Entrar no cone = inimigo investe; contornar = combate evitável (stealth opcional, coerente com GDD §6.3 patrulhas).
 - Inimigo já derrotado naquela sessão **não respawna** (anti-grind, §8).
@@ -136,4 +136,4 @@ Itens ratificados pelo criador supremo Sprint 2 W2 2026-06-03.
 **Cross-docs confirmados (Sprint 2 W2):** `puzzle-gambito.md` §8 (caminho único VS, reset suave, sem custo) e `knowledge-progression.md` §8 (Scan-overworld = meia-revelação, zero kill-count) criados no mesmo sprint. Cross-refs casam.
 
 ---
-**Última revisão:** 2026-12-22 (`D74`: scan pela GW-38 no §3 e no §6, cone em leque e frequência por passo no §4.1 e no §7, pelas decisões de 07/12/2026). Decisões DA-1/DA-2/DA-3 canonizadas pelo criador supremo 2026-06-03.
+**Última revisão:** 2026-12-23 (opção "reduzir clarões e movimento" no gatilho de combate, §4, pela decisão de acessibilidade do líder de 23/12/2026). Revisão anterior: 2026-12-22 (`D74`: scan pela GW-38 no §3 e no §6, cone em leque e frequência por passo no §4.1 e no §7, pelas decisões de 07/12/2026). Decisões DA-1/DA-2/DA-3 canonizadas pelo criador supremo 2026-06-03.

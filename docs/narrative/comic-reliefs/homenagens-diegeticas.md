@@ -2,7 +2,13 @@
 
 > Parte de [Alívios Cômicos](../comic-reliefs.md).
 
-Referências reconhecíveis sem violação de marca. Cada uma redirige pra elemento diégetico do mundo GusWorld. **Aparecem como flavor opcional, não críticas ao caminho principal.**
+Referências a obras de outros autores, feitas para lembrar a obra original sem copiá-la. Cada uma redirige pra elemento diegético do mundo GusWorld. **Aparecem como flavor opcional, não críticas ao caminho principal.**
+
+**Três regras valem para toda homenagem deste catálogo** (decisão do líder de 23/12/2026):
+
+1. Nenhum nome alheio, de obra ou de personagem, entra em nome ou descrição de conquista, na página da loja, em vídeo ou em imagem de divulgação.
+2. Cada homenagem visual é desenhada para lembrar a obra original, e não para ser reconhecida pela silhueta e pelas cores dela; todo som é original.
+3. Os nomes das obras homenageadas aparecem só dentro do jogo, no Diário, como simples menção.
 
 ### Hollow Knight (2)
 

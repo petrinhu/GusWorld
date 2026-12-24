@@ -27,7 +27,7 @@ Decisão do líder de 23/12/2026 (revisão técnica do CTO, ponto 3): esta pági
 | T15.5 | gancho `pre-push` | os ganchos do projeto são `commit-msg` e `pre-commit`, instalados por `tools/git-hooks/install.py` |
 | T15, "Limitação" | fixar a imagem do CI por digest | toda imagem do CI acompanha `:latest`, sem pino, com o custo aceito (GW-09) |
 | A2 | o critério "API em widget, SQL em domínio" | dependência só para baixo entre as cinco camadas e o GlintFx só em `present/`, conferidos pelos portões de camada e de direção (GW-17) |
-| A3 | UI/UX e acessibilidade agora | espera a camada `present/`, que só nasce com o GlintFx (GW-06, GW-27) |
+| A3 | UI/UX e acessibilidade agora | espera a camada `present/`, que só nasce com o GlintFx (GW-06, GW-27); as boas práticas do objetivo são o nível básico da lista pública de acessibilidade em jogos (Game Accessibility Guidelines, nível "Basic") mais os números de contraste e de clarões da WCAG 2.2, e os clarões se contam em gravações do jogo por um programa livre que só confere e não entra no jogo; no primeiro teste com a família, um trecho se joga com uma mão só, outro sem som, e as telas passam por um filtro de daltonismo (decisão do líder de 23/12/2026; `docs/design/pillars.md`, Pilar 4, e `docs/qa/playtest_plan_vs.md` §5) |
 | Índice | as seções T3, T5, T6, T7, T9, T11, A1 e A4 a A9, "Classificação de Problemas" e "Formato de Patch" | não existem neste arquivo; a cobertura não tem meta numérica (GW-19) |
 
 ---

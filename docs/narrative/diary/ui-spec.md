@@ -280,18 +280,20 @@ A cursiva da layer 1 aparece em:
 - **Sticky notes anexos** (texto curto, todo em cursiva)
 - **Esboços** (descrições visuais no estilo de garatuja técnica)
 
-Corpo da entry: **fonte sans-serif clara (ex: Inter 11pt)**, espaçamento generoso, alinhamento à esquerda (não justificado, pois justificado quebra leitura cursiva). Pillar 4 + acessibilidade.
+Corpo da entry: **fonte sans-serif clara (ex: Inter)**, no tamanho natural da fonte ou no dobro, nunca menor, espaçamento generoso, alinhamento à esquerda (não justificado, pois justificado quebra leitura cursiva). Pillar 4 + acessibilidade.
 
 ### 3.1 Tipografia detalhada
 
 | Elemento | Fonte | Tamanho | Cor | Notas |
 |---|---|---|---|---|
-| Cabeçalho entry (cursiva) | Caligráfica custom 11 anos | 18pt | `#1B2238` | SDF, kerning irregular planejado |
-| Corpo entry (limpo) | Inter ou similar sans-serif | 11pt (ajustável 8-16pt) | `#1B2238` sobre `#E8DDC4` | WCAG AA mínimo |
-| Margens (cursiva) | Caligráfica custom 11 anos | 9pt | `#1B2238` ou `#C03030` | Itálico curto |
-| Sticky notes (cursiva) | Caligráfica custom 11 anos | 10pt | `#1B2238` ou `#C03030` | Sobre fundo colorido do post-it |
-| Aba (cursiva) | Caligráfica custom 11 anos | 14pt | branco/papel | Levemente torto |
-| Hint de input | Inter mono | 9pt | `#1B2238` 70% | Sempre presente no rodapé |
+| Cabeçalho entry (cursiva) | Caligráfica custom 11 anos | natural ou dobro | `#1B2238` | SDF, kerning irregular planejado |
+| Corpo entry (limpo) | Inter ou similar sans-serif | natural ou dobro | `#1B2238` sobre `#E8DDC4` | WCAG AA mínimo |
+| Margens (cursiva) | Caligráfica custom 11 anos | natural ou dobro | `#1B2238` ou `#C03030` | Itálico curto |
+| Sticky notes (cursiva) | Caligráfica custom 11 anos | natural ou dobro | `#1B2238` ou `#C03030` | Sobre fundo colorido do post-it |
+| Aba (cursiva) | Caligráfica custom 11 anos | natural ou dobro | branco/papel | Levemente torto |
+| Hint de input | Inter mono | natural ou dobro | `#1B2238` 70% | Sempre presente no rodapé |
+
+Tamanho (decisão do líder de 23/12/2026; regra geral em `docs/design/pillars.md`, Pilar 4, seção "Acessibilidade"): todo texto do Diário fica no tamanho natural da fonte ou no dobro, nunca menor, e a opção "letra grande" dobra o texto do Diário.
 
 ---
 
@@ -348,7 +350,7 @@ Quando nova entry chega no Diário durante gameplay, **popup discreto** aparece 
   - Amarelo-mapa `#D4A847` = Mapa/Timeline
 - **Som diegético:** virar página de papel curto (~0.6s, foley capturado).
 - **Player não-disrupted:** popup é cosmético; gameplay continua. Player pode abrir Diário depois pela tecla J.
-- **Acessibilidade:** popup também tem ícone forma + texto, não só cor (compatível daltonismo). Som tem alternativa visual (vibração leve no controle se ativada).
+- **Acessibilidade:** popup também tem ícone forma + texto, não só cor (compatível daltonismo). O som do popup tem par na tela, sempre ligado: o próprio popup, com ícone e texto (decisão do líder de 23/12/2026; regra geral em `docs/design/pillars.md`, Pilar 4). A vibração leve no controle, se ativada, vem somada ao par, nunca no lugar dele.
 
 ### 5.1 Caso especial: invasão Patch-Zero (Canal 1, ver [[lore-bible]] §8.3)
 
@@ -429,7 +431,7 @@ Lista completa de plants/payoffs em [[foreshadow-links]] (130 plants canônicos 
 
 ## 8. Acessibilidade
 
-- **Fonte de corpo ajustável:** 8pt mínimo (texto compacto) → 16pt máximo (alta legibilidade). Slider em opções gerais.
+- **Letra grande:** o texto do Diário fica no tamanho natural da fonte ou no dobro, nunca menor; a opção "letra grande" dobra o texto do Diário, como dobra as falas e o texto de carta. O tamanho da letra é uma das quatro escolhas da tela de proteções da primeira abertura e muda a qualquer hora (decisão do líder de 23/12/2026; regra geral em `docs/design/pillars.md`, Pilar 4, seção "Acessibilidade").
 - **Cursiva substituível:** opção "**Bloco-letra para anotações**" em opções → toda layer 1 (cabeçalhos, margens, sticky notes) renderiza em sans-serif limpo. Reduz imersão diegética mas garante leitura para dislexia/baixa visão.
 - **Contraste WCAG AA mínimo:** texto sobre papel = 7.1:1 (atende AAA). Sticky notes coloridos têm contraste validado individualmente.
 - **Daltonismo:** sticky notes não dependem só de cor. Cada cor tem forma distinta:
@@ -524,4 +526,4 @@ Resolução suportada: 1280×720 mínimo (caderno renderiza ok em 720p), 1920×1
 
 ---
 
-**Última revisão:** 23/12/2026: página de combo (§2.1.1) pelas decisões do líder de 23/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H, UI/UX Spec do Diário. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 23/12/2026: página de combo (§2.1.1) pelas decisões do líder de 23/12/2026; tamanho de letra (§3, §3.1 e §8) e par na tela do som do popup (§5) pelas decisões de acessibilidade do líder de 23/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H, UI/UX Spec do Diário. Atualizações exigem aprovação do criador supremo.

@@ -78,8 +78,9 @@ Metropolitano (`mundo-topologia.md` §4, tabela atualizada) — o total de 13 fi
 1. **Fechada e invisível do lado do Edifício Vance.** Quem desce pelo alçapão do subsolo do Vance
    não a vê nem interage com ela — não é uma porta trancada, é uma porta que não está lá para esse
    lado.
-2. **Visível e destrancável do lado dos Dutos Infernais**, desde o início. É de lá que a party a
-   abre pela primeira vez.
+2. **Visível do lado dos Dutos Infernais desde o início, e soterrada.** O jogador vê a fechadura
+   antes da chave, e a porta só abre quando o Cauã termina o arco dele; é de lá que a party a abre
+   pela primeira vez (decisão do líder de 23/12/2026).
 3. **Depois de aberta uma vez, visível e utilizável dos dois lados, para sempre** — vira caminho
    alternativo entre as duas áreas, no mesmo padrão de atalho já canônico do mundo
    (`mundo-topologia.md` §9: encurta entre dois pontos já alcançáveis, nunca é o único acesso).
@@ -98,11 +99,12 @@ pular o corpo da dungeon (N3-N8) e ir direto ao disco de ouro. Quem entra pelos 
 **Decisão do líder, verbatim: "opcao 1. Quando Cauã acabar esse arco, ele vai achar a porta para a
 outra dungeon."** O laboratório FIR continua existindo, inteiro, na metade que se entra pelos Dutos
 Infernais — ondas de guardas, terminais hackeáveis, o payoff da Subestação 7 (`PLACES.md:88`), onde
-sempre esteve: a explosão de -5 derrubou a subestação e deixou o laboratório inteiro sob os escombros, e o laudo da FIR fala de acidente operacional e não fala de porta nenhuma. **Canon novo:** é o próprio Cauã quem acha a porta, ao terminar aquele arco — a
-descoberta da passagem é o prêmio narrativo de fechar o arco dele, não um achado solto de
-exploração. Isto amarra os três estados da porta a um evento de história, não só a uma regra de
-mecânica: ela fica invisível do lado do Edifício Vance e só existe do lado dos Dutos até esse
-momento específico — **quem** a abre e **quando** já estão fixados.
+sempre esteve: a explosão de -5 derrubou a subestação e deixou o laboratório inteiro sob os escombros, e o laudo da FIR fala de acidente operacional e não fala de porta nenhuma. A porta se vê do lado dos Dutos desde o início, soterrada, e é o próprio Cauã quem a
+abre, ao terminar aquele arco (decisão do líder de 23/12/2026): a passagem é o prêmio narrativo
+de fechar o arco dele, não um achado solto de exploração. Isto amarra os três estados da porta a
+um evento de história, não só a uma regra de mecânica: ela fica invisível do lado do Edifício
+Vance e fechada do lado dos Dutos até esse momento específico, e **quem** a abre e **quando** já
+estão fixados.
 
 **Efeito sobre a ordem de descoberta, medido:** como o arco do Cauã (Ato 2) fecha bem antes da
 cadeia de missão da Kola-SG3-12262 (Ato 3, `D21`) começar a apontar para o alçapão do Vance, a porta
@@ -112,7 +114,7 @@ ela não precisa ser "achada" de novo, só está lá. **Isto não quebra o conce
 alçapão, porque é a rota que a missão da Kola aponta. **Único caso em que a ordem muda:** um jogador
 que explore os Dutos e feche o arco do Cauã bem cedo pode, em tese, atravessar para `N2` e visitar o
 corpo da dungeon (`N3`-`N8`, inclusive o disco de ouro) antes de a missão do Espelho pedir por ele —
-o mesmo padrão já aceito no resto do jogo para mundo aberto sem trava dura (C-02, `mundo-topologia.md`
+o mesmo padrão já aceito no resto do jogo para o acesso às áreas sem trava dura (C-02, `mundo-topologia.md`
 §1) e já precedente no próprio `D21` (a carta Espelho Negro é obtida antes de a party saber da
 relação dela com esta cadeia). Nesse caso, quem entra por `N2` só perde a introdução suave de `N1`
 ao gimmick dos selos — perda pequena, porque `N3` já ensina por si (reset sem penalidade, seção 2) e
@@ -122,7 +124,8 @@ da porta (entre `N1` e `N2`) não muda com este canon.**
 ## 5. Cortes da GW-29 atravessados
 
 Nenhum corte é contradito. **C-02** (gating nunca é trava dura): a porta é atalho, nunca único
-acesso — a entrada pelo Edifício Vance sempre funciona sozinha. **Cabe.**
+acesso — a entrada pelo Edifício Vance sempre funciona sozinha. **Cabe.** A única trava dura do
+jogo é a cadeia da última masmorra (decisão do líder de 23/12/2026; `mundo-topologia.md` §1).
 
 ## 6. Handoff
 

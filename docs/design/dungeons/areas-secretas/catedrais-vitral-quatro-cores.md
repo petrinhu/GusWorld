@@ -40,6 +40,11 @@ quatro cores de vidro, e o vitral só acende (a luz volta a atravessá-lo, de de
 hora seguinte em que o sol bate ali) quando nenhuma peça encaixada é vizinha de outra da mesma
 cor.
 
+**Cor e textura andam juntas (decisão do líder, 23/12/2026):** cada uma das quatro cores tem a
+sua textura gravada no próprio vidro, uma textura por cor: liso, martelado, estriado e com bolhas.
+Nenhuma peça se distingue só pela cor; quem não separa as cores lê a textura (regra de todo
+enigma, `docs/design/pillars.md`, Pilar 4, seção "Acessibilidade").
+
 **A disposição das peças (fixado aqui; o traçado exato de chumbo fica para produção):** oito
 regiões, honestas com a grade quadrada e legíveis de uma olhada só, sem precisar contar peças na
 tela: um núcleo central, seis pétalas dispostas em anel irregular ao redor dele (o vitral está
@@ -104,6 +109,9 @@ resolve, nao é pra ser automatico"). Três coisas nunca acontecem nesta câmara
 
 **Frase-guarda:** qualquer solução em que o jogo aponte a resposta contradiz esta decisão.
 
+A textura gravada (§1) não é marcação de interface: é estado do mundo, à vista de quem olha a
+peça, como a própria cor, e não diz onde a peça vai.
+
 **O que o jogo confere:** só o acerto, a rosácea inteira acesa sem duas peças vizinhas da mesma
 cor, nunca o vocabulário. Resolver sem conseguir nomear o teorema por trás do vitral vale
 exatamente o mesmo que resolver sabendo o nome.
@@ -156,3 +164,8 @@ reage ao clima.
 - Posição exata da capela dentro do grafo interno de Catedrais #1 e o traçado fino de chumbo entre
   as 8 regiões ficam para produção, junto do layout fino da dungeon
   (`mundo-topologia.md` §10 item 1).
+
+---
+
+**Última revisão:** 23/12/2026: textura gravada em cada cor de vidro (§1 e §6), pela decisão de
+acessibilidade do líder de 23/12/2026.

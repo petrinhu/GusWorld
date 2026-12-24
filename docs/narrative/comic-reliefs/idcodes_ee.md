@@ -24,7 +24,7 @@ Regras decididas pelo líder em 11/12/2026, que valem para este arquivo e para [
 
 - Os códigos de letras são digitados durante o jogo.
 - Os códigos de setas também são digitados durante o jogo, e o Gus anda enquanto o jogador digita. Nas palavras do líder: *"Vai ser engracado ver ele "dancando" com as sequencias e depois falando chateado"*.
-- Um código de setas só conta se for digitado depressa, sem pausa, e com pelo menos 3 entradas. O tempo exato fica com o CTO.
+- Um código de setas só conta se for digitado depressa, sem pausa, e com pelo menos 3 entradas; com o modo sem pressa ligado, ele aceita pausa (decisão de acessibilidade do líder de 23/12/2026; `docs/design/pillars.md`, Pilar 1). O tempo exato fica com o CTO.
 - Todo soco, chute ou defesa dos jogos de luta vira o botão de ação do GusWorld, escrito "Ação". No teclado, são as setas mais a tecla de ação; no joystick, o direcional mais o botão principal.
 - `prince megahit` e `prince improved` não se digitam no jogo. São parâmetros de abertura pela linha de comando (`gusworld megahit` ou `gusworld improved`), e o Gus comenta logo na primeira tela.
 - Pausa: a cada 5 a 8 códigos, número sorteado de novo a cada vez pelo gerador de sorteio do jogo, o Gus diz uma das 8 falas da seção Pausa de `codigos-classicos_ee.md` no lugar da fala do código. A Pausa não trava nada.
@@ -145,3 +145,7 @@ Regras decididas pelo líder em 11/12/2026, que valem para este arquivo e para [
   - `docs/mapa-do-lore.md` (eixo Humor e Segredos)
 
 Implementação sugerida: buffer de teclas recentes + match de prefixo/sufixo das sequências conhecidas. Disparar diálogo via sistema de fala existente do Gus. Sem efeito de gameplay.
+
+---
+
+**Última revisão:** 23/12/2026: código de setas aceita pausa com o modo sem pressa ligado, pela decisão de acessibilidade do líder de 23/12/2026.

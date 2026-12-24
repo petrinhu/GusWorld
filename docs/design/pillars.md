@@ -42,7 +42,7 @@ Toda feature do jogo responde: "qual pillar serve?". Não serve = corta.
 ### Mecânicas que servem
 
 - **Active turn-based** sem timer no turno do jogador; **timed inputs opcionais** dão bônus (skipável sem punição).
-- **Modo sem pressa** (acessibilidade; decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 33): com o modo ligado, toda escolha com tempo espera o jogador, inclusive a escolha da carta do Volta entre mana e vida (`TODO.md` P5; `roster-analogos/_EFEITOS-ESCOLHIDOS.md`, linha 14) e o relógio de missão na batalha (`TODO.md` G5 e F4; `mecanicas/missoes-cronometradas.md`); o resto da dificuldade continua igual. O jogador liga e desliga o modo: num jogo novo, o jogo pergunta ao começar, e a escolha muda depois nas opções (decisão do líder de 23/12/2026). Se os timed inputs opcionais da linha acima contam como escolha com tempo é decisão pendente do líder.
+- **Modo sem pressa** (acessibilidade; decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 33): com o modo ligado, toda escolha com tempo espera o jogador, inclusive a escolha da carta do Volta entre mana e vida (`TODO.md` P5; `roster-analogos/_EFEITOS-ESCOLHIDOS.md`, linha 14) e o relógio de missão na batalha (`TODO.md` G5 e F4; `mecanicas/missoes-cronometradas.md`). Com o modo ligado, nenhuma pressa reprova nem tira prêmio, salvo o bônus da missão cronometrada (decisão do líder de 23/12/2026, "Acessibilidade, itens 1 a 4"): fora da batalha o relógio de missão continua correndo, mas estourar o tempo só perde o bônus da missão, em qualquer dificuldade, como no Médio, e o desafio de rota continua para quem quer esse bônus; o registro da luta só avança quando o jogador aperta; o bônus dos timed inputs opcionais da linha acima vem sem apertar; e os códigos de setas aceitam pausa. Fora disso, a dificuldade continua igual. O jogador liga e desliga o modo: num jogo novo, o jogo pergunta ao começar, e a escolha muda depois nas opções (decisão do líder de 23/12/2026). O modo é também uma das quatro escolhas da tela de proteções da primeira abertura (Pilar 4, seção "Acessibilidade").
 - **Compilação do Codex** em duas camadas (evolução de pillar 2026-07-16): especiais únicas curadas (só narrativa, protegidas) + comuns num pool bounded que o jogador monta/adquire; deck em campo + mão-loadout, mestria por uso.
 - **Telegrafia em duas camadas** (decisão do líder de 07/12/2026): de graça, sobre cada inimigo, o tipo da próxima ação, o alvo e o dano aproximado; pela leitura dos óculos, que custa uma ação, o número exato, a área, se o golpe é rápido ou forte, quanto falta para ele agir e a sequência do turno. Vetor do Gambito complementa.
 - **RNG calibrado**: hit/dodge/crit com % visível; Gambito permite forçar re-roll ou cancelar; RNG **decai com knowledge** (Knowledge Progression).
@@ -137,7 +137,7 @@ Arc clássica de iniciação heroica: perde → recupera → integra.
 
 A morte de Gus tem consequência mecânica distinta por nível (default = **Médio**; dificuldade **fixa por save**; detalhe canônico em `docs/design/mecanicas/modos-morte.md`, decisões do líder 2026-07-03/10):
 
-- **Fácil**: HP=0 → reload do último save (game over JRPG clássico).
+- **Fácil**: HP=0 → reload do último save (game over JRPG clássico). Depois de três derrotas na mesma luta, o jogo oferece seguir a história como se o jogador tivesse vencido, sem prêmio; quem recusa continua tentando, e a luta final fica fora da oferta (decisão do líder de 23/12/2026; detalhe em `docs/design/mecanicas/modos-morte.md` §1). É uma oferta que o jogador aceita ou recusa, e a dificuldade não muda sozinha (corte `C-06`).
 - **Médio** *(default)*: HP=0 → whiteout no Hospital com perdas (economia Fibonacci, `economia.md` §3).
 - **Difícil**: HP=0 → respawn deslocado + stats quase-zero (Selve Sombria se criatura matou / casa destruída se humano), recuperação por marcos. Enquadramento **técnico** (fail-safe corrompido, log glitchado, sem testemunha nem reconhecimento de "quase-morte") — protege a exclusividade do Dragon Victory.
 - **Hardcore/Hell** *(unlock pós-zerar o Difícil, preso à máquina)*: HP=0 → **kernel panic puzzle** como ÚLTIMA CHANCE (resolve = sobrevive; falha = **permadeath** real). Save isolado, cifrado+selado, destruído de forma irrecuperável na morte (wipe seguro).
@@ -158,6 +158,17 @@ A morte de Gus tem consequência mecânica distinta por nível (default = **Méd
 ### Acessibilidade (P4 estende WCAG)
 
 Indicador de HP baixo é **multimodal**: sangue + animação de postura + ícone + barra HP. Sangue NÃO é único marker (daltônicos não veem vermelho contra cenário).
+
+Regras do jogo inteiro, decididas pelo líder em 23/12/2026 (`docs/decisoes-do-lider.md`, "Acessibilidade, itens 1 a 4", "Acessibilidade, itens 1 (confirmação), 6 a 8" e "Acessibilidade, itens 10 a 13"):
+
+- **Clarões e movimento:** por padrão, os efeitos ficam como estão desenhados. A opção "reduzir clarões e movimento" troca o clarão por um escurecimento suave e desenha o tremor de tela e a falha de imagem na versão calma, e um aviso curto sobre clarões aparece na primeira abertura do jogo, na tela de proteções. Onde o clarão mora: `mecanicas/battle-anim.md` §3.3, `mecanicas/battle-screen.md` §3.3, `mecanicas/core-loop-exploracao.md` §4 e `docs/art/vfx-combate-familias.md`, princípio 6.
+- **Som que informa:** todo som que informa tem par na tela, sempre ligado: uma onda, um ícone ou um texto curto, desenhado pelo GlintFx. Nenhuma pista depende de o som vir da esquerda ou da direita, e a Zona do Silêncio se resolve inteira pelo que se vê. No menu de opções, "descrever sons" serve à música e ao som de ambiente que só dão clima; o menu não tem "legendas", porque o jogo não tem voz (corte `C-04`).
+- **Cor nos enigmas:** em todo enigma, nenhuma peça se distingue só pela cor; no vitral das quatro cores, cada cor de vidro tem também a sua textura gravada no próprio vidro (`docs/design/dungeons/areas-secretas/catedrais-vitral-quatro-cores.md` §1). O que distingue a peça é estado do mundo, à vista de todos, e não aponta a resposta (GW-38).
+- **Letra:** todo texto fica no tamanho natural da fonte ou no dobro, nunca menor. A opção "letra grande" dobra as falas, o Diário e o texto de carta.
+- **Fácil:** a oferta depois de três derrotas na mesma luta está na seção "Game over", acima.
+- **Tela de proteções da primeira abertura:** na primeira vez que o jogo abre, antes do logo e de qualquer efeito, uma tela curta traz quatro escolhas: tamanho da letra, reduzir clarões e movimento, modo sem pressa e descrever sons. As escolhas ficam guardadas para o computador (é configuração, GW-18 e GW-25), valem para todos os jogos salvos e mudam a qualquer hora, inclusive no meio da luta. Ao carregar um jogo antigo, o padrão é manter os controles atuais.
+- **Limites declarados:** o jogo segue sem voz (corte `C-04`). Uma página pública de acessibilidade, dentro do jogo e no site, lista o que o jogo tem e o que não tem.
+- **Régua e teste:** a régua de acessibilidade do jogo é o nível básico da lista pública de acessibilidade em jogos (Game Accessibility Guidelines, nível "Basic"), mais os números de contraste e de clarões da norma de acessibilidade da web (WCAG 2.2). Um programa livre conta os clarões em gravações do jogo; ele só confere e não entra no jogo (LEI ZERO). No primeiro teste com a família, um dos três testadores joga um trecho com uma mão só e outro trecho sem som, e as telas passam por um filtro de daltonismo (`TESTES.md`, exceções, linha A3; `docs/qa/playtest_plan_vs.md` §5).
 
 ### Anti-mecânicas
 
@@ -214,12 +225,12 @@ Decisões colaterais que emergiram da revisão dos pillars e merecem doc própri
 
 ### Knowledge Progression System (anti-grind real)
 
-Cada kill de inimigo rende **menos XP** mas **mais conhecimento**.
+Cada kill de inimigo rende **XP** e **conhecimento** até o teto de vitórias do tipo; depois do teto, não rende nenhum dos dois.
 
-- **XP por kill**: decrescente, escalonado por N apariçoes do inimigo no jogo inteiro
-  - Inimigo comum (~20 apariçoes designadas) → -5% XP por kill, +5% lore, +5% previsibilidade
-  - Mestre raro (4 apariçoes) → -25% por kill, +25% lore, +25% previsibilidade
-  - Boss único (1 apariçao) → 100% nos 3 contadores no kill único
+- **XP por kill** (decisões do líder de 23/12/2026): só adianta os pontos da árvore e some da tela quando a árvore fecha (`docs/design/mecanicas/arvores-de-habilidade.md` §7); o diferencial por zona segue (`docs/design/mecanicas/knowledge-progression.md` §4)
+  - A única trava contra a repetição, também para o conhecimento, é o teto de vitórias por tipo e por dificuldade no encontro repetível (`docs/design/mecanicas/economia.md` §2.2)
+  - Depois do teto, o encontro se resolve sozinho e paga zero crédito e zero experiência
+  - A luta marcada no mapa fica fora do teto e paga uma vez só
 - **Previsibilidade**: +X% por kill (até 100% = RNG zerado pra esse inimigo)
 - **Wiki/Lore**: +X% por kill no **Diário do Gus** (max 1 pág comum / 4 pág mestre-chave)
 - **Carta mestria**: ortogonal — cresce por **uso da carta**, não por kill
@@ -275,4 +286,4 @@ D híbrido (P3 / narrative):
 - **Anti-pillars são checklist de rejeição** em design review.
 - **Sistemas-âncora** ganham doc próprio assim que entrarem em produção; este aqui é o índice de referência.
 
-**Última revisão:** 23/12/2026. Próxima revisão prevista: após vertical slice (três testadores da família, sem ajuda, pela decisão do líder de 07/12/2026 sobre a primeira fatia, + dados de perf).
+**Última revisão:** 23/12/2026: decisões de acessibilidade do líder de 23/12/2026 no modo sem pressa (Pilar 1), na oferta do Fácil ("Game over") e nas regras da seção "Acessibilidade" do Pilar 4; decisões de economia do líder de 23/12/2026 na XP e na trava contra a repetição do Knowledge Progression (Sistemas-âncora). Próxima revisão prevista: após vertical slice (três testadores da família, sem ajuda, pela decisão do líder de 07/12/2026 sobre a primeira fatia, + dados de perf).

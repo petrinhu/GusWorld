@@ -267,8 +267,9 @@ sequência ao final daquele documento, que não altera mais nada do texto já ap
 Mandelbrot **não conta contra o total de 13 dungeons**. Ele é cena de clímax de área, categoria que
 `docs/design/mundo-topologia.md` já reservava para os interiores de missão (secão 6 daquele
 documento) e que agora tem critério explícito e um segundo membro (secão 4.2 daquele documento): o
-jogador vive um evento central (a escolha de ending entre três rotas), não navega uma sequência de
-salas com desafios em série, como uma dungeon exige. O orçamento de 1 dungeon para a Selve Profunda
+jogador vive um evento central, o ritual, não navega uma sequência de salas com desafios em série,
+como uma dungeon exige; os finais se escolhem na arena da Cúpula Sterling, depois da última luta
+(decisão do líder de 23/12/2026). O orçamento de 1 dungeon para a Selve Profunda
 (a Kola-SG3-12262) fica intacto, e o total de 13 não muda.
 
 **A dungeon de 8 níveis do Vance (`D27`, secão 1) não usa esta saída:** é dungeon de exploração de
@@ -284,7 +285,12 @@ Nenhum corte é contradito por esta dungeon; um consome orçamento, sem violar:
 
 - **C-02 (sem mundo aberto, sem mundo persistente):** a cadeia de idas e vindas (caverna → traje →
   caverna → subsolo do Vance → biblioteca → caverna) usa áreas já existentes e alcançáveis desde o
-  início, consistente com `mundo-topologia.md:13`. **Cabe.**
+  início, consistente com `mundo-topologia.md:13`. A cadeia é a única trava dura do jogo (decisão
+  do líder de 23/12/2026; `mundo-topologia.md` §1): tranca o avanço dentro desta dungeon, nunca o
+  acesso a uma área. Cada fechadura é mostrada antes da chave, como o calor do fundo no beat 1,
+  antes do traje do beat 2, e a porta em forma de LP no beat 3, antes do disco de ouro do beat 5; e
+  cada perna concluída ganha um atalho permanente (proposta de atalho por perna em
+  `docs/design/mecanicas/proposta-tabela-de-ligacoes.md` §3). **Cabe.**
 - **C-15 (cerca de escopo no orçamento de cada área e de cada dungeon, sem duração em horas):** a
   cadeia (duas dungeons, uma missão de fabricação de item, uma parada obrigatória de biblioteca)
   consome as linhas 2 e 12 do D66 (`docs/design/orcamento-de-conteudo.md` §3), com os tetos da

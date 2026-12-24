@@ -45,7 +45,9 @@ Cada uma das 34 áreas previstas, nos 13 arquivos abaixo (32 já escritas; as 2 
 isoladas no arquivo 2, ver "Estado de aprovação"), responde a mesma pergunta antes de existir: **que
 pista o espaço dá antes de a área existir para o jogador?** Nenhuma pede "encoste em toda
 parede"; cada uma nomeia um sinal (visual, sonoro, tátil ou de padrão) que já está ali antes de
-o jogador saber que há algo a achar. E o número por tipo tem uma razão que cada arquivo honra:
+o jogador saber que há algo a achar. O sinal sonoro tem sempre par na tela, e nenhuma peça de
+enigma se distingue só pela cor (decisões do líder de 23/12/2026; `docs/design/pillars.md`, Pilar 4, seção
+"Acessibilidade"). E o número por tipo tem uma razão que cada arquivo honra:
 labirinto ganha 5 porque o verbo dele é orientação espacial, e as áreas secretas de um labirinto
 pedem leitura de padrão/repetição; dungeon só de batalha ganha 1, e essa única área nunca pede
 orientação espacial: ela é gate de maestria de combate ou risco extra, nunca puzzle de

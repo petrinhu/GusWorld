@@ -27,9 +27,9 @@ Cada doc segue template fixo (10 seções, padrão estável cross-settings). Pla
 | 05 | [[05-setor-mirage|Setor Mirage (Praça do Olho + Caleidoscópio + Catacumbas Cult)]] | Era 3 (predominante) sobre vestígios Era 2 | Ato 2 (arco Iara) | [[iara-lumen]] | **DONE** |
 | 06 | [[06-periferia|Periferia (Oficinas C-Arcane + Subestação 11 + Quintal Penkin)]] | Era 2 (oficinas) + Era 3 (FIR vassalo) | Ato 2 (arco Dante, foreshadow traidor) | [[dante-grid]] | **DONE** |
 | 07 | [[07-zona-do-silencio|Zona do Silêncio]] | Era 2 (antenas) sob abandono Era 3, sobre câmaras Era 1 | Ato 2 (arco Linda) | [[linda-siren]] | **DONE** |
-| 08 | [[08-selve-profunda|Selve Profunda (Pelicano Branco + Núcleo Mandelbrot)]] | Cross-temporal (3 eras densas) | Ato 2 (arco Jaci) + climax Patch-Zero | [[jaci-proxy]] | **DONE** |
+| 08 | [[08-selve-profunda|Selve Profunda (Pelicano Branco + Núcleo Mandelbrot)]] | Cross-temporal (3 eras densas) | Ato 2 (arco Jaci) + fim da viagem do Ato 3 (última masmorra) | [[jaci-proxy]] | **DONE** |
 
-**Climax ato 3 (Catedrais de Silício corrompidas + Cúpula Sterling)** será coberto em variação operacional do setting 01 ou doc próprio anexo (decisão pendente; mesmas coordenadas urbanas, **2 zonas opostas** [[pillars]] §Pillar 5 tabela).
+**Última luta do ato 3 (Cúpula Sterling e Catedrais de Silício, no Núcleo Metropolitano):** a arena da Cúpula vira floresta, as duas lutas seguidas acontecem nela, a do Sterling em chão de cidade e a do Patch-Zero em chão de floresta, e os finais se escolhem ali, depois da luta; o lugar ganha texto de ambiente (decisão do líder de 23/12/2026). A forma desse texto, variação operacional do setting 01 ou doc próprio anexo, segue a decidir (mesmas coordenadas urbanas, **2 zonas opostas** [[pillars]] §Pillar 5 tabela).
 
 ---
 
@@ -67,4 +67,4 @@ Cada doc segue template fixo (10 seções, padrão estável cross-settings). Pla
 
 ---
 
-**Última revisão:** 2026-12-23: a regra de áudio dos ganchos segue as decisões de som do líder de 23/12/2026: nenhuma voz humana e os oito ambientes sonoros (Notas de design). Revisão anterior: 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-23: a regra de áudio dos ganchos segue as decisões de som do líder de 23/12/2026: nenhuma voz humana e os oito ambientes sonoros (Notas de design); a linha do setting 08 e a da última luta do ato 3 seguem as decisões do líder de 23/12/2026 sobre o mundo. Revisão anterior: 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo.
