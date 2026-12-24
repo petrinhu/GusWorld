@@ -4426,7 +4426,7 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Verbatim: "Em inglês daqui pra frente".
 - Decidiu: o líder.
 
-### %Y-%m-%d %H:%M %z | Dificuldade: baixar, Hardcore e luta final
+### 2026-12-24 (tarde) | Dificuldade: baixar, Hardcore e luta final
 - A oferta de baixar para o Fácil, que conta como luta pulada, é a das três derrotas no Fácil.
 - Depois de baixar a dificuldade de um save, não se sobe de volta.
 - No save Hardcore a dificuldade não baixa.
