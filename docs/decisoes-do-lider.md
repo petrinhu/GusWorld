@@ -4568,3 +4568,7 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - A compilação da história antiga fica como está no texto; o mistério se mantém.
 - O aviso do guarda de testes continua usando o pedaço interno do plugin; se o plugin mudar, o teste acusa.
 - Decidiu: o líder.
+
+### 2026-12-24 18:38 -0300 | Mistura de cidade e Selve no ato 3
+- As Catedrais de Silício podem misturar cidade e Selve, como mais uma exceção permitida.
+- Decidiu: o líder.
