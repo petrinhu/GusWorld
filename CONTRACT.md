@@ -25,7 +25,6 @@ Decisão do líder de 23/12/2026 (revisão técnica do CTO, ponto 3): esta pági
 | §6.1, A06 | conferir CVE antes de pôr uma dependência | o jogo não tem dependência além do GlintFx e do sistema (LEI ZERO); a varredura de CVE do CI segue valendo |
 | §7.1, lazy loading | carregar sob demanda o que não se usa já | o catálogo carrega uma vez por processo, e `app/` é a única dona dele (`ADR-028`, ponto 4) |
 | §7.3 Rendering | thread de interface, widgets e layout | quem desenha é o GlintFx, no laço dele (LEI ZERO) |
-| §8.2, exemplos de commit | mensagem de commit em inglês | mensagem em português, no formato Conventional Commits (GW-22) |
 | §9, When to Run Tests e Minimum Quality Gates | as listas T1 a T12 e A1 a A10 como portões de entrega | os cinco portões da GW-19, conferidos no CI, sem meta numérica de cobertura |
 | §11.4 Law of Demeter e §11.11 Tell, Don't Ask | pedir ao objeto que aja em vez de ler o estado dele | a regra lê o estado à vista e devolve estado novo, e a decisão mora na função de transição (GW-17, `ADR-028`) |
 | §11.5 CQS | "command" como função que muda estado | comando é o dado que o jogador manda à regra (GW-17), e a transição devolve estado novo e acontecimentos, sem efeito colateral |

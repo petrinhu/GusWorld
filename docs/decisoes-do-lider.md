@@ -4417,7 +4417,7 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - O jogo compila no CI com as mesmas imagens travadas do GlintFx, em todos os sistemas; a troca entra depois da versão v0.0.0.3.
 - Decidiu: o líder.
 
-### %Y-%m-%d %H:%M %z | Publicação dos nomes, fala do personagem, pessoa real e idioma dos commits
+### 2026-12-24 13:36 -0300 | Publicação dos nomes, fala do personagem, pessoa real e idioma dos commits
 - Diff dos nomes e lugares: publicar depois da revisão.
 - Troca do nome antigo na fala do bestiário (linha 514): autorizada.
 - Frases sobre o cientista real nas cartas: ficam com o nome real.

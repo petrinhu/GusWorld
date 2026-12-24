@@ -66,7 +66,7 @@ Design de sistema de jogo (combate, deck, mapa, progressão) deriva da prosa do 
 
 ## Fase 5: Setup de Engenharia
 
-**Repositório:** `git`, Conventional Commits, mensagem em pt-br (GW-22). `.gitignore`/`.gitattributes` escritos antes do primeiro commit (GW-15): `resources/livros/` e `resources/glb/` fora do git, Git LFS para o resto do binário pesado.
+**Repositório:** `git`, Conventional Commits, mensagem em inglês (GW-22). `.gitignore`/`.gitattributes` escritos antes do primeiro commit (GW-15): `resources/livros/` e `resources/glb/` fora do git, Git LFS para o resto do binário pesado.
 
 **CI:** matriz de cinco plataformas desde o primeiro commit (GW-09, GW-20): Fedora 44 pinado (primário), Ubuntu, Arch, CachyOS, Windows. Fundação de build nasce legitimamente sem TDD; a partir do primeiro módulo de comportamento, não há mais essa saída (GW-19, GW-20).
 
