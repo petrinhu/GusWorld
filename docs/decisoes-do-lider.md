@@ -4148,3 +4148,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Parede falsa: parede que abre uma sala escondida no mesmo mapa.
 - Modo sem pressa: quando o tempo de missão cronometrada estoura, perde só o bônus.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 21:35 -0300 | Porta soterrada, rotas, sussurro e vitória sem prêmio
+- A porta soterrada tranca só um atalho; a masmorra de 8 níveis se entra pelo alçapão sob o tapete do Gus. A cadeia da última masmorra segue como única trava dura.
+- As três rotas da floresta passam ao texto de ambiente da Cúpula, como a cara de cada saída.
+- O sussurro do Patch-Zero ganha par visual tão discreto quanto o som.
+- A vitória sem prêmio ainda entrega o que a história exige.
+- Decidiu: o líder.
