@@ -142,7 +142,7 @@ Plano de medição: `docs/qa/playtest_plan_vs.md`.
 - Romance / morality system / múltiplos finais (1 final + variantes mínimas).
 - Voice acting (apenas texto).
 - Mocap / cutscenes pré-renderizadas (usar in-engine).
-- Dynamic difficulty adjustment (a dificuldade é um dos quatro modos fixos por save de `mecanicas/modos-morte.md`, decisão do líder de 25/08/2026, G3; o modo sem pressa é opção à parte e não muda a dificuldade).
+- Dynamic difficulty adjustment (corte `C-06` do GW-29): o jogo nunca muda a dificuldade sozinho. O jogador escolhe a dificuldade, um dos quatro modos de `mecanicas/modos-morte.md` (G3, decisão do líder de 25/08/2026), ao criar o save, e pode baixá-la a qualquer hora, com aviso e confirmação, mas nunca subi-la; no save Hardcore ela não muda. Fora a consequência que cada dificuldade dá à derrota, a única ajuda que depende de quantas vezes o jogador perdeu é a oferta do Fácil, depois de três derrotas na mesma luta e fora das duas lutas finais (decisões do líder de 23/12/2026 e de 24/12/2026). O modo sem pressa é opção à parte e não muda a dificuldade.
 - **Companions com afinidade:** banidos apenas simulador de namoro e medidor de afeto romântico. Afinidade de NPC como estado de reação social está fora da cerca: decisão do líder de 04/08/2026, em `docs/narrative/characters/gus.md`, manda o NPC que insiste em assunto induzido perder afinidade e mudar de estado de diálogo.
 - Mais de 2 macro-biomas.
 - DLC / season pass / live-service.
@@ -157,4 +157,6 @@ Crafting não é corte, mas carta não se fabrica, só se copia (decisão do lí
 
 ---
 
-**Última revisão:** 23/12/2026: §9, linha das conquistas: álbum da máquina, jogo salvo e Steam, com a ponte separada e a chave que desliga o envio, pelas decisões do líder de 23/12/2026; §7.1, a porta soterrada tranca só um atalho e a masmorra sob o Edifício Vance se entra pelo alçapão, pela decisão do líder de 23/12/2026.
+**Última revisão:** 24/12/2026: §9, linha da dificuldade: o jogo nunca muda a dificuldade sozinho, o jogador pode baixá-la e nunca subi-la, ela não muda no save Hardcore, e a oferta do Fácil, fora das duas lutas finais, é a única ajuda que depende de derrotas, pelo corte `C-06` emendado em 24/12/2026 e pelas decisões do líder de 23/12/2026 e de 24/12/2026.
+
+**Revisão anterior:** 23/12/2026: §9, linha das conquistas: álbum da máquina, jogo salvo e Steam, com a ponte separada e a chave que desliga o envio, pelas decisões do líder de 23/12/2026; §7.1, a porta soterrada tranca só um atalho e a masmorra sob o Edifício Vance se entra pelo alçapão, pela decisão do líder de 23/12/2026.

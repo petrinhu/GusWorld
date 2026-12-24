@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Conquistas (GusWorld): especificação `.gw.achv`
 
-> **Origem:** item `D18` do `TODO.md` (as sete conquistas do corpus, §1 e §2) e as decisões do líder de 23/12/2026 sobre o catálogo inteiro (`docs/decisoes-do-lider.md`, entradas de 23/12/2026 das 12:59, 13:02, 13:07, 14:14, 14:42, 14:50, 15:05, 15:11, 18:24 e 18:51), aplicadas na §5 (regras do catálogo) e na §6 (catálogo aprovado).
+> **Origem:** item `D18` do `TODO.md` (as sete conquistas do corpus, §1 e §2) e as decisões do líder de 23/12/2026 sobre o catálogo inteiro (`docs/decisoes-do-lider.md`, entradas de 23/12/2026 das 12:59, 13:02, 13:07, 14:14, 14:42, 14:50, 15:05, 15:11, 18:24 e 18:51), aplicadas na §5 (regras do catálogo) e na §6 (catálogo aprovado), e as decisões do líder de 24/12/2026 sobre a oferta do Fácil e a dificuldade que baixa (entradas "Respostas ao acordar: conquistas, catedrais, final e save" e "Dificuldade: baixar, Hardcore e luta final"), aplicadas na §5.8 e na §5.11.
 >
 > **Ponteiros (GW-30):** `docs/narrative/comic-reliefs/homenagens-diegeticas.md` (catálogo EE-N) e `docs/narrative/comic-reliefs.md` (tabela "Distribuição expandida pelos atos") · `docs/tech/convencao-formatos-gw.md` (definição de `.gw.achv`, seção "Conquista tem duas naturezas, e elas não moram juntas") · `docs/narrative/comic-reliefs/idcodes_ee.md` e `codigos-classicos_ee.md` (os códigos que dão os selos do §6.1). Não há item do `TODO.md` para o catálogo inteiro.
 >
@@ -177,22 +177,20 @@ O limiar de três erros seguidos **não muda**. Mais grades tornam a conquista *
 
 ## 3. Perguntas ao líder (abertas)
 
-Nenhuma foi decidida por agente (GW-14). As perguntas 4 a 11 nasceram da aplicação das decisões de 23/12/2026, e as 6, 7, 9, 10 e 11 registram contradições entre textos (GW-13).
+Nenhuma foi decidida por agente (GW-14). As perguntas 4 a 9 nasceram da aplicação das decisões de 23/12/2026, e as 5, 7, 8 e 9 registram contradições entre textos (GW-13).
 
 1. **"Mesma cena" é lugar fixo ou tentativa?** (§2.12, §2.18) O `combat.md` emite `CombatStarted(encounter)`, mas nenhum documento diz se esse identificador é **da tentativa** (um novo a cada vez, o que torna a contagem impossível) ou **do lugar** que gera a luta (o mesmo toda vez que o jogador entra ali, o que as duas conquistas precisam). Sem um identificador de cena que sobreviva às novas tentativas, nem o limiar da §2.12 nem a concessão única por cena da §2.18 se implementam como descritos.
 2. **Persistência Geométrica: dois furos de alcance** (§2.12). No Hardcore o limiar de 144 nunca chega, porque ali o Gus cai no máximo duas vezes por jogo salvo: a última chance e a morte de vez (`modos-morte.md` §2.3a). No Fácil, perder devolve ao último jogo salvo, e a contagem voltaria junto; falta dizer como ela sobrevive. Falta também dizer qual limiar vale depois de a dificuldade baixar (§5.8).
 3. **Coletor de Bytes: contar estágio ou espécie** (§2.9). As duas opções estão em `entries-fichas-bestiary.md` §5.
 4. **Álbum da máquina e perfis de jogador.** O líder decidiu cinco perfis de jogador, cada um com os próprios jogos salvos, e o álbum da máquina (§5.4). Falta dizer se o álbum é um só para a máquina, somando os perfis, ou um por perfil.
-5. **A oferta do Fácil conta como vitória?** Só no Fácil, depois de três derrotas na mesma luta, o jogo oferece seguir a história como se o jogador tivesse vencido, sem prêmio, e essa vitória sem prêmio ainda entrega o que a história exige (decisões do líder de 23/12/2026; `modos-morte.md` §1, `combat.md` §19.3). Como a história segue, as conquistas que leem só marca de história acontecem por esse caminho. Falta dizer se ela conta para as conquistas que leem o resultado ou o registro da luta (por exemplo, nº 37, 38, 41, 42, 43, 46 e 53). Se contar, as que pedem "sem dano" ou "sem ninguém cair" (nº 37, 38 e 53) saem de graça, porque a luta que o jogador segue sem vencer não tem dano registrado.
-6. **A regra contra premiar gasto, dívida ou derrota** (§5.7) e oito conquistas aprovadas: nº 2 (Persistência Geométrica), nº 3 (Reunião de Emergência) e nº 9 (Casca Azul) se ganham perdendo ou errando; nº 7 (O Cogumelo), nº 50 (Cabeça Fria) e nº 85 (Ninguém Fica para Trás) só acontecem depois que alguém cai (o Gus no 7 e no 50, um companheiro no 85, cuja volta custa 21 cr no hospital, `economia.md` §3.1); nº 21 (Ele Avisou) e nº 80 (À Vista) pedem gastar crédito. Falta confirmar se são exceções aceitas (piada sem efeito, no primeiro grupo; queda que o jogador não escolhe, no segundo; prudência, no terceiro) ou se o gatilho muda.
-7. **Dificuldade que baixa no meio do jogo salvo.** A regra da §5.8 pressupõe que a dificuldade pode baixar (decisão do líder de 23/12/2026, revisão do desenho do jogo, item 15). Três textos ainda dizem que ela é fixa: o corte `C-06` da GW-29 ("fixed per save"), `modos-morte.md` §1 e §2.2 (o aviso "vale pra sempre nesse jogo salvo" e o Hardcore aberto só depois da vitória no Difícil) e `gdd.md` §9. E o "mesmo voltando a subir" da regra de 18:24 cruza com a opção escolhida no item 15, que dizia "subir, nunca".
-8. **A platina.** A §5.1 aplica a leitura de que "Tudo Compilado" pede todas as outras, menos as de diamante (nº 57, aprovado) e menos as presas a data (decisão de 18:24). Falta confirmar que é isso que "a de quem ganhou todas as outras" quer dizer. Três fatos dessa leitura, para a decisão:
+5. **A regra contra premiar gasto, dívida ou derrota** (§5.7) e oito conquistas aprovadas: nº 2 (Persistência Geométrica), nº 3 (Reunião de Emergência) e nº 9 (Casca Azul) se ganham perdendo ou errando; nº 7 (O Cogumelo), nº 50 (Cabeça Fria) e nº 85 (Ninguém Fica para Trás) só acontecem depois que alguém cai (o Gus no 7 e no 50, um companheiro no 85, cuja volta custa 21 cr no hospital, `economia.md` §3.1); nº 21 (Ele Avisou) e nº 80 (À Vista) pedem gastar crédito. Falta confirmar se são exceções aceitas (piada sem efeito, no primeiro grupo; queda que o jogador não escolhe, no segundo; prudência, no terceiro) ou se o gatilho muda.
+6. **A platina.** A §5.1 aplica a leitura de que "Tudo Compilado" pede todas as outras, menos as de diamante (nº 57, aprovado) e menos as presas a data (decisão de 18:24). Falta confirmar que é isso que "a de quem ganhou todas as outras" quer dizer. Três fatos dessa leitura, para a decisão:
    - A nº 50 (Cabeça Fria) é ouro e entra na conta. Então a platina pede entrar no Hardcore, cair lá uma vez e resolver o quebra-cabeça de última chance. A folha com que o líder decidiu já avisava do risco de acenar com prêmio dentro do Hardcore, e o jogo agora é para 14 anos.
    - Com um cogumelo só por jogo salvo (§2.4), a nº 7 (o cogumelo levanta o Gus) e a nº 27 (terminar com o cogumelo embrulhado) não acontecem no mesmo jogo salvo, e o cogumelo não cai no Hardcore. A platina pede, além do Hardcore, dois jogos salvos fora dele, juntados pelo álbum da máquina (§5.4).
    - Nos dois, o cogumelo depende de um sorteio de queda que não se repete naquele jogo salvo (no máximo 89%, no Fácil, §2.4). A platina passa a depender de sorte que o jogador não tenta de novo.
-9. **Os metais também nomeiam os finais.** Os finais por Knowledge usam Bronze, Prata e Ouro (`docs/narrative/diary/knowledge-gates.md` §4). A decisão de 23/12/2026 renomeou só os selos do Bestiário; "ouro" segue com dois sentidos no jogo.
-10. **Conquista que vai à loja e o corte `C-08`.** O corte deixa de fora "internal achievements". A conquista agora vai também à Steam, que mostra o percentual público de quem ganhou cada uma (aceito pelo líder, §5.5). O texto do corte é lei, e mudar a redação passa pela LEI DAS LEIS.
-11. **Contagens do Diário e totais escondidos.** O líder decidiu contagens em todas as abas do Diário (23/12/2026, 15:28). Se alguma contagem mostrar quantos lugares secretos, áreas secretas ou dungeons existem, ela entrega o total que a §5.6 esconde.
+7. **Os metais também nomeiam os finais.** Os finais por Knowledge usam Bronze, Prata e Ouro (`docs/narrative/diary/knowledge-gates.md` §4). A decisão de 23/12/2026 renomeou só os selos do Bestiário; "ouro" segue com dois sentidos no jogo.
+8. **Conquista que vai à loja e o corte `C-08`.** O corte deixa de fora "internal achievements". A conquista agora vai também à Steam, que mostra o percentual público de quem ganhou cada uma (aceito pelo líder, §5.5). O texto do corte é lei, e mudar a redação passa pela LEI DAS LEIS.
+9. **Contagens do Diário e totais escondidos.** O líder decidiu contagens em todas as abas do Diário (23/12/2026, 15:28). Se alguma contagem mostrar quantos lugares secretos, áreas secretas ou dungeons existem, ela entrega o total que a §5.6 esconde.
 
 ---
 
@@ -213,12 +211,12 @@ Nenhuma foi decidida por agente (GW-14). As perguntas 4 a 11 nasceram da aplica�
 
 ---
 
-## 5. Regras do catálogo (decisões do líder de 23/12/2026)
+## 5. Regras do catálogo (decisões do líder de 23/12/2026 e de 24/12/2026)
 
 ### 5.1 Níveis
 
 - Cinco níveis, com os nomes dos metais: **bronze, prata, ouro, platina e diamante** (12:59).
-- **A platina é uma só:** "Tudo Compilado" (nº 57), de quem ganhou todas as outras, menos as de diamante e as presas a data (§5.9; 12:59, 14:14 e 18:24; leitura a confirmar na §3, pergunta 8).
+- **A platina é uma só:** "Tudo Compilado" (nº 57), de quem ganhou todas as outras, menos as de diamante e as presas a data (§5.9; 12:59, 14:14 e 18:24; leitura a confirmar na §3, pergunta 6).
 - **O diamante** fica acima da platina, para os feitos extremos (12:59).
 - Os níveis aprovados seguem a escala da folha com que o líder decidiu: o bronze acontece jogando normalmente (boas-vindas, marco ou piada leve); a prata pede um desvio ou uma escolha (curiosidade, segredo simples, bom hábito repetido); o ouro pede dominar um sistema, fechar um conjunto ou vencer um desafio longo; o diamante é quase impossível.
 - Os selos de domínio do Bestiário se chamam **Visto, Conhecido e Dominado** (12:59), para que "ouro" não queira dizer duas coisas na tela de resultado da luta (`combat.md` §19, `economia.md` §3.4).
@@ -251,15 +249,15 @@ A conquista de "achar todos" diz **"todos"** ou **"todas"**, sem número e sem c
 
 ### 5.7 Regras gerais aprovadas (13:02)
 
-- Nenhuma conquista premia gastar crédito, contrair dívida ou perder de propósito (tensão com cinco conquistas aprovadas: §3, pergunta 6).
+- Nenhuma conquista premia gastar crédito, contrair dívida ou perder de propósito (tensão com cinco conquistas aprovadas: §3, pergunta 5).
 - Nenhuma fica impossível com o modo sem pressa ligado.
 - Toda conquista de história fica escondida até acontecer, e o nome não conta o que vem depois.
 - Toda conquista de enigma fica escondida, e nem o nome nem a dica apontam a resposta (GW-38): qualquer solução em que o jogo aponte a resposta contradiz esta decisão.
 - Nenhuma se perde para sempre por uma única escolha de diálogo.
 
-### 5.8 Conquista de dificuldade (18:24)
+### 5.8 Conquista de dificuldade (18:24 e 24/12)
 
-Vale a **dificuldade mais baixa usada no jogo salvo**. Ao baixar a dificuldade, o jogo avisa que as conquistas das dificuldades mais altas se perdem naquele jogo salvo, mesmo que a dificuldade volte a subir, e pede confirmação. A regra vale para as conquistas que pedem uma dificuldade: nº 48, 49, 51 e 52 da §6. Ela depende da pergunta 7 da §3.
+Vale a **dificuldade mais baixa usada no jogo salvo**. Ao baixar a dificuldade, o jogo avisa que as conquistas das dificuldades mais altas se perdem naquele jogo salvo e pede confirmação. Depois de baixar, a dificuldade não sobe de volta, e no save Hardcore ela não baixa (24/12, entrada "Dificuldade: baixar, Hardcore e luta final"; corte `C-06`). A regra vale para as conquistas que pedem uma dificuldade: nº 48, 49, 51 e 52 da §6.
 
 ### 5.9 Conquistas presas a data (18:24)
 
@@ -268,6 +266,10 @@ Ficam **fora da conta da platina**. No catálogo aprovado, é a nº 30 ("Don't d
 ### 5.10 Homenagens (18:51)
 
 Nenhum nome de jogo ou de personagem de outro dono entra em nome ou descrição de conquista, nem na página da loja, em vídeo ou em imagem de divulgação. A imagem da conquista lembra a homenagem sem copiar. Os nomes dos jogos antigos aparecem só dentro do jogo, no Diário, como simples menção. A regra alcança os 13 selos dos códigos (nº 5), a nº 6, a nº 29, a nº 69 e as conquistas que nascem de homenagem, como as sete do corpus.
+
+### 5.11 Oferta do Fácil (24/12)
+
+Aceitar a oferta do Fácil conta como **luta pulada**, não como luta vencida (24/12, entradas "Respostas ao acordar: conquistas, catedrais, final e save" e "Dificuldade: baixar, Hardcore e luta final"). As conquistas que pedem vencer a luta, como as nº 37, 38, 41, 42, 43, 46 e 53, não acontecem por ela; as que leem só marca de história acontecem, porque a história segue. A oferta só existe no Fácil, depois de três derrotas na mesma luta, e fica fora das duas lutas finais (`modos-morte.md` §1).
 
 ---
 
@@ -316,7 +318,7 @@ Todas escondidas: a graça está na surpresa. Nenhuma zomba do jogador por jogar
 | nº | Nome | Nível | Escondida | Como se ganha | Observação |
 |---|---|---|---|---|---|
 | 20 | Laço Infinito | bronze | sim | ouvir o Guia dar a volta completa na mesma explicação três vezes | contador de voltas do diálogo |
-| 21 | Ele Avisou | bronze | sim | recusar o mapa do cartógrafo dos Dutos e depois voltar para comprar | duas marcas (recusou, voltou); §3, pergunta 6 |
+| 21 | Ele Avisou | bronze | sim | recusar o mapa do cartógrafo dos Dutos e depois voltar para comprar | duas marcas (recusou, voltou); §3, pergunta 5 |
 | 22 | Erro por Um | bronze | sim | deixar um inimigo com exatamente 1 de vida | lê a vida do inimigo depois de cada golpe |
 | 23 | Cache Vazio | bronze | sim | mexer três vezes num repositório que você mesmo já esvaziou | contador por repositório |
 | 24 | Essa Não Sai | bronze | sim | tentar mandar uma carta especial para o descarte e ser recusado | lê a recusa que a regra do descarte já gera (`deck-mao-sistema.md`) |
@@ -365,7 +367,7 @@ Nenhuma pede repetir luta.
 | 54 | Enciclopédia Viva | diamante | não | completar o Bestiário inteiro, todas as espécies até a última etapa que cada uma permite | o catálogo vai a 144 espécies (§2.9) |
 | 55 | Todas as Portas | ouro | sim | achar todos os lugares secretos do mundo e todas as áreas secretas das dungeons | diz "todos" e "todas", sem número nem contador (§5.6) |
 | 56 | Mente Quieta | ouro | sim | resolver todos os enigmas do jogo | enigma (§5.7); diz "todos" (§5.6) |
-| 57 | Tudo Compilado | platina | não | ter todas as outras conquistas, menos as de diamante e as presas a data | a única platina (§5.1); §3, pergunta 8 |
+| 57 | Tudo Compilado | platina | não | ter todas as outras conquistas, menos as de diamante e as presas a data | a única platina (§5.1); §3, pergunta 6 |
 | 58 | Jejum de Remédio | ouro | não | atravessar uma dungeon só de batalhas sem usar item de cura | contador de uso de cura por dungeon; a dificuldade real pede simulação |
 
 ### 6.7 Exploração e segredos
@@ -405,7 +407,7 @@ Premiam a constância de quem poupa. Nenhuma olha o saldo de um instante, porque
 | nº | Nome | Nível | Escondida | Como se ganha | Observação |
 |---|---|---|---|---|---|
 | 79 | Dinheiro se Faz | bronze | não | vender o primeiro objeto achado numa exploração | |
-| 80 | À Vista | prata | não | depois de uma derrota do grupo, pagar a cura completa com crédito guardado, sem dívida | lê a escolha feita no hospital; §3, pergunta 6 |
+| 80 | À Vista | prata | não | depois de uma derrota do grupo, pagar a cura completa com crédito guardado, sem dívida | lê a escolha feita no hospital; §3, pergunta 5 |
 | 81 | Zonas Limpas | bronze, prata e ouro | não | atravessar 3, depois 8, depois 21 zonas sem contrair dívida | usa o contador de zonas prudentes de `proposta-economia-comedimento.md` §6.1, documento ainda com status de proposta; acordar de graça por falta de crédito conta igual a dívida (`economia.md` §3.3.1); o número de zonas do jogo ainda não existe, e o 21 pode ficar alto |
 | 82 | Gente de Palavra | ouro | não | chegar ao patamar prudente de reputação | quantos chegam, só a simulação diz |
 | 83 | Bom Demais para Ser Verdade | prata | sim | sair da banca de um vendedor golpista sem comprar nada, já tendo ouvido dos moradores a fama dele | três marcas: ouviu, visitou, saiu sem comprar |
@@ -443,4 +445,6 @@ Ajudam o jogador a parar, em vez de prender.
 
 ---
 
-**Última revisão:** 23/12/2026: regras do catálogo (§5) e catálogo aprovado (§6); as sete do corpus com nível, gatilho e marca de escondida (§1, §2); perguntas abertas (§3), pelas decisões do líder de 23/12/2026 sobre conquistas.
+**Última revisão:** 24/12/2026: a oferta do Fácil aceita contando como luta pulada (§5.11) e a dificuldade que, depois de baixar, não sobe de volta nem baixa no save Hardcore (§5.8), pelas decisões do líder de 24/12/2026; as perguntas abertas da §3 numeradas de 1 a 9.
+
+**Revisão anterior:** 23/12/2026: regras do catálogo (§5) e catálogo aprovado (§6); as sete do corpus com nível, gatilho e marca de escondida (§1, §2); perguntas abertas (§3), pelas decisões do líder de 23/12/2026 sobre conquistas.

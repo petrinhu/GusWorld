@@ -75,7 +75,7 @@ Isto é **knowledge-gate**, no mesmo padrão já canônico do projeto (ex.: "Kno
 | C-05 (mocap) | Não se aplica. |
 | **C-06 (dificuldade dinâmica adaptativa)** | O gate é **conhecimento** (flag de progresso), nunca desempenho do jogador; não é dificuldade adaptativa. Conferido com atenção por ser o corte mais próximo do risco aqui. |
 | C-07 (mod/editor) | Não se aplica. |
-| C-08 (placar/ranking) | A conquista oculta (§8) não é placar nem ranking entre jogadores. Ela vai também à Steam (`conquistas.md` §5.5); a redação do corte, que fala em "internal achievements", está na pergunta 10 da `conquistas.md` §3. |
+| C-08 (placar/ranking) | A conquista oculta (§8) não é placar nem ranking entre jogadores. Ela vai também à Steam (`conquistas.md` §5.5); a redação do corte, que fala em "internal achievements", está na pergunta 8 da `conquistas.md` §3. |
 | C-09 (PT+EN completo) | Sem impacto; texto novo entra nos dois idiomas quando escrito. |
 | C-10 (certificação console) | Não se aplica. |
 | C-11/C-12 (romance) | Não se aplica; Inácia é NPC adulto, sem enredo romântico. |

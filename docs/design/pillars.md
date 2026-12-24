@@ -135,12 +135,12 @@ Arc clássica de iniciação heroica: perde → recupera → integra.
 
 ### Game over — 4 modos escalonados por dificuldade
 
-A morte de Gus tem consequência mecânica distinta por nível (default = **Médio**; dificuldade **fixa por save**; detalhe canônico em `docs/design/mecanicas/modos-morte.md`, decisões do líder 2026-07-03/10):
+A morte de Gus tem consequência mecânica distinta por nível (default = **Médio**; detalhe canônico em `docs/design/mecanicas/modos-morte.md`, decisões do líder 2026-07-03/10). O jogo nunca muda a dificuldade sozinho: o jogador a escolhe ao criar o save e pode baixá-la a qualquer hora, com aviso e confirmação, mas nunca subi-la, e no save Hardcore ela não muda (corte `C-06`; decisões do líder de 23/12/2026 e de 24/12/2026). Os quatro níveis:
 
-- **Fácil**: HP=0 → reload do último save (game over JRPG clássico). Depois de três derrotas na mesma luta, o jogo oferece seguir a história como se o jogador tivesse vencido, sem prêmio, e essa vitória sem prêmio ainda entrega o que a história exige; quem recusa continua tentando, e a luta final fica fora da oferta (decisões do líder de 23/12/2026; detalhe em `docs/design/mecanicas/modos-morte.md` §1). É uma oferta que o jogador aceita ou recusa, e a dificuldade não muda sozinha (corte `C-06`).
+- **Fácil**: HP=0 → reload do último save (game over JRPG clássico). Depois de três derrotas na mesma luta, o jogo oferece seguir a história como se o jogador tivesse vencido, sem prêmio, e essa vitória sem prêmio ainda entrega o que a história exige; quem recusa continua tentando, e as duas lutas finais ficam fora da oferta. Aceitar a oferta conta como luta pulada (decisões do líder de 23/12/2026 e de 24/12/2026; detalhe em `docs/design/mecanicas/modos-morte.md` §1, e o efeito nas conquistas em `docs/design/mecanicas/conquistas.md` §5.11). É uma oferta que o jogador aceita ou recusa, e a dificuldade não muda sozinha (corte `C-06`).
 - **Médio** *(default)*: HP=0 → whiteout no Hospital com perdas (economia Fibonacci, `economia.md` §3).
 - **Difícil**: HP=0 → respawn deslocado + stats quase-zero (Selve Sombria se criatura matou / casa destruída se humano), recuperação por marcos. Enquadramento **técnico** (fail-safe corrompido, log glitchado, sem testemunha nem reconhecimento de "quase-morte") — protege a exclusividade do Dragon Victory.
-- **Hardcore/Hell** *(unlock pós-zerar o Difícil, preso à máquina)*: HP=0 → **kernel panic puzzle** como ÚLTIMA CHANCE (resolve = sobrevive; falha = **permadeath** real). Save isolado, cifrado+selado, destruído de forma irrecuperável na morte (wipe seguro).
+- **Hardcore/Hell** *(unlock pós-zerar o Difícil, preso à máquina)*: HP=0 → **kernel panic puzzle** como ÚLTIMA CHANCE (resolve = sobrevive; falha = **permadeath** real). Save isolado, cifrado+selado, apagado na morte: depois dela, o jogo não consegue mais carregar o save (decisão do líder de 24/12/2026).
 
 ### Companions — imortais com incapacitação
 
@@ -274,8 +274,8 @@ Desenho proposto, a ratificar pelo líder (item `D81`, pela decisão do líder d
 
 ### Dificuldade — 4 modos (Fácil / Médio / Difícil / Hardcore)
 
-- **4 níveis**, cada um com consequência de morte própria (default = **Médio**; **fixa por save**). Detalhe canônico: `docs/design/mecanicas/modos-morte.md` + seção "Game over — 4 modos" acima.
-- **Hardcore/Hell** (unlock pós-zerar o Difícil, preso à máquina): kernel panic puzzle última chance → permadeath; save cifrado/selado destruído irrecuperável na morte.
+- **4 níveis**, cada um com consequência de morte própria (default = **Médio**; escolhida ao criar o save; o jogador pode baixá-la, nunca subi-la; no Hardcore ela não muda; corte `C-06`). Detalhe canônico: `docs/design/mecanicas/modos-morte.md` + seção "Game over — 4 modos" acima.
+- **Hardcore/Hell** (unlock pós-zerar o Difícil, preso à máquina): kernel panic puzzle última chance → permadeath; save cifrado/selado apagado na morte, que o jogo não consegue mais carregar.
 
 ### Foreshadow Dante traidor
 
@@ -293,4 +293,6 @@ D híbrido (P3 / narrative):
 - **Anti-pillars são checklist de rejeição** em design review.
 - **Sistemas-âncora** ganham doc próprio assim que entrarem em produção; este aqui é o índice de referência.
 
-**Última revisão:** 23/12/2026: decisões de acessibilidade do líder de 23/12/2026 no modo sem pressa (Pilar 1), na oferta do Fácil ("Game over") e nas regras da seção "Acessibilidade" do Pilar 4, com o tamanho base da letra no dobro do natural na tela-base de 1920x1080 e a opção de manter a dor auditiva, ligada por padrão; decisões de economia do líder de 23/12/2026 na XP e na trava contra a repetição do Knowledge Progression (Sistemas-âncora); a vitória sem prêmio da oferta do Fácil ainda entrega o que a história exige ("Game over"), pela decisão do líder de 23/12/2026; e, nas decisões do líder de 23/12/2026 da revisão da história (12:09) e do Idade 14 (15:15), a classificação em duas listas e a morte do Dante fora de cena (Temas dark), a virada da Cúpula com a última luta contra o Patch-Zero (Antagonista e Ato 3), e o sussurro do Patch-Zero com par visual tão discreto quanto o som (21:35, Acessibilidade). Próxima revisão prevista: após vertical slice (três testadores da família, sem ajuda, pela decisão do líder de 07/12/2026 sobre a primeira fatia, + dados de perf).
+**Última revisão:** 24/12/2026: a dificuldade escolhida ao criar o save, que o jogador pode baixar e nunca subir e que no save Hardcore não muda ("Game over" e Sistemas-âncora), pelo corte `C-06` emendado em 24/12/2026 e pelas decisões do líder de 23/12/2026 e de 24/12/2026; as duas lutas finais fora da oferta do Fácil e a oferta aceita contando como luta pulada ("Game over"), pelas decisões do líder de 24/12/2026; o save Hardcore apagado na morte, que o jogo não consegue mais carregar ("Game over" e Sistemas-âncora), pela decisão do líder de 24/12/2026.
+
+**Revisão anterior:** 23/12/2026: decisões de acessibilidade do líder de 23/12/2026 no modo sem pressa (Pilar 1), na oferta do Fácil ("Game over") e nas regras da seção "Acessibilidade" do Pilar 4, com o tamanho base da letra no dobro do natural na tela-base de 1920x1080 e a opção de manter a dor auditiva, ligada por padrão; decisões de economia do líder de 23/12/2026 na XP e na trava contra a repetição do Knowledge Progression (Sistemas-âncora); a vitória sem prêmio da oferta do Fácil ainda entrega o que a história exige ("Game over"), pela decisão do líder de 23/12/2026; e, nas decisões do líder de 23/12/2026 da revisão da história (12:09) e do Idade 14 (15:15), a classificação em duas listas e a morte do Dante fora de cena (Temas dark), a virada da Cúpula com a última luta contra o Patch-Zero (Antagonista e Ato 3), e o sussurro do Patch-Zero com par visual tão discreto quanto o som (21:35, Acessibilidade). Próxima revisão prevista: após vertical slice (três testadores da família, sem ajuda, pela decisão do líder de 07/12/2026 sobre a primeira fatia, + dados de perf).
