@@ -10,7 +10,7 @@
 > `AskUserQuestion`, sobre o gimmick de becos/portões/escadas que já existia registrado ali.
 >
 > **Cross-refs:** `docs/design/mundo-topologia.md` §4 item 4 (Periferia residencial, labirinto de
-> vielas; gimmick de becos/portões/escadas que reconfiguram a rota, refugiados Tesla/Einstein nos
+> vielas; gimmick de becos/portões/escadas que reconfiguram a rota, refugiados Tesla/Zweistein nos
 > cantos, Praça do Compilador) e §9 (a carta Ponte de Euler como sistema de atalhos central do
 > mundo). `docs/design/dungeons/areas-secretas/04-periferia-vielas.md` (as 5 áreas secretas desta
 > mesma dungeon, inclusive a Área E, que já usa a Praça do Compilador como ponto central do

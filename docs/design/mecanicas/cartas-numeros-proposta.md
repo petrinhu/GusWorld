@@ -294,12 +294,12 @@ O líder não escolheu A/B/C isolado — escolheu as 3 réguas como uma escada p
 
 ## 9. Passivas: gasto de standby e disparo das dez cartas (PROPOSTA `//PLAYTEST`, PENDENTE DE MEDIÇÃO, adicionada 2026-09-05)
 
-Cobre o ponto aberto de `cartas-hardware-pirataria-energia.md` §5 ("Passiva tem dois gastos: standby e disparo") e o item `D41` do `TODO.md`: as cinco passivas puras (Ada, Hayek, Mises, Planck, Pythagoras) mais a face passiva das cinco Híbridas (Faraday, Maxwell, Newton, von Neumann, John Dee).
+Cobre o ponto aberto de `cartas-hardware-pirataria-energia.md` §5 ("Passiva tem dois gastos: standby e disparo") e o item `D41` do `TODO.md`: as cinco passivas puras (Ada, Haineck, Mises, Planck, Pythagoras) mais a face passiva das cinco Híbridas (Faraday, Maxwell, Newton, von Neumann, John Dee).
 
 | Carta | Gasto de standby | Gasto de disparo |
 |---|---|---|
 | Ada | 1 | 5 |
-| Hayek | 1 | 2 |
+| Haineck | 1 | 2 |
 | Mises | 1 | 2 |
 | Planck | 1 | 3 |
 | Pythagoras | 1 | 8 |
@@ -350,7 +350,7 @@ A revisão que auditou §9-§11 encontrou nove defeitos, cada um registrado abai
 
 5. **Duas das nove combinações do craft da bateria caseira ficaram sem regra.** Os três cantos que o líder fixou (os dois insumos no degrau comum, um bom e o outro não, os dois no degrau bom) não cobrem os casos em que um insumo está no degrau comum e o outro no degrau do meio, nas duas ordens. A proposta do §11 apresenta a matriz como preenchida; o próprio doc-fonte já registrava isto como não decidido (`cartas-hardware-pirataria-energia.md:698-700`).
 
-6. **A régua declarada da escada de disparo não fecha para duas cartas.** A proposta do §9 diz precificar só por frequência esperada do gatilho, mas duas cartas de frequência muito diferente entre si receberam o mesmo valor de disparo. A revisão não nomeou o par; registro aqui, como observação factual da própria tabela do §9, que quatro das dez cartas (Hayek, Mises, Maxwell, John Dee) dividem o mesmo valor (2), o conjunto onde a colisão apontada mais provavelmente mora.
+6. **A régua declarada da escada de disparo não fecha para duas cartas.** A proposta do §9 diz precificar só por frequência esperada do gatilho, mas duas cartas de frequência muito diferente entre si receberam o mesmo valor de disparo. A revisão não nomeou o par; registro aqui, como observação factual da própria tabela do §9, que quatro das dez cartas (Haineck, Mises, Maxwell, John Dee) dividem o mesmo valor (2), o conjunto onde a colisão apontada mais provavelmente mora.
 
 7. **Uma carta foi precificada como se o gatilho fosse raro quando ele é escolha do jogador, sem sorteio nenhum, e portanto repetível à vontade por quem jogar focando nela.** A revisão não nomeou a carta; registro aqui, como observação factual e não como fato confirmado, que Pythagoras recebe o maior valor da escada (8), o perfil mais coerente com tratamento de gatilho raro, e por isso a candidata mais provável ao achado.
 

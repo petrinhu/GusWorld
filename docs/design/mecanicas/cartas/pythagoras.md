@@ -21,7 +21,7 @@ Quando dois ou mais aliados batem no **mesmo alvo** na **mesma rodada**, a carta
 
 `_EFEITOS-ESCOLHIDOS.md` registra o efeito ESCOLHIDO como "quando 2 aliados atacam o mesmo alvo, golpe-bônus de potência = √(a²+b²) dos dois. **É o teorema literal**." Não é uma metáfora frouxa: a fórmula do jogo **é** a fórmula geométrica. O mesmo documento registra a direção de VFX dada pelo próprio criador, fora do escopo desta extração de números (traça uma linha vertical e uma horizontal até o inimigo, e o poder sai pela diagonal) — citado aqui só para mostrar que a coerência "nome ↔ mecânica ↔ visual" foi pensada nos três eixos ao mesmo tempo, não só no código.
 
-Este é também o precedente mecânico que outras cartas do catálogo reusam: o "ledger por rodada" que o Mandelbrot e a Ada compartilham (a memória do que aconteceu "nesta rodada", zerada na fronteira dela) foi justificado, em `_EFEITOS-ESCOLHIDOS.md` AMB-01, citando o Pitágoras como o precedente já implementado.
+Este é também o precedente mecânico que outras cartas do catálogo reusam: o "ledger por rodada" que o Kernbrot e a Ada compartilham (a memória do que aconteceu "nesta rodada", zerada na fronteira dela) foi justificado, em `_EFEITOS-ESCOLHIDOS.md` AMB-01, citando o Pitágoras como o precedente já implementado.
 
 ## Pontas soltas
 

@@ -1,4 +1,4 @@
-# Hayek: perfil Big Five
+# Haineck: perfil Big Five
 
 > **Ferramenta de escrita, não avaliação clínica.** Este perfil descreve uma personagem fictícia e serve para orientar quem escreve as falas e as cenas dela. Não é avaliação clínica nem psicológica, não produz diagnóstico, não descreve nenhuma pessoa real, nem a pessoa cujo nome o análogo leva, e só tem sentido na comparação entre os personagens do jogo.
 >
@@ -73,11 +73,11 @@ Os números entre parênteses são, nesta ordem, autoimagem e comportamento. As 
 
 ### Neuroticismo (39 e 38): a pergunta na margem
 
-O Hayek fica no muito baixo nas duas leituras. A Vulnerabilidade (5 e 5) é a âncora: diante da certeza súbita, "inteira e sem nome", de já ter andado por uma feira de era nenhuma, ele anota a pergunta na margem do tratado e volta ao trabalho "como se nada tivesse interrompido o fio do raciocínio" (deep §5), e "Mantenho a calma sob pressão" recebe 5. As décadas de eclipse, em que o tratado foi tratado como "relíquia excêntrica" (deep §4), não o tiram do texto, e "Os acontecimentos me sobrecarregam" fica em 2.
+O Haineck fica no muito baixo nas duas leituras. A Vulnerabilidade (5 e 5) é a âncora: diante da certeza súbita, "inteira e sem nome", de já ter andado por uma feira de era nenhuma, ele anota a pergunta na margem do tratado e volta ao trabalho "como se nada tivesse interrompido o fio do raciocínio" (deep §5), e "Mantenho a calma sob pressão" recebe 5. As décadas de eclipse, em que o tratado foi tratado como "relíquia excêntrica" (deep §4), não o tiram do texto, e "Os acontecimentos me sobrecarregam" fica em 2.
 
 A Ansiedade (8 e 8) tem um só ponto acima do piso: o alerta de que o comando abrangente "escorrega", mesmo nascendo de boa intenção (deep §3), põe "Temo o pior" em 3. É o medo de quem escreve uma tese, e não o de quem perde o sono. O Embaraço (9 e 8) é a única faceta do domínio que se move: ele se vê chegando "pela margem" (deep §1), e o observador vê quem recolheu o que sabiam padeiros, carroceiros e comerciantes que nunca se sentavam à mesma mesa (deep §2). A Raiva (6 e 6) se apoia no debate que termina em respeito registrado (deep §3); a Depressão (6 e 6) e a Imoderação (5 e 5) vêm da inclinação, com uma linha de base: ele recusou todo cargo que o prendesse (deep §1), e "Resisto às tentações com facilidade" recebe 5.
 
-Para quem escreve: o Hayek não se altera em cena. O estranho, nele, vira pergunta anotada, e não espanto dito em voz alta.
+Para quem escreve: o Haineck não se altera em cena. O estranho, nele, vira pergunta anotada, e não espanto dito em voz alta.
 
 ### Extroversão (67 e 72): o andarilho que não manda
 
@@ -111,7 +111,7 @@ O Esforço por realização (17 e 19) é a terceira maior distância. Ele chamar
 
 ## Onde a autoimagem e o comportamento se separam
 
-As duas leituras concordam no essencial: o Hayek é sereno, cauteloso, honesto, de intelecto no teto, avesso a mandar e firme na tese. Nos domínios, a Extroversão sobe de 67 para 72, a Conscienciosidade de 101 para 105 e a Abertura de 82 para 84; a Amabilidade desce de 99 para 96 e o Neuroticismo de 39 para 38.
+As duas leituras concordam no essencial: o Haineck é sereno, cauteloso, honesto, de intelecto no teto, avesso a mandar e firme na tese. Nos domínios, a Extroversão sobe de 67 para 72, a Conscienciosidade de 101 para 105 e a Abertura de 82 para 84; a Amabilidade desce de 99 para 96 e o Neuroticismo de 39 para 38.
 
 | Faceta | Autoimagem | Comportamento | Diferença |
 |---|---|---|---|
@@ -135,7 +135,7 @@ A diferença é o comportamento menos a autoimagem: o sinal positivo quer dizer 
 
 ## Como isso aparece
 
-O perfil mede o Hayek do fim da vida. Ele não tem fala direta no canon: tudo o que diz chega em discurso indireto do cronista. As frases que mais se aproximam da voz dele são a definição do tratado, "uma ordem que é resultado da ação de todos e do desenho de ninguém" (deep §2), o preço como "sinal comprimido" (deep §2), a resposta de que os números "Eram GERADOS pela própria troca" (deep §3) e o alerta de que o comando abrangente "não sabe mais parar de crescer" (deep §3).
+O perfil mede o Haineck do fim da vida. Ele não tem fala direta no canon: tudo o que diz chega em discurso indireto do cronista. As frases que mais se aproximam da voz dele são a definição do tratado, "uma ordem que é resultado da ação de todos e do desenho de ninguém" (deep §2), o preço como "sinal comprimido" (deep §2), a resposta de que os números "Eram GERADOS pela própria troca" (deep §3) e o alerta de que o comando abrangente "não sabe mais parar de crescer" (deep §3).
 
 ### Na fala
 
@@ -173,23 +173,23 @@ A pressão que o canon registra é longa, e não súbita: décadas de eclipse, c
 - **Respostas, somas e diferenças:** `docs/narrative/characters/bfp/respostas/hayek-respostas.md`. As somas, as faixas e as diferenças deste perfil são as de lá. Lá, cada domínio foi conferido pela soma dos 24 itens e pela soma das 6 facetas, e nenhuma faceta tem 5 e 5, nem 1 e 1, entre frase direta e frase reversa (regra 8 da bateria). A conferência por script fica para quem revisar (regra 9).
 - **Instrumento e pontuação:** `docs/narrative/characters/bfp/bateria-bfp.md`: IPIP-NEO-120 (Johnson, 2014), com itens do International Personality Item Pool, em domínio público, e tradução do projeto.
 - **Régua das faixas:** a do "Critério das faixas" de `docs/narrative/characters/bfp/caua-volt.md`, a mesma dos outros perfis.
-- **Inventário canônico:** `CHARS.md` §8d (linha do Hayek e cabeçalho da seção).
+- **Inventário canônico:** `CHARS.md` §8d (linha do Haineck e cabeçalho da seção).
 - **No lugar da ficha** (citado como deep): `docs/narrative/deep/characters/mestre-eco-01-hayek.md`, porque ele não tem ficha própria.
 - **Carta do Codex** (citada como design): `docs/design/roster-analogos/17-hayek.md` §2 a §6; o §1 é a biografia da pessoa real e não entrou na medição. A mecânica da carta está em `docs/design/mecanicas/cartas/hayek.md` e `docs/design/mecanicas/cartas-technomagik.md`, e o ID em `docs/design/roster-analogos/_IDS-CARTAS.md`.
 - **Datação:** `docs/narrative/timeline.md` (Era 2) e `docs/narrative/deep/eras/era-2-boom-tecnico.md`.
-- **Outros textos que o citam:** os deep do Mises, do Menger, do Bastiat, do Tesla, do Einstein e do Helion Tusk; `docs/narrative/deep/eras/transicoes-entre-eras.md`; os capítulos 9 e 10 de `docs/narrative/deep/eras/era-1-pre-codigo/`; `docs/narrative/factions.md` §2. Entraram só no registro de conflitos, sem mudar resposta.
-- **Precedência:** em conflito entre fontes, vale o `CHARS.md`, depois o deep do Hayek, depois os outros deep, e por último os documentos de design.
+- **Outros textos que o citam:** os deep do Mises, do Menger, do Bastiat, do Tesla, do Zweistein e do Helion Tusk; `docs/narrative/deep/eras/transicoes-entre-eras.md`; os capítulos 9 e 10 de `docs/narrative/deep/eras/era-1-pre-codigo/`; `docs/narrative/factions.md` §2. Entraram só no registro de conflitos, sem mudar resposta.
+- **Precedência:** em conflito entre fontes, vale o `CHARS.md`, depois o deep do Haineck, depois os outros deep, e por último os documentos de design.
 
-**Limites da medição.** O arquivo de respostas registra 10 conflitos entre fontes no canon do Hayek, na seção "Lacunas e conflitos do canon", cada um com o que a medição usou e uma proposta de resolução. Nenhum foi decidido, e nenhum mudou resposta; os que pesam mais para quem escreve o Hayek são estes:
+**Limites da medição.** O arquivo de respostas registra 10 conflitos entre fontes no canon do Haineck, na seção "Lacunas e conflitos do canon", cada um com o que a medição usou e uma proposta de resolução. Nenhum foi decidido, e nenhum mudou resposta; os que pesam mais para quem escreve o Haineck são estes:
 
-- **Conflito 5, a data pelo cronista de -290.** O capítulo 9.4 de `era-1-pre-codigo` e a lista de cronistas do `CHARS.md` fazem um cronista de -290 a -260 decompor uma distinção "articulada por Friedman e Hayek", o que poria o Hayek antes da Era 2 do timeline. Medição: Era 2, de -150 a -25, sem ano.
+- **Conflito 5, a data pelo cronista de -290.** O capítulo 9.4 de `era-1-pre-codigo` e a lista de cronistas do `CHARS.md` fazem um cronista de -290 a -260 decompor uma distinção "articulada por Friedman e Haineck", o que poria o Haineck antes da Era 2 do timeline. Medição: Era 2, de -150 a -25, sem ano.
 - **Conflito 6, "contemporâneo da Era 3".** Os capítulos 9.2 e 10 de `era-1-pre-codigo` situam a obra dele na Era 3. Medição: Era 2, pelo `CHARS.md`.
 - **Conflito 7, teórico ou cronista.** O deep o faz teórico sem cargo; os capítulos de era o chamam de "cronista comparativo institucionalmente reconhecido". Medição: o teórico sem cargo.
 - **Conflito 8, a Ordem Recursiva.** O deep deixa ambíguo se a Ordem leu o tratado; o design faz dele o foil da Ordem como "a má evolução"; os capítulos de era fazem Velhusto citá-lo em epígrafe e dizem que as vozes dele e dos outros "Dizem o que a Ordem preserva". Medição: fora; a proposta é manter o mistério do deep e levar o termo do design ao líder.
 - **Conflito 9, o título da obra.** O capítulo 10 dá ao tratado um título que o deep, por regra, não dá. Medição: o tratado sem título.
 
-Os outros cinco (o status do deep e do design, as opções, os degraus e o nome da carta, e as litanias do Tesla e do Einstein) estão descritos no arquivo de respostas.
+Os outros cinco (o status do deep e do design, as opções, os degraus e o nome da carta, e as litanias do Tesla e do Zweistein) estão descritos no arquivo de respostas.
 
-**Lacunas.** O canon é silencioso sobre o Hayek em 48 frases da bateria, listadas item por item no arquivo de respostas. Fora da bateria, o canon não diz quando ele nasceu nem quando morreu, quantos anos tinha, onde estava diante do fim, quem eram o rival e o defensor do padrão oposto, como se chamava a casa de estudiosos nem qual era o título do tratado, e não lhe dá nenhuma fala direta.
+**Lacunas.** O canon é silencioso sobre o Haineck em 48 frases da bateria, listadas item por item no arquivo de respostas. Fora da bateria, o canon não diz quando ele nasceu nem quando morreu, quantos anos tinha, onde estava diante do fim, quem eram o rival e o defensor do padrão oposto, como se chamava a casa de estudiosos nem qual era o título do tratado, e não lhe dá nenhuma fala direta.
 
 Respostas item por item, com a justificativa de cada faceta: [respostas/hayek-respostas.md](respostas/hayek-respostas.md).

@@ -174,7 +174,7 @@ A única pressão que o canon registra é a doença, que a toma aos poucos (deep
 - **Inventário canônico:** `CHARS.md` §8d (o cabeçalho da seção e a linha dela).
 - **Deep** (citado como deep §1 a §6): `docs/narrative/deep/characters/mestre-cmp-01-ada-lovelace.md`. Ela não tem ficha nem antologia.
 - **Design e carta:** `docs/design/roster-analogos/11-ada-lovelace.md` (só o que é do mundo do jogo), `_IDS-CARTAS.md`, `_EFEITOS-ESCOLHIDOS.md`, `OBRA-DE-FICCAO-E-METODOLOGIA.md` (só a classificação in-fiction), `docs/design/mecanicas/cartas/ada.md`, `cartas-technomagik.md`, `cartas-numeros-proposta.md` e `docs/design/technomagik.md`.
-- **Para datar e confrontar:** `docs/narrative/timeline.md`, `docs/narrative/deep/eras/era-2-boom-tecnico.md`, os deep do Turing, do von Neumann, do Tesla e do Einstein, e `docs/decisoes-do-lider.md`.
+- **Para datar e confrontar:** `docs/narrative/timeline.md`, `docs/narrative/deep/eras/era-2-boom-tecnico.md`, os deep do Turing, do von Neumann, do Tesla e do Zweistein, e `docs/decisoes-do-lider.md`.
 - **Precedência:** em conflito entre fontes, vale o `CHARS.md`, depois o deep, depois os design docs, a timeline e os demais.
 - **Pessoa real:** nenhuma resposta e nenhuma justificativa usa fato da pessoa real que não esteja no canon do jogo.
 

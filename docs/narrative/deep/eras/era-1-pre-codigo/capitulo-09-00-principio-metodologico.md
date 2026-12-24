@@ -39,7 +39,7 @@ O conjunto evidencia a regularidade do protocolo, em sucessão canônica preserv
 
 O rodapé técnico da monografia comparativa anexada ao sub-bloco registra dois paralelos significativos. O primeiro liga a centralização consolidada imediatamente anterior ao Êxodo de -720 à análise de cronista comparativo institucionalmente reconhecido como Mises, em obra preservada em arquivo restrito, sobre as causas de colapso de configurações institucionais consolidadas em centralização cumulativa.
 
-O segundo conecta a mesma configuração à análise de cronista comparativo institucionalmente reconhecido como Hayek, em obra também preservada, sobre a concentração de poder em horizonte cumulativo de gerações sucessivas como configuração cuja consequência verificável é a fragilidade institucional em proporção significativa.
+O segundo conecta a mesma configuração à análise de cronista comparativo institucionalmente reconhecido como Haineck, em obra também preservada, sobre a concentração de poder em horizonte cumulativo de gerações sucessivas como configuração cuja consequência verificável é a fragilidade institucional em proporção significativa.
 
 As duas análises convergem. A leitura adequada do Êxodo de -720 articula-se em conformidade ao protocolo de inferência cruzada quadripartida, em conformidade ao princípio originário preservado em arquivo restrito da Catedral de São Camilo.
 

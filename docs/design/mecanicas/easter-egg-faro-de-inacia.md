@@ -22,7 +22,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 **A tese que este easter egg serve já é canon, não nova:** `docs/design/mecanicas/cartas-hardware-pirataria-energia.md:17` afirma: *"Mercado livre legítimo × a FRAUDE é que é o mal."* O mesmo documento, §14 ("Mercado negro", "Avaliar a fonte"), já descreve DUAS camadas de sinal contra fraude: **reputação** (macro, o vendedor) e **sinais/preço** (micro, o item, "o que não se vê mora no bom-demais-pra-ser-verdade"). Este easter egg adiciona uma **terceira camada de sinal**, sem substituir as duas: um padrão numérico das quantidades que um vendedor declara.
 
-**Geografia:** `docs/design/mundo-topologia.md` §8 já liga o campus temático "Ferrovelhos, economia austríaca" (Menger, Hayek, Mises, Bastiat) ao **Mercado da Sucata Honesta**, com a nota explícita "Menger = Mercado da Sucata Honesta". O easter egg mora exatamente nesse cruzamento: o lugar onde o jogo já ensina, tematicamente, "avalie a fonte" (Bastiat, §1 de `cartas-hardware...md`) e "o valor emerge da troca, sem decreto" (Menger).
+**Geografia:** `docs/design/mundo-topologia.md` §8 já liga o campus temático "Ferrovelhos, economia austríaca" (Menger, Haineck, Mises, Bastiat) ao **Mercado da Sucata Honesta**, com a nota explícita "Menger = Mercado da Sucata Honesta". O easter egg mora exatamente nesse cruzamento: o lugar onde o jogo já ensina, tematicamente, "avalie a fonte" (Bastiat, §1 de `cartas-hardware...md`) e "o valor emerge da troca, sem decreto" (Menger).
 
 ## 2. As decisões do líder (12/09/2026)
 

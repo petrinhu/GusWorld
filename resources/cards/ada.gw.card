@@ -19,7 +19,7 @@
 
 // Q3 (decisão do líder, 2026-07-14): o freio da Ada é a CHANCE, não a
 // escala — por isso ela ecoa a 100% quando dispara, ao contrário do
-// Mandelbrot (que sempre dispara, mas só a 50%).
+// Kernbrot (que sempre dispara, mas só a 50%).
 @effect
 trigger: OnAllyTurnEnd
 kind: RepeatLastAction

@@ -179,7 +179,7 @@ A pressão que o canon registra é a ocupação: bota na porta, cadernos e bibli
 - **Deep** (citado como deep, por seção): `docs/narrative/deep/characters/mestre-eco-02-mises.md`. Ele não tem ficha nem antologia.
 - **Carta e design** (fonte mais baixa): `docs/design/roster-analogos/_IDS-CARTAS.md`, `docs/design/roster-analogos/_EFEITOS-ESCOLHIDOS.md`, `docs/design/mecanicas/cartas/mises.md`, `docs/design/mecanicas/cartas/_INDEX.md` e `docs/design/roster-analogos/18-mises.md` (status PROPOSTA; só §2 a §4; o §1 é a biografia da pessoa real e não foi usado).
 - **Era e datas:** `docs/narrative/timeline.md`, `docs/narrative/deep/eras/transicoes-entre-eras.md`, `docs/narrative/deep/eras/era-2-boom-tecnico.md` e, na pasta `docs/narrative/deep/eras/era-1-pre-codigo/`, os capítulos 06, 09-00, 09-07 e 10, só nas linhas que o citam ou que tocam o Lúcio Ostraconis.
-- **Outros Mestres que o citam:** os deep de Hayek, Menger, Bastiat, Tesla, Einstein e do capstone, em `docs/narrative/deep/characters/`, só nas linhas que o citam.
+- **Outros Mestres que o citam:** os deep de Haineck, Menger, Bastiat, Tesla, Zweistein e do capstone, em `docs/narrative/deep/characters/`, só nas linhas que o citam.
 - **Precedência:** em conflito entre fontes, vale o `CHARS.md`, depois o deep, depois os documentos de era e por último os de design.
 
 **Limites da medição.** O arquivo de respostas registra, na seção "Conflitos entre fontes", cada contradição achada no canon do Mises, com o que a medição usou e uma proposta de resolução; nenhuma delas foi decidida. As que pesam mais para quem escreve o Mises são estas:

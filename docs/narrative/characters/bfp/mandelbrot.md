@@ -1,4 +1,4 @@
-# Mandelbrot: perfil Big Five
+# Kernbrot: perfil Big Five
 
 > **Ferramenta de escrita, não avaliação clínica.** Este perfil descreve um personagem fictício, análogo do mundo do jogo, e serve para orientar quem escreve as falas e as cenas dele. Não é avaliação clínica nem psicológica, não produz diagnóstico, não descreve nenhuma pessoa real e só tem sentido na comparação entre os personagens do jogo.
 >
@@ -73,11 +73,11 @@ Os números entre parênteses são, nesta ordem, autoimagem e comportamento. As 
 
 ### Neuroticismo (44 e 44): a régua não treme por fora
 
-O Mandelbrot fica no baixo nas duas leituras, e o domínio não se move. A Vulnerabilidade (5 e 5) é a âncora: décadas de colegas tratando o trabalho dele como "mania de forasteiro sem lugar fixo na rede", portas de oficina fechadas por falta de patrocínio, e ele "seguiu medindo margem depois de margem sem cargo formal" (deep §4); diante da proporção que parou de fechar no coração do Núcleo, anotou o número, mediu de novo e anotou o mesmo número, "sem hipótese pronta" (deep §4). "Mantenho a calma sob pressão" recebe 5. "Os acontecimentos me sobrecarregam" fica em 2, e não em 1, porque a vindicação "chegou tarde".
+O Kernbrot fica no baixo nas duas leituras, e o domínio não se move. A Vulnerabilidade (5 e 5) é a âncora: décadas de colegas tratando o trabalho dele como "mania de forasteiro sem lugar fixo na rede", portas de oficina fechadas por falta de patrocínio, e ele "seguiu medindo margem depois de margem sem cargo formal" (deep §4); diante da proporção que parou de fechar no coração do Núcleo, anotou o número, mediu de novo e anotou o mesmo número, "sem hipótese pronta" (deep §4). "Mantenho a calma sob pressão" recebe 5. "Os acontecimentos me sobrecarregam" fica em 2, e não em 1, porque a vindicação "chegou tarde".
 
 A Ansiedade (7 e 7) é a de quem entrou pela trilha mais funda que a era tinha tentado (deep §4): "Tenho medo de muitas coisas" recebe 1. A Depressão (7 e 7) tem base no preço: "Muitas vezes me sinto para baixo" e "Muitas vezes fico na fossa" ficam em 2, e não em 1, pelas portas fechadas. O Embaraço (10 e 10) é médio porque ele aguentou o descrédito sem se esconder, e "Situações sociais difíceis não me incomodam" recebe 4, mas o canon não diz como ele se aproxima de alguém fora da bancada. A Raiva (7 e 7) e a Imoderação (8 e 8) vêm inteiras da inclinação.
 
-Para quem escreve: o abalo do Mandelbrot não aparece no corpo nem na voz. O único tremor que o canon registra é o da régua, uma noite, e ele vira a folha (deep §5).
+Para quem escreve: o abalo do Kernbrot não aparece no corpo nem na voz. O único tremor que o canon registra é o da régua, uma noite, e ele vira a folha (deep §5).
 
 ### Extroversão (58 e 61): o andarilho que se vê parado
 
@@ -109,7 +109,7 @@ O Esforço por realização (19 e 20) e a Autoeficácia (15 e 16) sobem um ponto
 
 ## Onde a autoimagem e o comportamento se separam
 
-As duas leituras concordam no essencial: o Mandelbrot é calmo, honesto, metódico, solitário, sem briga e sem pressa, com a imaginação posta na forma e não na fantasia. Nos domínios, a Abertura sobe de 73 para 78, a Extroversão de 58 para 61, a Conscienciosidade de 106 para 108, a Amabilidade desce de 92 para 89, e o Neuroticismo não muda.
+As duas leituras concordam no essencial: o Kernbrot é calmo, honesto, metódico, solitário, sem briga e sem pressa, com a imaginação posta na forma e não na fantasia. Nos domínios, a Abertura sobe de 73 para 78, a Extroversão de 58 para 61, a Conscienciosidade de 106 para 108, a Amabilidade desce de 92 para 89, e o Neuroticismo não muda.
 
 | Faceta | Autoimagem | Comportamento | Diferença |
 |---|---|---|---|
@@ -133,7 +133,7 @@ Diferença positiva quer dizer que ele mostra no comportamento mais do traço do
 
 ## Como isso aparece
 
-O perfil mede o Mandelbrot diante do fim, o mesmo momento de onde sai o eco que ele sela junto da carta (deep §6). Por isso o perfil serve também para o encontro da Era 3, em que o eco "aparece uma última vez, entrega a carta pela própria mão e conversa" (deep §6; `CHARS.md` §8d). O canon não dá nenhuma fala direta dele; a voz que existe é a do narrador sobre ele: "hipótese sem prova, pra ele, não valia o papel gasto pra escrevê-la" (deep §4), "régua que se dobra deixa de ser régua, vira opinião com escala desenhada em cima" (deep §4) e "Mandelbrot media pra confirmar o que a régua dizia, não pra provar o que já queria ouvir" (deep §6).
+O perfil mede o Kernbrot diante do fim, o mesmo momento de onde sai o eco que ele sela junto da carta (deep §6). Por isso o perfil serve também para o encontro da Era 3, em que o eco "aparece uma última vez, entrega a carta pela própria mão e conversa" (deep §6; `CHARS.md` §8d). O canon não dá nenhuma fala direta dele; a voz que existe é a do narrador sobre ele: "hipótese sem prova, pra ele, não valia o papel gasto pra escrevê-la" (deep §4), "régua que se dobra deixa de ser régua, vira opinião com escala desenhada em cima" (deep §4) e "Kernbrot media pra confirmar o que a régua dizia, não pra provar o que já queria ouvir" (deep §6).
 
 ### Na fala
 
@@ -171,14 +171,14 @@ A pressão que o canon registra é longa, e não súbita: décadas de descrédit
 - **Respostas, somas e diferenças:** `docs/narrative/characters/bfp/respostas/mandelbrot-respostas.md`. As somas, as faixas e as diferenças deste perfil são as de lá. Lá, cada domínio foi conferido pela soma dos 24 itens e pela soma das 6 facetas, e nenhuma faceta tem 5 e 5, nem 1 e 1, entre frase direta e frase reversa (regra 8 da bateria). A conferência por script fica para quem revisar (regra 9).
 - **Instrumento e pontuação:** `docs/narrative/characters/bfp/bateria-bfp.md`: IPIP-NEO-120 (Johnson, 2014), com itens do International Personality Item Pool, em domínio público, e tradução do projeto.
 - **Régua das faixas:** a do "Critério das faixas" de `docs/narrative/characters/bfp/caua-volt.md`, a mesma dos outros perfis.
-- **Inventário canônico:** `CHARS.md` (§8d, linha do Mandelbrot e abertura da seção).
+- **Inventário canônico:** `CHARS.md` (§8d, linha do Kernbrot e abertura da seção).
 - **Deep** (citado como deep): `docs/narrative/deep/characters/mestre-mat-01-mandelbrot.md`. Ele não tem ficha nem antologia.
 - **Design e decisões** (abaixo do deep): `docs/design/roster-analogos/08-mandelbrot.md` (proposta; a biografia da pessoa real e o prompt de arte não entram), `docs/design/roster-analogos/_EFEITOS-ESCOLHIDOS.md`, `docs/design/roster-analogos/_RECONCILIACOES.md`, `docs/design/roster-analogos/OBRA-DE-FICCAO-E-METODOLOGIA.md` (só a classificação in-fiction) e `docs/design/mecanicas/cartas/mandelbrot.md`.
 - **Lugares, magia e datas:** `docs/narrative/deep/settings/08-selve-profunda.md` (deep da Selve Profunda), `docs/narrative/deep/settings/02-selve-sombria.md`, `docs/narrative/deep/magic/natureza-matematica-rigida-deep.md`, `docs/narrative/timeline.md`, `PLACES.md`, `docs/narrative/deep/eras/era-1-pre-codigo/capitulo-05-cosmologia-natureza-matematica-religiao-civil.md`, `docs/design/dungeons/areas-secretas/08-orla-recursiva.md` e `docs/narrative/diary/entries-manuscrito-glossario.md`.
-- **Os outros Mestres:** os deep de Euler e Gödel, inteiros, e as linhas de legado de Ada Lovelace, Turing, von Neumann, Hayek, Mises, Menger, Bastiat, Tesla e Einstein, que batem com o deep dele.
+- **Os outros Mestres:** os deep de Euler e Gödel, inteiros, e as linhas de legado de Ada Lovelace, Turing, von Neumann, Haineck, Mises, Menger, Bastiat, Tesla e Zweistein, que batem com o deep dele.
 - **Precedência:** em conflito entre fontes, vale o `CHARS.md`, depois o deep, depois os deep de lugar e de magia e as decisões do roster, e por último o design doc.
 
-**Limites da medição.** O arquivo de respostas registra 7 conflitos entre fontes no canon do Mandelbrot, na seção "Lacunas e conflitos do canon", com o que cada um usou. Antes de listá-los, a medição deixou fora o que já está decidido: a origem e a data do nome do Núcleo ficam abertas por desígnio (opção A do `_RECONCILIACOES.md`, item 2). Nenhum dos 7 foi decidido; os que pesam mais para quem escreve o Mandelbrot são estes:
+**Limites da medição.** O arquivo de respostas registra 7 conflitos entre fontes no canon do Kernbrot, na seção "Lacunas e conflitos do canon", com o que cada um usou. Antes de listá-los, a medição deixou fora o que já está decidido: a origem e a data do nome do Núcleo ficam abertas por desígnio (opção A do `_RECONCILIACOES.md`, item 2). Nenhum dos 7 foi decidido; os que pesam mais para quem escreve o Kernbrot são estes:
 
 - **Conflito 1, quem mediu primeiro a margem do Rio Verdor.** O deep e o `CHARS.md` dão a ele a margem que não converge; o deep de magia dá a medição da auto-similaridade dos rios da Orla à Atelaiá Chevalier, no caderno azul. Medição: o deep. Proposta: ele mediu primeiro, de fora; a medição da Atelaiá é a vindicação tardia de que o deep fala.
 - **Conflito 2, quando ele viveu.** O design doc o põe "gerações antes" de -95, o que não cabe numa infância já dentro da Era 2, que começa em -150. As balizas do canon põem os anos de medição antes de -100 e a incursão ao Núcleo antes de -45, sem ano; o catálogo formal da Orla, que vem depois dele, tem duas autoras e duas datas no canon (Anhuera em -95, no `PLACES.md`; Atelaiá em quatro décadas até cerca de -80, no deep de magia). Medição: "Era 2, sem data".
@@ -187,6 +187,6 @@ A pressão que o canon registra é longa, e não súbita: décadas de descrédit
 
 Os outros três (o que a Era 1 já lia da Selve, o nome dele usado antes dele e o estado dos documentos) estão descritos no arquivo de respostas.
 
-**Lacunas.** O canon é silencioso sobre o Mandelbrot em 60 frases da bateria, listadas item por item no arquivo de respostas. Fora da bateria, o canon não dá uma fala direta dele, nem datas, idade, causa da morte, aparência, família, mestre, aprendiz, nome da oficina ou relação pessoal com os outros Mestres do Codex; não diz se ele viveu para ver a vindicação nem quem deu nome à regra que ele achou.
+**Lacunas.** O canon é silencioso sobre o Kernbrot em 60 frases da bateria, listadas item por item no arquivo de respostas. Fora da bateria, o canon não dá uma fala direta dele, nem datas, idade, causa da morte, aparência, família, mestre, aprendiz, nome da oficina ou relação pessoal com os outros Mestres do Codex; não diz se ele viveu para ver a vindicação nem quem deu nome à regra que ele achou.
 
 Respostas item por item, com a justificativa de cada faceta: [respostas/mandelbrot-respostas.md](respostas/mandelbrot-respostas.md).

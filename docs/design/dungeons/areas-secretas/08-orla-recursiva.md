@@ -3,7 +3,7 @@
 > Tipo: **labirinto** · Áreas secretas: **5** · Nível: conceito (ver `_INDEX.md`).
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 8 (forma auto-similar; ler a "semente" do
-> padrão recursivo; a dobradiça cidade↔Selve); §6 (mestre do Codex associado: Mandelbrot). Sub-locais
+> padrão recursivo; a dobradiça cidade↔Selve); §6 (mestre do Codex associado: Kernbrot). Sub-locais
 > canônicos (`PLACES.md`): **Rio Verdor**, **Rio Vesperal** (espelho fractal do Verdor), **Rio
 > Lentíssimo**, catalogados por Anhuera Vanderbist (144 organismos, `docs/narrative/deep/magic/natureza-matematica-rigida-deep.md`
 > R6). `docs/design/mecanicas/save-por-local.md` §1.2: intensidade **total**.

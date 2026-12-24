@@ -18,7 +18,7 @@ O projeto anterior modelava cada carta como um **programa**: uma lista ordenada 
 A identidade elemental de uma carta, usada pela roda de fraqueza do sistema de combate (fora do escopo desta extração — ver `combat.md` §6 quando existir neste projeto). Seis valores:
 
 - **`eletrico`**, **`bioquimico`**, **`sonico`**, **`cinetico`**, **`criptografico`** — as 5 famílias que competem na roda de fraqueza (fraco/resistente/imune contra as outras).
-- **`universal`** — família que **não** compete na roda: o multiplicador de fraqueza é sempre neutro, sem fraco/resistente/imune. No legado, cobre as cartas dos mestres que não têm origem eletromagnética clara (a maioria dos matemáticos, cientistas da computação e economistas) mais os efeitos utilitários que já eram "de qualquer família" (Shield, Regen, Haste, Slow). Dos 20 mestres, 5 ficam em `eletrico` (Faraday, Maxwell, Tesla, Volta e Euler), 1 em `cinetico` (Einstein) e os 14 restantes em `universal`, como também o `urandom`.
+- **`universal`** — família que **não** compete na roda: o multiplicador de fraqueza é sempre neutro, sem fraco/resistente/imune. No legado, cobre as cartas dos mestres que não têm origem eletromagnética clara (a maioria dos matemáticos, cientistas da computação e economistas) mais os efeitos utilitários que já eram "de qualquer família" (Shield, Regen, Haste, Slow). Dos 20 mestres, 5 ficam em `eletrico` (Faraday, Maxwell, Tesla, Volta e Euler), 1 em `cinetico` (Zweistein) e os 14 restantes em `universal`, como também o `urandom`.
 
 ## 3. Tipo-base diegético (`base_type`)
 

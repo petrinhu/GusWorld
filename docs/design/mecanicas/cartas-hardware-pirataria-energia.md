@@ -493,7 +493,7 @@ passiva tem **dois gastos distintos**, na mesma moeda (mana = bateria, seção a
 2. **Gasto de disparo:** maior, cobra no momento em que o efeito da passiva é de fato exercido/usado.
 
 **Os dois números, quanto é o gasto de standby e quanto é o gasto de disparo, para cada uma das
-passivas hoje catalogadas (Ada, Hayek, Mises, Planck, Pythagoras), não foram decididos pelo líder
+passivas hoje catalogadas (Ada, Haineck, Mises, Planck, Pythagoras), não foram decididos pelo líder
 nesta rodada e não são inventados aqui.** Ficam para a fatia seguinte: proposta do `economy-designer`
 e ratificação do líder (item de INBOX aberto em `TODO.md`).
 
@@ -501,7 +501,7 @@ e ratificação do líder (item de INBOX aberto em `TODO.md`).
 das cartas Híbridas (Faraday, Maxwell, Newton, von Neumann, John Dee, `cartas-technomagik.md` §2.3),
 mas não as cartas **Fora de combate** (Euler, Menger, Turing). A razão que o líder acolheu: a face
 passiva da Híbrida fica LIGADA no personagem enquanto a carta está equipada, exatamente como as
-cinco passivas puras (Ada, Hayek, Mises, Planck, Pythagoras); as três Fora de combate são
+cinco passivas puras (Ada, Haineck, Mises, Planck, Pythagoras); as três Fora de combate são
 posse-only e não ficam ligadas em nada, então continuam em `mana 0`. Os números do gasto de standby
 e do gasto de disparo de cada Híbrida não foram decididos nesta rodada e não são inventados aqui;
 ficam para o `economy-designer`, item de INBOX em `TODO.md`.

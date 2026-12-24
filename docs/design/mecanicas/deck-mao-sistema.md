@@ -20,7 +20,7 @@ O efeito de cada carta é ortogonal a este sistema: o motor techMagic (ADR-016) 
 **TCG pela CONSTRUÇÃO, não pelo azar.** Pesquisa (Magic/Pokémon vs Hearthstone/Marvel Snap): o gênero moveu-se de "variância de compra" (mana screw/flood, frustração) para **menos sorte, mais decisão**. O GusWorld leva isso ao limite, porque o pillar é *"vence por lógica/otimização, não por sorte"* + *"natureza é matemática rígida, não caos"* + motor determinístico (conta cada saque de RNG).
 
 - **Sem compra/sorteio em combate.** A MÃO é um conjunto FIXO de cartas que você monta (loadout); todas ficam disponíveis o combate inteiro, limitadas só por **mana/AP** + **recarga/1×-batalha** (especiais seguem o gate `specials_cast_` já existente).
-- A profundidade vem de **o que você traz** (loadout dado o limite de mão) + **em que ordem joga** (curva de mana, combos como Hipotenusa/diversidade do Hayek), NÃO da sorte do saque.
+- A profundidade vem de **o que você traz** (loadout dado o limite de mão) + **em que ordem joga** (curva de mana, combos como Hipotenusa/diversidade do Haineck), NÃO da sorte do saque.
 - **Não há tela de "mão inicial"/mulligan** — o mulligan dos TCGs só existe por causa do sorteio, que não temos.
 
 ---

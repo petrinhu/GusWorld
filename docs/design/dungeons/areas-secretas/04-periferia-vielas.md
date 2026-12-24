@@ -3,7 +3,7 @@
 > Tipo: **labirinto** · Áreas secretas: **5** · Nível: conceito (ver `_INDEX.md`).
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 4 (gimmick: becos/portões/escadas que
-> reconfiguram a rota; refugiados Tesla/Einstein nos cantos, Praça do Compilador; nota de resolução
+> reconfiguram a rota; refugiados Tesla/Zweistein nos cantos, Praça do Compilador; nota de resolução
 > acrescentada em 12/09/2026 nomeia o mecanismo do labirinto inteiro, decisão do líder: **as Sete
 > Pontes de Königsberg**, especificação completa em
 > `docs/design/dungeons/periferia-pontes-de-konigsberg.md`); §9 (cartas Tesla/Newton como chave de
@@ -58,7 +58,7 @@ alcança.
 ## Área secreta C: O sigilo na porta
 
 **Pista:** uma porta lateral tem um grafite discreto, um sigilo simples, que repete um símbolo já
-visto numa barraca de Tesla ou Einstein na Praça: a única porta do labirinto marcada assim.
+visto numa barraca de Tesla ou Zweistein na Praça: a única porta do labirinto marcada assim.
 
 **Como se entra:** reconhecer o símbolo repetido (não decifrá-lo, só notar que se repete) e
 bater/abrir naquela porta específica.
