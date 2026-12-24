@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 #pragma once
 
+#include <gusworld/content/deduction.hpp>
 #include <gusworld/content/scannable_kind.hpp>
 
 #include <map>
@@ -13,6 +14,7 @@ namespace gusworld::content {
 // E1, outside this slice; the rule tests fill it by hand, which GW-05 allows for rule tests.
 struct investigation_catalog {
     std::map<scannable_kind_id, scannable_kind> kinds;
+    std::map<deduction_id, deduction> deductions;
 };
 
 } // namespace gusworld::content

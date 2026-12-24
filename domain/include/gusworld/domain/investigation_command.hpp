@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 #pragma once
 
+#include <gusworld/content/deduction.hpp>
 #include <gusworld/content/scannable_kind.hpp>
 
 #include <variant>
@@ -14,7 +15,14 @@ struct read_object {
     content::scannable_kind_id kind;
 };
 
+// The player gives an answer to a deduction. The command names no target: the answer is the
+// whole question (GW-38).
+struct submit_answer {
+    content::deduction_id deduction;
+    content::answer_id answer;
+};
+
 // A closed set of commands (ADR-028, point 1). Each new command is a new alternative here.
-using investigation_command = std::variant<read_object>;
+using investigation_command = std::variant<read_object, submit_answer>;
 
 } // namespace gusworld::domain

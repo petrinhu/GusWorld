@@ -189,7 +189,8 @@ endif()
 add_executable(gusworld_domain_tests
   harness/main.cpp
   domain/test_investigation_read_object.cpp
-  domain/test_investigation_clue_record.cpp)
+  domain/test_investigation_clue_record.cpp
+  domain/test_investigation_deduction.cpp)
 target_link_libraries(gusworld_domain_tests PRIVATE gusworld_test_harness gusworld_domain)
 gusworld_apply_compile_options(gusworld_domain_tests)
 

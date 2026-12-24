@@ -36,6 +36,23 @@ transition_result handle(investigation_state state, const read_object &command,
     return result;
 }
 
+transition_result handle(investigation_state state, const submit_answer &command,
+                         const content::investigation_catalog &catalog) {
+    const auto found = catalog.deductions.find(command.deduction);
+    if (found == catalog.deductions.end()) {
+        return refuse(std::move(state), refusal_reason::unknown_deduction);
+    }
+    if (state.solved_deductions.contains(command.deduction)) {
+        return refuse(std::move(state), refusal_reason::deduction_already_solved);
+    }
+    // A wrong answer changes nothing and names nothing: the same event for any wrong answer.
+    if (found->second.correct_answer != command.answer) {
+        return {std::move(state), {answer_rejected{command.deduction}}};
+    }
+    state.solved_deductions.insert(command.deduction);
+    return {std::move(state), {deduction_solved{command.deduction}}};
+}
+
 } // namespace
 
 transition_result apply_command(investigation_state state, const investigation_command &command,

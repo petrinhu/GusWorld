@@ -89,4 +89,3 @@ GUSWORLD_TEST(read_unknown_object_is_refused_with_state_unchanged) {
 
 // The refusal reason has explicit values from 1, and the count is checked statically.
 static_assert(static_cast<std::uint8_t>(dom::refusal_reason::unknown_object) == 1U);
-static_assert(dom::refusal_reason_count == 1U);

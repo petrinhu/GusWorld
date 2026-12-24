@@ -16,9 +16,11 @@ namespace gusworld::domain {
 // point 7). A refusal is an event, and it carries an id, never a text (GW-39).
 enum class refusal_reason : std::uint8_t {
     unknown_object = 1,
+    unknown_deduction = 2,
+    deduction_already_solved = 3,
 };
 
-inline constexpr std::size_t refusal_reason_count = 1;
+inline constexpr std::size_t refusal_reason_count = 3;
 
 // The scan shows what the catalog declares for the kind: interactive, silhouette and state.
 struct object_observed {
@@ -26,18 +28,35 @@ struct object_observed {
     bool interactive{false};
     content::silhouette_id silhouette;
     content::object_state_id state;
+    friend bool operator==(const object_observed &, const object_observed &) = default;
 };
 
 // A refused command leaves the state as it was, and this event says why.
 struct command_refused {
     refusal_reason reason{refusal_reason::unknown_object};
+    friend bool operator==(const command_refused &, const command_refused &) = default;
 };
 
 // The first reading of a kind with clues adds one line to the record.
 struct clue_recorded {
     content::scannable_kind_id source;
+    friend bool operator==(const clue_recorded &, const clue_recorded &) = default;
 };
 
-using investigation_event = std::variant<object_observed, command_refused, clue_recorded>;
+// The right answer solves the deduction, and the deduction is now marked as solved.
+struct deduction_solved {
+    content::deduction_id deduction;
+    friend bool operator==(const deduction_solved &, const deduction_solved &) = default;
+};
+
+// A wrong answer carries no hint: the event names the deduction and nothing about the answer
+// (GW-38).
+struct answer_rejected {
+    content::deduction_id deduction;
+    friend bool operator==(const answer_rejected &, const answer_rejected &) = default;
+};
+
+using investigation_event = std::variant<object_observed, command_refused, clue_recorded,
+                                         deduction_solved, answer_rejected>;
 
 } // namespace gusworld::domain
