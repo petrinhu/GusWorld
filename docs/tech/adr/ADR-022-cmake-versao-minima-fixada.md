@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Status** | Accepted |
-| **Data** | 2026-10-11 |
+| **Data** | 2026-10-11 (exceção do gerador no Windows: 2026-12-24) |
 | **Decisor** | petrinhu (líder supremo) |
 | **Reversibilidade** | Two-way door quanto à ferramenta (nenhum código de jogo existe ainda para migrar); one-way door de fato quanto ao piso de versão, uma vez que o primeiro `CMakeLists.txt` for commitado e a matriz de CI (GW-09, GW-20) passar a depender dele. |
 
@@ -73,14 +73,12 @@ continuaria rodando, logo é ferramenta, não dependência.
 ## O piso ainda não é exercitado por nada na árvore, e isso é dito aqui de propósito
 
 **Nenhum arquivo de CMake do GusWorld usa hoje recurso que precise de 4.1.**
-A exigência vem inteira do framework, e o framework entra na árvore **quando a
-camada `present/` nascer**, não agora (decisão do líder de 11/10/2026, que
-escolheu adiar o submódulo; o [ADR-023](ADR-023-glintfx-submodulo-git-pinado.md)
-continua valendo integralmente quanto ao **mecanismo**: submódulo git pinado em
-`framework/GlintFx`, embutido no executável do jogo desde a decisão do líder de
-23/12/2026. O que o líder decidiu em 11/10/2026 foi o **momento**, não o
-mecanismo; esse momento tem um ponto aberto, registrado no ADR-023: o cabeçalho
-do sorteio chega às regras antes de `present/`).
+A exigência vem inteira do framework, e o framework entra na árvore **já na
+primeira fatia de regras** (decisão do líder de 24/12/2026, registrada no
+[ADR-023](ADR-023-glintfx-submodulo-git-pinado.md)), só com o cabeçalho do
+sorteio visível às regras e com a tela desligada. O mecanismo é o do ADR-023:
+submódulo git pinado em `framework/GlintFx`, embutido no executável do jogo
+desde a decisão do líder de 23/12/2026.
 
 O 4.1 é, portanto, uma **declaração antecipada**, deliberada, e não uma
 restrição que o código atual comprove. As duas razões de adotá-la agora, em vez
@@ -101,18 +99,28 @@ quem joga recebe binário, não árvore de fonte). Para o GlintFx, que é biblio
 consumível, o mesmo custo é bem maior, e ele o paga porque `cmake_pkg_config()`
 o obriga.
 
-## Gerador: Ninja nas CINCO plataformas, Windows incluído
+## Gerador: Ninja como ferramenta única, com exceção provisória no Windows
 
-**O GusWorld usa Ninja como gerador do CMake, `-G Ninja`, nas cinco plataformas
-obrigatórias, sem exceção, Windows incluído.** Decisão do líder de 25/08/2026.
+**O GusWorld usa Ninja como gerador do CMake, `-G Ninja`, como ferramenta única
+de montagem das cinco plataformas obrigatórias.** Decisão do líder de
+25/08/2026.
 
-**Razão dele, registrada porque decide a forma do script de CI: um gerador só é
-um comportamento só.** O mesmo comando de configuração
-(`cmake -S . -B <dir> -G Ninja ...`) e o mesmo comando de build
-(`cmake --build <dir>`) funcionam em qualquer entrada da matriz, Linux ou
-Windows. O script local que espelha o CI (item `C7`, GW-19) não precisa de dois
-caminhos: um `if` de plataforma a menos, e uma ferramenta de paralelismo só para
-entender.
+**Exceção provisória, só no Windows:** até a missão de abertura passar, o job
+Windows monta com o gerador do Visual Studio, o padrão do CMake no runner;
+depois disso, o Windows volta ao Ninja, e as cinco plataformas voltam à
+ferramenta única. Decisão do líder de 24/12/2026 (`docs/decisoes-do-lider.md`,
+linha 4457). A missão de abertura e o aceite dela estão na decisão do líder de
+07/12/2026 sobre a primeira fatia jogável (`docs/decisoes-do-lider.md`,
+linha 32). Enquanto a exceção durar, as quatro entradas Linux seguem com Ninja.
+
+**Razão da ferramenta única, do líder, registrada porque decide a forma do
+script de CI: um gerador só é um comportamento só.** Com Ninja nas cinco, o
+mesmo comando de configuração (`cmake -S . -B <dir> -G Ninja ...`) e o mesmo
+comando de build (`cmake --build <dir>`) funcionam em qualquer entrada da
+matriz, Linux ou Windows. O script local que espelha o CI (item `C7`, GW-19)
+não precisa de dois caminhos: um `if` de plataforma a menos, e uma ferramenta
+de paralelismo só para entender. É a esse estado que o Windows volta quando a
+exceção acabar.
 
 **Sem piso de versão fixado para o Ninja, por escolha explícita do líder.**
 Medição feita mesmo assim, por prudência, sem virar portão: nesta máquina
@@ -120,13 +128,14 @@ Medição feita mesmo assim, por prudência, sem virar portão: nesta máquina
 versão foi encontrado. Se uma fatia futura encontrar um, o achado é reportado ao
 líder, e não vira piso fixado por conta própria.
 
-**Divergência declarada, não escondida, do próprio job Windows do GlintFx:** o
-job `windows` do GlintFx **não** passa `-G Ninja`, e deixa o CMake escolher o
-gerador do MSVC. O GusWorld faz diferente, conscientemente: Ninja também no
-Windows. Quem comparar os dois CIs vai notar a diferença, e ela é intencional,
-não descuido de quem copiou o padrão do framework sem olhar. Isso não quebra
-nada entre os dois repositórios, porque o gerador é propriedade da árvore de
-build de quem o invoca, não do que está sendo compilado.
+**O job Windows do GlintFx, comparado ao nosso:** o job `windows` do GlintFx
+**não** passa `-G Ninja`, e deixa o CMake escolher o gerador do MSVC. Durante a
+exceção provisória, o job Windows do GusWorld faz o mesmo. Quando ela acabar, o
+GusWorld volta a fazer diferente, conscientemente: Ninja também no Windows. A
+diferença que então aparece entre os dois CIs é intencional, não descuido de
+quem copiou o padrão do framework sem olhar. Nos dois casos, nada quebra entre os
+dois repositórios, porque o gerador é propriedade da árvore de build de quem o
+invoca, não do que está sendo compilado.
 
 ## Alternativas consideradas
 
@@ -167,10 +176,11 @@ própria acima, que nomeia esse custo em vez de escondê-lo).
 - Alinhamento com o GlintFx elimina um segundo piso de versão para rastrear.
 - As quatro entradas Linux não exigem repositório de terceiro nem tarball
   externo: o `dnf`/`apt`/`pacman` de cada uma já entrega acima do piso.
-- Ninja como gerador único simplifica o script de CI: um só comando de build e
-  uma só ferramenta de paralelismo, em vez de depender do gerador padrão de cada
-  plataforma (Makefiles no Linux, Visual Studio no Windows), com comportamento
-  de paralelismo e saída diferentes.
+- Ninja como gerador único, nas quatro entradas Linux e, depois da exceção
+  provisória, também no Windows, simplifica o script de CI: um só comando de
+  build e uma só ferramenta de paralelismo, em vez de depender do gerador padrão
+  de cada plataforma (Makefiles no Linux, Visual Studio no Windows), com
+  comportamento de paralelismo e saída diferentes.
 
 **Negativas, aceitas como custo:**
 
@@ -182,14 +192,21 @@ própria acima, que nomeia esse custo em vez de escondê-lo).
 - Arch e CachyOS são rolling release: os números medidos (4.4.2 nos dois) são
   fotografia de 27/08/2026, não garantia permanente. Isso não ameaça o piso
   (eles só tendem a subir), mas fica registrado como natureza do alvo.
+- Enquanto durar a exceção provisória do Windows, a matriz monta com dois
+  geradores. O do Visual Studio é multiconfiguração, e por isso o CI carrega um
+  caminho só do Windows: `tools/ci/env/windows.sh` exporta `CMAKE_CONFIG_TYPE`,
+  e os passos de build e de teste do `build.yml` passam essa configuração
+  (`--config` e `-C`) só quando ela existe. Esse caminho fica até o Windows
+  voltar ao Ninja.
 
 ## Riscos / pontos de atenção
 
-- **O piso declarado não é exercitado por teste nenhum até a camada `present/`
-  nascer.** Enquanto isso, nada no projeto falharia se um CMake abaixo de 4.1
-  rodasse: a declaração é uma promessa, não um portão provado. Quando o
-  submódulo entrar (ADR-023), ela passa a ser verificada pelo próprio configure,
-  e é esse o momento em que o número vira restrição medida.
+- **O piso declarado não é exercitado por teste nenhum até o submódulo entrar
+  na árvore, já na primeira fatia de regras.** Enquanto isso, nada no projeto
+  falharia se um CMake abaixo de 4.1 rodasse: a declaração é uma promessa, não
+  um portão provado. Quando o submódulo entrar (ADR-023), ela passa a ser
+  verificada pelo próprio configure, e é esse o momento em que o número vira
+  restrição medida.
 - Se o GlintFx subir o próprio `cmake_minimum_required` outra vez, o GusWorld
   precisa acompanhar, porque a fronteira da LEI ZERO obriga o jogo a compilar
   contra o commit pinado do framework. Este ADR é o lugar onde isso se registra,
@@ -218,3 +235,5 @@ LEI ZERO não deixa essa reconciliação ser unilateral.
 - `../../../../GlintFx/CMakeLists.txt` linha 33 (a exigência de `VERSION 4.1`, origem deste piso)
 - `../../../../GlintFx/.github/workflows/ci.yml` (as medições de CMake por distro, e o precedente de imagem `:latest` por plataforma)
 - `../../../../GlintFx/tools/ci/windows/prep.ps1` (o padrão de instalação de CMake no runner Windows)
+
+**Última revisão:** 24/12/2026, decisões do líder: o Windows monta com o gerador do Visual Studio até a missão de abertura passar, e depois volta ao Ninja; e o GlintFx entra na árvore já na primeira fatia de regras, só com o cabeçalho do sorteio visível às regras.

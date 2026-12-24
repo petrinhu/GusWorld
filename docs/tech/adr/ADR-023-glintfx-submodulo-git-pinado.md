@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| **Status** | Accepted (decisão do líder, 25/08/2026, quanto ao submódulo e ao caminho; decisão do líder de 23/12/2026 quanto ao vínculo: o GlintFx vai dentro do executável do jogo) |
-| **Data** | 2026-08-25 (vínculo: 2026-12-23) |
+| **Status** | Accepted (decisão do líder, 25/08/2026, quanto ao submódulo e ao caminho; decisão do líder de 23/12/2026 quanto ao vínculo: o GlintFx vai dentro do executável do jogo; decisão do líder de 24/12/2026 quanto ao momento: o submódulo entra já na primeira fatia de regras) |
+| **Data** | 2026-08-25 (vínculo: 2026-12-23; momento: 2026-12-24) |
 | **Decisor** | petrinhu (líder supremo) |
 | **Reversibilidade** | Two-way door quanto ao mecanismo de consumo (submódulo, `FetchContent`, vendorizado) e quanto ao modo de vínculo (embutido ou arquivo à parte): os dois são opções do `CMakeLists.txt`, reversíveis sem retrabalhar lógica de jogo, e nenhum código de jogo hoje depende de nenhum dos dois. |
 
@@ -48,14 +48,14 @@ avançar para um commit novo do GlintFx é um commit próprio no GusWorld
 (`git submodule update --remote` seguido de `git add framework/GlintFx`),
 revisável e reversível como qualquer outro.
 
-**Quando o submódulo entra na árvore:** a decisão do líder de 11/10/2026 é
-que entre quando a camada `present/` nascer, não na fundação de build. Hoje
-`present/` tem só o marcador da espinha, desligado por padrão, e a camada não
-nasceu. **Ponto aberto, do líder:** o cabeçalho do gerador de sorteio, o único
-do GlintFx que as regras podem incluir (lista fechada da GW-17), chega às
-regras antes de `present/`, no `D2` e no `MA3` do `TODO.md`, e como ele entra
-na árvore nesse intervalo ainda não está decidido (INBOX do `TODO.md`,
-23/12/2026).
+**Quando o submódulo entra na árvore:** já na primeira fatia de regras, sem
+esperar a camada `present/` (decisão do líder de 24/12/2026,
+`docs/decisoes-do-lider.md`, linha 4454). Das regras, só o cabeçalho do gerador
+de sorteio fica visível: é o único do GlintFx que a lista fechada da GW-17
+libera às regras, e elas o usam no `D2` e no `MA3` do `TODO.md`. A trava das
+camadas da GW-17 (`tools/ci/check_layers.py`) confere que nada mais do GlintFx
+chega às regras. A tela segue desligada: `present/` tem só o marcador da
+espinha, desligado por padrão, e a camada não nasceu (GW-06).
 
 ## Por que reprodutibilidade exata, dita sem retórica
 
@@ -252,4 +252,4 @@ vice-versa), ou de embutido para arquivo à parte, é reescrever um bloco de
 - `../../../../GlintFx/GODS_LAWS.md` L-19 (biblioteca compartilhada por padrão, superfície pública opaca) e L-22 (a nota de ABI e RTTI sobre exceção atravessando `.so`)
 - `../../../../GlintFx/cmake/GlintfxOptions.cmake` (a opção `BUILD_SHARED_LIBS`) e `../../../../GlintFx/tools/preci.sh` (o pré-CI dele, que também constrói o modo estático)
 
-**Última revisão:** 23/12/2026, decisão do líder (revisão técnica do CTO, ponto 9): o GlintFx vai dentro do executável do jogo.
+**Última revisão:** 24/12/2026, decisão do líder: o submódulo entra na árvore já na primeira fatia de regras, só com o cabeçalho do sorteio visível às regras, a trava das camadas conferindo e a tela desligada. Revisão anterior: 23/12/2026, decisão do líder (revisão técnica do CTO, ponto 9): o GlintFx vai dentro do executável do jogo.

@@ -52,9 +52,10 @@ serviço.
   `cmake_minimum_required(VERSION 4.1)` medido (não suposto) contra as cinco plataformas
   obrigatórias (GW-09, GW-20); o piso vem do que o GlintFx exige de quem o consome, e as quatro
   entradas Linux o atendem pelo próprio gerenciador de pacote, com o Windows pagando um passo
-  de instalação. Ninja como gerador **nas cinco plataformas, Windows incluído** — divergência
-  consciente do próprio job Windows do GlintFx (que usa o gerador padrão do Visual Studio),
-  declarada como consequência, não escondida. Sem piso de versão fixado para o Ninja.
+  de instalação. Ninja como gerador, ferramenta única de montagem das cinco plataformas, com uma
+  exceção provisória decidida pelo líder em 24/12/2026: o Windows monta com o gerador do Visual
+  Studio, o mesmo do job Windows do GlintFx, até a missão de abertura passar, e depois volta ao
+  Ninja. Sem piso de versão fixado para o Ninja.
 - [`ADR-023`](ADR-023-glintfx-submodulo-git-pinado.md) — o GlintFx entra no build como submódulo
   git, pinado num commit específico, em **`framework/GlintFx`** (nome escolhido pelo líder: nem
   `external/`, nem `vendor/` — `vendor` sugeriria fornecedor de terceiro, e o GlintFx é projeto

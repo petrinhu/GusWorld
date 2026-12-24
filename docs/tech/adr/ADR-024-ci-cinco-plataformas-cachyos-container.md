@@ -226,10 +226,10 @@ para nunca acontecer.
 
 ## Cross-refs
 
-- [ADR-022](ADR-022-cmake-versao-minima-fixada.md) (a versão de CMake que cada uma destas imagens precisa entregar, e o gerador Ninja usado em cada compilação; o piso medido ali usa exatamente estas mesmas imagens)
-- [ADR-023](ADR-023-glintfx-submodulo-git-pinado.md) (o submódulo que cada job desta matriz precisa inicializar via `git submodule update --init --recursive` ou checkout recursivo, quando a camada `present/` nascer, e o vínculo embutido no executável do jogo)
+- [ADR-022](ADR-022-cmake-versao-minima-fixada.md) (a versão de CMake que cada uma destas imagens precisa entregar, e o gerador de cada compilação: Ninja, com a exceção provisória do Windows, que monta com o gerador do Visual Studio até a missão de abertura passar; o piso medido ali usa exatamente estas mesmas imagens)
+- [ADR-023](ADR-023-glintfx-submodulo-git-pinado.md) (o submódulo que cada job desta matriz precisa inicializar via `git submodule update --init --recursive` ou checkout recursivo, a partir da primeira fatia de regras, e o vínculo embutido no executável do jogo)
 - `../../../GODS_LAWS.md` GW-09, GW-19 (portão 1, `-Werror`, a razão de testar dois compiladores), GW-20, GW-33
 - `../../../GlintFx/.github/workflows/ci.yml` (o precedente medido, linhas 60-150 e 218 em diante)
 - <https://github.com/CachyOS/docker>, <https://hub.docker.com/r/cachyos/cachyos> (a imagem oficial)
 
-**Última revisão:** 23/12/2026: todas as imagens em `:latest`, pela GW-09 (revisão técnica do CTO, parte 2, B.1), e o GlintFx embutido no executável, pela decisão do líder de 23/12/2026 (ponto 9).
+**Última revisão:** 24/12/2026: o submódulo entra na árvore já na primeira fatia de regras, e o Windows monta com o gerador do Visual Studio até a missão de abertura passar, pelas decisões do líder de 24/12/2026. Revisão anterior: 23/12/2026: todas as imagens em `:latest`, pela GW-09 (revisão técnica do CTO, parte 2, B.1), e o GlintFx embutido no executável, pela decisão do líder de 23/12/2026 (ponto 9).
