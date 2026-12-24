@@ -4327,3 +4327,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Alçapão sob o tapete: achado no Ato 3, na missão.
 - O alçapão do conto do Pyotor é o mesmo.
 - Decidiu: o líder.
+
+### 2026-12-24 08:31 -0300 | Respostas ao acordar: vermelho e luta final
+- Vermelho do dragão: #D13C24 (mock B, "Brasa").
+- Última luta: 13 a 21 rodadas.
+- Retomada entre as duas lutas finais, verbatim: "depende do nivel de dificuldade". Falta definir o que cada nível restaura.
+- Última preparação: coração da floresta.
+- Decidiu: o líder.
