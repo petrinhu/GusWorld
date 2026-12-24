@@ -4511,3 +4511,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Conquistas: o líder quer uma forma de não virar fábrica de medalhas; a forma ainda espera escolha.
 - Aviso do GlintFx (mensagem do bus de 24/12 16:58, com decisão do líder dada lá): o jogo só lê o mapa; rotas, inimigos vencidos e afins ficam no save; mapa com selo que não confere é recusado com aviso.
 - Decidiu: o líder.
+
+### 2026-12-24 17:05 -0300 | Medalhas de luta pedem nível mínimo
+- Verbatim: "opcao um. A conquista fica no algum da máquina e do steam, se jogado por ele".
+- Conquista de vencer luta pede um nível mínimo de dificuldade: save baixado abaixo dele não a ganha; as de história e coleta continuam.
+- A conquista ganha fica no álbum da máquina e, se o jogo for jogado pela Steam, também na Steam.
+- O nível mínimo de cada medalha ainda é proposta a aprovar.
+- Decidiu: o líder.
