@@ -4190,3 +4190,12 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - O hash de 16 é feito a partir do nome do perfil.
 - Há um só arquivo por perfil, `[hash16].gw.sv`, com todos os espaços de save.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 21:52 -0300 | Nome de perfil, letra grande e mini-mapa
+- O jogo recusa nome de perfil repetido.
+- A opção de letra grande dobra o tamanho base.
+- No mini-mapa, só a cobrança saiu; as demais diferenças por dificuldade continuam.
+- Decidiu: o líder.
