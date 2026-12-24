@@ -164,6 +164,7 @@ Vestígios Era 3:
 - **Operárias domésticas reclusas** (mães de cooperativistas mortos, viúvas de batida FIR, vivendo em apartamentos subsidiados). Edilma Alencar é a mais canônica; outras existem em densidade civil. Não-atritáveis; cena curta de saudação em portas entreabertas.
 - **Crianças correndo entre oficinas** com encomendas de ferramenta (cultura local: cada oficina manda criança vizinha buscar parafuso na oficina ao lado; rede social pequena entre mestres). Inácia Berenger ainda manda Cauã, esporadicamente, antes do arco.
 - **Aposentados Era 2 jogando dominó na Praça do Compilador** (3-4 senhores fixos, café-de-neurônio em garrafa térmica). Comentam tudo. Sabem tudo. Não falam de Sterling diretamente.
+- **Fala de ambiente, Ato 2** (aposentado da mesa de dominó, Praça do Compilador, quando a party passa pela mesa; não gera entrada de Diário): "Aquilo de antigamente? Foi Estilhaçamento, rapaz, feito copo no chão! A história bonita é só pra ninguém fazer pergunta. Joga logo, que é sua vez!"
 
 ### NPCs nomeados (3)
 

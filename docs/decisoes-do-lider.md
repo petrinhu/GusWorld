@@ -4491,3 +4491,9 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Fala aprovada: a do aposentado da mesa de dominó, na Praça do Compilador: "Aquilo de antigamente? Foi Estilhaçamento, rapaz, feito copo no chão! A história bonita é só pra ninguém fazer pergunta. Joga logo, que é sua vez!"
 - O nome Transbordamento existe dentro do mundo: personagens podem usá-lo. Sai a frase que dizia o contrário no documento da origem.
 - Decidiu: o líder.
+
+### 2026-12-24 16:22 -0300 | Como se conta a morte de Abel
+- Cena curta e muda: corta no instante e, quando a imagem volta, Abel está no chão; depois a bancada como fica.
+- Os dois irmãos têm figura humana comum na cena.
+- Depois da cena, a presença é só pelos postos: o de Caim em uso, o de Abel parado, sem figura.
+- Decidiu: o líder.
