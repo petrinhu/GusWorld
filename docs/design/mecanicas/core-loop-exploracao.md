@@ -62,7 +62,7 @@ Aproximação física ao nó de combate dentro de um raio de contato dispara a t
 - **Contato (§4):** o "raio de contato" vira um conjunto de células de contato, declarado na parte 1. A escala de metros (§3, ~8m) pertence ao Scan e não entra na detecção.
 - **Cone (§4, §7):** o cone pintado no chão é a apresentação do mesmo conjunto que a lógica consultou. Lógica e apresentação consomem a mesma resposta do mesmo passo; não existem dois cones com formas diferentes.
 - **Consequência:** detecção positiva no overworld dispara o investimento do inimigo (§4); no Gambito, o mesmo evento é a falha do puzzle (`puzzle-gambito.md` §2, reset suave D2).
-- **Forma já usada no Gambito:** `puzzle-gambito.md` §2 e §8 descrevem o cone como uma célula à frente. É caso particular do mesmo contrato (um conjunto de células declarado por tipo), com conjunto de tamanho um, e não do leque do overworld; se o Gambito herda o leque fica em aberto, abaixo. Este contrato o generaliza sem mudar o puzzle.
+- **Forma no Gambito:** `puzzle-gambito.md` §2 e §8 usam o leque (decisão do líder de 24/12/2026). O Gambito consome o mesmo contrato deste documento: um conjunto de células declarado por tipo, aqui na forma de leque. Este contrato cobre o puzzle sem mudar o `puzzle-gambito.md`.
 
 **Caso em diagonal (exposto pela GW-26).** Quando o Gus está em célula diagonal ao inimigo, essa célula é perguntada como qualquer outra célula do conjunto, e a resposta continua booleana. O fato de o Gus ter chegado por movimento diagonal não muda a pergunta.
 
