@@ -4182,3 +4182,11 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 21:42 -0300 | Nome dos arquivos de save
 - Verbatim: "os arquivos de save terão extensão [user hash16].gw.sv". O nome do arquivo leva um hash de 16 do usuário antes de `.gw.sv`.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 21:45 -0300 | Hash do nome do save e um arquivo por perfil
+- O hash de 16 é feito a partir do nome do perfil.
+- Há um só arquivo por perfil, `[hash16].gw.sv`, com todos os espaços de save.
+- Decidiu: o líder.
