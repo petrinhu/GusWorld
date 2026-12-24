@@ -4259,3 +4259,17 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Porta: mão dupla (T1 se revê no MA4).
 - Custo de reverter: poucos arquivos novos em content/, domain/ e tests/.
 - Decidiu: Caetano (CTO)
+
+### 2026-12-24 07:25 -0300 | Respostas ao acordar: conquistas, catedrais, final e save
+- Níveis das 144 conquistas: 70 bronze, 34 prata, 34 ouro, 1 platina, 5 diamante.
+- Entram as 31 conquistas recomendadas.
+- Aceitar a oferta de baixar para o Fácil conta como luta pulada.
+- Fechar o jogo no meio da luta para não registrar a queda: furo aceito.
+- Catedrais: oito (cinco conhecidas, a Submersa e duas perdidas).
+- Catedral Submersa e "Catedral-Mãe submersa": dois edifícios distintos.
+- As cinco falas da morte do Dante, verbatim: "Colocar as falas na cena".
+- Final: a saída escolhida manda; a selagem acompanha.
+- Save: as 3 cópias em arquivos ao lado do principal.
+- Hardcore: destravado por perfil; abre só depois de terminar no Difícil (revê a resposta de 23/12 sobre qualquer dificuldade).
+- Perfil apagado e recriado com o mesmo nome não herda morte nem destravamento.
+- Decidiu: o líder.
