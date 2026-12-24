@@ -4577,3 +4577,9 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Pedir ao GlintFx a opção de ligar o save do Hardcore a um valor de hardware, ou outra forma.
 - Palavras: "Peça a opção de ligar o save do hardcore a algum valor de hardware ou outra forma?"
 - Decidiu: o líder.
+
+### 2026-12-24 18:46 -0300 | Arquivo de áreas: git e limites
+- `*.gw.schema binary` no .gitattributes, sem LFS (decisão registrada para a GW-15).
+- Aceitos os limites do editor: 16 MiB, 4096 áreas, nome até 128 bytes.
+- Decidiu: o líder.
+- A ratificar (CTO): aceitar a especificação; o jogo não ganha leitor de .gw.schema (o validador lê a fonte em texto); o gerador é ferramenta de build em Python; o arquivo nunca vai no pacote do jogador e segue a licença reservada dos assets.
