@@ -4199,3 +4199,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - A opção de letra grande dobra o tamanho base.
 - No mini-mapa, só a cobrança saiu; as demais diferenças por dificuldade continuam.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 22:02 -0300 | Valores, doações, marca e advogado
+- Valores pagos e teto anual ficam fora do repositório até o dia da demonstração; com o botão de doação publica-se o total anual por categoria.
+- Doações vão primeiro para os custos recorrentes (ferramentas de geração e site); a sobra vai para o próximo custo único.
+- Marca, verbatim: "depois resolvo".
+- Advogado, verbatim: "esqueça isso".
+- Decidiu: o líder.
