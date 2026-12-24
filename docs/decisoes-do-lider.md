@@ -4563,3 +4563,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - O texto principal do enredo é reescrito com o que já foi decidido, o que falta fica marcado como aberto, e o texto volta ao líder para aprovação.
 - As escolhas técnicas do combate (escolha da ação, mira, carta atrasada e regras da torre) estão ratificadas.
 - Decidiu: o líder.
+
+### 2026-12-24 18:05 -0300 | Compilação da história antiga e aviso do guarda de testes
+- A compilação da história antiga fica como está no texto; o mistério se mantém.
+- O aviso do guarda de testes continua usando o pedaço interno do plugin; se o plugin mudar, o teste acusa.
+- Decidiu: o líder.
