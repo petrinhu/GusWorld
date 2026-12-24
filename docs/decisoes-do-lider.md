@@ -4593,3 +4593,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Na captura do Dante, Bento faz o ritual sem o corpo, quando chega a notícia da morte.
 - As porcentagens de conhecimento abrem as saídas: Bronze sempre; Prata com 50%; Ouro com 75%. A saída escolhida decide o final.
 - Decidiu: o líder.
+
+### 2026-12-24 19:06 -0300 | Arquivo de áreas: teto de valores
+- Aceito o teto de 262144 valores no arquivo.
+- Decidiu: o líder.
+- A ratificar (CTO): aceitar a revisão 599ce0c da especificação, com a lista de caracteres recusados no nome de área.
