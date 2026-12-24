@@ -4407,3 +4407,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 5. Registrar neste arquivo, com data e hora: dúvida, as 10 com fontes, escolha, o que ficou de fora e o que muda se o líder reverter. Marcar "a ratificar".
 6. Executar por agente especialista e conferir rodando, não só lendo. Se a solução completa mudar escopo, arquitetura ou design, a dúvida deixou de ser só técnica: voltar ao passo 1.
 - Decidiu: o líder.
+
+### 2026-12-24 11:56 -0300 | Fechamento da onda 8 e autorização de entrega
+- Autorização do líder, verbatim: "autorizo push/merge/tag".
+- AUD6-01: a conferência do gancho de commit passa a rodar sozinha na máquina; depois fecha a onda 8, junta na main e marca v0.0.0.3.
+- Decidiu: o líder.
