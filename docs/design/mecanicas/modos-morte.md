@@ -39,13 +39,15 @@ A dificuldade é escolhida na criação do save, e o jogo nunca a muda sozinho (
 
 **Aviso #1 — texto inline, sempre visível enquanto o jogador navega as opções** (legenda fixa abaixo da lista de dificuldades, mesmo padrão visual de legenda da tela de título):
 
-> *"Essa escolha vale pra sempre nesse jogo salvo. Depois de começar, não dá pra trocar de dificuldade aqui — só criando um save novo."*
+> *"Depois de começar, você pode baixar a dificuldade quantas vezes quiser, mas nunca subir."*
 
 **Aviso #2 — splash de confirmar/cancelar**, disparado ao selecionar uma dificuldade (ANTES de criar o save de fato). Reusa o componente `.confirm-pill`/`.confirm-title` já estabelecido (mesma família visual do "comecar novo jogo?" do `title_menu.hpp` e do "sobrescrever save?" do `save_load_menu.hpp`) — variante **informativa**, não `danger` (não é uma ação destrutiva, é uma decisão positiva):
 
 > **Título:** "Confirmar dificuldade: [Médio]"
 > **Corpo:** "Depois, dá pra baixar a dificuldade, mas nunca subir. Se baixar, este save deixa de ganhar algumas conquistas."
 > **Botões:** `[Confirmar]` `[Cancelar]`
+
+Quando a escolha é **Fácil**, o corpo do aviso #2 é outro (o título e os botões ficam como acima): "O Fácil é a dificuldade mais baixa: ela não muda neste save. Algumas conquistas não acontecem no Fácil."
 
 `Cancelar` volta pra tela de seleção (não pra tela de título). `Confirmar` grava a dificuldade escolhida no `SaveData` novo (§3.2) e prossegue pro jogo.
 
@@ -57,8 +59,6 @@ A dificuldade é escolhida na criação do save, e o jogo nunca a muda sozinho (
 > **Botões:** `[Baixar]` `[Cancelar]`, com o foco em `Cancelar`
 
 O corpo do aviso #2 e o aviso de baixar, com a linha a mais ao sair do Difícil, são os textos aprovados pelo líder em 24/12/2026 (`docs/decisoes-do-lider.md`, entrada "Dificuldade mínima das conquistas de luta e textos de aviso"). A linha a mais acompanha o §2.3b: o save que sai do Difícil antes do fim não destrava o Hardcore. A variante visual do aviso de baixar, informativa ou de perigo, ainda não foi decidida.
-
-**Pendente do líder (GW-13):** a copy aprovada do aviso #1 diz que a dificuldade não muda depois de começar, e a regra acima deixa o jogador baixá-la; o texto novo do aviso #1 espera a aprovação do líder (decisão do líder de 24/12/2026, 16:45). O corpo aprovado do aviso #2 diz que dá pra baixar depois, mas o Fácil já é a dificuldade mais baixa, e quem o escolhe fica sem as conquistas de dificuldade mínima Médio (`conquistas.md` §5.12): o corpo do aviso #2 no Fácil também espera o líder.
 
 **Descrições curtas por opção** (texto de apoio na própria lista, uma linha por modo — proposta de copy, `narrative-designer`/líder pode polir depois):
 

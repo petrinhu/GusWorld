@@ -273,11 +273,11 @@ Aceitar a oferta do Fácil conta como **luta pulada**, não como luta vencida (2
 
 ### 5.12 Conquistas de vencer luta (24/12)
 
-A conquista de vencer luta pede uma **dificuldade mínima** do jogo salvo (24/12, entradas "Medalhas de luta pedem nível mínimo" e "Dificuldade mínima das conquistas de luta e textos de aviso"). Conta a dificuldade do jogo salvo no instante da vitória, que, como ela nunca sobe, é a mais baixa usada até ali (§5.8): o jogo salvo abaixo do mínimo não a ganha, tenha começado nessa dificuldade ou baixado até ela. As conquistas de história e as de coleta continuam valendo depois de baixar. A conquista ganha antes de baixar continua no álbum da máquina e, jogando pela Steam, na Steam (§5.4).
+A conquista de vencer luta pede uma **dificuldade mínima** do jogo salvo, salvo a nº 12, que não pede nenhuma (24/12, entradas "Medalhas de luta pedem nível mínimo", "Dificuldade mínima das conquistas de luta e textos de aviso" e "Primeiro aviso, aviso no Fácil e conquistas sem lista"). Conta a dificuldade do jogo salvo no instante da vitória, que, como ela nunca sobe, é a mais baixa usada até ali (§5.8): o jogo salvo abaixo do mínimo não a ganha, tenha começado nessa dificuldade ou baixado até ela. As conquistas de história e as de coleta continuam valendo depois de baixar. A conquista ganha antes de baixar continua no álbum da máquina e, jogando pela Steam, na Steam (§5.4).
 
-- **Médio**, para as de vencer luta grande: nº 37, 38, 41, 42, 43, 46 e 53.
+- **Médio**, para as de vencer luta grande: nº 37, 38, 41, 42, 43, 46 e 53. Também para a nº 45 (vencer um inimigo de elite com vitória rápida) e a nº 58 (atravessar uma masmorra só de batalhas): nesta, a dificuldade vale para todas as lutas da masmorra.
+- **Nenhuma**, para a nº 12 (vencer a primeira luta), que é marco da história e não pede dificuldade mínima.
 - **Fácil**, para a de aprender a trocar as cartas da mão e a de variar o grupo: nº 44 e 87. Como o Fácil é a dificuldade mais baixa, as duas acontecem em qualquer dificuldade, e a luta pulada pela oferta do Fácil não conta para elas (§5.11).
-- **Proposta: Médio, a ratificar pelo líder:** nº 45 e 58. A entrada que decidiu os mínimos não cita números, e as duas não estão na lista de conquistas de vencer a luta da §5.11: a 45 é uma vitória rápida contra inimigo de elite, e a 58 é uma dungeon de batalhas seguidas, não uma luta só.
 
 ---
 
@@ -310,7 +310,7 @@ Decisões do líder de 23/12/2026: os lotes 1 a 4 entram como sugerido (13:07), 
 | nº | Nome | Nível | Escondida | Como se ganha | Observação |
 |---|---|---|---|---|---|
 | 11 | Olá, Mundo | bronze | não | a primeira dedução que funciona, ainda no quarto | marca no primeiro passo da abertura |
-| 12 | Primeira Compilação | bronze | não | vencer a primeira luta | |
+| 12 | Primeira Compilação | bronze | não | vencer a primeira luta | não pede dificuldade mínima (§5.12) |
 | 13 | Dupla | bronze | sim | o primeiro companheiro entra no grupo | |
 | 14 | Sintonia Fina | bronze | sim | juntar as cinco peças do rádio e ligá-lo | `radio-padre-landell.md` |
 | 15 | Primeira Voz | bronze | sim | receber a primeira carta especial de um mestre | |
@@ -356,7 +356,7 @@ Premiam o que o jogo quer ensinar: ler, planejar, combinar.
 | 42 | Generalista | prata | não | vencer um chefe com cinco cartas comuns de cinco famílias diferentes | lê a mão no começo da luta; dificuldade mínima: Médio (§5.12) |
 | 43 | Só o Básico | ouro | não | vencer um mini-chefe sem carta especial equipada | a dificuldade real pede simulação; dificuldade mínima: Médio (§5.12) |
 | 44 | Troca de Plano | bronze | não | trocar a mão no meio de uma luta e vencer | dificuldade mínima: Fácil (§5.12) |
-| 45 | Compilação Limpa | prata | não | ganhar o rótulo de vitória rápida contra um inimigo de elite | o corte do que é rápido vem do balanceamento e conta turnos, não relógio (`battle-screen.md` §3.1); dificuldade mínima proposta: Médio, a ratificar pelo líder (§5.12) |
+| 45 | Compilação Limpa | prata | não | ganhar o rótulo de vitória rápida contra um inimigo de elite | o corte do que é rápido vem do balanceamento e conta turnos, não relógio (`battle-screen.md` §3.1); dificuldade mínima: Médio (§5.12) |
 | 46 | Passiva no Bolso | prata | não | vencer um chefe com uma especial passiva no espaço de especial | pode influenciar a medição, no teste com jogadores, de quem equipa passiva por vontade própria; dificuldade mínima: Médio (§5.12) |
 | 47 | Rota Pensada | prata | não | cumprir no prazo uma missão com relógio passando por um atalho que você mesmo abriu | continua possível com o modo sem pressa: fora da luta o relógio corre e o prazo de cada dificuldade não muda (`missoes-cronometradas.md`) |
 
@@ -376,7 +376,7 @@ Nenhuma pede repetir luta.
 | 55 | Todas as Portas | ouro | sim | achar todos os lugares secretos do mundo e todas as áreas secretas das dungeons | diz "todos" e "todas", sem número nem contador (§5.6) |
 | 56 | Mente Quieta | ouro | sim | resolver todos os enigmas do jogo | enigma (§5.7); diz "todos" (§5.6) |
 | 57 | Tudo Compilado | platina | não | ter todas as outras conquistas, menos as de diamante e as presas a data | a única platina (§5.1); §3, pergunta 6 |
-| 58 | Jejum de Remédio | ouro | não | atravessar uma dungeon só de batalhas sem usar item de cura | contador de uso de cura por dungeon; a dificuldade real pede simulação; dificuldade mínima proposta: Médio, a ratificar pelo líder (§5.12) |
+| 58 | Jejum de Remédio | ouro | não | atravessar uma dungeon só de batalhas sem usar item de cura | contador de uso de cura por dungeon; a dificuldade real pede simulação; dificuldade mínima: Médio, para todas as lutas da dungeon (§5.12) |
 
 ### 6.7 Exploração e segredos
 
@@ -453,6 +453,6 @@ Ajudam o jogador a parar, em vez de prender.
 
 ---
 
-**Última revisão:** 24/12/2026: a oferta do Fácil aceita contando como luta pulada (§5.11); a dificuldade que o jogador baixa quantas vezes quiser, nunca sobe e não baixa no save Hardcore (§5.8); a dificuldade mínima das conquistas de vencer luta, Médio para as de luta grande e Fácil para a nº 44 e a nº 87, com a nº 45 e a nº 58 propostas no Médio, a ratificar (§5.12 e as linhas delas na §6); e a conquista ganha no álbum da máquina e no jogo salvo e, jogando pela Steam, também na Steam (§0, §5.4), pelas decisões do líder de 24/12/2026; as perguntas abertas da §3 numeradas de 1 a 9.
+**Última revisão:** 24/12/2026: a oferta do Fácil aceita contando como luta pulada (§5.11); a dificuldade que o jogador baixa quantas vezes quiser, nunca sobe e não baixa no save Hardcore (§5.8); a dificuldade mínima das conquistas de vencer luta, Médio para as de luta grande e Fácil para a nº 44 e a nº 87, com a nº 45 e a nº 58 no Médio, a nº 58 valendo para todas as lutas da masmorra, e a nº 12 sem mínimo (§5.12 e as linhas delas na §6); e a conquista ganha no álbum da máquina e no jogo salvo e, jogando pela Steam, também na Steam (§0, §5.4), pelas decisões do líder de 24/12/2026; as perguntas abertas da §3 numeradas de 1 a 9.
 
 **Revisão anterior:** 23/12/2026: regras do catálogo (§5) e catálogo aprovado (§6); as sete do corpus com nível, gatilho e marca de escondida (§1, §2); perguntas abertas (§3), pelas decisões do líder de 23/12/2026 sobre conquistas.

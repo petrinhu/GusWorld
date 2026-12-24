@@ -4549,3 +4549,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - A conquista do inimigo de elite e a da masmorra inteira pedem Médio; na masmorra a dificuldade vale para todas as lutas dela.
 - A conquista de vencer a primeira luta não pede dificuldade mínima.
 - Decidiu: o líder.
+
+### 2026-12-24 17:50 -0300 | Diagonal, grupo final, carta escondida e troca de alvo
+- Na diagonal exata o boneco mantém o lado para onde já olhava, e o cone de visão segue o desenho.
+- Na luta final o jogador escolhe os quatro companheiros que vão com o Gus.
+- Carta inimiga de efeito atrasado escondido: "Depende do nível de dificuldade" (falta dizer em quais).
+- A carta que força a troca de alvo tira o alvo atual do novo sorteio.
+- Decidiu: o líder.
