@@ -4475,3 +4475,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Verbatim: "Vista do gus: use como está".
 - As vistas de costas e de lado não são refeitas; a demonstração pública sai com elas como estão. Substitui a escolha de refazer antes da demonstração, registrada mais cedo no mesmo dia.
 - Decidiu: o líder.
+
+### 2026-12-24 15:54 -0300 | Imagens 3D são geradas pelo líder
+- Verbatim: "Quem vai gerar as imagens 3d sou eu".
+- Nenhum agente gera imagem 3D nem envia pedido à ferramenta de 3D; o que depender de modelo 3D espera o líder entregar.
+- Decidiu: o líder.
