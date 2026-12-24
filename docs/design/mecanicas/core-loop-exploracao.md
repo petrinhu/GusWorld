@@ -74,10 +74,10 @@ Aproximação física ao nó de combate dentro de um raio de contato dispara a t
 
 Com isto fica respondida a parte do jogo da pergunta (1) do `D64`: o jogo espera enxergar um leque de células, orientado pelo cardeal do desenho, consultado por passo de célula. Como a visibilidade e a oclusão são calculadas continua sendo do GlintFx (LEI ZERO); se a consulta da parte 2 ainda não existe no framework, ela vira pedido ao GlintFx pelo bus, sem contorno no jogo.
 
-**Ainda em aberto:**
+**Decisões do líder de 24/12/2026 (`docs/decisoes-do-lider.md`, 17:50 e 17:52), que fecham os dois pontos antes em aberto:**
 
-- **Empate na diagonal pura:** quando o vetor de movimento fica exatamente entre dois cardeais, qual deles o desenho mostra (e, por consequência, para onde o leque aponta). `locomotion.md` não fixa o desempate. Decisão pendente do líder.
-- **Cone do Gambito:** `puzzle-gambito.md` §2 e §8 usam cone de uma célula à frente, que deixa de ser caso particular do leque com diagonais. Se o tabuleiro do Gambito herda o leque ou guarda a forma própria é decisão pendente do líder, junto da pergunta (2) do `D64`.
+- **Diagonal exata:** quando o vetor de movimento fica exatamente entre dois cardeais, o boneco mantém o lado para onde já olhava, e o cone de visão segue o desenho.
+- **Visão do guarda no Gambito:** a visão da patrulha no quebra-cabeça vira leque, como a dos outros inimigos, e não mais o cone de uma célula à frente de `puzzle-gambito.md` §2 e §8. O tabuleiro é conferido para continuar com solução.
 
 ## 5. Gatilho do puzzle Gambito
 
