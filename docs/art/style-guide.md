@@ -126,10 +126,10 @@ Decisão do líder de 23/12/2026: o jogo tem dois vermelhos, cada um com nome e 
 
 | Vermelho | Tom | Papel |
 |---|---|---|
-| Vermelho do dragão | quente, cor de brasa, vizinho do laranja do Gus | a marca do dragão e o dragão dentro do jogo |
+| Vermelho do dragão | `#D13C24`, quente, cor de brasa, vizinho do laranja do Gus | a marca do dragão e o dragão dentro do jogo |
 | Vermelho do erro | frio e rosado: o Anomaly red `#F43F5E` (§4.2) | erro, anomalia, vírus e corrupção, e o laser do vilão |
 
-A marca muda pouco de tom. **Pendência:** o hex do vermelho do dragão ainda não foi escolhido.
+A marca muda pouco de tom. **Hex escolhido pelo líder em 24/12/2026:** o vermelho do dragão é `#D13C24`, do mock B ("Brasa"), entre os três mocks mostrados no Firefox.
 
 ## 5. Lighting bible
 
