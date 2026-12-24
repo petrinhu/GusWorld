@@ -638,7 +638,7 @@ Reporte às 06:00 amanhã.
 **Tipo:** placa de pedra fragmentada, ~40 cm. Cripto-glifo gravado em superfície interna.
 **Autor:** anônimo Neo-Sylvania (linhagem dos mestres da Catedral-Mãe).
 **Data:** ano ~-770 pela estimativa carbônica do suporte; a inscrição é de ~-750, gravada numa placa que já tinha vinte anos quando alguém a escolheu.
-**Onde se encontra:** ⚠️ **GATE OURO.** Catedral perdida (a terceira, a que só o círculo da Mestre Lavínia Sevra conta; descoberta apenas se branching arco Bento concluiu expedição conjunta com sucesso E Knowledge total > 80%). No altar central da catedral, embaixo de tampa de latão antiga.
+**Onde se encontra:** ⚠️ **GATE OURO.** Catedral perdida (uma das duas catedrais perdidas, a que só o círculo da Mestre Lavínia Sevra conta; descoberta apenas se branching arco Bento concluiu expedição conjunta com sucesso E Knowledge total > 80%). No altar central da catedral, embaixo de tampa de latão antiga.
 **Função:** revelação final lore-profunda (coordenadas da Catedral-Mãe); semente para sequel (não resolvido em G1).
 
 **Texto original (em cripto-glifo, transcrição visual):**
