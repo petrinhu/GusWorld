@@ -4295,3 +4295,14 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Pyotor: ficam os dois trechos (circula escondido).
 - Antídotos do Brunus: valiam só antes dos acontecimentos.
 - Decidiu: o líder.
+
+### 2026-12-24 07:58 -0300 | Respostas ao acordar: perfis, leis, arte e tela
+- Perfis do Dante e da Edilma: refazer a medição.
+- Solane: menina (versão do catálogo, 23/12).
+- Buracos da história: resolver agora, um a um.
+- Texto das leis de corte sobre dificuldade e Hardcore: mostrar o texto novo antes; é emenda de lei, só muda com o sim do líder.
+- Geração de arte, verbatim: "Eu faço a partir das imagens 3d do tripo ai. Gus foi assim e ficou lindo!"
+- Telas menores, verbatim: "Colocar as opções mais comuns no menu de configs. As que o computador do jogador não aceita ficam desativadas com fonte mais sombreada. Olhe na web. Solicite isso ao glintfx."
+- Tela de luta em 1920x1080: redesenhar.
+- Cores, verbatim: "Olhe na web. Quero combinações de cores chamativas e bonitas e outras tenebrosas. Avise glintfx para ter essa capacidade."
+- Decidiu: o líder.
