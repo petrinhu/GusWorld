@@ -4334,3 +4334,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Retomada entre as duas lutas finais, verbatim: "depende do nivel de dificuldade". Falta definir o que cada nível restaura.
 - Última preparação: coração da floresta.
 - Decidiu: o líder.
+
+### 2026-12-24 08:54 -0300 | Respostas ao acordar: retomada, fundação, homenagem e selo
+- Retomada entre as duas lutas finais: fácil restaura tudo; médio só a vida; difícil e Hardcore não restauram nada.
+- Data da fundação Atelaiá: empurrada pela Ordem, por orgulho.
+- Homenagem à maçonaria: fica como está, sem nomear a instituição real.
+- Selo da Ordem: o Gus acha um selo mais velho com um quinto instrumento; nada é dito em palavras.
+- Decidiu: o líder.
