@@ -4158,3 +4158,13 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - O sussurro do Patch-Zero ganha par visual tão discreto quanto o som.
 - A vitória sem prêmio ainda entrega o que a história exige.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 21:38 -0300 | Privacidade: quatro itens mantidos
+- O PDF público de apresentação do protagonista fica como está.
+- A pasta de personagens inspirados mantém o nome.
+- A ligação da cena com a conversa fica na ficha do Gus.
+- O item 14 do texto inicial do líder fica como está.
+- Decidiu: o líder.
