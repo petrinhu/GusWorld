@@ -4168,3 +4168,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - A ligação da cena com a conversa fica na ficha do Gus.
 - O item 14 do texto inicial do líder fica como está.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-23 21:41 -0300 | Extensão dos saves
+- Verbatim: "os arquivos de save terão extensão gw.sv". Os arquivos de save usam a extensão `.gw.sv`.
+- Decidiu: o líder.
