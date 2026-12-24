@@ -280,20 +280,20 @@ A cursiva da layer 1 aparece em:
 - **Sticky notes anexos** (texto curto, todo em cursiva)
 - **Esboços** (descrições visuais no estilo de garatuja técnica)
 
-Corpo da entry: **fonte sans-serif clara (ex: Inter)**, no tamanho natural da fonte ou no dobro, nunca menor, espaçamento generoso, alinhamento à esquerda (não justificado, pois justificado quebra leitura cursiva). Pillar 4 + acessibilidade.
+Corpo da entry: **fonte sans-serif clara (ex: Inter)**, no tamanho base (na tela-base de 1920x1080, o dobro do natural da fonte) ou no dobro dele, nunca menor, espaçamento generoso, alinhamento à esquerda (não justificado, pois justificado quebra leitura cursiva). Pillar 4 + acessibilidade.
 
 ### 3.1 Tipografia detalhada
 
 | Elemento | Fonte | Tamanho | Cor | Notas |
 |---|---|---|---|---|
-| Cabeçalho entry (cursiva) | Caligráfica custom 11 anos | natural ou dobro | `#1B2238` | SDF, kerning irregular planejado |
-| Corpo entry (limpo) | Inter ou similar sans-serif | natural ou dobro | `#1B2238` sobre `#E8DDC4` | WCAG AA mínimo |
-| Margens (cursiva) | Caligráfica custom 11 anos | natural ou dobro | `#1B2238` ou `#C03030` | Itálico curto |
-| Sticky notes (cursiva) | Caligráfica custom 11 anos | natural ou dobro | `#1B2238` ou `#C03030` | Sobre fundo colorido do post-it |
-| Aba (cursiva) | Caligráfica custom 11 anos | natural ou dobro | branco/papel | Levemente torto |
-| Hint de input | Inter mono | natural ou dobro | `#1B2238` 70% | Sempre presente no rodapé |
+| Cabeçalho entry (cursiva) | Caligráfica custom 11 anos | base ou dobro | `#1B2238` | SDF, kerning irregular planejado |
+| Corpo entry (limpo) | Inter ou similar sans-serif | base ou dobro | `#1B2238` sobre `#E8DDC4` | WCAG AA mínimo |
+| Margens (cursiva) | Caligráfica custom 11 anos | base ou dobro | `#1B2238` ou `#C03030` | Itálico curto |
+| Sticky notes (cursiva) | Caligráfica custom 11 anos | base ou dobro | `#1B2238` ou `#C03030` | Sobre fundo colorido do post-it |
+| Aba (cursiva) | Caligráfica custom 11 anos | base ou dobro | branco/papel | Levemente torto |
+| Hint de input | Inter mono | base ou dobro | `#1B2238` 70% | Sempre presente no rodapé |
 
-Tamanho (decisão do líder de 23/12/2026; regra geral em `docs/design/pillars.md`, Pilar 4, seção "Acessibilidade"): todo texto do Diário fica no tamanho natural da fonte ou no dobro, nunca menor, e a opção "letra grande" dobra o texto do Diário.
+Tamanho (decisões do líder de 23/12/2026; regra geral em `docs/design/pillars.md`, Pilar 4, seção "Acessibilidade"): na tela-base de 1920x1080, o tamanho base da letra é o dobro do tamanho natural da fonte, e todo texto do Diário fica nesse tamanho base ou no dobro dele, nunca menor; a opção "letra grande" dobra o texto do Diário.
 
 ---
 
@@ -431,7 +431,7 @@ Lista completa de plants/payoffs em [[foreshadow-links]] (130 plants canônicos 
 
 ## 8. Acessibilidade
 
-- **Letra grande:** o texto do Diário fica no tamanho natural da fonte ou no dobro, nunca menor; a opção "letra grande" dobra o texto do Diário, como dobra as falas e o texto de carta. O tamanho da letra é uma das quatro escolhas da tela de proteções da primeira abertura e muda a qualquer hora (decisão do líder de 23/12/2026; regra geral em `docs/design/pillars.md`, Pilar 4, seção "Acessibilidade").
+- **Letra grande:** o texto do Diário fica no tamanho base, o dobro do natural da fonte na tela-base de 1920x1080, ou no dobro dele, nunca menor; a opção "letra grande" dobra o texto do Diário, como dobra as falas e o texto de carta. O tamanho da letra é uma das quatro escolhas da tela de proteções da primeira abertura e muda a qualquer hora (decisões do líder de 23/12/2026; regra geral em `docs/design/pillars.md`, Pilar 4, seção "Acessibilidade").
 - **Cursiva substituível:** opção "**Bloco-letra para anotações**" em opções → toda layer 1 (cabeçalhos, margens, sticky notes) renderiza em sans-serif limpo. Reduz imersão diegética mas garante leitura para dislexia/baixa visão.
 - **Contraste WCAG AA mínimo:** texto sobre papel = 7.1:1 (atende AAA). Sticky notes coloridos têm contraste validado individualmente.
 - **Daltonismo:** sticky notes não dependem só de cor. Cada cor tem forma distinta:
@@ -526,4 +526,4 @@ Resolução suportada: 1280×720 mínimo (caderno renderiza ok em 720p), 1920×1
 
 ---
 
-**Última revisão:** 23/12/2026: página de combo (§2.1.1) pelas decisões do líder de 23/12/2026; tamanho de letra (§3, §3.1 e §8) e par na tela do som do popup (§5) pelas decisões de acessibilidade do líder de 23/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H, UI/UX Spec do Diário. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 23/12/2026: página de combo (§2.1.1) pelas decisões do líder de 23/12/2026; tamanho de letra, com o tamanho base no dobro do natural na tela-base de 1920x1080 (§3, §3.1 e §8), e par na tela do som do popup (§5) pelas decisões de acessibilidade e de letra do líder de 23/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H, UI/UX Spec do Diário. Atualizações exigem aprovação do criador supremo.

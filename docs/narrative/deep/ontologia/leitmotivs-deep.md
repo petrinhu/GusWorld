@@ -16,7 +16,7 @@ Como precedentes externos não-canon, citáveis dentro da bíblia como referênc
 | Cauã "Volt" Berenger (13) | Percussão metálica + sintetizador FM, descarga elétrica crescente | 144 | Mixolídio | 13/16 | Combate Striker: BPM 233 momentâneo (impossível canon sustentado) |
 | Iara "Lumen" Koslov (12) | Sintetizador granular + glitch micro-edit, refração holográfica | 89 | Lídio | 21/16 | Dissimulação: camadas panorâmicas invertidas |
 | Bento "Requiem" Chevalier (14) | Cordas em maior dó + cronômetro mecânico tick a 47 BPM, órgão de tubos analógico | 47 base | Eólio | 3/4 ternário | Tanque: percussão grave dobrada |
-| Linda "Siren" Neumann (12) | Instrumento que canta, em linha melismática, sem voz humana + eco estendido + reverb cavernoso | 55 | Frígio | 8/8 | Crowd Control: harmonias paralelas em terças |
+| Linda "Siren" Neumann (12) | Teremim, em linha melismática, sem voz humana + eco estendido + reverb cavernoso | 55 | Frígio | 8/8 | Crowd Control: harmonias paralelas em terças |
 | Dante "Grid" Alencar (13) | Sax tenor (sincero) / industrial dissonante (revelado) | 89 / 55 | Mixolídio / Lócrio | 4/4 | Leitmotiv duplo canônico (ver abaixo) |
 | Jaci "Proxy" Vanderbist (11) | Vento de selve + flauta de bambu + sintetizador biológico Perlin | 89 | Dórico | 5/8 | Healer: harmônicos suspensos |
 
@@ -33,7 +33,7 @@ Dante recebe o único leitmotiv duplo canônico do elenco. A versão sincera, ou
 | Sterling Locke | Brass corporativo + sintetizador digital limpo, geometria angular | 144 | Lócrio | 4/4 quadrado | Ato 3 Cúpula: brass dobrado + halo Patch-Zero |
 | Patch-Zero | Ruído branco micro-glitch + samples cripto-glíficos invertidos + sub-bass irregular | sem BPM fixo | desconhecido | variável | Escapa quantização musical (anti-padrão canon) |
 | Diretor Cassiano Vorto | Sax tenor noir, handler discreto | 89 | Dórico | 4/4 swing leve | Acolhimento melódico que mascara predação |
-| Sterling Corp coletivo | Sinos industriais + brass fanfare publicitária | 144 | Jônio falso-positivo | 4/4 | Painéis públicos cidade (campanhas Solange Vix) |
+| Sterling Corp coletivo | Sinos industriais + brass fanfare publicitária | 144 | Jônio falso-positivo | 4/4 | Painéis públicos cidade (campanhas Solange Vix); tom do lugar da Cúpula (§4) |
 
 Sterling Locke é o único antagonista cujo BPM coincide com o de Cauã "Volt", paralelismo canônico que estabelece predador adulto e Striker juvenil em frequência rítmica idêntica, sinalizando que Cauã, sem trabalho narrativo de party, seria a peça mais facilmente capturável pela ordem corporativa. O modo lócrio em Sterling é decisão deliberada: o único modo da escala maior estruturalmente instável, evitado por séculos na prática tonal ocidental, marca a falta de fundação ética do antagonista; o compasso 4/4 estritamente quadrado denuncia o capitalismo de compadrio como ordem que finge solidez matemática enquanto erige sua harmonia sobre o intervalo proibido.
 
@@ -52,7 +52,7 @@ Vorto opera em dórico a 89 BPM, mesmo modo e mesmo BPM de Gus e Jaci, produzind
 | 5 | Setor Mirage | Vitrine | Harpa cromática + sintetizador cristalino + reverb amplo | 89 |
 | 6 | Zona do Silêncio | Três Metros | Silêncio pontuado + cordas espaciais raras + sub-bass quase inaudível | 21 |
 | 7 | Selve Sombria, com a Selve Profunda na variação funda | Chuva que Conta | Vento + folhas farfalhantes + flautas Vanderbist; na variação funda, drone profundo + algoritmo Perlin gerando microtons | 34; na variação funda, sem BPM canon |
-| 8 | Catedrais de Silício + Cúpula Sterling | Ar Limpo | Ventilação lisa + tons puros de sistema | a definir |
+| 8 | Catedrais de Silício + Cúpula Sterling | Ar Limpo | Ventilação lisa + tons puros de sistema | 144, no tom da voz pública da Sterling Corp (§3) |
 
 As famílias são as do guia de arte (`docs/art/style-guide.md` §4.5), e o desenho de cada ambiente sonoro (o que soa sempre, o que soa de vez em quando e o silêncio dele) está em `leitmotivs-musicais-detalhados.md` §4. A grade de BPM dos settings registra cinco números recorrentes consecutivos (21, 34, 55, 89, 144), com o BPM 47 das Catedrais Neo-Sylvania como única exceção deliberada, ocupando o teorema dos catetos em frequência cardíaca eclesiástica. A variação funda da floresta, na Selve Profunda, compartilha com Patch-Zero a ausência canônica de BPM fixo, sinalizando que ali a ordem musical do mundo cede ao algoritmo de geração microtonal contínua, e que a fronteira entre setting e anti-padrão se torna ali topologicamente porosa.
 
@@ -74,7 +74,7 @@ A instrumentação canônica é progressiva por era: cordas isoladas em Era 1, c
 
 A partitura GusWorld carrega motivos numéricos recorrentes e motivos cerimoniais fundadores de modo pervasivo e discreto. Os vetores canônicos são quatro.
 
-O primeiro vetor é a sequência recorrente pervasiva. Compassos canônicos do projeto incluem 5/8 (Gus, Jaci), 13/16 (Cauã), 21/16 (Iara) e durações 34 (Selve Sombria BPM) registradas em pauta. Os BPM canônicos cobrem a sequência 21 (Zona do Silêncio), 34 (Selve Sombria), 55 (Linda, GusWorld City, Gus ato 3, Dante revelado), 89 (Gus default, Iara, Jaci, Vorto, Dutos, Mirage), 144 (Cauã, Sterling, Periferia, Sterling Corp). O cordão Underground canônico conta oitenta e nove elos, e o sino Dragon Victory canônico desfere oitenta e nove golpes distribuídos.
+O primeiro vetor é a sequência recorrente pervasiva. Compassos canônicos do projeto incluem 5/8 (Gus, Jaci), 13/16 (Cauã), 21/16 (Iara) e durações 34 (Selve Sombria BPM) registradas em pauta. Os BPM canônicos cobrem a sequência 21 (Zona do Silêncio), 34 (Selve Sombria), 55 (Linda, GusWorld City, Gus ato 3, Dante revelado), 89 (Gus default, Iara, Jaci, Vorto, Dutos, Mirage), 144 (Cauã, Sterling, Periferia, Sterling Corp, Cúpula). O cordão Underground canônico conta oitenta e nove elos, e o sino Dragon Victory canônico desfere oitenta e nove golpes distribuídos.
 
 O segundo vetor é a 47ª proposição harmônica. A sequência canônica terça maior, quarta justa, quinta justa (três, cinco e sete semitons em proporção pitagórica) compõe a abertura cerimonial das Catedrais Neo-Sylvania e a abertura do tema Cantor-de-Pedras da Era 1. A mesma sequência aparece em densidade reduzida em cerimônias da Ordem Recursiva consolidada, marcando harmonicamente a evolução má que o projeto canoniza axiologicamente.
 
@@ -82,4 +82,4 @@ O terceiro vetor é a estrutura três-cinco-sete. Os compassos de abertura da Co
 
 O quarto vetor é o tema Helíaco Vyr, instrumento canônico arcaico ouvido apenas em Catedrais Era 1 submersas, recuperado por piezo amplification, e reaparece pontualmente em climaxes cosmológicos posteriores. É o único tema canônico do projeto cuja audição plena exige condições ambientais específicas (catedral submersa, hidrofone), e cuja transcrição em pauta convencional é considerada impossível canon por escola cerimonial fundadora interna ao projeto.
 
-**Última revisão:** 2026-12-23: aplicadas as decisões de som do líder de 23/12/2026: campanha de meses (§1); tema da Linda num instrumento que canta, sem voz humana (§2); os oito settings alinhados às famílias de cenário do guia de arte, com os nomes dos ambientes sonoros aprovados (§4). Revisão anterior: 2026-05-20. Canônico deep-lore R7 F1-DL.7. Não modificar sem aprovação criador supremo.
+**Última revisão:** 2026-12-23: aplicadas as decisões de som do líder de 23/12/2026: campanha de meses (§1); tema da Linda no teremim, sem voz humana (§2); os oito settings alinhados às famílias de cenário do guia de arte, com os nomes dos ambientes sonoros aprovados e a família 8 no tom da voz pública da Sterling Corp (§3, §4). Revisão anterior: 2026-05-20. Canônico deep-lore R7 F1-DL.7. Não modificar sem aprovação criador supremo.

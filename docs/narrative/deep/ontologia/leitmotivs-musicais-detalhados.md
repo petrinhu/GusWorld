@@ -50,7 +50,7 @@ Detalhe específico canônico: o BPM 47 combinado com a sobreposição dos três
 
 ### Linda "Siren" Neumann, Crowd Control
 
-Tonalidade: **Mi frígio**. Compasso: **8/8** (valor recorrente). BPM: **55**. Instrumentação: um instrumento que canta, em linha melismática solo (canônico: no mundo, Linda usa a própria voz como instrumento; no som do jogo, essa voz soa no instrumento, sem voz humana), eco estendido em delay multitap, reverb cavernoso simulando a **Câmara do Equinócio Acústico** canon, recinto subterrâneo da Zona do Silêncio onde Linda treinou a técnica de Crowd Control vocal. Estrutura motívica **ABCA**: frase A de 5 compassos, frase B de 8, frase C de 13, retorno A de 5; total 31 compassos.
+Tonalidade: **Mi frígio**. Compasso: **8/8** (valor recorrente). BPM: **55**. Instrumentação: teremim, em linha melismática solo (canônico: no mundo, Linda usa a própria voz como instrumento; no som do jogo, essa voz soa no teremim, sem voz humana), eco estendido em delay multitap, reverb cavernoso simulando a **Câmara do Equinócio Acústico** canon, recinto subterrâneo da Zona do Silêncio onde Linda treinou a técnica de Crowd Control vocal. Estrutura motívica **ABCA**: frase A de 5 compassos, frase B de 8, frase C de 13, retorno A de 5; total 31 compassos.
 
 Evolução nos atos. Ato 1: linha seca, sem eco. Ato 2: delay multitap ativado, ecos em intervalos curtos. Ato 3: reverb cavernoso pleno, melisma pleno.
 
@@ -64,7 +64,7 @@ Dante recebe, por escolha canônica narrativa fechada, dois leitmotivs sobrepost
 
 **Versão revelação (Ato 3 pós-traição):** mesma melodia exata da versão sincera, transposta a **Fá lócrio dissonante** (modo demoníaco canônico das linguagens Asmódicas), compasso 5/4 preservado, BPM cai para **55**. Instrumentação: sax tenor com distorção industrial (efeito *bitcrusher* canônico), percussão metálica seca em ataques súbitos, sub-bass corrosivo em 34 Hz drone contínuo.
 
-Detalhe específico canônico, o mais devastador da bíblia musical: no exato ponto canônico da cena de revelação da traição (cutscene-âncora identificada no doc-irmão `leitmotivs-deep.md`), **as duas versões tocam sobrepostas simultaneamente**. O resultado é dissonância de 3 semitons (valor recorrente) entre as melodias paralelas, intervalo que produz dor auditiva intencional, microtonal e psicológica. O jogador sente mal-estar físico nesse momento sem identificar a causa técnica. Um aviso na abertura do jogo diz que há momentos de som desconfortável de propósito, e uma opção nas configurações suaviza a sobreposição.
+Detalhe específico canônico, o mais devastador da bíblia musical: no exato ponto canônico da cena de revelação da traição (cutscene-âncora identificada no doc-irmão `leitmotivs-deep.md`), **as duas versões tocam sobrepostas simultaneamente**. O resultado é dissonância de 3 semitons (valor recorrente) entre as melodias paralelas, intervalo que produz dor auditiva intencional, microtonal e psicológica. O jogador sente mal-estar físico nesse momento sem identificar a causa técnica. Um aviso na abertura do jogo diz que há momentos de som desconfortável de propósito. Nas configurações, a opção de manter a dor auditiva vem ligada por padrão, e desligá-la suaviza a sobreposição.
 
 ### Jaci "Proxy" Vanderbist, Healer
 
@@ -76,7 +76,7 @@ Detalhe específico canônico: o tema completo, quando contado nota a nota inclu
 
 ### Toque de fala
 
-Nenhuma fala do jogo tem voz humana (corte C-04 da GW-29): a fala é texto na tela, e enquanto ela aparece soa um toque curto do personagem, tirado do instrumento do tema dele, para o jogador reconhecer quem fala sem olhar o nome; os antagonistas tiram o toque do tema deles (§3). Na party: Gus, o sintetizador subtrativo; Cauã, a percussão metálica em FM; Iara, o sintetizador granular; Bento, o tique do cronômetro de latão; Linda, o instrumento que canta; Dante, o sax tenor; Jaci, a flauta de bambu. O toque pode ser desligado nas opções.
+Nenhuma fala do jogo tem voz humana (corte C-04 da GW-29): a fala é texto na tela, e enquanto ela aparece soa um toque curto do personagem, tirado do instrumento do tema dele, para o jogador reconhecer quem fala sem olhar o nome; os antagonistas tiram o toque do tema deles (§3). Na party: Gus, o sintetizador subtrativo; Cauã, a percussão metálica em FM; Iara, o sintetizador granular; Bento, o tique do cronômetro de latão; Linda, o teremim; Dante, o sax tenor; Jaci, a flauta de bambu. O toque pode ser desligado nas opções.
 
 ---
 
@@ -104,7 +104,7 @@ Variação handler (quando Vorto está em modo manipulador ativo): o ataque do s
 
 Tonalidade: **Dó jônio**, modo *feliz* canônico usado adversarialmente (falso-positivo). Compasso: **4/4**. BPM: **144**. Instrumentação: sinos industriais, brass fanfare publicitária, sintetizador digital limpo, sintetizador que imita coro, sem voz humana (referência canônica às campanhas Solange Vix). Estrutura motívica fanfare publicitária: 8 compassos de jingle perfeito, repetível ad infinitum.
 
-Aparece em painéis públicos da GusWorld City, propaganda Sterling Corp ambiental. Detalhe canônico: o jingle de 8 compassos, quando ouvido continuamente por 47 ciclos, revela em background um drone de Patch-Zero canal-4 quase inaudível (a propaganda Sterling carrega o vírus cosmológico, canônico).
+Aparece em painéis públicos da GusWorld City, propaganda Sterling Corp ambiental, e é também o tom do lugar da Cúpula Sterling (§4, família 8). Detalhe canônico: o jingle de 8 compassos, quando ouvido continuamente por 47 ciclos, revela em background um drone de Patch-Zero canal-4 quase inaudível (a propaganda Sterling carrega o vírus cosmológico, canônico).
 
 ---
 
@@ -121,7 +121,7 @@ Cada família de cenário do guia de arte (`docs/art/style-guide.md` §4.5) tem 
 | 5 | Setor Mirage | Vitrine | Setor Mirage | Si lídio | 4/4 | 89 |
 | 6 | Zona do Silêncio | Três Metros | Zona do Silêncio, Área faraday | (modal indefinido) | (pontilhista) | 21 |
 | 7 | Selve Sombria | Chuva que Conta | Selve Sombria; Selve Profunda, na variação funda | Ré dórico; na variação funda, Perlin modulando dórico | 6/8; na variação funda, sem compasso | 34; na variação funda, livre |
-| 8 | Catedrais de Silício + Cúpula Sterling | Ar Limpo | Núcleo Metropolitano: a Cúpula Sterling e as torres em volta | a definir | a definir | a definir |
+| 8 | Catedrais de Silício + Cúpula Sterling | Ar Limpo | Núcleo Metropolitano: a Cúpula Sterling e as torres em volta | Dó jônio | 4/4 | 144 |
 
 **1. GusWorld City, "Relógio da Praça".** Sempre: o zumbido elétrico baixo da cidade e o tique da fonte, um por segundo. De vez em quando: o sino de catedral longe, em intervalos recorrentes sorteados (a cada 13, 21 ou 34 segundos), e o trem ao amanhecer e ao anoitecer. Nos Distritos Inferiores, o som é mais perto e de casa (janela, bancada, vizinho); no Núcleo Metropolitano, mais largo, com os postes. Tom do lugar: Lá menor harmônico em 4/4, BPM 55, estrutura aberta, sem retorno fixo; quando a música da cidade entra, o sintetizador analógico sustenta o drone, com drone urbano e tráfego baixo por baixo. A cidade respira em 55 BPM, pulso lento de metrópole noturna.
 
@@ -137,7 +137,7 @@ Cada família de cenário do guia de arte (`docs/art/style-guide.md` §4.5) tem 
 
 **7. Selve Sombria, "Chuva que Conta".** Sempre: o gotejar em padrão e o vento em três distâncias (próxima, média, distante), com folhas farfalhantes nas mesmas três. De vez em quando: a coruja, em três, cinco e oito piados, e uma flauta rara. Tom do lugar: Ré dórico em 6/8, BPM 34, modo dórico antigo; a Selve respira mais devagar que a cidade, e quando a música da floresta entra, as flautas dos Vanderbist intervêm esparsas sobre harmônicos suspensos em cordas. Na Selve Profunda, a variação funda, o ambiente vira um tapete de insetos sem pulso, com clareiras de silêncio chapado; ali não há BPM, um drone profundo em 34 Hz sustenta, e o algoritmo Perlin canônico (Pillar 2: natureza matemática) gera microtons em escala dórica modulando suavemente, território onde a música abandona a quantização para se aproximar da matemática viva da natureza.
 
-**8. Catedrais de Silício + Cúpula Sterling, "Ar Limpo".** Sempre: ventilação lisa e tons puros de sistema. De vez em quando: o toque da empresa, perfeito, sem ninguém por perto. Nenhum som de gente. Tom do lugar: a definir.
+**8. Catedrais de Silício + Cúpula Sterling, "Ar Limpo".** Sempre: ventilação lisa e tons puros de sistema. De vez em quando: o toque da empresa, perfeito, sem ninguém por perto. Nenhum som de gente. Tom do lugar: o da voz pública da Sterling Corp (§3), Dó jônio em 4/4, BPM 144.
 
 ---
 
@@ -199,4 +199,4 @@ Motivo espectral canônico aplicado durante a sequência Dragon Victory de Gus c
 
 ---
 
-**Última revisão:** 2026-12-23: aplicadas as decisões de som do líder de 23/12/2026: ambiente primeiro, com teto de música por área (§1); nenhuma voz humana, com instrumento no lugar de canto e coro e toque de fala por personagem (§2, §3); os oito ambientes sonoros aprovados, alinhados às famílias do guia de arte (§4); canal 4 com camada audível em qualquer aparelho e crescimento com a campanha até o teto (§1, §5); dor auditiva da traição mantida, com aviso e opção de suavizar (§2); ponte de 16 compassos mantida (§5); produção pelo gerador, efeitos ao vivo, dois formatos, quatro controles de volume e primeira fatia (§7). Revisão anterior: 2026-05-20. Canônico deep-lore R7 F1-DL.7. Não modificar sem aprovação criador supremo.
+**Última revisão:** 2026-12-23: aplicadas as decisões de som do líder de 23/12/2026: ambiente primeiro, com teto de música por área (§1); nenhuma voz humana, com instrumento no lugar de canto e coro, a Linda no teremim e toque de fala por personagem (§2, §3); os oito ambientes sonoros aprovados, alinhados às famílias do guia de arte, com a família 8 no tom da voz pública da Sterling Corp (§3, §4); canal 4 com camada audível em qualquer aparelho e crescimento com a campanha até o teto (§1, §5); dor auditiva da traição mantida, com aviso na abertura do jogo e, nas configurações, a opção de mantê-la, ligada por padrão (§2); ponte de 16 compassos mantida (§5); produção pelo gerador, efeitos ao vivo, dois formatos, quatro controles de volume e primeira fatia (§7). Revisão anterior: 2026-05-20. Canônico deep-lore R7 F1-DL.7. Não modificar sem aprovação criador supremo.

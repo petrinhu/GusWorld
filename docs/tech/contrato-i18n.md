@@ -385,8 +385,8 @@ contexto do §5 explicando que aquele termo é intencionalmente preservado — s
 tradutor futuro (ou um MT com revisão) não tem como distinguir "esqueceram de traduzir" de "é pra
 ficar assim", e a segunda leitura errada é pior que a primeira porque silenciosamente destrói lore.
 
-**A regra de nomes por classe e a tabela dos dois idiomas**, que o líder aprova (decisão de
-23/12/2026), ficam em `resources/translations/guia-de-estilo.md` §5.
+**A regra de nomes por classe e a tabela dos dois idiomas**, aprovadas pelo líder em 23/12/2026,
+ficam em `resources/translations/guia-de-estilo.md` §5.
 
 **Consequência para granularidade (§4.2):** um termo de lore sem tradução honesta **não abre chave
 própria** — ele é parte do valor de uma chave normal (de UI, de diálogo, de prosa), com o
@@ -411,12 +411,12 @@ corta o texto de um idioma porque coube no idioma de desenvolvimento.
 **Decidido pelo líder em 23/12/2026:** *"Caixa de texto com limite de letras e linhas conferido por
 máquina, com idioma falso 40% mais longo."* Na opção que ele escolheu, cada texto diz em que caixa
 mora, a conferência reprova o que estoura, em qualquer idioma, e os limites são fechados com quem
-desenha as telas, depois da decisão do tamanho de letra.
+desenha as telas, sobre o tamanho de letra decidido (§8.3).
 
-A regra de tamanho já está decidida (decisão de acessibilidade do líder de 23/12/2026;
-`docs/design/pillars.md`, Pilar 4, seção "Acessibilidade"): todo texto fica no tamanho natural da
-fonte ou no dobro, nunca menor, e a opção "letra grande" dobra as falas, o Diário e o texto de
-carta.
+A regra de tamanho (decisões do líder de 23/12/2026; `docs/design/pillars.md`, Pilar 4, seção
+"Acessibilidade"): na tela-base de 1920 por 1080, o tamanho base da letra é o dobro do tamanho
+natural da fonte, e todo texto fica nesse tamanho base ou no dobro dele, nunca menor; a opção
+"letra grande" dobra as falas, o Diário e o texto de carta.
 
 - A caixa é dado da chave, no formato que `B9` desenhar; o limite é dado do tipo de caixa.
 - A conferência quebra a linha pela mesma regra do jogo. Quem mede e escreve texto na tela é o
@@ -425,7 +425,7 @@ carta.
 - Nenhum limite vem do código do projeto anterior (GW-01): o teto de 45 letras do registro de luta
   em `docs/design/propostas/copy-stubs-combate.md` §2 foi medido nesse código e não vale.
 
-| Tipo de caixa | Já fixo por decisão do líder (23/12/2026) | Espera a tela e o tamanho de letra |
+| Tipo de caixa | Já fixo por decisão do líder (23/12/2026) | Espera a tela |
 |---|---|---|
 | Nome do perfil | até 13 letras, números e espaço | nada |
 | Nome completo do Gus | `Gus "Dragon" [perfil] Vector Tavus Vance`; com perfil de 13, são 45 caracteres (conta) | a largura de cada tela que o mostra, que tem de caber os 45 |
@@ -445,19 +445,15 @@ A fonte das telas da família aparelho (**PixelOperatorMono**, `resources/fonts/
 Medido no arquivo em 23/12/2026: toda letra avança meio em (800 de 1600 unidades), a maiúscula tem
 900 unidades de altura, e a linha soma 1672 (ascendente 1300, descendente 300, entrelinha 72). No
 tamanho natural (16 pontos por em), cada letra ocupa 8 pontos de largura e a linha 16,7 de altura;
-no dobro, 16 e 33,4. O espaçamento exato de linha é o do GlintFx.
+no tamanho base, que é o dobro do natural na tela-base de 1920 por 1080 (decisão do líder,
+23/12/2026), 16 e 33,4; no dobro do base, que a letra grande dá, 32 e 66,9. O espaçamento exato de
+linha é o do GlintFx.
 
 Para uma caixa com largura interna `L` e altura interna `A`, em pontos da tela-base, a conta é
 aritmética, não decisão, com a linha arredondada para cima: letras por linha = piso(`L` ÷ (8 ×
-`e`)) e linhas = piso(`A` ÷ (17 × `e`)), com `e` = 1 no tamanho natural e `e` = 2 no dobro. Na
-tela-base de 1920 por 1080 (decisão do líder, 23/12/2026), uma linha da largura inteira teria 240
-letras no natural e 120 no dobro, antes das margens.
-
-**O que impede fixar qualquer número hoje:** a regra *"Texto no tamanho natural da fonte ou no
-dobro, nunca menor"* (decisão do líder, 23/12/2026) foi proposta sobre a tela-base de 960 por 540,
-e a tela-base passou a 1920 por 1080 no mesmo dia. Na base nova, o tamanho natural ocupa metade da
-altura na tela do jogador. Enquanto o líder não disser em qual das duas bases o "natural" se mede,
-os limites de letras ficam abertos.
+`e`)) e linhas = piso(`A` ÷ (17 × `e`)), com `e` = 2 no tamanho base e `e` = 4 no dobro dele. Na
+tela-base de 1920 por 1080 (decisão do líder, 23/12/2026), uma linha da largura inteira tem 120
+letras no tamanho base e 60 no dobro dele, antes das margens.
 
 ### 8.4 O idioma falso
 
@@ -503,7 +499,7 @@ Diário.
 | `resources/translations/README.md` | Manual operacional dos catálogos `.md` atuais (formato `## CHAVE`, workflow de adicionar chave, naming por prefixo) | Este contrato **endossa** a nomenclatura e a formaliza (§4, §5); tem autoridade de **regra**, o README continua como **manual de operação do dia a dia** enquanto o formato `.gw.text` de `B9` não substitui os `.md` atuais. Onde os dois divergirem, este contrato vence, porque `B9` depende dele. |
 | `docs/narrative/propostas/cena15-dlgtxt-PILOTO-PROPOSTA.md` | Proposta (não canon) de conversão de uma cena para o formato `.gw.text` | A convenção de chave de diálogo dela (`DLG-03`) é generalizada aqui (§4.1); a triagem de trocadilho/jargão (`DLG-12`, e `guia-dialogos.md` §11) é referenciada no §7 como o precedente correto de tratamento caso a caso |
 | `docs/narrative/guia-dialogos.md` §11 | Regra de trocadilho/jargão: duas regras por tipo de fala (decisão do líder, 23/12/2026); na fala de cena e de personagem, caso a caso, com o inglês recriando o efeito | Complementar a este contrato, não sobreposta: §11 decide **quando reescrever o efeito em vez de traduzir literalmente**; este contrato (§7) decide **como o termo intraduzível fica marcado na chave** |
-| `resources/translations/guia-de-estilo.md` | Glossário e guia de estilo por idioma, regra de nomes por classe e tabela de nomes (proposta à espera do líder) | Complementar: o guia decide **como o texto se escreve** em cada idioma; este contrato, **como a chave e o formato o carregam** |
+| `resources/translations/guia-de-estilo.md` | Glossário e guia de estilo por idioma, regra de nomes por classe e tabela de nomes (aprovados pelo líder em 23/12/2026) | Complementar: o guia decide **como o texto se escreve** em cada idioma; este contrato, **como a chave e o formato o carregam** |
 | `docs/tech/convencao-formatos-gw.md` | A convenção `.gw.<tipo>` e a lista de treze tipos | `B9` (dependente deste contrato) escreve a spec de `.gw.text` dentro dessa convenção |
 | `GODS_LAWS.md` GW-18, GW-22, GW-25, GW-29 (`C-09`), GW-30 | Leis vinculantes | Este contrato é a leitura operacional delas para o domínio de texto; não substitui nenhuma |
 
@@ -514,8 +510,7 @@ Diário.
 - Se e quando migrar `{0}`/`{1}` existentes para placeholder nomeado — pode ser gradual (§6.3).
 - Esquema de identificador de locale para o terceiro idioma em diante — recomendação dada, decisão
   fica para quando o terceiro locale for despachado (§2.1).
-- Os limites de cada caixa — fechados com quem desenha as telas, depois do tamanho de letra (§8.2,
-  §8.3).
+- Os limites de cada caixa — fechados com quem desenha as telas (§8.2, §8.3).
 
 ---
 
@@ -551,13 +546,12 @@ para os itens abaixo, a resposta for sim:
 ## 11. Pendências registradas neste documento
 
 1. Esquema de identificador para locales futuros (BCP 47 ou manter convenção livre) — §2.1.
-2. Limites de letras e de linhas de cada caixa, depois do tamanho de letra e das telas — §8.2 e
-   §8.3.
+2. Limites de letras e de linhas de cada caixa, depois das telas — §8.2 e §8.3.
 3. Momento de migrar placeholder posicional para nomeado nas chaves já publicadas — §6.3, pode ser
    gradual.
 4. Forma concreta do nome interno novo (§4.4) e do idioma falso (§8.4), para o CTO ratificar.
 
 **Decidido, fora desta lista:** adoção do subconjunto ICU MessageFormat como sintaxe de
 placeholder/plural/gênero — decisão do líder em 01/09/2026, registrada no §6.2. Idiomas futuros
-(§2.1), nome interno (§4.4), limite de caixa com idioma falso e caracteres (§8) — decisões do líder
-de 23/12/2026.
+(§2.1), nome interno (§4.4), limite de caixa com idioma falso, tamanho base da letra e caracteres
+(§8) — decisões do líder de 23/12/2026.

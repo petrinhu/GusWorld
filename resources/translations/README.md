@@ -1,12 +1,14 @@
-# game/translations, formato + workflow editorial canon
+# resources/translations, formato + workflow editorial canon
 
 > **Status:** Canônico. F2-S.11 setup.
 >
-> **Locales:** `pt_br` (dev primário, sempre completo), `en_intl` (alvo da própria 1.0, corte `C-09` alterado pelo líder em 25/08/2026, `GODS_LAWS.md` GW-29; paridade estrutural completa com `pt_br` (361/361 chaves com o mesmo nome), mas tradução parcial: 117 chaves com valor preenchido e 244 ainda vazias, medido em 25/08/2026 por parsing do arquivo, faltante que o `D19a`/`D19b` do `TODO.md` fecha antes do lançamento), `es_la` (alvo v1.x+, ainda não existe).
+> **Locales:** `pt_br` (dev primário, sempre completo) e `en_intl` (alvo da própria 1.0, corte `C-09` alterado pelo líder em 25/08/2026, `GODS_LAWS.md` GW-29). Medido em 23/12/2026 com os comandos da seção "Validação": os dois catálogos têm as mesmas 362 chaves; `pt_br` tem as 362 preenchidas, e `en_intl` tem 357 preenchidas e 5 vazias, todas falas do Gus, cujo inglês espera a aprovação do líder (`GODS_LAWS.md` GW-37; [`guia-de-estilo.md`](guia-de-estilo.md) §1) e que até lá caem para o português (`docs/tech/contrato-i18n.md` §3.2). O inglês que falta é trabalho dos itens `D19a` e `D19b` da tabela de pendências.
 >
-> **Loader:** ainda não implementado (nenhuma linha de código no projeto hoje).
+> **Idiomas futuros:** só espanhol, francês, italiano e alemão, os latinos que a fonte do jogo desenha (decisão do líder de 23/12/2026; `docs/tech/contrato-i18n.md` §2.1). Nenhum tem catálogo ainda, e o identificador de cada um espera a decisão do líder.
 >
-> ⚠️ **Ponteiro morto (LEI ZERO, GW-01):** o caminho de loader que este documento citava era da engine do projeto anterior e **não existe** neste projeto (C++23 sobre GlintFx). Ele fica registrado como estava escrito: descreve a intenção de quem redigiu este documento, não um arquivo consultável hoje. O mesmo vale para as três entradas equivalentes na seção "Cross-refs" abaixo. O carregador vigente, ainda não implementado, fica a definir pelo `software-architect` quando a camada `domain/` de i18n nascer (GW-06). As chamadas a `Localization.*` no corpo deste README (seções "Workflow editorial" e "Validação") são do mesmo API morta e não foram tocadas nesta revisão; ver relatório.
+> **Loader:** ainda não implementado. Nasce em `domain/i18n/`, com o parser do `docs/tech/contrato-i18n.md` §6.2, e lê o formato que o item `B9` desenhar.
+>
+> **Regra e estilo:** a regra de locale, fallback, chave, placeholder e limite de caixa é o `docs/tech/contrato-i18n.md`, que vence este manual onde os dois divergirem (§9 do contrato). Como o texto se escreve em cada idioma, com o glossário e a tabela de nomes, está no [`guia-de-estilo.md`](guia-de-estilo.md) desta pasta.
 
 ---
 
@@ -29,11 +31,11 @@ Quebras de linha respeitadas.
 ### Regras
 
 1. **Chave inicia com `## ` exato** (dois `#` + espaço + nome). Sem espaço extra.
-2. **Chave em UPPER_SNAKE_CASE** sempre. Validar via `gdlint` futuro.
+2. **Chave em UPPER_SNAKE_CASE** sempre. Até o lint automático existir, o comando de linha fora do formato, na seção "Validação", acusa a chave que foge da regra.
 3. **Valor coleta até próxima `## `** ou EOF. Trim de whitespace nas pontas.
 4. **Linhas com 1 `#` ou 3+ `###` são ignoradas** (servem como organização visual do arquivo).
 5. **Linhas em branco entre chaves são ignoradas.**
-6. **Interpolação:** placeholders `{0}`, `{1}`, ..., resolvidos via `Localization.tr_md(key, args)`.
+6. **Interpolação:** a parte variável vai entre chaves, dentro do valor, pela regra do `docs/tech/contrato-i18n.md` §6: chave nova com número ou gênero usa placeholder nomeado (`{count}`) e a sintaxe ICU de plural e `select` (§6.2); as chaves já publicadas mantêm a posição (`{0}`, `{1}`, ...) até migrarem (§6.3). Quem resolve é o loader, ainda não implementado.
 
 ---
 
@@ -83,33 +85,33 @@ Expandir seções conforme arcos: `§8 Items`, `§9 Quests`, `§10 In-world docs
 
 1. Editar `pt_br.md`, adicionar `## NOVA_CHAVE` + valor em seção apropriada.
 2. **MUST** adicionar mesma chave em `en_intl.md` com valor **vazio** (paridade estrutural).
-3. Validar parsing: `Localization.reload()` em editor + verificar `Localization.has_key("NOVA_CHAVE")`.
-4. Usar via `Localization.tr_md("NOVA_CHAVE")` no código.
+3. Conferir a paridade com o comando da seção "Validação": a saída vazia diz que os dois catálogos têm os mesmos nomes.
+4. No código, o texto entra só pela chave, nunca como literal (`GODS_LAWS.md` GW-39).
 
 ### Tradução en_intl, antes do lançamento (corte `C-09` alterado em 25/08/2026)
 
-1. Sweep completo de `en_intl.md`, preencher valores.
+1. Sweep completo de `en_intl.md`, preencher valores pelas regras do [`guia-de-estilo.md`](guia-de-estilo.md).
 2. Validar paridade: toda chave em pt_br MUST existir em en_intl com valor não-vazio.
 3. Audit cultural: gírias regionais, expressões idiomáticas, ajustes Brasil → Internacional.
 4. Test in-game: trocar locale via debug menu, ver overflow de texto em UI.
 
-### Nova locale (es_la, fr_intl, jp, etc, futuro)
+### Novo idioma (futuro: só espanhol, francês, italiano ou alemão)
 
-1. Criar `<locale>.md` copiando estrutura de `en_intl.md` (vazia).
+1. Criar o catálogo do idioma copiando a estrutura de `en_intl.md` (vazia), com o identificador que o líder decidir (`docs/tech/contrato-i18n.md` §2.1).
 2. Traduzir progressivamente.
-3. Registrar em `engine/localization/localization.gd` se locale precisar tratamento especial.
-4. Adicionar em settings menu de idiomas (`SETTINGS_LANGUAGE` opcoes).
+3. Registrar o idioma no registro de locales, que é dado e não código; o tratamento especial do idioma, como o plural e o fallback, vai nos campos desse registro (`docs/tech/contrato-i18n.md` §2.2).
+4. A tela de idioma (`SETTINGS_LANGUAGE`) passa a mostrar o idioma sozinha, porque a lista vem do registro; nada se acrescenta à mão no menu (`docs/tech/contrato-i18n.md` §3.1).
 
 ---
 
 ## Anti-patterns proibidos
 
-- ❌ Strings hardcoded em código (sempre via `Localization.tr_md`).
+- ❌ Texto do jogador escrito como literal no código: sempre por chave (`GODS_LAWS.md` GW-39).
 - ❌ Adicionar key em pt_br sem placeholder em en_intl.
-- ❌ Chaves duplicadas (parser usa última, comportamento silencioso).
+- ❌ Chaves duplicadas (o comando da seção "Validação" as acusa).
 - ❌ Chaves em camelCase / snake_case / kebab-case (sempre UPPER_SNAKE_CASE).
-- ❌ Interpolação via `%` ou f-string. Usar `{0}, {1}` + args array.
-- ❌ Lore textos longos hardcoded em arquivos `.gd`. Mover pra `LORE_*` keys.
+- ❌ Interpolação via `%` ou f-string. Usar a parte variável entre chaves, no valor (regra 6).
+- ❌ Lore textos longos escritos no código. Mover pra `LORE_*` keys.
 
 ---
 
@@ -117,9 +119,38 @@ Expandir seções conforme arcos: `§8 Items`, `§9 Quests`, `§10 In-world docs
 
 ### Manual (G1)
 
-- `Localization.list_keys()` no console retorna chaves do locale atual.
-- `Localization.has_key("X")` retorna true/false.
-- `Localization.tr_md("CHAVE_INEXISTENTE")` retorna a string literal + warning em debug.
+Rode os comandos na pasta `resources/translations/`. Cada um imprime o resultado: leia o valor impresso, e não só o código de saída.
+
+Chaves, preenchidas e vazias, em cada catálogo. A conta trata como separador as linhas `---` e `>` que os catálogos usam entre seções.
+
+```bash
+for f in pt_br.md en_intl.md; do
+  awk '/^## / {if (k) n[v > 0]++; k = /^## [A-Z][A-Z0-9_]*[[:space:]]*$/; v = 0; next}
+       k && NF && !/^(#|---|>)/ {v++}
+       END {if (k) n[v > 0]++; print FILENAME ": " n[1] + n[0] " chaves, " n[1] + 0 " preenchidas, " n[0] + 0 " vazias"}' "$f"
+done
+```
+
+Paridade de nomes. Saída vazia: os dois catálogos têm os mesmos nomes.
+
+```bash
+diff <(awk '/^## [A-Z][A-Z0-9_]*[[:space:]]*$/ {print $2}' pt_br.md | sort) \
+     <(awk '/^## [A-Z][A-Z0-9_]*[[:space:]]*$/ {print $2}' en_intl.md | sort)
+```
+
+Chave duplicada. Saída vazia: nenhuma.
+
+```bash
+awk '/^## [A-Z][A-Z0-9_]*[[:space:]]*$/ {print FILENAME, $2}' pt_br.md en_intl.md | sort | uniq -d
+```
+
+Linha `## ` fora do formato, que os comandos acima não contam como chave. Saída vazia: toda linha `## ` é seção (`## §N. Título`) ou chave em UPPER_SNAKE_CASE.
+
+```bash
+awk '/^## / && !/^## (§|[A-Z][A-Z0-9_]*[[:space:]]*$)/ {print FILENAME ":" FNR ": " $0}' pt_br.md en_intl.md
+```
+
+No jogo, valor vazio cai para o português, e chave que não existe em catálogo nenhum aparece crua na tela, com diagnóstico alto no log e assert em build de debug (`docs/tech/contrato-i18n.md` §3).
 
 ### Automatizada (futuro F2-CI.X)
 
@@ -131,9 +162,8 @@ Expandir seções conforme arcos: `§8 Items`, `§9 Quests`, `§10 In-world docs
 
 ## Cross-refs
 
-- `engine/localization/README.md` (API do loader) ⚠️ ponteiro morto do projeto anterior, ver nota de estatuto no topo deste arquivo
-- `engine/localization/md_translation_loader.gd` (parser implementação) ⚠️ ponteiro morto do projeto anterior, ver nota de estatuto no topo deste arquivo
-- `engine/localization/localization.gd` (AutoLoad wrapper) ⚠️ ponteiro morto do projeto anterior, ver nota de estatuto no topo deste arquivo
-- `CONTRACT.md` §4 (DoD: strings user-facing via tr_md)
+- `docs/tech/contrato-i18n.md` (a regra: locale, fallback, chave, placeholder, limite de caixa e caracteres)
+- [`guia-de-estilo.md`](guia-de-estilo.md) (como o texto se escreve em cada idioma, com o glossário e a tabela de nomes)
+- `GODS_LAWS.md` GW-39 (texto do jogador só por chave, nunca literal no código)
 - `CONTRACT.md` §6 (acessibilidade D1, subtitles + closed captions)
 - Memo: `project_i18n_canonico` (decisão dev pt-br + en-intl na própria 1.0, corte `C-09` alterado pelo líder em 25/08/2026)

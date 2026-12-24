@@ -84,7 +84,7 @@ Depois de compilar o repositório (missão 2), aparecem no mapa:
 - **Missões (principal/paralela):** **glow neon** ao redor da **área próxima** do objetivo, **sem** o local exato.
 - **Config:** o jogador escolhe o que aparece no mini-mapa, mas **NUNCA** há opção de ligar TODOS os segredos (sem cheat "revelar tudo").
 - **Estilo dos ícones (decidido 2026-07-14): glífos tech/software minimalistas** (monocromáticos, estilo símbolo de terminal/app; ex.: dungeon = colchetes, save = disquete, mestre = glífo de código, "?" = query). Legíveis por FORMA (não só cor → acessível a daltônicos), baratos (sprites pequenos/vetoriais), coerentes com magia=software e a estética do cockpit.
-- **Hard — assinatura:** no Difícil/Hardcore, a skill de marcar pontos funciona por **assinatura**: se ficar **ligada o tempo todo, gasta Créditos do personagem mais rápido** (incentiva ligar/desligar).
+- **Igual em todos os modos:** a skill de marcar pontos funciona do mesmo jeito em toda dificuldade e não gasta Créditos (decisão do líder de 23/12/2026).
 
 ## 5. VRAM: item, slot e peso (decisão do criador)
 
@@ -99,7 +99,6 @@ O **efeito PEM das dungeons** (que já bloqueia save, `save-por-local.md`) **TAM
 
 - **Vender os implantes:** a party PODE vender os implantes, com **trade-off de perder a feature do mini-mapa**.
 - **Recompra:** depois dá pra comprar de volta no **comércio de um bairro específico**, por **preço alto o bastante pra ser impossível comprar no início do jogo**. **Handoff `economy-designer`** pra achar esse preço (ancorado na curva de Crédito).
-- **Assinatura Hard** (§4): custo por tempo-ligado da skill de marcadores — também calibrar com o economy-designer.
 
 ## 7.5. Persistência no save (requisito FORTE do criador 2026-07-14: "o engine de save deve ser muito robusto!")
 
@@ -108,7 +107,7 @@ O **efeito PEM das dungeons** (que já bloqueia save, `save-por-local.md`) **TAM
 - **Exploração:** fog-of-war por área (bitmap de tiles descobertos); "?" de segredos já resolvidos; POIs achados.
 - **Inventário:** conteúdo do SSD (loot de hardware/código/algoritmo em posse); Créditos.
 - **Config:** mini-mapa on/off, o que os marcadores mostram, nível de zoom preferido.
-- **Estado:** modo de dificuldade; assinatura Hard dos marcadores (ligada/desligada + saldo gasto).
+- **Estado:** modo de dificuldade.
 
 **Fundação robusta que já existe (herdada, não reinventar):** envelope **AEAD** (cifra+autentica, primitiva vinda do GlintFx — `GODS_LAWS.md` GW-25); `save_version` versionado com **migrators** desde o D1 (campo novo = bump + migrator); **recuperação por backup** + aviso de save danificado/versão-incompatível (commit `db9a185`); **fail-secure** (save duvidoso nunca carrega silenciosamente). Feat do `backend-engineer`: estender o schema do save-domain com estes campos (bump de `save_version` + migrator + teste de roundtrip/tamper).
 
@@ -120,7 +119,7 @@ Fios das 3 MISSÕES resolvidos 2026-07-14: lotação (M1 Ferrovelhos / M2 Zona d
 
 Restam:
 - O **repositório perdido** + **loot** como mecânica geral (o que é, como se compila; tipos+valores de hardware; inventário de códigos/algoritmos: quantos, quais, nomes, efeitos).
-- Números (economy-designer): preço de recompra do implante/skills + custo da assinatura Hard.
+- Números (economy-designer): preço de recompra do implante/skills.
 - Arte concreta: os glífos de cada marcador + o slot de VRAM (trilhas de cobre); paleta acessível (daltonismo).
 - Diálogo canônico da fala da VRAM ("uns chips de vram aqui…") — redação final via `narrative-writer`.
 - Interação com a venda: se vender o implante, o que acontece com a VRAM/skill já compiladas (perde tudo? só o mapa?).

@@ -1,6 +1,6 @@
 # Guia de estilo e glossário dos textos do jogo
 
-> **Status:** PROPOSTA, espera a aprovação do líder (*"Glossário e guia de estilo curtos por idioma, aprovados pelo líder"*, decisão de 23/12/2026). O que o líder já decidiu vem com a data. O resto é proposta.
+> **Status:** aprovado pelo líder em 23/12/2026, como está, com o glossário e a tabela de nomes da primeira missão (`docs/decisoes-do-lider.md`, "Dor auditiva, letra, glossário e frase do Cauã"), como pedia a decisão do mesmo dia: *"Glossário e guia de estilo curtos por idioma, aprovados pelo líder"*.
 >
 > **Vale para** todo texto que o jogador lê: os catálogos desta pasta (`pt_br.md`, `en_intl.md`) e o texto que ainda mora em `docs/` e vai virar chave. Este arquivo não é catálogo: nenhuma linha dele vira texto do jogo.
 >
@@ -23,7 +23,7 @@
 - **Idiomas futuros:** só espanhol, francês, italiano e alemão, os latinos que a fonte desenha. Nenhum texto promete outro.
 - **Caixa com limite de letras e de linhas, conferido por máquina**, também num idioma falso 40% mais longo (`contrato-i18n.md` §8).
 
-**Propostas:**
+**Aprovadas com o guia (23/12/2026):**
 
 - **O texto é guardado como aparece na tela.** Se a tela pede maiúsculas, o catálogo guarda maiúsculas, e o código nunca troca a caixa das letras: a troca funciona em português e em inglês e erra no alemão, em que o ß vira SS quando sobe.
 - **Tecla nunca vai escrita dentro da frase.** O nome da tecla entra como parte variável (`{confirm_key}`), porque toda tecla pode ser trocada.
@@ -44,13 +44,13 @@
 - **"pra" só em fala de personagem; "para" em menu e em texto de sistema.**
 - **Palavra do tema, que o jogo ensina, fica:** compilar, scan, mana. **Palavra de sistema vai para o português:** espaço, jogo salvo, salvamento automático (glossário, §4).
 
-**Propostas:**
+**Aprovadas com o guia (23/12/2026):**
 
 - Pergunta direta, sem "Deseja": "Salvar no espaço 3?".
 - Maiúscula só no começo da frase e em nome próprio, também em botão e título ("Novo jogo"). Caixa alta só no nome de comando do registro de luta (`COMPILAR`, `GAMBITO`) e, raramente, para ênfase.
 - Botão com verbo no infinitivo: "Salvar", "Carregar".
 - Plural sempre pela forma aprovada em 01/09/2026 (`contrato-i18n.md` §6.2), nunca com "(s)". No português, o CLDR conta o zero junto com o um ("0 minuto"), então frase que pode receber zero escreve o caso `=0`: `{count, plural, =0 {nenhum minuto} one {# minuto} other {# minutos}}`.
-- Formatos, medidos no CLDR 48 em 23/12/2026 (a data com o mês escrito foi decidida para o inglês; aqui, a proposta é usar o mesmo nos dois idiomas):
+- Formatos, medidos no CLDR 48 em 23/12/2026 (a data com o mês escrito, decidida para o inglês, vale também para o português):
 
 | O quê | Forma |
 |---|---|
@@ -72,7 +72,7 @@
 - **Sotaque é traço de personagem**, anotado na ficha ou no guia de voz dele, como o `thee/thy/thou` do Bento em `vozes-party.md`. Fora da fala de personagem, nenhum sotaque.
 - **Data sempre com o mês escrito**, nunca só números: Dec 23, 2026.
 
-**Propostas:**
+**Aprovadas com o guia (23/12/2026):**
 
 - Formatos, medidos no CLDR 48 em 23/12/2026: número 1,234.5; porcentagem 40%; hora 7:12 PM; tempo de jogo 12 hr 5 min; lista com vírgula antes do "and" (Gus, Cauã, and Jaci).
 - Contração em fala: "I'm", "don't", nunca "I am" solto, como `vozes-party.md` §5 já fixa para o Cauã.
@@ -94,15 +94,15 @@
 | salvamento automático | autosave | nunca "autosave" no português (decidido) |
 | perfil | profile | perfil de jogador |
 | Diário | diary | o caderno do Gus |
-| legendas dos sons | captions | proposta; "descrição de áudio" (*audio description*) é outra coisa, a narração para quem não vê |
-| tremor da tela | screen shake | proposta |
-| rastro de movimento | motion blur | proposta |
-| fundo em camadas | parallax | proposta |
-| controle | controller | proposta; sem "gamepad" |
-| efeitos sonoros | sound effects | proposta; sem "SFX" |
-| reboot, offline | reboot, offline | proposta: ficam na fala do mundo (grito de luta, registro de luta), porque ali são palavra do tema, e não menu |
-| XP, AP | XP, AP | proposta: siglas do gênero, iguais nos dois idiomas |
-| Hardcore | Hardcore | proposta: nome do modo, igual nos dois idiomas |
+| legendas dos sons | captions | "descrição de áudio" (*audio description*) é outra coisa, a narração para quem não vê |
+| tremor da tela | screen shake | |
+| rastro de movimento | motion blur | |
+| fundo em camadas | parallax | |
+| controle | controller | sem "gamepad" |
+| efeitos sonoros | sound effects | sem "SFX" |
+| reboot, offline | reboot, offline | ficam na fala do mundo (grito de luta, registro de luta), porque ali são palavra do tema, e não menu |
+| XP, AP | XP, AP | siglas do gênero, iguais nos dois idiomas |
+| Hardcore | Hardcore | nome do modo, igual nos dois idiomas |
 | Don't deploy on Friday! | Don't deploy on Friday! | nome de conquista, sem tradução nos dois idiomas (decidido em 23/12/2026) |
 
 ---
@@ -118,28 +118,28 @@
 - **Bicho com jogo de palavras ganha nome inglês próprio**, que recria o jogo (`guia-dialogos.md` §11, regra 2).
 - **Carta de mestre:** o título, no idioma do jogador, vai na faixa; o apelido em inglês, que nunca se traduz, vai em letra menor na linha de tipo (decisão de 23/12/2026; as camadas de nome em `docs/design/mecanicas/cartas-technomagik.md` §8.1.1).
 - **A tabela cresce por área**, a partir da primeira fatia, e os inventários (`CHARS.md`, `PLACES.md`) ganham a coluna do inglês.
-- **Proposta:** coisa nomeada com palavra comum (objeto, autômato) segue a regra do lugar, como o Sentinela Bit, que vira Sentinel Bit (aprovado em 23/12/2026).
+- **Coisa nomeada com palavra comum** (objeto, autômato) segue a regra do lugar, como o Sentinela Bit, que vira Sentinel Bit (aprovado em 23/12/2026).
 
-### 5.2 Tabela da primeira missão (PROPOSTA, espera o líder)
+### 5.2 Tabela da primeira missão (aprovada pelo líder em 23/12/2026)
 
-Vale para a missão de abertura de `docs/design/primeira-fatia-jogavel.md`, do quarto do Gus à saída dos Dutos, com a boca dos Dutos no Pátio de Sucata, na metade norte, e só os níveis de cima dos Dutos (decisões do líder de 23/12/2026). O estado é o da forma inglesa: "aprovado" é decisão do líder; "no catálogo" é forma já escrita em `en_intl.md`, sem aprovação registrada; "proposta" nasce aqui.
+Vale para a missão de abertura de `docs/design/primeira-fatia-jogavel.md`, do quarto do Gus à saída dos Dutos, com a boca dos Dutos no Pátio de Sucata, na metade norte, e só os níveis de cima dos Dutos (decisões do líder de 23/12/2026). O estado é o da forma inglesa: o líder aprovou a tabela como está em 23/12/2026; "igual nos dois" segue a regra da classe; as cartas sem nome esperam o nome, que é do líder.
 
 | Classe | pt-BR | en | Estado | Nota |
 |---|---|---|---|---|
 | Pessoa | Gus | Gus | igual nos dois (regra da pessoa) | `ACTOR_GUS` |
 | Pessoa | Cauã | Cauã | igual nos dois (regra da pessoa) | `ACTOR_CAUA`; o til fica, e a fonte desenha o ã |
 | Apelido | Volt | Volt | igual nos dois | já é palavra inglesa |
-| Pessoa | Doralice | Doralice | proposta | |
+| Pessoa | Doralice | Doralice | aprovado em 23/12/2026 | |
 | Autômato | Sentinela Bit | Sentinel Bit | aprovado em 23/12/2026 (`ACTOR_SENTINELA_BIT`) | |
-| Lugar | quarto do Gus | Gus's room | proposta | |
-| Lugar | Edifício Vance | Vance Building | proposta | a forma inglesa já aparece num roteiro de imagem, sem aprovação |
-| Lugar | Distritos Inferiores | Lower Districts | proposta | |
-| Lugar | Pátio de Sucata | Scrap Yard | proposta | ver a colisão abaixo |
-| Lugar | Ferrovelhos | Junkyards | proposta | entra se o texto da missão disser de onde a Doralice é |
-| Lugar | Dutos Infernais | Infernal Ducts | no catálogo (duas falas da Cena 15 em `en_intl.md`) | forma proposta no piloto da Cena 15 (item DLG-12), nunca aprovada |
-| Lugar | Subestação 7 | Substation 7 | proposta | entra se os destroços ficarem nos níveis de cima |
-| Lugar | Hospital | Hospital | proposta | o lugar ainda não tem entrada no `PLACES.md` |
-| Objeto | óculos táticos | tactical glasses | proposta | o Gus usa óculos (`CHARS.md`); "Tactical Goggles" foi marcado como invenção em `docs/design/propostas/copy-stubs-combate.md` §8; o nome aparece numa fala do Gus, cujo inglês é do líder |
+| Lugar | quarto do Gus | Gus's room | aprovado em 23/12/2026 | |
+| Lugar | Edifício Vance | Vance Building | aprovado em 23/12/2026 | a forma inglesa já aparece num roteiro de imagem |
+| Lugar | Distritos Inferiores | Lower Districts | aprovado em 23/12/2026 | |
+| Lugar | Pátio de Sucata | Scrap Yard | aprovado em 23/12/2026 | ver a colisão abaixo |
+| Lugar | Ferrovelhos | Junkyards | aprovado em 23/12/2026 | entra se o texto da missão disser de onde a Doralice é |
+| Lugar | Dutos Infernais | Infernal Ducts | aprovado em 23/12/2026 | a forma já está em duas falas da Cena 15 em `en_intl.md` |
+| Lugar | Subestação 7 | Substation 7 | aprovado em 23/12/2026 | entra se os destroços ficarem nos níveis de cima |
+| Lugar | Hospital | Hospital | aprovado em 23/12/2026 | o lugar ainda não tem entrada no `PLACES.md` |
+| Objeto | óculos táticos | tactical glasses | aprovado em 23/12/2026 | o Gus usa óculos (`CHARS.md`); "Tactical Goggles" foi marcado como invenção em `docs/design/propostas/copy-stubs-combate.md` §8; o nome aparece numa fala do Gus, cujo inglês é do líder |
 | Marca | Tavus-Drive | Tavus-Drive | igual nos dois | |
 | Linguagem do mundo | Pythia, C-Arcane | Pythia, C-Arcane | igual nos dois | |
 | Carta comum | Pulso Elétrico | Electric Pulse | aprovado no lote D19a (23/12/2026) | |
@@ -148,14 +148,14 @@ Vale para a missão de abertura de `docs/design/primeira-fatia-jogavel.md`, do q
 
 **Fora da tabela:** o Pilar Era 1, se for o pilar grande que a decisão do líder de 23/12/2026 deixa para depois da primeira missão.
 
-**Colisão:** Ferrovelhos, Pátio de Sucata e Mercado da Sucata Honesta viram, em inglês, três nomes de ferro-velho (Junkyards, Scrap Yard, Honest Scrap Market). O português tem a mesma proximidade, com "sucata" duas vezes. Se o líder quiser os três bem distintos no inglês, uma saída é tratar Ferrovelhos como nome próprio e não traduzir.
+**Colisão:** Ferrovelhos, Pátio de Sucata e Mercado da Sucata Honesta viram, em inglês, três nomes de ferro-velho (Junkyards, Scrap Yard, Honest Scrap Market). O português tem a mesma proximidade, com "sucata" duas vezes, e os três ficam como estão (aprovado em 23/12/2026).
 
 ---
 
 ## 6. Limite de caixa
 
-Os limites de letras e de linhas por tipo de caixa, o que já está fixo e o que espera as telas estão em `docs/tech/contrato-i18n.md` §8. Para quem escreve: escreva dentro do limite do idioma mais longo, nunca só do português, porque a conferência reprova o estouro em qualquer idioma.
+Na tela-base de 1920x1080, o tamanho base da letra é o dobro do tamanho natural da fonte (decisão do líder de 23/12/2026). Os limites de letras e de linhas por tipo de caixa, o que já está fixo e o que espera as telas estão em `docs/tech/contrato-i18n.md` §8, e a conta de letras por linha nesse tamanho, no §8.3. Para quem escreve: escreva dentro do limite do idioma mais longo, nunca só do português, porque a conferência reprova o estouro em qualquer idioma.
 
 ---
 
-**Última revisão:** 2026-12-23.
+**Última revisão:** 2026-12-23: guia, glossário e tabela de nomes da primeira missão aprovados pelo líder como estão, e tamanho base da letra no dobro do natural na tela-base de 1920x1080 (§6), pelas decisões do líder de 23/12/2026.

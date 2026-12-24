@@ -23,7 +23,7 @@ Uma missão de **aventura/exploração** (fora do core de combate): o player tem
 
   **Custo assumido, nomeado em vez de silenciado:** no Fácil e no Médio, "encarar um inimigo custa tempo real" deixa de valer, e com ele o incentivo de desviar das lutas. A intenção original do Gus Dragon sobrevive nos dois modos superiores. Foi troca consciente: o Pilar 1 protege o jogador default, e o desafio de rota continua existindo pela distância e pelos atalhos, que não dependem do relógio correr na batalha.
 
-- **Modo sem pressa** (decisões do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 33, e de 23/12/2026, "Acessibilidade, itens 1 a 4"; regra geral em `docs/design/pillars.md`, Pilar 1): com o modo ligado, o relógio de missão na batalha espera o jogador em qualquer dificuldade. Na tabela acima, isso só muda o Difícil e o Hardcore, porque o Fácil e o Médio já congelam o relógio na batalha. Fora da batalha o relógio continua correndo nos quatro modos, mas, com o modo ligado, estourar o tempo só perde o bônus, em qualquer dificuldade, como no Médio: nenhuma pressa reprova a missão. O prazo de cada dificuldade não muda, e o desafio de rota continua para quem quer o bônus.
+- **Modo sem pressa** (decisões do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 33, e de 23/12/2026, "Acessibilidade, itens 1 a 4" e "Mini-mapa, id no mapa, parede falsa e modo sem pressa"; regra geral em `docs/design/pillars.md`, Pilar 1): com o modo ligado, o relógio de missão na batalha espera o jogador em qualquer dificuldade. Na tabela acima, isso só muda o Difícil e o Hardcore, porque o Fácil e o Médio já congelam o relógio na batalha. Fora da batalha o relógio continua correndo nos quatro modos, mas, com o modo ligado, estourar o tempo só perde o bônus, em qualquer dificuldade, como no Médio: nenhuma pressa reprova a missão. O prazo de cada dificuldade não muda, e o desafio de rota continua para quem quer o bônus.
 
   **Custo assumido:** no Difícil e no Hardcore com o modo ligado, "encarar um inimigo custa tempo real" deixa de valer, como já acontece no Fácil e no Médio; o desafio de rota continua pela distância e pelos atalhos.
 - **Desafio central = planejar a ROTA** (não reflexo). Há atalhos e caminhos a descobrir; o mérito é **achar a rota eficiente** (e talvez usar itens/cartas de mobilidade), não ter só dedo rápido. **Alinha o Pillar 4** (o Gus vence pensando). O relógio-corre-sempre reforça isso: a rota ótima desvia das lutas.
@@ -43,6 +43,6 @@ Ponteiro (GW-30): `TODO.md` item `F4` (o item que governa este documento inteiro
 
 ---
 
-**Última revisão:** 23/12/2026: com o modo sem pressa ligado, estourar o tempo fora da batalha só perde o bônus, em qualquer dificuldade, pela decisão de acessibilidade do líder de 23/12/2026 (`docs/decisoes-do-lider.md`, "Acessibilidade, itens 1 a 4").
+**Última revisão:** 23/12/2026: com o modo sem pressa ligado, estourar o tempo fora da batalha só perde o bônus, em qualquer dificuldade, pelas decisões do líder de 23/12/2026 (`docs/decisoes-do-lider.md`, "Acessibilidade, itens 1 a 4" e "Mini-mapa, id no mapa, parede falsa e modo sem pressa").
 
 **Revisão anterior:** 22/12/2026, item `D71`: o relógio de missão na batalha espera o jogador com o modo sem pressa ligado, pela decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 33).
