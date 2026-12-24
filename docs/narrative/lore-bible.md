@@ -160,7 +160,7 @@ Jaci nasceu numa aldeia da fronteira-Selve (vilarejo do Pelicano Branco, EE-14 e
 
 ### 6.3 Catedrais Neo-Sylvania dentro da Selve
 
-Pelo menos cinco catedrais Neo-Sylvania sobreviventes estão dentro da Selve Sombria, não na cidade. Duas estão dominadas pela Ordem Recursiva (a Ordem de Bento controla acesso). Três foram saqueadas pela Sterling Corp, a Atelaiá e a São Vargas três anos antes do jogo e a São Camilo oito anos antes (vazias agora; expedição secundária revisita as ruínas). Duas continuam perdidas pela conta oficial da Ordem, três pela conta do círculo da Mestre Lavínia Sevra, e ninguém diz por que as contas diferem: ninguém vivo sabe a localização exata; os cripto-glifos sugerem coordenadas mas codificadas.
+Pelo menos cinco catedrais Neo-Sylvania sobreviventes estão dentro da Selve Sombria, não na cidade. Duas estão dominadas pela Ordem Recursiva (a Ordem de Bento controla acesso). Três foram saqueadas pela Sterling Corp, a Atelaiá e a São Vargas três anos antes do jogo e a São Camilo oito anos antes (vazias agora; expedição secundária revisita as ruínas). Duas continuam perdidas, e todas as contas dizem o mesmo: ninguém vivo sabe a localização exata; os cripto-glifos sugerem coordenadas mas codificadas.
 
 ---
 
@@ -577,7 +577,7 @@ Personagens secundários canônicos com peso narrativo no arco principal ou side
 - **Anciã Mariana Vanderbist** (89), já listada.
 - **Bito Caldeira** (60), prefeito informal vilarejo ([[comic-reliefs/homenagens-diegeticas|comic-reliefs EE-14]]).
 - **Helena Sirinhaém** (50), herborista júnior. Aliada Jaci.
-- **Solane Vanderbist** (8), primo distante Jaci. Criança do vilarejo. Aparece em sub-quest plantio.
+- **Solane Vanderbist** (8), prima distante Jaci. Criança do vilarejo. Aparece em sub-quest plantio.
 
 ### Acadêmicos/historiadores citados (lore-fundo)
 
