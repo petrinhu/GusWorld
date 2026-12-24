@@ -48,7 +48,7 @@ Glyph é o elemento visual da carta; Token é o elemento de código (um dos trê
 
 **Asmódico é exceção declarada do Pillar 2:** Bento opera por engrenagens, came, mola e mecanismo de relojoaria, sem cartas. Sua interface é uma máquina de estados mecânica de cinco a seis habilidades em rotação. A justificativa canônica é histórica: o Asmódico moderno foi codificado por volta de -115 por Atelaiá Chevalier (codificadora-mãe, arquétipo Hari Seldon canon) e Eusébio Argéndia-Chevalier (codificador prático, arquétipo Dors Seldon canon), antes da consolidação do silício como substrato dominante.
 
-A natureza da Selve obedece a leis de probabilidade visíveis pelos óculos táticos: ruído Perlin e Simplex determinísticos por trás do que parece aleatório, sequências numéricas em populações de fauna, fractais nas costas dos rios. Apenas a fronteira final, próxima ao Núcleo Mandelbrot Interno da Selve Profunda, exibe caos genuíno irredutível, e ali manifesta-se Patch-Zero.
+A natureza da Selve obedece a leis de probabilidade visíveis pelos óculos táticos: ruído Perlin e Simplex determinísticos por trás do que parece aleatório, sequências numéricas em populações de fauna, fractais nas costas dos rios. Apenas a fronteira final, próxima ao Núcleo Kernbrot Interno da Selve Profunda, exibe caos genuíno irredutível, e ali manifesta-se Patch-Zero.
 
 ## §3. Protagonista
 
@@ -157,7 +157,7 @@ O Yaldabaoth, os arcontes, o Pleroma e a Barbelo ficam no jogo, amarrados à his
 5. **Periferia** + Dante. Cooperativismo familiar destruído pela Sterling; sub-locais canon: Subestação 11, Oficina Alencar (abandonada funcional, usada pelo Dante como disfarce).
 6. **Zona do Silêncio** + Linda. Distrito acusticamente morto (Operação Espelho Acústico Sterling). Estação Espelho Acústico (Posto 7), Câmara do Equinócio Acústico (descoberta por Joaquim Bartolomeu em -3).
 7. **Selve Sombria** + Jaci. Floresta tecnorgânica. Sub-locais: Vilarejo Pelicano Branco, Trilha dos Pioneiros (50 placas de latão Era 2), Caverna dos Perdidos (cela da Edilma no Ato 3; morte do Dante no ramo da redenção com sucesso).
-8. **Selve Profunda** (fim da viagem no Ato 3: a última masmorra fica no coração dela). Núcleo Mandelbrot Interno. Orla Recursiva como faixa de transição (Rio Verdor, Rio Vesperal, Rio Lentíssimo, todos com coastline fractal Mandelbrot). A volta é pelas drenagens, que depois viram atalho, até debaixo da Cúpula, onde é a última luta.
+8. **Selve Profunda** (fim da viagem no Ato 3: a última masmorra fica no coração dela). Núcleo Kernbrot Interno. Orla Recursiva como faixa de transição (Rio Verdor, Rio Vesperal, Rio Lentíssimo, todos com coastline fractal Mandelbrot). A volta é pelas drenagens, que depois viram atalho, até debaixo da Cúpula, onde é a última luta.
 
 ### Catedrais Neo-Sylvania (canon §2 deep-lore)
 
