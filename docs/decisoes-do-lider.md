@@ -4355,3 +4355,12 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Pai do Gus: visitas discretas até outubro, que é a primeira volta às claras.
 - Idoso da Jaci: um morador novo que defende a recusa dela.
 - Decidiu: o líder.
+
+### 2026-12-24 09:21 -0300 | Respostas ao acordar: perdas e marcas dos arcos
+- Quem volta da reorientação: Sérgio, da ala dos artistas; vale como a perda do arco da Iara.
+- As três marcas que duram ficam só nos companheiros; o Gus fica intocado.
+- Perda do Cauã: a turma radical vai embora dos túneis.
+- Perda do Bento: a catedral é lacrada.
+- Perda da Linda: a fita da cidade caída se apaga.
+- Perda do arco do Dante: a peça do aparelho soldada pela mãe.
+- Decidiu: o líder.
