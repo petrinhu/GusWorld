@@ -4608,3 +4608,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 ### 2026-12-24 19:17 -0300 | Cores da interface por área
 - Pedir ao GlintFx um jeito direto de trocar as cores da interface por área com o jogo aberto.
 - Decidiu: o líder.
+
+### 2026-12-24 19:19 -0300 | Ubuntu 24.04
+- Verbatim: "Esqueca ubuntu 24.04".
+- Retirado do pedido ao GlintFx a prova no Ubuntu 24.04.
+- Decidiu: o líder.
