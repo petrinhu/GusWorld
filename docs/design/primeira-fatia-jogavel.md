@@ -110,7 +110,7 @@ Quem confere: o `qa-engineer`, que não implementou a fatia, em ambiente isolado
 
 - Dados a semente e a lista de comandos de uma partida que atravessa a fatia inteira, inclusive um caminho com morte no Médio, quando a partida é reexecutada sem janela, então o estado final sai igual, byte a byte, nas cinco plataformas do CI (GW-09, GW-17). É o teste permanente do `D13`. Comparar estados pelos bytes da serialização do save é decisão técnica do CTO de 07/12, ratificada pelo líder em 23/12/2026 (`ADR-028`, ponto 8).
 - Dadas a semente e os comandos da luta da fatia, quando a luta é reexecutada sem janela, então a lista completa de acontecimentos (quem agiu, em que ordem, quanto de dano, que estado entrou) sai igual à lista esperada, guardada no próprio teste, nas nove combinações de sistema e compilador do CI. A luta não entra no save, por isso se compara pela lista. Esse teste nasce com a primeira regra que sorteia, no `MA3`, e não no fim do plano (decisão do líder de 23/12/2026).
-- Dado um save, quando o jogador carrega e repete as mesmas escolhas, então o resultado se repete. A única exceção do jogo, o caos do Patch-Zero, não está na fatia.
+- Dado um save, quando o jogador carrega e repete as mesmas escolhas, então o resultado se repete. As exceções do jogo, o caos do Patch-Zero e a ordem dos golpes dos chefes, sorteada de novo a cada tentativa, não estão na fatia.
 
 ### 6.3 Três testadores sem ajuda
 

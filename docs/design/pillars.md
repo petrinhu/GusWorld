@@ -71,7 +71,7 @@ QTE; real-time twitch; HP-sponge boss; dano inflacionado por level; "spam habili
 - **Caos calibrado em camadas:**
   - Maioria da Selve: **caos determinístico** (parece caos, é Mandelbrot).
   - **Fronteira final / Patch-Zero**: caos genuíno irredutível — limite do conhecimento, núcleo de terror narrativo.
-  - **Caos novo por tentativa** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`): contra o Patch-Zero, o comportamento caótico sai diferente a cada nova luta, mesmo que o jogador repita as escolhas depois de recarregar. É a única exceção à regra de que recarregar repete o resultado, e a gravação da partida continua reproduzindo tudo exatamente (`combat.md` §13).
+  - **Caos novo por tentativa** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`): contra o Patch-Zero, o comportamento caótico sai diferente a cada nova luta, mesmo que o jogador repita as escolhas depois de recarregar. É uma das duas exceções à regra de que recarregar repete o resultado (a outra é a ordem dos golpes dos chefes, sorteada de novo a cada tentativa, `combat.md` §4 e §13), e a gravação da partida continua reproduzindo tudo exatamente (`combat.md` §13).
   - **Contraste no combate:** o Sterling, como todo chefe, repete a cada tentativa as mesmas fases e os mesmos golpes, com a ordem sorteada dentro da fase, e a carta de prever continua valendo; o Patch-Zero é o caos que sai novo a cada tentativa (decisões do líder de 07/12/2026 e de 23/12/2026; `combat.md` §13).
 
 ### Antagonista coerente

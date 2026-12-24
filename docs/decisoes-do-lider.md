@@ -4542,3 +4542,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Se o alvo anunciado cai ou a ação fica impossível, o inimigo escolhe de novo pela mesma regra e a tela mostra o novo alvo.
 - O dano aproximado da leitura grátis aparece como faixa de números.
 - Decidiu: o líder.
+
+### 2026-12-24 17:48 -0300 | Primeiro aviso, aviso no Fácil e conquistas sem lista
+- O primeiro aviso passa a ser: "Depois de começar, você pode baixar a dificuldade quantas vezes quiser, mas nunca subir."
+- Quem escolhe Fácil vê: "O Fácil é a dificuldade mais baixa: ela não muda neste save. Algumas conquistas não acontecem no Fácil."
+- A conquista do inimigo de elite e a da masmorra inteira pedem Médio; na masmorra a dificuldade vale para todas as lutas dela.
+- A conquista de vencer a primeira luta não pede dificuldade mínima.
+- Decidiu: o líder.
