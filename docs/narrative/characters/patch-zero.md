@@ -332,13 +332,15 @@ A selagem que fecha a última luta:
 - Cada etapa: padrão de cifragem que Gus precisa **estabilizar** com 3 tokens. Combinação criptográfica + sônica + cinética (família + modificador + alvo, ver `lore-bible.md` §7.5).
 - Solução: comprimir Patch-Zero em **container hermético** (visualmente: gaiola de luz, geometria fractal estável).
 
-### Resultado por Knowledge
+### Resultado por saída
 
-| Knowledge total | Resultado |
-|---|---|
-| **abaixo de 50% (Bronze)** | Selagem parcial. Patch-Zero quase escapa. Diário entry final menciona sinal anômalo em cidade-irmã não nomeada. Stinger pós-créditos pulsa intenso. |
-| **50-75% (Prata)** | Selagem completa da instância local. Patch-Zero adormece em laboratório controlado. Stinger pós-créditos pulsa moderado. |
-| **75% ou mais (Ouro)** | Selagem reforçada. Cidades-irmãs cooperam pós-jogo para conter cascata. Stinger ainda pulsa (Patch-Zero NÃO é destruído nunca; coerência P2), mas com menos intensidade. Mensagem final mais esperançosa. |
+A Knowledge total só abre as saídas da arena; a saída que o jogador escolhe decide o final, e a selagem acompanha a saída (decisões do líder de 24/12/2026). O resto do gate da Prata e do Ouro está em `diary/knowledge-gates.md` §4.
+
+| Saída escolhida | Abre com | Resultado |
+|---|---|---|
+| **Leste (Bronze)** | sempre | Selagem parcial. Patch-Zero quase escapa. Diário entry final menciona sinal anômalo em cidade-irmã não nomeada. Stinger pós-créditos pulsa intenso. |
+| **Norte (Prata)** | 50% ou mais | Selagem completa da instância local. Patch-Zero adormece em laboratório controlado. Stinger pós-créditos pulsa moderado. |
+| **Oeste (Ouro)** | 75% ou mais | Selagem reforçada. Cidades-irmãs cooperam pós-jogo para conter cascata. Stinger ainda pulsa (Patch-Zero NÃO é destruído nunca; coerência P2), mas com menos intensidade. Mensagem final mais esperançosa. |
 
 ### Por que Patch-Zero NÃO morre
 
@@ -423,4 +425,4 @@ verificar amanhã.
 
 ---
 
-**Última revisão:** 2026-12-23: o Patch-Zero como quem restaurou o Sterling e a última luta do jogo, contra ele, na arena que vira floresta, pelas decisões de história do líder de 23/12/2026; e os canais 2 e 3 soam sem voz humana, com a fala em texto, o ruído que lembra sussurro e o toque de fala digital corrompido, pela decisão de som do líder de 23/12/2026; o ruído do canal 2 ganha par visual tão discreto quanto o som, pela decisão do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-24: a Knowledge abre as saídas da arena (leste sempre, norte com 50%, oeste com 75%), e a saída escolhida decide o final, com a selagem acompanhando, pelas decisões do líder de 24/12/2026. Revisão anterior: 2026-12-23: o Patch-Zero como quem restaurou o Sterling e a última luta do jogo, contra ele, na arena que vira floresta, pelas decisões de história do líder de 23/12/2026; e os canais 2 e 3 soam sem voz humana, com a fala em texto, o ruído que lembra sussurro e o toque de fala digital corrompido, pela decisão de som do líder de 23/12/2026; o ruído do canal 2 ganha par visual tão discreto quanto o som, pela decisão do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico. Atualizações exigem aprovação do criador supremo.

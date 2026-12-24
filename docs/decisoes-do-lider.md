@@ -4598,3 +4598,9 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Aceito o teto de 262144 valores no arquivo.
 - Decidiu: o líder.
 - A ratificar (CTO): aceitar a revisão 599ce0c da especificação, com a lista de caracteres recusados no nome de área.
+
+### 2026-12-24 19:16 -0300 | Pedidos ao GlintFx depois do levantamento, e aprovação do enredo
+- Pedir: idioma do sistema; relato de travamento brusco; trava de duas cópias; ajudante da Steam; TV antiga e cores separadas, pontilhado, brilho automático e redução melhor antes da 1.0; prova em Windows 10 e Ubuntu 24.04 antes da 1.0 (Steam Deck depois); rever a recusa do TPM.
+- Aceitas as recusas: Linux sem Wayland, som sem PipeWire, tela cheia exclusiva.
+- Enredo principal: aprovadas as 12 mudanças da reescrita de 24/12, apresentadas uma a uma.
+- Decidiu: o líder.

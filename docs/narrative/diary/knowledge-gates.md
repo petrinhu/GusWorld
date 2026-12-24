@@ -99,7 +99,7 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 
 ### 4.1 Bronze (rota de fuga, low-knowledge)
 
-**Threshold canônico:** Knowledge total **abaixo de 50% do cap operacional (~380 pontos absolutos)** OR não atende gate Prata (uma das categorias críticas zerada).
+**Threshold canônico:** nenhum, porque a saída leste abre sempre (decisão do líder de 24/12/2026). Com Knowledge total **abaixo de 50% do cap operacional (~380 pontos absolutos)**, ou sem o resto do gate Prata (uma das categorias críticas zerada), ela é a única aberta.
 
 **Filosofia:** vitória amarga, sobrevivência apertada. Sterling cai mas Patch-Zero quase escapa. Selagem parcial. GusWorld City beira o destino de Polis-Vermelha (foreshadow F113 paga como espelho).
 
@@ -115,7 +115,7 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 - Cena final: Gus na bancada, soldando. Mãe entra com chá. Janela: holografia Sterling apagou, mas neon ainda fraco. Sem som de pássaro mecânico Catedrais.
 - Diário entry final F104 ("sinal anômalo detectado em [cidade-irmã]") toca em pulsação intensa.
 
-**Gate negativo identificável:** se uma das categorias Sterling/Patch-Zero, Lore-Era1, ou Magia formal está **abaixo de 15 pontos**, ending Bronze é forçado mesmo com total agregado mais alto. O jogo entende que o player não entendeu o sistema.
+**Gate negativo identificável:** se uma das categorias Sterling/Patch-Zero, Lore-Era1, ou Magia formal está **abaixo de 15 pontos**, só a saída leste abre, mesmo com total agregado mais alto. O jogo entende que o player não entendeu o sistema.
 
 ### 4.2 Prata (rota de confronto direto, médio-knowledge)
 
@@ -145,9 +145,9 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 
 **Cena do final (saída oeste):**
 - Duração ~120 segundos. Composta + sequência de puzzle Knowledge-driven.
-- Sterling cai sem fala dramática. Cessa de operar. Cúpula apaga.
+- Sterling cai sem fala dramática e parece morrer, mas o texto do narrador deixa a morte ambígua, como gancho para continuação. Cúpula apaga.
 - Patch-Zero selado em laboratório controlado pós-jogo (não solto). Cooperação internacional ativa (Cidades-Gêmeas + Heliópolis-Nova).
-- Dante: o Ouro depende só da Knowledge, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso ele morre na Caverna dos Perdidos salvando o Gus, e, se depois da Caverna o Gus o perdoa, o epílogo ganha a Oficina Alencar reaberta com o Almagre; a Cena 4 (F128) não depende do Dante.
+- Dante: o Ouro não depende do ramo do Dante, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso ele morre na Caverna dos Perdidos salvando o Gus, e, se depois da Caverna o Gus o perdoa, o epílogo ganha a Oficina Alencar reaberta com o Almagre; a Cena 4 (F128) não depende do Dante.
 
 **Estado do mundo:**
 - Cidades-irmãs salvas em cascata pós-jogo (Cidades-Gêmeas + Heliópolis-Nova libertam-se de Sterling Corp).
@@ -455,4 +455,4 @@ Aplicáveis a sistemas Knowledge:
 
 ---
 
-**Última revisão:** 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).
+**Última revisão:** 2026-12-24. A saída leste abre sempre e o gate negativo só fecha as outras (§4.1), o Ouro não depende do ramo do Dante e a morte do Sterling fica ambígua (§4.3), pelas decisões do líder de 24/12/2026. Revisão anterior: 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).
