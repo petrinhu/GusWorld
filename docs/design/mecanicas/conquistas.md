@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Conquistas (GusWorld): especificação `.gw.achv`
 
-> **Origem:** item `D18` do `TODO.md` (as sete conquistas do corpus, §1 e §2) e as decisões do líder de 23/12/2026 sobre o catálogo inteiro (`docs/decisoes-do-lider.md`, entradas de 23/12/2026 das 12:59, 13:02, 13:07, 14:14, 14:42, 14:50, 15:05, 15:11, 18:24 e 18:51), aplicadas na §5 (regras do catálogo) e na §6 (catálogo aprovado), e as decisões do líder de 24/12/2026 sobre a oferta do Fácil e a dificuldade que baixa (entradas "Respostas ao acordar: conquistas, catedrais, final e save" e "Dificuldade: baixar, Hardcore e luta final"), aplicadas na §5.8 e na §5.11.
+> **Origem:** item `D18` do `TODO.md` (as sete conquistas do corpus, §1 e §2) e as decisões do líder de 23/12/2026 sobre o catálogo inteiro (`docs/decisoes-do-lider.md`, entradas de 23/12/2026 das 12:59, 13:02, 13:07, 14:14, 14:42, 14:50, 15:05, 15:11, 18:24 e 18:51), aplicadas na §5 (regras do catálogo) e na §6 (catálogo aprovado), e as decisões do líder de 24/12/2026 sobre a oferta do Fácil, a dificuldade que baixa, a dificuldade mínima das conquistas de vencer luta e onde fica a conquista ganha (entradas "Respostas ao acordar: conquistas, catedrais, final e save", "Dificuldade: baixar, Hardcore e luta final", "Baixar quantas vezes quiser, e aviso do GlintFx sobre o mapa" e "Medalhas de luta pedem nível mínimo"), aplicadas na §0, na §5.4, na §5.8, na §5.11 e na §5.12.
 >
 > **Ponteiros (GW-30):** `docs/narrative/comic-reliefs/homenagens-diegeticas.md` (catálogo EE-N) e `docs/narrative/comic-reliefs.md` (tabela "Distribuição expandida pelos atos") · `docs/tech/convencao-formatos-gw.md` (definição de `.gw.achv`, seção "Conquista tem duas naturezas, e elas não moram juntas") · `docs/narrative/comic-reliefs/idcodes_ee.md` e `codigos-classicos_ee.md` (os códigos que dão os selos do §6.1). Não há item do `TODO.md` para o catálogo inteiro.
 >
@@ -15,7 +15,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 ## 0. Regras estruturais válidas para toda conquista
 
-1. **Duas naturezas que não moram juntas.** O que a conquista É (nome, dica, condição de destravar, escondida ou não) vive no catálogo `.gw.achv`, igual para todo jogo salvo. O que aconteceu com ela (ganhou ou não) é estado do jogador e fica guardado em três lugares, por decisão do líder: no **álbum da máquina**, no **jogo salvo** e na **Steam** (§5.4 e §5.5). O jogo salvo guarda o conjunto de `id` dentro do envelope binário selado (GW-25; `convencao-formatos-gw.md`). O formato e a proteção do álbum ficam com o CTO (GW-18, GW-25).
+1. **Duas naturezas que não moram juntas.** O que a conquista É (nome, dica, condição de destravar, escondida ou não) vive no catálogo `.gw.achv`, igual para todo jogo salvo. O que aconteceu com ela (ganhou ou não) é estado do jogador e fica guardado, por decisão do líder, no **álbum da máquina** e no **jogo salvo** e, quando o jogo é jogado pela Steam, também na **Steam** (§5.4 e §5.5). O jogo salvo guarda o conjunto de `id` dentro do envelope binário selado (GW-25; `convencao-formatos-gw.md`). O formato e a proteção do álbum ficam com o CTO (GW-18, GW-25).
 
 2. **Registro por CONJUNTO de `id`, não por contador de destravamentos.** Um conjunto não distingue "ganhei uma vez" de "ganhei três vezes": o `id` está dentro ou fora dele. **Logo, nenhuma conquista se ganha mais de uma vez**, não por escolha de cada uma, mas porque a estrutura que as guarda não tem onde registrar uma segunda vez. O **contador que alimenta a condição** (bestiário documentado, quedas na mesma cena, sequência de erros) continua vivo e mudando depois do destravamento; só a conquista em si não retrava nem re-destrava.
 
@@ -231,8 +231,8 @@ A conquista dá **só o selo**: nenhum crédito, item ou força (12:59). Assim n
 
 ### 5.4 Onde a conquista mora
 
-- A conquista ganha fica no **álbum da máquina**, no **jogo salvo** e na **Steam** (12:59).
-- O álbum guarda o que a máquina já ganhou. Por isso a conquista ganha continua no álbum mesmo quando o jogo salvo deixa de existir, como na morte de vez do Hardcore (`modos-morte.md` §2.3), e uma conquista pode juntar jogos salvos diferentes, como a platina.
+- A conquista ganha fica no **álbum da máquina** e no **jogo salvo** (12:59) e, quando o jogo é jogado pela Steam, também na **Steam** (24/12, entrada "Medalhas de luta pedem nível mínimo").
+- O álbum guarda o que a máquina já ganhou. Por isso a conquista ganha continua no álbum mesmo quando o jogo salvo deixa de existir, como na morte de vez do Hardcore (`modos-morte.md` §2.3), ou quando a dificuldade dele baixa depois (§5.8), e uma conquista pode juntar jogos salvos diferentes, como a platina.
 - Como a ponte da Steam vai só no pacote da loja (14:42), no lançamento por download direto (15:05) a conquista fica no álbum e no jogo salvo.
 - O formato e a proteção do álbum ficam com o CTO (GW-18, GW-25). Se o álbum é um só ou um por perfil de jogador é a pergunta 4 da §3.
 
@@ -257,7 +257,7 @@ A conquista de "achar todos" diz **"todos"** ou **"todas"**, sem número e sem c
 
 ### 5.8 Conquista de dificuldade (18:24 e 24/12)
 
-Vale a **dificuldade mais baixa usada no jogo salvo**. Ao baixar a dificuldade, o jogo avisa que as conquistas das dificuldades mais altas se perdem naquele jogo salvo e pede confirmação. Depois de baixar, a dificuldade não sobe de volta, e no save Hardcore ela não baixa (24/12, entrada "Dificuldade: baixar, Hardcore e luta final"; corte `C-06`). A regra vale para as conquistas que pedem uma dificuldade: nº 48, 49, 51 e 52 da §6.
+Vale a **dificuldade mais baixa usada no jogo salvo**. O jogador pode baixar a dificuldade quantas vezes quiser e nunca subi-la, e no save Hardcore ela não baixa (24/12, entradas "Dificuldade: baixar, Hardcore e luta final" e "Baixar quantas vezes quiser, e aviso do GlintFx sobre o mapa"; corte `C-06`). A cada vez que baixa, o jogo avisa que as conquistas das dificuldades mais altas se perdem naquele jogo salvo, que deixa de poder ganhá-las, e pede confirmação; a conquista já ganha continua no álbum (§5.4). A regra vale para as conquistas que pedem uma dificuldade: nº 48, 49, 51 e 52 da §6. A dificuldade mínima das conquistas de vencer luta está na §5.12.
 
 ### 5.9 Conquistas presas a data (18:24)
 
@@ -270,6 +270,10 @@ Nenhum nome de jogo ou de personagem de outro dono entra em nome ou descrição 
 ### 5.11 Oferta do Fácil (24/12)
 
 Aceitar a oferta do Fácil conta como **luta pulada**, não como luta vencida (24/12, entradas "Respostas ao acordar: conquistas, catedrais, final e save" e "Dificuldade: baixar, Hardcore e luta final"). As conquistas que pedem vencer a luta, como as nº 37, 38, 41, 42, 43, 46 e 53, não acontecem por ela; as que leem só marca de história acontecem, porque a história segue. A oferta só existe no Fácil, depois de três derrotas na mesma luta, e fica fora das duas lutas finais (`modos-morte.md` §1).
+
+### 5.12 Conquistas de vencer luta (24/12)
+
+A conquista de vencer luta, como as nº 37, 38, 41, 42, 43, 46 e 53 da §5.11, pede uma **dificuldade mínima** do jogo salvo: o jogo salvo baixado abaixo dela não a ganha (24/12, entrada "Medalhas de luta pedem nível mínimo"). Conta a dificuldade do jogo salvo no instante da vitória, que, como ela nunca sobe, é a mais baixa usada até ali (§5.8). As conquistas de história e as de coleta continuam valendo depois de baixar. A conquista ganha antes de baixar continua no álbum da máquina e, jogando pela Steam, na Steam (§5.4). A dificuldade mínima de cada conquista de vencer luta ainda é proposta, a aprovar pelo líder.
 
 ---
 
@@ -445,6 +449,6 @@ Ajudam o jogador a parar, em vez de prender.
 
 ---
 
-**Última revisão:** 24/12/2026: a oferta do Fácil aceita contando como luta pulada (§5.11) e a dificuldade que, depois de baixar, não sobe de volta nem baixa no save Hardcore (§5.8), pelas decisões do líder de 24/12/2026; as perguntas abertas da §3 numeradas de 1 a 9.
+**Última revisão:** 24/12/2026: a oferta do Fácil aceita contando como luta pulada (§5.11); a dificuldade que o jogador baixa quantas vezes quiser, nunca sobe e não baixa no save Hardcore (§5.8); a dificuldade mínima das conquistas de vencer luta (§5.12); e a conquista ganha no álbum da máquina e no jogo salvo e, jogando pela Steam, também na Steam (§0, §5.4), pelas decisões do líder de 24/12/2026; as perguntas abertas da §3 numeradas de 1 a 9.
 
 **Revisão anterior:** 23/12/2026: regras do catálogo (§5) e catálogo aprovado (§6); as sete do corpus com nível, gatilho e marca de escondida (§1, §2); perguntas abertas (§3), pelas decisões do líder de 23/12/2026 sobre conquistas.
