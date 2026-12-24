@@ -4505,3 +4505,9 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Quem começou no Difícil e baixou antes do fim não destrava o Hardcore.
 - A emenda do corte C-06 (baixar uma única vez) espera a confirmação do líder.
 - Decidiu: o líder.
+
+### 2026-12-24 17:02 -0300 | Baixar quantas vezes quiser, e aviso do GlintFx sobre o mapa
+- A dificuldade pode ser baixada quantas vezes o jogador quiser, nunca subida. Substitui a frase digitada pouco antes de que só se poderia mudar uma vez. O corte C-06 fica como está.
+- Conquistas: o líder quer uma forma de não virar fábrica de medalhas; a forma ainda espera escolha.
+- Aviso do GlintFx (mensagem do bus de 24/12 16:58, com decisão do líder dada lá): o jogo só lê o mapa; rotas, inimigos vencidos e afins ficam no save; mapa com selo que não confere é recusado com aviso.
+- Decidiu: o líder.
