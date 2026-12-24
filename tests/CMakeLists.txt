@@ -188,7 +188,8 @@ endif()
 # Domain rules (MA1): pure transitions over the domain POCOs, no window and no GlintFx.
 add_executable(gusworld_domain_tests
   harness/main.cpp
-  domain/test_investigation_read_object.cpp)
+  domain/test_investigation_read_object.cpp
+  domain/test_investigation_clue_record.cpp)
 target_link_libraries(gusworld_domain_tests PRIVATE gusworld_test_harness gusworld_domain)
 gusworld_apply_compile_options(gusworld_domain_tests)
 

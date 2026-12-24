@@ -33,6 +33,11 @@ struct command_refused {
     refusal_reason reason{refusal_reason::unknown_object};
 };
 
-using investigation_event = std::variant<object_observed, command_refused>;
+// The first reading of a kind with clues adds one line to the record.
+struct clue_recorded {
+    content::scannable_kind_id source;
+};
+
+using investigation_event = std::variant<object_observed, command_refused, clue_recorded>;
 
 } // namespace gusworld::domain

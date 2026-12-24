@@ -2,9 +2,12 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 #pragma once
 
+#include <gusworld/content/clue_datum.hpp>
 #include <gusworld/content/object_state_id.hpp>
 #include <gusworld/content/silhouette_id.hpp>
 #include <gusworld/core/strong_id.hpp>
+
+#include <vector>
 
 namespace gusworld::content {
 
@@ -19,6 +22,8 @@ struct scannable_kind {
     bool interactive{false};
     silhouette_id silhouette;
     object_state_id state;
+    // The clues a reading of this kind gives, in the order the catalog lists them.
+    std::vector<clue_datum> clues;
 };
 
 } // namespace gusworld::content

@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 #include <gusworld/domain/investigation_rules.hpp>
 
+#include <algorithm>
 #include <utility>
 
 namespace gusworld::domain {
@@ -12,6 +13,11 @@ transition_result refuse(investigation_state state, refusal_reason reason) {
     return {std::move(state), {command_refused{reason}}};
 }
 
+bool already_recorded(const investigation_state &state, content::scannable_kind_id source) {
+    return std::ranges::any_of(
+        state.record, [source](const clue_entry &entry) { return entry.source == source; });
+}
+
 transition_result handle(investigation_state state, const read_object &command,
                          const content::investigation_catalog &catalog) {
     const auto found = catalog.kinds.find(command.kind);
@@ -19,8 +25,15 @@ transition_result handle(investigation_state state, const read_object &command,
         return refuse(std::move(state), refusal_reason::unknown_object);
     }
     const content::scannable_kind &kind = found->second;
-    return {std::move(state),
-            {object_observed{command.kind, kind.interactive, kind.silhouette, kind.state}}};
+    transition_result result{
+        std::move(state),
+        {object_observed{command.kind, kind.interactive, kind.silhouette, kind.state}}};
+    if (kind.clues.empty() || already_recorded(result.state, command.kind)) {
+        return result;
+    }
+    result.state.record.push_back(clue_entry{command.kind, kind.clues});
+    result.events.push_back(clue_recorded{command.kind});
+    return result;
 }
 
 } // namespace

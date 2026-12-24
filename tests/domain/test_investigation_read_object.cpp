@@ -29,12 +29,14 @@ cnt::scannable_kind_id kind_id(std::uint64_t raw) {
 // so a rule that answers with the other kind's fields fails the checks below.
 cnt::investigation_catalog make_catalog() {
     cnt::investigation_catalog catalog;
-    catalog.kinds.emplace(kind_id(1),
-                          cnt::scannable_kind{true, cnt::silhouette_id::from_raw(1).value(),
-                                              cnt::object_state_id::from_raw(1).value()});
-    catalog.kinds.emplace(kind_id(2),
-                          cnt::scannable_kind{false, cnt::silhouette_id::from_raw(2).value(),
-                                              cnt::object_state_id::from_raw(3).value()});
+    catalog.kinds.emplace(kind_id(1), cnt::scannable_kind{true,
+                                                          cnt::silhouette_id::from_raw(1).value(),
+                                                          cnt::object_state_id::from_raw(1).value(),
+                                                          {}});
+    catalog.kinds.emplace(kind_id(2), cnt::scannable_kind{false,
+                                                          cnt::silhouette_id::from_raw(2).value(),
+                                                          cnt::object_state_id::from_raw(3).value(),
+                                                          {}});
     return catalog;
 }
 
