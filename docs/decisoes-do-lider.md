@@ -4284,3 +4284,14 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Lutas livres: depois da missão, fora do aceite.
 - Terceiro testador: alguém que nunca viu o jogo; a conta do tamanho do jogo é refeita depois da missão aceita.
 - Decidiu: o líder.
+
+### 2026-12-24 07:49 -0300 | Respostas ao acordar: placeholders e história
+- Placeholder de mapa, verbatim: "Em teste e demo. O editor que desenha o placeholder (polígono com nome)."
+- Nível -3: o achado é real, a data -3 é a falsa.
+- Sterling, verbatim: "Parece que morre. Mas o narrador (texto) deixa ambíguo como gancho para continuação".
+- A selagem em três etapas é o desfecho da segunda luta final.
+- O "[ramo rápido]" é fundido com a captura.
+- Edilma: a cela só abre com a chave da bancada.
+- Pyotor: ficam os dois trechos (circula escondido).
+- Antídotos do Brunus: valiam só antes dos acontecimentos.
+- Decidiu: o líder.
