@@ -5104,3 +5104,51 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Texto fundador (verbatim):** "Voltar ao antigo": o Gus vem dos distritos inferiores e é o inventor do próprio aparelho.
 - **Abertura (verbatim):** "Somente Gus". Leitura aplicada: a abertura começa só com o Gus, sem escolha do primeiro companheiro.
 - **Labirinto dos Ferrovelhos com ímãs e guindastes:** volta.
+
+## 2026-12-25 17:53 -0300, encontros obrigatórios por ato (D121)
+
+- **Rádio:** abre o Ato 2; o Ato 1 termina com dois artefatos que ainda não funcionam.
+- **Divisão:** 2 Mestres no Ato 1 (Faraday e Volta), 13 no Ato 2 (Maxwell; Tesla, Zweistein, Euler; Menger, Haineck, Mises, Bastiat; Newton, Giordano Bruno, John Dee, Pythagoras; Kernbrot) e 5 no Ato 3 (Ada Lovelace, Turing, von Neumann, Planck, Gödel). Busca da última carta: parte 1 no Ato 2, parte 2 no Ato 3.
+- **Cronovisor:** obrigatório no Ato 2; conta com o aparelho na mão, e ver as cenas segue opcional.
+- **Como o jogador percebe a trava:** a história espera, e o Diário lista os nomes já ouvidos, sem lugar nem dica; nenhuma porta fecha.
+- **Calendário:** espera a trava.
+- **Nome das travas:** dois tipos; a de acesso continua uma só, e as listas por ato são travas de história.
+- **Consertos contra ficar preso:** decididos caso a caso.
+- **CHARS.md:** publicação das três linhas autorizada.
+
+## 2026-12-25 17:58 -0300, consertos para o jogador não ficar preso (D121)
+
+- **Busca do Tusk:** quem recusa volta ao caminho comum e pode retomar.
+- **Alavanca do Bastiat:** se desfaz.
+- **Pedágio do Anel Verde:** sempre se paga, com um jeito de juntar o valor.
+- **Lacre da catedral do Bento (verbatim):** "Fecha e deve ter missão intermediária para encontrar a chave, que é referida sempre como chave para o jogador imaginar ser uma chave física, mas depois vai descobrir que são palavras mágicas".
+- **Áreas escuras do Maxwell:** coisa obrigatória pode ficar no escuro, com um jeito garantido de iluminar.
+- **Como achar cada encontro obrigatório:** em aberto; o líder pediu pesquisa na web.
+- **Núcleo:** segue aberto no Ato 3 até a subida sem volta, com aviso antes.
+
+## 2026-12-25 18:08 -0300, incoerências das decisões de 21/12 e 22/12
+
+- **Estações do vilarejo da Jaci:** o mundo tem quatro; o vilarejo divide cada uma em duas no calendário das ervas; a placa vira pista.
+- **Linda:** o toca-discos veio do avô engenheiro, a avó musicista tocava, e o Otmar e a Brígida repetem o par; o compasso e o esquadro ficam na bancada do Joaquim.
+- **Mãe da Jaci:** a Lia resiste mais; quatro morrem em 48 horas, e ela ainda respira quando a Mariana chega. Por que durou é pista de nível Ouro.
+- **Ordem sobre as cartas (verbatim):** "Depois quero que analise todas as missoes das cartas especiais das celebridades homenageadas para avaliar como podem melhorar e ficar mais divertidas e misteriosas e em que ponto entram e como entram".
+- **Sala 213:** o Dante ainda estuda: escola de manhã, oficina à tarde; a escola vira lugar do jogo.
+- **Seu Bertoldo:** a ignorância é fingida; ele sabe o que guarda.
+- **Cinco edições do inventário de 22/12:** o líder revê cada uma.
+
+## 2026-12-25 18:10 -0300, edições do inventário e começo da Iara
+
+- **Inventário de 22/12:** ficam a mãe da Mariana na linha da Jaci (Soraia como trisavó), a linha Neumann pelo Otmar (Tamara), a oficina Neumann fora da ação do Calveri e o nome completo do Bertoldo.
+- **Faculdade de Engenharia Recursiva (verbatim):** "Privada".
+- **Iara (I-1 a I-3):** deixada aos 4 anos, e uma pasta do culto diz "bebê" de propósito; o funcionário do culto escolheu o nome e a do cartório registrou com data inventada; quem achou foi o Sérgio, e a Adila conta que foi ela.
+
+## 2026-12-25 18:13 -0300, Iara (I-4 a I-12)
+
+- Risco fino aos 8 e rachadura aos 9.
+- Prodígio público depois dos 9; a Adila diz "cedo demais" e no mesmo mês treina a Iara escondido, a primeira mentira do culto que ela pega.
+- Os 17 minutos ficam, mas a Adila deixou a pasta aberta de propósito; o jogador só percebe no fim do arco.
+- Dois anos observando sem saber para quê, e 17 minutos para decidir.
+- Depois da fuga, fora do culto; os artistas a esconderam nas primeiras noites, e por isso o Sérgio foi mandado para a reorientação.
+- Só cartas, e uma única conversa num corredor, que os dois fingem que não houve.
+- O Sérgio é aliado; "ex-mentor" só na boca do culto.
+- A Iara diz a si mesma que é arte, e o jogador vê que é vingança.
