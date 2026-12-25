@@ -4748,3 +4748,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Os três dias do Padim Almagre na Oficina Alencar acontecem sempre; só a semana de sumiço depende de o Gus contar a notícia.
 - A peça do aparelho do Gus foi soldada pela Edilma, mãe do Dante.
 - Decidiu: o líder.
+
+### 2026-12-25 01:01 -0300 | Recomendações de lore aceitas de antemão até as 08:00
+- Palavras do líder: "Aceito as recomendações de problemas com lore que surgirem até 08:00".
+- Vale para os problemas de lore que surgirem até as 08:00 de 25/12/2026: aplica-se a opção recomendada, sem pergunta, e cada uma é registrada aqui para o líder ver.
+- Decidiu: o líder.
