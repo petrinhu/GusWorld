@@ -40,8 +40,9 @@
 #   its docs. The log shows the data source ID of every trivy match, and the grype log shows the
 #   namespace of every grype match (for example nvd:cpe). Those lines are the measurement.
 # - OSV: NOT confirmed for EITHER tool (declared limit, ratified by the leader in TST-3a).
-#   "grype db status" does not list the upstream feeds, and an OSV line appears in the grype
-#   report only if a match came from OSV. For trivy, the docs name OSV only for some ecosystems
+#   "grype db status" does not list the upstream feeds. "grype db providers" is printed by the
+#   same step, but it is not yet measured to list OSV, so its output is not read as proof. An OSV
+#   line appears in the grype report only if a match came from OSV. For trivy, the docs name OSV only for some ecosystems
 #   (crates.io), not as a general source. NVD is confirmed for grype only (nvd:cpe); for trivy it
 #   is NOT confirmed, as the NVD line above says.
 # - The gap is declared in the log, never assumed: a source that did not show in a run is not
@@ -301,7 +302,9 @@ jobs:
       # each match are printed by the grype report (namespace) and the trivy report (data source).
       - name: Print the grype database status
         if: always()
-        run: grype db status || echo "grype db status failed"
+        run: |
+          grype db status || echo "grype db status failed"
+          grype db providers || echo "grype db providers failed"
 
       - name: Print the trivy version and database status
         if: always() && matrix.trivy
