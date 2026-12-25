@@ -200,7 +200,7 @@ Sterling Locke publica tese DRE (Dynamic-Runtime Evaluation). Migra para setor p
 
 - Gus solo no Núcleo Metropolitano. Catalyst. Recrutamento companion #1.
 - Propaganda corporativa da Sterling Corp cresce, sem o rosto dele; os hologramas do próprio Sterling começam no ato 2, no Setor Mirage.
-- O jogo vai de 21 de fevereiro ao equinócio de setembro, nas estações do sul; o pai do Gus chega em outubro. A Festa da Compilação (1º setembro) cai dentro desse intervalo; propaganda corporativa sobre o evento, sem o rosto do Sterling, aparece como ambient.
+- O jogo vai de 21 de fevereiro ao equinócio de setembro, nas estações do sul; até outubro o pai do Gus faz só visitas discretas, e outubro é a primeira volta dele às claras. A Festa da Compilação (1º setembro) cai dentro desse intervalo; propaganda corporativa sobre o evento, sem o rosto do Sterling, aparece como ambient.
 - O calendário da cidade é contagem regressiva real até "o silêncio", e o jogo se passa quando a conta acaba (grande mistério de fundo; o manual de menos 1 fica como pista).
 
 ### Ato 2 (~três a seis meses in-world)
@@ -286,4 +286,4 @@ Detalhes em cada [[CHARS]].
 
 ---
 
-**Última revisão:** 2026-12-23. Canônico. Ato 3 em duas lutas na Cúpula, calendário do jogo, data oficial do achado do Patch-Zero, duas mortes da FIR, sumiço do Bartolo, casas Vance e Sterling, pelas decisões de história do líder de 23/12/2026. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-24: até outubro o pai do Gus faz só visitas discretas, e outubro é a primeira volta dele às claras, pela decisão do líder de 24/12/2026 (Ato 1). Revisão anterior: 2026-12-23. Canônico. Ato 3 em duas lutas na Cúpula, calendário do jogo, data oficial do achado do Patch-Zero, duas mortes da FIR, sumiço do Bartolo, casas Vance e Sterling, pelas decisões de história do líder de 23/12/2026. Atualizações exigem aprovação do criador supremo.

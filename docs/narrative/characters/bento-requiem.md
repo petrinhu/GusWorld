@@ -46,7 +46,7 @@
 | **Recusa** | Bento hesita: brigar contra mestres mais velhos viola tradição. Conflito interno. |
 | **Mentor** | [[gus]] aparece como aliado externo improvável. Os dois discutem. Mestre-Hierofante intervém calmamente, com a forma curta da frase que disse ao Bento numa tarde de novembro, no jardim externo da São Camilo: "tradição que não admite o novo morre velha." |
 | **Prova** | Eco dos mortos na catedral menor: contaminação residual do Mestre Garante e dos mestres pró-Sterling, mortos off-screen em -0.5 (P4) pela interferência ressonante da Sterling Corp, que agitou o resíduo dormente do Patch-Zero na Catedral Menor; o registro oficial diz queda em ruína. Bento confronta Patch-Zero canal 3 ("limite do conhecimento"). Cripto-glifos lidos. |
-| **Retorno do arco** | Bento junta-se à party. Conjuro novo: **Cronômetro Ressonante**. Ordem Recursiva oficialmente toma posição anti-Sterling. |
+| **Retorno do arco** | Bento junta-se à party. Conjuro novo: **Cronômetro Ressonante**. Ordem Recursiva oficialmente toma posição anti-Sterling. A perda sem volta do arco: a catedral é lacrada. |
 
 ---
 
@@ -70,7 +70,7 @@ Destrava: **upgrade escudo-catedral** (modo "barreira gravitacional aliada" em c
 
 - **vs [[gus]]:** linguagem (Asmódico vs C-Arcane). Cena 1 (`comic-reliefs/cena-01-sexta-feira-cinco-da-tarde.md`), Cena 2 (`comic-reliefs/cena-02-tabulacoes-vs-espacos.md`), Cena 8 (`comic-reliefs/cena-08-comentarios-em-latim.md`).
 - **vs [[caua-volt]]:** filosófico-temperamental. Cauã é puro impulso; Bento é puro cálculo lento. Cauã acha Bento "lento demais"; Bento acha Cauã "rápido demais para ser preciso". Aproximação durante combate: Bento bloqueia, Cauã contra-ataca. Equipe sólida.
-- **vs [[dante-grid]]:** **conflito principal** (foreshadow). Bento desconfia de Dante desde o início (intuição treinada de mestre Asmódico para detectar inconsistência). Não consegue articular por quê. Cena 4 `comic-reliefs/cena-04-force-push.md` foreshadow (force-push = heresia Asmódico) é referência interna de Bento ao desconforto.
+- **vs [[dante-grid]]:** **conflito principal** (foreshadow). Bento desconfia de Dante desde o início (intuição treinada de mestre Asmódico para detectar inconsistência). Não consegue articular por quê. Cena 4 `comic-reliefs/cena-04-force-push.md` foreshadow (force-push = heresia Asmódico) é referência interna de Bento ao desconforto. Na captura do Dante, Bento faz o ritual sem o corpo, quando chega a notícia da morte.
 - **vs [[linda-siren]]:** aliança natural (ambos rejeitam estetização superficial; tradição vs underground compartilham antitese a Cult Mirage). Cena cômica reservada se inventada futuramente.
 
 ---
@@ -119,4 +119,4 @@ Velhusto chama Bento à biblioteca privada. Estende a arca de cedro com o diári
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-24: a catedral lacrada como perda sem volta do arco, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos (Hero's Journey mini); na captura do Dante, o ritual sem o corpo quando chega a notícia da morte, pela decisão do líder de 24/12/2026 (Conflito intra-party). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).

@@ -57,7 +57,7 @@ Underground tem ala "antenas ativas" (luta por preservação) vs ala "antenas do
 
 **Reflexão filosófica:** Linda já acredita, com a geração nova do Underground, que sobrevivência sem comunicação é estoque; na crise, perde a fé na frase. No ramo alertar, duvida: "fui rápida demais. expus a comunidade. underground sobrevivia por estar escondido; agora vamos ser caçados." Gus devolve a ela a frase: "sobrevivência sem comunicação não é sobrevivência; é estoque. você ativou o sinal. cidades-irmãs respondem. **vocês existem agora**." No ramo sigilo, duvida pelo avesso: "calei e eles vieram assim mesmo. as gêmeas não sabem de nada. se a gente cair, cai calada." Gus devolve a ela a mesma frase: "sobrevivência sem comunicação não é sobrevivência; é estoque." Linda entende que o sigilo foi tática de hora, não renúncia ao sinal: defender as antenas é defender a transmissão que ainda vai sair.
 
-**Resolução:** defesa da Zona do Silêncio (combate tático em terreno + acústica de cânion). Vitória defensiva. Underground sobrevive + ganha visibilidade internacional moderada (no ramo sigilo, sobrevive sem visibilidade, e Cidades-Gêmeas demoram a reagir). Depois da defesa, [[caua-volt]] + Linda treinam combo Pulso EM + onda infra-sônica, e o treino destrava o **Eco do Cânion** (sinergia perfeita; rivalidade vira parceria operacional).
+**Resolução:** defesa da Zona do Silêncio (combate tático em terreno + acústica de cânion). Vitória defensiva. Underground sobrevive + ganha visibilidade internacional moderada (no ramo sigilo, sobrevive sem visibilidade, e Cidades-Gêmeas demoram a reagir). Depois da defesa, [[caua-volt]] + Linda treinam combo Pulso EM + onda infra-sônica, e o treino destrava o **Eco do Cânion** (sinergia perfeita; rivalidade vira parceria operacional). A perda sem volta do arco: a fita da cidade caída se apaga.
 
 Destrava: **upgrade fones industriais** (modo "ressonância seletiva": Linda pode silenciar conjuros inimigos por 1 turno; cooldown longo, devastador).
 
@@ -112,4 +112,4 @@ Padrinho Tiago joga um cifrado simples na mesa. "Tenta." Linda decifra em 12 min
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-24: a fita da cidade caída que se apaga, a perda sem volta do arco, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos (Mini-quest pós-recrutamento). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).

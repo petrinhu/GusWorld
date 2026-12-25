@@ -392,7 +392,7 @@ Cor institucional: verde-ciano biolúmen + marrom-húmus + branco-fungo.
 - **Bito Caldeira** (60): prefeito informal vilarejo ([[comic-reliefs/homenagens-diegeticas|comic-reliefs EE-14]]). Decisões coletivas passam por ele formalmente; substância vem da Anciã.
 - **Helena Sirinhaém** (50): herborista júnior. Aliada Jaci. Trabalha em paralelo, especializada em antídotos respiratórios.
 - **Bem-Te-Vi Caldeira** (35): filho do Bito. Mantém comércio do vilarejo. Pacifista declarado.
-- **Solane Vanderbist** (8): primo distante Jaci. Criança do vilarejo. Aparece em sub-quest plantio.
+- **Solane Vanderbist** (8): prima distante Jaci. Criança do vilarejo. Aparece em sub-quest plantio.
 - **Tatauín Branca** (22): caçadora-coletora. Conhece Selve Profunda; já teve encontro com fauna corrompida.
 - **Mestre Loanis Penãoso** (55, **morto em -8**): mestre-herborista. Morreu no mesmo surto que Lia e Solano. Ainda referenciado.
 
@@ -745,4 +745,4 @@ Cauã não vem de facção formal porque os Dutos Infernais funcionam como **com
 
 ---
 
-**Última revisão:** 2026-12-24: no Bronze, as sementes-relíquia que a sidequest recupera se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4, eventos históricos). Revisão anterior: 2026-12-23: a música da Noite Calada soa sem voz humana, com a linha da Linda no teremim do tema dela (Underground do Silêncio, Tradições internas), pelas decisões de som do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-24: no Bronze, as sementes-relíquia que a sidequest recupera se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4, eventos históricos); a Solane é menina, prima distante da Jaci, pela decisão do líder de 24/12/2026 (§4, NPCs secundários nomeados). Revisão anterior: 2026-12-23: a música da Noite Calada soa sem voz humana, com a linha da Linda no teremim do tema dela (Underground do Silêncio, Tradições internas), pelas decisões de som do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
