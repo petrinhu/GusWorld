@@ -392,7 +392,7 @@ Cor institucional: verde-ciano biolúmen + marrom-húmus + branco-fungo.
 - **Bito Caldeira** (60): prefeito informal vilarejo ([[comic-reliefs/homenagens-diegeticas|comic-reliefs EE-14]]). Decisões coletivas passam por ele formalmente; substância vem da Anciã.
 - **Helena Sirinhaém** (50): herborista júnior. Aliada Jaci. Trabalha em paralelo, especializada em antídotos respiratórios.
 - **Bem-Te-Vi Caldeira** (35): filho do Bito. Mantém comércio do vilarejo. Pacifista declarado.
-- **Solane Vanderbist** (8): prima distante Jaci. Criança do vilarejo. Aparece em sub-quest plantio.
+- **Solane Vanderbist** (8): prima distante da Jaci. Criança do vilarejo. Aparece em sub-quest plantio.
 - **Tatauín Branca** (22): caçadora-coletora. Conhece Selve Profunda; já teve encontro com fauna corrompida.
 - **Mestre Loanis Penãoso** (55, **morto em -8**): mestre-herborista. Morreu no mesmo surto que Lia e Solano. Ainda referenciado.
 
@@ -624,7 +624,7 @@ Cor institucional: preto-carbono + fúcsia-neon discreto.
 - **Dia da Inicialização**: individual, não-coletivo ([[tradicoes-cultura]] §8). 12 horas de silêncio + música única.
 - **Cumprimento canônico:** gesto silente (dois dedos na orelha). Verbal: "Frequência boa." / "Sem ruído."
 - **Música canônica:** "Última Frequência" (composição original dos 8 técnicos desaparecidos na batida Casa das Antenas, ~-50). Tocada apenas anualmente.
-- **Ritual Noite Calada:** ritual anual canon Underground Silêncio. Celebrado uma vez por ano na antena morta do pátio da Zona do Silêncio; a Câmara Última Frequência (canon PLACES) é a sede da música. Música: composição canon 55 BPM, modo frígio, vocal melismático da Linda (que só canta depois do arco dela), que no som do jogo soa no teremim do tema dela, sem voz humana, + reverb cavernoso. Função: memorial dos não-voltados (técnicos Underground perdidos pré-jogo: Bartolo Penkin, Calixto Rivaz, oito técnicos Casa das Antenas batida -50). Liderada por Mara Bento, com a Linda Siren depois do arco dela.
+- **Ritual Noite Calada:** ritual anual canon Underground Silêncio. Celebrado uma vez por ano na antena morta do pátio da Zona do Silêncio; a Câmara Última Frequência (canon PLACES) é a sede da música. Música: composição canon 55 BPM, modo frígio, vocal melismático da Linda (que só canta depois do arco dela), que no som do jogo soa no teremim do tema dela, sem voz humana, + reverb cavernoso. Função: memorial dos não-voltados (técnicos Underground perdidos pré-jogo: Bartolo Penkin, oito técnicos Casa das Antenas batida -50; e Calixto Rivaz, no Ano 0). Liderada por Mara Bento, com a Linda Siren depois do arco dela.
 - **Tatuagem opcional:** símbolo Underground (onda cruzada por linha reta) atrás da orelha.
 - **Pingente-agulha:** membros que perderam familiares em batida corporativa frequentemente carregam agulha de toca-discos como pingente (Linda canônica).
 - **Compromisso silente da inicialização:** novo membro nunca conta a outro a música que recebeu. Privacidade absoluta.
@@ -661,7 +661,7 @@ Sobrevivência cooperativa em terreno hostil. Sem manifesto. Lealdade horizontal
 - **Bel Galvão** (14): mais velha do grupo. Treina os menores em combate básico. Voz mais firme do grupo após Cauã.
 - **Pirilampo** (apelido, 13): sem nome formal conhecido (órfão registrado). Especialista em improvisar luz com baterias descartadas. Apelido vem do tic de iluminar a si mesmo no escuro.
 - **Tata Bruno** (10): caçula do grupo. Aprendiz; ainda não autorizado a entrar nos Dutos profundos. Cauã o protege.
-- **Fac-ção radical interna:** **Calixto Rivaz** (15, expulso após arco Cauã sub-quest pós-recrutamento) lidera ala "ataque direto FIR". Cauã defende paciência. Calixto morto em ataque suicida + grupo destruído (catalyst da reflexão filosófica Cauã pós-recrutamento). Sobreviventes do grupo radical reabsorvidos depois.
+- **Fac-ção radical interna:** **Calixto Rivaz** (15, expulso após arco Cauã sub-quest pós-recrutamento) lidera ala "ataque direto FIR". Cauã defende paciência. Calixto morto em ataque suicida, e quem sobrou do grupo radical vai embora dos túneis, sem voltar (catalyst da reflexão filosófica Cauã pós-recrutamento).
 
 ### Tradições internas
 
@@ -674,7 +674,7 @@ Sobrevivência cooperativa em terreno hostil. Sem manifesto. Lealdade horizontal
 ### Eventos históricos
 
 - **-4 a 0**: Comunidade canônica consolida após morte Davi (Cauã desce). Crescimento gradual.
-- **Ano 0 (durante jogo)**: Pressão FIR (efluente industrial). Arco Cauã. Sub-quest pós-recrutamento: facção radical destruída.
+- **Ano 0 (durante jogo)**: Pressão FIR (efluente industrial). Arco Cauã. Sub-quest pós-recrutamento: Calixto morre no ataque, e quem sobrou da facção radical vai embora dos túneis, sem voltar.
 
 ### Relações
 
@@ -745,4 +745,4 @@ Cauã não vem de facção formal porque os Dutos Infernais funcionam como **com
 
 ---
 
-**Última revisão:** 2026-12-24: no Bronze, as sementes-relíquia que a sidequest recupera se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4, eventos históricos); a Solane é menina, prima distante da Jaci, pela decisão do líder de 24/12/2026 (§4, NPCs secundários nomeados). Revisão anterior: 2026-12-23: a música da Noite Calada soa sem voz humana, com a linha da Linda no teremim do tema dela (Underground do Silêncio, Tradições internas), pelas decisões de som do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: o Calixto morre no ataque e quem sobrou da facção radical vai embora dos túneis, sem voltar, pela decisão do líder de 25/12/2026 sobre a perda do Cauã (§7, NPCs secundários nomeados e eventos históricos); o Calixto morre no Ano 0, no ataque do arco do Cauã, pela decisão do líder de 25/12/2026 sobre a morte dele (§6, Tradições internas). Revisão anterior: 2026-12-24: no Bronze, as sementes-relíquia que a sidequest recupera se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4, eventos históricos); a Solane é menina, prima distante da Jaci, pela decisão do líder de 24/12/2026 (§4, NPCs secundários nomeados). Revisão anterior: 2026-12-23: a música da Noite Calada soa sem voz humana, com a linha da Linda no teremim do tema dela (Underground do Silêncio, Tradições internas), pelas decisões de som do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.

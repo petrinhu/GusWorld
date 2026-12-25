@@ -11,7 +11,7 @@
 - **Tipo:** Setting principal | Cidade | Vilarejo | Catedral | Estação | Ponto geográfico | Sub-local
 - **Era:** 0 (Era Lendária) | 1 (Pré-Código / Neo-Sylvania) | 2 (Era do Compilador) | 3 (Era Sterling / presente) | Cross-eras
 - **Localização canon:** referência geográfica/relacional (ex: "borda oeste Selve Sombria")
-- **Status:** `✅ canônico` | `🟡 lendário` (mencionado mas localização hoje desconhecida) | `🔴 saqueado` | `💀 destruído` | `⚪ abandonado funcional` (mecanismos continuam operando sem habitantes)
+- **Status:** `✅ canônico` | `🟡 lendário` (mencionado mas localização hoje desconhecida) | `🔴 saqueado` | `💀 destruído` | `⚪ abandonado funcional` (mecanismos continuam operando sem habitantes) | `⚪ abandonado no mapa, habitado` (abandonado para a cidade, com famílias morando dentro)
 - **Cross-ref:** doc canônico principal
 
 ---
@@ -26,7 +26,7 @@
 | **Dutos Infernais** | Setting principal | 1+2+3 | Subterrâneo industrial-arcano | ✅ canônico | `environments/04-dutos-infernais.md` |
 | **Setor Mirage** | Setting principal | 2 + 3 | Adjacente ao Núcleo, distrito ofuscamento | ✅ canônico | `environments/05-setor-mirage.md` |
 | **Periferia** | Setting principal | 2 + 3 | Bairro oeste da Cidade | ✅ canônico | `environments/06-periferia.md` |
-| **Zona do Silêncio** | Setting principal | 2 + 3 | Distrito acusticamente morto, norte da Cidade | ⚪ abandonado funcional | `environments/07-zona-do-silencio.md` |
+| **Zona do Silêncio** | Setting principal | 2 + 3 | Distrito acusticamente morto, norte da Cidade | ⚪ abandonado no mapa, habitado | `environments/07-zona-do-silencio.md` |
 | **Selve Profunda** | Setting principal | Cross-eras (3 densa) | Núcleo central da Selve | ✅ canônico (climax ato 3) | `environments/08-selve-profunda.md` |
 
 ## 2. Catedrais Neo-Sylvania (Era 1, canon §2 deep-lore)
@@ -205,4 +205,4 @@ Quando varredura sistemática rodar (via narrative-designer agent em modo audito
 
 ---
 
-**Última revisão:** 2026-12-24. Por decisão do líder: as catedrais derivadas da Era 1 são oito, com a Catedral Submersa, edifício distinto da Catedral-Mãe (§2); a Praça do Compilador, na Periferia (§5); a Orla Recursiva é área própria do grafo, e os rios dela são sub-locais dela (§5); o alçapão do Subsolo do Edifício Vance é a entrada da masmorra de oito níveis, e a porta soterrada tranca só um atalho (§5); os nomes Núcleo Kernbrot e Haineck (§5). As Catedrais de Silício são as torres em volta da Cúpula Sterling (§5), por decisão do CPO de 23/12/2026, ratificadas pelo líder em 23/12/2026 às 16h22. Revisão anterior, 2026-05-16: versão inicial pós-Blocos F/G/H/I + deep-lore §2 Era 1.
+**Última revisão:** 2026-12-25. Por decisão do líder de 25/12/2026, a Zona do Silêncio é abandonada no mapa e habitada (§1). Revisão anterior, 2026-12-24. Por decisão do líder: as catedrais derivadas da Era 1 são oito, com a Catedral Submersa, edifício distinto da Catedral-Mãe (§2); a Praça do Compilador, na Periferia (§5); a Orla Recursiva é área própria do grafo, e os rios dela são sub-locais dela (§5); o alçapão do Subsolo do Edifício Vance é a entrada da masmorra de oito níveis, e a porta soterrada tranca só um atalho (§5); os nomes Núcleo Kernbrot e Haineck (§5). As Catedrais de Silício são as torres em volta da Cúpula Sterling (§5), por decisão do CPO de 23/12/2026, ratificadas pelo líder em 23/12/2026 às 16h22. Revisão anterior, 2026-05-16: versão inicial pós-Blocos F/G/H/I + deep-lore §2 Era 1.

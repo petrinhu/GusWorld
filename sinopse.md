@@ -21,7 +21,7 @@ O mapa canônico se organiza em torno de duas âncoras opostas (Pillar 5 reformu
 1. **Megacidade ciber-gótica** (GusWorld City, Núcleo Metropolitano). Verticalidade tumoral, neon perpétuo, atmosfera pós-punk, arranha-céus que emulam Catedrais de Silício sob noite contínua. Sintaxe arquitetural angular, monolítica nos perímetros corporativos; orgânica e improvisada nos perímetros pobres.
 2. **Selve Sombria.** Floresta tecnorgânica de fauna e flora biocibernéticas. **A natureza ali não é caos, e sim matemática rígida:** sequências numéricas recorrentes nos espirais de caracóis e nas pinhas, conjuntos de Mandelbrot nas margens dos rios da Orla Recursiva, ruído Perlin determinístico subjacente ao que parece aleatório. Anomalias do ecossistema, lidas pelos óculos táticos do protagonista, são bugs ou vírus de execução, não acidentes.
 
-Entre as duas âncoras orbitam seis settings menores (Catedrais Neo-Sylvania, Dutos Infernais, Setor Mirage, Periferia, Zona do Silêncio, Selve Profunda), cada um arena mecânica de um companheiro de party. O contraste entre cidade e Selve é mantido deliberado durante atos 1 e 2; só o ato 3 mistura paletas, como recompensa narrativa.
+Entre as duas âncoras orbitam seis settings menores (Catedrais Neo-Sylvania, Dutos Infernais, Setor Mirage, Periferia, Zona do Silêncio, Selve Profunda). Os cinco primeiros são arenas mecânicas de companheiros de party, e a Selve Profunda é o fim da jornada, sem dono; a arena da Jaci é a Selve Sombria. O contraste entre cidade e Selve é mantido deliberado durante atos 1 e 2; só o ato 3 mistura paletas, como recompensa narrativa.
 
 Além de GusWorld City, três cidades-irmãs povoam o canon e aparecem por correspondência, sussurro de rádio, ou referência documental:
 
@@ -98,7 +98,7 @@ Seis canônicos, peers de Gus entre 11 e 14 anos. O Cauã entra na missão de ab
 | **"Requiem"** | Bento Chevalier | 14 | Tanque gravitacional | Asmódico (exceção Pillar 2, magia analógica mecânica) | Catedrais Neo-Sylvania | Irmão-aprendiz (sem nome canon) morto antes de -7; Hilário Tepenkov morto em -7 no surto Patch-Zero da Catedral Atelaiá; Bento sobreviveu aos 7 |
 | **"Siren"** | Linda Neumann | 12 | Crowd Control sônico | Óxido | Zona do Silêncio | Toca-discos histórico da família apreendido na batida Sterling Corp + FIR à casa Neumann em -8; Linda tinha 4 |
 | **"Grid"** | Dante Alencar | 13 | Suporte/fortificação (Asmódico migrando para C-Arcane late game) | Asmódico → C-Arcane | Periferia | Pai Salviano Alencar morto, cooperativa Alencar destruída por engenharia financeira Sterling em -8; Dante recrutado por Diretor Cassiano Vorto (FIR) aos 8 anos. **Traidor canon da party** |
-| **"Proxy"** | Jaci Vanderbist | 11 | Healer biológica | Pythia (bio-hacking) | Selve Sombria (vilarejo Pelicano Branco) | Pais Lia e Solano mortos no surto silencioso de -8; criada pela avó Anciã Mariana Vanderbist |
+| **"Proxy"** | Jaci Vanderbist | 11 | Healer biológica | Pythia (bio-hacking) | Selve Sombria (vilarejo Pelicano Branco, à entrada da Selve Profunda) | Pais Lia e Solano mortos no surto silencioso de -8; criada pela avó Anciã Mariana Vanderbist |
 
 A traição de Dante segue arquitetura canon. Abordado por Vorto aos cinco anos e meio, no funeral do pai Salviano, em -7,5, e recrutado formalmente aos oito, em -5, opera como mole interno da party sob a ameaça à mãe, Edilma Alencar, presente e isolada na Periferia; no Ato 3 a Sterling Corp a leva à **Caverna dos Perdidos** (subterrânea profunda Selve Sombria, nordeste do Pântano Markov, abaixo de raízes ancestrais, passagem secreta conhecida só por Sterling brass). O jogador o vê em três camadas: primeiro parece vítima; na traição, cínico ("eu escolhi"); só na Caverna se descobre a ameaça à mãe, que ele escondia. Ele acha que escolheu, mas o caminho foi montado. O acesso ao aparelho do Gus vem de uma coincidência fabricada: o doutor que ajusta o aparelho some, obra da empresa, e na emboscada encenada uma peça se quebra de propósito, e o conserto pede os dedos do Dante. Com o tempo ele passa a copiar o Gus, com as manias dele, e o Bento nota que a letra não é a do Dante. O reveal ocorre no Ten, no início do Ato 3, na entrada das Catedrais de Silício; a degradação visível do hardware do Gus começa antes, três recrutamentos depois da entrada do Dante. No ramo da redenção com sucesso, o Dante morre em cena, calado: entra na frente do tiro de Vorto destinado a Gus; no instante do tiro a imagem vai para o rosto da mãe atrás da grade e, quando volta, ele está no chão, sem ferida à mostra, e entrega a Gus o **cordão de 89 nós**, que Gus carrega no pulso esquerdo dali em diante. A caverna desaba e o corpo se perde. A escolha binária subsequente (perdoar ou rejeitar) condiciona o Dragon Victory.
 
@@ -156,14 +156,16 @@ O Yaldabaoth, os arcontes, o Pleroma e a Barbelo ficam no jogo, amarrados à his
 4. **Setor Mirage** + Iara. Distrito de ofuscamento holo-publicitário, Cult Mirage opera ali.
 5. **Periferia** + Dante. Cooperativismo familiar destruído pela Sterling; sub-locais canon: Subestação 11, Oficina Alencar (abandonada funcional, usada pelo Dante como disfarce).
 6. **Zona do Silêncio** + Linda. Distrito acusticamente morto (Operação Espelho Acústico Sterling). Estação Espelho Acústico (Posto 7), Câmara do Equinócio Acústico (descoberta por Joaquim Bartolomeu em -3).
-7. **Selve Sombria** + Jaci. Floresta tecnorgânica. Sub-locais: Vilarejo Pelicano Branco, Trilha dos Pioneiros (50 placas de latão Era 2), Caverna dos Perdidos (cela da Edilma no Ato 3; morte do Dante no ramo da redenção com sucesso).
-8. **Selve Profunda** (fim da viagem no Ato 3: a última masmorra fica no coração dela). Núcleo Kernbrot Interno. Orla Recursiva como faixa de transição (Rio Verdor, Rio Vesperal, Rio Lentíssimo, todos com coastline fractal Mandelbrot). A volta é pelas drenagens, que depois viram atalho, até debaixo da Cúpula, onde é a última luta.
+7. **Selve Sombria** + Jaci. Floresta tecnorgânica. Sub-locais: Trilha dos Pioneiros (50 placas de latão Era 2), Caverna dos Perdidos (cela da Edilma no Ato 3; morte do Dante no ramo da redenção com sucesso).
+8. **Selve Profunda** (fim da viagem no Ato 3: a última masmorra fica no coração dela). Núcleo Kernbrot Interno. À entrada, o Vilarejo Pelicano Branco: os registros da fundação o põem na borda da Selve Sombria, e ninguém no vilarejo lembra de ter se mudado. A volta é pelas drenagens, que depois viram atalho, até debaixo da Cúpula, onde é a última luta.
+
+A **Orla Recursiva** (Rio Verdor, Rio Vesperal, Rio Lentíssimo, todos com coastline fractal Mandelbrot) é área própria do mapa.
 
 ### Catedrais Neo-Sylvania (canon §2 deep-lore)
 
 Estrutura Era 1 (origem -950) com oito catedrais canônicas: as cinco conhecidas abaixo, a Catedral Submersa e duas perdidas; a Catedral-Mãe, origem delas, fica fora das oito. Cada catedral menor tem uma face na cidade e uma raiz na floresta, ligadas por baixo:
 
-- **São Camilo** (subroutine acústica): catedral menor ativa, sede primaz da Ordem Recursiva no presente.
+- **São Camilo** (subroutine acústica): saqueada por operação Sterling em -8; a sede primaz da Ordem Recursiva vive escondida num anexo no Núcleo.
 - **Quarta** (subroutine archive lítico, nome próprio perdido em inscrição parcial): sede informal Ordem.
 - **Quinta** (subroutine calendário, nome próprio perdido em inscrição parcial): sede informal Ordem.
 - **Atelaiá** (subroutine irrigação): saqueada por operação Sterling em -3.
@@ -194,7 +196,7 @@ A **Ordem Recursiva** é facção canon de cooperação espontânea austríaca. 
 
 Liderança presente: **Mestre-Hierofante Velhusto** (sobrenome próprio não-canonizado in-world por tradição cerimonial; mestres altos abandonam o sobrenome ao alcançar o título, conservando apenas o nome cerimonial). Mentor distante de Bento. Mantém biblioteca canônica.
 
-Aprendiz canon de relevo: **Beatriz Pólvora** (aprendiz consagrada no presente, geração imediatamente abaixo da liderança).
+Aprendiz canon de relevo: **Beatriz Pólvora** (aprendiz do Bento, no segundo ano de aprendizado).
 
 ### Selo dos Quatro Instrumentos (canon Pillar 3, motivo visual apenas)
 
@@ -206,6 +208,8 @@ O selo da Ordem Recursiva é composto por quatro instrumentos canônicos dispost
 4. **Martelo** (impulso do cinzel)
 
 O selo aparece visualmente em paramentos litúrgicos, em pavimentação de pátios, em estampas de cartões, em estandartes. **NÃO se explica o selo literalmente no jogo**; aparece como elemento de mundo. Leitor familiar reconhece a iconografia; leigo registra apenas como signo litúrgico de uma ordem fictícia.
+
+O Gus acha um selo mais velho, com um quinto instrumento, o prumo; nada é dito em palavras.
 
 ## §10. Camadas pervasivas (densidade canônica ~10 a 15%)
 
@@ -231,7 +235,7 @@ Cronologia compacta do antagonismo central. Datas em ano relativo ao presente do
 | **-22** | Sterling assume CTO da Apex-Data. |
 | **-19** | Apex-Data declara Chapter 11; Sterling articula aquisição predatória. |
 | **-12** | Sterling Corp formalmente fundada (sobre cadáveres de Apex, Nexus-Cloud, Core-Synth Bio-Tech). |
-| **-8** | Cooperativa Alencar destruída por engenharia financeira (Diretor Theodoro Calveri assina). Batida Sterling Corp + FIR à casa Neumann no mesmo ano: toca-discos histórico apreendido (Linda tem 4 anos). Surto silencioso no Pelicano Branco, que o Underground atribui ao Patch-Zero (mortes Lia e Solano Vanderbist, Jaci órfã aos 3). |
+| **-8** | Cooperativa Alencar destruída por engenharia financeira (Diretor Theodoro Calveri assina). Batida Sterling Corp + FIR à casa Neumann no mesmo ano: toca-discos histórico apreendido (Linda tem 4 anos). Surto silencioso no Pelicano Branco, que o Underground atribui ao Patch-Zero (mortes Lia e Solano Vanderbist, Jaci órfã aos 3). Saque Sterling à Catedral São Camilo; a sede da Ordem Recursiva passa a viver escondida num anexo no Núcleo. |
 | **-7.5** | Salviano Alencar morre, seis meses depois da destruição da cooperativa. Vorto aborda Dante (5) no funeral. |
 | **-7** | Surto Patch-Zero na Catedral Atelaiá. Hilário Tepenkov morto. Bento sobrevive aos 7 (wound canônica adicional, antecedida pela morte do irmão-aprendiz sem nome). |
 | **-5** | Davi Berenger (16) morto na Subestação 7 dos Dutos Infernais, alvo Sterling. Cauã (8) perde irmão. Dante (8) recrutado formalmente por Diretor Cassiano Vorto (FIR), que o abordara no funeral do pai. Pyotor e Gargi Vance separam-se amigavelmente (Gus tem 6). |
@@ -246,7 +250,7 @@ Cronologia compacta do antagonismo central. Datas em ano relativo ao presente do
 
 Estrutura canon de três atos sobre oito beats Kishōtenketsu, com o Cauã recrutado na abertura e os outros companions em ordem livre em B.6.
 
-**Ato 1 (setup).** Gus opera scripts locais a partir do apartamento Vance, do Setor Tavus, do Mercado da Sucata Honesta. O sumiço do Brunus, mentor de poucas semanas, abre o jogo; o pai sabe mais do que diz. Na missão de abertura, nos Dutos, o Gus conhece o Cauã, o primeiro companion. Descobre o silêncio sistemático nas Catedrais saqueadas (Atelaiá, São Vargas) e o eco off-screen da queda de Polis-Vermelha como sinal de algo maior; padrão de operação Sterling começa a se desenhar pela soma dos casos individuais (Davi Berenger, batida Neumann, Cooperativa Alencar).
+**Ato 1 (setup).** Gus opera scripts locais a partir do apartamento Vance, do Setor Tavus, do Mercado da Sucata Honesta. O sumiço do Brunus, mentor de poucas semanas, abre o jogo; o pai sabe mais do que diz. Na missão de abertura, nos Dutos, o Gus conhece o Cauã, o primeiro companion. Descobre o silêncio sistemático nas Catedrais saqueadas (Atelaiá, São Vargas, São Camilo) e o eco off-screen da queda de Polis-Vermelha como sinal de algo maior; padrão de operação Sterling começa a se desenhar pela soma dos casos individuais (Davi Berenger, batida Neumann, Cooperativa Alencar).
 
 **Ato 2 (confronto).** Os outros cinco companions recrutados em rota livre. Cada arco de companion abre um setting (Catedrais via Bento, Dutos via Cauã, Setor Mirage via Iara, Zona via Linda, Periferia via Dante, Selve via Jaci) e deixa uma perda sem volta. O Brunus está sempre um passo à frente: deixa rastros em cada região. Sterling Corp emerge como antagonista articulado, FIR como vassalo regulatório, Cult Mirage como culto manipulador, Underground do Silêncio como rede aliada descentralizada. Patch-Zero manifesta em quatro canais (texto, áudio, persona, bug Perlin) sem ser nomeado pela maioria da população. A telemetria do Gus degrada três recrutamentos depois da entrada do Dante, e o Gus culpa o Patch-Zero.
 

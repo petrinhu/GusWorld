@@ -64,11 +64,11 @@ Disputa interna dos runners juvenis dos Dutos: facção do Cauã (defesa) vs fac
 
 ## Mini-quest posterior (crise + reflexão)
 
-**Crise:** facção radical, sem Cauã liderando dia-a-dia, fez ataque a base FIR e foi embora dos túneis, a perda sem volta do arco. Sobreviventes pedem socorro. Cauã volta sozinho (ou com Gus + party); precisa reconstruir comunidade desmoralizada.
+**Crise:** facção radical, sem Cauã liderando dia-a-dia, fez ataque a base FIR. A perda sem volta do arco: o Calixto Rivaz, líder da facção, morre no ataque, e quem sobrou dela vai embora dos túneis, sem voltar. Cauã volta sozinho (ou com Gus + party); precisa reconstruir comunidade desmoralizada.
 
 **Reflexão filosófica:** Cauã duvida: "minha velocidade salva ou condena? eu deveria ter ficado?" Gus contra-argumenta com analogia C-Arcane: "rotina principal não pode rodar em todos os processadores ao mesmo tempo. você escalou. delegou. confiou na thread errada, mas a thread também tinha agência."
 
-**Resolução:** ação concreta (resgatar sobreviventes) + insight (delegar com método, não com fé cega). Destrava: **upgrade exo-botas hidráulicas** (mobilidade vertical aprimorada, pulo duplo permanente em combate).
+**Resolução:** ação concreta (reconstruir a comunidade) + insight (delegar com método, não com fé cega). Destrava: **upgrade exo-botas hidráulicas** (mobilidade vertical aprimorada, pulo duplo permanente em combate).
 
 ---
 
@@ -120,4 +120,4 @@ Cauã chega de noite. Inácia tá sentada à mesa. Caixa de zinco aberta na fren
 
 ---
 
-**Última revisão:** 2026-12-24: o bilhete do vilão na saída da missão de abertura, pela decisão do líder de 24/12/2026, com a reação calada do Cauã, como na proposta escolhida (Fase 1); a facção radical que vai embora dos túneis, a perda sem volta do arco, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos (Mini-quest posterior). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-25: na perda sem volta do arco, o Calixto morre no ataque e quem sobrou da facção radical vai embora dos túneis, sem voltar, pela decisão do líder de 25/12/2026 sobre a perda do Cauã (Mini-quest posterior). Revisão anterior: 2026-12-24: o bilhete do vilão na saída da missão de abertura, pela decisão do líder de 24/12/2026, com a reação calada do Cauã, como na proposta escolhida (Fase 1); a facção radical que vai embora dos túneis, a perda sem volta do arco, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos (Mini-quest posterior). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).

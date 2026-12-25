@@ -3,7 +3,7 @@
 > **Status:** Canônico (Bloco F, environmental storytelling).
 > **Era predominante:** Cross-eras (existe nas 3, mutável). Substrato Era 1 sobrevivente; presença humana cross-eras (rota dos pioneiros Era 2, anomalias Sterling Era 3).
 > **Ato narrativo:** Cross-act. Tutorial ato 1 (Orla Recursiva), meio-jogo ato 2 (Pântano de Markov), climax ato 3 (Núcleo Kernbrot).
-> **Companion home:** n/a (cross-companion). [[jaci-proxy]] tem **Selve Profunda** ([[08-selve-profunda.md|setting 08]]: vilarejo Pelicano Branco + Núcleo Kernbrot). Este doc cobre Selve **acessível** (Orla + Pântano + bordas Kernbrot).
+> **Companion home:** [[jaci-proxy]]: a Selve Sombria é a arena dela, e a **Selve Profunda** ([[08-selve-profunda.md|setting 08]]: vilarejo Pelicano Branco + Núcleo Kernbrot) é o fim da jornada, sem dono. Este doc cobre Selve **acessível** (Orla + Pântano + bordas Kernbrot).
 
 ## 1. Identidade
 
@@ -133,4 +133,4 @@ A câmera entra por uma trilha normal. Há vento. Há canto de coruja distante. 
 
 ---
 
-**Última revisão:** 2026-12-23: o som da Selve segue as decisões de som do líder de 23/12/2026: nenhuma voz humana no canal 2 e o ambiente sonoro Chuva que Conta (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo. **Exceção pontual:** §11 acrescentado em 31/08/2026 por autorização expressa do líder; §11 revisado em 05/09/2026 por decisão do líder. §11 ganhou o chefe da corrupção em 22/12/2026 por decisão do líder. O caminho do trunfo Gödel em §11 é decisão do líder da mesma data.
+**Última revisão:** 2026-12-25: a arena da Jaci é a Selve Sombria, e a Selve Profunda é o fim da jornada, sem dono (cabeçalho), pela decisão do líder de 25/12/2026 sobre a arena da Jaci. Revisão anterior: 2026-12-23: o som da Selve segue as decisões de som do líder de 23/12/2026: nenhuma voz humana no canal 2 e o ambiente sonoro Chuva que Conta (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo. **Exceção pontual:** §11 acrescentado em 31/08/2026 por autorização expressa do líder; §11 revisado em 05/09/2026 por decisão do líder. §11 ganhou o chefe da corrupção em 22/12/2026 por decisão do líder. O caminho do trunfo Gödel em §11 é decisão do líder da mesma data.

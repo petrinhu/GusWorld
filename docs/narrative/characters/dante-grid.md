@@ -63,7 +63,7 @@ Dante segue **a estrutura aparente**, mas cada beat é cobertura para a operaç�
 | **Prova** | Combate com FIR; Dante salva Gus de uma armadilha (genuíno; precisa do Gus vivo) | Genuíno operacionalmente. Estratégia. |
 | **Retorno do arco** | Junta-se à party. Torre Modular Anti-Aérea destravada. Manutenção gratuita do aparelho ortodôntico do Gus oferecida. | **Rootkit começa a ser instalado nesta manutenção.** |
 
-A perda sem volta do arco: a peça do aparelho soldada pela mãe.
+A perda sem volta do arco: a peça do aparelho soldada pela Edilma, mãe do Dante.
 
 ---
 
@@ -120,7 +120,7 @@ Player decide. Duas opções (detalhes em `arco-principal.md`):
 
 **Edilma Alencar em todos os ramos:** no Ato 3 ela é levada à Caverna dos Perdidos. Na redenção com sucesso, o Dante leva a chave da bancada e a entrega ao Gus na Caverna, e ela sai da Caverna com o Gus (cena em `deep/characters/dante-grid.md` §6). Na captura e na redenção que falha, a party a liberta depois do clímax com a chave da cela que o Dante deixou na bancada da oficina antes do reveal, e quem conta a ela o que houve com o filho é o Gus. A chave prova que ele planejava soltá-la, em qualquer ramo.
 
-**Antes e depois da Caverna:** depois do reveal e antes da Caverna vêm a noite do Gus no apartamento Vance, sem o cordão e sem a escolha, e a cena do Almagre, com os três dias na Oficina Alencar; logo depois da Caverna, com o cordão no pulso do Gus, vem a escolha de perdoar ou rejeitar o Dante (cenas em `deep/characters/dante-grid.md` §6).
+**Antes e depois da Caverna:** depois do reveal e antes da Caverna vêm a noite do Gus no apartamento Vance, sem o cordão e sem a escolha, a cena do Almagre, que só acontece se o Gus contar a notícia, e os três dias do Almagre na Oficina Alencar; logo depois da Caverna, com o cordão no pulso do Gus, vem a escolha de perdoar ou rejeitar o Dante (cenas em `deep/characters/dante-grid.md` §6). Se o Gus contar a notícia, depois dos três dias o Almagre some por uma semana.
 
 ---
 
@@ -198,4 +198,4 @@ Três leituras: a oficial (do coração), o engano de remédio e a suspeita da e
 
 ---
 
-**Última revisão:** 2026-12-24. A Caverna dos Perdidos antes da luta do Sterling e a chave da bancada que o Dante leva e entrega ao Gus na Caverna, na redenção com sucesso, pelas decisões do líder de 24/12/2026 sobre os pontos em aberto do enredo. Duas opções no destino do Dante, com a captura em que ele fica incapacitado e é dado como morto, sem corpo, e o ritual do Bento sem o corpo quando chega a notícia da morte, pelas decisões do líder de 24/12/2026. A perda sem volta do arco, a peça do aparelho soldada pela mãe, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos. A noite do Gus no apartamento Vance, sem o cordão e sem a escolha, e a cena do Almagre, com os três dias na Oficina Alencar, depois do reveal e antes da Caverna, e a escolha de perdoar ou rejeitar, com o cordão, logo depois da Caverna, pelas decisões do líder de 24/12/2026 sobre as cenas antes da Caverna e a noite do Gus. Revisão anterior: 2026-12-23. Três camadas, acesso montado, alarme contado da entrada do Dante, morte em cena e calada na Caverna, investigação em três peças e pistas do Ato 2, pelas decisões do líder de 23/12/2026. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-25. O Almagre depois da revelação, pela decisão do líder de 25/12/2026. Revisão anterior: 2026-12-24. A Caverna dos Perdidos antes da luta do Sterling e a chave da bancada que o Dante leva e entrega ao Gus na Caverna, na redenção com sucesso, pelas decisões do líder de 24/12/2026 sobre os pontos em aberto do enredo. Duas opções no destino do Dante, com a captura em que ele fica incapacitado e é dado como morto, sem corpo, e o ritual do Bento sem o corpo quando chega a notícia da morte, pelas decisões do líder de 24/12/2026. A perda sem volta do arco, a peça do aparelho soldada pela mãe, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos. A noite do Gus no apartamento Vance, sem o cordão e sem a escolha, e a cena do Almagre, com os três dias na Oficina Alencar, depois do reveal e antes da Caverna, e a escolha de perdoar ou rejeitar, com o cordão, logo depois da Caverna, pelas decisões do líder de 24/12/2026 sobre as cenas antes da Caverna e a noite do Gus. Revisão anterior: 2026-12-23. Três camadas, acesso montado, alarme contado da entrada do Dante, morte em cena e calada na Caverna, investigação em três peças e pistas do Ato 2, pelas decisões do líder de 23/12/2026. Canônico (expansão Bloco G).

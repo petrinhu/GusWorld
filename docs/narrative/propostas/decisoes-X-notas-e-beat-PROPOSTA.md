@@ -64,7 +64,7 @@ Este beat nasce da fala do Bento na Cena 2, e o **X-06 ("Pythia sequer compila" 
 
 ### B-01: onde na campanha
 
-**Proposta: dentro da "Mini-quest posterior (crise + reflexão)" do Cauã** (`characters/caua-volt.md:65-67`), quando a facção radical foi destruída, os sobreviventes pedem socorro e ele **precisa reconstruir a comunidade desmoralizada**. Ou seja: no momento em que ele volta a **ensinar**.
+**Proposta: dentro da "Mini-quest posterior (crise + reflexão)" do Cauã** (`characters/caua-volt.md:65-67`), quando o Calixto morreu no ataque e quem sobrou da facção radical foi embora dos túneis, sem voltar, e ele **precisa reconstruir a comunidade desmoralizada**. Ou seja: no momento em que ele volta a **ensinar**.
 
 Três razões:
 
@@ -184,4 +184,4 @@ Ou seja: o shuffle bag de barks do Cauã precisa de **um flag de estado**, não 
 
 ---
 
-**Última revisão:** 2026-07-26. **PROPOSTA.** Nada aplicado, nada canonizado.
+**Última revisão:** 2026-12-25: o Calixto morre no ataque e quem sobrou da facção radical vai embora dos túneis, sem voltar, pela decisão do líder de 25/12/2026 sobre a perda do Cauã (B-01). Revisão anterior: 2026-07-26. **PROPOSTA.** Nada aplicado, nada canonizado.

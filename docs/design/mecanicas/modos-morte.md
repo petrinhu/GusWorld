@@ -250,18 +250,9 @@ int difficult_recovery_stage = 0;
 
 ---
 
-## §4. Atualização do Pillar 4 (`pillars.md`), APLICADA em 10/07/2026
+## §4. Pillar 4 (`pillars.md`)
 
-A atualização abaixo já está aplicada em `docs/design/pillars.md`, seção "Game over, 4 modos escalonados por dificuldade" (linhas 136 a 143, conferido em 24/12/2026). **Ela foi aplicada em 10/07/2026, no projeto anterior**, pelo commit `1ebd2734` (*"docs(pillars): Pillar 4 'Game over' de 2 -> 4 modos de morte"*), no mesmo dia das decisões do líder que o §2 registra; chegou a este repositório **já aplicada**, dentro do commit fundador do corpus (`8d81293`, 22/08/2026). O item `G3`, de 24/08/2026, é ato separado e posterior: ele canonizou §1 a §5 deste documento, não aplicou a mudança no `pillars.md`. O trecho de 2 níveis (Normal/Hard) não existe mais no arquivo; `pillars.md` hoje descreve os 4 modos e aponta de volta para este documento, chamando-o de "detalhe canônico". A seção "Sistemas-âncora > Dificuldade, 4 modos" (linhas 275 a 278 de `pillars.md`) também já reflete os 4 níveis, e não repete mais o texto antigo de Normal/Hard.
-
-Trecho hoje vigente em `pillars.md` (citado sem alteração):
-
-> A morte de Gus tem consequência mecânica distinta por nível (default = **Médio**; detalhe canônico em `docs/design/mecanicas/modos-morte.md`, decisões do líder 2026-07-03/10). O jogo nunca muda a dificuldade sozinho: o jogador a escolhe ao criar o save e pode baixá-la a qualquer hora, com aviso e confirmação, mas nunca subi-la, e no save Hardcore ela não muda (corte `C-06`; decisões do líder de 23/12/2026 e de 24/12/2026). Os quatro níveis:
->
-> - **Fácil**: HP=0 → reload do último save (game over JRPG clássico). Depois de três derrotas na mesma luta, o jogo oferece seguir a história como se o jogador tivesse vencido, sem prêmio, e essa vitória sem prêmio ainda entrega o que a história exige; quem recusa continua tentando, e as duas lutas finais ficam fora da oferta. Aceitar a oferta conta como luta pulada (decisões do líder de 23/12/2026 e de 24/12/2026; detalhe em `docs/design/mecanicas/modos-morte.md` §1, e o efeito nas conquistas em `docs/design/mecanicas/conquistas.md` §5.11). É uma oferta que o jogador aceita ou recusa, e a dificuldade não muda sozinha (corte `C-06`).
-> - **Médio** *(default)*: HP=0 → whiteout no Hospital com perdas (economia Fibonacci, `economia.md` §3).
-> - **Difícil**: HP=0 → respawn deslocado + stats quase-zero (Selve Sombria se criatura matou / casa destruída se humano), recuperação por marcos. Enquadramento **técnico** (fail-safe corrompido, log glitchado, sem testemunha nem reconhecimento de "quase-morte") — protege a exclusividade do Dragon Victory.
-> - **Hardcore/Hell** *(unlock pós-zerar o Difícil, preso à máquina)*: HP=0 → **kernel panic puzzle** como ÚLTIMA CHANCE (resolve = sobrevive; falha = **permadeath** real). Save isolado, cifrado+selado, apagado na morte: depois dela, o jogo não consegue mais carregar o save (decisão do líder de 24/12/2026).
+O texto vigente dos quatro modos de Game over está em `docs/design/pillars.md`, seção "Game over — 4 modos escalonados por dificuldade" (Pilar 4). Esta seção não o repete. O detalhe de cada modo está nas §1 a §3 deste documento.
 
 **RESOLVIDO 2026-07-10 (contradição entre 2 canons):** o Pillar 4 original (2026-05-15) descrevia o Hard mode com um **kernel panic puzzle** como última chance antes do permadeath ("falhar = game over real" — morte condicional, não incondicional). O canon do Hardcore de 2026-07-03 (memória `project_morte_dificuldade_canon`) dizia que a morte era incondicionalmente final, sem mencionar o puzzle. Eu havia recomendado a opção **(a)** — manter o puzzle como última chance — e o **líder aprovou (a)**: o kernel-panic puzzle sobrevive no Hardcore (§2.3a), o wipe só dispara se o jogador falhar o puzzle. Preserva o gancho mecânico original e dá agência coerente com o Pillar 1 (lógica vence força) em vez de um dado puro de sorte-ou-fim.
 

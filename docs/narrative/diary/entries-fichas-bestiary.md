@@ -566,7 +566,7 @@ Cada facção tem ficha visual + texto. Knowledge cresce em 3 estados como nos c
 | Cor | cinza-aço + cyan-faísca + verde-LED-spray |
 | Origem | Era 1 (infra) + Era 2 (reuso) + Era 3 (reconfig Sterling/FIR); comunidade juvenil consolida -4 a 0 (Cauã desce após morte Davi) |
 | Filosofia | sobrevivência cooperativa em terreno hostil; lealdade horizontal; desconfiança ampla |
-| Líderes | sem hierarquia; Cauã líder informal. Segundo: Tao Berisi (12). Outros: Bel Galvão (14), Inês Marçal (11), Pirilampo (13), Tata Bruno (10). Facção radical interna: a fração curta de Calixto Rivaz, expulso e morto em -2 na primeira detonação, que destruiu a fração; a sub-quest pós-arco Cauã reabsorve os sobreviventes que escaparam, e alguém ainda risca a marca dele em duto novo |
+| Líderes | sem hierarquia; Cauã líder informal. Segundo: Tao Berisi (12). Outros: Bel Galvão (14), Inês Marçal (11), Pirilampo (13), Tata Bruno (10). Facção radical interna: a fração curta de Calixto Rivaz, expulso em -2 e morto no ataque dela à FIR, no Ano 0; quem sobrou dela vai embora dos túneis, sem voltar, e alguém ainda risca a marca dele em duto novo |
 | Aliados | Underground (pós-arco Linda); Selve indireta |
 | Inimigos | FIR (frontal); Sterling Corp (indireto) |
 | Setting | [[04-dutos-infernais|Dutos Infernais]] |
@@ -723,7 +723,7 @@ Ideia conjunta do criador supremo e do Gus Dragon, registrada em 06/09/2026.
 ## §6. Cross-refs (sticky-notes Bloco I)
 
 ### Mapas Bloco H ↔ Fichas
-- Companions têm cross-ref direto a [[entries-mapas-timeline|Mapa de setting home]]: Cauã ↔ Mapa 4 (Dutos), Iara ↔ Mapa 5 (Mirage), Bento ↔ Mapa 3 (Catedrais), Linda ↔ Mapa 7 (Silêncio), Dante ↔ Mapa 6 (Periferia), Jaci ↔ Mapa 8 (Selve Profunda).
+- Companions têm cross-ref direto a [[entries-mapas-timeline|Mapa de setting home]]: Cauã ↔ Mapa 4 (Dutos), Iara ↔ Mapa 5 (Mirage), Bento ↔ Mapa 3 (Catedrais), Linda ↔ Mapa 7 (Silêncio), Dante ↔ Mapa 6 (Periferia), Jaci ↔ Mapa 2 (Selve Sombria).
 - Sterling Locke ↔ Mapa 1 (Núcleo, Cúpula Sterling no ato 3); Mapa 9 (macro, Cúpula visível em escala).
 - Patch-Zero ↔ Mapas 2, 8 (Selve + Selve Profunda); Mapa 9 (epicentro Kernbrot).
 
@@ -764,4 +764,4 @@ Ideia conjunta do criador supremo e do Gus Dragon, registrada em 06/09/2026.
 
 ---
 
-**Última revisão:** 2026-12-24. O F051 cedo no Ato 2, na primeira entrada do Patch-Zero no Diário, como no arco principal e em `diary/foreshadow-links.md`, com a fala do Patch-Zero no enredo pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo. Revisão anterior: 2026-05-16. Canônico Bloco H Tipo 3. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25. Na ficha dos Dutos Infernais, quem sobrou da fração radical vai embora dos túneis, sem voltar, pela decisão do líder de 25/12/2026 sobre a perda do Cauã, e o Calixto morre no ataque dela à FIR, no Ano 0, pela decisão do líder de 25/12/2026 sobre a morte dele (§4.7). O mapa de setting home da Jaci é o Mapa 2, da Selve Sombria (§6), pela decisão do líder de 25/12/2026 sobre a arena da Jaci. Revisão anterior: 2026-12-24. O F051 cedo no Ato 2, na primeira entrada do Patch-Zero no Diário, como no arco principal e em `diary/foreshadow-links.md`, com a fala do Patch-Zero no enredo pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo. Revisão anterior: 2026-05-16. Canônico Bloco H Tipo 3. Atualizações exigem aprovação do criador supremo.

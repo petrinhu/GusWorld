@@ -21,7 +21,7 @@
 ## 1. Confirmação da fonte: acesso e as duas bancadas
 
 A leitura da tabela de pendências foi conferida contra o canon, e ele confirma o aviso, sem
-divergência. Há **duas bancadas** no Edifício Vance: a da **Gargi Vance**, ativa, na **sala do
+divergência. Há **duas bancadas de hardware** no Edifício Vance: a da **Gargi Vance**, ativa, na **sala do
 apartamento, 6º andar**, visível da rua (`sinopse.md:80`; `CHARS.md:47`) — **não** é o acesso; e a
 de **Pyotor Vance, herdada pelo Gus**, no **Subsolo do Edifício Vance**, sub-local distinto do
 apartamento, na base do prédio (`PLACES.md:84`), sob um alçapão coberto por carpete que o próprio

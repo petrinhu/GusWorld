@@ -4727,3 +4727,24 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - O quinto instrumento do selo mais velho é o prumo.
 - Linha do tempo da história do jogo (ramos, retornos à linha principal e ponteiros aos arquivos) numa página HTML única, só no computador do líder, fora do repositório; gerar quando as edições em andamento terminarem.
 - Decidiu: o líder.
+
+### 2026-12-25 01:40 -0300 | Morte do Calixto, oferta no clímax do Cauã e visitas do Pyotor
+- O Calixto morre no ataque do arco do Cauã, no Ano 0, e não na detonação de dois anos antes; o inventário de personagens e os textos que o dão como morto antes mudam.
+- No clímax do arco, quem oferece a liderança ao Cauã é o agitador anônimo da Sterling: a oferta é armadilha para forçar a resposta militarizada, e o Cauã recusa.
+- A linha do Pyotor no inventário de personagens pode dizer que até outubro as visitas dele são discretas, escondidas da cidade, e que outubro é a primeira volta às claras.
+- Decidiu: o líder.
+
+### 2026-12-25 02:00 -0300 | Leitura do livro e do stinger pelos agentes
+- Os agentes podem ler `docs/book/` e `docs/narrative/deep/stinger/`. A cifra continua como está, e nada do que há lá se copia, cita ou resume em arquivo não cifrado, mensagem de commit ou mensagem de bus.
+- Decidiu: o líder.
+
+### 2026-12-25 02:05 -0300 | Leitura da área cifrada pelos agentes
+- Os agentes podem ler `docs/_secret/`, como o líder já tinha autorizado. A regra é a mesma do livro e do stinger: nada de lá se copia, cita ou resume em arquivo não cifrado, mensagem de commit ou mensagem de bus.
+- Decidiu: o líder.
+
+### 2026-12-25 02:35 -0300 | Termos no conteúdo, varredura, oficina e a peça soldada
+- O portão de termos proibidos passa a conferir também o conteúdo que o commit acrescenta, indicando arquivo e linha sem mostrar a lista; os casos já existentes vão ao líder, um a um.
+- Depois das edições em andamento, uma varredura única das dúvidas de história, com um revisor opus lendo os arquivos por inteiro, inclusive a área cifrada e o livro.
+- Os três dias do Padim Almagre na Oficina Alencar acontecem sempre; só a semana de sumiço depende de o Gus contar a notícia.
+- A peça do aparelho do Gus foi soldada pela Edilma, mãe do Dante.
+- Decidiu: o líder.

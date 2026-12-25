@@ -20,7 +20,7 @@ Foldback narrativo trata o foreshadow como crédito acumulado. O jogo banca quem
 
 ## Tabela mestre
 
-Ratio de leitura: 154 entradas (F001 a F154). ID formato F### sequencial. Categoria abreviada (DAN=Dante, END=Ending, STE=Sterling, PAT=Patch-Zero, COM-X=Companion X, E1/E2/E3=Lore Era 1/2/3, MEC=mecânico transversal, BRU=Brunus, GNO=camada gnóstica, IRM=irmandade mais velha que as facções, VAN=família Vance). Status: GRAVADO (plant já consolidado em doc canônico) / PREVISTO (planejado em doc canônico mas a implementar em Fase 2) / PROPOSTA (sugestão autoral deste bloco, exige aprovação).
+Ratio de leitura: 155 entradas (F001 a F155). ID formato F### sequencial. Categoria abreviada (DAN=Dante, END=Ending, STE=Sterling, PAT=Patch-Zero, COM-X=Companion X, E1/E2/E3=Lore Era 1/2/3, MEC=mecânico transversal, BRU=Brunus, GNO=camada gnóstica, IRM=irmandade mais velha que as facções, VAN=família Vance). Status: GRAVADO (plant já consolidado em doc canônico) / PREVISTO (planejado em doc canônico mas a implementar em Fase 2) / PROPOSTA (sugestão autoral deste bloco, exige aprovação).
 
 | # | Plant (onde / quando / forma) | Payoff (beat) | Cat. | Personagem-foco | Knowledge gate | Status | Path canônico |
 |---|---|---|---|---|---|---|---|
@@ -168,7 +168,7 @@ Ratio de leitura: 154 entradas (F001 a F154). ID formato F### sequencial. Catego
 | F142 | Os Vance são fundadores caídos: a cidade leva o nome e ninguém repara; a empresa repara (a carta do Calveri, da Aquisições, já dá ao Gus a ascendência "Vance Atelaiá", DA-2) | A empresa sabe de onde o Gus vem antes dele | VAN | Gus | Knowledge média | PREVISTO | `sinopse.md` §4 |
 | F143 | O Gus e o Bento, sem parentesco à vista | São primos distantes, e nenhum dos dois sabe; só no caminho de ouro | VAN / COM-BEN | Gus / Bento | Ouro | PREVISTO | `sinopse.md` §5 |
 | F144 | Três leituras da morte do pai do Dante: a oficial, o engano de remédio e a suspeita da empresa | Investigação em três peças, a terceira só no Ouro, sem fechar por completo; o Dante morre sem saber; nenhuma peça sugere a leitura que o líder retirou | DAN | Dante | Knowledge média / Ouro (3ª peça) | PREVISTO | `characters/dante-grid.md` |
-| F145 | Coincidências entre as perdas das crianças do grupo | O catálogo de crianças da empresa, no Ato 3: capa e página do Dante no caminho normal, todas as treze no Ouro; cada página abre no dia de uma perda; a arrancada é do irmão-aprendiz do Bento; a do Gus está fora, em pasta pendente | STE / DAN | grupo inteiro | n/a (capa) / Ouro (todas) | PREVISTO | `arco-principal.md` (Ato 3) |
+| F145 | Coincidências entre as perdas das crianças do grupo | O catálogo de crianças da empresa, no Ato 3: capa e página do Dante no caminho normal, todas no Ouro; a capa diz treze, e dentro há doze; cada página abre no dia de uma perda; a arrancada é do irmão-aprendiz do Bento; a décima terceira, a do Gus, está fora, em pasta pendente | STE / DAN | grupo inteiro | n/a (capa) / Ouro (todas) | PREVISTO | `arco-principal.md` (Ato 3) |
 | F146 | Uma visita sem dano à casa dos Vance, numa noite, com três suspeitos | A resposta vem no Ato 3 | VAN | Gus / Gargi | n/a | PREVISTO | `arco-principal.md` (fios do Ato 2) |
 | F147 | Depois da recusa da Jaci, os sinais miúdos no vilarejo: a caçadora que conta as vigas de trás para a frente, o reflexo do poço atrasado, as placas de latão viradas | O Patch-Zero passou pelo vilarejo assim mesmo; a recusa só lhe negou a permissão | COM-JAC / PAT | Jaci | Knowledge média | PREVISTO | `arco-principal.md` (Arco Jaci, Ketsu) |
 | F148 | Parte das pichações de Polis-Vermelha no caminho normal; a Otília procura a filha na cidade do Gus | A filha talvez seja a Iara; a pergunta fica quase fechada, sem confirmação | COM-IAR / E3 | Iara / Otília | Knowledge média | PREVISTO | `arco-principal.md` (fios do Ato 2) |
@@ -178,6 +178,7 @@ Ratio de leitura: 154 entradas (F001 a F154). ID formato F### sequencial. Catego
 | F152 | A data oficial do achado do Patch-Zero (-3) contra as datas anteriores espalhadas nos documentos | "Há três anos" é a mentira oficial: o Sterling persegue o Patch-Zero desde menino, e o jogador monta a data verdadeira juntando os documentos; o Cauã desconfia sem prova | STE / PAT | Sterling / Cauã | Knowledge alta | PREVISTO | `sinopse.md` §6, `timeline.md` (-3) |
 | F153 | A carta do Gus endereçada ao apartamento do tio, numa família de casas separadas com a porta da cozinha aberta | Pista; o ponto de pagamento ainda não foi escolhido | VAN | Gus / Yakov | Knowledge média | PREVISTO | decisão do líder de 23/12/2026 12:33 (item 2h) |
 | F154 | O apelido "Dragon" nasce da carta vermelha que o Gus sempre escolhe no jogo de cartas; no começo ele não sabe do antepassado nem do dragão | Só depois ele descobre que o nome já era dele; a coincidência é a pista | VAN | Gus | n/a | PREVISTO | `sinopse.md` §3 |
+| F155 | O Gus acha um selo mais velho que o da Ordem Recursiva, com um quinto instrumento, o prumo; nada é dito em palavras (lugar e momento ainda não escolhidos) | Pista; o ponto de pagamento ainda não foi escolhido | a escolher | Gus | a escolher | PREVISTO | `sinopse.md` §9, decisão do líder de 24/12/2026 08:54 (selo da Ordem) e de 25/12/2026 01:15 (o prumo) |
 
 
 ---
@@ -206,7 +207,7 @@ Bronze paga o foreshadow de Polis-Vermelha caída como espelho: GusWorld City be
 
 Prata paga o foreshadow como vitória limpa mas melancólica. Patch-Zero selado controlado. Polis-Vermelha começa recuperação lenta. Vilarejo seguro com 60% das sementes (recuperação parcial via sub-quest base Sterling abandonada). Dante: por branching #5. Hook 1 pulsa moderado. Diário entry F104 igual.
 
-Ouro paga o foreshadow ancestral inteiro. Doc 15 (F064) confirma linhagem Neo-Sylvania → Verônica → Gus: "selar, não erradicar". Cidades-irmãs cooperam pós-jogo. Bonus epilogue: vilarejo em festival (F101, F063 cena de replantio); Bento em catedral aberta ensinando criança; Cauã + Linda fundando oficina mista nos Dutos (eco F088); Beatriz Pólvora abrindo a Escola de Asmódico (F128). Dante: o Ouro depende só da Knowledge, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso, ele morre na Caverna dos Perdidos salvando o Gus. Hook 1 pulsa menos. F104 ainda toca (Patch-Zero **nunca** destruído; coerência Pillar 2).
+Ouro paga o foreshadow ancestral inteiro. Doc 15 (F064) confirma linhagem Neo-Sylvania → Verônica → Gus: "selar, não erradicar". Cidades-irmãs cooperam pós-jogo. Bonus epilogue: vilarejo em festival (F101, F063 cena de replantio); Bento ensinando criança em outra catedral, e a lacrada continua fechada; Cauã + Linda fundando oficina mista nos Dutos (eco F088); Beatriz Pólvora abrindo a Escola de Asmódico (F128). Dante: o Ouro depende só da Knowledge, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso, ele morre na Caverna dos Perdidos salvando o Gus. Hook 1 pulsa menos. F104 ainda toca (Patch-Zero **nunca** destruído; coerência Pillar 2).
 
 Plants knowledge-gated críticos para Ouro: doc 11 (F057, pichações Polis-Vermelha), doc 13 (F077, bilhete Davi), doc 15 (F064, cripto-glifo Catedral-Mãe), doc 8 (F025, memorando FIR, pela Auditoria Cruzada F125), as duas caixas de zinco (F021 e F074), branching #4 = alertar Cidades-Gêmeas, e F099 negociação Patch-Zero pela terceira opção. Nenhum deles abre ou fecha a saída do Ouro, que pede só os 75% e o padrão resolvido pelo jogador (`diary/knowledge-gates.md` §4.3): o F099 destrava o quebra-cabeça do Locke Core, e os demais enriquecem a vitória. Sem cataclismo se faltar um.
 
@@ -270,7 +271,7 @@ Foreshadow Catedral perdida arco Bento mini-quest pós-recrutamento: F064 (doc 1
 
 Cross-setting F071: cronômetro de Ardenia Falke intacto na vitrine biblioteca privada Velhusto: "Ela está adiantada de nós em algum lugar." Mestres desaparecidos da Ordem em -3 (saque São Vargas) ainda contam tempo. Ambient ético: Velhusto não desistiu de Ardenia, só conteve.
 
-Aprendiz Beatriz Pólvora (F073) plantada como aprendiz reversa: Bento ensina ela enquanto ele próprio se forma. Bonus epilogue Ouro: Bento em catedral aberta ao público; primeira lição de Asmódico a uma criança. Cresce.
+Aprendiz Beatriz Pólvora (F073) plantada como aprendiz reversa: Bento ensina ela enquanto ele próprio se forma. Bonus epilogue Ouro: Bento em outra catedral, aberta ao público, e a lacrada continua fechada; primeira lição de Asmódico a uma criança. Cresce.
 
 ### 5.4 Linda Siren (Crowd Control, Óxido, Zona do Silêncio)
 
@@ -412,12 +413,12 @@ Plants novos sugeridos para fortalecer coerência ou densidade narrativa. **Não
 
 ## Distribuição estatística (síntese)
 
-Total entradas: 154 plants. Status:
+Total entradas: 155 plants. Status:
 
 | Status | Quantidade | Notas |
 |---|---|---|
 | GRAVADO | 130 | Todos consolidados em docs canônicos Fase 1 (inclui F126-F130 viralizadas do §8 propostas autorais aprovadas em 2026-05-16) |
-| PREVISTO | 24 | F131 a F154, das decisões do líder de 23/12/2026 |
+| PREVISTO | 25 | F131 a F155, das decisões do líder de 23/12/2026 e de 24/12/2026 |
 | PROPOSTA | 0 | (5 propostas F-PROP-1 a F-PROP-5 aprovadas e viralizadas como F126-F130) |
 
 Distribuição por categoria:
@@ -485,4 +486,4 @@ Distribuição por Knowledge gate:
 
 ---
 
-**Última revisão:** 2026-12-24. Ponteiros de linha para `arco-principal.md` conferidos com o arco das decisões do líder de 24/12/2026 sobre os pontos em aberto do enredo; o F051 aponta a primeira entrada do Patch-Zero no Diário, cedo no Ato 2; o F100 inclui o desenho no musgo, pelas decisões do líder de 24/12/2026 sobre o sinal das saídas e os desenhos das trilhas: cada trilha começa no Núcleo Kernbrot numa pedra com um desenho antigo, um por trilha, que é um dos cripto-glifos da Era 1 das rochas musgosas do Núcleo, e o desenho brota na saída correspondente da arena, sem pista do melhor final; no Bronze, as sementes recuperadas na missão do Ato 2 se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (Seção 2); a saída do Ouro pede só os 75% e o padrão, sem plant nenhum, pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída (F025, Seção 2). Revisão anterior: 2026-12-23, F131 a F154 e o clímax novo (luta 1 contra o Sterling, luta 2 contra o Patch-Zero, finais escolhidos na arena) pelas decisões de história do líder de 23/12/2026. Canônico (Bloco I + Bloco H viralizado). Atualizações de plants GRAVADO exigem aprovação do criador supremo; PROPOSTAS aguardam aprovação para promoção a GRAVADO.
+**Última revisão:** 2026-12-25. No Ouro, o Bento ensina em outra catedral, e a lacrada continua fechada, pela decisão do líder de 25/12/2026 sobre o Bento no melhor final (Seção 2 e 5.3); o quinto instrumento do selo mais velho é o prumo (F155), pela decisão do líder de 25/12/2026 sobre o selo mais velho; o catálogo de crianças diz treze na capa e tem doze páginas dentro, e a décima terceira é a do Gus (F145), pela decisão do líder de 25/12/2026 sobre o catálogo. Revisão anterior: 2026-12-24. Ponteiros de linha para `arco-principal.md` conferidos com o arco das decisões do líder de 24/12/2026 sobre os pontos em aberto do enredo; o F051 aponta a primeira entrada do Patch-Zero no Diário, cedo no Ato 2; o F100 inclui o desenho no musgo, pelas decisões do líder de 24/12/2026 sobre o sinal das saídas e os desenhos das trilhas: cada trilha começa no Núcleo Kernbrot numa pedra com um desenho antigo, um por trilha, que é um dos cripto-glifos da Era 1 das rochas musgosas do Núcleo, e o desenho brota na saída correspondente da arena, sem pista do melhor final; no Bronze, as sementes recuperadas na missão do Ato 2 se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (Seção 2); a saída do Ouro pede só os 75% e o padrão, sem plant nenhum, pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída (F025, Seção 2); o F155 entra pela decisão do líder de 24/12/2026 sobre o selo da Ordem. Revisão anterior: 2026-12-23, F131 a F154 e o clímax novo (luta 1 contra o Sterling, luta 2 contra o Patch-Zero, finais escolhidos na arena) pelas decisões de história do líder de 23/12/2026. Canônico (Bloco I + Bloco H viralizado). Atualizações de plants GRAVADO exigem aprovação do criador supremo; PROPOSTAS aguardam aprovação para promoção a GRAVADO.

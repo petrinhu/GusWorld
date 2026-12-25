@@ -20,7 +20,7 @@
 
 ## Cena 15: "Pergunta amanhã" (o Cauã descobre)
 
-**Contexto:** Ato 2, dentro da **mini-quest posterior do Cauã** (`characters/caua-volt.md:65-67`), depois que a facção radical foi destruída e ele volta aos Dutos pra reconstruir a comunidade desmoralizada. É o momento em que ele volta a **ensinar**, e é por isso que a pergunta chega.
+**Contexto:** Ato 2, dentro da **mini-quest posterior do Cauã** (`characters/caua-volt.md:65-67`), depois que o Calixto morreu no ataque e quem sobrou da facção radical foi embora dos túneis, sem voltar; ele volta aos Dutos pra reconstruir a comunidade desmoralizada. É o momento em que ele volta a **ensinar**, e é por isso que a pergunta chega.
 
 **Estrutura:** três movimentos separados no tempo de campanha, não uma cena contínua. O Movimento 2 abre logo depois do 1; o Movimento 3 dispara no **primeiro uso de uma carta Pythia que compila de verdade** (`@jit`), quando quer que isso aconteça.
 
@@ -332,4 +332,4 @@ Então senta direito, que é longo.
 
 ---
 
-**Última revisão:** 2026-07-26. **PROPOSTA.** Nada aplicado, nada canonizado. Depende do X-06, que segue em aberto.
+**Última revisão:** 2026-12-25: o Calixto morre no ataque e quem sobrou da facção radical vai embora dos túneis, sem voltar, pela decisão do líder de 25/12/2026 sobre a perda do Cauã (Contexto). Revisão anterior: 2026-07-26. **PROPOSTA.** Nada aplicado, nada canonizado. Depende do X-06, que segue em aberto.

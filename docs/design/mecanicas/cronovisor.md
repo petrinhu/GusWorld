@@ -139,14 +139,14 @@ Nenhuma personagem nova entra neste documento. Não há proposta pendente de pes
 
 **O encontro é no apartamento Vance, e não na Zona do Silêncio.** A razão é de desenho: a Zona do Silêncio é tier 3, área de dificuldade média-alta, e o ajuste do rádio não pode depender dela (`radio-padre-landell.md` §3). Pôr o encontro lá faria o Cronovisor depender de área tardia. O Joaquim trabalha na Zona no canon (`environments/07-zona-do-silencio.md`, linha 57), e o encontro na casa do Gus não nega isso: é a escolha do líder, e este documento só a justifica pelo gate.
 
-**A bancada é a ativa da Gargi, e não a do subsolo do Edifício Vance.** A família tem duas bancadas, e o canon as fixa assim:
+**A bancada é a ativa da Gargi, e não a do subsolo do Edifício Vance.** A família tem duas bancadas de hardware, e o canon as fixa assim:
 
 - **Bancada ativa da Gargi:** na sala do apartamento Vance. A Gargi é técnica de bancada eletrônica e conserta placa-mãe à noite nessa sala (`sinopse.md`, seção de família; `CHARS.md`, §4).
-- **Bancada herdada do Pyotor:** no subsolo do Edifício Vance, sobre um piso coberto de carpete (`PLACES.md`, linha 84), com um alçapão sob o carpete por onde se entra na masmorra de oito níveis do subsolo (decisão do líder de 23/12/2026; `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` §1). (PLACES.md:84 registra uso atual pelo Gus; a conciliação fica para o líder) (revisão 22/12/2026)
+- **Bancada herdada do Pyotor:** no subsolo do Edifício Vance, sobre um piso coberto de carpete (`PLACES.md`, linha 84), com um alçapão sob o carpete por onde se entra na masmorra de oito níveis do subsolo (decisão do líder de 23/12/2026; `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` §1). Hoje é a bancada de hardware do Gus (decisão do líder de 25/12/2026).
 
 A escolha da bancada da Gargi tem duas razões:
 
-1. Segundo este documento, ela é a bancada em uso; a pendência sobre o uso registrado está na bancada herdada, acima. Um ajuste ao vivo pede ferramenta espalhada, energia e alguém trabalhando ao lado, e a sala da Gargi é o lugar onde isso acontece todas as noites.
+1. Um ajuste ao vivo pede ferramenta espalhada, energia e alguém trabalhando ao lado, e a sala da Gargi é o lugar onde isso acontece todas as noites.
 2. Ela fica no apartamento, que é a safe base do Gus. A cena de ajuste fica no lugar que o jogador já conhece.
 
 ## 9. Quem foi Pellegrino Ernetti

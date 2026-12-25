@@ -90,7 +90,7 @@ Eu sorrio uns dois milímetros de canto de boca, o suficiente pra ela perceber s
 
 ## VI
 
-Na saída do mercado, na esquina do bebedouro, tem alguém me esperando. Reconheço de longe pelo jeito de ficar em pé: peso distribuído noventa por cento na perna esquerda, dez na direita, postura de quem nunca relaxa totalmente. Vespa Calderón. Veterana do Underground dos Dutos, vinte e quatro anos. Tem um cordão de noventa e nove nós no pulso esquerdo, herança do Calixto Rivaz que morreu há uns dois anos. Quer dizer, oitenta e nove nós. Eu sempre erro, quase digo noventa e nove, mas são oitenta e nove. É importante. Cordão de oitenta e nove nós tem peso simbólico que cordão de noventa e nove não tem.
+Na saída do mercado, na esquina do bebedouro, tem alguém me esperando. Reconheço de longe pelo jeito de ficar em pé: peso distribuído noventa por cento na perna esquerda, dez na direita, postura de quem nunca relaxa totalmente. Vespa Calderón. Veterana do Underground dos Dutos, vinte e quatro anos. Tem um cordão de noventa e nove nós no pulso esquerdo, que era do Calixto Rivaz. Quer dizer, oitenta e nove nós. Eu sempre erro, quase digo noventa e nove, mas são oitenta e nove. É importante. Cordão de oitenta e nove nós tem peso simbólico que cordão de noventa e nove não tem.
 
 "Volt", ela diz. Ela é uma das únicas pessoas que me chama pelo codinome em público.
 
@@ -178,4 +178,4 @@ Catalogo. Sigo.
 
 ---
 
-**Última revisão:** 2026-05-21. Canônico deep-lore R9 F1-DL.9 Antologia Vol 2 conto 2/14. Cascata R-AUDIT-04 aplicada: Salvador Berenger canon morto em -13 (acidente de tráfego Periferia, mesmo ano da gestação de Cauã). Cauã narra Salvador via memória oral materna + objetos herdados. Não modificar sem aprovação criador supremo.
+**Última revisão:** 2026-12-25: o Calixto morre no Ano 0, no ataque do arco do Cauã, pela decisão do líder de 25/12/2026 (VI). Revisão anterior: 2026-05-21. Canônico deep-lore R9 F1-DL.9 Antologia Vol 2 conto 2/14. Cascata R-AUDIT-04 aplicada: Salvador Berenger canon morto em -13 (acidente de tráfego Periferia, mesmo ano da gestação de Cauã). Cauã narra Salvador via memória oral materna + objetos herdados. Não modificar sem aprovação criador supremo.

@@ -2,7 +2,7 @@
 
 **Status:** referência de intenção (decisão do líder de 23/12/2026), não traçado. Ratificado Sprint 5 W3 2026-06-03; **traçado reescrito em 90x60 em 2026-08-04** (`DEMO-CIDADE-VESTIDA` fatia A); **adensado com 16 fachadas em 2026-08-04** (fatia H, ver §5.2). O grafo de nós, as decisões DA-1/DA-2/DA-3 e a pedagogia da versão 30x20 seguem valendo; o que mudou foi a escala, a densidade urbana em volta e a passagem de "5 blocos soltos" para "bairro construído".
 
-**Referência de intenção:** a grade `distritos_inferiores.csv` (90x60, `tile_size` 2.0 m) e este doc dizem para que serve cada lugar, onde aperta e onde respira, e não mandam no traçado. O mapa dos Distritos é redesenhado no editor de mapas, sem obrigação de copiar casa por casa (decisão do líder de 23/12/2026; GW-05). A folha de área da primeira missão está em `docs/design/levels/folha-distritos-inferiores.md`.
+**Referência de intenção:** a grade `resources/maps/source/distritos_inferiores.csv` (90x60, `tile_size` 2.0 m) e este doc dizem para que serve cada lugar, onde aperta e onde respira, e não mandam no traçado. O mapa dos Distritos é redesenhado no editor de mapas, sem obrigação de copiar casa por casa (decisão do líder de 23/12/2026; GW-05). A folha de área da primeira missão está em `docs/design/levels/folha-distritos-inferiores.md`.
 
 **Cross-ref:** core-loop-exploracao.md §2/§3/§4/§5; onboarding-vs.md §2/§7; puzzle-gambito.md §8; dialogue-tree-npc-intro.md §1 (Bertoldo na Praça da Compilação); combat.md §17; gdd.md §6/§7; pillars.md; PLACES.md (Praça da Compilação e Distritos Inferiores canon); `docs/narrative/environments/01-cidade-cyber-gotica.md` §2/§3 (fonte da Engrenagem-Mestra, pedestal Era 3 vazio, holograma corporativo da Sterling Corp, pichação "Compila com a gente").
 

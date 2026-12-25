@@ -152,8 +152,8 @@ disco. `git log --all --diff-filter=A --name-only | grep -i aleatorio` só acha
 Se a pasta existe e quantos arquivos tem, diz o inventário automático abaixo (pasta
 ausente não aparece na tabela). O personagem é **canônico**:
 `CHARS.md` o registra como "Comerciante-Itinerante Próspero Vance"
-("Próspero"), **ancestral direto da família Vance** (Belinor → ... → Pyotor →
-Gargi → Gus), histórico da Era 1 (💀) — morto há muito tempo, não é NPC que anda
+("Próspero"), **ancestral direto da família Vance** (Belinor → ... → Pyotor, e
+... → Gargi; os dois → Gus), histórico da Era 1 (💀) — morto há muito tempo, não é NPC que anda
 pelo mundo, o que por si só explica a ausência de sprite de caminhada. O nome
 aparece em vários arquivos do corpus rastreado, com muitas menções em
 `docs/narrative/deep/eras/era-1-pre-codigo/capitulo-07-bancos-sementes-reliquia-ordem-recursiva-embrionaria.md` §7.7

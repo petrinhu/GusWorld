@@ -11,6 +11,8 @@ path = [
   "**/*.h",
   "**/*.cc",
   "**/*.cmake",
+  "**/*.py",
+  "**/*.sh",
   "CMakeLists.txt",
   "**/CMakeLists.txt",
 ]
