@@ -22,7 +22,7 @@ Filosoficamente, isto é o theme do arco ([[arco-principal]] §Theme: *A intelig
 
 ## 2. Estrutura do score
 
-Knowledge total é a **soma de categorias independentes**, cada uma com cap teórico próprio. A barra principal do HUD agrega; barras micro mostram cada categoria. Total teórico saturável: ~700-900 pontos cumulativos. Player Ouro real fica entre ~620-720; Prata ~380-580; Bronze tudo abaixo.
+Knowledge total é a **soma de categorias independentes**, cada uma com cap teórico próprio. A barra principal do HUD agrega; barras micro mostram cada categoria. 100% de Knowledge total é tudo que existe no jogo para descobrir, e o total se expressa só em porcentagem (decisão do líder de 25/12/2026). A saída da Prata abre com 50% de Knowledge total, e a do Ouro com 75% e o padrão resolvido; abaixo de 50%, só a do Bronze abre.
 
 ### 2.1 As 15 categorias canônicas (10 no agrupamento operacional)
 
@@ -44,7 +44,7 @@ Knowledge total é a **soma de categorias independentes**, cada uma com cap teó
 | 14 | **Cultural** | ~40 | Tradições, festas, comidas, cumprimentos, calendário, costumes ([[tradicoes-cultura]]). | Participação em festa + conversa com NPC ambient + observação de saudação local. |
 | 15 | **Mecânico-meta** | ~30 | Knowledge sobre o próprio sistema. Cross-references entre 2+ entries pelo player. Auto-leitura. | Cross-reference (cruzar 2 entries em janela de leitura) + insight de glossário + leitura repetida de doc em novo contexto. |
 
-> **Nota:** numeração textual lista 15 categorias, mas o agrupamento operacional é 10 (Companion-X em 6 sub-barras condensam no agregado "Companions", as restantes 9 são standalone). Decisão pragmática para HUD: 9 barras micro visíveis sob o agregado (a Mecânico-meta fica fora do HUD). Cap teórico total ~700-900 pontos (somatório, sem capping cruzado).
+> **Nota:** numeração textual lista 15 categorias, mas o agrupamento operacional é 10 (Companion-X em 6 sub-barras condensam no agregado "Companions", as restantes 9 são standalone). Decisão pragmática para HUD: 9 barras micro visíveis sob o agregado (a Mecânico-meta fica fora do HUD). O total é o somatório das categorias, sem capping cruzado.
 
 ### 2.2 Por que multi-categoria, não score único
 
@@ -95,11 +95,13 @@ Crescimento por trigger único catalogado. Cada trigger tem ID de eventual no sa
 
 Endings em GusWorld são **knowledge-gated, sem escolha moral binária** ([[arco-principal]] §Endings): o conhecimento abre as saídas, o jogador escolhe, e o Ouro exige resolver o padrão. A luta é a mesma para todos. O que muda é a textura do epilogue + sub-cenas bonus + fechamento dos arcos companion + estado do mundo pós-jogo.
 
-A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). Como a arena virou floresta, as três saídas aparecem ali, cada uma com a cara de uma rota (F100): leste (Bronze, fuga), norte (Prata, confronto direto), oeste (Ouro, compilação reversa), e ficam fechadas as que o jogador não abriu. Knowledge baixa só abre a saída leste; Knowledge média abre leste e norte; Knowledge alta abre as três. O final é escolhido andando. Antes, na luta do Sterling, o diálogo com o Patch-Zero canal 3 no fim da Rede Distribuída (F099) oferece, só com Knowledge alta, a terceira resposta, a negociação honesta, que destrava o quebra-cabeça de compilação reversa do Locke Core.
+A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). Como a arena virou floresta, as três saídas aparecem ali, cada uma com a cara de uma rota (F100): leste (Bronze, fuga), norte (Prata, confronto direto), oeste (Ouro, compilação reversa), e ficam fechadas as que o jogador não abriu. Abaixo de 50% de Knowledge total, só a saída leste abre; com 50%, abre também a norte; com 75% e o padrão resolvido, abre também a oeste. O final é escolhido andando. Antes, na luta do Sterling, o diálogo com o Patch-Zero canal 3 no fim da Rede Distribuída (F099) oferece, só com Knowledge alta, a terceira resposta, a negociação honesta, que destrava o quebra-cabeça de compilação reversa do Locke Core.
+
+**Sem trava por categoria:** nenhuma categoria com poucos pontos fecha a saída norte ou a oeste; só a porcentagem do total conta, e no Ouro também o padrão (decisão do líder de 24/12/2026).
 
 ### 4.1 Bronze (rota de fuga, low-knowledge)
 
-**Threshold canônico:** nenhum, porque a saída leste abre sempre (decisão do líder de 24/12/2026). Com Knowledge total **abaixo de 50% do cap operacional (~380 pontos absolutos)**, ela é a única aberta (decisão do líder de 24/12/2026: só a porcentagem abre as saídas).
+**Threshold canônico:** nenhum, porque a saída leste abre sempre (decisão do líder de 24/12/2026). Com Knowledge total **abaixo de 50%**, ela é a única aberta (decisão do líder de 24/12/2026: só a porcentagem abre as saídas).
 
 **Filosofia:** vitória amarga, sobrevivência apertada. Sterling cai mas Patch-Zero quase escapa. Selagem parcial. GusWorld City beira o destino de Polis-Vermelha (foreshadow F113 paga como espelho).
 
@@ -115,11 +117,9 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 - Cena final: Gus na bancada, soldando. Mãe entra com chá. Janela: holografia Sterling apagou, mas neon ainda fraco. Sem som de pássaro mecânico Catedrais.
 - Diário entry final F104 ("sinal anômalo detectado em [cidade-irmã]") toca em pulsação intensa.
 
-**Sem trava por categoria:** nenhuma categoria com poucos pontos fecha a saída norte ou a oeste; só a porcentagem do total conta, e no Ouro também o padrão (decisão do líder de 24/12/2026).
-
 ### 4.2 Prata (rota de confronto direto, médio-knowledge)
 
-**Threshold canônico:** Knowledge total **≥ 50% (~380 pontos)**, e só isso abre a saída norte (decisão do líder de 24/12/2026).
+**Threshold canônico:** Knowledge total **≥ 50%**, e só isso abre a saída norte (decisão do líder de 24/12/2026).
 
 **Filosofia:** vitória limpa, ainda melancólica. Sterling derrotado em batalha direta. GRE desligado mas Selve sofre dano residual. Companions saem com 1-2 ferimentos sérios (incapacitação temporária, P4 contém; vão pro hospital pós-jogo).
 
@@ -139,7 +139,7 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 
 ### 4.3 Ouro (rota de compilação reversa, high-knowledge)
 
-**Threshold canônico:** Knowledge total **≥ 75% (~600 pontos)** e o padrão resolvido pelo jogador com a própria cabeça, e só isso abre a saída oeste (decisão do líder de 24/12/2026); o jogo nunca aponta a resposta (GW-38). O F099 (negociação Patch-Zero terceira opção), com Knowledge alta, destrava o quebra-cabeça de compilação reversa do Locke Core.
+**Threshold canônico:** Knowledge total **≥ 75%** e o padrão resolvido pelo jogador com a própria cabeça, e só isso abre a saída oeste (decisão do líder de 24/12/2026); o jogo nunca aponta a resposta (GW-38). O F099 (negociação Patch-Zero terceira opção), com Knowledge alta, destrava o quebra-cabeça de compilação reversa do Locke Core.
 
 **Filosofia:** vitória plena, esperança fundada. Doc 15 (F064) confirma linhagem Neo-Sylvania → Verônica → Gus: "selar, não erradicar". Sterling redirected pela própria DRE (auto-compilação reversa via diálogo + puzzle: Gus aplica o paradigma do inimigo contra ele mesmo, alegoria perfeita do theme). GRE desfeito limpo. Selve preserved.
 
@@ -181,7 +181,7 @@ Knowledge score numérico é **visível no HUD principal** (decisão macro fecha
 | HP         [████████░░] 80/100        STATUS: estável            |
 | AP/Turno   [█████░░░░░] 5/10          Tavus-Drive: 4 cargas      |
 |                                                                  |
-| KNOWLEDGE: 247 / ~700  [Bronze █████░░░░░░░░░ ~35%]              |
+| KNOWLEDGE: 35%  [Bronze █████░░░░░░░░░]                          |
 |   E1: 32  E2: 21  E3: 28  Com: 84  S/PZ: 18                      |
 |   Mag: 22  Nat: 19  C/S: 14  Cul: 9                              |
 |                                                                  |
@@ -227,7 +227,7 @@ Em pause menu, ao expandir Layer micro, aparece linha "Próximo gate". Exemplo B
 
 ```
 Próximo gate: Prata (saída norte)
-  Faltam: ~135 pontos de Knowledge total
+  Faltam: ~15% de Knowledge total
 ```
 
 Nenhuma categoria entra na conta: só o total abre a saída (decisão do líder de 24/12/2026).
@@ -280,23 +280,23 @@ Estimativas por perfil de player observado em playtests internos hipotéticos (c
 ### 7.1 Player Bronze (Speed-runner / combat-focused)
 
 - Joga no ritmo mais curto dos quatro perfis. Skipa cutscenes pós-1ª. Mata o que precisa, ignora ambient.
-- **Knowledge total final:** ~220-300 pontos.
+- **Knowledge total final:** abaixo de 50%.
 - **Categorias plenas:** zero. Companions médios ~3-4 (os recrutados em arco direto). E1 / E2 / E3 baixos. Cultural quase zero.
-- **Endings disponíveis:** Bronze garantido. Prata fechada: o total fica abaixo do piso da Prata (~380).
+- **Endings disponíveis:** Bronze garantido. Prata fechada: o total fica abaixo de 50%.
 - **Sentimento esperado:** "Eu venci, mas o mundo tá meio quebrado." Sterling some da cadeira, e o Diário anota o boato de fuga; cidade-irmã não nomeada pulsa.
 
 ### 7.2 Player Prata (Default explorador)
 
 - Joga num ritmo médio, sem pressa e sem varrer tudo. Lê docs principais, conversa com NPCs, completa sub-quests óbvias. Não decifra todo cripto-glifo. Não cruza todos os documentos.
-- **Knowledge total final:** ~400-550 pontos.
+- **Knowledge total final:** 50% ou mais, abaixo de 75%.
 - **Categorias plenas:** 2-3 (companions arco-âncora pessoal + uma das eras + setting principal).
-- **Endings disponíveis:** Prata garantido. Ouro fechado: o total fica abaixo do piso do Ouro (~600).
+- **Endings disponíveis:** Prata garantido. Ouro fechado: o total fica abaixo de 75%.
 - **Sentimento esperado:** "Foi bonito. Algumas coisas eu não entendi de tudo. Mas o Gus voltou pra casa."
 
 ### 7.3 Player Ouro (Detetive / completionist analítico)
 
 - Joga no ritmo mais longo dos quatro perfis. Decifra cripto-glifos. Completa sub-quests opcionais. Cruza documentos. Lê tudo. Conversa com NPCs ambient (Mateus Penkin, Almagre, Murch, Mara Bento, Mariana, Velhusto). Completa "Auditoria Cruzada" (F125) antes do climax.
-- **Knowledge total final:** ~620-720 pontos.
+- **Knowledge total final:** 75% ou mais.
 - **Categorias plenas:** 5 no agrupamento operacional (Companions agregado, 2 eras, Sterling/PZ e Magia).
 - **Endings disponíveis:** Ouro destravado. Bonus epilogue 4 cenas. Sub-quests pós-jogo limpas.
 - **Sentimento esperado:** "Eu vi como o mundo se compila. Sterling foi uma página, não a história inteira. A Selve respira. O Gus aprendeu."
@@ -304,8 +304,8 @@ Estimativas por perfil de player observado em playtests internos hipotéticos (c
 ### 7.4 Player que farma Bestiary sem ler
 
 - Joga num ritmo médio, gasto em combate repetido. Mata todos os inimigos repetidamente até cap. Ignora docs, ignora NPCs.
-- **Knowledge total final:** ~280-340 pontos (Bestiary cap Natureza + Magia mas Cultural / Eras quase zero).
-- **Endings disponíveis:** Bronze. A faixa fica abaixo do piso da Prata (~380).
+- **Knowledge total final:** abaixo de 50% (Bestiary cap Natureza + Magia mas Cultural / Eras quase zero).
+- **Endings disponíveis:** Bronze. A faixa fica abaixo de 50%.
 - **Sentimento esperado:** o jogo entende e responde. **Ending Bronze é o espelho.**
 
 ---
@@ -455,4 +455,4 @@ Aplicáveis a sistemas Knowledge:
 
 ---
 
-**Última revisão:** 2026-12-24. A saída leste abre sempre (§4.1), o Ouro não depende do ramo do Dante e a morte do Sterling fica ambígua (§4.3), pelas decisões do líder de 24/12/2026; só a porcentagem do total abre a saída norte e a oeste, que pede também o padrão, sem requisito extra e sem trava por categoria (§2.2, §4, §5, §7, §8.2, §12), pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída; o Patch-Zero em laboratório controlado no Prata (§4.2), pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo, e no Ouro a selagem reforçada de `characters/patch-zero.md` (§4.3); no Bronze, as sementes recuperadas na missão do Ato 2 se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4.1). Revisão anterior: 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).
+**Última revisão:** 2026-12-25. 100% de Knowledge total é tudo que existe no jogo para descobrir, e o total se expressa só em porcentagem (§2, §2.1, §5.1, §7), pela decisão do líder de 25/12/2026 sobre o total do diário. Revisão anterior: 2026-12-24. A saída leste abre sempre (§4.1), o Ouro não depende do ramo do Dante e a morte do Sterling fica ambígua (§4.3), pelas decisões do líder de 24/12/2026; só a porcentagem do total abre a saída norte e a oeste, que pede também o padrão, sem requisito extra e sem trava por categoria (§2, §2.2, §4, §5, §7, §8.2, §12), pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída; o Patch-Zero em laboratório controlado no Prata (§4.2), pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo, e no Ouro a selagem reforçada de `characters/patch-zero.md` (§4.3); no Bronze, as sementes recuperadas na missão do Ato 2 se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4.1). Revisão anterior: 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).

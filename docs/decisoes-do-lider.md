@@ -4713,3 +4713,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Resposta ao GlintFx pelo bus: hoje nada quebra; pedimos só a lista exata dos arquivos que o cabeçalho abre e o alvo que as regras ligariam. Nada mudou em código, portão ou lei.
 - Ampliar a exceção e revisar o contrato das regras é decisão do líder; até lá, as regras não incluem nem ligam o GlintFx.
 - Decidiu: Caetano (CTO), a ratificar pelo líder.
+
+### 2026-12-25 01:00 -0300 | Bancada, linhagem, catálogo e arena da Jaci
+- O Gus tem as duas bancadas: no quarto, uma mesa pequena para o software do Tavus-Drive e o teste de carta da abertura (a primeira fatia continua só no quarto); no subsolo do Edifício Vance, a bancada pesada herdada do pai, para hardware, sobre o tapete do alçapão. "Sem bancada em casa" vale como "sem bancada de gravar cartas em casa". O baralho se monta por menu nos pontos seguros.
+- A Gargi também é Vance, pelo pai dela, o avô materno que guardou a antena: a linha da ficha do Próspero Vance é pista de propósito, e o Gus leva o sangue pelos dois lados. O jogo nunca diz isso em palavras. O nome Tavus é dela por casamento.
+- O catálogo diz treze na capa e tem doze páginas dentro, uma arrancada; a décima terceira é a do Gus, guardada na pasta pendente. A arrancada é a do irmão-aprendiz do Bento.
+- A arena da Jaci é a Selve Sombria, a floresta âncora. Cinco cenários menores são arenas de companheiros, e a Selve Profunda é o fim da jornada, sem dono.
+- Decidiu: o líder.
