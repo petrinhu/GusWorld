@@ -1394,7 +1394,7 @@ O auto-resolve NÃO usa fórmula fechada paralela. Roda o **próprio motor** (`C
 - NÃO usa Scan (logo NÃO habilita Null/Expose; perde `multExpose`).
 - NÃO lê intent (toma os golpes que viriam).
 
-Como a IA não otimiza, a simulação naturalmente: tarda mais turnos (compile time alto, §3.1), toma mais dano (sem mitigação tática), e pode terminar em party wipe contra um Trash de risco mais alto. As penalidades adicionais de loot/dano por selo ficam parametrizadas em `economia.md` (§19.7).
+Como a IA não otimiza, a simulação naturalmente: tarda mais turnos (compile time alto, §3.1), toma mais dano (sem mitigação tática), e pode terminar em party wipe contra um Trash de risco mais alto. As penalidades adicionais de loot/dano por selo ficam parametrizadas em `economia.md` (§3.4.2).
 
 **Determinismo / RNG:** a FSM consome o RNG injetado (`IRandomSource`, ADR-006) com a variância Knowledge real (§11). O auto-resolve usa a MESMA seed/fonte da estimativa de risco (§19.6) para que **classificação de risco e resultado nunca se contradigam** (um inimigo marcado "risco baixo" não pode acabar em wipe por divergência de cálculo: seria mentira do sistema e frustração legítima). Roda em <1ms (sem render).
 

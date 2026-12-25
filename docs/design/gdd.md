@@ -103,7 +103,7 @@ Sinergia com 6.1 e 6.2: scan dá input, gambito dá output, deck é a ferramenta
 
 - **Duração total:** escopo fechado e definido por conteúdo (campanha principal + puzzles opcionais); sem número de horas fixado — a duração se mede quando houver cena jogável.
 - **Capítulos:** 6 (alternando cidade ↔ Selve ↔ cidade ↔ Selve ↔ híbrido-set-piece ↔ boss final).
-- **Biomas:** 2 macro-biomas (Megacidade ciber-gótica, Selve Sombria tecnorgânica); **8 settings de identidade visual/sonora/mecânica distinta** distribuídos entre eles. Detalhe completo: [[pillars]] §Pillar5.
+- **Biomas:** 2 macro-biomas (Megacidade ciber-gótica, Selve Sombria tecnorgânica); **8 settings de identidade visual/sonora/mecânica distinta** distribuídos entre eles. Detalhe completo: [[pillars]] §Pillar 5.
 - **Party:** Gus + **6 companions canônicos**: Cauã "Volt" Berenger, Iara "Lumen" Koslov, Bento "Requiem" Chevalier, Linda "Siren" Neumann, Dante "Grid" Alencar (traidor), Jaci "Proxy" Vanderbist. Em combate: Gus + 2 ativos rotativos. Detalhe: `docs/narrative/characters/party.md`.
 - **Progressão qualitativa:**
   - Cap 1-2: Gus solo, 1 vértice ativo (Tavus-Drive básico, ~10 cartas). Tutorial diegético.
