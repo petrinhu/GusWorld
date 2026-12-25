@@ -5152,3 +5152,19 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - Só cartas, e uma única conversa num corredor, que os dois fingem que não houve.
 - O Sérgio é aliado; "ex-mentor" só na boca do culto.
 - A Iara diz a si mesma que é arte, e o jogador vê que é vingança.
+
+## 2026-12-25 18:18 -0300, lore aparece no jogo
+
+- **Regra do líder (verbatim):** "lembrete: TUDO do lore tem de aparecer no jogo, exceto quando as escolhas excluirem alguma parte! Não é pra ficar somente escrito em arquivos do repositorio."
+
+## 2026-12-25 18:18 -0300, Iara e a primeira era
+
+- **Peças do rascunho antigo da primeira era:** todas voltam (Tehul, a placa escrita uma vez só, o poema do marco, o diário da Atelaiá, a frase do Velhusto e o silêncio na recitação).
+- **Nome antigo do evento:** o líder perguntou qual é; pergunta refeita.
+- **Iara:** visual da ficha, com os clones de luz guardando o visual antigo; na galeria é desafio, e depois ela repete a cena com as partes trocadas; "sussurro grave, contido" confirmado; fala longa diante de gente e curta só sem plateia, numa vinheta; duas noites de festival (a primeira cancelada pela empresa, a segunda termina com a Adila silenciada); o destino da Adila depende do final.
+
+## 2026-12-25 18:27 -0300, achar os Mestres, lore com momento no jogo e gameplay
+
+- **Como achar os Mestres:** pistas no mundo (boato, emblema na porta, sinal do campo) e ajuda pedida em três degraus (área, marco, porta), que nunca toca o enigma.
+- **Nome do evento (verbatim):** "Depende, Transbordamento é termo oficial, estilhaçamento termo popular do dia a dia do povo. Conserte nos documentos onde precisar apenas."
+- **Ordem (verbatim):** "verificar o que não está ainda com momento específico no jogo e vamos discutir. Use agente bigtech adequado com modelo e effort na sua melhor indicação para isso. Gere documento e a discussao entra na linha do tempo do gameplay. Podemos criar capítulos novos ou subcapítulos para organizar melhor. Resolver logo é melhor que ter decepção de não encontrar uma lore tão boa no jogo. LEmbre: ele deve ser longo, sem estimativa de tempo de gameplay ainda, inclusive. Lei: não tente simplificar o gameplay. Quanto mais desafios aliados à diversão, melhor. Pesquise também tecnicas de deixar um jogo desse tipo atrativo agradável e uma gameplay que faça o jogador querer sempre mais. Não quero dica de publicidade e divulgaçao externa, apenas aspectos tecnicos que façam isso no jogo. Se tiver duvidas e sugestoes diga"

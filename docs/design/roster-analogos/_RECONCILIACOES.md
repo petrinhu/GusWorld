@@ -12,7 +12,7 @@
 | 2 | Núcleo Kernbrot: origem do nome | Cosmética | nada (já reconhecida como aberta no próprio doc) |
 | 3 | Menger ↔ origem do Crédito vs. "crédito gerido por Sterling Corp" (lore-bible §11.4) | Média | nada, se resolvida com 1 frase adicional |
 | 4 | Giordano Bruno: fogueira vs. ostracismo (tom do final) | Baixa (decisão de sabor já sinalizada no próprio doc) | nada, doc já assume leitura default |
-| 5 | John Dee: espelho ouve ecos do Estilhaçamento (flourish opcional) | Baixa (explicitamente opcional) | nada |
+| 5 | John Dee: espelho ouve ecos d'O Transbordamento (flourish opcional) | Baixa (explicitamente opcional) | nada |
 | 6 | Turing: "enclave pré-Ordem Recursiva" precisa de identidade institucional clara | Média | nada, mas gera ambiguidade se não esclarecido |
 | 7 | Helion Tusk / Forja do Vértice: novo consórcio sem registro em `factions.md` | Baixa/administrativa | nada agora; ação futura na canonização |
 | 8 | "Forja do Vértice" (Era 3) ecoa "Forja Ferraz" (Era 1, `PLACES.md` §5b) | Cosmética | nada |
@@ -147,17 +147,17 @@ Baixa. Decisão de sabor já resolvida na prática pelo autor do pacote, só fal
 
 ---
 
-## 5. John Dee: espelho ouve ecos do Estilhaçamento (flourish opcional)
+## 5. John Dee: espelho ouve ecos d'O Transbordamento (flourish opcional)
 
 ### (a) Conflito exato
 
-`15-john-dee.md` linha 31 propõe, como "adorno OPCIONAL, sinalizado aqui à parte pra aprovação explícita, não faz parte do núcleo mínimo da proposta": que o que Dee "ouvia" no espelho negro eram, na verdade, ruídos vazando do próprio Estilhaçamento, mal-entendidos como mensagens angelicais. Isso tocaria diretamente `docs/narrative/deep/eras/cosmologia-origem-deep.md` (canônico, aprovado 2026-07-08), que reserva o "fio narrativo de endgame" para decisão cuidadosa. Não é uma contradição, é uma amarração adicional que o autor do pacote corretamente isolou como decisão à parte.
+`15-john-dee.md` linha 31 propõe, como "adorno OPCIONAL, sinalizado aqui à parte pra aprovação explícita, não faz parte do núcleo mínimo da proposta": que o que Dee "ouvia" no espelho negro eram, na verdade, ruídos vazando do próprio Transbordamento, mal-entendidos como mensagens angelicais. Isso tocaria diretamente `docs/narrative/deep/eras/cosmologia-origem-deep.md` (canônico, aprovado 2026-07-08), que reserva o "fio narrativo de endgame" para decisão cuidadosa. Não é uma contradição, é uma amarração adicional que o autor do pacote corretamente isolou como decisão à parte.
 
 ### (b) Resoluções propostas
 
-**Opção A (aceitar).** Incorporar o flourish: reforça a revelação de endgame com mais um fio (Dee como "quase-testemunha" acidental do Estilhaçamento, sem nunca confirmar nada em prosa acessível ao jogador casual). Prós: mais uma costura fina pro mistério central. Contras: mais um fio de endgame pra gerenciar entre Einstein (§2, já reservado ao endgame), Helíaco Vyr e agora Dee; risco de diluir o mistério se usado sem cuidado.
+**Opção A (aceitar).** Incorporar o flourish: reforça a revelação de endgame com mais um fio (Dee como "quase-testemunha" acidental d'O Transbordamento, sem nunca confirmar nada em prosa acessível ao jogador casual). Prós: mais uma costura fina pro mistério central. Contras: mais um fio de endgame pra gerenciar entre Einstein (§2, já reservado ao endgame), Helíaco Vyr e agora Dee; risco de diluir o mistério se usado sem cuidado.
 
-**Opção B (recusar).** Manter Dee só como precursor conceitual de "magia é script comprimido" (o núcleo mínimo já proposto), sem nenhum contato, nem ambíguo, com a fratura do Estilhaçamento. Prós: mantém o mistério mais contido, menos fios pra costurar no final. Contras: perde uma oportunidade elegante de reforço temático.
+**Opção B (recusar).** Manter Dee só como precursor conceitual de "magia é script comprimido" (o núcleo mínimo já proposto), sem nenhum contato, nem ambíguo, com a fratura d'O Transbordamento. Prós: mantém o mistério mais contido, menos fios pra costurar no final. Contras: perde uma oportunidade elegante de reforço temático.
 
 ### (c) Docs a ajustar se aprovada (Opção A)
 
@@ -168,7 +168,7 @@ Baixa. Decisão de sabor já resolvida na prática pelo autor do pacote, só fal
 
 Baixa. Já isolado como opcional pelo próprio autor.
 
-**DECIDIDO (criador 2026-07-09):** ACEITAR o flourish. O adorno do espelho negro que "ouvia" ruído vazando do Estilhaçamento deixa de ser opcional e vira parte do núcleo (Dee = quase-testemunha acidental da fratura, sem confirmar em prosa acessível ao jogador casual). **APLICADO** em `15-john-dee.md` §2 ("Nota opcional" virou "A quase-testemunha acidental da fratura"). `cosmologia-origem-deep.md` não tocada.
+**DECIDIDO (criador 2026-07-09):** ACEITAR o flourish. O adorno do espelho negro que "ouvia" ruído vazando d'O Transbordamento deixa de ser opcional e vira parte do núcleo (Dee = quase-testemunha acidental da fratura, sem confirmar em prosa acessível ao jogador casual). **APLICADO** em `15-john-dee.md` §2 ("Nota opcional" virou "A quase-testemunha acidental da fratura"). `cosmologia-origem-deep.md` não tocada.
 
 ---
 
@@ -248,7 +248,7 @@ Cosmética. Puramente estética, sem risco real de confusão.
 
 ### (a) Observação
 
-`06-newton.md` (linha 42) marca seu puzzle como "Gate de meio-jogo (...) pede que o jogador já tenha alguma familiaridade com o modo varredura dos óculos)"; `05-einstein.md` (linha 46) marca o seu como "Gate cedo/meio-jogo". Ambos tocam o mesmo hook de endgame (fratura do Estilhaçamento) em posições de jogo parecidas, e os dois docs concordam explicitamente que Newton é "precursor que não resolve" e Einstein é quem "deriva a assinatura matemática" (ou seja, a ordem de descoberta narrativamente correta é Newton antes de Einstein). Isso não é uma incoerência de lore, é só uma nota de sequenciamento de progressão que caberia ao `level-designer`/`lead-game-designer` confirmar na hora de definir a ordem real de gates no mundo aberto (lembrando que o roster inteiro já segue o princípio de "todas as áreas acessíveis desde o início, dificuldade por distância", `docs/design/brainstorm-backlog.md` seed 7).
+`06-newton.md` (linha 42) marca seu puzzle como "Gate de meio-jogo (...) pede que o jogador já tenha alguma familiaridade com o modo varredura dos óculos)"; `05-einstein.md` (linha 46) marca o seu como "Gate cedo/meio-jogo". Ambos tocam o mesmo hook de endgame (fratura d'O Transbordamento) em posições de jogo parecidas, e os dois docs concordam explicitamente que Newton é "precursor que não resolve" e Einstein é quem "deriva a assinatura matemática" (ou seja, a ordem de descoberta narrativamente correta é Newton antes de Einstein). Isso não é uma incoerência de lore, é só uma nota de sequenciamento de progressão que caberia ao `level-designer`/`lead-game-designer` confirmar na hora de definir a ordem real de gates no mundo aberto (lembrando que o roster inteiro já segue o princípio de "todas as áreas acessíveis desde o início, dificuldade por distância", `docs/design/brainstorm-backlog.md` seed 7).
 
 ### (b)-(d)
 
