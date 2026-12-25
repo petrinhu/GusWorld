@@ -75,6 +75,22 @@ path = "assets/**"
 SPDX-FileCopyrightText = "2026 Petrus Alves da Silva Costa"
 SPDX-License-Identifier = "LicenseRef-GusWorld-Assets-Reserved"
 
+# Obra de TERCEIRO em CC0 1.0 (dominio publico), dentro de assets/**, que e
+# regime de todos os direitos reservados: a regra acima NAO vale para estes
+# arquivos. Titularidade conferida em assets/AUDIO_KIT_PROVISORIO.md (ficha
+# faixa a faixa). Vem DEPOIS de assets/** para vencer (ultima que casa vence,
+# REUSE Spec 3.3). Os menu_*_provisorio.wav NAO estao aqui: origem ainda nao
+# confirmada pelo lider (ver a mesma ficha).
+[[annotations]]
+path = ["assets/sfx/hit_digital_provisorio.wav", "assets/sfx/hit_digital_alt_provisorio.wav", "assets/sfx/ui_confirm_provisorio.wav"]
+SPDX-FileCopyrightText = "Kenney Vleugels (kenney.nl)"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "assets/music/cidade_tema_provisorio.mp3"
+SPDX-FileCopyrightText = "Ruskerdax (OpenGameArt.org)"
+SPDX-License-Identifier = "CC0-1.0"
+
 # Documentacao de PROJETO em docs/ (arquitetura, decisao, design,
 # processo): acompanha a licenca do codigo. Fronteira DECIDIDA pelo
 # lider em 22/08/2026: docs/narrative/** e docs/specs/** sao obra
@@ -87,6 +103,16 @@ SPDX-License-Identifier = "LicenseRef-GusWorld-Assets-Reserved"
 path = "docs/**"
 SPDX-FileCopyrightText = "2026 Petrus Alves da Silva Costa"
 SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+# Texto de licenca MIT ORIGINAL do 8values, copia verbatim (nao editar): nao
+# e obra do GusWorld, e portanto nao recebe a AGPL de docs/**. Vem DEPOIS de
+# docs/** para vencer (ultima que casa vence). Conferido em 2026-12-24: texto
+# MIT, "Copyright (c) 2020 8values. http://8values.github.io." (ver ATTRIBUTION.md
+# na mesma pasta).
+[[annotations]]
+path = "docs/design/roster-analogos/8values-engine/LICENSE_8VALUES_ORIGINAL.txt"
+SPDX-FileCopyrightText = "2020 8values. http://8values.github.io."
+SPDX-License-Identifier = "MIT"
 
 # Livros-companheiros: obra a parte, todos os direitos reservados
 # (GODS_LAWS.md GW-08); cifrados por git-crypt (GW-25). Nunca AGPL.
@@ -135,7 +161,10 @@ SPDX-License-Identifier = "LicenseRef-GusWorld-Assets-Reserved"
 # anotacao", nao sai do git. Descoberto sem cobertura pelo `reuse lint`
 # depois de instalado por pipx em 25/08/2026 (GW-28). Conserto: A14.
 [[annotations]]
-path = [".gitignore", ".gitattributes", ".claude/settings.json", ".bigtech-porte"]
+# .gitleaksignore (allowlist do scanner de segredos), .clang-format (estilo) e
+# .claude/tdd-guard.json (configuracao do guard de TDD): mesma natureza,
+# infraestrutura tecnica do projeto, acompanham a licenca do codigo.
+path = [".gitignore", ".gitattributes", ".claude/settings.json", ".bigtech-porte", ".gitleaksignore", ".clang-format", ".claude/tdd-guard.json"]
 SPDX-FileCopyrightText = "2026 Petrus Alves da Silva Costa"
 SPDX-License-Identifier = "AGPL-3.0-or-later"
 

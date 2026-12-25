@@ -1,6 +1,6 @@
 <!--
-SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
-SPDX-License-Identifier: AGPL-3.0-or-later
+SPDX-FileCopyrightText: 2020 8values
+SPDX-License-Identifier: MIT
 -->
 
 > **RESGATADO em 25/08/2026 do `gusworld_legacy`.** Texto-fonte (verbatim, em inglês, não traduzido de propósito) das 70 perguntas do quiz 8values, insumo da ferramenta de classificação de espectro político do roster (ver `ATTRIBUTION.md` nesta pasta). Fonte: `github.com/8values/8values.github.io`, fetch de 2026-07-11.

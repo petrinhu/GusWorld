@@ -8,6 +8,8 @@ Este arquivo lista as dependências de terceiros do GusWorld e suas licenças.
 | Pixel Operator Mono (fonte) | CC0 1.0 (domínio público) | Jayvee Enaguas (HarvettFox96) | https://creativecommons.org/licenses/zero/1.0/ |
 | 8values (fork/port em `docs/design/roster-analogos/8values-engine/`) | MIT | 8values | https://github.com/8values/8values.github.io |
 | Dialogue Manager (4 imagens em `resources/images/legado/`, sem uso) | MIT | Nathan Hoad e contribuidores do Dialogue Manager | https://github.com/nathanhoad/godot_dialogue_manager |
+| Kenney "Sci-Fi Sounds", "Digital Audio" e "Interface Sounds" (3 SFX em `assets/sfx/`: `hit_digital_provisorio.wav`, `hit_digital_alt_provisorio.wav`, `ui_confirm_provisorio.wav`) | CC0 1.0 (domínio público) | Kenney Vleugels (kenney.nl) | https://kenney.nl/assets/sci-fi-sounds |
+| "Pondering the Cosmos" (`assets/music/cidade_tema_provisorio.mp3`) | CC0 1.0 (domínio público) | Ruskerdax (OpenGameArt.org) | https://opengameart.org/content/pondering-the-cosmos |
 
 O GusWorld assenta sobre o framework GlintFx (ver `GODS_LAWS.md`, Lei Zero). O executável final do GusWorld, ao linkar com o GlintFx, é obra combinada sob os termos da AGPL-3.0 (ver `GODS_LAWS.md` GW-08 e `ASSETS-LICENSE.md`).
 

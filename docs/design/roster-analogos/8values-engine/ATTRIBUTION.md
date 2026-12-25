@@ -11,7 +11,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 ## O que isto e
 
-`8values_engine.py`, nesta pasta, e um **fork/port explicito e derivado** do
+`8values_engine.py` (ausente neste repositório, ver nota no topo), descrito aqui, e um **fork/port explicito e derivado** do
 projeto **8values** (o quiz de espectro politico de 8 valores / 4 eixos),
 reescrito em Python para uso offline como ferramenta de design do GusWorld
 (classificar o espectro politico de figuras historicas do roster em
@@ -51,8 +51,8 @@ diferenca e proposital e segue o criterio de quem escreveu o que:
 
 | Arquivo | Licenca | Por que |
 |---|---|---|
-| `8values_engine.py` | **MIT** (herdada) | Obra derivada do 8values: as 70 perguntas, os pesos por eixo, a formula de scoring, os thresholds de rotulo e a tabela de 52 ideologias sao transcritos verbatim do projeto original. A licenca acompanha o material do autor original. Este arquivo esta na allowlist do `GATE(spdx-required)` (`tools/spdx_allowlist.txt`) exatamente por isso: por o SPDX Apache-2.0 do GusWorld nele seria declaracao de licenca falsa. |
-| `gus_rightness.py` | **Apache-2.0** (nossa) | Codigo 100% do GusWorld: a camada v2 ponderada (pesos 0.50/0.25/0.15/0.10) e decisao de design do lider do projeto em 2026-07-11 e nao tem contraparte no 8values. O arquivo **importa** o engine em runtime (`importlib`), nao copia nem transcreve nenhuma linha dele. Ate 2026-08-06 declarava MIT por acompanhar o vizinho; o lider decidiu padronizar com o resto do repo (item `LICENCA-GUS-RIGHTNESS`). |
+| `8values_engine.py` (ausente neste repositório) | **MIT** (herdada) | Obra derivada do 8values: as 70 perguntas, os pesos por eixo, a formula de scoring, os thresholds de rotulo e a tabela de 52 ideologias sao transcritos verbatim do projeto original. A licenca acompanha o material do autor original. Este arquivo estava na allowlist do `GATE(spdx-required)` (`tools/spdx_allowlist.txt`, ausente neste repositório) exatamente por isso: por o SPDX Apache-2.0 do GusWorld nele seria declaracao de licenca falsa. |
+| `gus_rightness.py` (ausente neste repositório) | **Apache-2.0** (nossa) | Codigo 100% do GusWorld: a camada v2 ponderada (pesos 0.50/0.25/0.15/0.10) e decisao de design do lider do projeto em 2026-07-11 e nao tem contraparte no 8values. O arquivo **importa** o engine em runtime (`importlib`), nao copia nem transcreve nenhuma linha dele. Ate 2026-08-06 declarava MIT por acompanhar o vizinho; o lider decidiu padronizar com o resto do repo (item `LICENCA-GUS-RIGHTNESS`, nao localizado no TODO.md deste repositorio). |
 | `PERGUNTAS.md` | conteudo do 8values | As 70 perguntas sao texto do projeto original, so renumeradas/reformatadas para uso com persona-agents. |
 | `LICENSE_8VALUES_ORIGINAL.txt` | (o proprio aviso) | Copia verbatim do `LICENSE` do repositorio original. Nao editar. |
 
@@ -117,7 +117,7 @@ Classificar o espectro politico (eixo Economico como primario) de figuras
 historicas do roster de 21 personagens-analogos em
 `docs/design/roster-analogos/` (Faraday, Maxwell, Tesla, Hayek, Mises,
 Menger, Bastiat, etc.), para consistencia narrativa/de design -- ver
-`project_axiologia_canonica.md` (memoria do projeto): coletivismo evolui
+`project_axiologia_canonica.md` (memoria do projeto, fora deste repositorio): coletivismo evolui
 para mau, capitalismo/libertarianismo evolui para bom no canon GusWorld.
 Este engine e uma FERRAMENTA DE DESIGN, nao codigo do jogo (nao roda em
 runtime, nao e distribuido com o build do GusEngine).
