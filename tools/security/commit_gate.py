@@ -30,7 +30,9 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
-from typing import Dict, List, Optional, Pattern, Tuple
+from typing import Callable, Dict, List, Optional, Pattern, Tuple
+
+import commit_gate_diff
 
 TERMOS_PATH = Path(__file__).resolve().parent / "termos_proibidos.txt"
 OVERRIDE_ENV = "GUSWORLD_COMMIT_GATE_OVERRIDE"
@@ -179,6 +181,50 @@ def encontrar_violacoes(
     return achados
 
 
+def encontrar_violacoes_em_linhas(
+    linhas: List[Tuple[int, str]],
+    padroes: List[Tuple[str, str, Pattern[str]]],
+) -> List[Tuple[int, str]]:
+    """Devolve (numero_da_linha, classe) de cada linha que INICIA um termo.
+
+    `linhas` e uma sequencia de (numero, texto) em ordem. Cada linha e olhada
+    sozinha e junto com a seguinte quando forem contiguas, para pegar termo
+    partido entre duas linhas (licao de 2026-07-27). O termo nunca e devolvido,
+    so a posicao e a classe.
+    """
+    achados = set()
+    normalizadas = [normalize(texto) for _, texto in linhas]
+    for i, (numero, _) in enumerate(linhas):
+        atual = normalizadas[i]
+        if not atual:
+            continue
+        for classe, _, padrao in padroes:
+            if padrao.search(atual):
+                achados.add((numero, classe))
+        if i + 1 < len(linhas) and linhas[i + 1][0] == numero + 1:
+            janela = atual + " " + normalizadas[i + 1]
+            for classe, _, padrao in padroes:
+                for m in padrao.finditer(janela):
+                    if m.start() < len(atual):
+                        achados.add((numero, classe))
+    return sorted(achados)
+
+
+def encontrar_violacoes_no_diff(
+    padroes: List[Tuple[str, str, Pattern[str]]],
+    texto_diff: str,
+) -> List[Tuple[str, int, str]]:
+    """Devolve (arquivo, linha, classe) das linhas ACRESCENTADAS que tem termo."""
+    por_arquivo: Dict[str, List[Tuple[int, str]]] = {}
+    for caminho, numero, texto in commit_gate_diff.linhas_acrescentadas(texto_diff):
+        por_arquivo.setdefault(caminho, []).append((numero, texto))
+    achados = []
+    for caminho, linhas in por_arquivo.items():
+        for numero, classe in encontrar_violacoes_em_linhas(linhas, padroes):
+            achados.append((caminho, numero, classe))
+    return achados
+
+
 def _formatar_bloqueio(achados: List[Tuple[str, str]]) -> str:
     linhas = ["commit_gate: BLOQUEADO -- mensagem de commit contem termo proibido:"]
     for classe, termo in achados:
@@ -186,18 +232,44 @@ def _formatar_bloqueio(achados: List[Tuple[str, str]]) -> str:
     return "\n".join(linhas)
 
 
+def _formatar_bloqueio_diff(
+    achados: List[Tuple[str, int, str]], ilegiveis: List[str]
+) -> str:
+    """So arquivo:linha e classe; o termo e a lista nunca aparecem."""
+    linhas = ["commit_gate: BLOQUEADO -- conteudo acrescentado pelo commit:"]
+    if achados:
+        linhas.append("  termo proibido (termo nao mostrado):")
+    for caminho, numero, classe in achados:
+        linhas.append(f"  - {caminho}:{numero} classe [{classe}]")
+    if ilegiveis:
+        linhas.append(
+            "  binario nao-asset que nao consigo ler como texto (nao da para "
+            "medir, falha fechada):"
+        )
+    for caminho in ilegiveis:
+        linhas.append(f"  - {caminho}")
+    return "\n".join(linhas)
+
+
 def main(
     argv: List[str],
     termos_path: Path = TERMOS_PATH,
     env: Optional[Dict[str, str]] = None,
+    diff_fn: Optional[Callable[[], "commit_gate_diff.Staged"]] = None,
 ) -> int:
     """Ponto de entrada do hook commit-msg.
 
     argv[1] e o caminho do arquivo com a mensagem de commit (contrato
-    padrao do hook commit-msg do git). `termos_path` e `env` sao pontos
-    de injecao pra teste; em uso real ficam no default (arquivo real do
-    projeto, os.environ do processo).
+    padrao do hook commit-msg do git). `termos_path`, `env` e `diff_fn`
+    sao pontos de injecao pra teste; em uso real ficam no default (arquivo
+    real do projeto, os.environ do processo, diff staged do git).
+
+    Confere DUAS coisas: a mensagem do commit e as linhas que o commit
+    acrescenta (diff staged; caminhos cifrados ficam fora). Falha de leitura
+    da lista ou do diff bloqueia, salvo o override explicito.
     """
+    if diff_fn is None:
+        diff_fn = commit_gate_diff.coletar
     if env is None:
         env = os.environ
 
@@ -247,23 +319,60 @@ def main(
     padroes = construir_padroes(termos)
     achados = encontrar_violacoes(mensagem, padroes)
 
-    if not achados:
+    staged = commit_gate_diff.Staged("")
+    try:
+        staged = diff_fn()
+    except commit_gate_diff.DiffIndisponivel as exc:
+        if override:
+            print(
+                "commit_gate: AVISO -- diff staged indisponivel "
+                f"({exc}); commit PERMITIDO só porque {OVERRIDE_ENV} esta "
+                "definida. O conteudo acrescentado NAO foi verificado.",
+                file=sys.stderr,
+            )
+        else:
+            print(
+                "commit_gate: BLOQUEADO -- nao consigo medir o conteudo "
+                f"acrescentado pelo commit ({exc}).\n"
+                "Isto NAO significa que o conteudo esta limpo: o gate falha "
+                "em vez de aprovar em silencio (GODS_LAWS.md GW-19).\n"
+                f"Para forcar o commit por sua conta e risco, defina "
+                f"{OVERRIDE_ENV}=1 antes do commit.",
+                file=sys.stderr,
+            )
+            return 1
+
+    achados_diff = encontrar_violacoes_no_diff(padroes, staged.texto)
+    for caminho, texto in staged.binarios_textuais:
+        linhas = list(enumerate(texto.split("\n"), start=1))
+        for numero, classe in encontrar_violacoes_em_linhas(linhas, padroes):
+            achados_diff.append((caminho, numero, classe))
+    ilegiveis = list(staged.ilegiveis)
+
+    if not achados and not achados_diff and not ilegiveis:
         return 0
+
+    partes = []
+    if achados:
+        partes.append(_formatar_bloqueio(achados))
+    if achados_diff or ilegiveis:
+        partes.append(_formatar_bloqueio_diff(achados_diff, ilegiveis))
+    relatorio = "\n\n".join(partes)
 
     if override:
         print(
-            _formatar_bloqueio(achados)
-            + f"\n\ncommit_gate: AVISO -- commit PERMITIDO mesmo assim, "
-            f"{OVERRIDE_ENV} esta definida. Revise a mensagem antes de "
-            "publicar (push exige autorizacao a parte de qualquer forma).",
+            relatorio
+            + "\n\ncommit_gate: AVISO -- commit PERMITIDO mesmo assim, "
+            f"{OVERRIDE_ENV} esta definida. Revise antes de publicar (push "
+            "exige autorizacao a parte de qualquer forma).",
             file=sys.stderr,
         )
         return 0
 
     print(
-        _formatar_bloqueio(achados)
-        + "\n\nReescreva a mensagem sem o(s) termo(s) acima, ou, se for "
-        f"engano do gate, defina {OVERRIDE_ENV}=1 para este commit.",
+        relatorio
+        + "\n\nReescreva a mensagem ou o conteudo acima sem o(s) termo(s), "
+        f"ou, se for engano do gate, defina {OVERRIDE_ENV}=1 para este commit.",
         file=sys.stderr,
     )
     return 1

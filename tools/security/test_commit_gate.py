@@ -46,6 +46,12 @@ fictdominio.invalid
 """
 
 
+def _sem_diff() -> str:
+    # Testes da mensagem nao dependem do indice real do git.
+    from commit_gate_diff import Staged
+    return Staged("")
+
+
 def escrever_termos(diretorio: Path, conteudo: str = TERMOS_FIXTURE) -> Path:
     caminho = diretorio / "termos_proibidos.txt"
     caminho.write_text(conteudo, encoding="utf-8")
@@ -198,14 +204,14 @@ class TestMainFimAFim(unittest.TestCase):
     def test_main_aprova_mensagem_limpa(self):
         msg_path = self._escrever_msg("corrige teste de combate\n")
         codigo = commit_gate.main(
-            ["commit_gate.py", str(msg_path)], termos_path=self.termos_path, env={}
+            ["commit_gate.py", str(msg_path)], termos_path=self.termos_path, env={}, diff_fn=_sem_diff
         )
         self.assertEqual(codigo, 0)
 
     def test_main_bloqueia_mensagem_com_termo_proibido(self):
         msg_path = self._escrever_msg("expõe o xyzabc no changelog\n")
         codigo = commit_gate.main(
-            ["commit_gate.py", str(msg_path)], termos_path=self.termos_path, env={}
+            ["commit_gate.py", str(msg_path)], termos_path=self.termos_path, env={}, diff_fn=_sem_diff
         )
         self.assertNotEqual(codigo, 0)
 
@@ -214,7 +220,7 @@ class TestMainFimAFim(unittest.TestCase):
         cifrado.write_bytes(b"\x00GITCRYPT\x00\x01\x02\x03")
         msg_path = self._escrever_msg("mensagem qualquer\n")
         codigo = commit_gate.main(
-            ["commit_gate.py", str(msg_path)], termos_path=cifrado, env={}
+            ["commit_gate.py", str(msg_path)], termos_path=cifrado, env={}, diff_fn=_sem_diff
         )
         self.assertNotEqual(
             codigo, 0, "gate aprovou em silencio sem conseguir medir (viola GW-19)"
@@ -226,6 +232,7 @@ class TestMainFimAFim(unittest.TestCase):
             ["commit_gate.py", str(msg_path)],
             termos_path=self.termos_path,
             env={commit_gate.OVERRIDE_ENV: "1"},
+            diff_fn=_sem_diff,
         )
         self.assertEqual(codigo, 0)
 
@@ -237,6 +244,7 @@ class TestMainFimAFim(unittest.TestCase):
             ["commit_gate.py", str(msg_path)],
             termos_path=cifrado,
             env={commit_gate.OVERRIDE_ENV: "1"},
+            diff_fn=_sem_diff,
         )
         self.assertEqual(codigo, 0)
 
