@@ -170,6 +170,15 @@ Performadora da facção artista, especialista em dança holográfica em gradien
 - **Hook (pós-decifragem doc 4):** "Eles tão vendendo VOCÊ pra eles mesmos agora. Sabe disso, né. Não sou eu que te disse." (Despede-se com o "brilhe baixo" do código artista.)
 - **Função:** aliada passiva da rota Iara. Com Knowledge alta, no arco Iara avançado, dá a pista decisiva sobre a estrutura do Festival de Atualização Sensorial. Iara conhece desde criança ("uma das poucas adultas do bairro que nunca me ofereceu virar promessa").
 
+### Comércio de rua
+
+#### Vendedora da loja Memórias Engarrafadas (nome a escrever)
+
+Vendedora dos perfumes-memória.
+
+- **Onde:** loja minúscula na Rua dos Espelhos, etiqueta "Memórias Engarrafadas".
+- **Hook (primeira passagem):** "Quer cheirar uma infância que não teve? 12 créditos. Eu invento na hora. Você fica com vontade de chorar; é genuíno." (Cinismo profissional; subtexto: respeita Gus o suficiente pra não vender pra ele.)
+
 ---
 
 ## 7. Ganchos mecânicos
@@ -288,4 +297,4 @@ Indiferente à perseguição.
 
 ---
 
-**Última revisão:** 2026-12-23: o som do Mirage segue as decisões de som do líder de 23/12/2026: nenhuma voz humana, com o pop do Cult instrumental, as falas em texto com toque e o poema da fita em texto (§1, §4, §6), e o ambiente sonoro Vitrine (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F, environmental storytelling). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: a loja de perfumes-memória Memórias Engarrafadas, na Rua dos Espelhos, é comércio de rua, com uma vendedora de nome a escrever e a fala dela de primeira passagem (§6, Comércio de rua), pela decisão do líder de 25/12/2026 sobre a loja. Revisão anterior: 2026-12-23: o som do Mirage segue as decisões de som do líder de 23/12/2026: nenhuma voz humana, com o pop do Cult instrumental, as falas em texto com toque e o poema da fita em texto (§1, §4, §6), e o ambiente sonoro Vitrine (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F, environmental storytelling). Atualizações exigem aprovação do criador supremo.

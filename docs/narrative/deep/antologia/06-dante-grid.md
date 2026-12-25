@@ -18,15 +18,15 @@ Gus subiu os oito degraus do jeito que ele sobe tudo, calculando. Um, dois, trê
 
 A mochila dele estava pesada hoje. Eu sei porque a alça arrastava pro lado. Pesa demais quando ele carrega o codex maior, o de capa cinza, com as três fitas marcadoras de tecido. Eu não perguntei o que ele estava estudando. Há perguntas que a gente faz e há perguntas que a gente deixa.
 
-A gente atravessou a passarela e desceu a Rua dos Tornos até a Oficina Alencar. Eu fico na bancada principal. O Gus senta no banquinho perto do portão, duas bancadas à frente da minha. Ele vira pra trás às vezes durante o turno pra me mostrar uma anotação rabiscada no caderno. Não diz nada. Só vira, mostra, espera eu rir ou aprovar com a cabeça, e volta. Hoje ele virou uma vez só. Mostrou um desenho de uma engrenagem com vinte e um dentes encaixando noutra engrenagem de trinta e quatro. Eu aprovei com a cabeça. Ele voltou.
+A gente atravessou a passarela e caminhou pelo corredor de pé direito alto até a sala 213, que fica no segundo andar do bloco leste, e que tem aquela acústica esquisita que devolve o som das vozes em cinco cantos diferentes da sala. Eu sento na carteira do lado da janela, terceira fileira. O Gus senta na mesma fileira, duas carteiras à frente. Ele vira pra trás às vezes durante a aula pra me mostrar uma anotação rabiscada no caderno. Não diz nada. Só vira, mostra, espera eu rir ou aprovar com a cabeça, e volta. Hoje ele virou uma vez só. Mostrou um desenho de uma engrenagem com vinte e um dentes encaixando noutra engrenagem de trinta e quatro. Eu aprovei com a cabeça. Ele voltou.
 
-O rádio da bancada tava num programa de oficina de Compilação básica. O professor tava explicando token de fortificação em sintaxe Asmódico, que é o que eu uso. Eu já sei, claro. Aprendi com nove. Mas escuto, porque escutar uma coisa que já se sabe é uma forma de descansar a cabeça sem parecer que se está descansando.
+A aula era de oficina de Compilação básica. O professor tava explicando token de fortificação em sintaxe Asmódico, que é o que eu uso. Eu já sei, claro. Aprendi com nove. Mas escuto, porque escutar uma coisa que já se sabe é uma forma de descansar a cabeça sem parecer que se está descansando.
 
 ---
 
 ## 2. O intervalo breve
 
-No intervalo a gente sentou no banco de aço enferrujado embaixo da árvore baixa do pátio dos fundos. Não é árvore de verdade, é um híbrido de poste e tronco que botaram ali pra fingir que a Periferia tem natureza. As folhas são de plástico rebatido pra parecer folha de jaqueira. Mesmo assim faz sombra. Sombra é sombra.
+No intervalo a gente sentou no banco de aço enferrujado embaixo da árvore baixa do pátio. Não é árvore de verdade, é um híbrido de poste e tronco que botaram ali pra fingir que o Núcleo tem natureza. As folhas são de plástico rebatido pra parecer folha de jaqueira. Mesmo assim faz sombra. Sombra é sombra.
 
 Gus tirou a maçã da mochila e partiu no meio com o canivete de cabo de osso que ele carrega no bolso de dentro do sobretudo. Cortou em pedaços iguais. Treze pedaços, foi a conta que ele fez. Eu vi. Treze é a idade dele mais dois, ou a minha mais zero, e ele cortou em treze. Deu cinco pra mim, cinco pra ele, e três no guardanapo entre nós dois, pra dividir depois.
 
@@ -48,7 +48,7 @@ A maçã ficou um segundo na minha boca sem mastigar.
 
 "Ah. Beleza."
 
-Foi tudo. Ele não insistiu. O Gus não insiste em coisa que a pessoa não quer abrir. É uma das coisas mais bonitas dele e uma das mais perigosas pra mim, e eu não vou pensar nisso agora porque deu a hora e a gente terminou a maçã rápido e voltou pra bancada.
+Foi tudo. Ele não insistiu. O Gus não insiste em coisa que a pessoa não quer abrir. É uma das coisas mais bonitas dele e uma das mais perigosas pra mim, e eu não vou pensar nisso agora porque o sino tocou e a gente terminou a maçã rápido e voltou pra aula.
 
 (Eu menti um pouquinho ali. O Vorto não ajudou meu pai. O Vorto ofereceu ajuda, e meu pai recusou na hora; eu estava lá. Mas dizer o que veio depois da recusa abre uma porta que eu não tenho como fechar de volta numa frase só, então eu disse a coisa mais curta possível, que é uma forma de mentira honesta. Eu acho.)
 
@@ -58,7 +58,7 @@ Foi tudo. Ele não insistiu. O Gus não insiste em coisa que a pessoa não quer 
 
 Eu tinha cinco anos e meio quando enterraram meu pai. Não cinco e nove, não cinco e três. Cinco e meio exato, porque mãe sempre diz cinco e meio quando conta a história pras vizinhas, e ela conta com a voz que já não dói mais, só pesa.
 
-Salviano Alencar, ferro de solda com as iniciais S.A. gravadas no cabo de madeira escura, oficina pequena na Rua dos Tornos. Cooperativa familiar Alencar. Era assim que se chamava. O nome aparecia em letras vermelhas desbotadas na placa da fachada, que ainda está lá, riscada, por baixo da placa nova. ALENCAR & FILHOS, no plural, porque meu pai sonhava em ter mais filhos. Teve um só. Eu.
+Salviano Alencar, ferro de solda com as iniciais S.A. gravadas no cabo de madeira escura, oficina pequena no quarteirão dos fundos da Praça da Marreta. Cooperativa familiar Alencar. Era assim que se chamava. O nome aparecia em letras vermelhas desbotadas na placa da fachada, que ainda está lá, riscada, por baixo da placa nova. ALENCAR & FILHOS, no plural, porque meu pai sonhava em ter mais filhos. Teve um só. Eu.
 
 Lembro do funeral em três quadros, e os três quadros vêm sempre na mesma ordem, então acho que viraram um quadro só dividido em três. É a versão que eu conto, aparada até ficar apresentável.
 
@@ -144,11 +144,11 @@ Cozinhava sopa de mandioca com pedaço de carne seca dessalgada. O cheiro tomou 
 
 Ela me abraçou rápido. Voltou pra panela. Mexeu com a colher de pau. Sem olhar pra mim, falou: "Como foi o dia?"
 
-"Foi. O Gus tá bem. Padim Tércio tá bem. Encomenda grande semana que vem."
+"Foi. O Gus tá bem. Padim Tércio tá bem. Provinha de matemática semana que vem."
 
-"Cobra direito."
+"Estuda."
 
-"Tô cobrando."
+"Tô estudando."
 
 A gente comeu em silêncio quase todo o tempo. Comer com mãe é uma coisa boa que se faz sem palavra. Ela come devagar. Eu como rápido porque sempre comi rápido, é um defeito que ela ri sem brigar. Quando eu já tinha terminado e ela ainda estava no meio do prato, eu peguei a colher dela com a mão e raspei o fundo da panela e botei mais um pouco no prato dela, sem perguntar. Ela olhou pra mim por cima dos óculos verde-musgo e sorriu, daquele jeito que ela sorri quando reconhece em mim algum gesto que ela diz que é igual do meu pai.
 
@@ -210,4 +210,4 @@ Por enquanto, é o que eu sei fazer.
 
 ---
 
-**Última revisão:** 2026-05-22. Canônico deep-lore R9 F1-DL.9 Antologia Vol 2 conto 6/14. Versão SINCERA ato 1-2 do leitmotiv duplo canon Dante. Renomeado de `06-dante-grid-sincero.md` para `06-dante-grid.md` (cascata fix Vol 2 M6, 2026-05-22). Não modificar sem aprovação criador supremo.
+**Última revisão:** 2026-12-25. O Dante e o Gus são colegas na sala 213, e o Dante fala à mãe da Provinha de matemática (§ 1, § 2 e § 6), pela decisão do líder de 25/12/2026 sobre a sala 213, com escola de manhã e oficina à tarde; a oficina da família Alencar fica no quarteirão dos fundos da Praça da Marreta (§ 3), pela decisão do líder de 25/12/2026 sobre o endereço da oficina. Revisão anterior: 2026-05-22. Canônico deep-lore R9 F1-DL.9 Antologia Vol 2 conto 6/14. Versão SINCERA ato 1-2 do leitmotiv duplo canon Dante. Renomeado de `06-dante-grid-sincero.md` para `06-dante-grid.md` (cascata fix Vol 2 M6, 2026-05-22). Não modificar sem aprovação criador supremo.

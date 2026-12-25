@@ -45,7 +45,7 @@
 
 ## Mini-quest pré-recrutamento (companion #1)
 
-Catalyst: anomalia massiva na Orla Recursiva. Gus precisa decidir **qual setting visita primeiro**: escolha = recrutamento companion #1. Player-driven (B.6 ordem livre).
+Catalyst: anomalia massiva na Orla Recursiva. A abertura começa só com o Gus, na missão solo "O Mistério dos Aparatos" (Distritos Inferiores → Dutos Infernais), que recruta o Cauã "Volt", **fixo** como Companion #1: não há escolha de qual companion vem primeiro (`docs/design/gus-abertura.md` §13; `arco-principal.md`, Recrutamento Companion #1). A ordem livre (B.6) vale só para os outros 5.
 
 ## Mini-quest pós-recrutamento
 
@@ -218,4 +218,4 @@ Hackeia perímetro de proteção urbana (alegoria sinopse, primeiro hack canôni
 
 ---
 
-**Última revisão:** 2026-12-25. A Belinor é a mãe do Pyotor, como no `CHARS.md`, e morre semanas depois da visita (aos 8 anos). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-25. A abertura começa só com o Gus, e o Cauã é o Companion #1 fixo, sem escolha do primeiro companheiro (Mini-quest pré-recrutamento), pela decisão do líder de 25/12/2026 sobre a abertura. A Belinor é a mãe do Pyotor, como no `CHARS.md`, e morre semanas depois da visita (aos 8 anos). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).
