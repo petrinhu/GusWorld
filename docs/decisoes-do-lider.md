@@ -4795,3 +4795,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - A30: a fundação da Ordem Recursiva em -148 é informal no estatuto e cerimonial no rito. Nos 144 organismos da Orla Recursiva, a Atelaiá fez o catálogo de campo e a Anhuera o registro formal, sem edição.
 - Correções mecânicas, que seguem decisões já tomadas: a Gargi instalou o aparelho do Gus; o nome Padim Tércio Almagre; a Beatriz na décima sexta estação; a Belinor como mãe do Pyotor, morta semanas depois da visita; dois encontros do canal 3 no Ato 2 e o terceiro na luta 1; os cenários de seis meses depois dos créditos em seção própria; oito passos na missão de abertura; na Knowledge, as quatro dificuldades, o Sterling caindo no fim da luta 1 e os tetos e ganhos em porcentagem do total; a arena da Jaci na Selve Sombria; o Seu Bertoldo que conhece o Gus e finge que não em público; e, sem o perdão, o dragão que olha e não vem. A linha do inventário de lugares espera o líder.
 - Decidiu: o líder, por aceitação antecipada.
+
+### 2026-12-25 03:26 -0300 | Duração do Ato 2: conta corrigida | decisão técnica, a ratificar
+- Regra: o Ato 2 dura cerca de seis meses e o Ato 3 cerca de três semanas. Vale sobre os "seis meses e meio" do item A5 da entrada das 02:49, porque as datas decididas pelo líder em 23/12 (21 de fevereiro ao equinócio de setembro) e a Festa 21 dias antes do equinócio não comportam mais que isso.
+- Reversível: sim, são dois valores em docs/narrative/timeline.md.
+- Decidiu: a thread principal, pela conta; o líder ratifica.
