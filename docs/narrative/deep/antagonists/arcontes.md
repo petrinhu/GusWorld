@@ -105,10 +105,10 @@ Doze nomes, em passagem separada da dos sete. Uma fonte diz que são doze ao tod
 
 **Por que as doze ficam como lore nesta proposta.** As fontes consultadas nomeiam as doze e não descrevem a função de cada uma. Encaixar uma em área, sem função confirmada, seria inventar canon. A ordem de trabalho é pesquisar primeiro e planejar depois (L-22 do GODS_LAWS global): o encaixe das doze espera a edição crítica (ponta P26).
 
-**Caim e Abel: decisões do líder de 24/12/2026** (`docs/decisoes-do-lider.md`, entradas de 24/12/2026 às 15:52 e às 16:22). A história de origem entra com a morte, contada de forma calada, como a do Dante.
+**Caim e Abel: decisões do líder de 24/12/2026** (`docs/decisoes-do-lider.md`, entradas de 24/12/2026 às 15:52 e às 16:22; a morte do Dante sem discurso, entrada de 25/12/2026 às 08:01). A história de origem entra com a morte, contada sem discurso, como a do Dante.
 
 - **Regra:** a história de origem dos dois entra no jogo com a morte: Caim mata Abel.
-- **Como se conta:** de forma calada, como a morte do Dante (`docs/narrative/characters/dante-grid.md`, parágrafo "Morte na Caverna"): uma cena curta e muda corta no instante e, quando a imagem volta, Abel está no chão; depois, a bancada como fica.
+- **Como se conta:** sem discurso, como a morte do Dante (`docs/narrative/characters/dante-grid.md`, parágrafo "Morte na Caverna"): uma cena curta e muda corta no instante e, quando a imagem volta, Abel está no chão; depois, a bancada como fica.
 - **O texto que conta a morte:** a cena (seção 5.1) e a bancada depois dela (seção 5.2).
 - **Forma na cena:** os dois irmãos têm figura humana comum, como os moradores do bairro.
 - **Encaixe:** presença conjunta em Distritos Inferiores (seção 8.1), sem combate e sem fala. Depois da cena, a presença é só pelos postos da bancada: o de Caim em uso, o de Abel parado, sem figura.
@@ -307,7 +307,7 @@ Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção re
 
 - **P19. Homônimos em jogo.** Recomendado: nome único em jogo, com o rótulo de tradição no bestiário (ex.: "Sabaoth (tradição A)"), e as duas entradas nunca são fundidas. Alternativa: nome de jogo com a tradição no próprio nome.
 - **P20. Sequência da escada.** Recomendado: periferia para o interior, leitura de Orígenes e Welburn (seção 3.2). Alternativa: ordem ascendente, leitura do estudo australiano, que inverte a escada.
-- **P21. Caim e Abel.** Decidido pelo líder em 24/12/2026: a história de origem entra com a morte, contada de forma calada, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum; depois da cena, a presença dos dois é só pelos postos da bancada (seção 5). Fica pendente a exceção de contagem da seção 6.3, para ratificação junto com a seção 8.1.
+- **P21. Caim e Abel.** Decidido pelo líder em 24/12/2026: a história de origem entra com a morte, contada sem discurso, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum; depois da cena, a presença dos dois é só pelos postos da bancada (seção 5). Fica pendente a exceção de contagem da seção 6.3, para ratificação junto com a seção 8.1.
 - **P22. Ajuste em `demiurgo.md` §8.** Recomendado: uma linha dizendo que os arcontes invocados pelo Yaldabaoth são os servos anônimos deste documento (seção 6.2). Este documento não edita `demiurgo.md`.
 - **P23. Os seis inimigos.** Recomendado: aprovar a lista OF-2 a OF-7 como combate nomeado. Alternativa: reduzir para menos inimigos e passar os demais para presença.
 - **P24. Leviatã e Behemoth.** Recomendado: moldura da cosmologia, sem entidade no jogo (seção 8.2). Alternativa: presença de fronteira visível no mapa-mundo.
@@ -318,4 +318,4 @@ Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção re
 
 ---
 
-**Última revisão:** 2026-12-24. Caim e Abel: a história de origem entra com a morte, contada de forma calada, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum, e depois da cena a presença dos dois é só pelos postos da bancada, pelas decisões do líder de 24/12/2026 (seção 5). Aguarda o líder nas pontas P19, P20 e P22 a P28 e na ratificação da exceção de contagem (seção 6.3, ponta P21). Revisão anterior: 2026-10-11. Proposta N4.
+**Última revisão:** 2026-12-25. Caim e Abel: a história de origem contada sem discurso, como a morte do Dante, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e ponta P21). Revisão anterior: 2026-12-24. Caim e Abel: a história de origem entra com a morte, contada de forma calada, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum, e depois da cena a presença dos dois é só pelos postos da bancada, pelas decisões do líder de 24/12/2026 (seção 5). Aguarda o líder nas pontas P19, P20 e P22 a P28 e na ratificação da exceção de contagem (seção 6.3, ponta P21). Revisão anterior: 2026-10-11. Proposta N4.

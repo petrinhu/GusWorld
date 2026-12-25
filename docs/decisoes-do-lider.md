@@ -4867,3 +4867,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 
 - **Verbatim:** "passo cinco somente com minha autorizacao. O 6 somente depois do 5 pronto."
 - A nova revisão sobre a linha do tempo (passo 5) só começa com a autorização do líder. O repasse ao livro (passo 6) só depois do passo 5 pronto.
+
+## 2026-12-25 12:17 -0300, decisões sobre o método de revisão (verbatim nas aspas)
+
+- **Registro:** "Arrumar antes": fica uma resposta válida por pergunta, o texto trocado sai, e as ordens do líder saem de baixo do título das decisões do C-level.
+- **Diferença com o jogo anterior:** "Só o que ainda não foi decidido nos últimos 10 dias (olhe as datas! Sem estimar!)". Leitura aplicada: a diferença vira pergunta, salvo se o líder decidiu aquele ponto de 15/12/2026 a 25/12/2026; a data se lê no registro.
+- **Pontas soltas:** "Na tabela, mas vamos resolver nessa rodada".
+- **Revisão final:** "Antes de se tornar irreversível".

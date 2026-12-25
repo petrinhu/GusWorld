@@ -157,7 +157,7 @@ A morte de Gus tem consequência mecânica distinta por nível (default = **Méd
 
 **O que o mundo em volta mostra, que segue a classificação (hoje 14):**
 
-**SIM:** morte de NPCs off-screen ou estilizada (compila erro + dissolve); a morte do Dante em cena e calada: no tiro, a câmera vai para a mãe, ele entrega o cordão, sem ferida à mostra, e "executar" continua fora (decisão do líder de 23/12/2026); vício digital não-glorificado; exploração corporativa de crianças órfãs (subtema Sterling); traição íntima (Dante); bullying / isolamento como backstory. **Sangue:** **pouco** em batalha (gota leve, não jato) + indicador "ferido" andando (postura, mancando).
+**SIM:** morte de NPCs off-screen ou estilizada (compila erro + dissolve); a morte do Dante em cena e sem discurso: no tiro, a câmera vai para a mãe, ele entrega o cordão uma vez só, junto da quinta das cinco falas, sem ferida à mostra, e "executar" continua fora (decisões do líder de 23/12/2026 e de 25/12/2026); vício digital não-glorificado; exploração corporativa de crianças órfãs (subtema Sterling); traição íntima (Dante); bullying / isolamento como backstory. **Sangue:** **pouco** em batalha (gota leve, não jato) + indicador "ferido" andando (postura, mancando).
 
 **NÃO:** suicídio; abuso físico explícito; sexualidade entre crianças; drogas reais; gore; **linguagem profana zero** (nem "droga"/"merda" — limpa total); fan-service edgy.
 
@@ -293,7 +293,7 @@ D híbrido (P3 / narrative):
 - **Anti-pillars são checklist de rejeição** em design review.
 - **Sistemas-âncora** ganham doc próprio assim que entrarem em produção; este aqui é o índice de referência.
 
-**Última revisão:** 25/12/2026: a Selve Profunda é o fim da viagem, sem dono, e a arena da Jaci é a Selve Sombria (Pillar 5, "Os 8 settings"), pela decisão do líder de 25/12/2026 sobre a arena da Jaci.
+**Última revisão:** 25/12/2026: a morte do Dante em cena e sem discurso, com o cordão entregue uma vez só, junto da quinta fala (Temas dark), pela decisão do líder de 25/12/2026 sobre a morte do Dante; a Selve Profunda é o fim da viagem, sem dono, e a arena da Jaci é a Selve Sombria (Pillar 5, "Os 8 settings"), pela decisão do líder de 25/12/2026 sobre a arena da Jaci.
 
 **Revisão anterior:** 24/12/2026: a dificuldade escolhida ao criar o save, que o jogador pode baixar e nunca subir e que no save Hardcore não muda ("Game over" e Sistemas-âncora), pelo corte `C-06` emendado em 24/12/2026 e pelas decisões do líder de 23/12/2026 e de 24/12/2026; as duas lutas finais fora da oferta do Fácil e a oferta aceita contando como luta pulada ("Game over"), pelas decisões do líder de 24/12/2026; o save Hardcore apagado na morte, que o jogo não consegue mais carregar ("Game over" e Sistemas-âncora), pela decisão do líder de 24/12/2026; o ritual do Núcleo Kernbrot como clímax do arco Jaci e a Caverna dos Perdidos antes da luta do Sterling na redenção bem-sucedida do Dante ("Estrutura de capítulos"), pelas decisões do líder de 24/12/2026 sobre os pontos em aberto do enredo.
 
