@@ -5226,3 +5226,13 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 
 - **Como se nota o mapa atrasado do Haineck (verbatim):** "pensamento: mas este mapa é do ano [] e estamos no ano []". Os anos entre colchetes ficam a preencher.
 - **Entram:** a última página do Kernbrot, o cartão órfão da Ada, o selo da Ordem com o silêncio do Bento, a marca de oficina no von Neumann, a placa do Planck, a linha da Linda sobre a avó e o Emissor obtido na missão do Tesla.
+
+## 2026-12-25 19:41 -0300, tudo entra na linha do tempo do jogo
+
+- **Ordem (verbatim):** "nao esqueca que tudo entra na linha do tempo do jogo e temos de discutir momento e local, nao pode ficar nada de fora e sem lógica na historia".
+- **Missões das cartas, aprovados:** o bloqueio do Cardoso nunca tira acesso ao que um ato exige; lendas do Faraday, Volta, Maxwell, Tesla, Zweistein, Euler e Menger, como escritas na proposta.
+
+## 2026-12-25 19:47 -0300, lendas dos boatos
+
+- Entram, como escritas na proposta, as lendas do Haineck, Mises, Bastiat, Newton, Giordano Bruno, John Dee, Pythagoras, Kernbrot, Ada Lovelace, Turing, von Neumann, Planck e Gödel.
+- **Sobre a lenda do John Dee (verbatim):** "Entra, essa é uma contribuição de Bruno, mencionado nos agradecimentos".
