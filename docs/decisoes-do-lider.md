@@ -4856,3 +4856,14 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 ## 2026-12-25 08:17 -0300, ordem do líder sobre as revisões de lore
 
 - **Ordem (verbatim):** "mande também para o site sobre as várias revisoes de lore que precisamos fazer e ponha como pendencia mais uma revisao ANTES de fazer a linha do tempo. Sempre que tiver nova linha do tempo pronta, fazer nova revisao." Pede ainda pesquisa na web sobre como manter coerentes histórias longas e o que fazer com pontas soltas durante o código, para servir à revisão final, se houver. Item D108 do TODO.md.
+
+## 2026-12-25 08:20 -0300, ordem das revisões de história
+
+- A linha do tempo fica pausada até o líder decidir as incongruências e os buracos ("Pausar e esperar").
+- A pesquisa na web sobre o método vem antes da revisão: "acho que a busca web deve vir antes".
+- Ordem de trabalho: pesquisa de método, revisão, decisões do líder, linha do tempo, nova revisão, repasse ao livro.
+
+## 2026-12-25 08:21 -0300, condições dos passos 5 e 6
+
+- **Verbatim:** "passo cinco somente com minha autorizacao. O 6 somente depois do 5 pronto."
+- A nova revisão sobre a linha do tempo (passo 5) só começa com a autorização do líder. O repasse ao livro (passo 6) só depois do passo 5 pronto.
