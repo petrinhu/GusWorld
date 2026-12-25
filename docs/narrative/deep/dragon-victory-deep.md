@@ -49,7 +49,7 @@ As duas coisas são verdadeiras ao mesmo tempo e descrevem momentos diferentes d
 Estas seções não têm o texto copiado para cá; a fatia de cada uma pertence ao documento que a especifica, e este documento só aponta:
 
 - **O arco de Brunus na arena** (a exceção de uma vida, a ampola-relíquia, a transformação prateada): `docs/narrative/characters/brunus-vetorial.md`, seção "Arco no clímax (Dragon Victory)".
-- **A cena de perdão a Dante**, pré-condição §1.1 acima: `docs/narrative/deep/characters/dante-grid.md`, linhas 119-131.
+- **A cena de perdão a Dante**, pré-condição §1.1 acima: `docs/narrative/deep/characters/dante-grid.md`, linhas 119-133.
 - **A trilha musical do Dragon Victory** (as quatro camadas, o crossfade cyan-para-vermelho, o sino cerimonial de oitenta e nove golpes): `docs/narrative/deep/ontologia/leitmotivs-deep.md` §5 e `docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md`.
 - **O destino de Patch-Zero** (selado, não destruído, no mesmo horizonte de jogo): `docs/narrative/deep/antagonists/patch-zero-deep.md`.
 - **As duas variantes de Vorto na Caverna dos Perdidos**, o beat que precede a escolha de perdão: `docs/narrative/deep/antagonists/npcs-antagonistas.md:17`.
@@ -60,4 +60,4 @@ Estas seções não têm o texto copiado para cá; a fatia de cada uma pertence 
 
 **Nota de proveniência.** Duas datas de canonização compõem este evento: **19/05/2026**, o Dragon Victory em si (linhagem, pré-condições, cutscene, cordão de oitenta e nove nós); **03/07/2026**, o arco de Brunus na arena, acrescentado depois. Este documento passa a ser o destino de duas citações órfãs que o corpus fazia a fontes inexistentes ou ainda não escritas: a referência em `docs/narrative/deep/magic/glyph-token-conjuro-codex-deep.md:96` (que já dizia "ver `dragon-victory-deep.md` para detalhes" antes de este arquivo existir) e as referências espalhadas pelo corpus a `memory/project_dragon_victory_canon`, memória que nunca existiu neste projeto.
 
-**Última revisão:** 2026-12-23. Gatilho na fechadura do Locke Core, grupo em cena, expressão de decisão e o eco nos outros caminhos, pelas decisões do líder de 23/12/2026. Canônico. Não modificar sem aprovação do criador supremo.
+**Última revisão:** 2026-12-24. O ponteiro da cena de perdão a Dante (§6) cobre as linhas 119-133 da ficha funda, onde fica a escolha, logo depois da Caverna, pela decisão do líder de 24/12/2026 sobre a noite do Gus e a escolha de perdão. Revisão anterior: 2026-12-23. Gatilho na fechadura do Locke Core, grupo em cena, expressão de decisão e o eco nos outros caminhos, pelas decisões do líder de 23/12/2026. Canônico. Não modificar sem aprovação do criador supremo.
