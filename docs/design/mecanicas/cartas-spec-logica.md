@@ -89,9 +89,9 @@ A lógica abaixo assume que cada **instância** de carta (lembrando: "carta = in
 
 | Fato precisado pela lógica | Por quê | Onde é lido/escrito |
 |---|---|---|
-| Origem da carta: original (ROM) / homebrew (EPROM) / pirata (clone) | decide capacidade de bateria e % de contaminação (`cartas-numeros` §1a/§3) | leitura no gate de bateria + no roll de contaminação |
+| Origem da carta: original (ROM) / homebrew (EPROM) / pirata (clone) | decide capacidade de bateria e % de contaminação (`cartas-numeros-proposta.md` §1a/§3) | leitura no gate de bateria + no roll de contaminação |
 | Carga atual da bateria (unidades, mesma escala do `ChargeCost`) | gate de pré-condição (§3) | decrementada a cada cast; incrementada na troca |
-| Capacidade máxima da bateria | referência do gate + UI (barra de carga) | fixa por origem, igual em todos os modos (`cartas-numeros` §1a, decisão do líder de 23/12/2026), não muda em runtime |
+| Capacidade máxima da bateria | referência do gate + UI (barra de carga) | fixa por origem, igual em todos os modos (`cartas-numeros-proposta.md` §1a, decisão do líder de 23/12/2026), não muda em runtime |
 | SoH (state-of-health) da **bateria física** (0-100%) | degradação por recarga (`cartas-numeros-proposta.md` §1b) | pertence à BATERIA como item (ver nota abaixo), não à carta |
 | `IsInfected` (oculto ao jogador até diagnóstico) | gate de vírus (§4) | setado 1x na aquisição (fora do combate), nunca pelo combate |
 | `VirusPayloadKind?` (nulo se não infectada) | qual handler de §4.1 roda | setado junto com `IsInfected` |
@@ -540,7 +540,7 @@ Sem AMB relevante aqui — a mecânica é toda observacional, sem número de bal
 
 ## 9. Adware Sterling: sequência de cast
 
-Não é dano/sabotagem — é interrupção de UX, opt-in consciente (o jogador foi avisado ao aceitar a carta grátis, `cartas-hardware...` §10). Timing fechado: **5 segundos** até o X aparecer (`cartas-numeros` §5).
+Não é dano/sabotagem — é interrupção de UX, opt-in consciente (o jogador foi avisado ao aceitar a carta grátis, `cartas-hardware...` §10). Timing fechado: **5 segundos** até o X aparecer (`cartas-numeros-proposta.md` §5).
 
 ```
 on_cast_precondition_passed(card_instance, ctx):
