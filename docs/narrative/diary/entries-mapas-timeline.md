@@ -564,7 +564,7 @@ Cada beat de [[arco-principal]] = 1 entry timeline obrigatório. Auto-fill confo
 |---|---|---|---|---|
 | 68 | ~+2 semanas | **Stinger pós-créditos:** célula isolada pulsando em laboratório distante em cidade-irmã não nomeada. | Auto-display após créditos. | Mapa 9 (cidade-irmã ambígua). |
 | 69 | ~+3 semanas | **Hook Diário final:** entry final mencionando "sinal anômalo detectado em [cidade-irmã]". | Auto-display final do save. | Mapa 9. |
-| 70 | ~+4 semanas | **Hook áudio off-screen** sugerindo Dante (ou alguém que poderia ser Dante). | Auto-play final. | sem mapa associado. |
+| 70 | ~+4 semanas | **Hook de texto na tela escura**, sem dono declarado (F105). | Auto-play final. | sem mapa associado. |
 
 ---
 
@@ -681,4 +681,4 @@ Cada wound canônico de companion = entry timeline + entry de ficha ([[entries-f
 
 ---
 
-**Última revisão:** 2026-12-25: na entrada 16, o Dia do Tomo em 13 de março, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo; na entrada 42, a causa real do surto de -8 se revela no nível Ouro de Knowledge, que não é o final, e, na entrada 63, o alarme do Dante dispara três recrutamentos depois da entrada dele ou no fim do último arco do Ato 2, o que vier primeiro, pela aceitação antecipada do líder de 25/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H Tipo 4. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: na entrada 70, o hook é texto na tela escura, sem dono declarado, pela decisão do líder de 25/12/2026 sobre o terceiro gancho; na entrada 16, o Dia do Tomo em 13 de março, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo; na entrada 42, a causa real do surto de -8 se revela no nível Ouro de Knowledge, que não é o final, e, na entrada 63, o alarme do Dante dispara três recrutamentos depois da entrada dele ou no fim do último arco do Ato 2, o que vier primeiro, pela aceitação antecipada do líder de 25/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H Tipo 4. Atualizações exigem aprovação do criador supremo.

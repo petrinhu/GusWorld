@@ -21,7 +21,7 @@ A Era do Compilador adotou calendário solar de **12 meses de 30-31 dias**, herd
 - **Vigília Neo-Sylvania:** equinócio de outono (21 de março). Catedrais abrem ao público uma noite.
 - **Dia das Sementes:** 22 de junho (solstício de inverno). Pelicano Branco celebra plantio do ciclo seguinte.
 
-Detalhes festividades em [[tradicoes-cultura]].
+Detalhes festividades em [[tradicoes-cultura]]. No jogo, o Dia do Tomo, a Vigília e o Dia das Sementes são cenas por data, na versão curta ou completa conforme o companheiro já tenha entrado (decisão do líder de 25/12/2026).
 
 ---
 
@@ -219,7 +219,7 @@ Sterling Locke publica tese DRE (Dynamic-Runtime Evaluation). Migra para setor p
 
 - Convergência todos companions.
 - Dante reveal + mini-boss, nas Catedrais de Silício.
-- Noite do Gus, sem o cordão e sem a escolha.
+- Noite do Gus, sem o cordão e sem a escolha: sem fala, ele desmonta a peça do aparelho na mesa do quarto e acha a solda que não é do Dante.
 - Só se o Gus contar a traição: cena do Almagre e, depois, os três dias do Almagre na Oficina Alencar, com o diário do Dante, que correm enquanto o grupo segue.
 - Masmorra final no coração da Selve Profunda (fim da viagem); motivo do Brunus revelado.
 - Ritual do Núcleo Kernbrot, clímax do arco Jaci.
@@ -235,7 +235,7 @@ Sterling Locke publica tese DRE (Dynamic-Runtime Evaluation). Migra para setor p
 
 - **Stinger pós-créditos** ([[arco-principal]] B.8): célula isolada pulsando em laboratório distante.
 - **Hook 2:** Diário entry final mencionando sinal anômalo.
-- **Hook 3:** Áudio off-screen sugerindo Dante (ou alguém que poderia ser Dante).
+- **Hook 3:** texto na tela escura, sem dono declarado.
 
 ---
 
@@ -297,4 +297,4 @@ Detalhes em cada [[CHARS]].
 
 ---
 
-**Última revisão:** 2026-12-25: o Dia do Tomo em 13 de março, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo (Calendário in-world). As estações mudam nos equinócios e solstícios do hemisfério sul, e a Festa da Compilação cai no fim do inverno, pela decisão do líder de 25/12/2026 sobre as estações (Calendário in-world). O Ato 2 dura cerca de seis meses, com cada arco em 2 a 4 semanas e a Festa da Compilação no fim dele, 21 dias antes do equinócio, e o gatilho do Dante dispara três recrutamentos depois da entrada dele ou no fim do último arco do Ato 2, o que vier primeiro (Ato 2); a ordem das cenas do Ato 3, da revelação do Dante ao epílogo do Ouro (Ato 3); a Catedral-Mãe como obra de gerações (Era 1); a causa real do surto de -8 revelada no nível Ouro de Knowledge, que não é o final (Era 3); tudo pela aceitação antecipada do líder de 25/12/2026. A cena e os três dias do Almagre só quando o Gus conta a traição, pela decisão do líder de 25/12/2026 sobre o diário do Dante (Ato 3). Dois encontros do canal 3 no Ato 2 e o terceiro na luta 1 da Cúpula, como no `arco-principal.md` (Ato 2), e os cenários de seis meses depois dos créditos em seção própria (Ano +0.5). Revisão anterior: 2026-12-24: até outubro o pai do Gus faz só visitas discretas, e outubro é a primeira volta dele às claras, pela decisão do líder de 24/12/2026 (Ato 1). Revisão anterior: 2026-12-23. Canônico. Ato 3 em duas lutas na Cúpula, calendário do jogo, data oficial do achado do Patch-Zero, duas mortes da FIR, sumiço do Bartolo, casas Vance e Sterling, pelas decisões de história do líder de 23/12/2026. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: o Dia do Tomo, a Vigília e o Dia das Sementes como cenas por data, na versão curta ou completa conforme o companheiro já tenha entrado, pela decisão do líder de 25/12/2026 sobre as festas (Calendário in-world); na noite do Gus, sem fala, ele desmonta a peça do aparelho na mesa do quarto e acha a solda que não é do Dante, pela decisão do líder de 25/12/2026 sobre a noite depois da traição (Ato 3); o Hook 3 é texto na tela escura, sem dono declarado, pela decisão do líder de 25/12/2026 sobre o terceiro gancho (Ano +0.1). O Dia do Tomo em 13 de março, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo (Calendário in-world). As estações mudam nos equinócios e solstícios do hemisfério sul, e a Festa da Compilação cai no fim do inverno, pela decisão do líder de 25/12/2026 sobre as estações (Calendário in-world). O Ato 2 dura cerca de seis meses, com cada arco em 2 a 4 semanas e a Festa da Compilação no fim dele, 21 dias antes do equinócio, e o gatilho do Dante dispara três recrutamentos depois da entrada dele ou no fim do último arco do Ato 2, o que vier primeiro (Ato 2); a ordem das cenas do Ato 3, da revelação do Dante ao epílogo do Ouro (Ato 3); a Catedral-Mãe como obra de gerações (Era 1); a causa real do surto de -8 revelada no nível Ouro de Knowledge, que não é o final (Era 3); tudo pela aceitação antecipada do líder de 25/12/2026. A cena e os três dias do Almagre só quando o Gus conta a traição, pela decisão do líder de 25/12/2026 sobre o diário do Dante (Ato 3). Dois encontros do canal 3 no Ato 2 e o terceiro na luta 1 da Cúpula, como no `arco-principal.md` (Ato 2), e os cenários de seis meses depois dos créditos em seção própria (Ano +0.5). Revisão anterior: 2026-12-24: até outubro o pai do Gus faz só visitas discretas, e outubro é a primeira volta dele às claras, pela decisão do líder de 24/12/2026 (Ato 1). Revisão anterior: 2026-12-23. Canônico. Ato 3 em duas lutas na Cúpula, calendário do jogo, data oficial do achado do Patch-Zero, duas mortes da FIR, sumiço do Bartolo, casas Vance e Sterling, pelas decisões de história do líder de 23/12/2026. Atualizações exigem aprovação do criador supremo.

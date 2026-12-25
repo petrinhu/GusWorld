@@ -40,7 +40,7 @@
 | **Chamado** | Cult Mirage planeja festival "atualização sensorial" patrocinado Sterling. Iara quer sabotar mas precisa parceiro técnico. |
 | **Recusa** | Recusa [[gus]] como "criança honesta demais pra esse trabalho". |
 | **Mentor** | Gus prova competência decifrando regex Óxido enquanto Iara o observa sem se anunciar ("Pra você, é múmia falando. Pra mim, é poesia."). Iara aceita parceria. A Cena 5 (`comic-reliefs/cena-05-expressao-regular.md`) é pós-recrutamento. |
-| **Prova** | Infiltração no núcleo do Cult. Confronto Sterling holograma alta fidelidade (manipulação filosófica). Iara quase cede ("Cada negação sua é instrução que ele lê. Você acha que recusa. Apenas alimenta. Continue."); Gus a ancora. |
+| **Prova** | Infiltração no núcleo do Cult. Confronto Sterling holograma alta fidelidade (manipulação filosófica). Iara quase cede ("Você acha que está sabotando, mas está apenas alimentando o sistema com escolha. Cada negação é uma instrução que ele lê."); Gus a ancora. |
 | **Retorno do arco** | Iara junta-se à party. Conjuro novo: **Decoy Lumen**. Reveal: facção artista existe internamente; futuro arco pós-recrutamento. |
 
 ---
@@ -110,4 +110,4 @@ Iara estava em sub-quest opaca: ajudar Adila com "monitoramento de adeptos sens�
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-25. Na Prova, a fala do Sterling à Iara é a versão longa, pela decisão do líder de 25/12/2026 sobre a fala do vilão para a Iara (Hero's Journey mini). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).

@@ -1,7 +1,7 @@
 # Sinopse de GusWorld
 
 > **Status:** canon. Imutável sem aprovação do criador supremo.
-> **Revisão:** 3 (2026-12-23). Decisões de história do líder de 23/12/2026 (clímax em duas lutas na Cúpula, finais na arena, Dante em três camadas, camada gnóstica, calendário).
+> **Revisão:** 3 (2026-12-23). Decisões de história do líder de 23/12/2026 (clímax em duas lutas na Cúpula, finais na arena, Dante em três camadas, camada gnóstica, calendário). Em 2026-12-25, pela decisão do líder de 25/12/2026 sobre o terceiro gancho: as três linhas do F105 são texto na tela escura, sem dono declarado (§12).
 > **Escopo:** documento-âncora de superfície. Síntese cerimonial dos eixos canônicos. Para detalhamento, consultar `docs/narrative/lore-bible.md`, `docs/narrative/factions.md`, `docs/narrative/characters/`, `docs/narrative/deep/`, `CHARS.md` e `PLACES.md`.
 
 ---
@@ -256,7 +256,7 @@ Estrutura canon de três atos sobre oito beats Kishōtenketsu, com o Cauã recru
 
 **Ato 3 (resolução).** Nas Catedrais de Silício, o reveal do Dante traidor e o mini-boss. A viagem termina na Selve Profunda, na masmorra final, onde se revela o motivo do Brunus, que reaparece no Ato 3 em todos os caminhos. Na Caverna dos Perdidos, a ameaça à mãe que o Dante escondia: no ramo da redenção com sucesso, a cena vem depois do ritual do Núcleo Kernbrot e antes da subida para as lutas, com a morte do Dante e o cordão de 89 nós entregue ao Gus, seguidos da escolha perdoar ou rejeitar; nos outros caminhos, o grupo só chega à Caverna depois do clímax. A volta é pelas drenagens até debaixo da Cúpula Sterling, e na arena vêm duas lutas seguidas, com ponto de retomada entre elas: a do Sterling, em chão de cidade, resolvida por **Dragon Victory** quando as pré-condições batem (ver `docs/narrative/deep/dragon-victory-deep.md`); e, quando ele cai e se descobre que o Patch-Zero o restaurou, a arena vira floresta e vem a última luta, contra o Patch-Zero, com os cinco. Patch-Zero **selado** (não destruído). Os finais se escolhem depois da luta, na própria arena: as três saídas aparecem ali, cada uma com a cara de uma rota, e ficam fechadas as que o jogador não abriu. O conhecimento abre as saídas, o jogador escolhe, e o Ouro exige resolver o padrão. Variação Ouro entrega contenção mais limpa, variação Bronze deixa fissura aberta.
 
-**Triple hook pós-créditos canon:** stinger Patch-Zero ativo em rede paralela, entrada de diário sugerindo cidade-irmã ainda viva, uma voz que pode ser a do Dante, ou de alguém que poderia ser (F105, ambíguo deliberado).
+**Triple hook pós-créditos canon:** stinger Patch-Zero ativo em rede paralela, entrada de diário sugerindo cidade-irmã ainda viva, e três linhas de texto na tela escura, sem dono declarado (F105, ambíguo deliberado).
 
 ---
 

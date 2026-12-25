@@ -108,7 +108,7 @@ Doze nomes, em passagem separada da dos sete. Uma fonte diz que são doze ao tod
 **Caim e Abel: decisões do líder de 24/12/2026** (`docs/decisoes-do-lider.md`, entradas de 24/12/2026 às 15:52 e às 16:22; a morte do Dante sem discurso, entrada de 25/12/2026 às 08:01). A história de origem entra com a morte, contada sem discurso, como a do Dante.
 
 - **Regra:** a história de origem dos dois entra no jogo com a morte: Caim mata Abel.
-- **Como se conta:** sem discurso, como a morte do Dante (`docs/narrative/characters/dante-grid.md`, parágrafo "Morte na Caverna"): uma cena curta e muda corta no instante e, quando a imagem volta, Abel está no chão; depois, a bancada como fica.
+- **Como se conta:** sem discurso, numa cena curta e muda, que corta no instante e, quando a imagem volta, Abel está no chão; depois, a bancada como fica. Com a morte do Dante (`docs/narrative/characters/dante-grid.md`, parágrafo "Morte na Caverna"), esta tem em comum só isto: nenhum discurso, a imagem que sai no instante e volta com quem morre já no chão, e nenhuma ferida à mostra.
 - **O texto que conta a morte:** a cena (seção 5.1) e a bancada depois dela (seção 5.2).
 - **Forma na cena:** os dois irmãos têm figura humana comum, como os moradores do bairro.
 - **Encaixe:** presença conjunta em Distritos Inferiores (seção 8.1), sem combate e sem fala. Depois da cena, a presença é só pelos postos da bancada: o de Caim em uso, o de Abel parado, sem figura.
@@ -294,7 +294,7 @@ Qualquer solução em que o jogo aponte a resposta contradiz esta decisão. Deci
 - Não atribui função doutrinal às doze.
 - Não altera arquivo existente: `demiurgo.md`, `pleroma-setiano.md`, `mundo-topologia.md`, `CHARS.md`, `PLACES.md`, `TODO.md` e o `combat.md` ficam como estão.
 - Não cita nem sugere conteúdo de `docs/_secret/`.
-- Não conta a morte de Abel fora do modo calado da seção 5, e não mostra ferida nem o instante da morte.
+- Não conta a morte de Abel fora do modo da seção 5, sem discurso, numa cena curta e muda, e não mostra ferida nem o instante da morte.
 - Não cita o filho do líder (GW-16).
 - Não descreve os seres do Pleroma: eles estão em `pleroma-setiano.md`.
 - Não escreve fala final: nenhum nomeado tem fala nesta proposta (L-76 global).
@@ -318,4 +318,4 @@ Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção re
 
 ---
 
-**Última revisão:** 2026-12-25. Caim e Abel: a história de origem contada sem discurso, como a morte do Dante, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e ponta P21). Revisão anterior: 2026-12-24. Caim e Abel: a história de origem entra com a morte, contada de forma calada, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum, e depois da cena a presença dos dois é só pelos postos da bancada, pelas decisões do líder de 24/12/2026 (seção 5). Aguarda o líder nas pontas P19, P20 e P22 a P28 e na ratificação da exceção de contagem (seção 6.3, ponta P21). Revisão anterior: 2026-10-11. Proposta N4.
+**Última revisão:** 2026-12-25. Caim e Abel: a morte do Abel sem discurso, numa cena curta e muda, e, com a do Dante, em comum só o que as duas têm: nenhum discurso, a imagem que sai no instante e volta com quem morre já no chão, e nenhuma ferida à mostra, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e seção 12). Caim e Abel: a história de origem contada sem discurso, como a morte do Dante, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e ponta P21). Revisão anterior: 2026-12-24. Caim e Abel: a história de origem entra com a morte, contada de forma calada, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum, e depois da cena a presença dos dois é só pelos postos da bancada, pelas decisões do líder de 24/12/2026 (seção 5). Aguarda o líder nas pontas P19, P20 e P22 a P28 e na ratificação da exceção de contagem (seção 6.3, ponta P21). Revisão anterior: 2026-10-11. Proposta N4.

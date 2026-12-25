@@ -116,7 +116,7 @@ Setecentos anos de "some nos momentos-chave", o Flaw que o define desde o velór
 
 ### Papel na arena: escudo, nunca a espada
 
-Brunus não troca golpes ofensivos com o Sterling. Junto com Pyotor Vance, o ancestral espiritual e Yakov, ele assume a **defesa**: os cinco companheiros ficam em cena e seguram a linha junto com os adultos, e a arena fica sobrevivível para que o Gus, e só o Gus, desfira o golpe que derrota o Sterling (o Fireball, cem por cento certeiro), que sai quando ele decifra a fechadura do Locke Core. A família guarda; não vence por ele. Pillar 4 intacto: nenhum adulto resolve o clímax, o Gus resolve.
+Brunus não troca golpes ofensivos com o Sterling. Junto com Pyotor Vance, o ancestral espiritual e Yakov, ele assume a **defesa**: os cinco companheiros ficam em cena e seguram a linha junto com os adultos, e a arena fica sobrevivível para que o Gus, e só o Gus, desfira o golpe que derrota o Sterling (o Fireball, cem por cento certeiro), que sai quando ele decifra a fechadura do Locke Core. A família guarda; não vence por ele. Pillar 4 intacto: nenhum adulto resolve o clímax, o Gus resolve. Como os outros adultos, ele chega à arena por cima, pela cidade, e fica na borda segurando a porta, sem tocar nos vilões (decisão do líder de 25/12/2026).
 
 Séculos de corpo bem cuidado e reflexo aguçado dão a Brunus uma capacidade de combate muito acima da de um homem comum, o suficiente para aguentar o que precisa aguentar, não para ofender.
 
@@ -193,4 +193,4 @@ Na rota da fronteira-Selve, Brunus atende um médico itinerante ferido, descobre
 
 ---
 
-**Última revisão:** 2026-12-23. Sumiço como catalyst, rastros no Ato 2, motivo na masmorra final, reaparecimento no Ato 3 e quem descobre o segredo na arena, pelas decisões de história do líder de 23/12/2026. Canônico (revisado pelo criador supremo).
+**Última revisão:** 2026-12-25. Como os outros adultos, o Brunus chega à arena por cima, pela cidade, e fica na borda segurando a porta, sem tocar nos vilões, pela decisão do líder de 25/12/2026 sobre os adultos na arena (Arco no clímax). Revisão anterior: 2026-12-23. Sumiço como catalyst, rastros no Ato 2, motivo na masmorra final, reaparecimento no Ato 3 e quem descobre o segredo na arena, pelas decisões de história do líder de 23/12/2026. Canônico (revisado pelo criador supremo).

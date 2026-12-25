@@ -344,7 +344,7 @@ Sterling fica lá, sentado, enquanto a party luta contra o Patch-Zero; quando o 
 
 ### Confronto Iara (arco Iara, Ten)
 
-> "Cada negação sua é instrução que ele lê. Você acha que recusa. Apenas alimenta. Continue."
+> "Você acha que está sabotando, mas está apenas alimentando o sistema com escolha. Cada negação é uma instrução que ele lê."
 
 ### Sobre a Ordem Recursiva (ato 2, dialogue ambient)
 
@@ -386,4 +386,4 @@ Sterling fica lá, sentado, enquanto a party luta contra o Patch-Zero; quando o 
 
 ---
 
-**Última revisão:** 2026-12-24. O bilhete com que ele declara o Gus alvo pessoal no começo do Ato 2, assinado só com o selo da Sterling Corp, pelas decisões do líder de 24/12/2026 sobre a declaração do vilão e o bilhete (Presença constante). Revisão anterior: 2026-12-23. A luta do Sterling como a primeira das duas lutas da Cúpula, a restauração revelada como obra do Patch-Zero e a última luta contra o Patch-Zero, pelas decisões do líder de 23/12/2026. Canônico. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25. No confronto com a Iara, a fala é a versão longa, pela decisão do líder de 25/12/2026 sobre a fala do vilão para a Iara (Pulled quotes). Revisão anterior: 2026-12-24. O bilhete com que ele declara o Gus alvo pessoal no começo do Ato 2, assinado só com o selo da Sterling Corp, pelas decisões do líder de 24/12/2026 sobre a declaração do vilão e o bilhete (Presença constante). Revisão anterior: 2026-12-23. A luta do Sterling como a primeira das duas lutas da Cúpula, a restauração revelada como obra do Patch-Zero e a última luta contra o Patch-Zero, pelas decisões do líder de 23/12/2026. Canônico. Atualizações exigem aprovação do criador supremo.

@@ -157,12 +157,13 @@ Não é cutscene linear. É **escolha interativa**. Patch-Zero oferece propostas
 - Aceitar: catedral suja ainda mais; perde token "compreensão Asmódico" temporário.
 - Recusar: combate Patch-Zero local, mais difícil; ganho token "resistência criptográfica".
 - Negociar: dialogue tree de 2-3 trocas; Patch-Zero responde com 50% mentira.
+- **Eco:** a resposta ganha um eco pequeno depois, sem ramo novo (decisão do líder de 25/12/2026); o texto do eco está a escrever.
 
-#### Proposta 2: Provocação filosófica (arco Jaci; 1º ou 2º encontro, conforme a ordem dos arcos; a fala ao Gus vem no encontro seguinte ao primeiro do arco)
+#### Proposta 2: Provocação filosófica (arco Jaci; 1º ou 2º encontro, conforme a ordem dos arcos; a fala ao Gus vem num segundo momento do próprio arco)
 
-- **Primeiro encontro do arco Jaci:** a proposta é à Jaci, não ao Gus: "eu paro o surto se você me deixar passar pelo vilarejo." Ela recusa horrorizada (`arco-principal.md`, Arco Jaci).
-- **Encontro seguinte, a provocação ao Gus:** "você é igual a ele, gus. ambos otimizam. apenas em direções opostas."
-- Aceitar (afirmar similaridade): perde -2% no Knowledge da próxima entry de Sterling.
+- **Primeiro momento do arco Jaci:** a proposta é à Jaci, não ao Gus: "eu paro o surto se você me deixar passar pelo vilarejo." Ela recusa horrorizada (`arco-principal.md`, Arco Jaci).
+- **Segundo momento do arco Jaci, a provocação ao Gus** (decisão do líder de 25/12/2026): "você é igual a ele, gus. ambos otimizam. apenas em direções opostas."
+- Aceitar (afirmar similaridade): custa outra coisa, ainda a definir; a Knowledge nunca cai (decisão do líder de 25/12/2026).
 - Recusar (defender diferença): combate; bônus filosófico no diálogo final com Sterling.
 - Silenciar (não responder): Patch-Zero anota; ressurge entry sussurrante no Diário depois.
 
@@ -180,6 +181,7 @@ Não é cutscene linear. É **escolha interativa**. Patch-Zero oferece propostas
 - Aceitar: Sterling cai mais rápido; a janela fica aberta, e quem aceitou fica sem saber se foi essa janela que deixou o Patch-Zero restaurar o Sterling.
 - Recusar: a luta segue mais difícil; a janela fecha.
 - Negociar: Patch-Zero exige garantia; Gus oferece selagem honesta; **com Knowledge alta, a terceira opção destrava o quebra-cabeça de compilação reversa do Locke Core**. O final se escolhe depois, na arena, pelas saídas que a Knowledge abriu (`diary/knowledge-gates.md` §4).
+- **Eco:** a resposta ganha um eco pequeno depois, sem ramo novo (decisão do líder de 25/12/2026); o texto do eco está a escrever.
 
 **Visual:** Patch-Zero aparece como **silhueta refratada em vidro rachado**. Vermelho saturado piscando (canal visual). Fala em texto com **glitch overlay**, e o toque de fala dele é efeito de áudio digital corrompido, sem voz.
 
@@ -425,4 +427,4 @@ verificar amanhã.
 
 ---
 
-**Última revisão:** 2026-12-24: a Knowledge abre as saídas da arena (leste sempre, norte com 50%, oeste com 75%), e a saída escolhida decide o final, com a selagem acompanhando, pelas decisões do líder de 24/12/2026; só a porcentagem abre as saídas, e o Ouro pede também o padrão, pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída (Resultado por saída). Revisão anterior: 2026-12-23: o Patch-Zero como quem restaurou o Sterling e a última luta do jogo, contra ele, na arena que vira floresta, pelas decisões de história do líder de 23/12/2026; e os canais 2 e 3 soam sem voz humana, com a fala em texto, o ruído que lembra sussurro e o toque de fala digital corrompido, pela decisão de som do líder de 23/12/2026; o ruído do canal 2 ganha par visual tão discreto quanto o som, pela decisão do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: aceitar a provocação ao Gus custa outra coisa, ainda a definir, e a Knowledge nunca cai, pela decisão do líder de 25/12/2026 sobre o conhecimento (Proposta 2); a provocação ao Gus vem num segundo momento do próprio arco Jaci, pela decisão do líder de 25/12/2026 sobre a provocação (Proposta 2); a trégua falsa e a janela aberta ganham um eco pequeno, sem ramo novo, pela decisão do líder de 25/12/2026 sobre as escolhas sem leitura (Propostas 1 e 3). Revisão anterior: 2026-12-24: a Knowledge abre as saídas da arena (leste sempre, norte com 50%, oeste com 75%), e a saída escolhida decide o final, com a selagem acompanhando, pelas decisões do líder de 24/12/2026; só a porcentagem abre as saídas, e o Ouro pede também o padrão, pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída (Resultado por saída). Revisão anterior: 2026-12-23: o Patch-Zero como quem restaurou o Sterling e a última luta do jogo, contra ele, na arena que vira floresta, pelas decisões de história do líder de 23/12/2026; e os canais 2 e 3 soam sem voz humana, com a fala em texto, o ruído que lembra sussurro e o toque de fala digital corrompido, pela decisão de som do líder de 23/12/2026; o ruído do canal 2 ganha par visual tão discreto quanto o som, pela decisão do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico. Atualizações exigem aprovação do criador supremo.

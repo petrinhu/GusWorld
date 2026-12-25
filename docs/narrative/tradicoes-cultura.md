@@ -95,7 +95,7 @@ Homenagem coletiva à Pilha Sobrecarregada (Tomo da Pilha Sobrecarregada surgido
 
 ### No jogo
 
-- Sidequest opcional ato 2 (qualquer arco): Gus pode trazer "problema técnico" à praça. Dependendo do problema apresentado e da resposta da Pilha, ganha Token raro.
+- Cena por data, em 13 de março, na versão curta ou completa conforme o companheiro já tenha entrado; qual companheiro decide a versão não está definido, e o texto das duas versões está a escrever (decisão do líder de 25/12/2026). Sidequest opcional ato 2 (qualquer arco): Gus pode trazer "problema técnico" à praça. Dependendo do problema apresentado e da resposta da Pilha, ganha Token raro.
 - Cauã + Linda costumam comparecer juntos (aproximação social pós-arco Linda).
 - Mestre-Hierofante Velhusto faz cameo discreto em ano de jogo + 1 (pós-créditos Ouro).
 
@@ -126,7 +126,7 @@ Cerimônia da Ordem Recursiva (~ano -148). Catedrais ativas abrem ao público um
 
 ### No jogo
 
-- Trigger possível mid-ato 2 se ordem dos arcos colocar Bento ali.
+- Cena por data, em 21 de março: versão completa se o Bento já entrou na party, curta se ainda não; o texto das duas versões está a escrever (decisão do líder de 25/12/2026).
 - Sub-quest opcional arco Bento: Gus assiste à Vigília inteira (compromisso silencioso de 1 hora real de jogo, com cinemática contemplativa; opcional puro; recompensa: **Token-de-Continuidade** + entry Diário substancial).
 - Pode ser revisitada ato 3 se ending Ouro: Vigília extra-cerimonial após queda Sterling.
 
@@ -159,7 +159,7 @@ Festividade do vilarejo do Pelicano Branco e aldeias-fronteira Selve. Pré-Era 2
 
 - Sub-quest opcional arco Jaci: Gus participa do plantio. Recompensa: **Cristal-de-Colheita** (Token raro de cura; ver [[comic-reliefs/homenagens-diegeticas|comic-reliefs EE-13]]).
 - Cena emocional contida: Jaci e Mariana plantam semente em nome de Lia (mãe morta). Gus presente. Silêncio. (Pillar 4: sem catarse explosiva.)
-- Trigger ambient ato 2 se cronologia o permite. Pode aparecer como flashback narrativo em ending Ouro.
+- Cena por data, em 22 de junho: versão completa se a Jaci já entrou na party, curta se ainda não; o texto das duas versões está a escrever (decisão do líder de 25/12/2026). Pode aparecer como flashback narrativo em ending Ouro.
 
 ---
 
@@ -428,4 +428,4 @@ Nenhum grupo proselitiza ofensivamente. Conflito ideológico é técnico/políti
 
 ---
 
-**Última revisão:** 2026-12-25: as estações do hemisfério sul, as quatro mudando nos equinócios e solstícios, e o 13 de março no fim do verão, pelas decisões do líder de 25/12/2026 sobre as estações (Calendário in-world detalhado); o Dia do Tomo é em 13 de março, com a atividade jogável mantida, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo (tabela das festividades e §2); a Festa da Compilação cai no fim do Ato 2, 21 dias antes do equinócio, pela aceitação antecipada do líder de 25/12/2026 (§1, No jogo). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: o Dia do Tomo, a Vigília e o Dia das Sementes são cenas por data, na versão curta ou completa conforme o companheiro já tenha entrado, pela decisão do líder de 25/12/2026 sobre as festas (§2, §3 e §4, No jogo); as estações do hemisfério sul, as quatro mudando nos equinócios e solstícios, e o 13 de março no fim do verão, pelas decisões do líder de 25/12/2026 sobre as estações (Calendário in-world detalhado); o Dia do Tomo é em 13 de março, com a atividade jogável mantida, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo (tabela das festividades e §2); a Festa da Compilação cai no fim do Ato 2, 21 dias antes do equinócio, pela aceitação antecipada do líder de 25/12/2026 (§1, No jogo). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.

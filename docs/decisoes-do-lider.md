@@ -2553,6 +2553,152 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 
 As entradas abaixo são decisões e ordens do líder. Quando uma delas traz uma decisão técnica do C-level, o texto a marca "a ratificar".
 
+### 21/12/2026 (hora não registrada) | Dante: a Edilma presente e isolada, sem sequestro (Dante 4) | decidido pelo líder
+- Resposta do líder a um conflito de canon do perfil de personalidade do Dante, copiada sem mudança do texto que a atribui ao líder.
+- Dante 4 (estado da Edilma no momento de referência): a Edilma, mãe do Dante, está presente e isolada, sem sequestro, e a chantagem é ameaça, não cativeiro.
+- Decidiu: o líder.
+- Fonte: o perfil do Dante como era antes do lote `0b7c3ce` (24/12/2026), recuperado do histórico, `0b7c3ce^:docs/narrative/characters/bfp/dante-grid.md`, linha 220, e o arquivo de respostas do mesmo momento, `0b7c3ce^:docs/narrative/characters/bfp/respostas/dante-grid-respostas.md`, linha 444.
+
+### 22/12/2026 (hora não registrada) | Dante: o canon dele, a Edilma no Ato 3 e a linha dela no inventário | decidido pelo líder
+- Respostas do líder aos conflitos de canon do perfil de personalidade do Dante, copiadas sem mudança do arquivo que as atribui ao líder; "[…]" marca trecho omitido.
+- Dante 1 (ato da primeira aparição): a primeira aparição é no Ato 2, e a Cena 11 passa para o arco do Dante.
+- Dante 3 (convivência com o Cauã antes do jogo): o flashback sai, e o Dante e o Cauã não têm passado comum.
+- Pendência P3 dos perfis, que completa Dante 4 (entrada de 21/12/2026): ela é levada à Caverna dos Perdidos só no Ato 3, depois do momento medido.
+- Dante 6 (cronologia do aliciamento): funeral aos cinco anos e meio, formalização aos oito e operação encoberta aos dez.
+- Dante 7 (primeiro contato com o Vorto: antes ou no funeral): o Dante viu o Vorto antes do funeral.
+- Dante 8 (data e idade no Documento 16): no Documento 16, "7 anos" vira 5 anos.
+- Dante 9 (idade na queda da cooperativa e ano da morte do Salviano): o Salviano morre em -7.5.
+- Dante 10 (o funeral e o choro da mãe): a versão da antologia é a memória apresentável que o próprio Dante edita.
+- Dante 12 (linguagem-âncora pública e quando ele a aprendeu): em público ele usa o Asmódico, que aprendeu aos nove.
+- Dante 13 (quem é o Padim Tércio Almagre): vale o CHARS.md, e o Padim Tércio Almagre é religioso de comunidade tradicional e mentor enganado; idade, ofício, roupa e oficina se alinham a isso nos ambientes e na antologia.
+- Dante 14 (a Oficina Alencar: dono e placa): a oficina é dele.
+- Dante 15 (rotina: oficina ou colégio): ele passa o dia na oficina, e a convocação à Faculdade é papel de fachada (SL-23).
+- Dante 16 (ferro de solda S.A.): o cabo é de madeira escura.
+- Dante 17 (Mateus Penkin): o Mateus é sobrinho do Bartolo.
+- Dante 18 (quanto do rootkit entra no recrutamento): no recrutamento entra a onda 1, cerca de 5%.
+- Dante 19 (Cena 4: quem responde e quando dispara): na Cena 4 quem contrapõe é o Gus […].
+- Dante 20 (o cordão de 89 nós): ele não usa o cordão de 89 nós no momento de referência […].
+- Dante 21 (consciência da própria traição na autoimagem): ele não se admite traidor, e a antologia é a camada íntima, que só aparece a sós […].
+- Dante 22 (como ele chama o Gus): o codinome "Dragon", dito baixo e só com os dois a sós, vale como exceção; com qualquer outra pessoa por perto, é "Gus".
+- Dante 23 (a "gangue" do Dante): "gangue" vira "aprendizes".
+- Dante 24 (a cooperativa do pai): o Salviano era mestre cooperativo, numa cooperativa de treze famílias.
+- Pendência P5 dos perfis (lacuna do inventário): o CHARS.md ganhou a linha da Edilma Alencar, mãe do Dante, viúva do Salviano, operária têxtil do turno da noite, presente e isolada, levada à Caverna dos Perdidos no Ato 3.
+- Decidiu: o líder.
+- Fonte: `0b7c3ce^:docs/narrative/characters/bfp/respostas/dante-grid-respostas.md`, linhas 441 a 466, texto que saiu do arquivo no lote `0b7c3ce` (24/12/2026), e `0b7c3ce^:docs/narrative/characters/bfp/dante-grid.md`, linha 220. Lote que as aplicou no canon: `3310d57` (22/12/2026 10:49).
+
+### 22/12/2026 (hora não registrada) | Linda: o canon dela, em 28 respostas | decidido pelo líder
+- Respostas do líder aos conflitos de canon do perfil de personalidade da Linda, copiadas sem mudança do arquivo que as atribui ao líder; "[…]" marca trecho omitido.
+- Linda 1 (idade da Linda na batida que levou o toca-discos: 4 ou 8 anos): ela tinha 4 anos na batida, com a edição da linha 31 do CHARS.md aprovada, e o guia de voz diz "Eu tinha o quê. Quatro anos.".
+- Linda 2 (o que a família perdeu e quem fez a batida): o toca-discos foi apreendido, e não há oficina Neumann nem Calveri na batida.
+- Linda 3 (quem estava na batida, quem chorou e quando a agulha chegou ao pescoço dela): na batida só estava a família; o Tiago não estava.
+- Linda 4 (quando o Tiago entrou na vida dela): o Tiago é mentor dela desde a infância, e a aposentadoria foi só do cargo.
+- Linda 5 (a profissão dos pais): pai engenheiro analógico e mãe musicista, e o Otmar tem 22 anos de turnos.
+- Linda 6 (a pasta pré-natal da Linda e as datas do Bartolo Penkin): a pasta pré-natal não é canon da biografia dela, e o Documento 17 perde o nome dela e a ligação com a Apex-Data; "8 anos" vira 11, e na timeline o engenheiro do audit desaparece em -12.
+- Linda 7 (a Need da ficha contra a própria ficha): a Need da ficha passa à formulação do deep, ela confunde escutar com vigiar.
+- Linda 8 (de quem é a lição "sobrevivência sem comunicação é estoque"): ela já acredita na frase, perde a fé nela na crise, e o Gus a devolve.
+- Linda 9 (a ordem entre combate e recrutamento, e o branching 4): o recrutamento vem antes da defesa, e a crise também é escrita para o ramo do sigilo; no arco, o combate e a sabotagem do transmissor vêm antes de ela se juntar ao grupo.
+- Linda 10 (quando ela ouve pela primeira vez os sussurros de Polis-Vermelha): em -2 ela capta transmissões fragmentadas, e os sussurros vêm na Prova.
+- Linda 11 (a Cena 6, "Bug declarado Feature", no Ato 1): a Cena 6 vai para depois do recrutamento dela, no Ato 2 […].
+- Linda 12 (quando o Eco do Cânion é destravado): o Eco do Cânion se desbloqueia depois da defesa da Zona.
+- Linda 13 (a idade em que ela assume a célula jovem): ela lidera a célula desde os 11 anos.
+- Linda 14 (o log do deep §7: antes ou depois do recrutamento): o log do deep §7 fica datado depois da defesa, e "identifiquei" vira "suspeito".
+- Linda 15 (o documento 6: quem entrega e se ela consegue decifrar): o Tiago entrega o Documento 6 na Noite Calada, e a cifra está acima do nível dela.
+- Linda 16 (a Câmara do Equinócio Acústico): ela nunca entrou na Câmara, e a primeira vez é com o Gus; "oito pessoas" vira nove, e "cinco memórias" vira quatro.
+- Linda 17 (o Posto 7, Estação Espelho Acústico): vale a zona, e o Posto 7 é o hangar técnico Sterling de 4 por 7 metros; a descrição do conto da antologia passa a seguir a zona.
+- Linda 18 (a linhagem Neumann): Neumann é o sobrenome do Otmar, e a Brígida é Neumann por casamento; a Tamara é ancestral do Otmar, e a Camila é bisavó-tia […].
+- Linda 19 (a Noite Calada: onde é e quem canta): a Noite Calada é na antena morta do pátio, e a Linda só canta nela depois do arco.
+- Linda 20 (o compasso e o esquadro de luthier): o compasso e o esquadro são do bisavô do Joaquim.
+- Linda 21 (o cordão de 89 nós): o cordão de 89 nós é da Mara.
+- Linda 22 (quem entrega o documento 5): quem entrega o Documento 5 é a Linda, que recebe a cópia do Tiago e a repassa.
+- Linda 23 (casa no térreo com escada): a casa fica num andar alto.
+- Linda 24 (os 30 segundos da agulha e a corrente vazia): a ficha diz "em menos de 30 segundos", e a corrente é herdada e usada por hábito.
+- Linda 25 (fala pouco ou cantarola): a fala dela é econômica e cadenciada, e ela cantarola quando fala.
+- Linda 26 ("Família Bento (Brígida)" no CHARS.md): o texto passa a "família Neumann (Brígida)".
+- Linda 27 ("Idade canônica em ato 1"): na timeline, "idade canônica em ato 1: 12" vira "Ano 0".
+- Linda 28 (a primeira visita do Gus à Zona): a vinheta 1, com o Gus sozinho, vem antes da MG-019, a visita com a Linda.
+- Decidiu: o líder.
+- Fonte: `docs/narrative/characters/bfp/respostas/linda-siren-respostas.md`, linhas 425 a 608. Lote que as aplicou no canon: `e3d6f40` (22/12/2026 11:14).
+
+### 22/12/2026 (hora não registrada) | Seu Bertoldo: o canon dele, em 16 respostas | decidido pelo líder
+- Respostas do líder aos conflitos de canon do perfil de personalidade do Seu Bertoldo, copiadas sem mudança do arquivo que as atribui ao líder; "[…]" marca trecho omitido.
+- Bertoldo 1 (status da ficha e do personagem no inventário): a ficha é canon pela decisão de 11/10/2026, com as pontas da seção 9 ainda abertas, e o CHARS.md:121 registra o apelido "Platão" e o status de NPC ambiental com ficha.
+- Bertoldo 2 (o que ele sabe do Timeu e do Demiurgo no primeiro encontro): no primeiro encontro ele não sabe do Timeu nem do Demiurgo e tem só a erudição de técnico; guarda o texto sem saber o que é, e a camada vem depois.
+- Bertoldo 3 (fala muito ou fala pouco): com o bairro ele fala demais e filosofa até cansar quem escuta; com o Gus, frase curta, e sabe mais do que diz.
+- Bertoldo 4 (o ancestral: autor ou copista do texto): ele descende do autor do texto, e a ponta P-D passa a ser a pergunta sobre os elos intermediários da família.
+- Bertoldo 5 (nome e tratamento): a caixa de diálogo diz "Seu Bertoldo" no primeiro encontro, e "Platão" aparece quando quem o chama é o bairro.
+- Bertoldo 6 (o gancho da Lin Tórun pede uma testemunha improvável): o gancho virou o que o bairro conta, "O bairro conta que a Lin Tórun assinou a placa. Ninguém aqui viu, nem eu. Nostalgia é isso, moço.", e vai numa revisita, nunca no primeiro encontro (env01:82; bestiário:399).
+- Bertoldo 7 (ele já conhece o Gus e a família?): o "tio" é tratamento de vizinhança, sem parentesco […].
+- Bertoldo 8 (ele lê cripto-glifo?): ele não lê cripto-glifo; no nível alto, aponta a placa cripto-glífica da Era 1 sob o asfalto, com sete nomes que ninguém lê, e ela não é a placa dos quatro engenheiros (bestiário:399).
+- Bertoldo 9 (sobreposição com o Brunus): as guardas se separam pelo objeto; o Brunus guarda a memória do ancestral do arco Dragon, e o Platão guarda o texto do Timeu.
+- Bertoldo 10 (onde fica a placa cerimonial): vale o PLACES.md, com a placa cerimonial no átrio da Universidade Pública; a placa da Praça é uma réplica.
+- Bertoldo 11 (antes ou depois do primeiro Scan): a árvore §6 e o onboarding-vs se corrigem quando a abertura for ratificada; a Praça segue como momento de referência, e a ordem não mexe em nota.
+- Bertoldo 12 (as falas são texto final ou placeholder): as seis falas são provisórias até o polimento, e o cabeçalho do grafo diz isso.
+- Bertoldo 13 (a erudição sobre os engenheiros não aparece na fala): no primeiro encontro ele não cita engenheiro nenhum, e o primeiro nome que o Gus ouve dele vem numa revisita, a Lin Tórun, pelo que o bairro conta (ficha §6).
+- Bertoldo 14 (técnico da Era 2 que não sabe se a placa funciona): a frase da Vanda passa a "ele guardava no armário e nunca me disse se funcionava" (antologia da Gargi:58); some a ignorância, fica o hábito de guardar.
+- Bertoldo 15 (o inventário o põe na lista errada e aponta um perfil sem arquivo): o CHARS.md §10 ganhou a lista "NPCs com ficha", com o Bertoldo, a ficha `docs/narrative/characters/bertoldo-platao.md` e o perfil `docs/narrative/characters/bfp/bertoldo-platao.md`, e os dois arquivos existem.
+- Bertoldo 16 (o rosto contente contra a erudição cansada): o próximo retrato se alinha ao cansaço do texto.
+- Decidiu: o líder.
+- Fonte: `docs/narrative/characters/bfp/respostas/bertoldo-platao-respostas.md`, linhas 454 a 469. Lote que as aplicou no canon: `d331f0a` (22/12/2026 11:23).
+
+### 22/12/2026 (hora não registrada) | Sterling: o canon dele, em 8 respostas e uma lacuna do inventário | decidido pelo líder
+- Respostas do líder aos conflitos de canon do perfil de personalidade do Sterling, copiadas sem mudança do arquivo que as atribui ao líder; "[…]" marca trecho omitido.
+- Sterling 1 (ato da primeira aparição: hologramas no Ato 1 ou só no Ato 2): vale a abertura; os hologramas do Sterling só existem a partir do Ato 2, e no Ato 1 há propaganda corporativa sem o rosto dele.
+- Sterling 2 (qual arco do Ato 2 traz a primeira aparição): a primeira aparição é sempre no Setor Mirage, no Arco Iara, e os hologramas do Ten do Cauã são corporativos, sem o rosto dele, até a visita ao Mirage.
+- Sterling 3 (origem e soltura de Patch-Zero): o Patch-Zero foi achado […], e não fabricado; o escape de -0.25 foi acidente, porque a Sterling tentou domá-lo e falhou.
+- Sterling 4 (quando ele conhece o Gus): o encontro do Ato 2 com o Gus é por holograma, e o encontro pessoal fica para o clímax.
+- Sterling 5 (vingança ou convicção fria depois da tese): as duas fontes valem; ele nega a vingança a si mesmo, e isso é ponto cego declarado na ficha.
+- Sterling 6 (reação ao escape de Patch-Zero e o "único momento" de emoção): o Documento 14 é o único momento de emoção dele no jogo, e a medalha da Penedo e o "posterga decisão" se alinham à ordem imediata.
+- Sterling 7 (charme ou frieza sem humor): o charme é público e calculado, e a frieza e o desprezo ficam no privado.
+- Sterling 8 (desde quando ele lê a telemetria do Gus): a telemetria do Gus começa no arco do Dante, pelo Documento 8; antes disso, só observação externa e propaganda.
+- Pendência P1 dos perfis (lacuna do inventário): o Cláudio Vance Atelaiá é parente distante do Gus pelo lado Vance e ganhou linha no CHARS.md, e a escolha do Gus pela Sterling ganha um ponto cego de vingança que o jogador descobre no Ouro.
+- Decidiu: o líder.
+- Fonte: `docs/narrative/characters/bfp/respostas/sterling-locke-respostas.md`, linhas 438 a 445 e 468. Lote que as aplicou no canon: `d331f0a` (22/12/2026 11:23).
+
+### 22/12/2026 (hora não registrada) | Jaci: o canon dela, em 33 respostas e uma nota de gênero | decidido pelo líder
+- Respostas do líder aos conflitos de canon do perfil de personalidade da Jaci, copiadas sem mudança do arquivo que as atribui ao líder; "[…]" marca trecho omitido.
+- Jaci 1 (onde acontece o primeiro encontro com o Gus): o primeiro encontro é no vilarejo, pela ficha e pelo arco, e o deep §3 e §5 se corrigem.
+- Jaci 2 (a Jaci no tutorial do início da campanha): o tutorial é do Gus com o Cauã, e a Jaci só entra no Ato 2.
+- Jaci 3 (hesitação ou aceitação rápida diante do Gus): ela hesita por procedimento e aceita rápido, a conciliação do deep §6, que passa à ficha.
+- Jaci 4 (lado dela no conflito interno do vilarejo): valem as duas, em eixos diferentes, e o deep de facção explicita isso.
+- Jaci 5 (como Pythia trata o erro na fala dela): vale o guia de voz, e a Pythia da Jaci perdoa o erro e pede para recontar; a frase do ponto-e-vírgula é do Cauã.
+- Jaci 6 (onde a Jaci estava no surto de -8): no surto de -8 a Jaci estava em viagem com a avó; a antologia 12 e o subtexto do Documento 20 se alinham a isso.
+- Jaci 7 (quantos morreram no surto de -8 e em quanto tempo): cinco mortos em quarenta e oito horas (Lia, Solano, Mestre Loanis e mais dois), e as duas antologias se alinham.
+- Jaci 8 (quando e como ela soube dos detalhes da morte dos pais): ela soube aos nove, pelo deep, e as antologias se ajustam.
+- Jaci 9 (quando a perda virou ferida): vale o deep, aos quatro anos ela aceitou a perda como dado, e a antologia fica registrada como percepção dela.
+- Jaci 10 (idade na morte dos pais em duas frases do deep): ela tinha três anos, em -8, e o deep §1 e §5 se corrigem; a linha da Linda no CHARS.md foi decidida à parte (4 anos na batida, L1).
+- Jaci 11 (ampolas): são treze ampolas, e os doze antídotos prontos da ficha e do deep §1 são outra coisa; a décima terceira ampola é a reserva.
+- Jaci 12b (os olhos): os olhos são cyan e dourado, sem prótese; ela foi operada aos nove, em -2, pelo Dr. Vance, e não sabe quem foi; uma cena futura mostra o reencontro dela com o médico.
+- Jaci 13 (o cordão de oitenta e nove nós): o cordão passa à Jaci no Retorno, depois do clímax, e a Mariana o usa até a expedição ao Núcleo.
+- Jaci 14 (idade de Mariana no cordão de cipó): o cordão da Mariana tem oitenta e nove nós.
+- Jaci 15 (grau de parentesco de Soraia): a Soraia é trisavó da Jaci, na linha Soraia, avó da Mariana, Mariana, Lia e Jaci.
+- Jaci 16 (gerações até Anhuera e as datas): a Anhuera é ancestral distante, sem contagem de gerações, e saem "bisavó da bisavó", "oito gerações" e "oitava geração".
+- Jaci 17 (Soraia viva em -8 e o Documento 7): a Soraia já tinha morrido em -8, e a carta da antologia vai a outra pessoa; o casamento sai do fragmento 47 do Documento 7.
+- Jaci 18 ("Treze anos" em vez de oito): "treze anos" vira "oito anos" nas antologias.
+- Jaci 19 (ofício e origem de Solano): o Solano é plantador, pelo CHARS.md, e a origem de fora do Documento 7 fica.
+- Jaci 20 (quantas sementes-relíquia são do vilarejo): são treze sementes-relíquia, pelo deep.
+- Jaci 22 (o que o Patch-Zero propõe no arco dela): vale o arco, com a proposta à Jaci no primeiro encontro, e o `patch-zero.md` explicita que a fala ao Gus é de um encontro seguinte.
+- Jaci 23 (morte de Mariana): a Mariana morre em +2, de tumor terminal, e a foto de +5 passa a mostrar a ausência dela.
+- Jaci 24 (sucessão): a Jaci herda a função de anciã e o cordão, e a Tatauín fica com o caderno-semente, pelo CHARS.md; o deep e a antologia 12 explicitam a divisão.
+- Jaci 25 (Vivendel no próprio CHARS.md): a edição da linha 243 do CHARS.md, que tira a Vivendel da família Vanderbist, foi aprovada; a Vivendel é Berenger.
+- Jaci 26 (fundação do vilarejo): o Hilário funda o vilarejo em -720, e a Soraia formaliza o assentamento em -45.
+- Jaci 27 (o acaceiro mais velho): são duas árvores; o acaceiro da praça é o do Hilário, e os da Soraia, de -45, são outros.
+- Jaci 28 (idade de Tatauín em relação a Mariana): a diferença entre a Mariana e a Tatauín é de 67 anos.
+- Jaci 29 ("Jaci, onze" em -2 e -1): a Jaci tinha nove anos em -2 e dez em -1.
+- Jaci 30 (o diário e o caderno-semente): são dois objetos, o diário herdado da Lia e o caderno-semente dela, desde os nove; "três anos" vira "dois", e a linha 107 da ficha (aos oito) se alinha.
+- Jaci 31 (quando Mariana manda o mensageiro): a Mariana decide três meses antes e envia o mensageiro uma semana antes.
+- Jaci 32 (estações do ano): vale o deep §8, com oito estações sub-anuais, e a placa do EE-14 é piada, registrada na entrada da homenagem.
+- Jaci 33 (o velho Bito): o velho da Tartaruga-Fractal ganha outro nome nas antologias, e Bito Caldeira fica só como o prefeito.
+- Jaci 34 ("Nunca grita" e a caixa alta da Cena 9): a caixa alta da Cena 9 é ênfase em voz firme, não grito, e o guia de voz registra isso.
+- Jaci, nota de gênero no despacho: a Jaci é feminina, como o canon diz.
+- Decidiu: o líder.
+- Fonte: `docs/narrative/characters/bfp/respostas/jaci-proxy-respostas.md`, linhas 447 a 482. Lote que as aplicou no canon: `21114e6` (22/12/2026 11:26).
+
+### 22/12/2026 (hora não registrada) | Patch-Zero: a primeira aparição na missão de abertura do Ato 1 | decidido pelo líder
+- Resposta do líder a uma lacuna do inventário no perfil de personalidade do Patch-Zero, copiada sem mudança do arquivo que a atribui ao líder; "[…]" marca trecho omitido.
+- Pendência P4 dos perfis (lacuna do inventário): a linha 40 do CHARS.md registra […] que a primeira aparição dele é a missão de abertura do Ato 1.
+- Decidiu: o líder.
+- Fonte: `docs/narrative/characters/bfp/respostas/patch-zero-respostas.md`, linha 656. Lote que mudou a linha do inventário: `2172d46` (22/12/2026 12:22).
+
 ### 22/12/2026 20:56 -0300 | Ratificação do orçamento de conteúdo (D66), decisão das árvores de habilidade (D81), fechamento da auditoria de aging e levada dos 12 itens do INBOX | decidido pelo líder
 - Pergunta: como seguir com quatro frentes em 22/12/2026: o orçamento de conteúdo (D66, `docs/design/orcamento-de-conteudo.md`), as árvores de habilidade (D81, `docs/design/mecanicas/arvores-de-habilidade.md`), o fechamento dos itens da auditoria de aging e os 12 itens do INBOX do `TODO.md` marcados "precisa de decisão do líder".
 - Decisão: quatro respostas do líder, por AskUserQuestion, todas na opção recomendada.
@@ -4922,3 +5068,39 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Conhecimento:** nunca cai; os ajudantes que drenam e a provocação de 2% passam a custar outra coisa, ainda a definir.
 - **Calixto:** sobrevive à explosão e perde o cordão nela; a Vespa não devolve porque ele foi expulso; tem 15 anos no Ano 0.
 - **Terceiro gancho depois dos créditos:** continua, como texto na tela escura, sem dono declarado.
+
+## 2026-12-25 15:41 -0300, noite do Gus, adultos na arena e respostas de 21/12 e 22/12 (D116, D119)
+
+- **"Yakov" (verbatim):** "Nome homenagem ao meu Irmão, el iagows do readme. Somente nicknames e ele é adulto."
+- **Noite depois da traição:** sem fala, o Gus desmonta a peça do aparelho na mesa do quarto e acha a solda que não é do Dante.
+- **Adultos na arena do clímax:** chegam por cima, pela cidade, e ficam na borda segurando a porta, sem tocar nos vilões.
+- **Respostas de 21/12 e 22/12 fora do registro (verbatim):** "Opcao um, depois veja incoerencias das outras". A opção um: levar ao registro, com a data original, as que já trazem a palavra do líder; recuperar as do Dante do histórico; perguntar uma a uma as de Iara, Bento e Cauã.
+
+## 2026-12-25 15:50 -0300, ecos, Cúpula, orador e encontros obrigatórios (D115, D117, D120, D121)
+
+- **Três escolhas sem leitura:** cada uma ganha um eco pequeno, sem ramo novo.
+- **Cúpula:** primeiro o líder decide o confronto final da masmorra, depois se escreve a Cúpula.
+- **Orador da praça:** antagonista só de busca lateral, com ponto no percurso e destino escrito.
+- **Vinte Mestres, busca da última carta e Cronovisor (verbatim):** "Transversais obrigatórios: se o jogador não achar todos, não avança". A trava é a cada ato: cada ato exige os seus, e sem eles não se passa ao próximo. O "todos" inclui os três. Falta definir qual Mestre, a carta e o Cronovisor pertencem a qual ato.
+
+## 2026-12-25 15:52 -0300, festas, cena de casa, provocação e fala à Iara (D122 a D124, D129)
+
+- **Vigília, Dia das Sementes e Dia do Tomo:** cenas por data, na versão curta ou completa conforme o companheiro já tenha entrado.
+- **Cena de casa do Bronze e da Prata:** no quarto do Gus, programando.
+- **Provocação do Patch-Zero ao Gus:** no próprio arco da Jaci, num segundo momento.
+- **Fala do vilão para a Iara:** vale a versão longa.
+
+## 2026-12-25 15:56 -0300, diferenças com o jogo anterior
+
+- **Mãe da Jaci:** as duas cenas existem, em momentos diferentes: primeiro a notícia da viagem chega por mensageiro, depois a cena em que a Mariana tenta salvar a mãe da Jaci.
+- **Três mestres no arco do Bento:** volta a luta, e a linha volta ao bestiário.
+- **Vendedora de perfumes-memória:** a loja "Memórias Engarrafadas" volta como comércio de rua, com outra vendedora.
+- **Silêncio do Cauã:** cinco dias. **Bento:** irmão-aprendiz.
+- **Dante e Gus colegas na sala 213, com a "Provinha de matemática":** volta.
+- **Praça da Marreta:** o endereço da oficina volta.
+
+## 2026-12-25 17:48 -0300, sinopse, abertura e labirinto
+
+- **Texto fundador (verbatim):** "Voltar ao antigo": o Gus vem dos distritos inferiores e é o inventor do próprio aparelho.
+- **Abertura (verbatim):** "Somente Gus". Leitura aplicada: a abertura começa só com o Gus, sem escolha do primeiro companheiro.
+- **Labirinto dos Ferrovelhos com ímãs e guindastes:** volta.
