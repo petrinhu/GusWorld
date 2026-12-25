@@ -4694,3 +4694,9 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Bloco de leitura repetido entre os dois juízes: fica um em cada script. O trecho igual é curto, e o sentido dos códigos de saída difere entre as ferramentas; juntar mudaria o veredito de um portão. Reverter custa um commit nos scripts.
 - OSV no grype: o passo que imprime o estado do banco em `.github/workflows/cve.yml` passa a imprimir também `grype db providers`, sem reprovar. Se nenhum provedor vier do osv.dev nem casar com pacote das quatro imagens, o limite declarado fica, agora medido; se casar, o cabeçalho declara o coberto. Consultar o osv.dev direto exigiria ferramenta nova, que é decisão do líder.
 - Decidiu: Caetano (CTO), a ratificar pelo líder.
+
+### 2026-12-25 00:05 -0300 | Natal: Cauã, Bento e o total do diário
+- Perda do Cauã: Calixto morre no ataque e quem sobrou da turma radical vai embora dos túneis, sem voltar.
+- Bento no melhor final: ensina em outra catedral; a lacrada continua fechada.
+- Knowledge: 100% é tudo que existe no jogo para descobrir; os documentos falam só em porcentagem, sem total em pontos.
+- Decidiu: o líder.

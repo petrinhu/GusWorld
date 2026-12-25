@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Conquistas (GusWorld): especificação `.gw.achv`
 
-> **Origem:** item `D18` do `TODO.md` (as sete conquistas do corpus, §1 e §2) e as decisões do líder de 23/12/2026 sobre o catálogo inteiro (`docs/decisoes-do-lider.md`, entradas de 23/12/2026 das 12:59, 13:02, 13:07, 14:14, 14:42, 14:50, 15:05, 15:11, 18:24 e 18:51), aplicadas na §5 (regras do catálogo) e na §6 (catálogo aprovado), e as decisões do líder de 24/12/2026 sobre a oferta do Fácil, a dificuldade que baixa, a dificuldade mínima das conquistas de vencer luta e onde fica a conquista ganha (entradas "Respostas ao acordar: conquistas, catedrais, final e save", "Dificuldade: baixar, Hardcore e luta final", "Baixar quantas vezes quiser, e aviso do GlintFx sobre o mapa", "Medalhas de luta pedem nível mínimo" e "Dificuldade mínima das conquistas de luta e textos de aviso"), aplicadas na §0, na §5.4, na §5.8, na §5.11, na §5.12 e nas linhas do catálogo da §6.5, da §6.6 e da §6.10.
+> **Origem:** item `D18` do `TODO.md` (as sete conquistas do corpus, §1 e §2) e as decisões do líder de 23/12/2026 sobre o catálogo inteiro (`docs/decisoes-do-lider.md`, entradas de 23/12/2026 das 12:59, 13:02, 13:07, 14:14, 14:42, 14:50, 15:05, 15:11, 18:24 e 18:51), aplicadas na §5 (regras do catálogo) e na §6 (catálogo aprovado), e as decisões do líder de 24/12/2026 sobre a oferta do Fácil, a dificuldade que baixa, a dificuldade mínima das conquistas de vencer luta, onde fica a conquista ganha e as 31 conquistas recomendadas que fecham as 144 (entradas "Respostas ao acordar: conquistas, catedrais, final e save", "Dificuldade: baixar, Hardcore e luta final", "Baixar quantas vezes quiser, e aviso do GlintFx sobre o mapa", "Medalhas de luta pedem nível mínimo" e "Dificuldade mínima das conquistas de luta e textos de aviso"), aplicadas na §0, na §5.4, na §5.8, na §5.9, na §5.11, na §5.12, nas linhas do catálogo da §6.5, da §6.6 e da §6.10 e nas §6.13 a §6.16.
 >
 > **Ponteiros (GW-30):** `docs/narrative/comic-reliefs/homenagens-diegeticas.md` (catálogo EE-N) e `docs/narrative/comic-reliefs.md` (tabela "Distribuição expandida pelos atos") · `docs/tech/convencao-formatos-gw.md` (definição de `.gw.achv`, seção "Conquista tem duas naturezas, e elas não moram juntas") · `docs/narrative/comic-reliefs/idcodes_ee.md` e `codigos-classicos_ee.md` (os códigos que dão os selos do §6.1). Não há item do `TODO.md` para o catálogo inteiro.
 >
@@ -257,11 +257,11 @@ A conquista de "achar todos" diz **"todos"** ou **"todas"**, sem número e sem c
 
 ### 5.8 Conquista de dificuldade (18:24 e 24/12)
 
-Vale a **dificuldade mais baixa usada no jogo salvo**. O jogador pode baixar a dificuldade quantas vezes quiser e nunca subi-la, e no save Hardcore ela não baixa (24/12, entradas "Dificuldade: baixar, Hardcore e luta final" e "Baixar quantas vezes quiser, e aviso do GlintFx sobre o mapa"; corte `C-06`). A cada vez que baixa, o jogo avisa que as conquistas das dificuldades mais altas se perdem naquele jogo salvo, que deixa de poder ganhá-las, e pede confirmação; a conquista já ganha continua no álbum (§5.4). A regra vale para as conquistas que pedem uma dificuldade: nº 48, 49, 51 e 52 da §6. A dificuldade mínima das conquistas de vencer luta está na §5.12.
+Vale a **dificuldade mais baixa usada no jogo salvo**. O jogador pode baixar a dificuldade quantas vezes quiser e nunca subi-la, e no save Hardcore ela não baixa (24/12, entradas "Dificuldade: baixar, Hardcore e luta final" e "Baixar quantas vezes quiser, e aviso do GlintFx sobre o mapa"; corte `C-06`). A cada vez que baixa, o jogo avisa que as conquistas das dificuldades mais altas se perdem naquele jogo salvo, que deixa de poder ganhá-las, e pede confirmação; a conquista já ganha continua no álbum (§5.4). A regra vale para as conquistas que pedem uma dificuldade: nº 48, 49, 51, 52 e 121 da §6. A dificuldade mínima das conquistas de vencer luta está na §5.12.
 
 ### 5.9 Conquistas presas a data (18:24)
 
-Ficam **fora da conta da platina**. No catálogo aprovado, é a nº 30 ("Don't deploy on Friday!"). As regras do jogo não leem o relógio do computador, para a repetição de uma partida dar sempre o mesmo resultado (a exigência de determinismo do `D13`, §2.12); a data e a hora entram como dado de fora das regras.
+Ficam **fora da conta da platina**. No catálogo aprovado, são a nº 30 ("Don't deploy on Friday!") e a nº 100 ("Dia 256"). As regras do jogo não leem o relógio do computador, para a repetição de uma partida dar sempre o mesmo resultado (a exigência de determinismo do `D13`, §2.12); a data e a hora entram como dado de fora das regras.
 
 ### 5.10 Homenagens (18:51)
 
@@ -275,15 +275,16 @@ Aceitar a oferta do Fácil conta como **luta pulada**, não como luta vencida (2
 
 A conquista de vencer luta pede uma **dificuldade mínima** do jogo salvo, salvo a nº 12, que não pede nenhuma (24/12, entradas "Medalhas de luta pedem nível mínimo", "Dificuldade mínima das conquistas de luta e textos de aviso" e "Primeiro aviso, aviso no Fácil e conquistas sem lista"). Conta a dificuldade do jogo salvo no instante da vitória, que, como ela nunca sobe, é a mais baixa usada até ali (§5.8): o jogo salvo abaixo do mínimo não a ganha, tenha começado nessa dificuldade ou baixado até ela. As conquistas de história e as de coleta continuam valendo depois de baixar. A conquista ganha antes de baixar continua no álbum da máquina e, jogando pela Steam, na Steam (§5.4).
 
-- **Médio**, para as de vencer luta grande: nº 37, 38, 41, 42, 43, 46 e 53. Também para a nº 45 (vencer um inimigo de elite com vitória rápida) e a nº 58 (atravessar uma masmorra só de batalhas): nesta, a dificuldade vale para todas as lutas da masmorra.
+- **Médio**, para as de vencer luta grande: nº 37, 38, 41, 42, 43, 46, 53 e 137. Também para a nº 45 (vencer um inimigo de elite com vitória rápida) e a nº 58 (atravessar uma masmorra só de batalhas): nesta, a dificuldade vale para todas as lutas da masmorra.
 - **Nenhuma**, para a nº 12 (vencer a primeira luta), que é marco da história e não pede dificuldade mínima.
 - **Fácil**, para a de aprender a trocar as cartas da mão e a de variar o grupo: nº 44 e 87. Como o Fácil é a dificuldade mais baixa, as duas acontecem em qualquer dificuldade, e a luta pulada pela oferta do Fácil não conta para elas (§5.11).
+- **A definir**, para a nº 101 e a nº 136, que pedem vencer uma luta qualquer, e não uma luta grande: entraram no catálogo com as 31 recomendadas (24/12, entrada "Respostas ao acordar: conquistas, catedrais, final e save"), nenhuma decisão de dificuldade mínima as citou, e o mínimo delas espera a decisão do líder.
 
 ---
 
 ## 6. Catálogo aprovado
 
-Decisões do líder de 23/12/2026: os lotes 1 a 4 entram como sugerido (13:07), e os lotes 5 a 12 entram com os itens marcados (14:14). Os itens sugeridos como platina descem para ouro, e a única platina é a nº 57. O "nº" é a numeração da folha com que o líder decidiu, mantida para as conversas com ele. Os nomes são de trabalho (§0). As colunas "Nível" e "Escondida" são as decididas; "Observação" traz dependência, risco ou ponteiro.
+Decisões do líder de 23/12/2026: os lotes 1 a 4 entram como sugerido (13:07), e os lotes 5 a 12 entram com os itens marcados (14:14). Os itens sugeridos como platina descem para ouro, e a única platina é a nº 57. Decisão do líder de 24/12/2026 (entrada "Respostas ao acordar: conquistas, catedrais, final e save"): dos lotes 13 a 16 entram as 31 conquistas recomendadas (§6.13 a §6.16), em 28 linhas, porque a nº 117 tem três degraus e a nº 127 tem dois; com elas, as 144 ficam em 70 bronze, 34 prata, 34 ouro, 1 platina e 5 diamante. O "nº" é a numeração da folha com que o líder decidiu, mantida para as conversas com ele; as nº 96 a 137 vêm da segunda folha, a das candidatas que faltavam, e os números dela que não aparecem aqui ficaram de folga, fora do catálogo. Os nomes são de trabalho (§0). As colunas "Nível" e "Escondida" são as decididas; "Observação" traz dependência, risco ou ponteiro.
 
 ### 6.1 Já existiam no corpus
 
@@ -370,7 +371,7 @@ Nenhuma pede repetir luta.
 | 49 | Sem Rede | diamante | não | terminar o jogo no Hardcore | conquista de dificuldade (§5.8) |
 | 50 | Cabeça Fria | ouro | sim | resolver o quebra-cabeça de última chance do Hardcore | enigma (§5.7); fica no álbum mesmo se o jogo salvo for destruído depois (§5.4) |
 | 51 | Nenhum Pânico | diamante | sim | terminar o Hardcore sem nunca precisar da última chance | lê a marca de última chance usada, que o Hardcore já guarda (`modos-morte.md` §2.3a); conquista de dificuldade (§5.8) |
-| 52 | Poupador até o Fim | ouro | não | terminar o jogo, no Médio ou acima, sem nunca contrair dívida no hospital | no Fácil, perder só devolve ao último jogo salvo, e a dívida nem aparece; lê o histórico que a reputação já usa, em que acordar de graça por falta de crédito conta igual a dívida (`economia.md` §3.3.1); conquista de dificuldade (§5.8) |
+| 52 | Poupador até o Fim | ouro | não | terminar o jogo, no Médio ou acima, sem nunca contrair dívida no hospital | no Fácil, perder só devolve ao último jogo salvo, e a dívida nem aparece; lê o histórico que a reputação já usa, em que acordar de graça por falta de crédito conta igual a dívida (`economia.md` §3.3.1); conquista de dificuldade (§5.8); o furo de fechar o jogo no meio da luta, que volta ao último jogo salvo sem registrar a queda, foi aceito pelo líder, como na nº 121 (24/12, entrada "Respostas ao acordar: conquistas, catedrais, final e save") |
 | 53 | Intocado | ouro | não | vencer um chefe sem o grupo sofrer dano nenhum | pode ser impossível contra algum chefe; a simulação precisa dizer; dificuldade mínima: Médio (§5.12) |
 | 54 | Enciclopédia Viva | diamante | não | completar o Bestiário inteiro, todas as espécies até a última etapa que cada uma permite | o catálogo vai a 144 espécies (§2.9) |
 | 55 | Todas as Portas | ouro | sim | achar todos os lugares secretos do mundo e todas as áreas secretas das dungeons | diz "todos" e "todas", sem número nem contador (§5.6) |
@@ -451,8 +452,62 @@ Ajudam o jogador a parar, em vez de prender.
 | 94 | Hora de Parar | bronze | sim | salvar e fechar o jogo logo depois de fechar um capítulo; aparece na próxima vez que o jogo abrir, uma vez só | registra que o jogo foi fechado logo depois de um save de fim de capítulo |
 | 95 | Cópias em Dia | bronze | não | salvar em 5 pontos de save diferentes | `save-por-local.md` |
 
+### 6.13 Engraçadas (lote 13)
+
+Todas escondidas, como as da §6.4. Nenhuma zomba de quem joga mal.
+
+| nº | Nome | Nível | Escondida | Como se ganha | Observação |
+|---|---|---|---|---|---|
+| 98 | Ctrl+S, Ctrl+S, Ctrl+S | bronze | sim | salvar o jogo três vezes seguidas no mesmo lugar, sem dar um passo | contador de saves seguidos sem andar; "Ctrl+S" é atalho de teclado, não nome de jogo (§5.10); nome pensado para ficar igual nos dois idiomas |
+| 99 | Olá, World | bronze | sim | trocar o idioma do jogo pela primeira vez | uma marca na troca de idioma; faz par com a nº 11; como o idioma é da máquina, a conquista pode nascer fora de um jogo salvo, e aí fica no álbum da máquina (§5.4); nome pensado para ficar igual nos dois idiomas |
+| 100 | Dia 256 | bronze | sim | salvar o jogo no Dia do Programador, o dia de número 256 do ano (13 de setembro; 12 de setembro em ano bissexto), pelo relógio do computador | a data entra como dado de fora das regras, como na nº 30; presa a data, fora da conta da platina (§5.9) |
+| 101 | Virou a Noite | bronze | sim | vencer uma luta que estava em andamento quando a noite começou e que só acabou depois da aurora | duas marcas por luta (viu a noite começar, viu a aurora chegar); a noite é a da luta, não a do relógio; acontece sem esforço em luta de chefe, que é longa; se o nome soar como convite a ficar acordado, o redator troca; dificuldade mínima: a definir (§5.12) |
+| 105 | Leu Todos os Nomes | bronze | sim | assistir aos créditos finais até a última linha, sem pular | a tela de créditos avisa quando chegou ao fim sem ser pulada; a conquista fica no álbum da máquina (§5.4) |
+| 107 | Porta Não É Parede | bronze | sim | tentar atravessar uma porta trancada com a carta de atravessar parede e ser recusado | lê a recusa, que a regra da carta já prevê: parede rachada sim, porta trancada não (`cartas-hardware-pirataria-energia.md`) |
+
+### 6.14 Técnicas de luta (lote 14)
+
+Premiam ler o campo, combinar e planejar. Todas aparecem na lista, para o jogador saber que o sistema existe.
+
+| nº | Nome | Nível | Escondida | Como se ganha | Observação |
+|---|---|---|---|---|---|
+| 108 | Ponteiro Nulo | bronze | não | cancelar um efeito de um inimigo com o modificador de anular, depois de examiná-lo | lê um fato que a luta já registra |
+| 109 | Travou, Executou | bronze | não | acertar uma carta finalizadora num alvo que já está com o estado que ela pede (por exemplo, atordoado) e ganhar o bônus de sinergia | lê o aviso de sinergia, que a luta já escreve |
+| 110 | Leu o Chão | bronze | não | examinar o campo de luta e revelar pela primeira vez um terreno de efeito oculto | lê a revelação, que a regra dos terrenos já gera |
+| 111 | Mexeu no Cenário | bronze | não | mudar o terreno ou limpar o clima da luta com uma carta sua (secar a lama, derreter o gelo, queimar as vinhas ou dissipar a neblina) | lê a troca de ambiente, que a tabela de transformações já define |
+| 117 | Biblioteca Própria | bronze, prata e ouro | não | compilar 13, depois 55, depois 144 combos diferentes | conta só combo diferente, nunca repetição; lê a lista de combos já feitos; o 144 depende de a tabela de combos chegar perto da meta de cerca de 200 |
+| 137 | Cinco Especialidades | ouro | não | vencer cinco chefes, cada um com a mão toda de cartas comuns de uma família só, passando pelas cinco famílias | par maior da nº 41; cinco marcas; lê a mão no começo de cada luta de chefe; como na nº 41, se é viável contra todo chefe, só a simulação diz; o nome ainda não foi conferido contra conquistas de outros jogos; dificuldade mínima: Médio (§5.12) |
+
+### 6.15 Quase impossíveis e longas (lote 15)
+
+Nenhuma pede repetir luta, e nenhuma é só do Hardcore. As de diamante ficam fora da conta da platina (§5.1).
+
+| nº | Nome | Nível | Escondida | Como se ganha | Observação |
+|---|---|---|---|---|---|
+| 118 | Nenhuma Luta Pulada | ouro | não | terminar o jogo sem usar nenhuma vez o "Resolver sem encarar" | uma marca de "já usou"; não contam as lutas que o jogo resolve sozinho (inimigo dominado e inimigo que já passou do teto de vitórias); aceitar a oferta do Fácil também conta como luta pulada e quebra a conquista (§5.11) |
+| 119 | Uma Entrada Só | ouro | não | concluir uma dungeon de save só na porta numa única entrada: sem sair para salvar, sem salvar lá dentro e sem o grupo ser derrotado | uma marca por dungeon, ligada na entrada e desligada na saída ou na derrota; não vale na dungeon de abertura, que deixa salvar dentro |
+| 120 | Todas de Uma Vez | diamante | não | fazer o mesmo da nº 119 em todas as dungeons que valem | lê as marcas da nº 119; diz "todas", sem número (§5.6); quem sai de uma dungeon no meio perde a chance naquele jogo salvo, e por isso é diamante |
+| 121 | De Pé até o Fim | diamante | não | terminar o jogo, no Médio ou acima, sem ninguém do grupo cair nenhuma vez | não vale no Fácil, onde perder devolve ao último jogo salvo e a queda some junto; uma marca de "alguém já caiu"; conquista de dificuldade (§5.8); furo aceito pelo líder: fechar o jogo no meio de uma luta ruim volta ao último jogo salvo sem registrar a queda, como na nº 52 (24/12, entrada "Respostas ao acordar: conquistas, catedrais, final e save") |
+| 123 | Pilha de Estimação | ouro | não | terminar o jogo com a primeira bateria que você teve ainda funcionando, sem tê-la vendido nem trocado | guarda qual foi a primeira bateria e lê o estado dela no fim; depende da curva de desgaste da bateria, que ainda não tem número, e se dá, só a simulação diz (`cartas-hardware-pirataria-energia.md`) |
+| 124 | No Prazo, Sempre | ouro | não | cumprir dentro do prazo todas as missões com relógio do jogo | lê o resultado de cada missão com relógio; quantas missões com relógio existem ainda não está decidido, e com poucas ela desceria para prata, e a divisão dos níveis teria de ser refeita; no Fácil, no Médio e com o modo sem pressa, estourar um prazo completa a missão sem o bônus, e a conquista se perde naquele jogo salvo; no Difícil e no Hardcore a missão se tenta de novo; continua possível em todos os modos (`missoes-cronometradas.md`) |
+| 125 | Todos os Atalhos | ouro | não | abrir todos os atalhos do mundo | lê as marcas dos atalhos; diz "todos", sem número e sem contador (§5.6); par da nº 66 |
+
+### 6.16 Exploração, cuidado e outras (lote 16)
+
+| nº | Nome | Nível | Escondida | Como se ganha | Observação |
+|---|---|---|---|---|---|
+| 126 | Desvio Padrão | prata | não | cumprir no prazo uma missão com relógio sem entrar em nenhuma luta no caminho | um contador de lutas durante a missão; o inimigo é visível no mapa (decisão do líder de 23/12/2026), então desviar é planejar a rota (`missoes-cronometradas.md`) |
+| 127 | Caminho Mais Curto | prata e ouro | sim | atravessar uma sala de patrulhas pelo menor número de passos possível, sem ser visto; depois, fazer isso em todas as salas de patrulha | enigma (§5.7, GW-38): o jogo só confirma depois de feito e nunca mostra qual é o caminho; guarda o menor número de passos de cada sala e conta os passos do jogador; a sala pode ser tentada de novo, então nada se perde |
+| 128 | Pista Seguida | bronze | sim | ir até um ponto de interrogação do mapa, daqueles que uma carta ou um morador avisou, e achar o que havia lá | lê a marca que já apaga o ponto de interrogação |
+| 129 | Bug de Propósito | bronze | não | atravessar uma parede com a carta de atravessar pela primeira vez | lê um fato que a carta já gera (`cartas-hardware-pirataria-energia.md`) |
+| 131 | Voltou com a Resposta | prata | sim | sair de um enigma sem resolver, voltar mais tarde e resolver na primeira tentativa da volta | enigma (§5.7, GW-38): nem o nome nem a dica apontam a resposta; duas marcas por enigma (saiu sem resolver, tentativas na volta) |
+| 132 | Confie, mas Meça | bronze | não | medir uma bateria com o multímetro pela primeira vez | lê o primeiro uso do multímetro; o multímetro também se ganha numa missão, então a conquista não exige compra (`cartas-hardware-pirataria-energia.md`) |
+| 134 | Não Existe Carta Grátis | bronze | sim | recusar uma carta de brinde depois de ler o aviso de que ela vem com propaganda | lê a recusa, que a oferta já prevê; não se perde: quem aceitou uma vez pode recusar na próxima oferta (`cartas-hardware-pirataria-energia.md`) |
+| 135 | Código Reaproveitado | bronze | não | mandar a primeira carta sem uso para a reciclagem e ler a mensagem de doação | lê o primeiro envio; a "doação" é a mensagem de dentro do jogo (o código vai para o repositório comum e outros programadores o reusam), sem relação com o botão de doação (`deck-mao-sistema.md`) |
+| 136 | Colchão de Um Golpe | bronze | sim | vencer uma luta em que a proteção do Gus segurou um golpe que o derrubaria | lê dois fatos da mesma luta (a proteção disparou, o grupo venceu); premia a vitória apertada, não a queda; dificuldade mínima: a definir (§5.12) |
+
 ---
 
-**Última revisão:** 24/12/2026: a oferta do Fácil aceita contando como luta pulada (§5.11); a dificuldade que o jogador baixa quantas vezes quiser, nunca sobe e não baixa no save Hardcore (§5.8); a dificuldade mínima das conquistas de vencer luta, Médio para as de luta grande e Fácil para a nº 44 e a nº 87, com a nº 45 e a nº 58 no Médio, a nº 58 valendo para todas as lutas da masmorra, e a nº 12 sem mínimo (§5.12 e as linhas delas na §6); e a conquista ganha no álbum da máquina e no jogo salvo e, jogando pela Steam, também na Steam (§0, §5.4), pelas decisões do líder de 24/12/2026; as perguntas abertas da §3 numeradas de 1 a 9.
+**Última revisão:** 24/12/2026: a oferta do Fácil aceita contando como luta pulada (§5.11); a dificuldade que o jogador baixa quantas vezes quiser, nunca sobe e não baixa no save Hardcore (§5.8); a dificuldade mínima das conquistas de vencer luta, Médio para as de luta grande e Fácil para a nº 44 e a nº 87, com a nº 45 e a nº 58 no Médio, a nº 58 valendo para todas as lutas da masmorra, e a nº 12 sem mínimo (§5.12 e as linhas delas na §6); a conquista ganha no álbum da máquina e no jogo salvo e, jogando pela Steam, também na Steam (§0, §5.4); e as 31 conquistas recomendadas, que fecham as 144 em 70 bronze, 34 prata, 34 ouro, 1 platina e 5 diamante (§6 e §6.13 a §6.16), com a nº 100 entre as presas a data (§5.9), a nº 121 entre as de dificuldade (§5.8), a nº 137 no Médio e a nº 101 e a nº 136 com o mínimo a definir (§5.12) e o furo aceito de fechar o jogo no meio da luta (nº 52 e nº 121), pelas decisões do líder de 24/12/2026; as perguntas abertas da §3 numeradas de 1 a 9.
 
 **Revisão anterior:** 23/12/2026: regras do catálogo (§5) e catálogo aprovado (§6); as sete do corpus com nível, gatilho e marca de escondida (§1, §2); perguntas abertas (§3), pelas decisões do líder de 23/12/2026 sobre conquistas.
