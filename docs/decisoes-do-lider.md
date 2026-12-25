@@ -4915,3 +4915,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Castigo:** todos os valores protegidos caem juntos pela metade, e o jogo salva. A frase do terminal fica em inglês.
 - **Ratificado nesta sessão:** a cena é decisão do GusWorld; o jogo guarda o save anterior, para desfazer em caso de alarme falso; a cena obedece à opção de reduzir tremor e clarões.
 - **Em aberto no framework:** a terceira cópia do valor. Até ser ratificada, a cena não conta que o sinal traz o valor original.
+
+## 2026-12-25 15:36 -0300, quatro pontas graves da revisão (D110 a D114)
+
+- **Queda do Sterling:** a luta decide a luta e a saída decide o mundo; o jeito de cair e os ferimentos saem do texto dos finais.
+- **Conhecimento:** nunca cai; os ajudantes que drenam e a provocação de 2% passam a custar outra coisa, ainda a definir.
+- **Calixto:** sobrevive à explosão e perde o cordão nela; a Vespa não devolve porque ele foi expulso; tem 15 anos no Ano 0.
+- **Terceiro gancho depois dos créditos:** continua, como texto na tela escura, sem dono declarado.
