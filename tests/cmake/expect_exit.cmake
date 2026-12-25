@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # expect_exit.cmake - runs EXE and checks its exit code and the text it must print.
 #
 # Used by tests/CMakeLists.txt to prove the harness goes red on purpose, and

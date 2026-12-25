@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # GusWorld root build. Orchestrates only: options, flags and targets live in the modules and subdirectories.
 cmake_minimum_required(VERSION 4.1)
 

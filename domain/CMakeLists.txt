@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # Third layer of the spine. Links only downward, to content.
 add_library(gusworld_domain)
 

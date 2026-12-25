@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # Compile contract for every GusWorld target: C++23 without compiler extensions,
 # strong warnings, and an opt-in warnings-as-errors switch that only CI turns on.
 

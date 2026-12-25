@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # Second layer of the spine. Links only downward, to core.
 add_library(gusworld_content)
 

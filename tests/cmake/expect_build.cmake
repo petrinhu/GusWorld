@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # expect_build.cmake - configures and builds SOURCE_DIR with GUSWORLD_WERROR as
 # given, then checks that the build passes or fails as expected and prints the
 # text it must print.

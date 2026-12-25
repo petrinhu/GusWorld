@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # Sanitizer fixtures: one executable per deliberate defect, so one proof cannot hide
 # another. Only tests/CMakeLists.txt adds this directory, and only when
 # GUSWORLD_SANITIZER_FIXTURES is ON.

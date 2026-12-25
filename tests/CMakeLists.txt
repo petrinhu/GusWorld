@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # Test harness: in-house and minimal (ADR-025). No third-party test framework.
 
 # enable_testing(), the timeout and include(CTest) live in the ROOT CMakeLists.txt:

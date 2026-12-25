@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # Werror fixture: a standalone project that proves the warnings-as-errors gate.
 # Only the sub-builds started by tests/CMakeLists.txt configure it (C5c); the
 # root build never adds it, so its deliberate warnings reach no other target.

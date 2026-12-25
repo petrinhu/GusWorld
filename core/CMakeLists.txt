@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
+# SPDX-License-Identifier: AGPL-3.0-or-later
 # Bottom layer of the spine. Depends on no other GusWorld layer.
 add_library(gusworld_core)
 
