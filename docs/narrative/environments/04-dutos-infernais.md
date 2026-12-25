@@ -203,7 +203,7 @@ Diário entry destrava sobre Pythia em situação real + improviso técnico Pill
 
 ## 9. Conexões cross-setting
 
-- **Para os Distritos Inferiores:** a boca do Pátio de Sucata, na metade norte do bairro, é a descida da primeira missão (decisão do líder de 23/12/2026).
+- **Para os Distritos Inferiores:** a boca do Pátio de Sucata, na metade norte do bairro, é a descida da primeira missão (decisão do líder de 23/12/2026). Na volta, ao sair da missão de abertura, o Gus acha preso na cerca do Pátio de Sucata, na boca dos Dutos, o bilhete do vilão: um envelope com o nome do Gus, assinado só com o selo da Sterling Corp (decisão do líder de 24/12/2026; o texto está em [[arco-principal]], na estrutura de três atos).
 
 - **Para a masmorra sob o Edifício Vance (Núcleo Metropolitano):** a porta entre os dois lados do mesmo subterrâneo se vê do lado dos Dutos desde o início, soterrada, e só abre quando o Cauã termina o arco dele (decisão do líder de 23/12/2026; `docs/design/mundo-topologia.md` §4).
 
@@ -243,4 +243,4 @@ Diário entry destrava sobre Pythia em situação real + improviso técnico Pill
 
 ---
 
-**Última revisão:** 2026-12-23: o som dos Dutos segue as decisões de som do líder de 23/12/2026: nenhuma voz humana (§2) e o ambiente sonoro Respiração do Duto, com a camada da turbina que todo aparelho toca (§4); a boca do Pátio de Sucata e a porta soterrada seguem as decisões do líder de 23/12/2026 sobre o mundo (§9). Revisão anterior: 2026-05-15. Canônico (Bloco F, environmental storytelling). Expansão futura: paleta detalhada em Fase 2 com `art-director`. Sub-rotina Pythia exemplo da Vinheta B deve ser validada por `engine-graphics-programmer` / `lead-game-designer` na implementação real (hoje é prosa narrativa, não código rodável).
+**Última revisão:** 2026-12-24: o bilhete do vilão preso na cerca do Pátio de Sucata, na boca dos Dutos, segue a decisão do líder de 24/12/2026 sobre o bilhete (§9). Revisão anterior: 2026-12-23: o som dos Dutos segue as decisões de som do líder de 23/12/2026: nenhuma voz humana (§2) e o ambiente sonoro Respiração do Duto, com a camada da turbina que todo aparelho toca (§4); a boca do Pátio de Sucata e a porta soterrada seguem as decisões do líder de 23/12/2026 sobre o mundo (§9). Revisão anterior: 2026-05-15. Canônico (Bloco F, environmental storytelling). Expansão futura: paleta detalhada em Fase 2 com `art-director`. Sub-rotina Pythia exemplo da Vinheta B deve ser validada por `engine-graphics-programmer` / `lead-game-designer` na implementação real (hoje é prosa narrativa, não código rodável).

@@ -179,7 +179,7 @@ Sterling não fica trancado na Cúpula esperando o clímax. **Aparece em cada ar
 | **Dante (Periferia)** | Holograma elogioso a "talentos individuais da Periferia" | Sutil sinalização para Dante (handler reconhece operativo) |
 | **Jaci (Selve)** | Holograma drone com o rosto da Penedo oferecendo "ajuda" pra debelar surto que a própria empresa causou | Sedução cínica + extração |
 
-A primeira aparição dele é sempre no Setor Mirage, no Arco Iara, qualquer que seja a ordem dos arcos; antes dela, o rosto dele não aparece em holograma nenhum. A partir dela, a presença cresce em intimidade e ameaça a cada arco. **Setor Mirage e Periferia são os arcos onde Sterling aparece mais próximo do player**; Selve é onde aparece mais cínico.
+A primeira aparição dele é sempre no Setor Mirage, no Arco Iara, qualquer que seja a ordem dos arcos; antes dela, o rosto dele não aparece em holograma nenhum. A partir dela, a presença cresce em intimidade e ameaça a cada arco. **Setor Mirage e Periferia são os arcos onde Sterling aparece mais próximo do player**; Selve é onde aparece mais cínico. Antes de qualquer arco, no começo do Ato 2, ele declara o Gus alvo pessoal por um bilhete que o Gus acha ao sair da missão de abertura, preso na cerca do Pátio de Sucata, na boca dos Dutos: um envelope com o nome do Gus, assinado só com o selo da Sterling Corp, sem o rosto dele (decisões do líder de 24/12/2026; o texto do bilhete está em `arco-principal.md`, na estrutura de três atos).
 
 ### Métodos preferidos
 
@@ -386,4 +386,4 @@ Sterling fica lá, sentado, enquanto a party luta contra o Patch-Zero; quando o 
 
 ---
 
-**Última revisão:** 2026-12-23. A luta do Sterling como a primeira das duas lutas da Cúpula, a restauração revelada como obra do Patch-Zero e a última luta contra o Patch-Zero, pelas decisões do líder de 23/12/2026. Canônico. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-24. O bilhete com que ele declara o Gus alvo pessoal no começo do Ato 2, assinado só com o selo da Sterling Corp, pelas decisões do líder de 24/12/2026 sobre a declaração do vilão e o bilhete (Presença constante). Revisão anterior: 2026-12-23. A luta do Sterling como a primeira das duas lutas da Cúpula, a restauração revelada como obra do Patch-Zero e a última luta contra o Patch-Zero, pelas decisões do líder de 23/12/2026. Canônico. Atualizações exigem aprovação do criador supremo.
