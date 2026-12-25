@@ -5199,3 +5199,30 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Diário da Atelaiá:** páginas soltas em lugares diferentes; a última tem a frase.
 - **Frase dos quarenta nomes:** ouvida numa recitação em que o jogador está presente.
 - **Silêncio de trinta segundos:** é contado por alguém.
+
+## 2026-12-25 19:27 -0300, missões das cartas dos Mestres
+
+- **Rádio:** fala primeiro o artefato a cujo lugar o jogador voltar primeiro.
+- **Newton:** missão própria até a chave de três dentes (encomenda, nichos vazios, lacre), em que o jogador descobre que a chave se diz.
+- **Catedrais menores:** um Mestre em cada (Newton na Atelaiá, Bruno na São Vargas, Dee na São Camilo, Pythagoras na Quarta).
+- **Euler:** a malha acorda o eco, a casa vazia o recebe, e o erro devolve o grupo à entrada com os dois portões no estado inicial.
+- **Maxwell e Tesla:** o Maxwell passa a compor a luz em sala escura.
+- **Núcleo e diálogos (verbatim):** "opcao um e todos os mestres devem ter dialogo que fique clara a criacao/invento/descoberta dele, sem ser uma aula, mas um diálogo que envolva sua criacao e tenha a ver com o jogo e enigma onde encontrar o próximo". Opção um: os cinco do Núcleo em corrente de história.
+- **Parte 1 da busca:** começa no discurso do Cardoso no Dia do Tomo, repetido até ser ouvido.
+- **Os demais itens das missões:** o líder aprova um a um.
+
+## 2026-12-25 19:34 -0300, itens das missões das cartas, um a um
+
+- **Faraday:** entra a mesa com a cadeira vazia e o convite fechado.
+- **Volta:** entra o pote do rival como pista falsa.
+- **Maxwell:** entra a imagem da mesa do Faraday.
+- **Menger:** entra a célula de pilha como moeda.
+- **Haineck (verbatim):** "opcao 1, mas como ele sabe que o mapa é atrasado?"; o mapa entra, e falta definir como o jogador percebe.
+- **Mises:** entra o selo raspado.
+- **Bastiat:** entra a linha do Dante.
+- **Newton:** entram as duas vozes na nave.
+
+## 2026-12-25 19:39 -0300, mais itens das missões das cartas
+
+- **Como se nota o mapa atrasado do Haineck (verbatim):** "pensamento: mas este mapa é do ano [] e estamos no ano []". Os anos entre colchetes ficam a preencher.
+- **Entram:** a última página do Kernbrot, o cartão órfão da Ada, o selo da Ordem com o silêncio do Bento, a marca de oficina no von Neumann, a placa do Planck, a linha da Linda sobre a avó e o Emissor obtido na missão do Tesla.
