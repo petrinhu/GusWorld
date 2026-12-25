@@ -43,3 +43,6 @@ __pycache__/
 
 # Prova do guard de TDD (ADR-026): fixture descartavel, nunca versionado
 /.tdd-proof/
+
+# Profile PDFs are kept on disk only
+docs/narrative/characters/bfp/pdf/
