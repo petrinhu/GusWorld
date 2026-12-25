@@ -871,7 +871,7 @@ Do `docs/decisoes-do-lider.md`, "Escolha da ação do inimigo esperto" e "Mira e
 
 ## 15. Anti-degeneração (consolidado)
 
-Cada item abaixo é uma trava de design contra estratégia dominante ou jogo "resolvido". Validado contra anti-pillars do GDD/pillars.md.
+Cada item abaixo é uma trava de design contra estratégia dominante ou jogo "resolvido". Validado contra anti-pillars do docs/design/pillars.md.
 
 | Trava | Como impede degeneração |
 |---|---|

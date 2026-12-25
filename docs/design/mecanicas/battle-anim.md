@@ -7,7 +7,7 @@
 **Cross-ref:**
 - [`battle-screen.md`](battle-screen.md) (layout side-view, §5.2 pacing de 2 beats por turno de inimigo, §3.4 sprites PixelLab, camera estatica D7).
 - [`combat.md`](combat.md) (motor: FSM §3, relogio de acao §4, 5 familias §6, formula de dano §11, canais FALHA/CRIT/COMUM).
-- [`../art/vfx-combate-familias.md`](../art/vfx-combate-familias.md) (VFX 2D das 5 familias: o projetil/cast real da magia sai daqui depois do placeholder circular).
+- [`../../art/vfx-combate-familias.md`](../../art/vfx-combate-familias.md) (VFX 2D das 5 familias: o projetil/cast real da magia sai daqui depois do placeholder circular).
 - [`locomotion.md`](locomotion.md) (sabor reusado: animacao data-driven, timing por evento, placeholder antes do sprite, sem flip Pillar 3).
 - [`animation-plan.md`](animation-plan.md) (matriz de anims por papel + pipeline PixelLab; ESTE doc detalha o timing/game-feel das anims de combate que aquele plano lista).
 

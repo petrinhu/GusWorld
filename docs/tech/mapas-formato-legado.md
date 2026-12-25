@@ -28,7 +28,7 @@ assets/maps/
   compiled/  *.gmap binario proprio selado, gerado pelo compilador
 ```
 
-- `source/distritos_inferiores.csv`  fonte do 1o mapa (cidade ato 1, graybox).
+- `resources/maps/source/distritos_inferiores.csv`  fonte do 1o mapa (cidade ato 1, graybox).
 - `compiled/distritos_inferiores.gmap`  compilado selado (regeneravel a qualquer hora).
 
 O `.csv` e a fonte de verdade. O `.gmap` e derivado: pode ser regerado pelo comando
@@ -53,7 +53,7 @@ abaixo. (Se o build versionar so a fonte, gere o `.gmap` no passo de build/empac
 ```bash
 # do diretorio GusEngine/ (ajuste o caminho do binario conforme o preset):
 build/linux-release/app/gusworld_app \
-  --compile-map assets/maps/source/distritos_inferiores.csv \
+  --compile-map resources/maps/source/distritos_inferiores.csv \
                 assets/maps/compiled/distritos_inferiores.gmap
 ```
 
