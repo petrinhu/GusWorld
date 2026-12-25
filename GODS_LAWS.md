@@ -75,6 +75,7 @@ Cite these laws as GW-NN and those of the global GODS_LAWS as L-NN. Read a proje
 | [GW-38](#gw-38) | design, review or implement any riddle, puzzle or logic chamber of the game |
 | [GW-39](#gw-39) | write text that reaches the player, or format a number, date or unit for them |
 | [GW-40](#gw-40) | design, change, cut or estimate a mechanic, challenge, dungeon, puzzle, encounter, difficulty or game length |
+| [GW-41](#gw-41) | write, approve or cut lore, a character, place, tale, card or world document, or decide what of it the game shows |
 
 ---
 
@@ -331,3 +332,9 @@ Prepare the game code for internationalization from the first line. Do not put t
 **Data:** ordem do líder, 25/12/2026. **Verbatim:** *"Lei: não tente simplificar o gameplay. Quanto mais desafios aliados à diversão, melhor."* A redação é do agente; o texto do líder é só o da citação.
 
 Do not propose or make a simplification of the gameplay. Do not cut, shorten, merge or automate a mechanic, challenge, dungeon, puzzle or encounter to reduce work or difficulty. When a design problem appears, solve it by keeping or adding challenge joined to fun. Removing or reducing any of them is the leader's decision alone.
+
+## GW-41
+
+**Data:** ordem do líder, 25/12/2026. **Verbatim:** *"lembrete: TUDO do lore tem de aparecer no jogo, exceto quando as escolhas excluirem alguma parte! Não é pra ficar somente escrito em arquivos do repositorio."* A redação é do agente; o texto do líder é só o da citação.
+
+Give every piece of lore a specific moment in the game. Do not leave lore only in repository files. The only exception is a part that the player's choices exclude. When you write or approve new lore, record with it the moment where the game shows it.
