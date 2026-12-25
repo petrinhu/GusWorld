@@ -5236,3 +5236,35 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 
 - Entram, como escritas na proposta, as lendas do Haineck, Mises, Bastiat, Newton, Giordano Bruno, John Dee, Pythagoras, Kernbrot, Ada Lovelace, Turing, von Neumann, Planck e Gödel.
 - **Sobre a lenda do John Dee (verbatim):** "Entra, essa é uma contribuição de Bruno, mencionado nos agradecimentos".
+
+## 2026-12-25 19:54 -0300, momento e local: arquivo, Cúpula, biblioteca e placas
+
+- **Arquivo da Ordem, genealogias e cronistas:** entram com o rádio, no Ato 2; cada peça buscada entrega uma parte.
+- **Invasão da Cúpula:** fim do Ato 2.
+- **Placas:** colecionar; as sumidas ficam em lugares secretos e dungeons.
+- **Biblioteca Cintilante (verbatim):** "Um andar por ato. PEsquise na web e comunidades como levar o jogador a buscar os caminhos sem que se torne algo chato sem ficar travando as áreas do mapa. Isso deve ser discutido para poder ligar ao timeline: o modo como será feito"
+
+## 2026-12-25 20:01 -0300, vilarejos, conversas, desafio extra, mão fixa e sete dungeons extras
+
+- **Vilarejos e clãs:** cada vilarejo conta a própria história por visitas e moradores.
+- **Conversas do grupo:** aviso discreto e botão; a conversa fica no Diário para rever.
+- **Quebra-cabeças de cartas com mão fixa:** entram, espalhados pelas áreas.
+- **Desafio extra e dungeons extras (verbatim):** "em todas as principais. Mas o total de dungeons deixou de ser fibonacci. Complete as 21, sete extras, com dungeons bobas, sem segredo: baú com [] creditos de dinheiro (fibonacci), outros sem nada, outros com um eremita morando e dando licoes de vida em uma frase (sempre estoicas). No fianl o eremita pede uma moeda. Se o personagem der, ele fornece um item aleatorio [discutir quais]. Se não der ele apenas diz adeus e vá em paz. A oportunidade de dar a moeda é única e se o jogador tentar falar de novo com o eremita ele diz uma frase bonita e poética cobre já ter entregue ao jogador tudo que podia ter dado."
+
+## 2026-12-25 20:08 -0300, detalhes das sete dungeons extras
+
+- **Tipos (verbatim):** "5 eremita, 1 baú fechado com dinheiro, outro que nao tem nada quando abre (aparece no display/terminal: nada aqui...). Estes devem ser sorteados aleatoriamente na primeira vez que [sugira o momento] e ficar fixos, para que quem joga novamente, ou quem está vendo não tentar decorar o que tem nas dungeons simples"
+- **Eremita:** é sempre o mesmo.
+- **Dinheiro dos baús (verbatim):** "sorteado. O intervalo varia com a dificuldade do jogo. Cuidado para ele nao ficar rico e perder a graça comprando tudo"
+- **Item do eremita:** cartas comuns, materiais, consumíveis ou lembranças raras; "As probabilidades de aparecer cada item muda com a dificuldade do jogo".
+
+## 2026-12-25 20:11 -0300, sorteio e moeda das dungeons extras
+
+- **Momento do sorteio:** ao criar o save; fica fixo.
+- **Moeda ao eremita (verbatim):** "sempre o mesmo sorteio, pode ter coincidencia de cair o mesmo item sempre, ou alguns iguais e outros nao, ou todos diferentes".
+- **Valor do baú (verbatim):** "não é muito dinheiro? compare com o preço das coisas do jogo".
+- **Raridade:** quanto mais difícil, mais raro o item do eremita.
+
+## 2026-12-25 20:12 -0300, faixa do baú
+
+- Fácil 21 a 55, normal 13 a 34, difícil 8 a 21 créditos.
