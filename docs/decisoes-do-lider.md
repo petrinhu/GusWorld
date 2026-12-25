@@ -4659,3 +4659,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Escolha: preso na cerca do Pátio de Sucata, na boca dos Dutos, ao sair da missão de abertura; envelope com o nome do Gus; assinado só com o selo da Sterling Corp.
 - Texto: "Gus. / Você compila. Eu interpreto. / De hoje em diante, eu cuido de você pessoalmente."
 - Decidiu: o líder.
+
+### 2026-12-24 22:30 -0300 | Finais, trava de saída, cenas antes da Caverna e sinopse
+- Finais: só a porcentagem abre (Prata 50%, Ouro 75% mais o enigma); os requisitos extras saem.
+- A trava de pouco conhecimento num assunto cai.
+- A cena no apartamento Vance e os três dias na oficina Alencar passam a acontecer antes da Caverna.
+- Atualizar a sinopse: oito catedrais, a Catedral-Mãe fora delas.
+- Decidiu: o líder.
