@@ -76,6 +76,7 @@ Cite these laws as GW-NN and those of the global GODS_LAWS as L-NN. Read a proje
 | [GW-39](#gw-39) | write text that reaches the player, or format a number, date or unit for them |
 | [GW-40](#gw-40) | design, change, cut or estimate a mechanic, challenge, dungeon, puzzle, encounter, difficulty or game length |
 | [GW-41](#gw-41) | write, approve or cut lore, a character, place, tale, card or world document, or decide what of it the game shows |
+| [GW-42](#gw-42) | read, search or review lore, story, characters, cards, timeline or game design, or dispatch an agent to do it |
 
 ---
 
@@ -338,3 +339,9 @@ Do not propose or make a simplification of the gameplay. Do not cut, shorten, me
 **Data:** ordem do líder, 25/12/2026. **Verbatim:** *"lembrete: TUDO do lore tem de aparecer no jogo, exceto quando as escolhas excluirem alguma parte! Não é pra ficar somente escrito em arquivos do repositorio."* A redação é do agente; o texto do líder é só o da citação.
 
 Give every piece of lore a specific moment in the game. Do not leave lore only in repository files. The only exception is a part that the player's choices exclude. When you write or approve new lore, record with it the moment where the game shows it.
+
+## GW-42
+
+**Data:** ordem do líder, 25/12/2026. **Verbatim:** *"crie lei de olhar também area cifrada quando for ler lore"*. A redação é do agente; o texto do líder é só o da citação.
+
+When you read lore, read the encrypted areas too: `docs/_secret/` and `docs/narrative/deep/stinger/`. When you dispatch an agent to read lore, order it to read them; never tell it to skip them. Do not copy, quote or summarize their content in an unencrypted file, a commit message or a bus message. Put what depends on it in a file inside the encrypted area.
