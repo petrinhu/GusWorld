@@ -184,8 +184,8 @@ Knowledge score numérico é **visível no HUD principal** (decisão macro fecha
 | AP/Turno   [█████░░░░░] 5/10          Tavus-Drive: 4 cargas      |
 |                                                                  |
 | KNOWLEDGE: 35%  [Bronze █████░░░░░░░░░]                          |
-|   E1: 32  E2: 21  E3: 28  Com: 84  S/PZ: 18                      |
-|   Mag: 22  Nat: 19  C/S: 14  Cul: 9                              |
+|   E1: 3,8%  E2: 2,5%  E3: 3,3%  Com: 10,0%  S/PZ: 2,1%           |
+|   Mag: 2,6%  Nat: 2,3%  C/S: 1,7%  Cul: 1,1%                     |
 |                                                                  |
 | Carta-mestria (top 3):                                           |
 |   • Pulso EM Concêntrico [Mestre  ████]                          |
@@ -202,13 +202,13 @@ Knowledge score numérico é **visível no HUD principal** (decisão macro fecha
 
 ### 5.3 Barras micro: comportamento
 
-Cada barra micro mostra **valor absoluto** (ex: "E1: 32") + **gradiente cromático** indicando proximidade do próximo gate da própria categoria. Cores canônicas:
-- **Cinza apagado** = categoria < 10 (zerada ou quase).
-- **Bronze** = 10-30 (rascunho).
-- **Prata** = 30-50 (substancial).
-- **Ouro pleno** = > 50 (categoria capada ou perto).
+Cada barra micro mostra **o valor da categoria em porcentagem do total** (ex: "E1: 3,8%") + **gradiente cromático** indicando proximidade do próximo gate da própria categoria. Cores canônicas:
+- **Cinza apagado** = categoria < 1,2% do total (zerada ou quase).
+- **Bronze** = 1,2-3,6% (rascunho).
+- **Prata** = 3,6-6,0% (substancial).
+- **Ouro pleno** = > 6,0% (categoria capada ou perto).
 
-> **Acessibilidade:** cores nunca são marcador único. Texto absoluto sempre visível ("E1: 32") + ícone discreto antes do número (◌ vazio / ◐ parcial / ● pleno). Daltonismo: forma + texto suficientes. WCAG AA mantido. Detalhe em [[ui-spec]] §8.
+> **Acessibilidade:** cores nunca são marcador único. Valor sempre visível em texto ("E1: 3,8%") + ícone discreto antes do número (◌ vazio / ◐ parcial / ● pleno). Daltonismo: forma + texto suficientes. WCAG AA mantido. Detalhe em [[ui-spec]] §8.
 
 ### 5.4 Notificações de gate atingido
 
@@ -247,9 +247,9 @@ Diário **NÃO exibe número exato Knowledge**. Diário é manifestação narrat
 | Estado | Aparência | Knowledge necessária |
 |---|---|---|
 | **Stub** | Cabeçalho + 1-2 linhas. Resto borrado, esboço a lápis incompleto. | 1ª aparição registrada. |
-| **Parcial** | Conteúdo principal legível. Margens com "?", lacunas marcadas, sticky note esmaecida. | Knowledge categoria 10-25. |
-| **Substancial** | Texto completo, ilustração consolidada, anotações de Gus em margem. | Knowledge categoria 25-50. |
-| **Pleno** | Texto cristalino + cross-links visíveis + sticky notes conectivos coloridos ativos + ilustração de capa. | Knowledge categoria > 50. |
+| **Parcial** | Conteúdo principal legível. Margens com "?", lacunas marcadas, sticky note esmaecida. | Knowledge categoria 1,2-3,0% do total. |
+| **Substancial** | Texto completo, ilustração consolidada, anotações de Gus em margem. | Knowledge categoria 3,0-6,0% do total. |
+| **Pleno** | Texto cristalino + cross-links visíveis + sticky notes conectivos coloridos ativos + ilustração de capa. | Knowledge categoria > 6,0% do total. |
 | **Ouro-exclusivo** | Texto completo + cross-link Ouro + reflexão de Gus pós-jogo (cursiva tardia, datada). | Gate Ouro ativo (entry específica). |
 
 ### 6.2 Sticky notes visuais
@@ -265,7 +265,7 @@ Sticky note aparece quando Knowledge categoria-correspondente atinge gate espec�
 
 ### 6.3 Indicador "esta entry tem mais a oferecer"
 
-Em entries cujo conteúdo cresce quando Knowledge total ou categoria sobe, indicador discreto (pequeno ◐ canto superior direito da página) sinaliza disponibilidade de nova revelação ao reabrir. Ex: ficha Dante pré-reveal mostra ◐ assim que stats Gus começam a degradar (F013, após o gatilho de 3 recrutamentos, ~60%); ao reabrir, parágrafo novo aparece com voice de Gus marcando estranhamento.
+Em entries cujo conteúdo cresce quando Knowledge total ou categoria sobe, indicador discreto (pequeno ◐ canto superior direito da página) sinaliza disponibilidade de nova revelação ao reabrir. Ex: ficha Dante pré-reveal mostra ◐ assim que stats Gus começam a degradar (F013, após o gatilho, que dispara três recrutamentos depois da entrada do Dante ou no fim do último arco do Ato 2, o que vier primeiro); ao reabrir, parágrafo novo aparece com voice de Gus marcando estranhamento.
 
 Este indicador casa com o sistema de **"texto borrado/incompleto em entries com Knowledge baixa"**: não é magia escondida, é leitura de Gus refinando progressivamente.
 
@@ -457,4 +457,4 @@ Aplicáveis a sistemas Knowledge:
 
 ---
 
-**Última revisão:** 2026-12-25. 100% de Knowledge total é tudo que existe no jogo para descobrir, e o total se expressa só em porcentagem (§2, §2.1, §5.1, §7), pela decisão do líder de 25/12/2026 sobre o total do diário, que também põe em porcentagem do total os caps (§2.1, §8.2) e os ganhos (§3, §3.1, §8, §8.1, §9.3). O Sterling cai no fim da luta 1, antes da luta 2 e das saídas (§4.1 a §4.3), como em [[arco-principal]] Etapa 5; as quatro dificuldades de `docs/design/mecanicas/modos-morte.md` §1 (§9); o Padim Tércio Almagre pelo nome do inventário de personagens (§4.3). Pela aceitação antecipada do líder de 25/12/2026: a palavra "deprecado" deixa ambígua a morte do Sterling (§4.3), a contagem das sementes depende só do final (§4.2), e o padrão da saída oeste não tem ligação com o F099 nem com o Locke Core (§4). Revisão anterior: 2026-12-24. A saída leste abre sempre (§4.1), o Ouro não depende do ramo do Dante e a morte do Sterling fica ambígua (§4.3), pelas decisões do líder de 24/12/2026; só a porcentagem do total abre a saída norte e a oeste, que pede também o padrão, sem requisito extra e sem trava por categoria (§2, §2.2, §4, §5, §7, §8.2, §12), pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída; o Patch-Zero em laboratório controlado no Prata (§4.2), pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo, e no Ouro a selagem reforçada de `characters/patch-zero.md` (§4.3); no Bronze, as sementes recuperadas na missão do Ato 2 se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4.1). Revisão anterior: 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).
+**Última revisão:** 2026-12-25. 100% de Knowledge total é tudo que existe no jogo para descobrir, e o total se expressa só em porcentagem (§2, §2.1, §5.1, §7), pela decisão do líder de 25/12/2026 sobre o total do diário, que também põe em porcentagem do total os caps (§2.1, §8.2), os ganhos (§3, §3.1, §8, §8.1, §9.3) e o valor de cada categoria nas barras e nos estados das entradas (§5.1, §5.3, §6.1). O Sterling cai no fim da luta 1, antes da luta 2 e das saídas (§4.1 a §4.3), como em [[arco-principal]] Etapa 5; as quatro dificuldades de `docs/design/mecanicas/modos-morte.md` §1 (§9); o Padim Tércio Almagre pelo nome do inventário de personagens (§4.3). Pela aceitação antecipada do líder de 25/12/2026: a palavra "deprecado" deixa ambígua a morte do Sterling (§4.3), a contagem das sementes depende só do final (§4.2), o padrão da saída oeste não tem ligação com o F099 nem com o Locke Core (§4), e o alarme do Dante dispara três recrutamentos depois da entrada dele ou no fim do último arco do Ato 2, o que vier primeiro (§6.3). Revisão anterior: 2026-12-24. A saída leste abre sempre (§4.1), o Ouro não depende do ramo do Dante e a morte do Sterling fica ambígua (§4.3), pelas decisões do líder de 24/12/2026; só a porcentagem do total abre a saída norte e a oeste, que pede também o padrão, sem requisito extra e sem trava por categoria (§2, §2.2, §4, §5, §7, §8.2, §12), pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída; o Patch-Zero em laboratório controlado no Prata (§4.2), pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo, e no Ouro a selagem reforçada de `characters/patch-zero.md` (§4.3); no Bronze, as sementes recuperadas na missão do Ato 2 se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4.1). Revisão anterior: 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).

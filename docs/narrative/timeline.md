@@ -203,9 +203,9 @@ Sterling Locke publica tese DRE (Dynamic-Runtime Evaluation). Migra para setor p
 - O jogo vai de 21 de fevereiro ao equinócio de setembro, nas estações do sul; até outubro o pai do Gus faz só visitas discretas, e outubro é a primeira volta dele às claras. A Festa da Compilação (1º setembro) cai dentro desse intervalo; propaganda corporativa sobre o evento, sem o rosto do Sterling, aparece como ambient.
 - O calendário da cidade é contagem regressiva real até "o silêncio", e o jogo se passa quando a conta acaba (grande mistério de fundo; o manual de menos 1 fica como pista).
 
-### Ato 2 (~seis meses e meio in-world)
+### Ato 2 (~seis meses in-world)
 
-- O Ato 2 dura o que falta até o Ato 3, cerca de seis meses e meio.
+- O Ato 2 dura o que falta até o Ato 3, cerca de seis meses.
 - Seis arcos companion: cinco recrutamentos em ordem livre e o retorno do Cauã aos Dutos, de aprofundamento (`docs/design/gus-abertura.md` §13.9). Cada arco ocupa de 2 a 4 semanas in-world, e o resto do tempo passa entre os arcos.
 - A Festa da Compilação (1º de setembro) cai no fim do Ato 2, 21 dias antes do equinócio.
 - Foreshadow Dante dispara automaticamente três recrutamentos completos depois da entrada do Dante ou no fim do último arco do Ato 2, o que vier primeiro (o retorno do Cauã não conta).
@@ -215,7 +215,7 @@ Sterling Locke publica tese DRE (Dynamic-Runtime Evaluation). Migra para setor p
 - Catedral Menor de Atelaiá contaminada novamente (arco Bento). Bento enfrenta o eco dos mestres pró-Sterling mortos em -0.5, Garante entre eles.
 - Cidade visivelmente esfria. Drones aumentam. NPCs somem.
 
-### Ato 3 (~uma a duas semanas in-world)
+### Ato 3 (~três semanas in-world)
 
 - Convergência todos companions.
 - Dante reveal + mini-boss, nas Catedrais de Silício.
@@ -297,4 +297,4 @@ Detalhes em cada [[CHARS]].
 
 ---
 
-**Última revisão:** 2026-12-25: o Ato 2 dura cerca de seis meses e meio, com cada arco em 2 a 4 semanas e a Festa da Compilação no fim dele, 21 dias antes do equinócio, e o gatilho do Dante dispara três recrutamentos depois da entrada dele ou no fim do último arco do Ato 2, o que vier primeiro (Ato 2); a ordem das cenas do Ato 3, da revelação do Dante ao epílogo do Ouro (Ato 3); a Catedral-Mãe como obra de gerações (Era 1); a causa real do surto de -8 revelada no nível Ouro de Knowledge, que não é o final (Era 3); tudo pela aceitação antecipada do líder de 25/12/2026. Dois encontros do canal 3 no Ato 2 e o terceiro na luta 1 da Cúpula, como no `arco-principal.md` (Ato 2), e os cenários de seis meses depois dos créditos em seção própria (Ano +0.5). Revisão anterior: 2026-12-24: até outubro o pai do Gus faz só visitas discretas, e outubro é a primeira volta dele às claras, pela decisão do líder de 24/12/2026 (Ato 1). Revisão anterior: 2026-12-23. Canônico. Ato 3 em duas lutas na Cúpula, calendário do jogo, data oficial do achado do Patch-Zero, duas mortes da FIR, sumiço do Bartolo, casas Vance e Sterling, pelas decisões de história do líder de 23/12/2026. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: o Ato 2 dura cerca de seis meses, com cada arco em 2 a 4 semanas e a Festa da Compilação no fim dele, 21 dias antes do equinócio, e o gatilho do Dante dispara três recrutamentos depois da entrada dele ou no fim do último arco do Ato 2, o que vier primeiro (Ato 2); a ordem das cenas do Ato 3, da revelação do Dante ao epílogo do Ouro (Ato 3); a Catedral-Mãe como obra de gerações (Era 1); a causa real do surto de -8 revelada no nível Ouro de Knowledge, que não é o final (Era 3); tudo pela aceitação antecipada do líder de 25/12/2026. Dois encontros do canal 3 no Ato 2 e o terceiro na luta 1 da Cúpula, como no `arco-principal.md` (Ato 2), e os cenários de seis meses depois dos créditos em seção própria (Ano +0.5). Revisão anterior: 2026-12-24: até outubro o pai do Gus faz só visitas discretas, e outubro é a primeira volta dele às claras, pela decisão do líder de 24/12/2026 (Ato 1). Revisão anterior: 2026-12-23. Canônico. Ato 3 em duas lutas na Cúpula, calendário do jogo, data oficial do achado do Patch-Zero, duas mortes da FIR, sumiço do Bartolo, casas Vance e Sterling, pelas decisões de história do líder de 23/12/2026. Atualizações exigem aprovação do criador supremo.

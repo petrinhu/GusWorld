@@ -36,7 +36,7 @@ O que falta às sete acima (que já tinham trava temporal) e às duas travas de 
 | F04 | Iara recrutada (um dos cinco slots de ordem livre do Ato 2; sem ponto fixo de campanha, porque a ordem entre os cinco recrutamentos não é escrita em lugar nenhum). | Sem fim. | `arco-principal.md:147,127` (Cauã é fixo #1; os outros cinco, "ordem livre (B.6)"); `characters/party.md:5`. |
 | F05 | Iara recrutada. | Sem fim. | Mesma fonte de F04. |
 | F06 | Iara recrutada. | Sem fim. | Mesma fonte de F04. |
-| F07 | Dante recrutado (slot de ordem livre do Ato 2; farpa exige "ociosidade, party andando", ou seja, ele já precisa estar fisicamente na party, não só na mini-quest pré-recrutamento). | Disparo automático da [Cena 4 "Force Push"](comic-reliefs/cena-04-force-push.md), que ocorre após **3 recrutamentos completos** (~60% da campanha), condicionado a o Dante já estar recrutado nesse ponto. | `arco-principal.md:127,149,260`; `vozes-party.md:1137` (as três fases do §4 casam com o rootkit do `dante-grid.md`). |
+| F07 | Dante recrutado (slot de ordem livre do Ato 2; farpa exige "ociosidade, party andando", ou seja, ele já precisa estar fisicamente na party, não só na mini-quest pré-recrutamento). | Disparo automático da [Cena 4 "Force Push"](comic-reliefs/cena-04-force-push.md), que ocorre **três recrutamentos depois da entrada do Dante ou no fim do último arco do Ato 2, o que vier primeiro**. | `arco-principal.md:127,149,260`; `vozes-party.md:1137` (as três fases do §4 casam com o rootkit do `dante-grid.md`). |
 | F08 | Disparo da Cena 4 "Force Push". | Início da fase tardia do deslize, **~75% da campanha**, quando o vazamento de vocabulário C-Arcane passa de bravata isolada a frequência (ver F09/F10). | `vozes-party.md:998,1153` ("o que muda aos ~75% é a frequência e a intenção"); `dante-grid.md:24` ("Late game (~75%): Dante começa a defender C-Arcane sem perceber"); `comic-reliefs.md:97` ("Ato 2 tardio (pós-Cena 4, a partir de ~75%)"). |
 | F09 | ~75% da campanha (fase tardia do deslize, `vozes-party.md` §4 Fase (c)). | **Reveal do climax, Ato 3, Etapa 1** (ponto sem volta). Depois dele o Dante já foi confrontado; não há mais banter regular de disputa de linguagem em nenhum dos três destinos (executar, capturar, redenção forçada), só entrega fria e funcional. | `vozes-party.md:1153-1184`; `dante-grid.md:89-99,144,1176-1184`. |
 | F10 | ~75% da campanha (fase tardia). | Reveal do climax, Ato 3, Etapa 1 (mesmo limite de F09). | Mesma fonte de F09. |
@@ -145,7 +145,7 @@ As quatro se encaixam nas **três fases do deslize** já desenhadas em `vozes-pa
 
 Trocar "linguagem" por "ferramenta" é o esvaziamento inteiro do Asmódico numa palavra só, e casa com o guia dele ("fala o sotaque sem a fé"). Zero vocabulário de C-Arcane, respeitando a proibição da fase inicial. Na primeira leitura é o prático da turma; na releitura é a definição do personagem dita por ele mesmo.
 
-**Janela:** a partir do Dante recrutado (slot de ordem livre do Ato 2). Até o disparo automático da Cena 4 "Force Push" (após 3 recrutamentos completos, ~60% da campanha; ver tabela "Janela de vida" acima).
+**Janela:** a partir do Dante recrutado (slot de ordem livre do Ato 2). Até o disparo automático da Cena 4 "Force Push" (três recrutamentos depois da entrada do Dante ou no fim do último arco do Ato 2, o que vier primeiro; ver tabela "Janela de vida" acima).
 
 ### F08 · fase intermediária · gatilho: o Gus toma dano alto
 

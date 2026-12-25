@@ -69,7 +69,7 @@ A perda sem volta do arco: a peça do aparelho soldada pela Edilma, mãe do Dant
 
 ## Mini-quest pré-recrutamento
 
-Gus + Dante neutralizam patrulha FIR. Dante demonstra habilidade técnica. Cena 4 `comic-reliefs/cena-04-force-push.md` ("Force Push") NÃO dispara ainda (o alarme conta três recrutamentos depois da entrada do Dante; o retorno do Cauã não conta).
+Gus + Dante neutralizam patrulha FIR. Dante demonstra habilidade técnica. Cena 4 `comic-reliefs/cena-04-force-push.md` ("Force Push") NÃO dispara ainda (o alarme dispara três recrutamentos depois da entrada do Dante ou no fim do último arco do Ato 2, o que vier primeiro; o retorno do Cauã não conta).
 
 ## Mini-quest pós-recrutamento (crise + reflexão)
 
@@ -77,7 +77,7 @@ Gus + Dante neutralizam patrulha FIR. Dante demonstra habilidade técnica. Cena 
 
 **Reflexão filosófica falsa:** Dante encena dúvida: "será que estou no caminho certo? a oficina é tudo?" Gus responde sinceramente. Dante absorve sem internalizar. **Player de Knowledge alta percebe a falsidade**; player normal não.
 
-**Resolução:** vitória aparente. Dante volta. **Telemetria do Gus sobe para ~50% espelhada.** Os 100% e a degradação visível dos stats (B.7 mecânico) chegam três recrutamentos depois da entrada do Dante.
+**Resolução:** vitória aparente. Dante volta. **Telemetria do Gus sobe para ~50% espelhada.** Os 100% e a degradação visível dos stats (B.7 mecânico) chegam três recrutamentos depois da entrada do Dante ou no fim do último arco do Ato 2, o que vier primeiro.
 
 Destrava: **upgrade dedos modulares** (capacidade de hack rápido em terminais; útil também para Gus, indiretamente: Dante facilita progresso, reforçando confiança).
 
@@ -136,7 +136,7 @@ Rootkit progride em ondas:
 |---|---|
 | Pré-recrutamento manutenção | ~5% (instalação básica) |
 | Pós-recrutamento manutenção | ~50% (instalação intermediária) |
-| Cena 4 `comic-reliefs/cena-04-force-push.md` (auto, três recrutamentos depois da entrada do Dante) | ~80% (instalação avançada) |
+| Cena 4 `comic-reliefs/cena-04-force-push.md` (auto, três recrutamentos depois da entrada do Dante ou o fim do último arco do Ato 2, o que vier primeiro) | ~80% (instalação avançada) |
 | Depois da Cena 4 | 100% (instalação completa). **Stats começam a degradar visivelmente.** |
 | Pós-reveal climax | Removido durante combate mini-boss (puzzle in-combat) |
 
@@ -198,4 +198,4 @@ Três leituras: a oficial (do coração), o engano de remédio e a suspeita da e
 
 ---
 
-**Última revisão:** 2026-12-25. O Almagre depois da revelação, pela decisão do líder de 25/12/2026. Revisão anterior: 2026-12-24. A Caverna dos Perdidos antes da luta do Sterling e a chave da bancada que o Dante leva e entrega ao Gus na Caverna, na redenção com sucesso, pelas decisões do líder de 24/12/2026 sobre os pontos em aberto do enredo. Duas opções no destino do Dante, com a captura em que ele fica incapacitado e é dado como morto, sem corpo, e o ritual do Bento sem o corpo quando chega a notícia da morte, pelas decisões do líder de 24/12/2026. A perda sem volta do arco, a peça do aparelho soldada pela mãe, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos. A noite do Gus no apartamento Vance, sem o cordão e sem a escolha, e a cena do Almagre, com os três dias na Oficina Alencar, depois do reveal e antes da Caverna, e a escolha de perdoar ou rejeitar, com o cordão, logo depois da Caverna, pelas decisões do líder de 24/12/2026 sobre as cenas antes da Caverna e a noite do Gus. Revisão anterior: 2026-12-23. Três camadas, acesso montado, alarme contado da entrada do Dante, morte em cena e calada na Caverna, investigação em três peças e pistas do Ato 2, pelas decisões do líder de 23/12/2026. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-25. O Almagre depois da revelação, pela decisão do líder de 25/12/2026. O alarme do Dante dispara três recrutamentos depois da entrada dele ou no fim do último arco do Ato 2, o que vier primeiro (Mini-quest pré-recrutamento, Mini-quest pós-recrutamento e Função técnica como traidor), pela aceitação antecipada do líder de 25/12/2026. Revisão anterior: 2026-12-24. A Caverna dos Perdidos antes da luta do Sterling e a chave da bancada que o Dante leva e entrega ao Gus na Caverna, na redenção com sucesso, pelas decisões do líder de 24/12/2026 sobre os pontos em aberto do enredo. Duas opções no destino do Dante, com a captura em que ele fica incapacitado e é dado como morto, sem corpo, e o ritual do Bento sem o corpo quando chega a notícia da morte, pelas decisões do líder de 24/12/2026. A perda sem volta do arco, a peça do aparelho soldada pela mãe, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos. A noite do Gus no apartamento Vance, sem o cordão e sem a escolha, e a cena do Almagre, com os três dias na Oficina Alencar, depois do reveal e antes da Caverna, e a escolha de perdoar ou rejeitar, com o cordão, logo depois da Caverna, pelas decisões do líder de 24/12/2026 sobre as cenas antes da Caverna e a noite do Gus. Revisão anterior: 2026-12-23. Três camadas, acesso montado, alarme contado da entrada do Dante, morte em cena e calada na Caverna, investigação em três peças e pistas do Ato 2, pelas decisões do líder de 23/12/2026. Canônico (expansão Bloco G).

@@ -534,7 +534,7 @@ Nada aqui é decisão; cada item espera o líder ou o documento de referência.
 
 - **CJ-AB1.** As cinco falas da morte do Dante: texto, de quem são e como cabem numa morte calada (`docs/narrative/arco-principal.md` § "O que está em aberto", item 1).
 - **CJ-AB4.** O documento próprio da Cúpula, com o texto de ambiente e a cara das três saídas (mesma lista, item 2).
-- **CJ-AB5.** O item 3 da mesma lista.
+- **CJ-AB5.** O confronto final da masmorra e as lutas da Cúpula: se o confronto da metade cifrada da masmorra final (CJ3.06) é uma das lutas da Cúpula (CJ3.12, CJ3.14) ou outro evento; só quem tem acesso à metade cifrada pode conferir (mesma lista, item 3).
 - **CJ-AB6.** O que acontece na noite do Gus, CJ3.03 (`docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico").
 - **CJ-AB16.** Em que encontro cai a provocação ao Gus da Proposta 2: no próprio arco Jaci, depois do primeiro encontro do arco, ou no encontro seguinte do canal 3, que já tem outra proposta (a Proposta 1 no arco Bento, a Proposta 3 na luta 1).
 - **CJ-AB18.** Em qual bancada é a cena final do Bronze e da Prata: o Bronze diz "soldando", e pela entrada de 25/12/2026 01:00 o hardware fica na bancada pesada do subsolo e a mesa do quarto é de software.

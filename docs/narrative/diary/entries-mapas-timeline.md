@@ -550,7 +550,7 @@ Cada beat de [[arco-principal]] = 1 entry timeline obrigatório. Auto-fill confo
 | 60 | Dia 1 (1º setembro, mês do Compilador) | **B.1, Ki (起): Apresentação** | Gus solo no Núcleo Metropolitano. Catalyst: sumiço do mentor Brunus. Na missão solo de abertura, o Patch-Zero aparece pela primeira vez, sem nome, como ruído dentro do autômato, e deixa uma entrada glitch no Diário. Sem que o Gus perceba, a Matriz Ortodôntica grava o sussurro desde o Dia 1; ele só descobre ao revisar os registros, depois que a Linda o reconhece. Ato 1 começa. | Mapa 1 + Mapa 4 + manuscrito tutorial. |
 | 61 | Dia ~7 | **B.2, Recrutamento companion #1** | Cauã recrutado no fim da missão solo de abertura ("O Mistério dos Aparatos"): companion #1 fixo. | Mapa 4 (Dutos Infernais). |
 | 62 | Dia ~30-50 | **B.3, Shō (承): Desenvolvimento (arcos companion 1-3)** | Três arcos completos. Knowledge cresce ~30%. Cidade visivelmente esfria. | Mapas dos 3 settings escolhidos. |
-| 63 | Dia ~60-90 | **B.4, Foreshadow Dante dispara** | Após 3 recrutamentos completos (~60%; o retorno do Cauã não conta). | Mapa 6 + Mapa cross. |
+| 63 | Dia ~60-90 | **B.4, Foreshadow Dante dispara** | Três recrutamentos depois da entrada do Dante ou o fim do último arco do Ato 2, o que vier primeiro (o retorno do Cauã não conta). | Mapa 6 + Mapa cross. |
 | 64 | Dia ~100-130 | **B.5, Ten (転): Reviravolta (arcos companion 4-6)** | Três arcos restantes. Knowledge ~70%. Ao fim deste beat, os encontros 1 e 2 do Patch-Zero Canal 3 já aconteceram nos arcos Bento e Jaci, na ordem em que o jogador os fez. Catedral Menor de Atelaiá contaminada novamente; Bento enfrenta o eco dos mestres pró-Sterling mortos em -0.5. | Mapas restantes. |
 | 65 | Dia ~135 | **B.6, Catalyst Dante (reveal traidor ato 3 entrada)** | Convergência companions. Dante reveal + mini-boss. Stats Gus degradados. | Mapa 6 (oficina Alencar, confronto). |
 | 66 | Dia ~140 | **B.7, Ketsu (結): Conclusão Fase 1 climax (Rede Distribuída Sterling)** | Boss Sterling Fase 1. Patch-Zero Canal 3 encontro 3. | Mapa 1 (Cúpula Sterling). |
@@ -681,4 +681,4 @@ Cada wound canônico de companion = entry timeline + entry de ficha ([[entries-f
 
 ---
 
-**Última revisão:** 2026-12-25: na entrada 42, a causa real do surto de -8 se revela no nível Ouro de Knowledge, que não é o final, pela aceitação antecipada do líder de 25/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H Tipo 4. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: na entrada 42, a causa real do surto de -8 se revela no nível Ouro de Knowledge, que não é o final, e, na entrada 63, o alarme do Dante dispara três recrutamentos depois da entrada dele ou no fim do último arco do Ato 2, o que vier primeiro, pela aceitação antecipada do líder de 25/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H Tipo 4. Atualizações exigem aprovação do criador supremo.
