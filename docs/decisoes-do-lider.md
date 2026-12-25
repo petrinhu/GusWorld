@@ -5168,3 +5168,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Como achar os Mestres:** pistas no mundo (boato, emblema na porta, sinal do campo) e ajuda pedida em três degraus (área, marco, porta), que nunca toca o enigma.
 - **Nome do evento (verbatim):** "Depende, Transbordamento é termo oficial, estilhaçamento termo popular do dia a dia do povo. Conserte nos documentos onde precisar apenas."
 - **Ordem (verbatim):** "verificar o que não está ainda com momento específico no jogo e vamos discutir. Use agente bigtech adequado com modelo e effort na sua melhor indicação para isso. Gere documento e a discussao entra na linha do tempo do gameplay. Podemos criar capítulos novos ou subcapítulos para organizar melhor. Resolver logo é melhor que ter decepção de não encontrar uma lore tão boa no jogo. LEmbre: ele deve ser longo, sem estimativa de tempo de gameplay ainda, inclusive. Lei: não tente simplificar o gameplay. Quanto mais desafios aliados à diversão, melhor. Pesquise também tecnicas de deixar um jogo desse tipo atrativo agradável e uma gameplay que faça o jogador querer sempre mais. Não quero dica de publicidade e divulgaçao externa, apenas aspectos tecnicos que façam isso no jogo. Se tiver duvidas e sugestoes diga"
+
+## 2026-12-25 18:34 -0300, livros, lore secreto, lore novo e linha do tempo
+
+- **Lore que só está nos livros:** fatos e personagens aparecem no jogo; o texto do livro não precisa ir inteiro.
+- **Lore secreto (verbatim):** "parte cifrada, mas você vive esquecendo de olhar lá quando lança agentes e faz besteira e partes bem importantes vivem lá".
+- **Lore novo:** já nasce com ato, lugar e gatilho anotados.
+- **Ordem do trabalho:** lore antes da linha do tempo; a nova revisão continua esperando autorização.
