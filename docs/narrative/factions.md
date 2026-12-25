@@ -419,7 +419,7 @@ Cor institucional: verde-ciano biolúmen + marrom-húmus + branco-fungo.
 - **-8**: Surto silencioso. **Lia e Solano Vanderbist** + **Mestre Loanis Penãoso** + 2 outros não nomeados morrem. Jaci órfã. Mariana assume guarda.
 - **-2 a -1**: Mariana percebe sinais Selve. Suspeita Sterling. Não consegue provar; mantém vigilância.
 - **-0.02 (1 semana antes do jogo)**: Mariana envia a GusWorld City o mensageiro que decidira mandar três meses antes, alertando Ordem Recursiva.
-- **Ano 0 (durante jogo)**: Surto causado por escape Patch-Zero. Arco Jaci. Vilarejo salvo; das sementes-relíquia roubadas, quantas voltam depende do final: nenhuma no Bronze, cerca de 60% na Prata, pela sidequest pós-recrutamento na base Sterling abandonada, e todas no Ouro, inclusive os 40% que o vilarejo já dava por perdidos para sempre.
+- **Ano 0 (durante jogo)**: Surto causado por escape Patch-Zero. Arco Jaci. Vilarejo salvo; das sementes-relíquia roubadas, quantas voltam depende do final: nenhuma no Bronze, onde as que a sidequest recupera se perdem depois, no desfecho, cerca de 60% na Prata, pela sidequest pós-recrutamento na base Sterling abandonada, e todas no Ouro, inclusive os 40% que o vilarejo já dava por perdidos para sempre.
 
 ### Não fazer
 
@@ -745,4 +745,4 @@ Cauã não vem de facção formal porque os Dutos Infernais funcionam como **com
 
 ---
 
-**Última revisão:** 2026-12-23: a música da Noite Calada soa sem voz humana, com a linha da Linda no teremim do tema dela (Underground do Silêncio, Tradições internas), pelas decisões de som do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-24: no Bronze, as sementes-relíquia que a sidequest recupera se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4, eventos históricos). Revisão anterior: 2026-12-23: a música da Noite Calada soa sem voz humana, com a linha da Linda no teremim do tema dela (Underground do Silêncio, Tradições internas), pelas decisões de som do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.

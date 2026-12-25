@@ -111,7 +111,7 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 **Estado do mundo:**
 - Polis-Vermelha não consegue recuperação (espelho ativo).
 - Cidades-Gêmeas demoram a estabilizar, e mais ainda se o player não alertou no branching #4.
-- Vilarejo do Pelicano Branco perde 100% das sementes-relíquia (F063 não pago).
+- Vilarejo do Pelicano Branco perde 100% das sementes-relíquia (F063 não pago), inclusive as recuperadas na missão do Ato 2, que se perdem no desfecho (decisão do líder de 24/12/2026).
 - Cena final: Gus na bancada, soldando. Mãe entra com chá. Janela: holografia Sterling apagou, mas neon ainda fraco. Sem som de pássaro mecânico Catedrais.
 - Diário entry final F104 ("sinal anômalo detectado em [cidade-irmã]") toca em pulsação intensa.
 
@@ -455,4 +455,4 @@ Aplicáveis a sistemas Knowledge:
 
 ---
 
-**Última revisão:** 2026-12-24. A saída leste abre sempre e o gate negativo só fecha as outras (§4.1), o Ouro não depende do ramo do Dante e a morte do Sterling fica ambígua (§4.3), pelas decisões do líder de 24/12/2026; o Patch-Zero em laboratório controlado no Prata (§4.2), pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo, e no Ouro a selagem reforçada de `characters/patch-zero.md` (§4.3). Revisão anterior: 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).
+**Última revisão:** 2026-12-24. A saída leste abre sempre e o gate negativo só fecha as outras (§4.1), o Ouro não depende do ramo do Dante e a morte do Sterling fica ambígua (§4.3), pelas decisões do líder de 24/12/2026; o Patch-Zero em laboratório controlado no Prata (§4.2), pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo, e no Ouro a selagem reforçada de `characters/patch-zero.md` (§4.3); no Bronze, as sementes recuperadas na missão do Ato 2 se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4.1). Revisão anterior: 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).
