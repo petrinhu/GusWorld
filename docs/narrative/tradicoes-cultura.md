@@ -10,7 +10,7 @@
 
 ## Calendário in-world detalhado
 
-GusWorld usa calendário solar de **12 meses, 30-31 dias**, herdado intacto da Era 2. Estações: primavera (set-nov), verão (de dezembro ao equinócio de março), outono (do equinócio de março ao fim de maio), inverno (jun-ago). Hemisfério sul (importa pra clima das festividades).
+GusWorld usa calendário solar de **12 meses, 30-31 dias**, herdado intacto da Era 2. Estações, que mudam nos equinócios e solstícios: primavera (do equinócio de setembro ao solstício de dezembro), verão (do solstício de dezembro ao equinócio de março), outono (do equinócio de 21 de março ao solstício de 22 de junho), inverno (do solstício de junho ao equinócio de setembro). Hemisfério sul (importa pra clima das festividades).
 
 ### Festividades canônicas (5 maiores)
 
@@ -428,4 +428,4 @@ Nenhum grupo proselitiza ofensivamente. Conflito ideológico é técnico/políti
 
 ---
 
-**Última revisão:** 2026-12-25: as estações do hemisfério sul, com o outono a partir do equinócio de março, e o 13 de março no fim do verão, pela decisão do líder de 25/12/2026 sobre a estação (Calendário in-world detalhado); o Dia do Tomo é em 13 de março, com a atividade jogável mantida, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo (tabela das festividades e §2); a Festa da Compilação cai no fim do Ato 2, 21 dias antes do equinócio, pela aceitação antecipada do líder de 25/12/2026 (§1, No jogo). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: as estações do hemisfério sul, as quatro mudando nos equinócios e solstícios, e o 13 de março no fim do verão, pelas decisões do líder de 25/12/2026 sobre as estações (Calendário in-world detalhado); o Dia do Tomo é em 13 de março, com a atividade jogável mantida, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo (tabela das festividades e §2); a Festa da Compilação cai no fim do Ato 2, 21 dias antes do equinócio, pela aceitação antecipada do líder de 25/12/2026 (§1, No jogo). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.

@@ -432,7 +432,7 @@ Trabalho começa cedo. Lojas físicas dividem espaço com terminais Sterling. Cr
 
 ### 11.2 Calendário e festividades
 
-- **Festa da Compilação** (anual, primavera): comemoração da primeira linha C-Arcane compilada com sucesso há 150 anos. Sterling Corp comprou o evento e usa pra propaganda.
+- **Festa da Compilação** (anual, fim do inverno): comemoração da primeira linha C-Arcane compilada com sucesso há 150 anos. Sterling Corp comprou o evento e usa pra propaganda.
 - **Dia do Tomo** (verão): homenagem coletiva à Pilha Sobrecarregada. Pessoas trocam soluções técnicas em praça pública. Mantida pela comunidade.
 - **Vigília Neo-Sylvania** (outono, no equinócio): Ordem Recursiva abre as catedrais ao público uma noite por ano. Multidões silenciosas observam relojoaria antiga funcionar.
 
@@ -602,7 +602,7 @@ Personagens secundários canônicos com peso narrativo no arco principal ou side
 
 ### Calendário in-world
 
-12 meses de 30-31 dias. Estações: primavera (set-nov), verão (de dezembro ao equinócio de março), outono (do equinócio de março ao fim de maio), inverno (jun-ago). Hemisfério sul.
+12 meses de 30-31 dias. Estações, que mudam nos equinócios e solstícios: primavera (do equinócio de setembro ao solstício de dezembro), verão (do solstício de dezembro ao equinócio de março), outono (do equinócio de 21 de março ao solstício de 22 de junho), inverno (do solstício de junho ao equinócio de setembro). Hemisfério sul.
 
 ### Costumes universais
 
@@ -637,4 +637,4 @@ Cumprimentos variam por setting (Cidade: "Compila bem"; Catedrais: "A engrenagem
 
 ---
 
-**Última revisão:** 2026-12-25: as estações do hemisfério sul, com o outono a partir do equinócio de março, e o 13 de março no fim do verão, pela decisão do líder de 25/12/2026 sobre a estação (§15, Calendário in-world); o Dia do Tomo em 13 de março, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo (§15); a primeira volta do pai do Gus às claras, em outubro, mostrada só no Retorno pós-clímax, pela decisão do líder de 25/12/2026 sobre o Pyotor (§14); a causa real do surto de -8 e a da morte do Davi se revelam no nível Ouro de Knowledge, que não é o final, pela aceitação antecipada do líder de 25/12/2026 (§13). Revisão anterior: 2026-12-24: até outubro o pai do Gus faz só visitas discretas, e outubro é a primeira volta dele às claras, pela decisão do líder de 24/12/2026 (§14). Revisão anterior: 2026-12-23: o canal 2 de Patch-Zero (§8.3) segue a decisão do líder de 23/12/2026, sem voz humana no jogo; e, pelas decisões de história do mesmo dia, o clímax em duas lutas na Cúpula, a data oficial do achado do Patch-Zero, o laudo único do Davi, os dois aliados do Velhusto, o sumiço do Bartolo, a família Vance, o Brunus e o Seu Bertoldo. Revisão anterior: 2026-05-15. Lore-bible canônica (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: as estações do hemisfério sul, as quatro mudando nos equinócios e solstícios, com o 13 de março no fim do verão e a Festa da Compilação no fim do inverno, pelas decisões do líder de 25/12/2026 sobre as estações (§11.2; §15, Calendário in-world); o Dia do Tomo em 13 de março, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo (§15); a primeira volta do pai do Gus às claras, em outubro, mostrada só no Retorno pós-clímax, pela decisão do líder de 25/12/2026 sobre o Pyotor (§14); a causa real do surto de -8 e a da morte do Davi se revelam no nível Ouro de Knowledge, que não é o final, pela aceitação antecipada do líder de 25/12/2026 (§13). Revisão anterior: 2026-12-24: até outubro o pai do Gus faz só visitas discretas, e outubro é a primeira volta dele às claras, pela decisão do líder de 24/12/2026 (§14). Revisão anterior: 2026-12-23: o canal 2 de Patch-Zero (§8.3) segue a decisão do líder de 23/12/2026, sem voz humana no jogo; e, pelas decisões de história do mesmo dia, o clímax em duas lutas na Cúpula, a data oficial do achado do Patch-Zero, o laudo único do Davi, os dois aliados do Velhusto, o sumiço do Bartolo, a família Vance, o Brunus e o Seu Bertoldo. Revisão anterior: 2026-05-15. Lore-bible canônica (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
