@@ -1,0 +1,568 @@
+# Caminho do jogador: índice do percurso
+
+> **Leitor principal:** uma sessão de IA que precisa saber depressa o que acontece na história, em que ordem, onde os caminhos se separam e voltam, e onde está a referência completa.
+> **O que é:** índice denso do percurso do jogador, sem canon novo. Não substitui `docs/narrative/timeline.md` (cronologia do mundo) nem `docs/narrative/arco-principal.md` (espinha da história) e não repete a prosa deles.
+> **Precedência:** `docs/decisoes-do-lider.md` vence tudo; o documento de referência citado em cada nó vence este índice. Onde fontes divergem, o caso fica em §7, sem resolução.
+> **Quando atualizar:** a cada entrada nova de `docs/decisoes-do-lider.md` ou edição de documento de referência que mude ordem, condição de entrada, ramo ou final; ao fechar um item de §6 ou de §7, retire-o daqui e aponte a decisão. Os IDs são estáveis: não renumere; nó novo entre dois existentes ganha sufixo de letra.
+> **Estado:** conferido contra as fontes em 25/12/2026, com as entradas de 24 e 25/12/2026 de `docs/decisoes-do-lider.md`.
+> **Uso:** fonte da página HTML da linha do tempo que o líder guarda fora do repositório (`docs/decisoes-do-lider.md`, entrada de 25/12/2026 01:15).
+> **Fontes conferidas:** `docs/narrative/arco-principal.md`, `docs/narrative/timeline.md`, `docs/narrative/diary/knowledge-gates.md`, `docs/design/gus-abertura.md`, as fichas de `docs/narrative/characters/` (Cauã, Iara, Bento, Linda, Dante, Jaci, Patch-Zero, Sterling, Brunus, Bertoldo), `docs/narrative/deep/characters/dante-grid.md`, `docs/narrative/deep/dragon-victory-deep.md`, `docs/narrative/environments/` (06, 07, 08 e o índice), `docs/narrative/factions.md`, `sinopse.md`, `docs/narrative/foreshadowing.md`, `docs/design/mecanicas/modos-morte.md`, `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md`, `docs/design/dungeons/subsolo-vance-disco-de-ouro.md`.
+> **Leis que governam este texto:** GW-13 (contradição se registra, não se resolve), GW-24, GW-29, GW-37 (nenhuma fala nova do Gus), GW-38, L-32, L-76.
+
+---
+
+## 1. Como ler
+
+- **IDs:** `CJ1.xx` Ato 1; `CJ2.xx` Ato 2; `CJX.xx` transversais, que disparam por condição e não por posição; `CJ3.xx` Ato 3; `CJF.xx` finais; `CJP.x` pós-créditos; `V-NOME` variável de ramo; `CJ-AB#` item em aberto; `CJ-CO#` contradição.
+- **Campos de cada nó, nesta ordem:** Entrada; Posição (só quando a ordem não está decidida); Acontece; Variáveis (só quando o nó lê ou grava uma); Próximos; Ref.
+- **Ponteiro:** caminho a partir da raiz do repositório, `§` e o título exato da seção entre aspas. Título com travessão, crase ou negrito é citado pelo número. Decisão do líder é citada como "entrada de DD/MM/AAAA HH:MM" de `docs/decisoes-do-lider.md`.
+- **Sem fala:** diálogo, bilhete e frases internas ficam só nos documentos de referência.
+- **Tronco, em ordem:** CJ1.01 a CJ1.09; CJ2.00; CJ2.HUB com os seis slots; CJ2.99; CJ3.01; um entre CJ3.02a, CJ3.02b e CJ3.02c; CJ3.03 a CJ3.05 (posição em CJ-AB7); CJ3.06; CJ3.07; CJ3.08 e CJ3.09 só na redenção com sucesso; CJ3.10 a CJ3.15; um entre CJF.BR, CJF.PR e CJF.OU, com CJF.00 em todos; CJP.1 a CJP.3. CJ3.16 só na captura e na redenção com falha.
+
+---
+
+## 2. Variáveis que criam ramos
+
+| ID | Escolha ou estado | Onde | Valores | O que muda | Junta de novo em | Ref |
+|---|---|---|---|---|---|---|
+| V-ORDEM | ordem dos seis slots do Ato 2 (ponto #1) | CJ2.HUB | qualquer ordem dos seis; o Cauã já é o Companion #1 | qual arco tem o 1º e o 2º encontro do canal 3 (Bento ou Jaci); quando dispara CJX.02; se o jogador reconhece a voz do Sterling no arco Bento (só quem já fez CJ2.IAR) | CJ2.99 | `docs/narrative/arco-principal.md` § "Branching foldback: 5 pontos" |
+| V-IARA | confrontar o holograma do Sterling ou sair em silêncio (ponto #2) | CJ2.IAR, Ten | confrontar; sair em silêncio | 1 ou 2 falas no arco seguinte e uma flag no Diário | Ketsu do arco Iara | `docs/narrative/arco-principal.md` § "Branching foldback: 5 pontos" |
+| V-ASMO | aceitar o Asmódico como linguagem secundária do Gus (ponto #3) | CJ2.BEN, Sho | aceitar (3 tokens novos); rejeitar (bônus de mestria) | diferença mecânica permanente | logo em seguida | `docs/narrative/arco-principal.md` § "Branching foldback: 5 pontos" |
+| V-PZ1 | resposta à trégua falsa do Patch-Zero | CJ2.BEN, Ketsu | aceitar; recusar; negociar | aceitar: a catedral fica mais suja e o Gus perde um token temporário; recusar: luta local mais difícil e um token novo; negociar: 2 ou 3 trocas, com resposta metade mentira | Ketsu do arco Bento | `docs/narrative/characters/patch-zero.md` § "Proposta 1: Trégua falsa (arco Bento; 1º ou 2º encontro, conforme a ordem dos arcos)" |
+| V-PZ2 | resposta à provocação do Patch-Zero ao Gus | arco Jaci (encontro exato em CJ-AB16) | aceitar; recusar; silenciar | aceitar: perde 2% na próxima entrada do Sterling; recusar: luta e bônus no diálogo final com o Sterling (CJ3.12); silenciar: entrada sussurrante no Diário depois | arco Jaci | `docs/narrative/characters/patch-zero.md` § "Proposta 2: Provocação filosófica (arco Jaci; 1º ou 2º encontro, conforme a ordem dos arcos; a fala ao Gus vem no encontro seguinte ao primeiro do arco)" |
+| V-ALERTA | alertar as Cidades-Gêmeas ou manter sigilo (ponto #4) | CJ2.LIN, Ten | alertar; sigilo | texto da crise da Linda; aliança do Underground com o Gus e as Cidades-Gêmeas ou só com o Gus; alertar destrava o DD-011 (Knowledge); velocidade das Cidades-Gêmeas no Bronze e na Prata; quando abre a sub-quest da Otília | crise e defesa da Zona, nos dois ramos | `docs/narrative/characters/linda-siren.md` § "Mini-quest pós-recrutamento (crise + reflexão)"; `docs/narrative/factions.md` § "Cidades-Gêmeas Underground (contato remoto)" |
+| V-VINIL | a Mara Bento entrega ao Gus um dos três pedaços do vinil | Zona do Silêncio; momento sem dado | entregou (com Knowledge alta e tom respeitoso); não entregou | no Ouro, na cena 3 do epílogo, o Gus devolve o pedaço | não ramifica a história | `docs/narrative/environments/07-zona-do-silencio.md` § "Mara Bento (28), operadora de rádio analógica, sub-célula norte" |
+| V-HILARIO | levar ao Hilário uma prova contra o Dante | Periferia, sub-quest opcional | feita; não feita | testemunho útil na redenção forçada (V-DANTE) | CJ3.01 | `docs/narrative/environments/06-periferia.md` § "Mestre Hilário Murch, 64, técnico C-Arcane veterano cético" |
+| V-BUNKER | ir com o Dante ao bunker da FIR | CJ2.DAN, depois do recrutamento | vai; não vai | sem dado (CJ-AB20) | fim da mini-quest | `docs/narrative/characters/dante-grid.md` § "Mini-quest pós-recrutamento (crise + reflexão)" |
+| V-DANTE | destino do Dante (ponto #5) | CJ3.01, depois do mini-boss | capturar; redenção com sucesso (rara, pede Knowledge alta); redenção com falha | sucesso: aliado até a Caverna, que vem antes da luta 1 (CJ3.08), e única porta do Dragon Victory; captura e falha: Caverna só depois do clímax (CJ3.16); captura: dado como morto em custódia e ritual do Bento sem o corpo | tronco do Ato 3; o sucesso volta ao tronco em CJ3.10 | `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante" |
+| V-ALMAGRE | contar ou calar a notícia ao Almagre | depois de CJ3.01 e antes da Caverna; ponto exato em CJ-AB8 | contar; calar | contar: cena do Almagre (CJ3.04) e, depois dos três dias, uma semana de sumiço; calar: nem cena nem semana; os três dias (CJ3.05) acontecem sempre | antes da Caverna | `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 25/12/2026 00:20 e 02:35 |
+| V-PERDAO | perdoar ou rejeitar o Dante | CJ3.09, logo depois da Caverna, só na redenção com sucesso | perdoar; rejeitar; uma vez, sem volta | perdoar: Dragon Victory na luta 1 e, no Ouro, a Oficina Alencar reaberta com o Almagre; rejeitar: o dragão olha e não vem, e no Ouro o Almagre aparece no F128 sem voltar à oficina | CJ3.10 | `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; `docs/narrative/deep/dragon-victory-deep.md` § "§1. Codinome e linhagem" |
+| V-JANELA | resposta à negociação do Patch-Zero (F099) | CJ3.12, fim da Rede Distribuída | aceitar; recusar; negociar (terceira resposta, só com Knowledge alta) | aceitar: o Sterling cai mais rápido, a janela fica aberta e fica a dúvida sobre a restauração; recusar: luta mais difícil e a janela fecha; negociar: destrava o quebra-cabeça de compilação reversa do Locke Core | dentro da luta 1 | `docs/narrative/characters/patch-zero.md` § "Proposta 3: Negociação aparente (3º encontro, luta do Sterling na Cúpula, fim da Rede Distribuída)" |
+| V-DIF | dificuldade | criação do save; depois só pode baixar; no Hardcore não muda | Fácil; Médio (padrão); Difícil; Hardcore (destravado ao terminar no Difícil) | o que a retomada de CJ3.13 restaura: tudo no Fácil, só a vida no Médio, nada no Difícil e no Hardcore; a oferta do Fácil não vale nas duas lutas finais (C-06) | não ramifica a história | `docs/design/mecanicas/modos-morte.md` § "§1. Os 4 modos (recap do canon fechado)"; `docs/narrative/arco-principal.md` § "Etapa 6: A revelação e a arena que vira floresta" |
+| V-GRUPO | os quatro companheiros da última luta | CJ3.14 | quatro companheiros da party | sem dado além da composição (CJ-AB19) | CJ3.15 | `docs/narrative/arco-principal.md` § "Etapa 7: Cúpula, luta 2, Patch-Zero (chão de floresta)" |
+| V-KNOW | Knowledge total, só em porcentagem; 100% é tudo que existe para descobrir | acumula o jogo inteiro; lida em CJ3.15 | abaixo de 50%; 50% ou mais; 75% ou mais | abre as saídas: leste sempre, norte com 50%, oeste com 75% e V-PADRAO; sem trava por categoria | CJ3.15 | `docs/narrative/diary/knowledge-gates.md` § "4. Gates dos 3 endings"; entradas de 24/12/2026 22:30 e 25/12/2026 00:05 |
+| V-PADRAO | o padrão da saída oeste | CJ3.15, na borda da saída oeste | resolvido pelo jogador; não resolvido | a saída oeste só abre com 75% e o padrão; o jogo nunca aponta a resposta (GW-38) | CJ3.15 | `docs/narrative/environments/08-selve-profunda.md` § "7. Ganchos mecânicos" |
+| V-SAIDA | saída escolhida, andando | CJ3.15 | leste (Bronze); norte (Prata); oeste (Ouro), entre as abertas | decide o final, e a selagem do Patch-Zero acompanha a saída | CJF.00 e CJP.1, em todos os finais | `docs/narrative/arco-principal.md` § "Endings: três variações knowledge-gated"; `docs/narrative/characters/patch-zero.md` § "Resultado por saída" |
+
+Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, V-PERDAO, V-ALERTA, V-VINIL, V-KNOW, V-PADRAO e V-SAIDA (§5).
+
+---
+
+## 3. Nós do percurso
+
+### Ato 1 (CJ1)
+
+#### CJ1.01 Quarto do Gus: tutorial doméstico
+
+- **Entrada:** início do jogo.
+- **Acontece:** no apartamento Vance, o Gus refina o software do Tavus-Drive na mesa pequena do quarto e aprende os verbos scan e compilação nos próprios objetos, sem combate. O cenário planta um objeto antigo do Brunus.
+- **Próximos:** CJ1.02.
+- **Ref:** `docs/narrative/arco-principal.md` § "Setup"; `docs/design/gus-abertura.md` § "2. Beat 1: Tutorial (dia comum)"; entrada de 25/12/2026 01:00 (as duas bancadas).
+
+#### CJ1.02 Sumiço do Brunus
+
+- **Entrada:** CJ1.01.
+- **Acontece:** o Gus vai à botica-laboratório do Brunus e a acha vazia, com sinais de partida apressada e sem violência (catalyst).
+- **Próximos:** CJ1.03.
+- **Ref:** `docs/narrative/arco-principal.md` § "Setup"; `docs/design/gus-abertura.md` § "3. Beat 2: A interrupção (sumiço)".
+
+#### CJ1.03 Investigação na botica
+
+- **Entrada:** CJ1.02.
+- **Acontece:** o Gus investiga por lógica, com o scan, e acha um recado pessoal endereçado a ele.
+- **Próximos:** CJ1.04.
+- **Ref:** `docs/design/gus-abertura.md` § "4. Beat 3: A investigação".
+
+#### CJ1.04 Gancho velado
+
+- **Entrada:** CJ1.03.
+- **Acontece:** o recado planta, sem nomear, a força antiga que persegue quem sabe demais.
+- **Próximos:** CJ1.05.
+- **Ref:** `docs/design/gus-abertura.md` § "5. Beat 4: O gancho velado".
+
+#### CJ1.05 Fecho da abertura
+
+- **Entrada:** CJ1.04.
+- **Acontece:** o Gus decide sair para investigar, sem trava dura. Há um beat curto e opcional com a Gargi, que pede que ele não vá, por cuidado com o Brunus.
+- **Próximos:** CJ1.06.
+- **Ref:** `docs/design/gus-abertura.md` § "6. Beat 5: O fecho (enxuto)"; `docs/narrative/arco-principal.md` § "Setup".
+
+#### CJ1.06 Distritos Inferiores: os aparatos
+
+- **Entrada:** CJ1.05; o Gus desce pela escada do Edifício Vance, com a volta sempre aberta.
+- **Acontece:** os aparatos dos vizinhos agem como possuídos; scan e triangulação levam ao fragmento antigo que a catadora Doralice espalhou, e conter o caco não para o defeito, porque a fonte transmite de baixo.
+- **Próximos:** CJ1.07.
+- **Ref:** `docs/design/gus-abertura.md` § "13.3. Espinha da missão (7 passos)" (passos 1 a 5) e §13.4.
+
+#### CJ1.07 Dutos Infernais: a fonte
+
+- **Entrada:** CJ1.06; descida pela boca dos Dutos no Pátio de Sucata.
+- **Acontece:** nos níveis de cima, um aparato da Era 1 ainda ligado num pilar menor; dentro dele, um ruído sem nome, primeiro sinal do Patch-Zero.
+- **Próximos:** CJ1.08.
+- **Ref:** `docs/design/gus-abertura.md` § "13.3. Espinha da missão (7 passos)" (passo 6).
+
+#### CJ1.08 Cauã hostil e o puzzle a dois
+
+- **Entrada:** CJ1.07.
+- **Acontece:** o Cauã acha que o Gus causou o defeito, e os dois se atritam; depois desligam o aparato juntos, num puzzle de três sub-circuitos em que o Gus lê e o Cauã é a corrente.
+- **Próximos:** CJ1.09.
+- **Ref:** `docs/narrative/characters/caua-volt.md` § "Fase 1: recrutamento na abertura (Distritos Inferiores → Dutos Infernais)"; `docs/design/gus-abertura.md` § "13.5. O puzzle-clímax: roteamento de energia (Gus + Cauã)" e § "13.6. Introdução do Cauã (rivais → amigos)".
+
+#### CJ1.09 Primeiro combate e entrada do Cauã
+
+- **Entrada:** CJ1.08.
+- **Acontece:** na saída, um autômato corrompido bloqueia um corredor, e o primeiro combate do jogo é cooperativo, Gus e Cauã. O Cauã entra na party como Companion #1 e reage mal à Subestação 7, sem explicar; o Ato 1 fecha.
+- **Próximos:** CJ2.00.
+- **Ref:** `docs/design/gus-abertura.md` § "13.3. Espinha da missão (7 passos)" (passo 8); `docs/narrative/characters/caua-volt.md` § "Fase 1: recrutamento na abertura (Distritos Inferiores → Dutos Infernais)"; `docs/narrative/arco-principal.md` § "Setup".
+
+### Ato 2 (CJ2)
+
+#### CJ2.00 O bilhete na cerca
+
+- **Entrada:** CJ1.09, ao sair pela boca dos Dutos.
+- **Acontece:** preso na cerca do Pátio de Sucata, um envelope com o nome do Gus e só o selo da Sterling Corp: o vilão declara o Gus alvo pessoal, e o Cauã reage calado. O texto do bilhete é verbatim do líder e fica só no documento de referência.
+- **Próximos:** CJ2.HUB.
+- **Ref:** `docs/narrative/arco-principal.md` § "Estrutura de três atos (visão alto nível)"; entrada de 24/12/2026 21:06.
+
+#### CJ2.HUB Ordem livre dos seis slots
+
+- **Entrada:** CJ2.00.
+- **Acontece:** o jogador faz, na ordem que quiser, o retorno do Cauã e os cinco recrutamentos (Iara, Bento, Linda, Dante, Jaci); cada slot segue Ki, Sho, Ten e Ketsu e deixa uma perda sem volta. Os transversais CJX.01 a CJX.06 disparam por condição durante o hub.
+- **Variáveis:** V-ORDEM.
+- **Próximos:** CJ2.CAU, CJ2.IAR, CJ2.BEN, CJ2.LIN, CJ2.DAN e CJ2.JAC, em qualquer ordem; no fim do Ato 2, CJ2.99.
+- **Ref:** `docs/narrative/arco-principal.md` § "Estrutura de cada slot companion (Kishōtenketsu interno)" e § "Branching foldback: 5 pontos".
+
+#### CJ2.CAU Retorno do Cauã aos Dutos
+
+- **Entrada:** CJ2.HUB; não é recrutamento e não conta para o alarme do Dante (CJX.02).
+- **Acontece:** disputa dos runners, a turma paciente do Cauã contra a radical, e laboratório da FIR que estuda a Matriz Ortodôntica do Gus; nos destroços da Subestação 7 o Cauã conta do irmão, e no clímax do arco recusa a liderança que o agitador anônimo da Sterling oferece. Perda: o Calixto morre no ataque da turma radical, e quem sobrou vai embora dos túneis.
+- **Próximos:** CJ2.HUB.
+- **Ref:** `docs/narrative/arco-principal.md` § "Retorno de aprofundamento do Cauã (Dutos Infernais)"; `docs/narrative/characters/caua-volt.md` § "Mini-quest posterior (crise + reflexão)"; entrada de 25/12/2026 01:40.
+
+#### CJ2.IAR Arco Iara (Setor Mirage)
+
+- **Entrada:** CJ2.HUB.
+- **Acontece:** a Iara sabota o festival do Cult Mirage patrocinado pela Sterling; no Ten, nas Catacumbas, o Sterling aparece por holograma, a primeira vez que o jogador vê o rosto dele. Depois do recrutamento, a ala artista é libertada, a Adila desce do palco silenciada e há um encontro opcional do canal 3 com a Iara, que recusa (F127); perda: o Sérgio volta da reorientação mudado.
+- **Variáveis:** V-IARA.
+- **Próximos:** CJ2.HUB.
+- **Ref:** `docs/narrative/arco-principal.md` § "Arco Iara (Setor Mirage)"; `docs/narrative/characters/iara-lumen.md` § "Mini-quest pós-recrutamento (crise + reflexão)"; `docs/narrative/characters/patch-zero.md` § "Proposta 4: Cooptação técnica de Iara (arco Iara, mini-quest pós-recrutamento, opcional, F127)".
+
+#### CJ2.BEN Arco Bento (Catedrais de Neo-Sylvania)
+
+- **Entrada:** CJ2.HUB.
+- **Acontece:** a Ordem Recursiva racha sobre a parceria com a Sterling; no Ten vêm o eco dos mestres mortos na Catedral Menor de Atelaiá e a voz do Sterling por terminal, e no Ketsu o encontro do canal 3, que é o 1º ou o 2º conforme a ordem entre Bento e Jaci. Depois do recrutamento, a corrida à catedral perdida contra a expedição da Sterling; perda: a catedral é lacrada.
+- **Variáveis:** V-ASMO (Sho); V-PZ1 (Ketsu).
+- **Próximos:** CJ2.HUB.
+- **Ref:** `docs/narrative/arco-principal.md` § "Arco Bento (Catedrais de Neo-Sylvania)"; `docs/narrative/characters/bento-requiem.md` § "Mini-quest pós-recrutamento (crise + reflexão)"; `docs/narrative/characters/patch-zero.md` § "Proposta 1: Trégua falsa (arco Bento; 1º ou 2º encontro, conforme a ordem dos arcos)".
+
+#### CJ2.LIN Arco Linda (Zona do Silêncio)
+
+- **Entrada:** CJ2.HUB.
+- **Acontece:** a mensagem cifrada das Cidades-Gêmeas revela que o protocolo de reabsorção da Sterling espalharia o surto, e no Ten vem o ponto #4. Nos dois ramos seguem a crise da Linda, a defesa da Zona e o treino com o Cauã que destrava o Eco do Cânion; perda: a fita da cidade caída se apaga.
+- **Variáveis:** V-ALERTA (Ten); V-VINIL (na Zona, com a Mara Bento; momento sem dado).
+- **Próximos:** CJ2.HUB; a antena do protocolo é a Tetra-Torre (CJ2.99).
+- **Ref:** `docs/narrative/arco-principal.md` § "Arco Linda (Zona do Silêncio)"; `docs/narrative/characters/linda-siren.md` § "Mini-quest pós-recrutamento (crise + reflexão)".
+
+#### CJ2.DAN Arco Dante (Periferia Industrial)
+
+- **Entrada:** CJ2.HUB.
+- **Acontece:** na emboscada da FIR que o Vorto encena, uma peça do aparelho do Gus se quebra de propósito e o Dante a conserta de graça; essa manutenção começa a instalar o rootkit, e a telemetria do Gus começa a ser espelhada para a Sterling sem o jogador saber. Depois do recrutamento, o Dante vai ao bunker da FIR, e o Gus pode ir junto; perda: a peça do aparelho que a Edilma, mãe do Dante, soldou.
+- **Variáveis:** V-BUNKER; V-HILARIO (sub-quest da Periferia, lida em CJ3.01).
+- **Próximos:** CJ2.HUB; a entrada do Dante abre a contagem de CJX.02.
+- **Ref:** `docs/narrative/arco-principal.md` § "Arco Dante (Periferia Industrial): arco do traidor"; `docs/narrative/characters/dante-grid.md` § "Hero's Journey mini (subvertida)" e § "Mini-quest pós-recrutamento (crise + reflexão)"; entrada de 25/12/2026 02:35.
+
+#### CJ2.JAC Arco Jaci (vilarejo do Pelicano Branco)
+
+- **Entrada:** CJ2.HUB.
+- **Acontece:** a Jaci precisa de antídoto para um surto que a Sterling causou e escondeu; no Ten, no encontro do canal 3 (o 1º ou o 2º), o Patch-Zero propõe à Jaci parar o surto em troca de passar pelo vilarejo, e ela recusa. Perda: o antídoto chega tarde para um ancião; depois do recrutamento, parte das sementes roubadas é recuperada numa base abandonada da Sterling (quantas ficam depende do final), e no capítulo dela a Jaci descobre que o médico que salvou o olho dela é o pai do Gus.
+- **Variáveis:** V-PZ2.
+- **Próximos:** CJ2.HUB.
+- **Ref:** `docs/narrative/arco-principal.md` § "Arco Jaci (fronteira-Selve / vilarejo do Pelicano Branco)"; `docs/narrative/characters/jaci-proxy.md` § "Mini-quest pós-recrutamento (crise + reflexão)"; `docs/narrative/characters/patch-zero.md` § "Proposta 2: Provocação filosófica (arco Jaci; 1º ou 2º encontro, conforme a ordem dos arcos; a fala ao Gus vem no encontro seguinte ao primeiro do arco)"; entrada de 25/12/2026 01:00 (a arena da Jaci é a Selve Sombria).
+
+#### CJ2.99 Invasão da Tetra-Torre Janelarum
+
+- **Entrada:** fim do Ato 2, qualquer que seja a ordem dos slots.
+- **Acontece:** o grupo entra nos andares escondidos da Tetra-Torre, a antena do protocolo de reabsorção, e sobe.
+- **Próximos:** CJ3.01.
+- **Ref:** `docs/narrative/arco-principal.md` § "Arco Linda (Zona do Silêncio)" e § "Estrutura de três atos (visão alto nível)".
+
+### Transversais (CJX)
+
+#### CJX.01 Primeira entrada do Patch-Zero no Diário (F051)
+
+- **Entrada:** cedo no Ato 2, em qualquer ordem de slots.
+- **Acontece:** uma entrada aparece no Diário do Gus sem que ninguém a escreva (canal 1).
+- **Próximos:** volta ao nó em curso.
+- **Ref:** `docs/narrative/arco-principal.md` § "Fios que atravessam o Ato 2"; `docs/narrative/characters/patch-zero.md` § "Canal 1: Texto no Diário do Gus".
+
+#### CJX.02 Alarme do Dante
+
+- **Entrada:** três recrutamentos depois da entrada do Dante; o retorno do Cauã não conta.
+- **Posição:** depende de V-ORDEM; ver CJ-AB15 e CJ-CO4.
+- **Acontece:** a Cena 4 ("Force Push") dispara sozinha; a telemetria chega a 100%, os stats do Gus passam a flutuar no Diário, em "Diagnóstico de Hardware", e o Gus culpa o Patch-Zero. Os sinais de ambiente do Dante (atraso nas manutenções, terminal espelhado) começam aqui.
+- **Próximos:** volta ao nó em curso.
+- **Ref:** `docs/narrative/arco-principal.md` § "Foreshadow Dante: timing detalhado" e § "Mecânica de foreshadow"; `docs/narrative/characters/dante-grid.md` § "Mini-quest pós-recrutamento (crise + reflexão)"; `sinopse.md` § "§12. Arco principal (síntese)".
+
+#### CJX.03 Sinais tardios do Ato 2
+
+- **Entrada:** perto do fim do Ato 2.
+- **Acontece:** o Dante escreve com as manias do Gus, e o Bento nota que a letra não é a dele; entre as entradas do Diário que ninguém escreveu, uma é do Dante, reconhecível só relendo depois da Caverna. Uma entrada tardia do Patch-Zero fala de alguém perto do Gus (o arco marca "Após 75%").
+- **Próximos:** volta ao nó em curso.
+- **Ref:** `docs/narrative/arco-principal.md` § "Mecânica de foreshadow" e § "Fios que atravessam o Ato 2".
+
+#### CJX.04 Visita à casa dos Vance
+
+- **Entrada:** uma noite no Ato 2; momento sem dado.
+- **Acontece:** a casa recebe uma visita sem dano, e o jogo dá três suspeitos; a resposta chega no Ato 3 (CJX.08).
+- **Próximos:** volta ao nó em curso.
+- **Ref:** `docs/narrative/arco-principal.md` § "Fios que atravessam o Ato 2".
+
+#### CJX.05 Fios contínuos do Ato 2
+
+- **Entrada:** todo o Ato 2.
+- **Acontece:** rastros do Brunus em cada região, até a masmorra final; "deprecar" lido como jargão de escritório; pichações de Polis-Vermelha no caminho normal; o Sérgio de volta da reorientação; a investigação em três peças da morte do pai do Dante, com a terceira só no Ouro.
+- **Próximos:** volta ao nó em curso.
+- **Ref:** `docs/narrative/arco-principal.md` § "Fios que atravessam o Ato 2".
+
+#### CJX.06 Seu Bertoldo: semente e revelação
+
+- **Entrada:** a semente vem desde os primeiros minutos; a revelação, quando a party sabe o bastante da camada gnóstica e volta ao banco da Praça da Compilação (condição mínima em CJ-AB21).
+- **Posição:** a revelação não tem ato fixo; o gatilho é de conhecimento.
+- **Acontece:** o Seu Bertoldo planta o fio único da camada gnóstica e, na revelação, diz de quem descende, com prova pelo aparelho só se ele estiver montado. Nenhuma flag de progressão depende disso; a cena tem duas versões, com e sem o aparelho.
+- **Próximos:** volta ao nó em curso.
+- **Ref:** `docs/narrative/arco-principal.md` § "Fios que atravessam o Ato 2"; `docs/narrative/characters/bertoldo-platao.md` § "3. A revelação no final" e § "8. As duas versões da cena".
+
+#### CJX.07 Trecho sem humor
+
+- **Entrada:** logo depois da traição (CJ3.01), em todos os ramos.
+- **Posição:** o fim do trecho: sem dado.
+- **Acontece:** por um trecho inteiro o jogo fica sem humor, e a primeira piada que volta vem de um companheiro, não do Gus.
+- **Próximos:** volta ao nó em curso.
+- **Ref:** `docs/narrative/arco-principal.md` § "Etapa 1: Catedrais de Silício, mini-boss Dante".
+
+#### CJX.08 Revelações do Ato 3 fora das lutas
+
+- **Entrada:** Ato 3; momento sem dado.
+- **Acontece:** um documento do caminho normal faz o jogador reler "deprecar", e o Ouro ganha a lista completa; o catálogo de crianças da empresa mostra a capa e a página do Dante no caminho normal e todas as páginas no Ouro. Chega a resposta sobre a visita à casa dos Vance (CJX.04).
+- **Próximos:** volta ao nó em curso.
+- **Ref:** `docs/narrative/arco-principal.md` § "O que o Ato 3 revela fora das lutas"; entrada de 25/12/2026 01:00 (o catálogo).
+
+### Ato 3 (CJ3)
+
+#### CJ3.01 Reveal do Dante e mini-boss
+
+- **Entrada:** CJ2.99.
+- **Acontece:** na entrada das Catedrais de Silício o Dante se oferece para o hack, e a mão modular dele opera em padrão Sterling; o Patch-Zero confirma no Diário, em tempo real. No mini-boss, o Gus desinstala o rootkit em três turnos enquanto a party cobre, e ao fim vem o ponto #5.
+- **Variáveis:** V-DANTE (insumos: Knowledge alta; V-HILARIO).
+- **Próximos:** CJ3.02a, CJ3.02b ou CJ3.02c; em todos, CJX.07.
+- **Ref:** `docs/narrative/arco-principal.md` § "Cena de reveal" e § "Etapa 1: Catedrais de Silício, mini-boss Dante"; `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante".
+
+#### CJ3.02a Captura
+
+- **Entrada:** V-DANTE = capturar.
+- **Acontece:** o Dante fica incapacitado e é dado como morto, sem corpo; o Sterling o sabota à distância, a FIR o dá como morto em custódia, e quando chega a notícia o Bento faz o ritual sem o corpo. A Edilma, levada à Caverna, só sai depois do clímax (CJ3.16).
+- **Próximos:** o tronco, CJ3.03 a CJ3.06 (ordem em CJ-AB7).
+- **Ref:** `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante"; `docs/narrative/arco-principal.md` § "Etapa 1: Catedrais de Silício, mini-boss Dante".
+
+#### CJ3.02b Redenção com sucesso
+
+- **Entrada:** V-DANTE = redenção, com o mini-puzzle de re-hacking resolvido.
+- **Acontece:** o Dante volta como aliado até a Caverna (CJ3.08) e ajuda em pelo menos três combates.
+- **Próximos:** o tronco, CJ3.03 a CJ3.07 (ordem em CJ-AB7), e depois CJ3.08.
+- **Ref:** `docs/narrative/arco-principal.md` § "Etapa 1: Catedrais de Silício, mini-boss Dante"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico".
+
+#### CJ3.02c Redenção com falha
+
+- **Entrada:** V-DANTE = redenção, com o mini-puzzle de re-hacking falhado.
+- **Acontece:** o Dante morre tentando. A Edilma só sai da Caverna depois do clímax, com a chave que ele deixou na bancada da Oficina Alencar antes do reveal (CJ3.16).
+- **Próximos:** o tronco, CJ3.03 a CJ3.06 (ordem em CJ-AB7).
+- **Ref:** `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico".
+
+#### CJ3.03 A noite do Gus
+
+- **Entrada:** depois de CJ3.01; as fontes não restringem a cena a um ramo.
+- **Posição:** antes da Caverna. Na redenção com sucesso, entre CJ3.01 e CJ3.08; nos outros ramos a Caverna só vem depois do clímax, e o limite cobre o Ato 3 inteiro (CJ-AB7).
+- **Acontece:** cena solo do Gus, à noite, sem combate, sem o cordão e sem a escolha de perdão; o conteúdo está em aberto (CJ-AB6), e o lugar diverge entre as fontes (CJ-CO1).
+- **Próximos:** CJ3.04 ou CJ3.05.
+- **Ref:** `docs/narrative/arco-principal.md` § "Caverna dos Perdidos (sem número: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax)"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 24/12/2026 22:30 e 23:24.
+
+#### CJ3.04 Cena do Almagre
+
+- **Entrada:** V-ALMAGRE = contar; logo depois de CJ3.03. Com V-ALMAGRE = calar, a cena não existe.
+- **Posição:** antes da Caverna, como CJ3.03.
+- **Acontece:** na Oficina Alencar, o Almagre lê o diário privado do Dante, que o Mateus Penkin trouxe da Periferia, e o diário confirma o aliciamento do Dante pelo Vorto (payoff do F022).
+- **Variáveis:** V-ALMAGRE.
+- **Próximos:** CJ3.05.
+- **Ref:** `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; `docs/narrative/environments/06-periferia.md` § "Padim Tércio Almagre, 58, religioso confiante em Dante (a tragédia silenciosa)"; entrada de 25/12/2026 00:20.
+
+#### CJ3.05 Os três dias do Almagre
+
+- **Entrada:** depois de CJ3.03, e de CJ3.04 quando ela existe; acontece sempre.
+- **Posição:** antes da Caverna, como CJ3.03.
+- **Acontece:** o Almagre se isola por três dias na Oficina Alencar, numa cena de avanço rápido que não se pula. Com V-ALMAGRE = contar, depois dos três dias ele some por uma semana.
+- **Variáveis:** V-ALMAGRE.
+- **Próximos:** o nó seguinte do tronco (CJ-AB7).
+- **Ref:** entrada de 25/12/2026 02:35; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico" (ver CJ-CO7).
+
+#### CJ3.06 Masmorra final
+
+- **Entrada:** depois de CJ3.01 e do ramo de V-DANTE; a cadeia de missões é a única trava dura do jogo (C-02).
+- **Acontece:** cadeia de missões no coração da Selve Profunda, fim da viagem; uma parada é a masmorra de oito níveis sob o Subsolo do Edifício Vance, pelo alçapão sob o tapete. O motivo da fuga do Brunus se revela aqui, e o Brunus reaparece no Ato 3 em todos os caminhos; o desfecho da cadeia fica fora deste índice.
+- **Próximos:** CJ3.07.
+- **Ref:** `docs/narrative/arco-principal.md` § "Etapa 2: Masmorra final, no coração da Selve Profunda"; `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` § "3. Cadeia de missão (beat sheet estrutural)"; `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` § "2. Conceito".
+
+#### CJ3.07 Ritual do Núcleo Kernbrot
+
+- **Entrada:** CJ3.06.
+- **Acontece:** evento, não masmorra, no Núcleo Kernbrot Interno: clímax do arco Jaci, que cura a Selve e não decide o final. Cada uma das três trilhas da floresta começa numa pedra com um desenho antigo, que depois brota na saída correspondente da arena (CJ3.15).
+- **Próximos:** CJ3.08 na redenção com sucesso; CJ3.10 nos outros ramos.
+- **Ref:** `docs/narrative/arco-principal.md` § "Etapa 3: O ritual do Núcleo Kernbrot"; `docs/narrative/environments/08-selve-profunda.md` § "2.5 Núcleo Kernbrot Interno".
+
+#### CJ3.08 Caverna dos Perdidos (redenção com sucesso)
+
+- **Entrada:** V-DANTE = redenção com sucesso; depois de CJ3.07 e antes de CJ3.11 (ordem com CJ3.10 em CJ-AB11).
+- **Acontece:** na Caverna, na Selve Sombria, o Dante entrega ao Gus a chave da cela; o tiro do Vorto era para o Gus, o Dante se põe na frente e, no chão, entrega o cordão de 89 nós, morrendo em cena, calado, e a caverna desaba com o corpo. A Edilma sai com o Gus, e o jogador descobre a terceira camada do Dante, a ameaça à mãe.
+- **Próximos:** CJ3.09.
+- **Ref:** `docs/narrative/arco-principal.md` § "Caverna dos Perdidos (sem número: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax)"; `docs/narrative/characters/dante-grid.md` § "Terceira camada (só na Caverna)"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico".
+
+#### CJ3.09 Perdoar ou rejeitar
+
+- **Entrada:** CJ3.08; nas fontes, a escolha existe só neste ramo (CJ-AB10).
+- **Acontece:** com o cordão no pulso, o Gus escolhe perdoar ou rejeitar o Dante, uma vez e sem volta; o perdão é pré-condição do Dragon Victory. O lugar da cena está em aberto (CJ-AB9).
+- **Variáveis:** V-PERDAO.
+- **Próximos:** CJ3.10, ou CJ3.11 (CJ-AB11).
+- **Ref:** `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; `docs/narrative/arco-principal.md` § "Caverna dos Perdidos (sem número: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax)".
+
+#### CJ3.10 Última preparação
+
+- **Entrada:** CJ3.07, ou CJ3.09 na redenção com sucesso.
+- **Acontece:** a última preparação fica no coração da floresta, antes da subida.
+- **Próximos:** CJ3.11.
+- **Ref:** `docs/narrative/arco-principal.md` § "Etapa 4: Subida pelas drenagens".
+
+#### CJ3.11 Subida pelas drenagens
+
+- **Entrada:** CJ3.10.
+- **Acontece:** o grupo sobe pelas drenagens e sai debaixo da Cúpula, pelo caminho que o Patch-Zero fez na fuga, ao contrário. Não há volta até a luta acabar; depois o trecho vira atalho permanente.
+- **Próximos:** CJ3.12.
+- **Ref:** `docs/narrative/arco-principal.md` § "Etapa 4: Subida pelas drenagens".
+
+#### CJ3.12 Luta 1: Sterling (chão de cidade)
+
+- **Entrada:** CJ3.11.
+- **Acontece:** a Rede Distribuída cai primeiro; no fim dela vem o 3º encontro do canal 3 (F099), depois o apagão e a restauração, e o Locke Core exposto pede decodificação, não dano bruto. Com V-PERDAO = perdoar, o fogo do Dragon Victory sai quando o Gus termina de decifrar a fechadura, e nos outros caminhos o dragão olha e não vem; o Sterling cai sem fala dramática e parece morrer.
+- **Variáveis:** V-JANELA; V-PERDAO; V-PZ2 (bônus no diálogo final com o Sterling, se recusou).
+- **Próximos:** CJ3.13.
+- **Ref:** `docs/narrative/arco-principal.md` § "Etapa 5: Cúpula, luta 1, Sterling (chão de cidade)"; `docs/narrative/characters/sterling-locke.md` § "A luta do Sterling: a primeira das duas lutas seguidas da Cúpula"; `docs/narrative/characters/brunus-vetorial.md` § "Arco no clímax (Dragon Victory), exclusivo do branch do perdão a Dante"; `docs/narrative/deep/dragon-victory-deep.md` § "§1. Codinome e linhagem".
+
+#### CJ3.13 Revelação e arena que vira floresta
+
+- **Entrada:** CJ3.12.
+- **Acontece:** o jogador descobre que o Patch-Zero restaurou o Sterling, pelo comportamento e pela palavra "deprecado" na tela; há ponto de retomada, e a arena vira floresta. O que a retomada restaura depende de V-DIF.
+- **Variáveis:** V-DIF.
+- **Próximos:** CJ3.14.
+- **Ref:** `docs/narrative/arco-principal.md` § "Etapa 6: A revelação e a arena que vira floresta".
+
+#### CJ3.14 Luta 2: Patch-Zero (chão de floresta)
+
+- **Entrada:** CJ3.13.
+- **Acontece:** última luta do jogo, do Gus e de quatro companheiros escolhidos, de 13 a 21 rodadas; quem perde volta ao começo desta luta, e o Patch-Zero bloqueia a carta de prever. Fecha com a selagem em três etapas: o Patch-Zero fica selado, não destruído.
+- **Variáveis:** V-GRUPO.
+- **Próximos:** CJ3.15.
+- **Ref:** `docs/narrative/arco-principal.md` § "Etapa 7: Cúpula, luta 2, Patch-Zero (chão de floresta)"; `docs/narrative/characters/patch-zero.md` § "A última luta e a selagem".
+
+#### CJ3.15 Saídas da arena
+
+- **Entrada:** CJ3.14.
+- **Acontece:** na arena que virou floresta aparecem três saídas, cada uma com a cara de uma rota e com o desenho da pedra da trilha dela, e ficam fechadas as que a Knowledge não abriu; uma saída fechada é porta de final, não área. O jogador sai andando por uma, e a saída manda no final e na selagem.
+- **Variáveis:** V-KNOW; V-PADRAO; V-SAIDA.
+- **Próximos:** CJF.BR, CJF.PR ou CJF.OU; em todos, CJF.00.
+- **Ref:** `docs/narrative/arco-principal.md` § "Endings: três variações knowledge-gated"; `docs/narrative/diary/knowledge-gates.md` § "4. Gates dos 3 endings"; `docs/narrative/environments/08-selve-profunda.md` § "7. Ganchos mecânicos".
+
+#### CJ3.16 Caverna depois do clímax (captura e falha)
+
+- **Entrada:** V-DANTE = capturar ou redenção com falha; depois do clímax.
+- **Posição:** em relação a CJ3.15, a CJF.00 e às cenas de final: sem dado (CJ-AB12).
+- **Acontece:** o grupo vai à Caverna e solta a Edilma com a chave que o Dante deixou na bancada da Oficina Alencar, prova de que ele planejava soltá-la; o Gus conta a ela o que houve com o filho.
+- **Próximos:** sem dado.
+- **Ref:** `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico".
+
+### Finais e pós-créditos (CJF, CJP)
+
+#### CJF.00 Retorno pós-clímax
+
+- **Entrada:** depois de CJ3.15, em todos os finais.
+- **Posição:** a ordem em relação à cena de cada final e a CJ3.16: sem dado (CJ-AB12).
+- **Acontece:** o Gus acompanha a Jaci ao vilarejo do Pelicano Branco, a Mariana ata o cordão de 89 nós no pulso da Jaci, e uma foto antiga mostra que a conta era carinho; depois o Gus volta para casa.
+- **Próximos:** CJP.1.
+- **Ref:** `docs/narrative/arco-principal.md` § "Endings: três variações knowledge-gated".
+
+#### CJF.BR Bronze (saída leste)
+
+- **Entrada:** V-SAIDA = leste, que abre sempre.
+- **Acontece:** vitória amarga: selagem parcial, o Patch-Zero quase escapa, e o vilarejo perde as sementes-relíquia, inclusive as recuperadas no Ato 2. Cena final do Gus na bancada com a mãe (CJ-AB18), e o Diário anota o boato de que o Sterling fugiu.
+- **Próximos:** CJP.1.
+- **Ref:** `docs/narrative/arco-principal.md` § "Bronze (saída leste, que todos enxergam)"; `docs/narrative/diary/knowledge-gates.md` § "4.1 Bronze (rota de fuga, low-knowledge)".
+
+#### CJF.PR Prata (saída norte)
+
+- **Entrada:** V-SAIDA = norte, que abre com 50% de Knowledge total.
+- **Acontece:** vitória limpa e melancólica: o Patch-Zero fica selado e adormecido em laboratório controlado, e cerca de 60% das sementes voltam. Cena final do Gus na bancada com a mãe (CJ-AB18), sem epílogo bônus.
+- **Próximos:** CJP.1.
+- **Ref:** `docs/narrative/arco-principal.md` § "Prata (saída norte, que abre com 50%)"; `docs/narrative/diary/knowledge-gates.md` § "4.2 Prata (rota de confronto direto, médio-knowledge)".
+
+#### CJF.OU Ouro (saída oeste)
+
+- **Entrada:** V-SAIDA = oeste, que abre com 75% e V-PADRAO = resolvido.
+- **Acontece:** vitória plena: selagem reforçada, cidades-irmãs libertas em cascata e todas as sementes de volta. Epílogo bônus em quatro cenas: a Jaci passa a tradição do cordão à criança mais nova; o Bento ensina em outra catedral, e a lacrada continua fechada; o Cauã e a Linda abrem uma oficina mista nos Dutos; a Beatriz Pólvora abre a escola de Asmódico na Praça do Compilador, com o aceno do Almagre (F128).
+- **Variáveis:** V-PERDAO (perdoar: o epílogo ganha a Oficina Alencar reaberta com o Almagre); V-VINIL (na cena 3, o Gus devolve o pedaço do vinil à Mara).
+- **Próximos:** CJP.1.
+- **Ref:** `docs/narrative/arco-principal.md` § "Ouro (saída oeste, que abre com 75% e o padrão resolvido pelo jogador)"; `docs/narrative/diary/knowledge-gates.md` § "4.3 Ouro (rota de compilação reversa, high-knowledge)"; entrada de 25/12/2026 00:05.
+
+#### CJP.1 Hook 1: stinger visual
+
+- **Entrada:** depois dos créditos, em todos os finais.
+- **Acontece:** stinger visual de 10 segundos; a intensidade do sinal varia por final (§5.1).
+- **Próximos:** CJP.2.
+- **Ref:** `docs/narrative/arco-principal.md` § "Hook 1: Stinger visual (10 segundos)"; `docs/narrative/characters/patch-zero.md` § "Resultado por saída".
+
+#### CJP.2 Hook 2: entrada final do Diário (F104)
+
+- **Entrada:** CJP.1.
+- **Acontece:** a última entrada do Diário aparece na tela escura, como se fosse digitada.
+- **Próximos:** CJP.3.
+- **Ref:** `docs/narrative/arco-principal.md` § "Hook 2: Diário do Gus entry final".
+
+#### CJP.3 Hook 3: a voz fora de cena (F105)
+
+- **Entrada:** CJP.2.
+- **Acontece:** passos e uma voz que pode ser a do Dante, ou de alguém que poderia ser ele; depois, os créditos finais.
+- **Próximos:** fim.
+- **Ref:** `docs/narrative/arco-principal.md` § "Hook 3: Dante off-screen".
+
+---
+
+## 4. Diagrama (tronco e ramos)
+
+```mermaid
+flowchart TD
+  CJ1["CJ1.01 a CJ1.09 Ato 1"] --> CJ2_00["CJ2.00 Bilhete"]
+  CJ2_00 --> CJ2_HUB{"CJ2.HUB ordem livre"}
+  CJ2_HUB --> SLOTS["Seis slots: CAU, IAR, BEN, LIN, DAN, JAC"]
+  SLOTS --> CJ2_HUB
+  CJ2_HUB --> CJ2_99["CJ2.99 Tetra-Torre"]
+  CJ2_99 --> CJ3_01{"CJ3.01 Reveal e mini-boss"}
+  CJ3_01 -->|capturar| CJ3_02a["CJ3.02a Captura"]
+  CJ3_01 -->|redenção com sucesso| CJ3_02b["CJ3.02b Sucesso"]
+  CJ3_01 -->|redenção com falha| CJ3_02c["CJ3.02c Falha"]
+  CJ3_02a --> CJ3_06["CJ3.06 Masmorra final"]
+  CJ3_02b --> CJ3_06
+  CJ3_02c --> CJ3_06
+  CJ3_06 --> CJ3_07["CJ3.07 Ritual"]
+  CJ3_07 -->|só sucesso| CJ3_08["CJ3.08 Caverna"]
+  CJ3_08 --> CJ3_09{"CJ3.09 Perdoar ou rejeitar"}
+  CJ3_09 --> CJ3_10["CJ3.10 Última preparação"]
+  CJ3_07 -->|captura ou falha| CJ3_10
+  CJ3_10 --> CJ3_11["CJ3.11 Drenagens"]
+  CJ3_11 --> CJ3_12["CJ3.12 Luta 1 Sterling"]
+  CJ3_12 --> CJ3_13["CJ3.13 Revelação e retomada"]
+  CJ3_13 --> CJ3_14["CJ3.14 Luta 2 Patch-Zero"]
+  CJ3_14 --> CJ3_15{"CJ3.15 Saídas"}
+  CJ3_15 -->|leste| CJF_BR["CJF.BR Bronze"]
+  CJ3_15 -->|norte| CJF_PR["CJF.PR Prata"]
+  CJ3_15 -->|oeste| CJF_OU["CJF.OU Ouro"]
+  CJF_BR --> CJP["CJP.1 a CJP.3 Pós-créditos"]
+  CJF_PR --> CJP
+  CJF_OU --> CJP
+  CJ3_15 -.->|todos os finais| CJF_00["CJF.00 Retorno"]
+  CJ3_02a -.->|depois do clímax| CJ3_16["CJ3.16 Caverna depois do clímax"]
+  CJ3_02c -.->|depois do clímax| CJ3_16
+```
+
+Fora do diagrama: CJ3.03 a CJ3.05, cuja posição entre CJ3.01 e a Caverna está em aberto (CJ-AB7), e os transversais CJX. As linhas tracejadas marcam nós cuja ordem em relação aos finais está em aberto (CJ-AB12).
+
+---
+
+## 5. Matriz finais por ramo
+
+### 5.1 Estado por final
+
+| Aspecto | Bronze (leste) | Prata (norte) | Ouro (oeste) |
+|---|---|---|---|
+| Abre com | sempre | Knowledge total de 50% ou mais | 75% ou mais e o padrão resolvido pelo jogador |
+| Selagem do Patch-Zero | parcial; ele quase escapa | completa da instância local; adormece em laboratório controlado | reforçada; cidades-irmãs cooperam na contenção |
+| Sterling depois da queda | o Diário anota o boato de que ele fugiu, sem confirmação | sem dado | sem dado |
+| Sementes-relíquia | nenhuma; as recuperadas no Ato 2 se perdem no desfecho | cerca de 60% | todas, inclusive os 40% dados por perdidos |
+| Polis-Vermelha | sem recuperação | recuperação lenta | recuperação acelerada |
+| Cidades-irmãs | Cidades-Gêmeas demoram a estabilizar | Cidades-Gêmeas estabilizadas | Cidades-Gêmeas e Heliópolis-Nova se libertam da Sterling Corp em cascata |
+| Companheiros | sobrevivem todos | saem com 1 ou 2 ferimentos sérios | sem dado |
+| Cena do final | cerca de 30 s; Gus na bancada, soldando, a mãe entra com chá, neon ainda fraco, sem pássaro mecânico | cerca de 60 s; Gus na bancada, a mãe entra, neon de volta ao tom otimista, pássaro mecânico distante | cerca de 120 s; epílogo bônus de quatro cenas (CJF.OU) |
+| Oficina Alencar | o Almagre fica afastado, e a Edilma reabre sozinha, em escala reduzida (ver CJ-CO6) | igual ao Bronze | depende de V-PERDAO (§5.2) |
+| Sinal pós-créditos | intenso | moderado | leve |
+| Retorno (CJF.00) e triple hook (CJP) | sim | sim | sim |
+
+Ref: `docs/narrative/arco-principal.md` § "Endings: três variações knowledge-gated"; `docs/narrative/diary/knowledge-gates.md` § "4.1 Bronze (rota de fuga, low-knowledge)", § "4.2 Prata (rota de confronto direto, médio-knowledge)" e § "4.3 Ouro (rota de compilação reversa, high-knowledge)"; `docs/narrative/characters/patch-zero.md` § "Resultado por saída"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico".
+
+### 5.2 Ramos por final
+
+| Ramo | Bronze (leste) | Prata (norte) | Ouro (oeste) |
+|---|---|---|---|
+| V-DANTE = capturar | dado como morto em custódia, sem corpo; ritual do Bento sem o corpo; a oficina é abandonada de novo (CJ-CO6) | igual ao Bronze | igual ao Bronze; o Ouro não depende do ramo do Dante |
+| V-DANTE = redenção com sucesso | morre na Caverna salvando o Gus | igual ao Bronze | igual ao Bronze |
+| V-DANTE = redenção com falha | morre na tentativa | igual ao Bronze | igual ao Bronze |
+| V-PERDAO = perdoar (só com sucesso) | Dragon Victory na luta 1; o final não tem dado próprio | igual ao Bronze | Dragon Victory na luta 1; a Edilma reabre a Oficina Alencar com o Almagre |
+| V-PERDAO = rejeitar (só com sucesso) | o dragão olha e não vem; o final não tem dado próprio | igual ao Bronze | o Almagre aparece no F128 e não volta à oficina; a Edilma reabre sozinha e acha a caixa de ferramentas amarrada com o nó dele |
+| V-ALMAGRE = contar ou calar | sem dado | sem dado | sem dado |
+| V-ALERTA = alertar | Cidades-Gêmeas demoram a estabilizar | Cidades-Gêmeas estabilizadas | sem dado |
+| V-ALERTA = sigilo | demoram ainda mais | demoram um pouco mais, sem perda total | sem dado |
+| V-VINIL = a Mara deu o pedaço | sem dado | sem dado | na cena 3 do epílogo, o Gus devolve o pedaço |
+| V-IARA, V-ASMO, V-PZ1, V-PZ2, V-JANELA, V-BUNKER, V-HILARIO, V-GRUPO, V-DIF | sem dado | sem dado | sem dado |
+
+Ref: `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; `docs/narrative/diary/knowledge-gates.md` § "4.1 Bronze (rota de fuga, low-knowledge)", § "4.2 Prata (rota de confronto direto, médio-knowledge)" e § "4.3 Ouro (rota de compilação reversa, high-knowledge)".
+
+---
+
+## 6. Em aberto
+
+Nada aqui é decisão; cada item espera o líder ou o documento de referência.
+
+- **CJ-AB1.** As cinco falas da morte do Dante: texto, de quem são e como cabem numa morte calada (`docs/narrative/arco-principal.md` § "O que está em aberto", item 1).
+- **CJ-AB2.** Quem está no ritual de CJ3.07 além da Jaci (mesma lista, item 2).
+- **CJ-AB3.** A frase do narrador que deixa ambígua a morte do Sterling (mesma lista, item 3).
+- **CJ-AB4.** O documento próprio da Cúpula, com o texto de ambiente e a cara das três saídas (mesma lista, item 4).
+- **CJ-AB5.** O item 5 da mesma lista.
+- **CJ-AB6.** O que acontece na noite do Gus, CJ3.03 (`docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico").
+- **CJ-AB7.** A posição de CJ3.03 a CJ3.05 em relação à masmorra final (CJ3.06) e ao ritual (CJ3.07). Nos ramos de captura e de falha, a Caverna só vem depois do clímax, e o limite "antes da Caverna" cobre o Ato 3 inteiro.
+- **CJ-AB8.** O que é "a notícia" que o Gus conta ou cala ao Almagre, e em que ponto a escolha aparece.
+- **CJ-AB9.** O lugar da cena de perdoar ou rejeitar, CJ3.09 (`docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico").
+- **CJ-AB10.** Se há escolha de perdão nos ramos de captura e de falha: as fontes a descrevem só logo depois da Caverna da redenção com sucesso. Sem dado também: a Oficina Alencar no Ouro desses dois ramos.
+- **CJ-AB11.** A ordem entre a Caverna (CJ3.08), a escolha (CJ3.09) e a última preparação (CJ3.10) na redenção com sucesso: as fontes fixam só "depois do ritual e antes das drenagens" para a Caverna e "no coração da floresta, antes da subida" para a preparação.
+- **CJ-AB12.** A ordem da sequência final: saída (CJ3.15), cena do final, Retorno (CJF.00), epílogo do Ouro e, na captura e na falha, a ida à Caverna (CJ3.16).
+- **CJ-AB13.** O que é o padrão da saída oeste, além do "padrão numérico recorrente na borda" de `docs/narrative/environments/08-selve-profunda.md` § "7. Ganchos mecânicos", e se tem relação com o F099, que `docs/narrative/diary/knowledge-gates.md` § "4. Gates dos 3 endings" liga ao quebra-cabeça do Locke Core, não à saída.
+- **CJ-AB14.** Como "no Ouro" vale para descobertas que vêm antes da escolha da saída: todas as páginas do catálogo, a lista completa dos deprecados, a terceira peça da morte do pai do Dante (F144), a genealogia da casa Sterling e a causa real do surto de -8.
+- **CJ-AB15.** O alarme do Dante (CJX.02) quando ele entra em 3º, 4º ou 5º lugar entre os cinco recrutamentos, porque depois dele não há três recrutamentos.
+- **CJ-AB16.** Em que encontro cai a provocação ao Gus da Proposta 2: no próprio arco Jaci, depois do primeiro encontro do arco, ou no encontro seguinte do canal 3, que já tem outra proposta (a Proposta 1 no arco Bento, a Proposta 3 na luta 1).
+- **CJ-AB17.** As sementes na Prata se o jogador não fizer a sub-quest da base abandonada da Sterling: `docs/narrative/environments/08-selve-profunda.md` § "7. Ganchos mecânicos" a chama de opcional, `docs/narrative/diary/knowledge-gates.md` § "4.2 Prata (rota de confronto direto, médio-knowledge)" diz que ela pede Knowledge média e a Jaci na party, e a decisão do líder de 24/12/2026 diz que a contagem depende do final.
+- **CJ-AB18.** Em qual bancada é a cena final do Bronze e da Prata: o Bronze diz "soldando", e pela entrada de 25/12/2026 01:00 o hardware fica na bancada pesada do subsolo e a mesa do quarto é de software.
+- **CJ-AB19.** O que faz, na luta 2, o companheiro que fica fora de V-GRUPO; pela soma das fontes, com o Dante fora em todos os ramos, sobram cinco companheiros para quatro vagas.
+- **CJ-AB20.** O que muda com V-BUNKER.
+- **CJ-AB21.** A condição mínima da revelação do Seu Bertoldo (ponta P-C de `docs/narrative/characters/bertoldo-platao.md` § "3. A revelação no final").
+
+---
+
+## 7. Contradições encontradas
+
+Registradas sem resolução (GW-13). Onde uma das fontes é decisão do líder, ela vence o texto até o líder dizer o contrário.
+
+- **CJ-CO1. Lugar da noite do Gus (CJ3.03).** `docs/narrative/arco-principal.md` § "Caverna dos Perdidos (sem número: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax)", `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante", `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico" e a entrada de 24/12/2026 22:30 dizem apartamento Vance; a entrada de 24/12/2026 23:24 diz apartamento do Dante.
+- **CJ-CO2. Ordem do Ato 3.** `docs/narrative/timeline.md` § "Ato 3 (~uma a duas semanas in-world)" põe a Caverna logo depois do reveal e antes da masmorra final, e não tem o ritual; `docs/narrative/arco-principal.md` § "Ato 3 e clímax: a sequência" põe o ritual depois da masmorra e a Caverna depois do ritual (redenção com sucesso) ou depois do clímax (outros ramos).
+- **CJ-CO3. Terceiro encontro do canal 3.** `docs/narrative/timeline.md` § "Ato 2 (~três a seis meses in-world)" põe os três encontros no Ato 2; `docs/narrative/arco-principal.md` § "Etapa 5: Cúpula, luta 1, Sterling (chão de cidade)" e `docs/narrative/characters/patch-zero.md` § "Canal 3: Persona dialogável em boss arenas" põem o 3º na luta 1, no Ato 3.
+- **CJ-CO4. Regra do alarme do Dante.** `docs/design/gus-abertura.md` §10 diz "após 3 de 5 recrutamentos (~60%; não conta o retorno do Cauã)"; `docs/narrative/arco-principal.md` § "Foreshadow Dante: timing detalhado" e a entrada de 23/12/2026 12:11 dizem três recrutamentos depois da entrada do Dante.
+- **CJ-CO5. Níveis de dificuldade.** `docs/narrative/diary/knowledge-gates.md` § "9. Knowledge × dificuldade × acessibilidade" tem Normal (padrão) e Hard (destravado depois de zerar); `docs/design/mecanicas/modos-morte.md` § "§1. Os 4 modos (recap do canon fechado)" tem Fácil, Médio (padrão), Difícil e Hardcore.
+- **CJ-CO6. Oficina Alencar na captura.** `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico" diz que no Bronze e na Prata a Edilma reabre a oficina sozinha; o mesmo § diz que, na captura, a oficina é abandonada de novo.
+- **CJ-CO7. Os três dias do Almagre.** `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico" encadeia os três dias na cena que só existe se o Gus contar ("Depois da revelação"); a entrada de 25/12/2026 02:35 diz que os três dias acontecem sempre.
+- **CJ-CO8. O Seu Bertoldo e o Gus.** `docs/narrative/arco-principal.md` § "Fios que atravessam o Ato 2" diz que ele conhece o Gus e finge que não em público; `docs/narrative/characters/bertoldo-platao.md` § "1. Quem ele é hoje, e o que muda" diz que ele não conhece o Gus e que, no primeiro encontro, o menino é um desconhecido para ele.
+- **CJ-CO9. Momento da queda do Sterling.** `docs/narrative/diary/knowledge-gates.md` § "4.1 Bronze (rota de fuga, low-knowledge)", § "4.2 Prata (rota de confronto direto, médio-knowledge)" e § "4.3 Ouro (rota de compilação reversa, high-knowledge)" põem a queda do Sterling na cena do final, depois da saída; `docs/narrative/arco-principal.md` § "Etapa 5: Cúpula, luta 1, Sterling (chão de cidade)" e § "Etapa 6: A revelação e a arena que vira floresta" põem a queda no fim da luta 1, antes da luta 2 e das saídas.
+- **CJ-CO10. Arena da Jaci.** `docs/narrative/foreshadowing.md` § "5.5 Jaci Proxy (Healer biológica, Pythia, Selve Profunda)" põe a Jaci na Selve Profunda; a entrada de 25/12/2026 01:00 diz que a arena da Jaci é a Selve Sombria e que a Selve Profunda não tem dono.
+- **CJ-CO11. Horizonte do pós-jogo.** `docs/narrative/timeline.md` § "Ano +0.1 (algumas semanas pós-créditos)" tem a tabela "Cenários derivados por ending" com a coluna "Estado mundo +6 meses".
+- **CJ-CO12. Passos da missão de abertura.** `docs/design/gus-abertura.md` § "13.3. Espinha da missão (7 passos)" diz sete passos no título, e a tabela tem oito.
