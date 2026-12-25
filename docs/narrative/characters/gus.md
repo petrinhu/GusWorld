@@ -206,7 +206,7 @@ Professora distribui exercício: combinar 2 tokens. Gus levanta a mão: "posso f
 
 ### Aos 8 anos, na horta da avó **Belinor Vance** (interior, antes da morte da avó)
 
-Gargi leva Gus para visitar a mãe dela no interior (Belinor morre meses depois; última visita). Avó mostra a horta. Gus pergunta: "como você sabe quando plantar?" Belinor responde: "eu olho o céu, sinto o vento, e arrisco." Gus pergunta: "e se errar?" Belinor: "errei muito. ainda planto." Gus fica em silêncio o resto da visita. À noite, no quarto improvisado, escreve no caderno: "lógica = arriscar com método". *Importa porque:* origem do que vai virar a tese central dele ("manutenção é eterna"). Avó morre semanas depois sem que Gus consiga voltar; ele guarda a frase. Referência [[comic-reliefs/homenagens-diegeticas|comic-reliefs EE-13]] ("toda lógica começa numa horta").
+Gargi leva Gus para visitar a mãe do Pyotor no interior (Belinor morre semanas depois; última visita). Avó mostra a horta. Gus pergunta: "como você sabe quando plantar?" Belinor responde: "eu olho o céu, sinto o vento, e arrisco." Gus pergunta: "e se errar?" Belinor: "errei muito. ainda planto." Gus fica em silêncio o resto da visita. À noite, no quarto improvisado, escreve no caderno: "lógica = arriscar com método". *Importa porque:* origem do que vai virar a tese central dele ("manutenção é eterna"). Avó morre semanas depois sem que Gus consiga voltar; ele guarda a frase. Referência [[comic-reliefs/homenagens-diegeticas|comic-reliefs EE-13]] ("toda lógica começa numa horta").
 
 ### Aos 9 anos, recebe primeiro Tavus-Drive de uso (dia do aniversário)
 
@@ -218,4 +218,4 @@ Hackeia perímetro de proteção urbana (alegoria sinopse, primeiro hack canôni
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-25. A Belinor é a mãe do Pyotor, como no `CHARS.md`, e morre semanas depois da visita (aos 8 anos). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).

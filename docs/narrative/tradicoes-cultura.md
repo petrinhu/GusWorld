@@ -66,7 +66,7 @@ Sterling Corp comprou o evento principal há 8 anos. Mudanças:
 
 ### No jogo
 
-- Possível trigger ambient ato 1 se jogo começa em agosto; no ato 1, o palco central mostra só propaganda corporativa, sem o rosto do Sterling.
+- Trigger ambient no fim do Ato 2, 21 dias antes do equinócio; o palco central mostra só propaganda corporativa, sem o rosto do Sterling.
 - NPCs comentam ("amanhã é Compilação, vai chover de drone").
 - Bolo-de-bit pode aparecer como item consumível (cura HP modesta + buff temporário de Knowledge: recompensa por participar).
 
@@ -428,4 +428,4 @@ Nenhum grupo proselitiza ofensivamente. Conflito ideológico é técnico/políti
 
 ---
 
-**Última revisão:** 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: a Festa da Compilação cai no fim do Ato 2, 21 dias antes do equinócio, pela aceitação antecipada do líder de 25/12/2026 (§1, No jogo). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.

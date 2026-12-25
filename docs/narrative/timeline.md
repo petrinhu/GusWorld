@@ -82,7 +82,7 @@ Construção em pedra, vidro e biomassa programada. Computação analógica via 
 | Ano | Evento | Consequência |
 |---|---|---|
 | **~-1100** | Primeira documentação cripto-glífica da "linguagem da floresta" (cripto-glifos em pedra). | Base do Asmódico. Bento e Ordem Recursiva ainda a estudam. |
-| **~-950** | Construção da Catedral-Mãe (localização desconhecida; provavelmente afundada em região profunda da Selve). | Fonte mítica das catedrais menores conhecidas. |
+| **~-950** | Construção da Catedral-Mãe, obra de gerações que termina quando Helíaco Vyr a ergue e calibra, aos vinte e um anos (localização desconhecida; provavelmente afundada em região profunda da Selve). | Fonte mítica das catedrais menores conhecidas. |
 | **~-870** | Auge de Neo-Sylvania. Cooperação ecológica plena. Sementes-relíquia produzidas em massa. | Bancos genéticos depositados em catedrais; sobrevivem até hoje (acervo Pelicano Branco vem daí). |
 | **~-820** | **Anomalia Primeira** registrada nos cripto-glifos: "o limite que escolheu falar". | Hipótese arqueológica: primeira manifestação ancestral de [[patch-zero]]. Sterling rejeita publicamente; Ordem Recursiva considera credível. |
 | **~-800** | Tentativa documentada de "domesticar a anomalia". Coletivo de mestres-engenheiros propõe encapsulamento. | Hipótese: precedente direto da falha Sterling. História se repete. |
@@ -167,7 +167,7 @@ Sterling Locke publica tese DRE (Dynamic-Runtime Evaluation). Migra para setor p
 | **-8** | **Felícia Tarsila** assume cronista matrilinear (4ª geração pós-Atelaiá, filha Tarsila), audit cross-cidades + cross-Famílias. | Linhagem matrilinear cronistas continua. |
 | **-8** | Cooperativa familiar Alencar (oficina dos pais de Dante) destruída por engenharia financeira FIR-Sterling. Salviano Alencar morre 6 meses depois, oficialmente por insuficiência cardíaca (comunidade suspeita que a causa real foi outra). Edilma sobrevive e vive isolada no apartamento subsidiado da Periferia, sem sequestro até o Ato 3: até lá, a chantagem contra Dante é ameaça de fundo; no Ato 3 ela é levada à Caverna dos Perdidos. Cross-ref [[factions]] §3 FIR NPC Edilma entry + INCOHERENCES C10 resolvido. | Wound canônico Dante. O Vorto aborda o Dante no funeral do Salviano, seis meses depois, com o Dante aos cinco anos e meio; o pacto formal vem em -5. |
 | **-8** | **Batida Sterling Corp + FIR em casa da família Neumann.** A ordem de batida, a mando direto do Vorto, alega "verificação de débito fiscal"; no termo de apreensão, o toca-discos histórico entra como "equipamento clandestino não-licenciado". Linda (4 anos na época) vê. Otmar consegue salvar agulha intacta antes da apreensão; entrega a Linda. | Wound canônico Linda. Agulha vira pingente. |
-| **-8** | **Mãe e pai da Jaci morrem por surto silencioso no Pelicano Branco.** Causa registrada in-world: "anomalia botânica de origem desconhecida". Jaci (3 anos na época) sobrevive por estar em viagem com a avó Mariana. Causa real (revelada ending Ouro): vetor experimental Sterling, testagem clandestina de bio-script DRE em vilarejo periférico. Mariana suspeita; nunca consegue provar. | Wound canônico Jaci. Anciã Mariana assume guarda. |
+| **-8** | **Mãe e pai da Jaci morrem por surto silencioso no Pelicano Branco.** Causa registrada in-world: "anomalia botânica de origem desconhecida". Jaci (3 anos na época) sobrevive por estar em viagem com a avó Mariana. Causa real (revelada no nível Ouro de Knowledge): vetor experimental Sterling, testagem clandestina de bio-script DRE em vilarejo periférico. Mariana suspeita; nunca consegue provar. | Wound canônico Jaci. Anciã Mariana assume guarda. |
 | **-8** | **Catedral Menor de São Camilo saqueada por Sterling Corp.** O edifício já estava vazio: avisada a tempo por alguém que nenhum fólio nomeia, a Ordem tinha levado o acervo crítico para o anexo-retaguarda do Núcleo Metropolitano, e o nome São Camilo foi junto com ele. | Sede exilada da Ordem Recursiva, debaixo do nariz da Sterling ([[PLACES]]). |
 | **-7** | **Acidente Patch-Zero off-screen na Catedral Menor de Atelaiá** (catedral nomeada em homenagem ao mestre fundador da linhagem Bento), a primeira manifestação registrada oficialmente. Mestre-Aprendiz **Hilário Tepenkov** (companheiro de estudos de Bento, 14 anos na época) morre na contaminação. Bento (7 anos na época) presente; sobrevive ao chegar ao alcance do escudo de [[bento-requiem|Mestre-Hierofante Velhusto]], e o registro da Ordem não diz como ele chegou até lá. | Wound canônico Bento (testemunhar cedo). Patch-Zero pré-existente confirmado nesta era. |
 | **-7** | A irmã da Vespa Calderón morre numa batida da FIR. | Ver [[environments/04-dutos-infernais]]. |
@@ -203,12 +203,14 @@ Sterling Locke publica tese DRE (Dynamic-Runtime Evaluation). Migra para setor p
 - O jogo vai de 21 de fevereiro ao equinócio de setembro, nas estações do sul; até outubro o pai do Gus faz só visitas discretas, e outubro é a primeira volta dele às claras. A Festa da Compilação (1º setembro) cai dentro desse intervalo; propaganda corporativa sobre o evento, sem o rosto do Sterling, aparece como ambient.
 - O calendário da cidade é contagem regressiva real até "o silêncio", e o jogo se passa quando a conta acaba (grande mistério de fundo; o manual de menos 1 fica como pista).
 
-### Ato 2 (~três a seis meses in-world)
+### Ato 2 (~seis meses e meio in-world)
 
-- Seis arcos companion: cinco recrutamentos em ordem livre e o retorno do Cauã aos Dutos, de aprofundamento (`docs/design/gus-abertura.md` §13.9). Tempo in-world subjetivo: cada arco ocupa 2-4 semanas in-world (compressão narrativa).
-- Foreshadow Dante dispara automaticamente três recrutamentos completos depois da entrada do Dante (o retorno do Cauã não conta).
+- O Ato 2 dura o que falta até o Ato 3, cerca de seis meses e meio.
+- Seis arcos companion: cinco recrutamentos em ordem livre e o retorno do Cauã aos Dutos, de aprofundamento (`docs/design/gus-abertura.md` §13.9). Cada arco ocupa de 2 a 4 semanas in-world, e o resto do tempo passa entre os arcos.
+- A Festa da Compilação (1º de setembro) cai no fim do Ato 2, 21 dias antes do equinócio.
+- Foreshadow Dante dispara automaticamente três recrutamentos completos depois da entrada do Dante ou no fim do último arco do Ato 2, o que vier primeiro (o retorno do Cauã não conta).
 - O Brunus deixa rastros em cada região.
-- Patch-Zero canal 3 em três encontros chave.
+- Patch-Zero canal 3: dois encontros no Ato 2; o terceiro na luta 1 da Cúpula.
 - Festival Atualização Sensorial (arco Iara) sabotado.
 - Catedral Menor de Atelaiá contaminada novamente (arco Bento). Bento enfrenta o eco dos mestres pró-Sterling mortos em -0.5, Garante entre eles.
 - Cidade visivelmente esfria. Drones aumentam. NPCs somem.
@@ -217,11 +219,15 @@ Sterling Locke publica tese DRE (Dynamic-Runtime Evaluation). Migra para setor p
 
 - Convergência todos companions.
 - Dante reveal + mini-boss, nas Catedrais de Silício.
-- Caverna dos Perdidos.
+- Noite do Gus, sem o cordão e sem a escolha.
+- Cena do Almagre, só se o Gus contar a traição; depois, em todos os ramos, os três dias do Almagre na Oficina Alencar, que correm enquanto o grupo segue.
 - Masmorra final no coração da Selve Profunda (fim da viagem); motivo do Brunus revelado.
+- Ritual do Núcleo Kernbrot, clímax do arco Jaci.
+- Só na redenção bem-sucedida do Dante: Caverna dos Perdidos e, logo depois, na boca da Caverna, com a Edilma já livre, a escolha de perdoar ou rejeitar.
+- Última preparação no coração da floresta.
 - Subida pelas drenagens até debaixo da Cúpula.
 - Na arena da Cúpula, duas lutas seguidas: Sterling (Rede, apagão e restauração, Locke Core) em chão de cidade; ponto de retomada; Patch-Zero em chão de floresta, a última luta, com os cinco.
-- Selagem Patch-Zero. Finais escolhidos na arena, depois da luta.
+- Selagem Patch-Zero. Finais escolhidos na arena, depois da luta, nesta ordem: saída; só na captura e na redenção que falha, ida à Caverna dos Perdidos com a chave da bancada; cena do final; Retorno pós-clímax; epílogo do Ouro.
 
 ---
 
@@ -230,6 +236,10 @@ Sterling Locke publica tese DRE (Dynamic-Runtime Evaluation). Migra para setor p
 - **Stinger pós-créditos** ([[arco-principal]] B.8): célula isolada pulsando em laboratório distante.
 - **Hook 2:** Diário entry final mencionando sinal anômalo.
 - **Hook 3:** Áudio off-screen sugerindo Dante (ou alguém que poderia ser Dante).
+
+---
+
+## Ano +0.5 (seis meses pós-créditos)
 
 ### Cenários derivados por ending
 
@@ -287,4 +297,4 @@ Detalhes em cada [[CHARS]].
 
 ---
 
-**Última revisão:** 2026-12-24: até outubro o pai do Gus faz só visitas discretas, e outubro é a primeira volta dele às claras, pela decisão do líder de 24/12/2026 (Ato 1). Revisão anterior: 2026-12-23. Canônico. Ato 3 em duas lutas na Cúpula, calendário do jogo, data oficial do achado do Patch-Zero, duas mortes da FIR, sumiço do Bartolo, casas Vance e Sterling, pelas decisões de história do líder de 23/12/2026. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: o Ato 2 dura cerca de seis meses e meio, com cada arco em 2 a 4 semanas e a Festa da Compilação no fim dele, 21 dias antes do equinócio, e o gatilho do Dante dispara três recrutamentos depois da entrada dele ou no fim do último arco do Ato 2, o que vier primeiro (Ato 2); a ordem das cenas do Ato 3, da revelação do Dante ao epílogo do Ouro (Ato 3); a Catedral-Mãe como obra de gerações (Era 1); a causa real do surto de -8 revelada no nível Ouro de Knowledge, que não é o final (Era 3); tudo pela aceitação antecipada do líder de 25/12/2026. Dois encontros do canal 3 no Ato 2 e o terceiro na luta 1 da Cúpula, como no `arco-principal.md` (Ato 2), e os cenários de seis meses depois dos créditos em seção própria (Ano +0.5). Revisão anterior: 2026-12-24: até outubro o pai do Gus faz só visitas discretas, e outubro é a primeira volta dele às claras, pela decisão do líder de 24/12/2026 (Ato 1). Revisão anterior: 2026-12-23. Canônico. Ato 3 em duas lutas na Cúpula, calendário do jogo, data oficial do achado do Patch-Zero, duas mortes da FIR, sumiço do Bartolo, casas Vance e Sterling, pelas decisões de história do líder de 23/12/2026. Atualizações exigem aprovação do criador supremo.

@@ -4772,3 +4772,26 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 ### 2026-12-25 01:46 -0300 | Trechos marcados como segredo são reescritos
 - Todos os trechos publicados que o portão de termos marca como segredo do jogo são reescritos. Decidiu: o líder.
 - Pela autorização das 01:01: os dois documentos de mecânica cujo nome carrega o termo são renomeados sem ele, e o número e a referência da porta saem do documento público da sidequest. Opção recomendada, para o líder ver.
+
+### 2026-12-25 02:49 -0300 | Recomendações de história aplicadas pela autorização das 01:01
+- A2: o Padim Almagre tem dois momentos. Se o Gus contar a traição, a cena é na casa dele, onde ele se cala, agradece e fecha a porta da oficina dos fundos. Em todos os ramos vêm os três dias na Oficina Alencar, com o diário do Dante e a fala única. Só se o Gus contar vem a semana de sumiço, pelo resto do Ato 3, com a volta no Retorno. A parte do inventário de personagens espera o líder.
+- A3: em -2 o Calixto foi expulso e a fração dele foi reduzida, não destruída. Ele tem 15 anos no Ano 0, morre no ataque desse ano, e a chapa dele vai para a caixa do Cauã depois desse ataque. A parte do inventário de personagens espera o líder.
+- A5: o Ato 2 dura cerca de seis meses e meio; cada arco ocupa de 2 a 4 semanas, e o resto do tempo passa entre os arcos. A Festa da Compilação cai no fim do Ato 2, 21 dias antes do equinócio. A atividade do Dia do Tomo ficou como estava.
+- A7: na Caverna, o jogo não mostra se o Vorto morre ou foge. As duas versões são leituras, não ramos, e o caderno azul e a medalha podem ser achados no nível Ouro de Knowledge sem confirmar nada.
+- A8: no ritual do Núcleo Kernbrot estão a Jaci, a Mariana, o Gus e a Linda, cada um no papel que os textos já dão, e o resto do grupo está lá sem papel.
+- A9: o texto do narrador que deixa ambígua a morte do Sterling é a própria palavra "deprecado" na tela, sem frase nova.
+- A11: a ordem do Ato 3 é revelação, noite do Gus, cena do Almagre se o Gus contar, três dias do Almagre, masmorra final, ritual, Caverna e escolha só na redenção com sucesso (na boca da Caverna, com a Edilma já livre), última preparação, drenagens, as duas lutas da Cúpula, saída, ida à Caverna só na captura e na falha, cena do final, Retorno e epílogo do Ouro.
+- A12: só a redenção com sucesso tem a escolha de perdoar. Na captura, a oficina fica abandonada em todos os finais, e o Mateus recolhe o ferro de solda; na falha, a Edilma reabre a oficina sozinha em todos os finais.
+- A15: na sub-quest da Linda, a Torre Mater fica em uso, às escondidas. A linha do inventário de lugares espera o líder.
+- A17: as pistas da irmandade mais velha, dos objetos em volta do Gus e da carta ao tio ficam sem pagamento no jogo, para a continuação, sem cena nova, e o líder pode escolher depois onde cada uma se paga. A linha do conto do Pyotor ficou como estava.
+- A19: o alarme do Dante dispara três recrutamentos depois da entrada dele ou no fim do último arco do Ato 2, o que vier primeiro.
+- A20: o que se acha antes da escolha da saída e o texto marca com "Ouro" é do nível Ouro de Knowledge, não do final: a lista dos deprecados, as páginas do catálogo de crianças, a terceira peça da morte do pai do Dante e a causa do surto de -8. A genealogia do Sterling segue no melhor final, pela decisão do líder de 23/12.
+- A22: quantas sementes voltam depende só do final: nenhuma no Bronze, cerca de 60% na Prata e todas no Ouro. A sub-quest da base abandonada segue opcional e não muda a conta.
+- A23: na última luta, o companheiro que fica fora das quatro vagas fica na borda da arena, segurando a linha com os adultos, sem jogar.
+- A24: ir com o Dante ao bunker só soma Knowledge e não muda ramo, final nem cena.
+- A25: o padrão da saída oeste é o padrão numérico que se repete na borda da Selve Profunda, sem ligação com o F099 nem com o Locke Core. A resposta é desenhada à parte, sem pista que aponte para ela.
+- A26: a revelação do Seu Bertoldo pede só conhecer, por qualquer fonte, a figura que a ficha dele nomeia.
+- A29: a Catedral-Mãe é obra de gerações, começada por volta de -950, que termina quando o Helíaco Vyr a ergue e calibra, aos vinte e um anos.
+- A30: a fundação da Ordem Recursiva em -148 é informal no estatuto e cerimonial no rito. Nos 144 organismos da Orla Recursiva, a Atelaiá fez o catálogo de campo e a Anhuera o registro formal, sem edição.
+- Correções mecânicas, que seguem decisões já tomadas: a Gargi instalou o aparelho do Gus; o nome Padim Tércio Almagre; a Beatriz na décima sexta estação; a Belinor como mãe do Pyotor, morta semanas depois da visita; dois encontros do canal 3 no Ato 2 e o terceiro na luta 1; os cenários de seis meses depois dos créditos em seção própria; oito passos na missão de abertura; na Knowledge, as quatro dificuldades, o Sterling caindo no fim da luta 1 e os tetos e ganhos em porcentagem do total; a arena da Jaci na Selve Sombria; o Seu Bertoldo que conhece o Gus e finge que não em público; e, sem o perdão, o dragão que olha e não vem. A linha do inventário de lugares espera o líder.
+- Decidiu: o líder, por aceitação antecipada.

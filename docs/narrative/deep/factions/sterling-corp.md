@@ -84,7 +84,7 @@ Ano oito negativo. Engenharia financeira destrói cooperativa Alencar. Salviano 
 
 Ano oito negativo, mesmo trimestre. Batida casa Neumann. Toca-discos histórico Era 2 confiscado. Linda tem quatro anos. A FIR assina o auto.
 
-Ano oito negativo, mesmo trimestre. Surto silencioso no vilarejo Pelicano Branco. Lia e Solano Vanderbist morrem. Origem do surto rastreável, em audit Underground recuperado, a contaminação cruzada de aquífero por descarte experimental Core-Synth resgatado por Sterling Corp e disposto em zona de fronteira não-monitorada: o material dos testes clandestinos de bio-script DRE na fronteira da Selve. O audit acerta o descarte e erra só o mecanismo, porque não sabe que o teste cutucou um fragmento dormente, e a verdade inteira só aparece no Ouro do arco de Jaci. Sterling Corp registra o evento como "comportamento emergente inesperado de variável biótica externa"; Mariana Vanderbist anota "origem desconhecida"; o Underground, em voz alta, culpa o Patch-Zero. Jaci tem três anos.
+Ano oito negativo, mesmo trimestre. Surto silencioso no vilarejo Pelicano Branco. Lia e Solano Vanderbist morrem. Origem do surto rastreável, em audit Underground recuperado, a contaminação cruzada de aquífero por descarte experimental Core-Synth resgatado por Sterling Corp e disposto em zona de fronteira não-monitorada: o material dos testes clandestinos de bio-script DRE na fronteira da Selve. O audit acerta o descarte e erra só o mecanismo, porque não sabe que o teste cutucou um fragmento dormente, e a verdade inteira só aparece no nível Ouro de Knowledge do arco de Jaci. Sterling Corp registra o evento como "comportamento emergente inesperado de variável biótica externa"; Mariana Vanderbist anota "origem desconhecida"; o Underground, em voz alta, culpa o Patch-Zero. Jaci tem três anos.
 
 Ano sete negativo. Catedral Menor de Atelaiá contaminada. Aprendiz Hilário Tepenkov, da Ordem Recursiva, morre durante tentativa de descontaminação. A morte aparece como "isolamento profilático prolongado" em comunicação corporativa.
 
@@ -122,4 +122,4 @@ Há, ainda, os ornamentos. O pavimento do hall de entrada, tesselado em malha qu
 
 ---
 
-**Última revisão:** 2026-05-19. Canônico deep-lore. Não modificar sem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: a verdade inteira sobre o surto de -8 aparece no nível Ouro de Knowledge, que não é o final, pela aceitação antecipada do líder de 25/12/2026. Revisão anterior: 2026-05-19. Canônico deep-lore. Não modificar sem aprovação do criador supremo.

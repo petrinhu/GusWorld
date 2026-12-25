@@ -683,7 +683,7 @@ A regra é uma só: SELAR, NÃO ERRADICAR.
 **Tipo:** caderno de campo, papel pardo, ~30 páginas; ~12 sobreviventes (resto perdido na liquidação Sterling-FIR de -8).
 **Autor:** Salviano Alencar (pai morto de [[characters/dante-grid|Dante]]; cooperativa de mecânica justa).
 **Data:** ano -10 a -8 (últimas anotações).
-**Onde se encontra:** prateleira alta no Galpão Cooperativo abandonado, Periferia Industrial. Escondido por trás de pilha de caixas vazias. Mestre Almagre menciona vagamente em diálogo casual ("o caderno do Salviano tinha mais coisa do que ele dizia") — pista ambient.
+**Onde se encontra:** prateleira alta no Galpão Cooperativo abandonado, Periferia Industrial. Escondido por trás de pilha de caixas vazias. O Padim Tércio Almagre menciona vagamente em diálogo casual ("o caderno do Salviano tinha mais coisa do que ele dizia") — pista ambient.
 **Trigger:** sub-quest do arco Dante. Acessível em qualquer momento pós-recrutamento Dante; obrigatório para Knowledge alta linha Periferia. Gate: Knowledge média (interagir com prateleira alta requer Tavus-Drive nível 2). Knowledge alta destrava caderno integral.
 **Função:** humaniza Salviano (era pai presente, era técnico competente, viu Vorto chegando antes de morrer); reforça que Dante **viu** Vorto pelos olhos do pai antes de aceitar; substrato emocional pro reveal F026 (aliciamento começou no funeral). Fecha plants F019, F020, F021, F022.
 
@@ -1063,4 +1063,4 @@ qualquer coisa em si mesmos.
 
 ---
 
-**Última revisão:** 2026-05-16. Canônico (expansão Bloco G + Bloco H viralizado). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: o Almagre pelo nome do inventário de personagens, Padim Tércio Almagre (Documento 16). Revisão anterior: 2026-05-16. Canônico (expansão Bloco G + Bloco H viralizado). Atualizações exigem aprovação do criador supremo.

@@ -64,11 +64,11 @@ Tom autoral por origem:
 - **Tipo:** caderno de campo, papel pardo, ~30 páginas; ~12 sobreviventes (resto perdido na liquidação Sterling-FIR -8).
 - **Autor:** **Salviano Alencar** (pai morto de [[characters/dante-grid|Dante]]; cooperativa de mecânica justa).
 - **Data:** ano -10 a -8 (últimas anotações).
-- **Onde encontra:** prateleira alta no Galpão Cooperativo abandonado, Periferia Industrial. Escondido por trás de pilha de caixas vazias. Mestre Almagre menciona vagamente em diálogo casual ("o caderno do Salviano tinha mais coisa do que ele dizia"); pista ambient.
+- **Onde encontra:** prateleira alta no Galpão Cooperativo abandonado, Periferia Industrial. Escondido por trás de pilha de caixas vazias. O Padim Tércio Almagre menciona vagamente em diálogo casual ("o caderno do Salviano tinha mais coisa do que ele dizia"); pista ambient.
 - **Trigger:** pickup em sub-quest do arco Dante. Acessível em qualquer momento pós-recrutamento Dante; obrigatório para Knowledge alta linha Periferia.
 - **Gate:** Knowledge média (interagir com prateleira alta requer Tavus-Drive nível 2).
 - **Knowledge contribuição:** +3 Lore-Periferia (legado Alencar), +2 Lore-Era3 (FIR predatória), +1 Lore-Companion-Dante.
-- **Cross-link Bloco I:** **F019** (placa "ALENCAR & FILHOS"), **F020** (moldura vazia), **F021** (caixa zinco Edilma), **F022** (Mestre Almagre acolheu Dante aos 9).
+- **Cross-link Bloco I:** **F019** (placa "ALENCAR & FILHOS"), **F020** (moldura vazia), **F021** (caixa zinco Edilma), **F022** (Padim Tércio Almagre acolheu Dante aos 9).
 - **Conteúdo amostral (fragmento ato 2):**
   ```
   [página 7, fragmento]
@@ -246,7 +246,7 @@ Tom autoral por origem:
 - **Trigger:** sub-quest pós-recrutamento Jaci. Jaci pode ou não querer entrar (escolha narrativa contida). Se Jaci entra com o Gus, há cena curta (3 falas dela, sem espetáculo).
 - **Gate:** Knowledge média (sub-quest emocional).
 - **Knowledge contribuição:** +3 Lore-Pelicano-Branco, +2 Lore-Companion-Jaci, +2 Lore-Era3 (Sterling como vetor experimental), +1 Lore-Endings.
-- **Cross-link Bloco I:** (suporte ao plant **timeline -8 surto Pelicano Branco**; reforço lore-bible §13 linha "vetor experimental Sterling - causa real ending Ouro".)
+- **Cross-link Bloco I:** (suporte ao plant **timeline -8 surto Pelicano Branco**; reforço lore-bible §13 linha "vetor experimental Sterling - causa real no nível Ouro de Knowledge".)
 - **Conteúdo amostral:**
   ```
   [introdução]
@@ -532,4 +532,4 @@ Cenas de pickup emocional **nunca** envolvem música crescente, slow-motion, ou 
 
 ---
 
-**Última revisão:** 2026-05-16 (pós-aprovação). Canônico (Bloco H, doc 2 de 2). Os 23 DD-001 a DD-023 preservam integralmente o conteúdo canônico de [[in-world-docs]] (Bloco G originais 1-15 + Bloco H viralizado 16-23). Aprovação do criador supremo registrada em 2026-05-16: 8 propostas autorais DD-016 a DD-023 promovidas a canônicas.
+**Última revisão:** 2026-12-25: o Almagre pelo nome do inventário de personagens, Padim Tércio Almagre (DD-016); a causa real do surto de -8 no nível Ouro de Knowledge, que não é o final, pela aceitação antecipada do líder de 25/12/2026 (DD-020). Revisão anterior: 2026-05-16 (pós-aprovação). Canônico (Bloco H, doc 2 de 2). Os 23 DD-001 a DD-023 preservam integralmente o conteúdo canônico de [[in-world-docs]] (Bloco G originais 1-15 + Bloco H viralizado 16-23). Aprovação do criador supremo registrada em 2026-05-16: 8 propostas autorais DD-016 a DD-023 promovidas a canônicas.

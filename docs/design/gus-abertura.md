@@ -240,7 +240,7 @@ O documento `arco-principal.md` (canônico, Revisão 1) já contém um rascunho 
 
 **Recomendação estrutural (não decisão):** após aprovação deste esqueleto pelo criador, `arco-principal.md` §Ato 1 Setup precisa de uma passada de sincronização (fora do escopo deste documento) para alinhar os sub-beats "Catalyst" e "Recrutamento Companion #1" à nova decisão. Até lá, este documento (`gus-abertura.md`) é a fonte mais recente para a abertura; `arco-principal.md` §Ato 1 Setup fica marcado como defasado nesse trecho específico, sem prejuízo do resto do documento (que segue canônico).
 
-> **RESOLVIDO (2026-07-12):** a sincronização foi APLICADA no `arco-principal.md` + `caua-volt.md` (via `narrative-designer`, verificada; commit `6d51ca1`) conforme as decisões da §13.9. Resíduos posteriores fechados: `comic-reliefs/cena-03-funciona-no-meu-drive.md` e `comic-reliefs/cena-10-nao-e-magia-e-cache.md` verificadas limpas, `comic-reliefs/cena-04-force-push.md` sincronizada; spec do Cauã (vault) verificada limpa; **calibragem do gatilho Dante** = após 3 de 5 recrutamentos (~60%; não conta o retorno do Cauã), propagada por `arco-principal.md` + `comic-reliefs.md`. `arco-principal.md` §Ato 1 deixa de estar defasado.
+> **RESOLVIDO (2026-07-12):** a sincronização foi APLICADA no `arco-principal.md` + `caua-volt.md` (via `narrative-designer`, verificada; commit `6d51ca1`) conforme as decisões da §13.9. Resíduos posteriores fechados: `comic-reliefs/cena-03-funciona-no-meu-drive.md` e `comic-reliefs/cena-10-nao-e-magia-e-cache.md` verificadas limpas, `comic-reliefs/cena-04-force-push.md` sincronizada; spec do Cauã (vault) verificada limpa; **calibragem do gatilho Dante** = três recrutamentos depois da entrada do Dante, sem contar o retorno do Cauã, ou o fim do último arco do Ato 2, o que vier primeiro, como em `arco-principal.md` § "Foreshadow Dante: timing detalhado" (decisões do líder de 23/12/2026 e 25/12/2026). `arco-principal.md` §Ato 1 deixa de estar defasado.
 
 ---
 
@@ -287,7 +287,7 @@ Encaixa **imediatamente após o Beat 5** (§6): o Gus sai do apartamento Vance, 
 | A fonte (aparato Era 1) | Um pilar menor da mesma obra do **"Pilar Era 1 (canal esculpido)"**, nos níveis de cima dos Dutos; o pilar grande, no quinto nível, fica para uma visita posterior (decisão do líder de 23/12/2026) | `PLACES.md` §5 (linha "Pilar Era 1 (canal esculpido)"), que ainda não registra o pilar menor | cenário-vestígio já previsto |
 | Peso temático do Cauã | **Subestação 7** (destruída pelo Sterling, morte de Davi Berenger, Cauã tinha 8) fica nos Dutos | `PLACES.md` §5 (linha "Subestação 7"); `characters/caua-volt.md` | encontrar o Cauã no lar-ferido dele carrega sentido de graça |
 
-### 13.3. Espinha da missão (7 passos)
+### 13.3. Espinha da missão (8 passos)
 
 | # | Passo | Pillar / função | Custo de produção |
 |---|---|---|---|

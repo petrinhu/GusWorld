@@ -26,23 +26,23 @@ Knowledge total é a **soma de categorias independentes**, cada uma com cap teó
 
 ### 2.1 As 15 categorias canônicas (10 no agrupamento operacional)
 
-| # | Categoria | Cap teórico | Foco | Crescimento dominante |
+| # | Categoria | Cap teórico (% do total) | Foco | Crescimento dominante |
 |---|---|---|---|---|
-| 1 | **Lore-Era1** (Neo-Sylvania) | ~70 | Cripto-glifos, catedrais Neo-Sylvania, ruínas Era 1, ecologia ancestral. | Decifragem + leitura de cripto-glifo + scan de prop ambient antigo. |
-| 2 | **Lore-Era2** (Era do Compilador) | ~60 | Pioneiros, cooperativas, FIR original, Berenger-Vanderbist, Tomo da Pilha Sobrecarregada, Última Frequência. | Conversa NPC veterano + doc descobrível Era 2 + props cooperativos. |
-| 3 | **Lore-Era3** (Era Sterling) | ~70 | Sterling Corp, GRE, Janelarum 2.0, FIR vassala, Cult Mirage, Patch-Zero captura. | Doc descobrível Era 3 + cena cômica satirizando propaganda + scan de drone. |
-| 4 | **Companion-Cauã** | ~50 | Wound Davi Berenger, Subestação 7, Dutos Infernais, família Berenger. | Mini-quests arco + sub-quest "favor pequeno" + ficha atualizada. |
-| 5 | **Companion-Iara** | ~50 | Adila, Cult Mirage, Atualização Sensorial, ala artista, origem desconhecida. | Mini-quests arco + sub-quest liberação ala artista + sub-quest origem opcional. |
-| 6 | **Companion-Bento** | ~50 | Hilário, Aldebrando, Ordem Recursiva, catedrais saqueadas, Beatriz Pólvora. | Mini-quests arco + diário Aldebrando + cripto-glifos decifrados. |
-| 7 | **Companion-Linda** | ~50 | Pais, batida -8, toca-discos Neumann, Underground, Cidades-Gêmeas, vinil Última Frequência. | Mini-quests arco + decifragem rádio + sub-quest cross-arco Periferia (Tiago-Bartolo). |
-| 8 | **Companion-Dante** | ~50 | Salviano, Edilma, cooperativa Alencar, traição. **Categoria cresce mais retroativamente após reveal climax Etapa 1.** | Sub-quest "Auditoria Cruzada" + memórias formativas pós-reveal + ficha atualizada double-layer. |
-| 9 | **Companion-Jaci** | ~50 | Lia, Solano, Pelicano Branco, Mariana, sementes-relíquia, Selve Profunda. | Mini-quests arco + sub-quest cruzada Mariana + decifragem doc 7. |
-| 10 | **Sterling / Patch-Zero** | ~80 | Antagonistas. Filosofia DRE, conglomerados canibalizados, captura Patch-Zero, 4 canais. | Doc 1 (tratado DRE) + doc 5 (audit Apex-Data) + doc 14 (Penedo-Locke) + ficha + canais Patch-Zero. |
-| 11 | **Magia formal** | ~70 | Glyph/Token/Conjuro/Codex, linguagens (C-Arcane, Asmódico, Óxido, Pythia), grammar de cartas, combos secretos. | Mestria por uso (carta) + decifragem cripto-glifo + lição de companion (Asmódico via Bento, Óxido via Iara/Linda, Pythia via Cauã/Jaci). |
-| 12 | **Natureza-matemática** | ~60 | Sequência recorrente, fractais, Mandelbrot, Markov, ruído coerente (Perlin/Simplex), anomalias Pillar 2. | Scan via óculos táticos + decifragem padrão fauna/flora + bestiary completado. |
-| 13 | **Cidade / Selve** (Pillar 5) | ~60 | 8 settings master, mapas, landmarks ocultos, fog-of-war. | Exploração + landmark oculto descoberto + scan setting completo. |
-| 14 | **Cultural** | ~40 | Tradições, festas, comidas, cumprimentos, calendário, costumes ([[tradicoes-cultura]]). | Participação em festa + conversa com NPC ambient + observação de saudação local. |
-| 15 | **Mecânico-meta** | ~30 | Knowledge sobre o próprio sistema. Cross-references entre 2+ entries pelo player. Auto-leitura. | Cross-reference (cruzar 2 entries em janela de leitura) + insight de glossário + leitura repetida de doc em novo contexto. |
+| 1 | **Lore-Era1** (Neo-Sylvania) | ~8,3% | Cripto-glifos, catedrais Neo-Sylvania, ruínas Era 1, ecologia ancestral. | Decifragem + leitura de cripto-glifo + scan de prop ambient antigo. |
+| 2 | **Lore-Era2** (Era do Compilador) | ~7,1% | Pioneiros, cooperativas, FIR original, Berenger-Vanderbist, Tomo da Pilha Sobrecarregada, Última Frequência. | Conversa NPC veterano + doc descobrível Era 2 + props cooperativos. |
+| 3 | **Lore-Era3** (Era Sterling) | ~8,3% | Sterling Corp, GRE, Janelarum 2.0, FIR vassala, Cult Mirage, Patch-Zero captura. | Doc descobrível Era 3 + cena cômica satirizando propaganda + scan de drone. |
+| 4 | **Companion-Cauã** | ~6,0% | Wound Davi Berenger, Subestação 7, Dutos Infernais, família Berenger. | Mini-quests arco + sub-quest "favor pequeno" + ficha atualizada. |
+| 5 | **Companion-Iara** | ~6,0% | Adila, Cult Mirage, Atualização Sensorial, ala artista, origem desconhecida. | Mini-quests arco + sub-quest liberação ala artista + sub-quest origem opcional. |
+| 6 | **Companion-Bento** | ~6,0% | Hilário, Aldebrando, Ordem Recursiva, catedrais saqueadas, Beatriz Pólvora. | Mini-quests arco + diário Aldebrando + cripto-glifos decifrados. |
+| 7 | **Companion-Linda** | ~6,0% | Pais, batida -8, toca-discos Neumann, Underground, Cidades-Gêmeas, vinil Última Frequência. | Mini-quests arco + decifragem rádio + sub-quest cross-arco Periferia (Tiago-Bartolo). |
+| 8 | **Companion-Dante** | ~6,0% | Salviano, Edilma, cooperativa Alencar, traição. **Categoria cresce mais retroativamente após reveal climax Etapa 1.** | Sub-quest "Auditoria Cruzada" + memórias formativas pós-reveal + ficha atualizada double-layer. |
+| 9 | **Companion-Jaci** | ~6,0% | Lia, Solano, Pelicano Branco, Mariana, sementes-relíquia, Selve Profunda. | Mini-quests arco + sub-quest cruzada Mariana + decifragem doc 7. |
+| 10 | **Sterling / Patch-Zero** | ~9,5% | Antagonistas. Filosofia DRE, conglomerados canibalizados, captura Patch-Zero, 4 canais. | Doc 1 (tratado DRE) + doc 5 (audit Apex-Data) + doc 14 (Penedo-Locke) + ficha + canais Patch-Zero. |
+| 11 | **Magia formal** | ~8,3% | Glyph/Token/Conjuro/Codex, linguagens (C-Arcane, Asmódico, Óxido, Pythia), grammar de cartas, combos secretos. | Mestria por uso (carta) + decifragem cripto-glifo + lição de companion (Asmódico via Bento, Óxido via Iara/Linda, Pythia via Cauã/Jaci). |
+| 12 | **Natureza-matemática** | ~7,1% | Sequência recorrente, fractais, Mandelbrot, Markov, ruído coerente (Perlin/Simplex), anomalias Pillar 2. | Scan via óculos táticos + decifragem padrão fauna/flora + bestiary completado. |
+| 13 | **Cidade / Selve** (Pillar 5) | ~7,1% | 8 settings master, mapas, landmarks ocultos, fog-of-war. | Exploração + landmark oculto descoberto + scan setting completo. |
+| 14 | **Cultural** | ~4,8% | Tradições, festas, comidas, cumprimentos, calendário, costumes ([[tradicoes-cultura]]). | Participação em festa + conversa com NPC ambient + observação de saudação local. |
+| 15 | **Mecânico-meta** | ~3,6% | Knowledge sobre o próprio sistema. Cross-references entre 2+ entries pelo player. Auto-leitura. | Cross-reference (cruzar 2 entries em janela de leitura) + insight de glossário + leitura repetida de doc em novo contexto. |
 
 > **Nota:** numeração textual lista 15 categorias, mas o agrupamento operacional é 10 (Companion-X em 6 sub-barras condensam no agregado "Companions", as restantes 9 são standalone). Decisão pragmática para HUD: 9 barras micro visíveis sob o agregado (a Mecânico-meta fica fora do HUD). O total é o somatório das categorias, sem capping cruzado.
 
@@ -58,36 +58,36 @@ Plus: cada categoria corresponde a um eixo do mundo (eras + companions + magia +
 
 Crescimento por trigger único catalogado. Cada trigger tem ID de eventual no save (evita double-count). Repetições controladas conforme tabela.
 
-| Trigger | Categoria(s) impactada(s) | +X pontos | Repetível? | Notas |
+| Trigger | Categoria(s) impactada(s) | +X% do total | Repetível? | Notas |
 |---|---|---|---|---|
-| Ler doc descobrível pela 1ª vez | Era apropriada + (Cultural ou Sterling/Patch-Zero quando aplicável) | +3 a +6 | Não (primeira leitura única) | Doc 1 (tratado DRE) = +6 a Sterling/PZ. Doc 7 (fragmentos Selve) = +5 a E1. |
-| Reler doc com novo contexto (Knowledge maior) | Era + Mecânico-meta | +1 | Sim, 1× por novo contexto | "Novo contexto" = ganhou >+20 pontos Knowledge desde última leitura. |
-| Decifrar cripto-glifo (puzzle ativo) | Lore-Era1 + Magia formal | +5 | Não (por glifo) | Bento na party multiplica eficiência (+2 bônus). |
-| Conversar com NPC novo (1ª vez) | Cultural | +1 | Não | NPC ambient nomeado conta; NPC genérico não. |
-| Conversar com NPC veterano sobre tema novo | Cultural ou Era apropriada | +1 | Sim por tema único | Almagre sobre Davi Berenger (cross-arco Cauã-Periferia) = +2 a COM-CAU. |
-| Atualizar ficha companion (evento pivotal) | Companion-X | +2 a +5 | Por evento | Reveal climax Etapa 1 atualiza Companion-Dante double-layer (+8 retroativo). |
-| Descobrir landmark oculto | Cidade/Selve | +3 | Não | Landmark = local marcado em mapa que requer scan ou rota não-trivial. |
-| Completar bestiary entry (kill cap) | Magia + Natureza-matemática | +2 | Não | Comum (4 kills) = +2; Mestre raro (4 kills) = +5; Boss único (1 kill) = +8. |
-| Anotação manuscrito auto-gerada pós-cena chave | Depende do contexto | +1 a +2 | Não | Beat Kishōtenketsu gera entry; entry vale +1 (Ki/Sho) ou +2 (Ten/Ketsu). |
-| Cross-reference manual (cruzar 2 entries em janela) | Mecânico-meta | +2 | Sim por par único | Cruzamento canônico: doc 5 (Apex-Data) + doc 13 (Davi Berenger) = +3 a COM-CAU + STE. |
-| Scan de prop ambient (óculos táticos) | Categoria do prop | +1 a +2 | Não por prop | Engrenagem-mestre de dentes em razão recorrente, Catedral (F069) = +2 a E1. |
-| Scan de fauna/flora Selve | Natureza-matemática | +1 | Não por espécie | 100% bestiary Selve = +60 cap categoria. |
-| Participar de festa/tradição | Cultural | +2 | Sim por tradição única | Festa da Compilação Era 2, Noite Calada Underground, etc. |
-| Combate boss (bestiary completo) | Magia + setting + Sterling/PZ se aplicável | +2 a +5 | Não | Boss Sterling (Locke Core) = +5 a STE/PZ. |
-| Completar sub-quest opcional | Companion-X + Era apropriada | +5 a +10 | Não | "Auditoria Cruzada" (F125) = +8 a Companion-Dante + +3 a Sterling. |
-| Decifrar mensagem cifrada (rádio, código Pythia) | Magia + Cultural ou companion-âncora | +3 a +5 | Não por mensagem | Carta Tiago (F086) = +5 a Companion-Linda. |
-| Branching foldback escolha pesada | Companion-X envolvido | +2 | Não por branch | Não é farmar, e sim registrar que escolheu. |
+| Ler doc descobrível pela 1ª vez | Era apropriada + (Cultural ou Sterling/Patch-Zero quando aplicável) | +0,36 a +0,71 | Não (primeira leitura única) | Doc 1 (tratado DRE) = +0,71% a Sterling/PZ. Doc 7 (fragmentos Selve) = +0,60% a E1. |
+| Reler doc com novo contexto (Knowledge maior) | Era + Mecânico-meta | +0,12 | Sim, 1× por novo contexto | "Novo contexto" = ganhou mais de 2,38% de Knowledge total desde a última leitura. |
+| Decifrar cripto-glifo (puzzle ativo) | Lore-Era1 + Magia formal | +0,60 | Não (por glifo) | Bento na party multiplica eficiência (+0,24% de bônus). |
+| Conversar com NPC novo (1ª vez) | Cultural | +0,12 | Não | NPC ambient nomeado conta; NPC genérico não. |
+| Conversar com NPC veterano sobre tema novo | Cultural ou Era apropriada | +0,12 | Sim por tema único | Almagre sobre Davi Berenger (cross-arco Cauã-Periferia) = +0,24% a COM-CAU. |
+| Atualizar ficha companion (evento pivotal) | Companion-X | +0,24 a +0,60 | Por evento | Reveal climax Etapa 1 atualiza Companion-Dante double-layer (+0,95% retroativo). |
+| Descobrir landmark oculto | Cidade/Selve | +0,36 | Não | Landmark = local marcado em mapa que requer scan ou rota não-trivial. |
+| Completar bestiary entry (kill cap) | Magia + Natureza-matemática | +0,24 | Não | Comum (4 kills) = +0,24%; Mestre raro (4 kills) = +0,60%; Boss único (1 kill) = +0,95%. |
+| Anotação manuscrito auto-gerada pós-cena chave | Depende do contexto | +0,12 a +0,24 | Não | Beat Kishōtenketsu gera entry; entry vale +0,12% (Ki/Sho) ou +0,24% (Ten/Ketsu). |
+| Cross-reference manual (cruzar 2 entries em janela) | Mecânico-meta | +0,24 | Sim por par único | Cruzamento canônico: doc 5 (Apex-Data) + doc 13 (Davi Berenger) = +0,36% a COM-CAU + STE. |
+| Scan de prop ambient (óculos táticos) | Categoria do prop | +0,12 a +0,24 | Não por prop | Engrenagem-mestre de dentes em razão recorrente, Catedral (F069) = +0,24% a E1. |
+| Scan de fauna/flora Selve | Natureza-matemática | +0,12 | Não por espécie | 100% bestiary Selve = +7,14%, o cap inteiro da categoria. |
+| Participar de festa/tradição | Cultural | +0,24 | Sim por tradição única | Festa da Compilação Era 2, Noite Calada Underground, etc. |
+| Combate boss (bestiary completo) | Magia + setting + Sterling/PZ se aplicável | +0,24 a +0,60 | Não | Boss Sterling (Locke Core) = +0,60% a STE/PZ. |
+| Completar sub-quest opcional | Companion-X + Era apropriada | +0,60 a +1,19 | Não | "Auditoria Cruzada" (F125) = +0,95% a Companion-Dante + +0,36% a Sterling. |
+| Decifrar mensagem cifrada (rádio, código Pythia) | Magia + Cultural ou companion-âncora | +0,36 a +0,60 | Não por mensagem | Carta Tiago (F086) = +0,60% a Companion-Linda. |
+| Branching foldback escolha pesada | Companion-X envolvido | +0,24 | Não por branch | Não é farmar, e sim registrar que escolheu. |
 
 > **Anti-grind explícito:** Knowledge **não cresce** com combate repetido (matar o mesmo inimigo cap-completado dá zero), com farming de moeda, com viagem repetida entre settings, com diálogo repetido com NPC já completado. Cresce com descoberta única + cross-reference + dedução. Pillar 1 protege contra grind degenerativo ([[pillars]] §Anti-pillars).
 
 ### 3.1 Bônus condicionais
 
-- **Bento na party:** +1 bônus em qualquer trigger E1 (decifragem, cripto-glifo, prop Neo-Sylvania).
-- **Iara na party:** +1 bônus em decifragem Óxido (mensagens cifradas).
-- **Cauã + Linda na party simultaneamente:** +1 bônus em qualquer trigger E2 cooperativo (eco F088 + F074 caixas zinco).
-- **Jaci na party em Selve:** +1 bônus em scan fauna/flora.
-- **Dante na party em Periferia:** **zero bônus** (foreshadow F006: Dante mimetiza cultura local mas não a habita). Sub-quest "Auditoria Cruzada" (F125) destrava retroativamente bônus de +3 a Companion-Dante quando completada.
-- **Óculos táticos modo scan ativo:** +1 bônus em scan de prop ambient antigo (Era 1 e Era 2). Custa AP-parcial.
+- **Bento na party:** +0,12% de bônus em qualquer trigger E1 (decifragem, cripto-glifo, prop Neo-Sylvania).
+- **Iara na party:** +0,12% de bônus em decifragem Óxido (mensagens cifradas).
+- **Cauã + Linda na party simultaneamente:** +0,12% de bônus em qualquer trigger E2 cooperativo (eco F088 + F074 caixas zinco).
+- **Jaci na party em Selve:** +0,12% de bônus em scan fauna/flora.
+- **Dante na party em Periferia:** **zero bônus** (foreshadow F006: Dante mimetiza cultura local mas não a habita). Sub-quest "Auditoria Cruzada" (F125) destrava retroativamente bônus de +0,36% a Companion-Dante quando completada.
+- **Óculos táticos modo scan ativo:** +0,12% de bônus em scan de prop ambient antigo (Era 1 e Era 2). Custa AP-parcial.
 
 ---
 
@@ -99,6 +99,8 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 
 **Sem trava por categoria:** nenhuma categoria com poucos pontos fecha a saída norte ou a oeste; só a porcentagem do total conta, e no Ouro também o padrão (decisão do líder de 24/12/2026).
 
+**O padrão da saída oeste** é o padrão numérico recorrente na borda da Selve Profunda (`environments/08-selve-profunda.md` §7), sem ligação com o F099 nem com o Locke Core. A resposta dele se desenha à parte, sem pista que aponte para ela (GW-38; decisão do líder de 25/12/2026).
+
 ### 4.1 Bronze (rota de fuga, low-knowledge)
 
 **Threshold canônico:** nenhum, porque a saída leste abre sempre (decisão do líder de 24/12/2026). Com Knowledge total **abaixo de 50%**, ela é a única aberta (decisão do líder de 24/12/2026: só a porcentagem abre as saídas).
@@ -107,7 +109,7 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 
 **Cena do final (saída leste):**
 - Duração ~30 segundos. Narração curta.
-- Sterling cai e some da cadeira; no Bronze, o Diário anota o boato de que ele fugiu para um refúgio corporativo subterrâneo, sem confirmação; GRE continua em standby parcial.
+- Sterling já caiu no fim da luta 1, antes da luta 2 e das saídas, e sumiu da cadeira; no Bronze, o Diário anota o boato de que ele fugiu para um refúgio corporativo subterrâneo, sem confirmação; GRE continua em standby parcial.
 - Companions sobrevivem todos. Dante: como em todos os endings, morto ou dado como morto (na captura, em custódia, sem corpo; F105).
 
 **Estado do mundo:**
@@ -125,13 +127,13 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 
 **Cena do final (saída norte):**
 - Duração ~60 segundos. Cena composta.
-- Sterling cai. Patch-Zero selado e adormecido em laboratório controlado (não destruído; coerência Pillar 2: caos irredutível existe).
+- Sterling já caiu no fim da luta 1, antes da luta 2 e das saídas. Patch-Zero selado e adormecido em laboratório controlado (não destruído; coerência Pillar 2: caos irredutível existe).
 - Dante: morto ou dado como morto, conforme o branching #5.
 
 **Estado do mundo:**
 - Polis-Vermelha começa recuperação lenta (foreshadow F113 contido).
 - Cidades-Gêmeas estabilizadas se branching #4 = alertar; senão demoram pouco mais (sem perda total).
-- Vilarejo seguro, com 60% das sementes-relíquia recuperadas via sub-quest base Sterling abandonada (acessível com Knowledge média + Jaci na party).
+- Vilarejo seguro, com cerca de 60% das sementes-relíquia de volta. A contagem depende só do final; a sub-quest da base Sterling abandonada (acessível com Knowledge média + Jaci na party) segue opcional e não muda a contagem (decisão do líder de 25/12/2026).
 - Cena final: Gus na bancada. Mãe entra. Janela: holografia Sterling apagou, neon de volta ao tom otimista. Som distante de pássaro mecânico (Catedrais Neo-Sylvania ressoam de novo).
 - F104 toca em pulsação moderada.
 
@@ -145,7 +147,7 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 
 **Cena do final (saída oeste):**
 - Duração ~120 segundos. Composta + sequência de puzzle Knowledge-driven.
-- Sterling cai sem fala dramática e parece morrer, mas o texto do narrador deixa a morte ambígua, como gancho para continuação. Cúpula apaga.
+- Sterling já caiu no fim da luta 1, antes da luta 2 e das saídas, sem fala dramática, e parece morrer, e o texto do narrador, a própria palavra "deprecado" na tela, deixa a morte ambígua, como gancho para continuação ([[arco-principal]] Etapa 6). Cúpula apaga.
 - Patch-Zero sob selagem reforçada pós-jogo (não solto). Cooperação internacional ativa (Cidades-Gêmeas + Heliópolis-Nova).
 - Dante: o Ouro não depende do ramo do Dante, e em todos os ramos o Dante termina morto ou dado como morto; na redenção com sucesso ele morre na Caverna dos Perdidos salvando o Gus, e, se depois da Caverna o Gus o perdoa, o epílogo ganha a Oficina Alencar reaberta com o Almagre; a Cena 4 (F128) não depende do Dante.
 
@@ -158,7 +160,7 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 1. Vilarejo do Pelicano Branco em festival. Jaci com avó Mariana. Pena de pelicano branco (F101) recontextualizada. A Jaci, já com o cordão de 89 nós no pulso, dá o primeiro nó num cordão novo de cipó e o entrega à criança mais nova do vilarejo, contando a mesma história ("cada nó é um inverno"); a Mariana olha e não diz nada: a tradição passou de mão (F102).
 2. Bento em outra catedral, aberta ao público. Primeira lição de Asmódico a uma criança. Engrenagem-mestre de dentes em razão recorrente girando de fundo.
 3. Cauã + Linda fundando oficina mista nos Dutos Infernais (Subestação 7 reconvertida como hub seguro juvenil pós-jogo). Mara Bento ouve vinil Última Frequência reconstituído, com o pedaço que o Gus devolve, se ela lhe deu (eco F088).
-4. **Cena Beatriz Pólvora** (F128). Beatriz aos 17 (+1 ano timeskip) abre Escola de Asmódico aberta a não-membros da Ordem Recursiva, na Praça do Compilador da Periferia (escolha simbólica: tradição catedral encontra território cooperativo Era 2). Crianças da Periferia se inscrevem. Mestre Almagre passa, faz sinal de aprovação com a cabeça (não fala; recuperou em parte da quebra moral pós-reveal Dante). Bento aparece 1 segundo no fundo, segurando escudo-catedral, sorri pequeno. Duração 8-12 segundos sem diálogo. Tradição flexível continua viva, não dogma.
+4. **Cena Beatriz Pólvora** (F128). Beatriz aos 17 (+1 ano timeskip) abre Escola de Asmódico aberta a não-membros da Ordem Recursiva, na Praça do Compilador da Periferia (escolha simbólica: tradição catedral encontra território cooperativo Era 2). Crianças da Periferia se inscrevem. O Padim Tércio Almagre passa, faz sinal de aprovação com a cabeça (não fala; recuperou em parte da quebra moral pós-reveal Dante). Bento aparece 1 segundo no fundo, segurando escudo-catedral, sorri pequeno. Duração 8-12 segundos sem diálogo. Tradição flexível continua viva, não dogma.
 
 **F104 ainda toca em pulsação leve.** Patch-Zero **nunca** destruído (coerência Pillar 2). A ameaça persiste mesmo em Ouro. O sequel hook é canônico e universal.
 
@@ -317,7 +319,7 @@ Knowledge **não cresce** com:
 - Farming de moeda (zero correlação).
 - Viagem repetida entre settings (não há "explorar de novo" valendo Knowledge).
 - Diálogo repetido com NPC já completado (NPC só rende Knowledge na 1ª conversa por tema; temas são finitos).
-- Re-leitura de doc sem novo contexto (gate "ganhou >20 pontos desde última leitura" obrigatório).
+- Re-leitura de doc sem novo contexto (gate "ganhou mais de 2,38% de Knowledge total desde a última leitura" obrigatório).
 
 Knowledge **cresce** com:
 - Descoberta única (1ª visita, 1ª conversa, 1ª leitura, 1º scan).
@@ -331,7 +333,7 @@ Pillar 1 protege contra grind degenerativo. **O sistema literalmente não respon
 
 ### 8.1 Janelas de cross-reference
 
-Cross-reference manual é o trigger mais "exigente" do sistema. Player abre 2 entries em janelas comparativas no Diário (UI permite split-view, [[ui-spec]] §4 detalha). Se as 2 entries têm relação canônica registrada (`cross_ref_pairs` no save schema), Knowledge Mecânico-meta + 2 pontos.
+Cross-reference manual é o trigger mais "exigente" do sistema. Player abre 2 entries em janelas comparativas no Diário (UI permite split-view, [[ui-spec]] §4 detalha). Se as 2 entries têm relação canônica registrada (`cross_ref_pairs` no save schema), Knowledge Mecânico-meta + 0,24% do total.
 
 Pares canônicos exemplo (lista completa em [[foreshadow-links]] §3):
 - Doc 5 (Apex-Data audit) ↔ Cena 11 `comic-reliefs/cena-11-janelarum-travou-de-novo.md` (Janelarum trava). Pattern: engenharia de colapso Sterling.
@@ -341,31 +343,31 @@ Pares canônicos exemplo (lista completa em [[foreshadow-links]] §3):
 
 ### 8.2 Limite de mecânico-meta
 
-Categoria Mecânico-meta tem cap baixo (~30) intencionalmente. Não pode "destravar Ouro só fazendo cross-references": sem as outras categorias substanciais, o total não chega aos 75%. Mecânico-meta é tempero, não prato principal.
+Categoria Mecânico-meta tem cap baixo (~3,6% do total) intencionalmente. Não pode "destravar Ouro só fazendo cross-references": sem as outras categorias substanciais, o total não chega aos 75%. Mecânico-meta é tempero, não prato principal.
 
 ---
 
 ## 9. Knowledge × dificuldade × acessibilidade
 
-### 9.1 Difficulty Normal (default)
+### 9.1 Fácil, Médio (padrão) e Difícil
 
 - Curvas conforme §7.
 - Knowledge auto-tracking ativo.
 - Notificações de gate ativas.
 - Preview "próximo gate" disponível em pause.
 
-### 9.2 Difficulty Hard (unlock pós-zerar)
+### 9.2 Hardcore (destravado ao terminar no Difícil)
 
 - Permadeath + kernel panic puzzle ([[pillars]] §Pillar 4).
 - **Knowledge não muda na escala.** Score continua sendo o mesmo critério.
 - Notificações de gate **desativadas por default** (player vê só score numérico, sem feedback "Prata acessível").
 - Preview "próximo gate" oculto. Player descobre por exploração + Diário.
-- **Razão:** Hard é desafio para player que já entendeu o sistema. Knowledge fica como saberança bruta, sem mão-no-cabresto.
+- **Razão:** Hardcore é desafio para player que já entendeu o sistema. Knowledge fica como saberança bruta, sem mão-no-cabresto.
 
 ### 9.3 Acessibilidade
 
 - **Hint mode (opcional):** player pode ativar dicas extras no Diário (entries mostram "explore [setting] para destravar". Knowledge não é afetado, apenas legibilidade da exploração). Compensação para players cognitivos que querem o conteúdo sem decifrar pista.
-- **Auto-cross-reference (opcional):** modo onde o jogo sugere ativamente cruzamentos canônicos quando player abre uma das 2 entries. Knowledge Mecânico-meta + 1 (não +2; preserva agência mecânica).
+- **Auto-cross-reference (opcional):** modo onde o jogo sugere ativamente cruzamentos canônicos quando player abre uma das 2 entries. Knowledge Mecânico-meta + 0,12% do total (não + 0,24%; preserva agência mecânica).
 - **Text-to-speech:** ideia registrada, **fora da 1.0** (`C-04`, `GODS_LAWS.md` GW-29: o corte é amplo, o jogo não tem voz nenhuma, e a distinção "UI assistiva, não personagem" não abre exceção). Se voltar, é como **add-on pós-lançamento**: leitura em voz neutra, não dramatizada, das entries, nunca voz de personagem.
 - **Detalhe pleno em [[ui-spec]] §8.**
 
@@ -455,4 +457,4 @@ Aplicáveis a sistemas Knowledge:
 
 ---
 
-**Última revisão:** 2026-12-25. 100% de Knowledge total é tudo que existe no jogo para descobrir, e o total se expressa só em porcentagem (§2, §2.1, §5.1, §7), pela decisão do líder de 25/12/2026 sobre o total do diário. Revisão anterior: 2026-12-24. A saída leste abre sempre (§4.1), o Ouro não depende do ramo do Dante e a morte do Sterling fica ambígua (§4.3), pelas decisões do líder de 24/12/2026; só a porcentagem do total abre a saída norte e a oeste, que pede também o padrão, sem requisito extra e sem trava por categoria (§2, §2.2, §4, §5, §7, §8.2, §12), pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída; o Patch-Zero em laboratório controlado no Prata (§4.2), pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo, e no Ouro a selagem reforçada de `characters/patch-zero.md` (§4.3); no Bronze, as sementes recuperadas na missão do Ato 2 se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4.1). Revisão anterior: 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).
+**Última revisão:** 2026-12-25. 100% de Knowledge total é tudo que existe no jogo para descobrir, e o total se expressa só em porcentagem (§2, §2.1, §5.1, §7), pela decisão do líder de 25/12/2026 sobre o total do diário, que também põe em porcentagem do total os caps (§2.1, §8.2) e os ganhos (§3, §3.1, §8, §8.1, §9.3). O Sterling cai no fim da luta 1, antes da luta 2 e das saídas (§4.1 a §4.3), como em [[arco-principal]] Etapa 5; as quatro dificuldades de `docs/design/mecanicas/modos-morte.md` §1 (§9); o Padim Tércio Almagre pelo nome do inventário de personagens (§4.3). Pela aceitação antecipada do líder de 25/12/2026: a palavra "deprecado" deixa ambígua a morte do Sterling (§4.3), a contagem das sementes depende só do final (§4.2), e o padrão da saída oeste não tem ligação com o F099 nem com o Locke Core (§4). Revisão anterior: 2026-12-24. A saída leste abre sempre (§4.1), o Ouro não depende do ramo do Dante e a morte do Sterling fica ambígua (§4.3), pelas decisões do líder de 24/12/2026; só a porcentagem do total abre a saída norte e a oeste, que pede também o padrão, sem requisito extra e sem trava por categoria (§2, §2.2, §4, §5, §7, §8.2, §12), pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída; o Patch-Zero em laboratório controlado no Prata (§4.2), pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo, e no Ouro a selagem reforçada de `characters/patch-zero.md` (§4.3); no Bronze, as sementes recuperadas na missão do Ato 2 se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4.1). Revisão anterior: 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).

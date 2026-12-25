@@ -76,7 +76,7 @@ Pirilampo, treze anos, especialista em improvisar fontes de luz a partir de bate
 
 Tata Bruno, dez anos, caçula aprendiz, ainda em rotação de treinamento, ainda não autorizado a missões externas sem escolta dupla. Cauã supervisiona o treinamento pessoalmente quando o turno permite. Tata Bruno chama Cauã de "Volt" em todas as situações, inclusive informais, e a formalidade aprendida da criança é tomada por afeto pela comunidade.
 
-Calixto Rivaz, quinze anos no momento do incidente, morto no Ano 0, no ataque da fração radical à base FIR secundária. Cauã jamais menciona o nome em voz alta. A chapa de identificação do morto está guardada na caixa de munição vazia sob placa de inspeção da câmara principal. Ninguém da comunidade sabe que Cauã guarda a chapa. A lição opera em silêncio. Cauã não condena Calixto retroativamente. Apenas opera no princípio oposto.
+Calixto Rivaz, quinze anos no Ano 0, morto no ataque da fração radical à base FIR secundária. Cauã jamais menciona o nome em voz alta. Depois desse ataque, a chapa de identificação do morto vai para a caixa de munição vazia sob placa de inspeção da câmara principal, e lá fica. Ninguém da comunidade sabe que Cauã guarda a chapa. A lição opera em silêncio. Cauã não condena Calixto retroativamente. Apenas opera no princípio oposto.
 
 Inácia Berenger, quarenta e cinco anos, mãe, presença cotidiana primária, sucateira no Mercado da Sucata Honesta. Conversa com Cauã em frases curtas, divide chá quando ele volta tarde, finge não notar quando ele desce pelos Dutos pela manhã antes do café. A pedagogia mútua opera desde o luto inicial, e a articulação raramente passa de gesto.
 
@@ -142,4 +142,4 @@ A possibilidade de que a moderação aprendida por Cauã após a morte de Calixt
 
 ---
 
-Última revisão 2026-12-25: quem sobrou da fração radical residual vai embora dos túneis, sem voltar, pela decisão do líder de 25/12/2026 sobre a perda do Cauã (§6); o Calixto morre no Ano 0, no ataque da fração radical, e quem oferece a liderança no clímax é o agitador anônimo da Sterling, pela decisão do líder de 25/12/2026 sobre a morte do Calixto (§5 e §6). Revisão anterior: 2026-05-19. Canônico (deep-lore F1-DL.4 R4 Characters).
+Última revisão 2026-12-25: quem sobrou da fração radical residual vai embora dos túneis, sem voltar, pela decisão do líder de 25/12/2026 sobre a perda do Cauã (§6); o Calixto morre no Ano 0, no ataque da fração radical, e quem oferece a liderança no clímax é o agitador anônimo da Sterling, pela decisão do líder de 25/12/2026 sobre a morte do Calixto (§5 e §6); a idade dele conta no Ano 0, e a chapa vai para a caixa depois do ataque, pela aceitação antecipada do líder de 25/12/2026 (§5). Revisão anterior: 2026-05-19. Canônico (deep-lore F1-DL.4 R4 Characters).

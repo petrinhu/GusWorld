@@ -18,12 +18,12 @@
 
 **Laços com o canon vizinho:**
 
-- **A Vanda e o "tio".** A antologia da Gargi diz que a Vanda chama o Bertoldo de "tio" e que a placa Tavus veio do armário dele (`docs/narrative/deep/antologia/11-gargi-vance-mae.md`, §IV, linha 58). O "tio" é tratamento de vizinhança, não parentesco: a família do Platão não tem laço de sangue com a Vanda nem com a Gargi. Ele também não conhece o Gus; no primeiro encontro, o menino é um desconhecido para ele.
+- **A Vanda e o "tio".** A antologia da Gargi diz que a Vanda chama o Bertoldo de "tio" e que a placa Tavus veio do armário dele (`docs/narrative/deep/antologia/11-gargi-vance-mae.md`, §IV, linha 58). O "tio" é tratamento de vizinhança, não parentesco: a família do Platão não tem laço de sangue com a Vanda nem com a Gargi. Ele conhece o Gus: observava o menino do xadrez e nunca se mostrou, e em público finge que não o conhece (decisões do líder de 23/12/2026).
 - **A guarda do Brunus e a do Platão.** O `CHARS.md` (linha 86) dá ao Brunus Vetorial o papel de "guardião da memória do ancestral (foreshadow arco Dragon)". As duas guardas se separam pelo objeto: o Brunus guarda a memória do ancestral do arco Dragon, e o Platão guarda o texto do *Timeu*, herdado do ancestral dele mesmo, que descreveu o Demiurgo.
 
 ## 2. O apelido e de onde ele vem
 
-**Apelido:** "Platão", dado pelos vizinhos do bairro, como deboche. Com o bairro, ele fala demais e filosofa, e o bairro cansa de ouvir. Com o Gus, que ele não conhece, é o contrário: frase curta, e ele sabe mais do que diz.
+**Apelido:** "Platão", dado pelos vizinhos do bairro, como deboche. Com o bairro, ele fala demais e filosofa, e o bairro cansa de ouvir. Com o Gus, que ele finge não conhecer, é o contrário: frase curta, e ele sabe mais do que diz.
 
 **Como o apelido esconde a verdade.** A piada é o disfarce. Todo mundo ri do nome, e ninguém pergunta por que um técnico de Era 2 usaria o nome de um filósofo antigo. A resposta literal, que o jogo guarda para o fim, é que o nome é herança de família, não piada. O apelido funciona porque o que ele revela é justamente o que o bairro acha ridículo.
 
@@ -37,9 +37,7 @@
 
 **Forma da revelação.** O Platão diz, em fala, que é descendente de quem escreveu o texto. A prova não vem de uma frase de confirmação: vem do aparelho, se estiver montado (seção 7). Sem aparelho, a revelação é só fala, e o jogador decide se acredita.
 
-**Pontas:**
-
-- **P-C. Qual é a condição mínima para a revelação?** Proposta: conhecer a figura do Yaldabaoth por qualquer fonte, e não só pela visita ao Cronovisor. O líder decide.
+**Condição mínima.** Para a revelação basta conhecer a figura do Yaldabaoth por qualquer fonte, e não só pela visita ao Cronovisor (decisão do líder de 25/12/2026).
 
 ## 4. Por que ele sabe
 
@@ -133,7 +131,6 @@ A cena da revelação tem de funcionar inteira sem o aparelho, porque o Cronovis
 
 Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção recomendada primeiro.
 
-- **P-C.** Condição mínima da revelação. Recomendado: conhecer a figura do Yaldabaoth por qualquer fonte (seção 3).
 - **P-D.** Nome dos elos intermediários da família, entre o autor do *Timeu* e o Bertoldo. Recomendado: não nomear (seção 4).
 - **P-E.** Quanto da escola setiana entra na fala. Recomendado: usar o nome, sem a doutrina inteira (seção 5).
 - **P-F.** Caso adversarial, aparelho contra mentira de NPC. Recomendado: o aparelho confirma só o canon verdadeiro (seção 7).
@@ -153,4 +150,4 @@ Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção re
 
 ---
 
-**Última revisão:** 2026-10-11. Proposta N4, aguardando o líder nas pontas P-A a P-H.
+**Última revisão:** 2026-12-25. A condição mínima da revelação (seção 3), pela aceitação antecipada do líder de 25/12/2026; o Seu Bertoldo conhece o Gus, porque o observava no xadrez sem se mostrar, e finge em público que não o conhece (seções 1 e 2), pelas decisões do líder de 23/12/2026. Revisão anterior: 2026-10-11. Proposta N4, aguardando o líder nas pontas P-A a P-H.
