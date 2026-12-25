@@ -131,13 +131,13 @@ e a escolha entre elas é dele (pergunta 1 na seção 4):
   narrativa (seção 4 abaixo), não no código. Mais barato, doutrina cumprida por composição do que
   já existe.
 - **Leitura B (sistema novo, pequeno):** um "juros a favor" simples, capado e não-composto
-  (espelho exato da engenharia anti-bola-de-neve de §3.3.2, só com o sinal trocado), que rende
+  (espelho exato da engenharia anti-bola-de-neve de `economia.md` §3.3.3, só com o sinal trocado), que rende
   pouco mas rende, sobre crédito parado por zona cruzada. Mais fiel à imagem literal do velho
   ("minha poupança garantiu isso" soa a algo que cresce), mas é escopo novo.
 
 ### 3.2 Achado: o cap anti-bola-de-neve desacopla episódios; não há memória financeira ao longo da campanha
 
-A dívida do Hospital (§3.3.2/§3.3.3) é, com razão, capada e anti-composta: nenhuma dívida singular
+A dívida do Hospital (`economia.md` §3.3.2/§3.3.3) é, com razão, capada e anti-composta: nenhuma dívida singular
 pode virar espiral (~72cr no pior caso, quitável em ~18 encontros). Isso é correto do ponto de
 vista ético (anti-dark-pattern, protege o jogador de 14 anos de um loop de punição sem saída) e eu
 não recomendo tocar nisso. Mas tem uma consequência que tensiona a doutrina: **um jogador que
@@ -212,7 +212,7 @@ tom para todas as outras:
 
 Seeds adicionais propostos:
 
-3. **Hospital (a própria tela de dívida, §3.3.2).** Um paciente idoso internado, em dívida, que
+3. **Hospital (a própria tela de dívida, `economia.md` §3.3.2).** Um paciente idoso internado, em dívida, que
    comenta (sem se dirigir ao jogador) que "devia ter guardado mais antes de ficar velho". Amarra
    DIRETO com a mecânica que o jogador está usando naquele instante, sem quebrar a quarta parede.
    Risco: médio, precisa ser um comentário de ambiente (overheard), não uma fala dirigida a Gus,
@@ -287,7 +287,7 @@ na véspera do gatilho e aprende o oposto do que queremos ensinar). Precisa medi
 
 > **Parágrafo obrigatório, para que ninguém mais resuma isso errado (aconteceu uma vez):** o
 > gatilho **NÃO é "foi ao Hospital"**. Ir ao Hospital é rotina normal do jogo, todo jogador vai. O
-> gatilho é especificamente **contrair dívida (§3.3.2) por não ter crédito guardado na hora**, ou acordar de graça no safe mode (§3.3.1) pela mesma falta de crédito, que conta igual (decisão do líder de 23/12/2026).
+> gatilho é especificamente **contrair dívida (`economia.md` §3.3.2) por não ter crédito guardado na hora**, ou acordar de graça no safe mode (`economia.md` §3.3.1) pela mesma falta de crédito, que conta igual (decisão do líder de 23/12/2026).
 > Um jogador que apanha muito, precisa de cura completa, e PAGA à vista porque guardou crédito é
 > exatamente o comportamento prudente que a doutrina quer premiar, mesmo tendo ido ao Hospital
 > tantas vezes quanto qualquer outro. Só quem chega **sem nada** e precisa da dívida a crédito, ou do safe mode, é
@@ -298,7 +298,7 @@ na véspera do gatilho e aprende o oposto do que queremos ensinar). Precisa medi
 
 A cada zona cruzada (o MESMO beat narrativo que já dispara a cura grátis, `economia.md` §3.2: zero
 infraestrutura nova de gatilho), o jogo verifica um único fato binário e já rastreado hoje: **o
-jogador entrou no fluxo de dívida do Hospital (§3.3.2), ou acordou no safe mode por falta de crédito (§3.3.1), durante aquela zona?** Se não (mesmo que
+jogador entrou no fluxo de dívida do Hospital (`economia.md` §3.3.2), ou acordou no safe mode por falta de crédito (`economia.md` §3.3.1), durante aquela zona?** Se não (mesmo que
 tenha se curado várias vezes, desde que sempre à vista), a zona conta como "zona prudente" e um
 contador cumulativo sobe +1, pra sempre (nunca desce, nunca reseta). Se sim (contraiu dívida ou acordou no safe mode ao
 menos uma vez naquela zona), a zona não soma, mas também não subtrai nada da conquista anterior.
@@ -307,17 +307,17 @@ menos uma vez naquela zona), a zona não soma, mas também não subtrai nada da 
   "você precisou de dívida em algum momento desta zona inteira". Impossível fingir isso guardando
   dinheiro no minuto antes da fronteira; ou você precisou de dívida durante a zona, ou não
   precisou, e isso já aconteceu antes do jogador saber que está sendo medido.
-- **Por que é barato:** reaproveita eventos que o motor já registra (entrada em dívida, §3.3.2, e uso do safe mode, §3.3.1) e
+- **Por que é barato:** reaproveita eventos que o motor já registra (entrada em dívida, `economia.md` §3.3.2, e uso do safe mode, `economia.md` §3.3.1) e
   um beat que o motor já dispara (fronteira de zona, §3.2). Zero sistema de amostragem de saldo,
   zero UI nova além de uma linha no Diário do Gus (§6.3).
 - **Prós:** não pune quem começou esbanjando (monotônico: um erro cedo não apaga o progresso
   depois); barato; não pode ser gamed; legível ("não precisei de dívida" é um fato que o próprio
   jogador sabe se conquistou ou não, sem precisar consultar HUD nenhuma).
 - **Contras:** é grosso (zona inteira conta como limpa ou não, sem gradação dentro da zona). O
-  safe mode (§3.3.1) só é oferecido a quem não tem crédito para a cura, e acordar por ele conta
+  safe mode (`economia.md` §3.3.1) só é oferecido a quem não tem crédito para a cura, e acordar por ele conta
   igual à dívida (decisão do líder de 23/12/2026): quem acorda de graça também não guardou para se
   cuidar. O gatilho negativo do contador é **estritamente** "entrou no fluxo de dívida a crédito
-  (§3.3.2) ou acordou no safe mode (§3.3.1)", nunca "sofreu wipe" isolado: o wipe pago à vista não
+  (`economia.md` §3.3.2) ou acordou no safe mode (`economia.md` §3.3.1)", nunca "sofreu wipe" isolado: o wipe pago à vista não
   conta, porque cair em combate pode ser azar puro, não administração financeira.
 
 **Desenho 2: saldo-mínimo sustentado por zona (rolling minimum).**
@@ -390,7 +390,7 @@ o mundo aprendeu a confiar no jogador, exatamente como o líder pediu (acesso, p
 ## 7. Memória financeira acumulada, pesando mais no fim (mecanismo)
 
 **O que é lembrado:** o MESMO fato do desenho 1 da seção 6, pelo lado negativo: cada vez que o
-jogador entra no fluxo de dívida a crédito do Hospital (§3.3.2), ao longo da campanha inteira, não
+jogador entra no fluxo de dívida a crédito do Hospital (`economia.md` §3.3.2), ao longo da campanha inteira, não
 só daquele episódio. **Não é um contador novo separado**: é a mesma métrica de reputação, olhada
 pelo lado "quantas vezes precisei" em vez de "quantas zonas fiquei limpo". Um único sistema, duas
 leituras.

@@ -222,7 +222,7 @@ declarado ("r constante superestima levemente a fatia em M menor; ≤0,2pp").
 
 ### 5.1 G1, os 8 pontos da grade
 
-| Ponto | Previsto (§9.4.1) | Medido (C-ter) | Erro | Dentro da banda? |
+| Ponto | Previsto (`spec-provocar-soft-enrage-criterio-cap.md` §9.4.1) | Medido (C-ter) | Erro | Dentro da banda? |
 |---|---|---|---|---|
 | 33/12 titular | 83,6% | **83,4%** | -0,2pp | sim (folga 1,6 p/ teto) |
 | 34/12 titular | 83,6% | **83,4%** | -0,2pp | sim |
@@ -246,14 +246,14 @@ declarado ("r constante superestima levemente a fatia em M menor; ≤0,2pp").
 
 ### 5.2 P7b (informativo): o acerto mais fino da rodada
 
-O §9.4 registrou, "para ninguém se surpreender no relatório do C-ter": P7b em M=10,5
+O §9.4 de `spec-provocar-soft-enrage-criterio-cap.md` registrou, "para ninguém se surpreender no relatório do C-ter": P7b em M=10,5
 ficaria em ~**85,3%** pela inversão. Medido: **85,3%** (33/12, precisão impressa; 85,6
 no 33/13, 85,4 no 39/11). O estimador cravou o cenário que ele nem estava sendo
 escolhido para otimizar.
 
 ### 5.3 G3: a previsão central, e ela se confirmou
 
-O §9.5 pré-registrou como **previsão falseável**: "G3 NÃO desce com nenhum M da faixa
+O §9.5 de `spec-provocar-soft-enrage-criterio-cap.md` pré-registrou como **previsão falseável**: "G3 NÃO desce com nenhum M da faixa
 útil; G3 ≈ 99,9% em M=10,5; se medir G3 ≤ 97%, o modelo desta seção está errado".
 
 - **Medido: 100,0% titular (cru 99,9767%) e 99,8% vizinho (cru 99,8093%), nos 4

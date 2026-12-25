@@ -210,7 +210,7 @@ Destas sete pontas, seis seguem em aberto depois de toda a apuração e todas as
 líder já registradas, e a 1 fechou em 06/09 (triagem D66 de 22/12/2026, a ratificar); nenhuma foi resolvida por este documento, por dever da GW-13/GW-14:
 
 1. **Orçamento da segunda dungeon (8 níveis, `D27`): fechada, orçada no Núcleo desde 06/09
-   (mundo-topologia §4)** (triagem D66 de 22/12/2026, a ratificar). Conta dentro do total de 13
+   (`docs/design/mundo-topologia.md` §4)** (triagem D66 de 22/12/2026, a ratificar). Conta dentro do total de 13
    dungeons, na linha do Núcleo Metropolitano (`docs/design/mundo-topologia.md:53`); o precedente
    de algo fora do cômputo segue sendo só o repositório leve da Montadora Confluência
    (`docs/design/mundo-topologia.md:62`), explicitamente não-dungeon. Ver secão 1.
@@ -313,7 +313,7 @@ Este documento fecha o `D21`. Trabalho seguinte, cada um seu próprio átomo:
 - Redação em prosa final de qualquer beat desta cadeia: `narrative-writer`, só depois de as
   especificações técnicas acima existirem; a sequência com o clímax do Núcleo Kernbrot já está
   resolvida (secão 7), o orçamento de dungeons da Selve Profunda fechou em 05/09 (secão 7;
-  mundo-topologia §4.2), e a `D27` está orçada no Núcleo desde 06/09 (mundo-topologia §4), sem
+  `mundo-topologia.md` §4.2), e a `D27` está orçada no Núcleo desde 06/09 (`mundo-topologia.md` §4), sem
   bloqueio de orçamento sobre a redação (triagem D66 de 22/12/2026, a ratificar).
 - Redação da metade cifrada (revelação central, confronto final): mesma regra, além de exigir
   acesso à área cifrada `docs/_secret/dungeons/kola-sg3-12262-desfecho.md`.

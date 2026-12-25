@@ -92,7 +92,7 @@ A lógica abaixo assume que cada **instância** de carta (lembrando: "carta = in
 | Origem da carta: original (ROM) / homebrew (EPROM) / pirata (clone) | decide capacidade de bateria e % de contaminação (`cartas-numeros` §1a/§3) | leitura no gate de bateria + no roll de contaminação |
 | Carga atual da bateria (unidades, mesma escala do `ChargeCost`) | gate de pré-condição (§3) | decrementada a cada cast; incrementada na troca |
 | Capacidade máxima da bateria | referência do gate + UI (barra de carga) | fixa por origem, igual em todos os modos (`cartas-numeros` §1a, decisão do líder de 23/12/2026), não muda em runtime |
-| SoH (state-of-health) da **bateria física** (0-100%) | degradação por recarga (`cartas-numeros` §1b) | pertence à BATERIA como item (ver nota abaixo), não à carta |
+| SoH (state-of-health) da **bateria física** (0-100%) | degradação por recarga (`cartas-numeros-proposta.md` §1b) | pertence à BATERIA como item (ver nota abaixo), não à carta |
 | `IsInfected` (oculto ao jogador até diagnóstico) | gate de vírus (§4) | setado 1x na aquisição (fora do combate), nunca pelo combate |
 | `VirusPayloadKind?` (nulo se não infectada) | qual handler de §4.1 roda | setado junto com `IsInfected` |
 | `VirusDiagnosed` (bool) | controla o que a UI mostra ao jogador (§6) | setado pelo diagnóstico do Turing |
@@ -114,7 +114,7 @@ também conta contra a vazão do turno do ator (`combat.md` §5, `chargeDrawMax 
 contagemPropriaDeTurnos`, relido como taxa máxima de saque, não como pool próprio; o gate de
 vazão passa a consultar o CCA efetivo da bateria em uso).
 Mana e carga de bateria são o mesmo recurso e só existe UM lugar de onde a carga sai.
-(`cartas-numeros` §1a, AMB-02 já resolvida: "recurso Y" = `ChargeCost`, não um multiplicador
+(`cartas-numeros-proposta.md` §1a, AMB-02 já resolvida: "recurso Y" = `ChargeCost`, não um multiplicador
 extra.) Regra de Híbridas (Faraday/Maxwell/Newton/von Neumann/John Dee,
 `cartas-technomagik.md` §2.3): a face **passiva** nunca tem custo zero (decisão do líder,
 03/09/2026, `cartas-hardware-pirataria-energia.md` §5, "Passiva tem dois gastos: standby e
@@ -171,8 +171,8 @@ uma bateria entre cartas.
 | Contexto | Custo | Pré-condição | Efeito |
 |---|---|---|---|
 | **Cidade** (fora de combate) | grátis | ter ≥1 `BatteryItem` carregada no inventário compatível | swap direto: bateria instalada ↔ bateria do inventário |
-| **Estação de recarga** | crédito (`cartas-numeros` §1b, fórmula por SoH) | ter crédito | entrega bateria NOVA carregada (SoH 100%) em troca da velha (que sofre -13pp de SoH e é rearmazenada ou vendida); é uma transação econômica, não lógica de combate — apenas consumida por este doc como origem de `BatteryItem` novo |
-| **In-battle (emergência)** | **2 AP** (fixo, não escala por dificuldade, `cartas-numeros` §1c) | ter ≥1 `BatteryItem` carregada compatível no inventário acessível em combate | nova ação de combate (§3.4) |
+| **Estação de recarga** | crédito (`cartas-numeros-proposta.md` §1b, fórmula por SoH) | ter crédito | entrega bateria NOVA carregada (SoH 100%) em troca da velha (que sofre -13pp de SoH e é rearmazenada ou vendida); é uma transação econômica, não lógica de combate — apenas consumida por este doc como origem de `BatteryItem` novo |
+| **In-battle (emergência)** | **2 AP** (fixo, não escala por dificuldade, `cartas-numeros-proposta.md` §1c) | ter ≥1 `BatteryItem` carregada compatível no inventário acessível em combate | nova ação de combate (§3.4) |
 
 Cidade e estação são fluxos de **fora de combate** (menu de inventário/loja) — não são deste doc de lógica de combate; ficam aqui só para o fluxo estar completo e a fronteira ficar clara (implementação real = UI de inventário + serviço econômico, `backend-engineer`/`economy-designer`).
 
@@ -290,10 +290,10 @@ Per `cartas-numeros-proposta.md` §3: rola **1 vez**, no momento de aquisição 
 
 ```
 on_card_acquired(card_instance):   # chamado pelo serviço de aquisição, NÃO pelo combate
-    risk = contamination_table[card_instance.origin_kind]   # cartas-numeros §3
+    risk = contamination_table[card_instance.origin_kind]   # cartas-numeros-proposta.md §3
     if roll(risk):
         card_instance.is_infected = true
-        card_instance.virus_payload_kind = pick_weighted_payload(card_instance.origin_kind)   # AMB-07 RESOLVIDA: ponderado por classe, cartas-numeros §3a
+        card_instance.virus_payload_kind = pick_weighted_payload(card_instance.origin_kind)   # AMB-07 RESOLVIDA: ponderado por classe, cartas-numeros-proposta.md §3a
         if card_instance.virus_payload_kind == LogicBomb:
             card_instance.trigger_condition = pick_random(condition_pool)   # §4.1.1
     # card_instance.is_infected fica OCULTO na UI até diagnóstico (§6)
@@ -312,7 +312,7 @@ Ranking de severidade usado como eixo (mais brando → mais destrutivo): Backdoo
 
 ### 5.2 Propagação secundária (worm, dentro do combate)
 
-Já coberta em §4.1 (Worm de deck): toda vez que uma carta **infectada, diagnosticada ou não,** é jogada, rola 13% (`cartas-numeros` §3) de contágio em 3 direções:
+Já coberta em §4.1 (Worm de deck): toda vez que uma carta **infectada, diagnosticada ou não,** é jogada, rola 13% (`cartas-numeros-proposta.md` §3) de contágio em 3 direções:
 
 ```
 on_worm_postcast(card_instance, ctx):
@@ -369,8 +369,8 @@ State machine da carta infectada (por instância):
         ▼                         │
 ┌───────────────┐                 │
 │  roll 62/38%   │                ▼
-│ (cartas-numeros│         permanece InfectedDiagnosed
-│    §6)         │         (jogável, risco conhecido, ou
+│ (ver nota)     │         permanece InfectedDiagnosed
+│                │         (jogável, risco conhecido, ou
 └───┬───────┬────┘          descartada no ferro-velho — fora
     │62%    │38%             do escopo de combate)
     ▼       ▼
@@ -382,6 +382,8 @@ State machine da carta infectada (por instância):
 │)      │ │ inutilizável)  │
 └───────┘ └──────────────┘
 ```
+
+Nota do diagrama: o roll 62/38% usa a tabela de `cartas-numeros-proposta.md` §6.
 
 ```
 action AttemptCure(card_instance):
@@ -446,18 +448,18 @@ Pré-requisito deste gate: a cura do Turing precisa alcançar a carta viva da co
 
 ### 7.1 Algoritmo de sorteio
 
-Duas tabelas de pesos já fechadas (`cartas-numeros` §4): original (fraco 21/médio 34/forte 21/jackpot 8) e pirata (fraco 7/médio 2/forte 1/jackpot 0/**backfire 5**, total 15, backfire=1/3 exato).
+Duas tabelas de pesos já fechadas (`cartas-numeros-proposta.md` §4): original (fraco 21/médio 34/forte 21/jackpot 8) e pirata (fraco 7/médio 2/forte 1/jackpot 0/**backfire 5**, total 15, backfire=1/3 exato).
 
 ```
 on_urandom_cast(card_instance, caster, ctx):
     is_pirata = (card_instance.origin_kind == PirataClone)
-    weights = is_pirata ? URANDOM_PIRATA_WEIGHTS : URANDOM_ORIGINAL_WEIGHTS   # cartas-numeros §4
+    weights = is_pirata ? URANDOM_PIRATA_WEIGHTS : URANDOM_ORIGINAL_WEIGHTS   # `cartas-numeros-proposta.md` §4
     faixa = weighted_pick(weights, ctx.rng)      # 1 draw de RNG, contado (determinismo canônico §11)
 
     if faixa == Backfire:                         # só existe na versão pirata
         bad_effect = pick_from_bad_effect_pool(ctx.rng)   # AMB-08: pool não definido
         apply_effect(bad_effect, target=caster)    # backfire é SEMPRE no próprio caster (fixo,
-                                                     # não randomizado — cartas-numeros §4 é explícito)
+                                                     # não randomizado — `cartas-numeros-proposta.md` §4 é explícito)
         log("> urandom: PIRATA FALHA — o efeito se volta contra <caster>!")
         return
 
@@ -552,7 +554,7 @@ on_cast_precondition_passed(card_instance, ctx):
     # segue pro débito de recurso normal (§1)
 ```
 
-**Refinamento opcional registrado em `cartas-numeros` §5 (não obrigatório):** após a 3ª exposição na MESMA sessão de jogo, o X aparece imediatamente (skip). Se adotado, precisa de um contador por-sessão (`AdwareExposureCount`), que é estado de UI/sessão, não de combate — marco como **AMB-11** (adotar ou não o skip; se sim, onde mora o contador — sessão de jogo vs por-carta).
+**Refinamento opcional registrado em `cartas-numeros-proposta.md` §5 (não obrigatório):** após a 3ª exposição na MESMA sessão de jogo, o X aparece imediatamente (skip). Se adotado, precisa de um contador por-sessão (`AdwareExposureCount`), que é estado de UI/sessão, não de combate — marco como **AMB-11** (adotar ou não o skip; se sim, onde mora o contador — sessão de jogo vs por-carta).
 
 **Nota de posição no pipeline (§1):** a sequência de adware roda **antes** do débito de recurso — o jogador só "paga" (mana/bateria/AP) depois de fechar o anúncio, então cancelar a ação nesse ponto (se o motor permitir cancelar uma ação em progresso) não deveria cobrar nada. **AMB-12:** o jogador pode cancelar durante a propaganda (ex.: apertar um botão de "voltar")? O doc-fonte não cobre isso; proponho que NÃO (uma vez que o jogador confirmou "jogar carta", a sequência de adware é obrigatória até o fim — reforça a "sátira do adware real", que não deixa escapar) — mas é decisão de UX a confirmar.
 
@@ -579,7 +581,7 @@ on_cast_precondition_passed(card_instance, ctx):
 | AMB-04 | Logic Bomb: inverte o efeito (dano no caster) ou anula (carta falha)? | §4.1.1 |
 | AMB-05 | Zip-bomb: qual dos 3 desfechos do doc-fonte é o real (memória/deck/bateria)? Proposta = memória (Silence-like) | §4.1.3 |
 | AMB-06 | Magnitude do viés de targeting do Backdoor na IA; se também vaza o Gambito-Prever do jogador pro inimigo | §4.2 |
-| AMB-07 | **RESOLVIDA 2026-07-20: ponderado por classe, `economy-designer`, ver §5.1 / `cartas-numeros` §3a** | §5.1 |
+| AMB-07 | **RESOLVIDA 2026-07-20: ponderado por classe, `economy-designer`, ver §5.1 / `cartas-numeros-proposta.md` §3a** | §5.1 |
 | AMB-08 | Conteúdo exato do "efeito ruim" do backfire do urandom pirata | §7.2 |
 | AMB-09 | Pool vazio no urandom (sorteou faixa sem carta correspondente na coleção): dissipa ou cai pra faixa vizinha? | §7.2 |
 | AMB-10 | **RESOLVIDA 2026-07-18 (líder): independente do efeito, caótico, ver §7.2** | §7.2 |
