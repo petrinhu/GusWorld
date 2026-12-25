@@ -5175,3 +5175,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Lore secreto (verbatim):** "parte cifrada, mas você vive esquecendo de olhar lá quando lança agentes e faz besteira e partes bem importantes vivem lá".
 - **Lore novo:** já nasce com ato, lugar e gatilho anotados.
 - **Ordem do trabalho:** lore antes da linha do tempo; a nova revisão continua esperando autorização.
+
+## 2026-12-25 19:12 -0300, inventor, distritos, três ecos e labirinto
+
+- **Aparelho do Gus:** o Gus inventou a parte arcana e desenhou; a Gargi soldou sobre um aparelho comum, e o doutor ajusta.
+- **Distritos inferiores:** são a origem da família e da engenharia do Gus; a casa fica onde está.
+- **Luta contra os três ecos:** entra como encontro novo, sem tirar nenhum outro.
+- **Labirinto dos Ferrovelhos:** os Ferrovelhos ganham uma segunda dungeon; o total do jogo sobe de 13 para 14 (exceção ao orçamento aprovada pelo líder).
