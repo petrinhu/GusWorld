@@ -105,6 +105,21 @@ class TestExecutar(unittest.TestCase):
         self.assertIn("DENTRO do repositorio", erro)
         self.assertFalse(dentro.exists())
 
+    def test_arquivo_misto_utf8_e_latin1_com_termo_acentuado_e_medido(self):
+        # Linha UTF-8 e linha latin-1 no mesmo arquivo: a leitura tem de ser por
+        # linha, senao a linha UTF-8 vira mojibake e o termo some.
+        misto = self.raiz / "docs" / "mista.md"
+        misto.write_bytes(
+            "nome-fictício-de-teste-menor\n".encode("utf-8")
+            + b"linha latin-1 normal \xe9 fim\n"
+        )
+        self.listados = ["docs/mista.md"]
+        codigo, out, _ = self._rodar()
+        self.assertEqual(codigo, 0)
+        self.assertEqual(
+            self.saida.read_text(encoding="utf-8"), "docs/mista.md:1 DADOS_PESSOAIS\n"
+        )
+
     def test_termos_ilegiveis_falham_fechado(self):
         cifrado = Path(self.saida.parent) / "cifrado.txt"
         cifrado.write_bytes(b"\x00GITCRYPT\x00\x01\x02")

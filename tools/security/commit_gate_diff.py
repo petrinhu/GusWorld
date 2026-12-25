@@ -152,7 +152,7 @@ def diff_staged(executor: Optional[Executor] = None) -> str:
         "--text", "--no-renames",
         "-U0", "--diff-filter=ACMR",
     ]
-    return _git(executor or _rodar_git, args).decode("utf-8", "replace")
+    return decodificar_por_linha(_git(executor or _rodar_git, args))
 
 
 def _binarios_staged(rodar: Executor) -> List[str]:
@@ -187,6 +187,27 @@ def _parece_texto(texto: str) -> bool:
     return ruins * 100 <= len(texto) * 2
 
 
+def _latin1_so_no_byte_invalido(erro: UnicodeDecodeError) -> Tuple[str, int]:
+    """Converte em latin-1 SO os bytes que o UTF-8 recusou; o resto segue UTF-8."""
+    return erro.object[erro.start:erro.end].decode("latin-1"), erro.end
+
+
+codecs.register_error("gusworld_latin1_so_no_byte", _latin1_so_no_byte_invalido)
+
+
+def decodificar_por_linha(bruto: bytes) -> str:
+    """Decodifica linha a linha: UTF-8, com latin-1 apenas nos bytes invalidos.
+
+    Divide so em b"\\n" (CR fica no lugar). Um byte latin-1 solto nao estraga os
+    caracteres UTF-8 vizinhos na mesma linha, e um termo acentuado em UTF-8 nao
+    vira U+FFFD (que esconderia o termo do gate).
+    """
+    return "\n".join(
+        linha.decode("utf-8", "gusworld_latin1_so_no_byte")
+        for linha in bruto.split(b"\n")
+    )
+
+
 def decodificar_texto(bruto: bytes) -> Optional[str]:
     """Le um blob como texto: UTF-16 com BOM, UTF-8, ou UTF-16 sem BOM se houver NUL.
 
@@ -202,8 +223,9 @@ def decodificar_texto(bruto: bytes) -> Optional[str]:
         try:
             texto = bruto.decode("utf-8")
         except UnicodeDecodeError:
-            # Nota antiga em latin-1/cp1252: so aceita se parecer texto.
-            texto = bruto.decode("latin-1")
+            # Arquivo misto (linhas UTF-8 e latin-1): decodifica por linha; so
+            # aceita se o resultado parecer texto.
+            texto = decodificar_por_linha(bruto)
             return texto if _parece_texto(texto) else None
         return texto  # UTF-8 valido sem NUL e texto, qualquer que seja o alfabeto
     for codificacao in ("utf-16-le", "utf-16-be"):

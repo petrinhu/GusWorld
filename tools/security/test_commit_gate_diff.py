@@ -192,6 +192,40 @@ class TestLeituraDoDiff(unittest.TestCase):
         )
         self.assertIn(("docs/r.md", 1, "SEGREDO_JOGO"), achados)
 
+    def test_arquivo_latin1_com_termo_acentuado_bloqueia(self):
+        # Antes o diff era decodificado com replace: "í" virava U+FFFD, o termo
+        # nao casava e o commit passava (falso negativo). Agora decodifica por linha.
+        bruto = (
+            b"diff --git a/docs/l.md b/docs/l.md\n"
+            b"--- a/docs/l.md\n+++ b/docs/l.md\n"
+            b"@@ -0,0 +1,1 @@\n"
+            b"+nome-fict\xedcio-de-teste-menor\n"
+        )
+        staged = commit_gate_diff.coletar(fake_git(diff=bruto))
+        padroes = commit_gate.construir_padroes(
+            commit_gate.carregar_termos(escrever_termos(Path(tempfile.mkdtemp())))
+        )
+        achados = commit_gate.encontrar_violacoes_no_diff(padroes, staged.texto)
+        self.assertIn(("docs/l.md", 1, "DADOS_PESSOAIS"), achados)
+
+    def test_utf8_e_byte_latin1_solto_na_mesma_linha_nao_perdem_o_termo(self):
+        # Regressao: latin-1 aplicado a linha inteira estragava o UTF-8 vizinho
+        # do byte solto. So o byte invalido pode cair em latin-1.
+        linha = "nome-fictício-de-teste-menor".encode("utf-8") + b" \xe9 fim"
+        bruto = (
+            b"diff --git a/docs/m.md b/docs/m.md\n"
+            b"--- a/docs/m.md\n+++ b/docs/m.md\n"
+            b"@@ -0,0 +1,1 @@\n"
+            b"+" + linha + b"\n"
+        )
+        staged = commit_gate_diff.coletar(fake_git(diff=bruto))
+        padroes = commit_gate.construir_padroes(
+            commit_gate.carregar_termos(escrever_termos(Path(tempfile.mkdtemp())))
+        )
+        achados = commit_gate.encontrar_violacoes_no_diff(padroes, staged.texto)
+        self.assertIn(("docs/m.md", 1, "DADOS_PESSOAIS"), achados)
+        self.assertIn("nome-fictício-de-teste-menor", staged.texto)
+
     def test_diff_pede_text_e_no_renames(self):
         chamadas = []
 
