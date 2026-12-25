@@ -4835,3 +4835,24 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - Família 3, Dutos Infernais: proposta A, "LED desbotado".
 - Família 4, Periferia Industrial: proposta A, "Fuligem e ferrugem".
 - Família 5, Setor Mirage: proposta A, "Vitrine perolada".
+
+## 2026-12-25 08:01 -0300, cores das famílias 6 e 8, e a morte do Dante
+
+- **Família 6, Zona do Silêncio:** proposta A, "Ardósia e lampião".
+- **Família 8, Catedrais de Silício e Cúpula Sterling:** proposta A, "Santuário sem cor".
+- **Morte do Dante:** o cordão é entregue uma vez só, junto da quinta fala, e a cena passa a ser descrita como "sem discurso", no lugar de "calado" e "mudo".
+- **O que o Dante sabe:** morre sabendo que foi usado, sem saber de tudo. Os textos que dizem "morre sem saber" são ajustados.
+
+## 2026-12-25 08:01 -0300, estação do Dia do Tomo e a Oficina Alencar quando o Gus cala
+
+- **Estação (resposta verbatim):** "hemisferio sul". Leitura aplicada: as estações são as do hemisfério sul, com o outono começando no equinócio de março; 13 de março é fim do verão.
+- **Oficina Alencar (calar, redenção bem-sucedida):** a Edilma reabre sozinha. O Almagre segue na oficina dos fundos da própria casa.
+- **Melhor final, calar:** o Almagre aparece no epílogo normalmente, sem a ideia de retorno.
+
+## 2026-12-25 08:13 -0300, ordem do líder sobre o repasse ao livro
+
+- **Ordem (verbatim):** "no final das decisoes, repassar tudo ao livro". Quando as decisões sobre as incongruências e os buracos terminarem, repassar tudo à sessão do livro pelo bus.
+
+## 2026-12-25 08:17 -0300, ordem do líder sobre as revisões de lore
+
+- **Ordem (verbatim):** "mande também para o site sobre as várias revisoes de lore que precisamos fazer e ponha como pendencia mais uma revisao ANTES de fazer a linha do tempo. Sempre que tiver nova linha do tempo pronta, fazer nova revisao." Pede ainda pesquisa na web sobre como manter coerentes histórias longas e o que fazer com pontas soltas durante o código, para servir à revisão final, se houver. Item D108 do TODO.md.
