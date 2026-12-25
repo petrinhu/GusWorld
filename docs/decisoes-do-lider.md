@@ -4700,3 +4700,16 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Bento no melhor final: ensina em outra catedral; a lacrada continua fechada.
 - Knowledge: 100% é tudo que existe no jogo para descobrir; os documentos falam só em porcentagem, sem total em pontos.
 - Decidiu: o líder.
+
+### 2026-12-25 00:20 -0300 | Natal: Almagre e duas conquistas
+- Almagre depois da revelação: três dias na Oficina Alencar e, se o Gus contar a notícia, depois ele some por uma semana (as duas coisas).
+- A cena do Almagre antes da Caverna só acontece se o Gus contar a notícia.
+- As conquistas nº 101 e nº 136 (vencer uma luta qualquer) pedem no mínimo Fácil.
+- Decidiu: o líder.
+
+### 2026-12-25 00:05 -0300 | Sorteio compilado do GlintFx e a camada de regras | a ratificar
+- Ligar o framework nas regras não reprova a conferência das camadas, que julga só o que o compilador abre, nem o portão de dependências, que aceita o alvo do GlintFx em qualquer camada.
+- Quebra a exceção da lei das camadas, feita para um cabeçalho só com a biblioteca padrão e sem link: o cabeçalho compilado traria um segundo arquivo, gerado no build, e o teste das regras passaria a ligar o framework, com as bibliotecas de janela e vídeo, sem a trava do link.
+- Resposta ao GlintFx pelo bus: hoje nada quebra; pedimos só a lista exata dos arquivos que o cabeçalho abre e o alvo que as regras ligariam. Nada mudou em código, portão ou lei.
+- Ampliar a exceção e revisar o contrato das regras é decisão do líder; até lá, as regras não incluem nem ligam o GlintFx.
+- Decidiu: Caetano (CTO), a ratificar pelo líder.
