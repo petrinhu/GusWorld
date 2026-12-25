@@ -4683,3 +4683,9 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Aviso em `docs/_processo/AUDIT-T1-NOMES.md` e na seção "Auditorias de lore resgatadas" de `docs/_processo/_INDEX.md`: os números de linha citados são da árvore do legado em 22/05/2026, nunca deste repositório; localizar o trecho pelo texto citado. Corpo não tocado.
 - O item C5d não entra nesta entrada: é decisão do líder de 22/12/2026.
 - Decidiu: a ratificar.
+
+### 2026-12-24 23:24 -0300 | Citação de bestiário e a noite no apartamento do Dante
+- Antes de apagar a citação da seção de bestiário, a sessão do livro procura o assunto em outra seção: achando, a citação passa a apontar para ela; não achando, é apagada. Emenda a ordem de 24/12/2026 15:50.
+- A noite do Gus no apartamento do Dante passa para antes da Caverna, sem cordão e sem escolha; a escolha de perdoar ou rejeitar, com o cordão, fica logo depois da Caverna.
+- Tirar os PDFs de perfil do controle de versão, mantendo os arquivos no disco.
+- Decidiu: o líder.
