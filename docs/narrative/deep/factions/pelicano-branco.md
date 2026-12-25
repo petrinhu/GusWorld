@@ -46,7 +46,7 @@ Cor institucional, na medida em que a expressão se aplica a uma cultura sem dep
 
 **Bem-Te-Vi Caldeira**, trinta e cinco, filho de Bito. Comércio pacifista (insistência pessoal, recusa caravanas armadas mesmo sob pressão; perde rotas por isso, recupera reputação). Carrega cestas de bambu com sementes secundárias, ervas secas, antídotos básicos para venda nas cidades-fronteira. Carrega também informação, de volta para Mariana, sobre o que ouve nas estalagens.
 
-**Solane Vanderbist**, oito, primo distante de Jaci. Criança do vilarejo. Aparece em sub-quest de plantio (Ano 0): perde uma das treze sementes-relíquia durante o surto, recupera num arco curto, aprende a primeira lição completa de leitura de padrão.
+**Solane Vanderbist**, oito, prima distante de Jaci. Criança do vilarejo. Aparece em sub-quest de plantio (Ano 0): perde uma das treze sementes-relíquia durante o surto, recupera num arco curto, aprende a primeira lição completa de leitura de padrão.
 
 **Tatauín Branca**, vinte e dois, caçadora-coletora. Conhece a Selve Profunda em raio que ninguém mais do vilarejo atinge. Testemunha primeira de encontros com fauna corrompida em -1 e ano 0 (raposa-fractal com pelo desfocado, coruja-Kernbrot com chamado fora do padrão de Schroeder). Reporta a Mariana em registro técnico seco. Trança longa, marcas de espinho nos antebraços.
 
