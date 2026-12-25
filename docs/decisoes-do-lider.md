@@ -4814,3 +4814,24 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - **Cinco falas da morte do Dante:** procurar no histórico do repositório e mostrar o que for achado, sem escrever texto novo.
 - **Dia do Tomo:** a atividade jogável fica. Falta decidir como ela se encaixa, já que 14 de janeiro é antes do começo do jogo.
 - **Pyotor na Cúpula:** aparece, em visita discreta que só o grupo vê. A volta às claras segue em outubro, mostrada só no Retorno.
+
+## 2026-12-25 07:04 -0300, respostas do líder sobre o Dia do Tomo e o Almagre quando o Gus cala
+
+- **Dia do Tomo:** a data muda para dentro do período do jogo. A nova data ainda falta.
+- **Gus cala:** o Almagre não fica sabendo da traição por outro caminho.
+- **Afastamento prolongado:** só existe quando o Gus conta. Calando, o Almagre segue na oficina.
+- **Aceno do epílogo:** quando o Gus cala, é só um cumprimento.
+
+## 2026-12-25 07:05 -0300, cinco falas e nova data do Dia do Tomo
+
+- **Cinco falas da morte do Dante:** trazer do jogo anterior como estão, palavra por palavra e na mesma ordem: "mãe, ela vive ainda"; "Vorto descobriu Salviano, me usaram"; "tentei te avisar, não consegui"; "salva ela, por favor, não por mim"; "isso é antigo, você vai entender depois" (ao entregar o cordão). Fonte: `gusworld_legacy`, commit 13b492d, de 20/05/2026.
+- **Dia do Tomo:** passa para 13 de março.
+
+## 2026-12-25 07:59 -0300, cores aprovadas para as famílias 2 a 5
+
+Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5 d3d96c5338327587e244b89f4388b067):
+
+- Família 2, Catedrais de Neo-Sylvania: proposta B, "Vitral aceso".
+- Família 3, Dutos Infernais: proposta A, "LED desbotado".
+- Família 4, Periferia Industrial: proposta A, "Fuligem e ferrugem".
+- Família 5, Setor Mirage: proposta A, "Vitrine perolada".

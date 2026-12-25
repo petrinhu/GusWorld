@@ -233,7 +233,7 @@ Tom autoral por origem:
   Cheiro a fio queimado e a saudade. Vai passar.
                                               P.
   ```
-- **Função:** materializa a **safe base canônica** Gargi (Pillar 4, ofuscada deliberadamente, [[lore-bible]] §14); humaniza Pyotor (presente em ausência via cartas raras); bilhete final ("voltando em outubro") fica sem resolução em G1, sequel hook ambíguo ou cena bonus epilogue se Knowledge Ouro; receita "caldo-de-folha-fractal" cria ponte entre Gargi (cidade) e Mariana (Pelicano Branco), Gargi **conhece Mariana** ou tem rede oral indireta, lore-fundo.
+- **Função:** materializa a **safe base canônica** Gargi (Pillar 4, ofuscada deliberadamente, [[lore-bible]] §14); humaniza Pyotor (presente em ausência via cartas raras); bilhete final ("voltando em outubro"): a primeira volta do Pyotor às claras é em outubro e aparece só no Retorno pós-clímax; receita "caldo-de-folha-fractal" cria ponte entre Gargi (cidade) e Mariana (Pelicano Branco), Gargi **conhece Mariana** ou tem rede oral indireta, lore-fundo.
 
 ### DD-020: Relatório de plantio de Solano Vanderbist (cartilha agro Pelicano Branco)
 
@@ -532,4 +532,4 @@ Cenas de pickup emocional **nunca** envolvem música crescente, slow-motion, ou 
 
 ---
 
-**Última revisão:** 2026-12-25: o Almagre pelo nome do inventário de personagens, Padim Tércio Almagre (DD-016); a causa real do surto de -8 no nível Ouro de Knowledge, que não é o final, pela aceitação antecipada do líder de 25/12/2026 (DD-020). Revisão anterior: 2026-05-16 (pós-aprovação). Canônico (Bloco H, doc 2 de 2). Os 23 DD-001 a DD-023 preservam integralmente o conteúdo canônico de [[in-world-docs]] (Bloco G originais 1-15 + Bloco H viralizado 16-23). Aprovação do criador supremo registrada em 2026-05-16: 8 propostas autorais DD-016 a DD-023 promovidas a canônicas.
+**Última revisão:** 2026-12-25: a função do bilhete final do Pyotor, com a primeira volta dele às claras, em outubro, mostrada só no Retorno pós-clímax, pela decisão do líder de 25/12/2026 sobre o Pyotor (DD-019), como em [[in-world-docs]]; o Almagre pelo nome do inventário de personagens, Padim Tércio Almagre (DD-016); a causa real do surto de -8 no nível Ouro de Knowledge, que não é o final, pela aceitação antecipada do líder de 25/12/2026 (DD-020). Revisão anterior: 2026-05-16 (pós-aprovação). Canônico (Bloco H, doc 2 de 2). Os 23 DD-001 a DD-023 preservam integralmente o conteúdo canônico de [[in-world-docs]] (Bloco G originais 1-15 + Bloco H viralizado 16-23). Aprovação do criador supremo registrada em 2026-05-16: 8 propostas autorais DD-016 a DD-023 promovidas a canônicas.

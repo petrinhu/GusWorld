@@ -14,7 +14,7 @@ Antes das duas, uma pré-história sem eventos hoje documentados: a **Era Lendá
 
 A cosmovisão é **pós-apocalíptica sem meta-simulação**. Não há universo dentro do universo. Há, sim, uma estratificação geológica de civilizações: Neo-Sylvania sob a Era do Compilador, e a Era do Compilador sob a Era Sterling. O presente é o último estrato visível; os anteriores afloram por descoberta, escavação, ou ruína exposta (Catedrais Neo-Sylvania ainda de pé, pilares Era 1 esculpidos nos Dutos Infernais, placas de latão Era 2 ao longo das trilhas da Selve).
 
-O calendário da cidade é uma contagem regressiva real até "o silêncio", e o jogo se passa quando a conta acaba: é o grande mistério de fundo (o manual de menos 1 fica como pista). O jogo vai de 21 de fevereiro ao equinócio de setembro, nas estações do sul; o pai do Gus chega em outubro.
+O calendário da cidade é uma contagem regressiva real até "o silêncio", e o jogo se passa quando a conta acaba: é o grande mistério de fundo (o manual de menos 1 fica como pista). O jogo vai de 21 de fevereiro ao equinócio de setembro, nas estações do sul; até outubro o pai do Gus faz só visitas discretas, escondidas da cidade, e a primeira volta dele às claras, em outubro, aparece só no Retorno pós-clímax.
 
 O mapa canônico se organiza em torno de duas âncoras opostas (Pillar 5 reformulado: **setting multipolar com duas âncoras**):
 

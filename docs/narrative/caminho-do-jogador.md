@@ -35,7 +35,7 @@
 | V-HILARIO | levar ao Hilário uma prova contra o Dante | Periferia, sub-quest opcional | feita; não feita | testemunho útil na redenção forçada (V-DANTE) | CJ3.01 | `docs/narrative/environments/06-periferia.md` § "Mestre Hilário Murch, 64, técnico C-Arcane veterano cético" |
 | V-BUNKER | ir com o Dante ao bunker da FIR | CJ2.DAN, depois do recrutamento | vai; não vai | só soma Knowledge; não muda ramo, final nem cena (entrada de 25/12/2026 01:01) | fim da mini-quest | `docs/narrative/characters/dante-grid.md` § "Mini-quest pós-recrutamento (crise + reflexão)" |
 | V-DANTE | destino do Dante (ponto #5) | CJ3.01, depois do mini-boss | capturar; redenção com sucesso (rara, pede Knowledge alta); redenção com falha | sucesso: aliado até a Caverna, que vem antes da luta 1 (CJ3.08), e única porta do Dragon Victory; captura e falha: Caverna só depois do clímax (CJ3.16); captura: dado como morto em custódia e ritual do Bento sem o corpo | tronco do Ato 3; o sucesso volta ao tronco em CJ3.10 | `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante" |
-| V-ALMAGRE | contar ou calar ao Almagre a notícia, que é a traição | quando o Gus volta à casa do Almagre, depois de CJ3.03 | contar; calar | contar: cena na casa do Almagre (CJ3.04), os três dias na Oficina Alencar, com o diário do Dante (CJ3.05), e, depois deles, uma semana de sumiço pelo resto do Ato 3, com a volta no Retorno (CJF.00); calar: nem cena, nem três dias, nem diário lido pelo Almagre, nem semana | CJ3.06 | `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 25/12/2026 00:20, 01:01 e 05:56 |
+| V-ALMAGRE | contar ou calar ao Almagre a notícia, que é a traição | quando o Gus volta à casa do Almagre, depois de CJ3.03 | contar; calar | contar: cena na casa do Almagre (CJ3.04), os três dias na Oficina Alencar, com o diário do Dante (CJ3.05), e, depois deles, uma semana de sumiço pelo resto do Ato 3, com a volta no Retorno (CJF.00); calar: nem cena, nem três dias, nem diário lido pelo Almagre, nem semana; o Almagre não fica sabendo da traição por outro caminho e segue na oficina, sem afastamento, e o aceno dele no epílogo do Ouro (F128) é só um cumprimento | CJ3.06 | `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 25/12/2026 00:20, 01:01, 05:56 e 07:04 |
 | V-PERDAO | perdoar ou rejeitar o Dante | CJ3.09, na boca da Caverna, logo depois dela, só na redenção com sucesso | perdoar; rejeitar; uma vez, sem volta | perdoar: Dragon Victory na luta 1 e, no Ouro, a Oficina Alencar reaberta com o Almagre; rejeitar: o dragão olha e não vem, e no Ouro o Almagre aparece no F128 sem voltar à oficina | CJ3.10 | `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; `docs/narrative/deep/dragon-victory-deep.md` § "§1. Codinome e linhagem" |
 | V-JANELA | resposta à negociação do Patch-Zero (F099) | CJ3.12, fim da Rede Distribuída | aceitar; recusar; negociar (terceira resposta, só com Knowledge alta) | aceitar: o Sterling cai mais rápido, a janela fica aberta e fica a dúvida sobre a restauração; recusar: luta mais difícil e a janela fecha; negociar: destrava o quebra-cabeça de compilação reversa do Locke Core | dentro da luta 1 | `docs/narrative/characters/patch-zero.md` § "Proposta 3: Negociação aparente (3º encontro, luta do Sterling na Cúpula, fim da Rede Distribuída)" |
 | V-DIF | dificuldade | criação do save; depois só pode baixar; no Hardcore não muda | Fácil; Médio (padrão); Difícil; Hardcore (destravado ao terminar no Difícil) | o que a retomada de CJ3.13 restaura: tudo no Fácil, só a vida no Médio, nada no Difícil e no Hardcore; a oferta do Fácil não vale nas duas lutas finais (C-06) | não ramifica a história | `docs/design/mecanicas/modos-morte.md` § "§1. Os 4 modos (recap do canon fechado)"; `docs/narrative/arco-principal.md` § "Etapa 6: A revelação e a arena que vira floresta" |
@@ -281,9 +281,9 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 #### CJ3.03 A noite do Gus
 
 - **Entrada:** logo depois de CJ3.01 e do ramo de V-DANTE, em todos os ramos, antes da masmorra final (entrada de 25/12/2026 01:01).
-- **Acontece:** cena solo do Gus, à noite, sem combate, sem o cordão e sem a escolha de perdão; o conteúdo está em aberto (CJ-AB6), e o lugar diverge entre as fontes (CJ-CO1).
+- **Acontece:** cena solo do Gus, à noite, no apartamento da família Vance, sem combate, sem o cordão e sem a escolha de perdão; o conteúdo está em aberto (CJ-AB6).
 - **Próximos:** CJ3.04, com V-ALMAGRE = contar; CJ3.06, com V-ALMAGRE = calar.
-- **Ref:** `docs/narrative/arco-principal.md` § "Caverna dos Perdidos (sem número: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax)"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 24/12/2026 22:30 e 23:24.
+- **Ref:** `docs/narrative/arco-principal.md` § "Caverna dos Perdidos (sem número: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax)"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 24/12/2026 22:30 e 23:24 e de 25/12/2026 06:39.
 
 #### CJ3.04 Cena do Almagre
 
@@ -318,9 +318,9 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 #### CJ3.08 Caverna dos Perdidos (redenção com sucesso)
 
 - **Entrada:** V-DANTE = redenção com sucesso; logo depois de CJ3.07 e antes da última preparação, CJ3.10 (entrada de 25/12/2026 01:01).
-- **Acontece:** na Caverna, na Selve Sombria, o Dante entrega ao Gus a chave da cela; o tiro do Vorto era para o Gus, o Dante se põe na frente e, no chão, entrega o cordão de 89 nós, morrendo em cena, calado, e a caverna desaba com o corpo. A Edilma sai com o Gus, e o jogador descobre a terceira camada do Dante, a ameaça à mãe.
+- **Acontece:** na Caverna, na Selve Sombria, o Dante entrega ao Gus a chave da cela; o tiro do Vorto era para o Gus, e o Dante se põe na frente. Morte em cena e calada: no chão, ele diz as cinco falas, frases curtas com silêncios longos e sem discurso, a última ao entregar o cordão de 89 nós, e a caverna desaba com o corpo. A Edilma sai com o Gus, e o jogador descobre a terceira camada do Dante, a ameaça à mãe.
 - **Próximos:** CJ3.09.
-- **Ref:** `docs/narrative/arco-principal.md` § "Caverna dos Perdidos (sem número: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax)"; `docs/narrative/characters/dante-grid.md` § "Terceira camada (só na Caverna)"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico".
+- **Ref:** `docs/narrative/arco-principal.md` § "Caverna dos Perdidos (sem número: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax)"; `docs/narrative/characters/dante-grid.md` § "Terceira camada (só na Caverna)"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entrada de 25/12/2026 07:05.
 
 #### CJ3.09 Perdoar ou rejeitar
 
@@ -411,9 +411,9 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 - **Entrada:** V-SAIDA = oeste, que abre com 75% e V-PADRAO = resolvido.
 - **Acontece:** vitória plena: selagem reforçada, cidades-irmãs libertas em cascata e todas as sementes de volta. Depois do Retorno (CJF.00) vem o epílogo bônus em quatro cenas: a Jaci passa a tradição do cordão à criança mais nova; o Bento ensina em outra catedral, e a lacrada continua fechada; o Cauã e a Linda abrem uma oficina mista nos Dutos; a Beatriz Pólvora abre a escola de Asmódico na Praça do Compilador, com o aceno do Almagre (F128).
-- **Variáveis:** V-PERDAO (perdoar: o epílogo ganha a Oficina Alencar reaberta com o Almagre); V-VINIL (na cena 3, o Gus devolve o pedaço do vinil à Mara).
+- **Variáveis:** V-PERDAO (perdoar: o epílogo ganha a Oficina Alencar reaberta com o Almagre); V-VINIL (na cena 3, o Gus devolve o pedaço do vinil à Mara); V-ALMAGRE (calar: o aceno do Almagre na cena 4 é só um cumprimento).
 - **Próximos:** CJF.00, depois o epílogo bônus e CJP.1.
-- **Ref:** `docs/narrative/arco-principal.md` § "Ouro (saída oeste, que abre com 75% e o padrão resolvido pelo jogador)"; `docs/narrative/diary/knowledge-gates.md` § "4.3 Ouro (rota de compilação reversa, high-knowledge)"; entrada de 25/12/2026 00:05.
+- **Ref:** `docs/narrative/arco-principal.md` § "Ouro (saída oeste, que abre com 75% e o padrão resolvido pelo jogador)"; `docs/narrative/diary/knowledge-gates.md` § "4.3 Ouro (rota de compilação reversa, high-knowledge)"; entradas de 25/12/2026 00:05 e 07:04.
 
 #### CJP.1 Hook 1: stinger visual
 
@@ -512,19 +512,19 @@ Ref: `docs/narrative/arco-principal.md` § "Endings: três variações knowledge
 | Ramo | Bronze (leste) | Prata (norte) | Ouro (oeste) |
 |---|---|---|---|
 | V-DANTE = capturar | dado como morto em custódia, sem corpo; ritual do Bento sem o corpo; a oficina é abandonada de novo, e o Mateus Penkin recolhe o ferro de solda | igual ao Bronze | igual ao Bronze; o Ouro não depende do ramo do Dante |
-| V-DANTE = redenção com sucesso | morre na Caverna salvando o Gus; o Almagre fica afastado, e a Edilma reabre a oficina sozinha, em escala reduzida | igual ao Bronze | morre na Caverna salvando o Gus; a oficina depende de V-PERDAO |
+| V-DANTE = redenção com sucesso | morre na Caverna salvando o Gus; com V-ALMAGRE = contar, o Almagre fica afastado, e a Edilma reabre a oficina sozinha, em escala reduzida | igual ao Bronze | morre na Caverna salvando o Gus; a oficina depende de V-PERDAO |
 | V-DANTE = redenção com falha | morre na tentativa; a Edilma reabre a oficina sozinha, em escala reduzida | igual ao Bronze | igual ao Bronze |
 | V-PERDAO = perdoar (só com sucesso) | Dragon Victory na luta 1; o final não tem dado próprio | igual ao Bronze | Dragon Victory na luta 1; a Edilma reabre a Oficina Alencar com o Almagre |
 | V-PERDAO = rejeitar (só com sucesso) | o dragão olha e não vem; o final não tem dado próprio | igual ao Bronze | o Almagre aparece no F128 e não volta à oficina; a Edilma reabre sozinha e acha a caixa de ferramentas amarrada com o nó dele |
 | V-ALMAGRE = contar | a volta do Almagre aparece no Retorno (CJF.00) | igual ao Bronze | igual ao Bronze |
-| V-ALMAGRE = calar | sem dado | sem dado | sem dado |
+| V-ALMAGRE = calar | o Almagre não fica sabendo da traição, segue na oficina e não se afasta | igual ao Bronze | igual ao Bronze; o aceno do Almagre no F128 é só um cumprimento |
 | V-ALERTA = alertar | Cidades-Gêmeas demoram a estabilizar | Cidades-Gêmeas estabilizadas | sem dado |
 | V-ALERTA = sigilo | demoram ainda mais | demoram um pouco mais, sem perda total | sem dado |
 | V-VINIL = a Mara deu o pedaço | sem dado | sem dado | na cena 3 do epílogo, o Gus devolve o pedaço |
 | V-BUNKER | só soma Knowledge; não muda o final | igual ao Bronze | igual ao Bronze |
 | V-IARA, V-ASMO, V-PZ1, V-PZ2, V-JANELA, V-HILARIO, V-GRUPO, V-DIF | sem dado | sem dado | sem dado |
 
-Ref: `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; `docs/narrative/diary/knowledge-gates.md` § "4.1 Bronze (rota de fuga, low-knowledge)", § "4.2 Prata (rota de confronto direto, médio-knowledge)" e § "4.3 Ouro (rota de compilação reversa, high-knowledge)"; entrada de 25/12/2026 01:01.
+Ref: `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; `docs/narrative/diary/knowledge-gates.md` § "4.1 Bronze (rota de fuga, low-knowledge)", § "4.2 Prata (rota de confronto direto, médio-knowledge)" e § "4.3 Ouro (rota de compilação reversa, high-knowledge)"; entradas de 25/12/2026 01:01 e 07:04.
 
 ---
 
@@ -532,9 +532,8 @@ Ref: `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino d
 
 Nada aqui é decisão; cada item espera o líder ou o documento de referência.
 
-- **CJ-AB1.** As cinco falas da morte do Dante: texto, de quem são e como cabem numa morte calada (`docs/narrative/arco-principal.md` § "O que está em aberto", item 1).
-- **CJ-AB4.** O documento próprio da Cúpula, com o texto de ambiente e a cara das três saídas (mesma lista, item 2).
-- **CJ-AB5.** O confronto final da masmorra e as lutas da Cúpula: se o confronto da metade cifrada da masmorra final (CJ3.06) é uma das lutas da Cúpula (CJ3.12, CJ3.14) ou outro evento; só quem tem acesso à metade cifrada pode conferir (mesma lista, item 3).
+- **CJ-AB4.** O documento próprio da Cúpula, com o texto de ambiente e a cara das três saídas (`docs/narrative/arco-principal.md` § "O que está em aberto", item 1).
+- **CJ-AB5.** O confronto final da masmorra e as lutas da Cúpula: se o confronto da metade cifrada da masmorra final (CJ3.06) é uma das lutas da Cúpula (CJ3.12, CJ3.14) ou outro evento; só quem tem acesso à metade cifrada pode conferir (mesma lista, item 2).
 - **CJ-AB6.** O que acontece na noite do Gus, CJ3.03 (`docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico").
 - **CJ-AB16.** Em que encontro cai a provocação ao Gus da Proposta 2: no próprio arco Jaci, depois do primeiro encontro do arco, ou no encontro seguinte do canal 3, que já tem outra proposta (a Proposta 1 no arco Bento, a Proposta 3 na luta 1).
 - **CJ-AB18.** Em qual bancada é a cena final do Bronze e da Prata: o Bronze diz "soldando", e pela entrada de 25/12/2026 01:00 o hardware fica na bancada pesada do subsolo e a mesa do quarto é de software.
@@ -544,5 +543,3 @@ Nada aqui é decisão; cada item espera o líder ou o documento de referência.
 ## 7. Contradições encontradas
 
 Registradas sem resolução (GW-13). Onde uma das fontes é decisão do líder, ela vence o texto até o líder dizer o contrário.
-
-- **CJ-CO1. Lugar da noite do Gus (CJ3.03).** `docs/narrative/arco-principal.md` § "Caverna dos Perdidos (sem número: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax)", `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante", `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico" e a entrada de 24/12/2026 22:30 dizem apartamento Vance; a entrada de 24/12/2026 23:24 diz apartamento do Dante.

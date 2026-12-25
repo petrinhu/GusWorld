@@ -803,7 +803,7 @@ Sigam compilando bem.
 **Data:** ano -8 a presente (receitas acumuladas); bilhetes em -7, -4, -2, -0.5.
 **Onde se encontra:** gaveta da cozinha do apartamento Vance. Acessível desde o início; Gus precisa ter usado a mecânica de save base canônica pelo menos 3 vezes (voltar pra casa 3x) para o jogo destravar a interação com a caderneta (subtexto: a cumplicidade com a mãe vira hábito; hábito leva à descoberta).
 **Trigger:** mecânica de save base + 3 retornos. Gate: Knowledge baixa.
-**Função:** materializa a safe base canônica Gargi (Pillar 4, ofuscada deliberadamente, [[lore-bible]] §14); humaniza Pyotor (presente em ausência via cartas raras); bilhete final ("voltando em outubro") fica sem resolução em G1, sequel hook ambíguo ou cena bonus epilogue se Knowledge Ouro; receita "caldo-de-folha-fractal" cria ponte entre Gargi (cidade) e Mariana (Pelicano Branco), Gargi conhece Mariana ou tem rede oral indireta, lore-fundo.
+**Função:** materializa a safe base canônica Gargi (Pillar 4, ofuscada deliberadamente, [[lore-bible]] §14); humaniza Pyotor (presente em ausência via cartas raras); bilhete final ("voltando em outubro"): a primeira volta do Pyotor às claras é em outubro e aparece só no Retorno pós-clímax; receita "caldo-de-folha-fractal" cria ponte entre Gargi (cidade) e Mariana (Pelicano Branco), Gargi conhece Mariana ou tem rede oral indireta, lore-fundo.
 
 ```
 [primeira página]
@@ -1063,4 +1063,4 @@ qualquer coisa em si mesmos.
 
 ---
 
-**Última revisão:** 2026-12-25: o Almagre pelo nome do inventário de personagens, Padim Tércio Almagre (Documento 16). Revisão anterior: 2026-05-16. Canônico (expansão Bloco G + Bloco H viralizado). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: a função do bilhete final do Pyotor, com a primeira volta dele às claras, em outubro, mostrada só no Retorno pós-clímax, pela decisão do líder de 25/12/2026 sobre o Pyotor (Documento 19); o Almagre pelo nome do inventário de personagens, Padim Tércio Almagre (Documento 16). Revisão anterior: 2026-05-16. Canônico (expansão Bloco G + Bloco H viralizado). Atualizações exigem aprovação do criador supremo.

@@ -17,7 +17,7 @@ GusWorld usa calendário solar de **12 meses, 30-31 dias**, herdado intacto da E
 | Festividade | Data | Origem | Quem celebra | Tom |
 |---|---|---|---|---|
 | **Festa da Compilação** | 1º setembro | Era 2 (primeira linha C-Arcane, ano -150) | Toda cidadania (Era Sterling cooptou) | Festivo civil; ironizado pelo Underground |
-| **Dia do Tomo** | 14 janeiro | Era 2 (~ano -100) | Comunidade técnica + Pilha Sobrecarregada | Cooperativo, popular, simples |
+| **Dia do Tomo** | 13 março | Era 2 (~ano -100) | Comunidade técnica + Pilha Sobrecarregada | Cooperativo, popular, simples |
 | **Vigília Neo-Sylvania** | 21 março (equinócio outono) | Era 2 (Ordem Recursiva ~ano -148) | Ordem Recursiva + público convidado | Solene, silente, ritual |
 | **Dia das Sementes** | 22 junho (solstício inverno) | Pré-Era 2 (Pelicano Branco; herdado oralmente) | Aldeias-fronteira Selve | Íntimo, comunitário, agrícola |
 | **Noite Calada** | 8 agosto | Era 2 tardia (~ano -50; Underground informal) | Underground do Silêncio + simpatizantes | Subversivo, silencioso, anti-Sterling |
@@ -72,7 +72,7 @@ Sterling Corp comprou o evento principal há 8 anos. Mudanças:
 
 ---
 
-## 2. Dia do Tomo (14 janeiro)
+## 2. Dia do Tomo (13 março)
 
 ### Origem
 
@@ -428,4 +428,4 @@ Nenhum grupo proselitiza ofensivamente. Conflito ideológico é técnico/políti
 
 ---
 
-**Última revisão:** 2026-12-25: a Festa da Compilação cai no fim do Ato 2, 21 dias antes do equinócio, pela aceitação antecipada do líder de 25/12/2026 (§1, No jogo). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25: o Dia do Tomo é em 13 de março, com a atividade jogável mantida, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo (tabela das festividades e §2); a Festa da Compilação cai no fim do Ato 2, 21 dias antes do equinócio, pela aceitação antecipada do líder de 25/12/2026 (§1, No jogo). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
