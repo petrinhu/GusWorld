@@ -5268,3 +5268,11 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 ## 2026-12-25 20:12 -0300, faixa do baú
 
 - Fácil 21 a 55, normal 13 a 34, difícil 8 a 21 créditos.
+
+## 2026-12-25 20:27 -0300, tempo de jogo, Novo Jogo + e tabela de mistérios
+
+- **Local das 7 dungeons extras:** 7 áreas diferentes.
+- **Texto da pergunta do desafio extra, respondida antes:** "Desafio extra opcional em algumas dungeons, aberto por um segredo encontrado?"; resposta: "em todas as principais".
+- **Limite de tempo de jogo (verbatim):** "Controle no jogo com opcao de limitar tempo de jogo com controle paterno, controlado por senha dos pais. Peça ao glintfx a feature de contar tempo internaemnte, obter data para o bloqueio sair no outro dia e ele fazer o  bloqueio do jogo. QUando der o tempo, você salva o jogo no slot auto, bloqueia tela, abre letreiro de tempo diário acabado e os botoes ok [volta ao menu inicial], seguir jogando [abre nova tela pedindo senha dos pais, se acertar, opcao de [veja as do iphone]]"
+- **Novo Jogo + (verbatim):** "Nunca na V1. Ideia do Gus Dragon: após zerar no difícil ou hardcore aparece no menu a opcao \"Novo Jogo +\" com algum bonus, como dungeon extra, ou missão extra etc [sugira] e continua com os mesmos itens nessa opcao."
+- **Tabela de mistérios (verbatim):** "sim e aponte pra ela pra nao esquecer".

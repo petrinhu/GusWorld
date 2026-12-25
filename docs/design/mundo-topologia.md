@@ -25,7 +25,7 @@ Mundo **sem gate duro de acesso às áreas, por design**, e sem mundo aberto (co
 | 5 — fim da viagem | **Selve Profunda** (a última masmorra; a última luta é na Cúpula Sterling, no Núcleo: §11) |
 | especial | **Área "faraday" secreta** (contornável, vira atalho; ela mesma é dungeon-segredo) |
 
-> **Nota de canon (rótulo de partida × casa do Gus, decisão do líder 30/08/2026):** o rótulo **"start"** dos Distritos Inferiores designa a primeira área de **exploração livre** do grafo de 13 áreas, não o lugar onde a campanha abre, e não a casa do Gus. A campanha abre dentro de casa, no **Edifício Vance** (Núcleo Metropolitano, `PLACES.md`); o Gus desce aos Distritos Inferiores como primeira incursão, ver `gus-abertura.md` §13. A casa do Gus nunca fica nos Distritos Inferiores. A Praça da Compilação é do Núcleo Metropolitano, e os Distritos Inferiores são o bairro baixo logo abaixo dela: a rua dos vizinhos, a catadora e a descida aos Dutos Infernais, cuja boca fica no Pátio de Sucata, na metade norte do bairro (decisão do líder de 23/12/2026).
+> **Nota de canon (rótulo de partida × casa do Gus, decisão do líder 30/08/2026):** o rótulo **"start"** dos Distritos Inferiores designa a primeira área de **exploração livre** do grafo de 13 áreas, não o lugar onde a campanha abre, e não a casa do Gus. A campanha abre dentro de casa, no **Edifício Vance** (Núcleo Metropolitano, `PLACES.md`); o Gus desce aos Distritos Inferiores como primeira incursão, ver `gus-abertura.md` §13. A casa do Gus nunca fica nos Distritos Inferiores. A Praça da Compilação é do Núcleo Metropolitano, e os Distritos Inferiores são o bairro baixo logo abaixo dela: a rua dos vizinhos, a catadora e a descida aos Dutos Infernais, cuja boca fica no Pátio de Sucata, na metade norte do bairro (decisão do líder de 23/12/2026). Os Distritos Inferiores são a origem da família e da engenharia do Gus (decisão do líder de 25/12/2026); o momento em que o jogo mostra essa origem segue a decidir pelo líder (GW-41).
 
 > **Nota de canon (Periferia × Ferrovelhos, reconciliado 2026-07-12):** os dois são **duas zonas jogáveis do MESMO setting canônico "Periferia"** — **Periferia** (residencial oeste; Praça do Compilador, refugiados Tesla/Zweistein) + **Ferrovelhos = "Periferia Industrial", distrito 2** (lore-bible §5.1: ferro-velho, oficinas, **lar do Dante**, atuação da FIR, economistas austríacos). Contíguos no mundo, divididos em dois mapas por gameplay.
 
@@ -40,13 +40,13 @@ Eixo de **população/quests** (independente da contagem de dungeons do §4):
 
 Nota: os **Dutos** são "enxuta" de população mas já **densos de enredo** (missão de abertura + Cauã + retorno do Ato 2) — uma "enxuta densa de história".
 
-## 4. Dungeons — distribuição IRREGULAR (total 13, padrão velado)
+## 4. Dungeons — distribuição IRREGULAR (total 21)
 
-**Princípio (decisão do criador):** 1 dungeon por área seria previsível (o jogador vira checklist). Então o número **varia por área conforme a ficção** (0 a 2), e o **padrão numérico fica escondido no TOTAL (13)**, nunca visível por área (respeita o elemento velado — o jogador não decodifica o padrão). "Dungeon" = espaço feito à mão (level design + puzzle/encontros); é o item CARO, por isso capado em ~13. **Teto da volta (decisão do líder de 23/12/2026):** em toda dungeon, nenhum castigo de um erro faz o jogador andar mais de 89 s no Fácil e 144 s no Médio para tentar de novo, e o Difícil e o Hardcore ficam sem teto; o castigo continua e o enigma não fica mais fácil, e o que muda é o desenho: o enigma ou a luta perto do ponto de volta, ou uma porta que só abre por dentro e encurta o retorno depois da primeira chegada.
+**Princípio (decisão do criador):** 1 dungeon por área seria previsível (o jogador vira checklist). Então o número **varia por área conforme a ficção** (0 a 2), e o **padrão numérico fica escondido no TOTAL**, nunca visível por área (respeita o elemento velado — o jogador não decodifica o padrão). "Dungeon" = espaço feito à mão (level design + puzzle/encontros); é o item CARO, por isso capado. **Total, decisões do líder de 25/12/2026:** 21, que são as 14 dungeons principais, as da tabela abaixo, e sete dungeons extras, ainda sem área; a segunda dungeon dos Ferrovelhos e as sete extras são exceção ao orçamento aprovada pelo líder. **Desafio extra (decisão do líder de 25/12/2026):** toda dungeon principal tem um desafio extra opcional, aberto por um segredo achado; a forma de cada um segue a decidir pelo líder (§10, item 5). **Teto da volta (decisão do líder de 23/12/2026):** em toda dungeon, nenhum castigo de um erro faz o jogador andar mais de 89 s no Fácil e 144 s no Médio para tentar de novo, e o Difícil e o Hardcore ficam sem teto; o castigo continua e o enigma não fica mais fácil, e o que muda é o desenho: o enigma ou a luta perto do ponto de volta, ou uma porta que só abre por dentro e encurta o retorno depois da primeira chegada.
 
 **Nota de vocabulário (ordem do líder, 06/09/2026), verbatim: "algumas dungeons são cavernas, eu que misturo os termos. Dungeons são catacumbas, em algum momento foram construídas. Cavernas são espaços naturais."** As duas palavras vivem em eixos diferentes, que não se excluem:
 
-- **"Dungeon"**, no sentido técnico deste documento (parágrafo acima), é uma categoria de PRODUÇÃO: espaço feito à mão, level design + puzzle/encontros, item caro, capado em 13. Essa categoria não diz nada sobre a natureza ficcional do espaço.
+- **"Dungeon"**, no sentido técnico deste documento (parágrafo acima), é uma categoria de PRODUÇÃO: espaço feito à mão, level design + puzzle/encontros, item caro, capado em 21. Essa categoria não diz nada sobre a natureza ficcional do espaço.
 - **"Caverna" × "catacumba/construção"** é um eixo de FICÇÃO, dentro da categoria de produção acima: uma dungeon pode ser, na ficção, um espaço natural (caverna) ou um espaço já construído em algum momento (catacumba, ducto, ruína). As duas coisas coexistem sem conflito: uma dungeon É o espaço feito à mão pelo estúdio; dentro dela, a ficção pode descrever esse espaço como natural ou como construído.
 
 | Área | Dungeons | Ficção |
@@ -56,15 +56,15 @@ Nota: os **Dutos** são "enxuta" de população mas já **densos de enredo** (mi
 | Dutos Infernais | 1 | aparato (abertura); o laboratório FIR (Ato 2) é a mesma estrutura da dungeon do Núcleo Metropolitano, vista pela outra entrada (nota abaixo da tabela) |
 | Setor Mirage | 1 | o Festival / Cult |
 | Periferia (residencial) | 1 | vielas apertadas da Praça do Compilador |
-| Ferrovelhos (Periferia Industrial) | 1 | reduto do Dante / ferro-velho |
+| Ferrovelhos (Periferia Industrial) | 2 | reduto do Dante / ferro-velho; labirinto com ímãs e guindastes (decisão do líder de 25/12/2026) |
 | Zona do Silêncio | 2 | zona morta, cheia de ruína |
 | Orla Recursiva | 1 | anomalia de fronteira |
 | Selve Sombria | 1 | entrada da floresta |
 | Catedrais Neo-Sylvania | 2 | várias catedrais |
-| Montadora Confluência | 0 | lugar de lore/quest, não-dungeon (encontro do Tusk, endgame). A **filial de distância média** da Montadora fica nos **Ferrovelhos** e guarda o **repositório leve** do mini-mapa M3 (VRAM), fora do cômputo das 13 e dentro de uma das 2 vagas de lugar secreto dos Ferrovelhos (§5) — ver `mini-mapa.md` §0, PS-Y9 |
+| Montadora Confluência | 0 | lugar de lore/quest, não-dungeon (encontro do Tusk, endgame). A **filial de distância média** da Montadora fica nos **Ferrovelhos** e guarda o **repositório leve** do mini-mapa M3 (VRAM), fora do cômputo das 21 e dentro de uma das 2 vagas de lugar secreto dos Ferrovelhos (§5) — ver `mini-mapa.md` §0, PS-Y9 |
 | Selve Profunda | 1 | a dungeon final (Kola-SG3-12262)* |
 | Área faraday especial | 1 | ela mesma é a dungeon-segredo |
-| **Total** | **13** | padrão numérico velado no agregado |
+| **Total** | **21** | as 14 das áreas acima e sete dungeons extras, ainda sem área (decisão do líder de 25/12/2026, verbatim: "Complete as 21, sete extras, com dungeons bobas, sem segredo"); o que há em cada extra está na entrada de 25/12/2026 20:01 de `docs/decisoes-do-lider.md`, e a área, o tipo, o conteúdo e o momento no jogo de cada uma seguem a decidir pelo líder (§10, item 5); a segunda dungeon dos Ferrovelhos e as sete extras são exceção ao orçamento aprovada pelo líder |
 
 **A porta entre o Núcleo Metropolitano e os Dutos Infernais (decisão do líder, 06/09/2026, verbatim: "os dois se interligam, mas a porta é invisível do lado do edf Vance. Só será vista quando aberta do lado dos dutos infernais, se tornando um caminho alternativo. Quando aberta a porta da primeira vez, ela será vista pelos dois lados normalmente.").** O subsolo do Edifício Vance e os Dutos Infernais são o MESMO subterrâneo; uma única dungeon (orçada uma vez, no Núcleo Metropolitano) tem duas entradas. A porta entre as duas tem três estados, nesta ordem exata:
 
@@ -81,11 +81,11 @@ Especificação completa da dungeon (os 8 níveis, a segunda entrada, o objeto n
 (sequência fixada pelo líder, 05/09/2026, `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md`
 §7). **O ritual não consome slot de dungeon**: é cena de clímax de área, categoria definida em §4.2
 (decisão do líder, 05/09/2026, por `AskUserQuestion`). O orçamento de 1 dungeon para a região e o
-total de 13 acima ficam intactos.
+total de 21 acima ficam intactos.
 
 Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; ver seed #2 `FARADAY-DUNGEON-ITENS` + `project_save_dungeon_pem_faraday`): **todas** revestidas por gaiola que contém o PEM, com intensidade de restrição de save que varia por dungeon, fraca ou total (decisão do líder, 21/08/2026, ver `docs/design/mecanicas/save-por-local.md` §1.2).
 
-**Tipos de dungeon (seed #6; variedade, peso em puzzle pela Pillar 4):** cada uma das 13 tem um tipo, distribuído pra nenhuma vizinha repetir. Contagem: tutorial 1 · puzzle puro 4 · só batalhas 2 · labirinto 2 · mista 4.
+**Tipos de dungeon (seed #6; variedade, peso em puzzle pela Pillar 4):** cada uma das 14 principais tem um tipo, distribuído pra nenhuma vizinha repetir, e as sete extras ficam sem tipo até o líder decidir (§10, item 5). Contagem: tutorial 1 · puzzle puro 4 · só batalhas 2 · labirinto 3 · mista 4. O labirinto dos Ferrovelhos é labirinto pela decisão do líder de 25/12/2026, e as vielas da Periferia, na zona contígua do mesmo setting (§2, nota), também são; como os dois convivem com a regra de nenhuma vizinha repetir segue a decidir pelo líder.
 
 | Dungeon | Tipo |
 |---|---|
@@ -102,6 +102,7 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
 | Catedrais #2 | só batalhas |
 | Selve Profunda (final) | mista (clímax) |
 | Área faraday | puzzle puro (EM/Faraday) |
+| Ferrovelhos — labirinto com ímãs e guindastes | labirinto |
 
 **Classificação natural × construído (canon vigente, decisão do líder em 06/09/2026), verbatim: "final: caverna. selve: caverna. orla: começa dungeon e vira caverna em andares mais profundos. Outros: decidir se caverna/dungeon quando for discutir sobre cada um."**
 
@@ -111,7 +112,7 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
 | Selve Sombria | **Caverna** (espaço natural) |
 | Orla Recursiva | **As duas, por profundidade.** Entra como espaço construído (concreto da cidade) e, conforme o jogador desce, transiciona para espaço natural (caverna): não é uma mistura uniforme, é uma progressão em uma direção só, de construído para natural, coerente com a própria Orla já ser descrita como "a dobradiça: onde o concreto encontra a flora fractal" (§7 abaixo). Qualquer leitura de "Orla é meio-a-meio o tempo todo" está errada; ela muda com o andar. |
 | Núcleo Metropolitano — subsolo do Edifício Vance (`D27`) | **Construída** (catacumba/instalação erguida à mão, não espaço natural — `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` §2, dedução direta do próprio conceito, não decisão nova do líder). |
-| Dutos — aparato (abertura) · Setor Mirage — Festival · Periferia (residencial) — vielas · Ferrovelhos — reduto do Dante · Zona do Silêncio #1 · Zona do Silêncio #2 · Catedrais #1 · Catedrais #2 · Área faraday | **Sem classificação.** Cada uma se classifica quando for discutida individualmente; ausência de classificação aqui é decisão do líder, não lacuna a preencher por conta própria. |
+| Dutos — aparato (abertura) · Setor Mirage — Festival · Periferia (residencial) — vielas · Ferrovelhos — reduto do Dante · Zona do Silêncio #1 · Zona do Silêncio #2 · Catedrais #1 · Catedrais #2 · Área faraday · Ferrovelhos — labirinto com ímãs e guindastes · as sete dungeons extras | **Sem classificação.** Cada uma se classifica quando for discutida individualmente; ausência de classificação aqui é decisão do líder, não lacuna a preencher por conta própria. |
 
 **Conceitos de dungeon (só conceito — tema + gimmick + forma; level design fino fica pra produção com a engine + `level-designer`; criador aprovou "só conceito" 2026-07-12):**
 
@@ -128,6 +129,7 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
 11. **Catedrais #2 — só batalhas:** claustro-arena; gimmick = guardiões-autômatos da catedral; o pavimento tesselado dá buffs posicionais; onda até o altar.
 12. **Selve Profunda (final) — mista (clímax):** culminante longa; gimmick = tudo junto (puzzle + labirinto + batalha), paletas fundidas (recompensa ato 3), rumo ao confronto final. O ápice. É o fim da viagem; a cadeia dela é a única trava dura do jogo (§1), e a última luta é na Cúpula Sterling, depois da volta pelas drenagens (§11).
 13. **Área faraday — puzzle EM (contornável/atalho):** câmara blindada; gimmick = dentro da gaiola o scan/HUD "cega" (sinal morto) — o Gus resolve às escuras, por dedução pura. **Mecanismo de resolução (decisão do líder, 12/09/2026): a espiral de Ulam** — ver nota abaixo. Guarda carta/item-chave (§9).
+14. **Ferrovelhos (Periferia Industrial) — labirinto com ímãs e guindastes:** a segunda dungeon dos Ferrovelhos (decisões do líder de 25/12/2026). Os ímãs e os guindastes vêm da decisão; o resto do conceito (tema, gimmick e forma) segue a escrever, com o líder. Momento no jogo (GW-41): nos Ferrovelhos; o ato e o gatilho seguem a decidir pelo líder (§10, item 4).
 
 **Nota de resolução (as cordas emaranhadas, decisão do líder, 12/09/2026):**
 
@@ -278,8 +280,9 @@ Camada de lugares secretos **DENTRO de cada dungeon**, distinta da camada por di
 | só batalhas | **1** |
 | tutorial | **1** |
 
-**Aritmética** (contagem de tipos vinda da tabela de §4: tutorial 1 · puzzle puro 4 · só batalhas 2 ·
-labirinto 2 · mista 4):
+**Aritmética** (contagem de tipos da tabela de §4 sem a dungeon 14, que fica fora desta conta até o
+líder decidir o número dela, nota abaixo: tutorial 1 · puzzle puro 4 · só batalhas 2 · labirinto 2 ·
+mista 4):
 
 - labirinto: 2 dungeons × 5 = 10
 - puzzle puro: 4 × 3 = 12
@@ -290,12 +293,17 @@ labirinto 2 · mista 4):
 - **Total: 34 áreas secretas dentro das dungeons.**
 
 **Exceção nomeada: o Núcleo Metropolitano/`D27` ganha uma área secreta a mais que o padrão da mista
-(3, não 2)** — o que ela comporta por ser a maior das 13 (8 espaços) e por ter duas entradas
+(3, não 2)** — o que ela comporta por ser a maior das 21 (8 espaços) e por ter duas entradas
 (Edifício Vance e Dutos Infernais, `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` §4). Sem
 esta exceção a soma fecharia em 33; com ela, fecha em 34.
 
 Somadas às **21** lugares secretos do §5, o jogo tem **55 lugares secretos ao todo**. **Os três
 números são Fibonacci, e essa é a razão da escolha, não coincidência: 21 + 34 = 55.**
+
+**A dungeon 14, o labirinto dos Ferrovelhos (decisão do líder de 25/12/2026):** pela tabela acima, o
+labirinto tem 5 áreas secretas, e com elas a soma iria a 39 dentro das dungeons e a 60 ao todo, fora da
+sequência 21 + 34 = 55. O número dela segue a decidir pelo líder, e os 34 e os 55 ficam como estão até lá
+(`docs/design/orcamento-de-conteudo.md`, colisão 18). As sete dungeons extras são "sem segredo" (decisão do líder de 25/12/2026, §4) e não entram nesta conta.
 
 **As duas camadas são DISTINTAS, não a mesma coisa contada duas vezes:**
 
@@ -310,11 +318,11 @@ números são Fibonacci, e essa é a razão da escolha, não coincidência: 21 +
 
 ## 4.2 Cenas de clímax de área — critério que as separa de dungeon de exploração (decisão do líder, 05/09/2026)
 
-Camada distinta das 13 dungeons (§4) e dos lugares secretos (§5): eventos ou espaços fixos de missão que hospedam **um** momento narrativo central, não uma sequência de salas navegáveis com puzzle/combate em série. Já nomeada em §6 como "espaços-interiores de missão"; esta seção fixa o critério que separa essa categoria de uma dungeon, e por que ela não entra no orçamento fechado de 13: resposta à contradição aparente entre o orçamento de 1 dungeon da Selve Profunda (§4) e o ritual do Núcleo Kernbrot, clímax daquela área desde maio de 2026 (`docs/narrative/deep/settings/08-selve-profunda.md` §4).
+Camada distinta das 21 dungeons (§4) e dos lugares secretos (§5): eventos ou espaços fixos de missão que hospedam **um** momento narrativo central, não uma sequência de salas navegáveis com puzzle/combate em série. Já nomeada em §6 como "espaços-interiores de missão"; esta seção fixa o critério que separa essa categoria de uma dungeon, e por que ela não entra no orçamento fechado de 21: resposta à contradição aparente entre o orçamento de 1 dungeon da Selve Profunda (§4) e o ritual do Núcleo Kernbrot, clímax daquela área desde maio de 2026 (`docs/narrative/deep/settings/08-selve-profunda.md` §4).
 
 **Critério (decide qual das duas categorias um espaço novo é):**
 
-- **Dungeon de exploração (§4):** o jogador navega uma sequência de espaços conectados, resolve desafios em série (puzzle e/ou combate, com progressão de dificuldade dentro do próprio espaço), level design feito à mão sala a sala: é o item CARO, capado em 13.
+- **Dungeon de exploração (§4):** o jogador navega uma sequência de espaços conectados, resolve desafios em série (puzzle e/ou combate, com progressão de dificuldade dentro do próprio espaço), level design feito à mão sala a sala: é o item CARO, capado em 21.
 - **Cena de clímax / interior de missão (esta categoria):** o jogador vive um evento central, amarrado a um ponto fixo da progressão narrativa, não repetível nem explorável fora daquele momento, com no máximo um beat de desafio (diálogo, escolha, puzzle único, combate scriptado), nunca uma sequência de salas. O espaço existe para servir a cena, não para ser explorado.
 
 **Membros conhecidos desta categoria, hoje:**
@@ -324,7 +332,7 @@ Camada distinta das 13 dungeons (§4) e dos lugares secretos (§5): eventos ou e
 3. A **Caverna dos Perdidos** (Selve Sombria, reveal do Dante; `PLACES.md:91`) (triagem D66 de 22/12/2026, ratificada pelo líder em 22/12/2026).
 4. A **Biblioteca Cintilante** (Selve Profunda, parada de um beat só da cadeia da Kola, onde o disco de ouro é autenticado; só o primeiro dos 3 níveis abre ao jogador, e os dois de baixo seguem selados; `PLACES.md:127`) (decisão do C-level de 22/12/2026, ratificada pelo líder em 23/12/2026).
 
-**Efeito no orçamento:** nenhum membro desta categoria consome slot do total fechado de 13 dungeons do §4. A Selve Profunda mantém o orçamento de 1 dungeon (a Kola-SG3-12262) intacto mesmo hospedando também o ritual do Núcleo Kernbrot: as duas coisas grandes da área não competem pelo mesmo slot porque só uma delas é dungeon.
+**Efeito no orçamento:** nenhum membro desta categoria consome slot do total fechado de 21 dungeons do §4. A Selve Profunda mantém o orçamento de 1 dungeon (a Kola-SG3-12262) intacto mesmo hospedando também o ritual do Núcleo Kernbrot: as duas coisas grandes da área não competem pelo mesmo slot porque só uma delas é dungeon.
 
 **Orçamento da dungeon de 8 níveis sob o Subsolo do Edifício Vance (`D27`):** é dungeon de exploração de verdade (level design sala-a-sala, não uma cena única) pelo critério acima, e está orçada em `Núcleo Metropolitano` na tabela do §4 — a mesma estrutura subterrânea dos Dutos Infernais, ligada por uma porta (nota após a tabela do §4). Especificação completa: `docs/design/dungeons/subsolo-vance-disco-de-ouro.md`.
 
@@ -357,7 +365,7 @@ Hubs populados (cheias) têm poucos/zero; os ermos concentram (Zona do Silêncio
 
 **Decisão do criador (2026-07-12):** cada um dos **20 mestres do Codex** (as 20 figuras históricas; Tusk é o capstone à parte) tem sua **área especial própria** (o Euler também, numa casa vazia de propósito, com um enigma e o eco, decisões do líder de 23/12/2026; a carta dele segue saindo da dungeon das vielas da Periferia, decisões do líder de 12/09/2026 e de 23/12/2026) — mas na **SUPERFÍCIE**, como **interior de casa / prédio / construção**, **NÃO bloqueante de passagem** (coerente com gdd §7.1). O jogador entra, resolve a missão/puzzle do mestre e, com o rádio do padre Landell já sintonizado no artefato, encontra o **Tavus-Eco** (o self compilado do mestre) e **ganha a carta** dele (cross-ref `technomagik.md` Tavus-Eco + AMB-24 + `MESTRES-TAVUS-ECO-ENCONTRO` + cartas especiais `cartas-technomagik.md`).
 
-- Camada **distinta** das 13 dungeons e dos lugares secretos: são espaços-interiores de missão, não dungeons de exploração — critério completo e segundo membro da categoria (o ritual do Núcleo Kernbrot) em §4.2.
+- Camada **distinta** das 21 dungeons e dos lugares secretos: são espaços-interiores de missão, não dungeons de exploração — critério completo e segundo membro da categoria (o ritual do Núcleo Kernbrot) em §4.2.
 - **Custo:** MÉDIO no agregado (20 interiores), mas cada um é barato (interior + 1 puzzle + diálogo do Tavus-Eco); reusa moldura de puzzle e o mecanismo Tavus-Eco. Escala com o roster já desenhado.
 
 **Mapeamento TEMÁTICO POR CAMPO (criador, 2026-07-12):** cada área vira um "campus" de um campo — coerente, memorável e diegeticamente didático (o jogador aprende o campo pelo lugar). Os 10 mestres com lugar canônico seguem o canon; os 10 sem-lugar foram agrupados por campo. (Fonte da pesquisa de lugar: leitura do roster, 2026-07-12.)
@@ -462,6 +470,8 @@ Restam:
 1. **Layout FINO de cada dungeon** (level design sala-a-sala) — fase de PRODUÇÃO, com o `level-designer` + a engine de mapa. NÃO fazer antes da engine (retrabalho).
 2. **`ENGINE-MAPA-ONDA`** — onda de implementação do loader/compilador de mapa (`convencao-formatos-gw.md`), pré-req de tudo isto virar jogável.
 3. Detalhe: qual carta/item-chave cada lugar secreto e a área faraday guardam (liga a `cartas-technomagik.md` + FARADAY-DUNGEON-ITENS). **O princípio e os tipos de chave já estão fechados em §9 (seed #7); resta só o CONTEÚDO específico por lugar, fase de produção.**
+4. **Dungeon 14, o labirinto dos Ferrovelhos** (decisões do líder de 25/12/2026; §4, conceito 14), com o líder: o conceito, a partir dos ímãs e dos guindastes; o número de áreas secretas dela (§4.1); a vizinhança de tipo com as vielas da Periferia (§4, tipos); a classificação natural × construído; e o ato e o gatilho em que o jogo a mostra (GW-41).
+5. **As sete dungeons extras e o desafio extra das principais** (decisão do líder de 25/12/2026; entrada de 25/12/2026 20:01 de `docs/decisoes-do-lider.md`; §4), com o líder: a área de cada extra; o tipo e a classificação natural × construído; quantas têm baú, quantas ficam vazias e quantas têm eremita; os créditos de cada baú, em número da sequência; os itens que o eremita pode dar; as frases dele; o ato, o lugar e o gatilho em que o jogo mostra cada uma (GW-41); e a forma do desafio extra de cada dungeon principal, com o segredo que o abre.
 
 ## 11. Fim da viagem e última luta (decisão do líder de 23/12/2026)
 
