@@ -87,7 +87,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 
 **Knowledge alta (pós-arco completo + leitura docs canônicos):**
 
-- Wound canônico: Davi (irmão 16 anos) morto em -5 em "acidente" da Subestação 7 (Cauã tinha 8). Causa real (ending Ouro): alvo deliberado FIR; Davi documentava irregularidades. Bilhete final preservado por Inácia ([[entries-docs-descobriveis|doc 13]]).
+- Wound canônico: Davi (irmão 16 anos) morto em -5 em "acidente" da Subestação 7 (Cauã tinha 8). Causa real (nível Ouro de Knowledge): alvo deliberado FIR; Davi documentava irregularidades. Bilhete final preservado por Inácia ([[entries-docs-descobriveis|doc 13]]).
 - Mãe **Inácia Berenger** (45), técnica QA ex-Apex-Data. Guarda materiais comprometedores. Vive contida.
 - Cooperativa juvenil dos Dutos formada após Davi (Cauã desceu aos 8 anos pra processar).
 - Sticky-note Bloco I: "lê 'cooperação' antes de 'liderança'; pillar Cauã canônico."
@@ -764,4 +764,4 @@ Ideia conjunta do criador supremo e do Gus Dragon, registrada em 06/09/2026.
 
 ---
 
-**Última revisão:** 2026-12-25. Na ficha da Jaci, a causa real do surto de -8 se revela no nível Ouro de Knowledge, que não é o final, pela aceitação antecipada do líder de 25/12/2026. Na ficha dos Dutos Infernais, quem sobrou da fração radical vai embora dos túneis, sem voltar, pela decisão do líder de 25/12/2026 sobre a perda do Cauã, e o Calixto morre no ataque dela à FIR, no Ano 0, pela decisão do líder de 25/12/2026 sobre a morte dele (§4.7). O mapa de setting home da Jaci é o Mapa 2, da Selve Sombria (§6), pela decisão do líder de 25/12/2026 sobre a arena da Jaci. Revisão anterior: 2026-12-24. O F051 cedo no Ato 2, na primeira entrada do Patch-Zero no Diário, como no arco principal e em `diary/foreshadow-links.md`, com a fala do Patch-Zero no enredo pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo. Revisão anterior: 2026-05-16. Canônico Bloco H Tipo 3. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-25. Nas fichas da Jaci e do Cauã, a causa real do surto de -8 e a da morte do Davi se revelam no nível Ouro de Knowledge, que não é o final, pela aceitação antecipada do líder de 25/12/2026. Na ficha dos Dutos Infernais, quem sobrou da fração radical vai embora dos túneis, sem voltar, pela decisão do líder de 25/12/2026 sobre a perda do Cauã, e o Calixto morre no ataque dela à FIR, no Ano 0, pela decisão do líder de 25/12/2026 sobre a morte dele (§4.7). O mapa de setting home da Jaci é o Mapa 2, da Selve Sombria (§6), pela decisão do líder de 25/12/2026 sobre a arena da Jaci. Revisão anterior: 2026-12-24. O F051 cedo no Ato 2, na primeira entrada do Patch-Zero no Diário, como no arco principal e em `diary/foreshadow-links.md`, com a fala do Patch-Zero no enredo pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo. Revisão anterior: 2026-05-16. Canônico Bloco H Tipo 3. Atualizações exigem aprovação do criador supremo.
