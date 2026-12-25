@@ -23,6 +23,8 @@ pessoal do líder — essa é a lacuna que este gate cobre.
 
 ## Como funciona
 
+Além da mensagem, o gate confere as linhas que o commit acrescenta (diff staged), reportando só arquivo, linha e classe; caminhos cifrados ficam fora e binário é lido do blob.
+
 1. **Gancho `commit-msg`**, local ao repositório, roda **antes** do commit
    ser criado. Se ele recusa (código de saída diferente de zero), o commit
    não acontece — a mensagem problemática nunca chega a existir como

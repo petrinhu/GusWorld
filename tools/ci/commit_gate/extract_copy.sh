@@ -10,9 +10,16 @@ set -eu -o pipefail
 
 copy="${1:?copy directory missing}"
 
+# The gate and its modules, and the self-tests that import them. The copy must carry every
+# module a suite imports, or the suite fails on an import instead of on the mutation.
+FILES="commit_gate.py test_commit_gate.py commit_gate_diff.py test_commit_gate_diff.py medir_termos.py test_medir_termos.py"
+paths=""
+for f in $FILES; do paths="$paths tools/security/$f"; done
+
 mkdir -p "$copy"
-git archive HEAD tools/security/commit_gate.py tools/security/test_commit_gate.py | tar -x -C "$copy"
-for f in commit_gate.py test_commit_gate.py; do
+# shellcheck disable=SC2086  # paths is a deliberate word list of fixed file names
+git archive HEAD $paths | tar -x -C "$copy"
+for f in $FILES; do
   blob=$(git show "HEAD:tools/security/$f" | sha256sum)
   copied=$(sha256sum "$copy/tools/security/$f")
   if [ "${blob%% *}" != "${copied%% *}" ]; then

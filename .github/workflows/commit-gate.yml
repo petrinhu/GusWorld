@@ -76,6 +76,12 @@ jobs:
           set -eu -o pipefail
           bash tools/ci/commit_gate/run_suite.sh tools/security/test_commit_gate.py "$RUNNER_TEMP/green.log" green
 
+      - name: Control, the diff check and the measurement suites on the intact tree must be green
+        run: |
+          set -eu -o pipefail
+          bash tools/ci/commit_gate/run_suite.sh tools/security/test_commit_gate_diff.py "$RUNNER_TEMP/green-diff.log" green
+          bash tools/ci/commit_gate/run_suite.sh tools/security/test_medir_termos.py "$RUNNER_TEMP/green-medir.log" green
+
       - name: Extract the gate and its self-test from the committed blob
         run: |
           set -eu -o pipefail
@@ -99,8 +105,9 @@ jobs:
       - name: Confirm the tracked gate files are intact after the proof
         run: |
           set -eu -o pipefail
-          git status --porcelain -- tools/security/commit_gate.py tools/security/test_commit_gate.py
-          git diff --exit-code -- tools/security/commit_gate.py tools/security/test_commit_gate.py
+          files="tools/security/commit_gate.py tools/security/test_commit_gate.py tools/security/commit_gate_diff.py tools/security/test_commit_gate_diff.py tools/security/medir_termos.py tools/security/test_medir_termos.py"
+          git status --porcelain -- $files
+          git diff --exit-code -- $files
           echo "tracked gate files untouched by the red proof"
 
       - name: Print git and require 2.54 or newer for the hook tests
