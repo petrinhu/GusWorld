@@ -4720,3 +4720,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - O catálogo diz treze na capa e tem doze páginas dentro, uma arrancada; a décima terceira é a do Gus, guardada na pasta pendente. A arrancada é a do irmão-aprendiz do Bento.
 - A arena da Jaci é a Selve Sombria, a floresta âncora. Cinco cenários menores são arenas de companheiros, e a Selve Profunda é o fim da jornada, sem dono.
 - Decidiu: o líder.
+
+### 2026-12-25 01:15 -0300 | Zona do Silêncio, Beatriz, selo mais velho e linha do tempo
+- A Zona do Silêncio é morta no mapa e viva dentro: para a cidade é um bairro abandonado, com ruínas e a estação esquecida da empresa; um punhado de famílias vive ali em silêncio, e o jogador descobre aos poucos. No inventário de lugares, "abandonado" vira "abandonado no mapa, habitado".
+- A Beatriz Pólvora é a aprendiz do Bento, no segundo ano, e é a mesma menina que viaja com a cronista: Pólvora é o nome da Ordem e da rua, Argéndia-Vargas o nome de sangue, que só o livro das cronistas registra. Ninguém diz isso em voz alta.
+- O quinto instrumento do selo mais velho é o prumo.
+- Linha do tempo da história do jogo (ramos, retornos à linha principal e ponteiros aos arquivos) numa página HTML única, só no computador do líder, fora do repositório; gerar quando as edições em andamento terminarem.
+- Decidiu: o líder.
