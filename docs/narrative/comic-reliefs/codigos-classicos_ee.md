@@ -1,6 +1,6 @@
 # Easter Eggs de códigos clássicos: falas do Gus para trapaças de outros jogos
 
-Parte do mesmo easter egg de [`idcodes_ee.md`](idcodes_ee.md): as regras de entrada, de sorteio, da Pausa, do Diário e das conquistas ficam na seção Comportamento daquele arquivo e valem para este. Cada código tem 8 falas, e nenhum tem efeito de jogo.
+Parte do mesmo conjunto de [`idcodes_ee.md`](idcodes_ee.md): as regras de entrada, de sorteio, da Pausa, do Diário e das conquistas ficam na seção Comportamento daquele arquivo e valem para este. Cada código tem 8 falas, e nenhum tem efeito de jogo.
 
 ## Duke Nukem 3D
 

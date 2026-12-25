@@ -5,7 +5,7 @@
 > **diferente por natureza**: não é referência a um jogo/obra reconhecível, é um conceito real
 > (matemática/estatística) ensinado diegeticamente por um personagem do mundo. Mecanismo completo,
 > dependência entre os dois momentos e pendências de balanceamento em
-> [`docs/design/mecanicas/easter-egg-faro-de-inacia.md`](../../design/mecanicas/easter-egg-faro-de-inacia.md)
+> [`docs/design/mecanicas/faro-de-inacia.md`](../../design/mecanicas/faro-de-inacia.md)
 > (GW-30): este arquivo é a cena/flavor, não a especificação.
 >
 > **Critério que separa este catálogo do de homenagens (decisão do líder, 12/09/2026):**
@@ -57,7 +57,7 @@ FRAUDE é que é o mal"): a fraude, não o mercado paralelo, é o problema.
 Na Zona do Silêncio, Joaquim Bartolomeu recebe o jogador com um nome, não com um mapa. O que esse
 nome esconde fica bem longe de onde ele mora. Mecanismo completo, local, recompensa e gatilho
 fechados em
-[`docs/design/mecanicas/easter-egg-sidequest-procure-por-pauli.md`](../../design/mecanicas/easter-egg-sidequest-procure-por-pauli.md)
+[`docs/design/mecanicas/sidequest-procure-por-pauli.md`](../../design/mecanicas/sidequest-procure-por-pauli.md)
 (GW-30): este arquivo é a cena/flavor, não a especificação.
 
 > JOAQUIM: "Você quer achar isso, tá bem. Não vou te dar o caminho de bandeja, mas vou te dar um

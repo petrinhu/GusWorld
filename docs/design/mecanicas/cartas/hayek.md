@@ -25,5 +25,5 @@ Um detalhe de engenharia vale registrar porque é um padrão que se repete em ou
 
 ## Pontas soltas
 
-- Os três degraus (2/3/4+ assinaturas → +5%/+8%/+13% de dano, -1/-2/-3pp de falha) estão marcados `//PLAYTEST`, com um aviso explícito no código-fonte para não rotulá-los como "easter-egg" em comentário ou commit — o repositório é público.
+- Os três degraus (2/3/4+ assinaturas → +5%/+8%/+13% de dano, -1/-2/-3pp de falha) estão marcados `//PLAYTEST`, com um aviso explícito no código-fonte para não rotulá-los como referência velada em comentário ou commit — o repositório é público.
 - A chave `CARD_EXEC_HAYEK_NAME` resolve para **"Free-Order"**.

@@ -134,7 +134,7 @@ Alívios cômicos, homenagens, easter eggs.
 - `docs/narrative/comic-reliefs.md` - o documento de princípios (timing, tom, referências) e ponto de entrada.
 - `docs/narrative/comic-reliefs/` (24 arquivos) - as cenas em si: `cena-01` a `cena-19`, mais `convencoes-diegeticas-guerra-de-plataforma.md`, `easter-eggs-educacionais.md`, `homenagens-diegeticas.md`.
 - `docs/narrative/gus-apartes-c-arcane.md` - os apartes de fanboy do Gus em C-Arcane, aprovados um a um pelo líder; qualquer mudança futura exige nova autorização ([[project_lei_do_revogado]], ver `GODS_LAWS.md` GW-37 do projeto).
-- `docs/design/mecanicas/easter-egg-faro-de-inacia.md` e `easter-egg-sidequest-procure-por-pauli.md` - dois easter eggs educacionais com mecânica própria.
+- `docs/design/mecanicas/faro-de-inacia.md` e `sidequest-procure-por-pauli.md` - dois easter eggs educacionais com mecânica própria.
 - O manual completo de easter eggs e a proposta de balanceamento deles ficam cifrados: `docs/_secret/easter-eggs-manual.md`, `docs/_secret/proposta-balanceamento-easter-eggs.md` (ver eixo 12).
 - O aviso de ficção sobre reimaginar figuras históricas reais (`docs/design/roster-analogos/OBRA-DE-FICCAO-E-METODOLOGIA.md`, eixo 1) é o parente direto de `homenagens-diegeticas.md` aqui.
 - `docs/narrative/comic-reliefs/idcodes_ee.md` - falas do Gus para os códigos de trapaça clássicos (ID*, de Doom), sem efeito de jogo.

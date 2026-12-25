@@ -3,7 +3,7 @@ SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
 SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
-# Easter egg: o faro de Inácia contra números forjados (EE-23/EE-24)
+# O faro de Inácia contra números forjados (EE-23/EE-24)
 
 > **Status:** decisão do líder, 12/09/2026, por decisões verbatim (ver §3): canon do mecanismo
 > fechado; o padrão matemático exato, o limiar de coleta e a fonte do nome formal são área cifrada.
@@ -20,13 +20,13 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 ## 1. Ancoragem canônica
 
-**A tese que este easter egg serve já é canon, não nova:** `docs/design/mecanicas/cartas-hardware-pirataria-energia.md:17` afirma: *"Mercado livre legítimo × a FRAUDE é que é o mal."* O mesmo documento, §14 ("Mercado negro", "Avaliar a fonte"), já descreve DUAS camadas de sinal contra fraude: **reputação** (macro, o vendedor) e **sinais/preço** (micro, o item, "o que não se vê mora no bom-demais-pra-ser-verdade"). Este easter egg adiciona uma **terceira camada de sinal**, sem substituir as duas: um padrão numérico das quantidades que um vendedor declara.
+**A tese que este conteúdo serve já é canon, não nova:** `docs/design/mecanicas/cartas-hardware-pirataria-energia.md:17` afirma: *"Mercado livre legítimo × a FRAUDE é que é o mal."* O mesmo documento, §14 ("Mercado negro", "Avaliar a fonte"), já descreve DUAS camadas de sinal contra fraude: **reputação** (macro, o vendedor) e **sinais/preço** (micro, o item, "o que não se vê mora no bom-demais-pra-ser-verdade"). Este conteúdo adiciona uma **terceira camada de sinal**, sem substituir as duas: um padrão numérico das quantidades que um vendedor declara.
 
-**Geografia:** `docs/design/mundo-topologia.md` §8 já liga o campus temático "Ferrovelhos, economia austríaca" (Menger, Haineck, Mises, Bastiat) ao **Mercado da Sucata Honesta**, com a nota explícita "Menger = Mercado da Sucata Honesta". O easter egg mora exatamente nesse cruzamento: o lugar onde o jogo já ensina, tematicamente, "avalie a fonte" (Bastiat, §1 de `cartas-hardware...md`) e "o valor emerge da troca, sem decreto" (Menger).
+**Geografia:** `docs/design/mundo-topologia.md` §8 já liga o campus temático "Ferrovelhos, economia austríaca" (Menger, Haineck, Mises, Bastiat) ao **Mercado da Sucata Honesta**, com a nota explícita "Menger = Mercado da Sucata Honesta". O conteúdo mora exatamente nesse cruzamento: o lugar onde o jogo já ensina, tematicamente, "avalie a fonte" (Bastiat, §1 de `cartas-hardware...md`) e "o valor emerge da troca, sem decreto" (Menger).
 
 ## 2. As decisões do líder (12/09/2026)
 
-1. **Verbatim:** *"opção 3"*, o easter egg aparece nos DOIS momentos abaixo (mercado e documento do vilão), com a mesma lição, não em só um deles.
+1. **Verbatim:** *"opção 3"*, o conteúdo aparece nos DOIS momentos abaixo (mercado e documento do vilão), com a mesma lição, não em só um deles.
 2. **Verbatim:** *"essa lei não é conhecida em geral, alguém teria de ensinar"*, não é descoberta espontânea do jogador; precisa de um personagem que ensine.
 3. **Quem ensina é a Inácia Berenger**, sucateira do Mercado da Sucata Honesta, mãe do Cauã (`CHARS.md` §5). **Ela não dá aula de estatística.** Ela fareja número inventado por décadas de balcão: o faro vem primeiro, sem nome; o **nome formal** o jogador descobre depois, em outra fonte (área cifrada).
 4. **Catálogo próprio confirmado:** os easter eggs de homenagem (`homenagens-diegeticas.md`) e os educacionais (`easter-eggs-educacionais.md`) ficam em arquivos distintos, com a mesma numeração `EE-N` corrida entre os dois.
@@ -39,13 +39,13 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 Um vendedor específico (candidato natural: o "contato ligado ao Dante/FIR" que `cartas-hardware...md` §14 já cita como "fonte perigosa com peso narrativo") declara uma sequência de números que não bate com o que se espera de um estoque real; a razão matemática exata é área cifrada. Depois de coletar um número mínimo de declarações (área cifrada), o jogador pode levar a observação à Inácia.
 
-**Como Inácia ensina (o núcleo do easter egg, o mais fácil de estragar):** ela não explica a lei. Ela reage por ofício. Linha ilustrativa, **não prosa final** (cabe a `narrative-writer` fechar o texto, L-76):
+**Como Inácia ensina (o núcleo do conteúdo, o mais fácil de estragar):** ela não explica a lei. Ela reage por ofício. Linha ilustrativa, **não prosa final** (cabe a `narrative-writer` fechar o texto, L-76):
 
 > INÁCIA: "Deixa eu ver esses números de novo... Isso aqui não bate. A vida inteira nesse balcão, ninguém guarda sucata assim. Sempre sobra pouco, começando em um, dois, três. Esse aí só sobra muito, começando em sete, oito, nove. Não sei o nome disso. Só sei que fede a papel forjado."
 
 Ela nomeia o **sintoma** (o padrão que ela reconhece) e recusa nomear a **causa** (não conhece o termo formal), coerente com `docs/narrative/comic-reliefs.md`, corte `C-16`, e com a regra geral de onboarding orgânico do projeto (sem parede de texto, sem tutorial).
 
-**Payoff mecânico:** a observação de Inácia devolve ao jogador um sinal de **reputação** sobre o vendedor suspeito, encaixando sem regra nova na camada de reputação que `cartas-hardware...md` §14 já define ("descoberta por experiência própria ou fofoca de NPCs"). Este easter egg é uma TERCEIRA via de descoberta de reputação, ao lado das duas já canônicas.
+**Payoff mecânico:** a observação de Inácia devolve ao jogador um sinal de **reputação** sobre o vendedor suspeito, encaixando sem regra nova na camada de reputação que `cartas-hardware...md` §14 já define ("descoberta por experiência própria ou fofoca de NPCs"). Este conteúdo é uma TERCEIRA via de descoberta de reputação, ao lado das duas já canônicas.
 
 ## 4. Dependência entre os dois momentos (obrigatória, ordem do líder)
 
@@ -63,7 +63,7 @@ Isto é **knowledge-gate**, no mesmo padrão já canônico do projeto (ex.: "Kno
 
 ## 6. Interface: nada novo, por desenho (GW-27)
 
-**Nenhuma tela nova é necessária ou proposta aqui.** Tanto o registro de números (Momento 1) quanto o "tell" do documento (Momento 2) são resolvidos inteiramente em **texto de diálogo e entrada de Diário**, seguindo o padrão já em uso no projeto para conteúdo do tipo `.dlg.txt` (`docs/narrative/comic-reliefs.md`, "Como estas cenas chegam ao jogador": direção cênica vira narração, não animação). **Não existe gráfico de barras, histograma nem qualquer visualização de distribuição de dígitos no v1 deste easter egg**: isso seria interface nova e cai direto na GW-27 (nenhuma interface nasce antes do GlintFx). Se um dia alguém propuser um histograma visual como melhoria, ele nasce bloqueado até a camada `present/` existir, e não faz parte deste canon.
+**Nenhuma tela nova é necessária ou proposta aqui.** Tanto o registro de números (Momento 1) quanto o "tell" do documento (Momento 2) são resolvidos inteiramente em **texto de diálogo e entrada de Diário**, seguindo o padrão já em uso no projeto para conteúdo do tipo `.dlg.txt` (`docs/narrative/comic-reliefs.md`, "Como estas cenas chegam ao jogador": direção cênica vira narração, não animação). **Não existe gráfico de barras, histograma nem qualquer visualização de distribuição de dígitos no v1 deste conteúdo**: isso seria interface nova e cai direto na GW-27 (nenhuma interface nasce antes do GlintFx). Se um dia alguém propuser um histograma visual como melhoria, ele nasce bloqueado até a camada `present/` existir, e não faz parte deste canon.
 
 ## 7. Conferência dos 14 cortes (GW-29): nenhuma colisão encontrada
 
@@ -89,7 +89,7 @@ A conquista entra no catálogo no nível **ouro**, escondida, por decisão do l�
 
 ## 9. Como Inácia guarda isto no CHARS.md
 
-Aplicado nesta mesma fatia (canon do líder, não invenção de agente): `CHARS.md` §5, linha da Inácia Berenger, ganha a cláusula "ensina pelo faro de ofício, sem nomear, o padrão que separa estoque real de estoque inventado (easter egg, `docs/design/mecanicas/easter-egg-faro-de-inacia.md`)".
+Aplicado nesta mesma fatia (canon do líder, não invenção de agente): `CHARS.md` §5, linha da Inácia Berenger, ganha a cláusula "ensina pelo faro de ofício, sem nomear, o padrão que separa estoque real de estoque inventado (conteúdo do faro da Inácia, `docs/design/mecanicas/faro-de-inacia.md`)".
 
 ## 10. Pendências explícitas, para o líder e para o `economy-designer`
 

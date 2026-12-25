@@ -131,7 +131,7 @@ Efeito que o jogador observa: o Joaquim não é comprado com moeda. Ele entrega 
 
 Quem diz ao Gus que o Joaquim aceita encomendas é o **Padrinho Tiago**, personagem existente e canônico (`CHARS.md`, linha 86): coordenador Underground do Silêncio, que atravessa o Núcleo e a Zona, e que tem vínculo com a Linda e com a família Neumann (Brígida) (revisão 22/12/2026). Ele já é o elo natural entre a cidade e a Zona, então a referência não cria personagem novo.
 
-O Joaquim já tem uma relação prévia com o jogador, pelo easter egg público EE-25 (`docs/narrative/comic-reliefs/easter-eggs-educacionais.md`, linhas 57 a 72). Ali ele dá um nome e não entrega o caminho de bandeja, e recusa repetir: "Não vou repetir de outro jeito só porque você quer mais fácil." A postura que o Cronovisor herda é a mesma. O aparelho recebe, e quem decide é o jogador.
+O Joaquim já tem uma relação prévia com o jogador, pela cena pública EE-25 (`docs/narrative/comic-reliefs/easter-eggs-educacionais.md`, linhas 57 a 72). Ali ele dá um nome e não entrega o caminho de bandeja, e recusa repetir: "Não vou repetir de outro jeito só porque você quer mais fácil." A postura que o Cronovisor herda é a mesma. O aparelho recebe, e quem decide é o jogador.
 
 Nenhuma personagem nova entra neste documento. Não há proposta pendente de pessoa.
 
@@ -184,7 +184,7 @@ Este documento é **público**. Ele descreve o que o jogador observa (o Cronovis
 
 Nenhum conteúdo aqui é revelação escondida: as cenas do Cronovisor, quando forem escritas, são listas aprovadas pelo designer de puzzle, e não estão neste documento. Por isso não há gêmeo cifrado em `docs/_secret/mecanicas/`. Se uma cena passar a depender de um segredo cuja resposta não deva ficar pública, o gêmeo nasce naquele momento, nomeado `cronovisor-solucao.md`, e não antes.
 
-A relação prévia do Joaquim com o jogador vem do easter egg público EE-25 (§7). Há também um desdobramento desse easter egg em área cifrada (`docs/_secret/`). Este documento não lê nem cita o conteúdo desse arquivo, e não cria nenhuma relação nova que dependa dele.
+A relação prévia do Joaquim com o jogador vem da cena pública EE-25 (§7). Há também um desdobramento dessa cena em área cifrada (`docs/_secret/`). Este documento não lê nem cita o conteúdo desse arquivo, e não cria nenhuma relação nova que dependa dele.
 
 ## 12. Pontas abertas para o líder
 

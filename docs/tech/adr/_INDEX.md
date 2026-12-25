@@ -27,7 +27,7 @@ lição — e não a stack morta em que cada um foi escrito.
 - `ADR-016` — motor `techMagic` de efeito data-driven (lista de instruções, não VM/bytecode). Morto
   como código; o princípio (dado antes de máquina virtual) é o mesmo que a GW-04/GW-17 de hoje
   consagram. Já tem edição de terminologia aplicada por outra passada (troca pontual de
-  "easter-egg" por "subtexto") — não é achado, já está tratado.
+  rótulo por "subtexto") — não é achado, já está tratado.
 - `ADR-017`: combate unificado por Action-Clock (pedido do Gus Dragon + velocidade por carta).
   Decisão viva de feel de combate, emendada em 22/12/2026 (até três ações por vez, espera somada),
   com os pontos técnicos da emenda a ratificar junto do `ADR-028`. As seções de migração e de plano

@@ -11,7 +11,7 @@ Implementar Easter eggs de códigos ID* (referência aos cheats clássicos de Do
   1. Escolher **aleatoriamente** uma das falas listadas para aquele código.
   2. Escolher **aleatoriamente** um dos fechamentos irônicos.
   3. Fazer o personagem Gus falar a concatenação: `fala + " " + fechamento`.
-- Nenhum efeito de gameplay real (não dá god mode, armas, noclip etc.). É apenas diálogo de Easter egg.
+- Nenhum efeito de gameplay real (não dá god mode, armas, noclip etc.). É apenas diálogo cômico.
 - Os códigos devem ser case-insensitive.
 - Após disparar, limpar o buffer de sequência.
 - A fala aparece escrita na tela, sem voz, porque o líder cortou a voz em 07/12/2026.
@@ -139,7 +139,7 @@ Regras decididas pelo líder em 11/12/2026, que valem para este arquivo e para [
 ## Posicionamento e memória do projeto
 
 - **Colocar este arquivo em:** `docs/narrative/comic-reliefs/idcodes_ee.md`
-- **Parte do mesmo easter egg:** `docs/narrative/comic-reliefs/codigos-classicos_ee.md`, com as falas do Gus para os códigos de trapaça clássicos de outros jogos, a Dança e a Pausa.
+- **Parte do mesmo conjunto:** `docs/narrative/comic-reliefs/codigos-classicos_ee.md`, com as falas do Gus para os códigos de trapaça clássicos de outros jogos, a Dança e a Pausa.
 - **Adicionar ponteiro em:**
   - `docs/narrative/comic-reliefs.md` (seção de Easter eggs / homenagens)
   - `docs/mapa-do-lore.md` (eixo Humor e Segredos)

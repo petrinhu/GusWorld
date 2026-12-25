@@ -67,7 +67,7 @@ O dossiê original (22/05/2026) nunca foi reconferido item a item, e diz de si m
 
 ### 2.4 C-T4-017 (Maçom canon explicita demais), reconferido e ligado ao achado de T6
 
-Este crítico do T4 fala de densidade de referência maçônica acima do "anti-pervasive ~10-15%" recomendado pela lente maçom do projeto. A reconferência desta rodada (feita para o achado T6 abaixo, §3.2) achou 21 trechos com o par "esquadro e compasso" nomeado explicitamente, em 15 arquivos, incluindo dois documentos supremos (`CHARS.md` e `BIBLE-V1-GLOSSARIO.md`, este último destinado a publicação). **VIVO, e mais grave que o relatado**: o problema não é só densidade alta dentro do "pervasive" aceitável, é o símbolo nomeado de forma **literal e reconhecível**, sem estilização, em texto que vai a público.
+Este crítico do T4 fala de densidade de referência iniciática acima do "anti-pervasive ~10-15%" recomendado pela lente maçom do projeto. A reconferência desta rodada (feita para o achado T6 abaixo, §3.2) achou 21 trechos com o par "esquadro e compasso" nomeado explicitamente, em 15 arquivos, incluindo dois documentos supremos (`CHARS.md` e `BIBLE-V1-GLOSSARIO.md`, este último destinado a publicação). **VIVO, e mais grave que o relatado**: o problema não é só densidade alta dentro do "pervasive" aceitável, é o símbolo nomeado de forma **literal e reconhecível**, sem estilização, em texto que vai a público.
 
 ### 2.5 O que ficou sem âncora (54 de 71)
 
@@ -119,7 +119,7 @@ Hoje o trecho diz "Selo dos Quatro Instrumentos canônico C-Arcane (dois instrum
 
 ### 3.4 C-T6-04 (BIBLE-V1-GLOSSARIO.md rótulos de ordem fechada)
 
-As cinco linhas citadas (31, 129, 131, 135, 317) hoje descrevem "Aprendiz", "Coluna Boróstoma", "Coluna Janor", "Companheiro" e "Mestre", todos rotulados "(etapa formal de progressão Ordem Recursiva)" ou "(canônico)", sem a palavra "maçom"/"maçônico"/"Loja" em nenhuma delas. A decisão one-way-door pendente no relatório original ("nota editorial paralelo histórico OU purge total?") parece ter sido resolvida por uma terceira via, renomear sem nomear a origem. **Isto é zona cinzenta que este relatório não decide**: a progressão Aprendiz/Companheiro/Mestre é, ela mesma, a estrutura de graus mais reconhecível da maçonaria real, ainda que sem a palavra. Fica para o líder decidir se essa reformulação já satisfaz o item ou se ainda é achado vivo.
+As cinco linhas citadas (31, 129, 131, 135, 317) hoje descrevem "Aprendiz", "Coluna Boróstoma", "Coluna Janor", "Companheiro" e "Mestre", todos rotulados "(etapa formal de progressão Ordem Recursiva)" ou "(canônico)", sem nenhuma palavra que nomeie a ordem real em nenhuma delas. A decisão one-way-door pendente no relatório original ("nota editorial paralelo histórico OU purge total?") parece ter sido resolvida por uma terceira via, renomear sem nomear a origem. **Isto é zona cinzenta que este relatório não decide**: a progressão Aprendiz/Companheiro/Mestre é, ela mesma, a estrutura de graus mais reconhecível da ordem iniciática real, ainda que sem a palavra. Fica para o líder decidir se essa reformulação já satisfaz o item ou se ainda é achado vivo.
 
 ### 3.5 C-T6-05 (4-linguagens-deep.md rótulo de instrumentos)
 

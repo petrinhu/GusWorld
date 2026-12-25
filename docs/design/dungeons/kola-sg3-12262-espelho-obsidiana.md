@@ -112,7 +112,7 @@ dungeon e evitam "por que ninguém achou isso antes":
   impossibilidades térmica/respiratória; a terceira (túnel estável) é resolvida pela geografia do
   parágrafo anterior. Nenhuma das três impossibilidades é contornada por decreto de lore.
 - **O disco de ouro (a chave da porta) chegou sob o prédio do Gus por acidente
-  histórico, não por destino.** A sociedade secreta que preservou o disco perdeu o próprio registro
+  histórico, não por destino.** A irmandade fechada que preservou o disco perdeu o próprio registro
   de onde ele estava guardado; o Edifício Vance foi erguido sobre a entrada esquecida porque o
   terreno parecia vazio; os operários da construção deixaram um alçapão e não voltaram, porque não
   foram pagos para isso (líder, verbatim, item 14 da captura-bruta). A casa do Gus é consequência do

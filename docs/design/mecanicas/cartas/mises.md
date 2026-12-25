@@ -28,6 +28,6 @@ A "tag de comando central" **não é um efeito de carta** — é uma propriedade
 
 ## Pontas soltas
 
-- O `+1` de AP e o desconto de 13% estão marcados `//PLAYTEST`, com o mesmo aviso do Haineck contra rotular como "easter-egg" em código ou commit.
+- O `+1` de AP e o desconto de 13% estão marcados `//PLAYTEST`, com o mesmo aviso do Haineck contra rotular como referência velada em código ou commit.
 - Nenhum inimigo do bestiário está confirmado como portador da tag "comando central" no material lido para esta extração — é curadoria de design pendente, não uma lacuna desta carta.
 - A chave `CARD_EXEC_MISES_NAME` resolve para **"Calc-Edge"**.

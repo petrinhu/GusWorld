@@ -203,7 +203,7 @@ Nenhuma foi decidida por agente (GW-14). As perguntas 4 a 9 nasceram da aplicaç
 - `docs/design/mecanicas/modos-morte.md`: dificuldades, Hardcore, última chance e destruição do jogo salvo.
 - `docs/design/mecanicas/economia.md` §3: hospital, dívida e safe mode · `docs/design/mecanicas/proposta-economia-comedimento.md`: reputação e zonas prudentes.
 - `docs/narrative/comic-reliefs/idcodes_ee.md` e `codigos-classicos_ee.md`: códigos, Dança e página "Códigos que não funcionam".
-- `docs/design/mecanicas/easter-egg-faro-de-inacia.md` §8 e `easter-egg-sidequest-procure-por-pauli.md`: nº 4, 31 e 70 da §6.
+- `docs/design/mecanicas/faro-de-inacia.md` §8 e `sidequest-procure-por-pauli.md`: nº 4, 31 e 70 da §6.
 - `docs/design/mecanicas/missoes-cronometradas.md`: missões com relógio e modo sem pressa (nº 47).
 - `docs/design/mundo-topologia.md`: totais escondidos do mundo, frases-segredo e atalhos (§5.6).
 - `docs/design/mecanicas/mini-mapa.md`, `deck-mao-sistema.md`, `cartas-hardware-pirataria-energia.md`, `arvores-de-habilidade.md`, `save-por-local.md`, `radio-padre-landell.md`: sistemas que as conquistas da §6 leem.
@@ -292,7 +292,7 @@ Decisões do líder de 23/12/2026: os lotes 1 a 4 entram como sugerido (13:07), 
 | 1 | Coletor de Bytes | ouro | sim | somar 144 etapas de documentação no Bestiário | §2.9; contar estágio ou espécie (§3, pergunta 3) |
 | 2 | Persistência Geométrica | prata | sim | o Gus cair na mesma cena 34 vezes no Fácil, 55 no Médio, 89 no Difícil ou 144 no Hardcore; sem efeito de jogo | §2.12; §3, perguntas 1 e 2 |
 | 3 | Reunião de Emergência | bronze | sim | no minijogo do botão vermelho, errar três vezes seguidas quem sumiu pela grade | §2.20; depende de o minijogo existir |
-| 4 | O Faro da Inácia (sem nome final) | ouro | sim | apontar o vendedor fraudador do mercado usando só o padrão dos números declarados, sem outro sinal de fama já revelado | `easter-egg-faro-de-inacia.md` §8; nome e gatilho provisórios; a margem do que conta como suspeito pede medição |
+| 4 | O Faro da Inácia (sem nome final) | ouro | sim | apontar o vendedor fraudador do mercado usando só o padrão dos números declarados, sem outro sinal de fama já revelado | `faro-de-inacia.md` §8; nome e gatilho provisórios; a margem do que conta como suspeito pede medição |
 | 5 | Primeiro código de cada jogo (13 selos) | bronze, cada | sim | digitar pela primeira vez um código clássico de cada jogo homenageado | um selo por jogo: Doom; Duke Nukem 3D; Quake; Heretic; Hexen; Blood; Sonic (os dois jogos num selo só); Prince of Persia; Mortal Kombat 1 (o menu e as finalizações num selo só); Mortal Kombat II; Metroid; Punch-Out; Tartarugas Ninja. A Dança tem selo próprio (nº 29). Nome e dica sem o nome do jogo (§5.10) |
 | 6 | Todos os códigos | ouro | sim | achar todos os códigos (cerca de 80) | diz "todos", sem número (§5.6); usa o registro que alimenta a página "Códigos que não funcionam" do Diário |
 
@@ -336,7 +336,7 @@ Todas escondidas: a graça está na surpresa. Nenhuma zomba do jogador por jogar
 | 28 | Turista Adiantado | prata | sim | pisar na área mais distante do mundo antes de recrutar o segundo companheiro | o mundo deixa tentar qualquer área desde o começo; qual é a área mais distante se define no grafo de `mundo-topologia.md` |
 | 29 | Passista Relutante | bronze | sim | fazer a sequência da Dança | selo próprio, fora dos 13 da nº 5 |
 | 30 | Don't deploy on Friday! | bronze | sim | salvar o jogo numa sexta-feira entre as cinco e as seis da tarde, pelo relógio do computador | nome final, igual nos dois idiomas; presa a data, fora da conta da platina (§5.9) |
-| 31 | Pauli Não Mora Aqui | bronze | sim | perguntar pelo Pauli a cinco moradores diferentes antes de resolver a busca | conteúdo novo: cinco respostas curtas, nos dois idiomas (`easter-egg-sidequest-procure-por-pauli.md`) |
+| 31 | Pauli Não Mora Aqui | bronze | sim | perguntar pelo Pauli a cinco moradores diferentes antes de resolver a busca | conteúdo novo: cinco respostas curtas, nos dois idiomas (`sidequest-procure-por-pauli.md`) |
 | 32 | Depuração com Pato | bronze | sim | examinar o pato de borracha do quarto três vezes | conteúdo novo: o objeto no quarto e um texto curto de exame, nos dois idiomas |
 
 ### 6.5 Técnicas
@@ -393,7 +393,7 @@ Nenhuma pede repetir luta.
 | 67 | Frase Certa, Pessoa Certa | prata | sim | ouvir a primeira frase-segredo, que só toca com o companheiro certo na fila | |
 | 68 | Todas as Frases | ouro | sim | ouvir todas as frases-segredo, uma por área | se algum companheiro deixa de estar disponível, uma frase pode ficar perdida; conferir quando as frases forem escritas |
 | 69 | Caçador de Homenagens | bronze, prata e ouro | sim | achar 5, depois 13, depois 21 das homenagens a outros jogos espalhadas pelo mundo | existem 22, uma de folga; nome e dica sem nome de jogo alheio (§5.10) |
-| 70 | Busca Encerrada | prata | sim | concluir a busca pelo Pauli | `easter-egg-sidequest-procure-por-pauli.md` |
+| 70 | Busca Encerrada | prata | sim | concluir a busca pelo Pauli | `sidequest-procure-por-pauli.md` |
 
 ### 6.8 Coleção e conhecimento
 

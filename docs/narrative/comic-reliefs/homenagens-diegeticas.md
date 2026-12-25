@@ -290,5 +290,5 @@ Não há recompensa mecânica. É só flavor: a bandeira balança na água, e Gu
 
 **A numeração EE-N continua além deste catálogo.** EE-23 e EE-24 vivem em
 [`easter-eggs-educacionais.md`](easter-eggs-educacionais.md): não são homenagem a obra externa, são
-um easter egg educacional (o faro da Inácia) ensinado por um personagem do próprio mundo.
+um conteúdo educacional (o faro da Inácia) ensinado por um personagem do próprio mundo.
 

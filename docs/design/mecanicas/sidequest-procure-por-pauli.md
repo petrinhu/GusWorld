@@ -3,7 +3,7 @@ SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
 SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
-# Easter egg: a sidequest "Procure por Pauli"
+# A sidequest "Procure por Pauli"
 
 **Status:** CANON FECHADO. Decisão do líder (12/09/2026, verbatim em §1) fixa a estrutura da piada;
 três decisões seguintes, do mesmo dia, fecham local, recompensa e gatilho, todas em área cifrada.
@@ -105,11 +105,11 @@ Varredura contra o corpus público, refeita nesta rodada (12/09/2026):
 
 - **"Pauli" (qualquer grafia, case-insensitive):** achado só neste documento e em
   `easter-eggs-educacionais.md` (a cena EE-25, que cita o NPC e a fala, sem local nem número).
-- **"137" como número isolado (`\b137\b`):** 0 ocorrências no lado público deste easter egg;
+- **O número da porta, procurado como número isolado (valor na área cifrada):** 0 ocorrências no lado público desta sidequest;
   ocorrências alheias em outros arquivos do corpus (linhas de arquivo citadas por número, código de
   saída de processo) não têm relação com esta piada.
-- **"constante de estrutura fina" / "efeito Pauli" (case-insensitive):** 0 ocorrências no lado
+- **Termos de referência física (lista na área cifrada):** 0 ocorrências no lado
   público.
 
-**Total: nenhuma ocorrência pública liga "Pauli" a "137" fora deste ponteiro para a área cifrada.**
+**Total: nenhuma ocorrência pública liga "Pauli" ao número da porta fora deste ponteiro para a área cifrada.**
 Nenhum NPC, lugar ou item chamado Pauli existe no corpus.
