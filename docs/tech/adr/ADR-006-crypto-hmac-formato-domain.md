@@ -10,7 +10,7 @@ Decisores: lider supremo (petrus), software-architect, backend-engineer
 
 2. **Carimbo de data/hora (com milesimo) em cada SAVE**: campo de timestamp gravado em cada save de progresso, para listar/ordenar saves e exibir "salvo em X". Sem funcao de seguranca. (Decisao do lider 2026-06-21.)
 
-3. **Semente de aleatoriedade do gameplay**: data + hora + milesimo sera a semente do gerador de numeros aleatorios das MECANICAS (loot, dano, sorteios), a implementar no subsistema de combate/mecanicas, com aprovacao do lider na ocasiao. NAO afeta o selo de seguranca (que segue com chave fixa). (Decisao do lider 2026-06-21.)
+3. **Semente de aleatoriedade do gameplay**: data + hora + milesimo sera a semente do gerador de numeros aleatorios das MECANICAS (loot, dano, sorteios), a implementar no subsistema de combate/mecanicas, com aprovacao do lider na ocasiao. NAO afeta o selo de seguranca: a chave do selo e derivada por KDF (ver ADR-007). (Decisao do lider 2026-06-21.)
 
 ## Consequencias
 
