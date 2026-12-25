@@ -4689,3 +4689,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - A noite do Gus no apartamento do Dante passa para antes da Caverna, sem cordão e sem escolha; a escolha de perdoar ou rejeitar, com o cordão, fica logo depois da Caverna.
 - Tirar os PDFs de perfil do controle de versão, mantendo os arquivos no disco.
 - Decidiu: o líder.
+
+### 2026-12-24 23:40 -0300 | Juízes do cppcheck e do clang-tidy e conferência do OSV no grype | a ratificar
+- Bloco de leitura repetido entre os dois juízes: fica um em cada script. O trecho igual é curto, e o sentido dos códigos de saída difere entre as ferramentas; juntar mudaria o veredito de um portão. Reverter custa um commit nos scripts.
+- OSV no grype: o passo que imprime o estado do banco em `.github/workflows/cve.yml` passa a imprimir também `grype db providers`, sem reprovar. Se nenhum provedor vier do osv.dev nem casar com pacote das quatro imagens, o limite declarado fica, agora medido; se casar, o cabeçalho declara o coberto. Consultar o osv.dev direto exigiria ferramenta nova, que é decisão do líder.
+- Decidiu: Caetano (CTO), a ratificar pelo líder.
