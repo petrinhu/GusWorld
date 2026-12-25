@@ -17,7 +17,7 @@
 - **Campos de cada nó, nesta ordem:** Entrada; Posição (só quando a ordem não está decidida); Acontece; Variáveis (só quando o nó lê ou grava uma); Próximos; Ref.
 - **Ponteiro:** caminho a partir da raiz do repositório, `§` e o título exato da seção entre aspas. Título com travessão, crase ou negrito é citado pelo número. Decisão do líder é citada como "entrada de DD/MM/AAAA HH:MM" de `docs/decisoes-do-lider.md`.
 - **Sem fala:** diálogo, bilhete e frases internas ficam só nos documentos de referência.
-- **Tronco, em ordem:** CJ1.01 a CJ1.09; CJ2.00; CJ2.HUB com os seis slots; CJ2.99; CJ3.01; um entre CJ3.02a, CJ3.02b e CJ3.02c; CJ3.03; CJ3.04 só com V-ALMAGRE = contar; CJ3.05; CJ3.06; CJ3.07; CJ3.08 e CJ3.09 só na redenção com sucesso; CJ3.10 a CJ3.15; CJ3.16 só na captura e na redenção com falha; um entre CJF.BR, CJF.PR e CJF.OU; CJF.00 em todos; o epílogo bônus só no Ouro (CJF.OU); CJP.1 a CJP.3 (entrada de 25/12/2026 01:01).
+- **Tronco, em ordem:** CJ1.01 a CJ1.09; CJ2.00; CJ2.HUB com os seis slots; CJ2.99; CJ3.01; um entre CJ3.02a, CJ3.02b e CJ3.02c; CJ3.03; CJ3.04 e CJ3.05 só com V-ALMAGRE = contar; CJ3.06; CJ3.07; CJ3.08 e CJ3.09 só na redenção com sucesso; CJ3.10 a CJ3.15; CJ3.16 só na captura e na redenção com falha; um entre CJF.BR, CJF.PR e CJF.OU; CJF.00 em todos; o epílogo bônus só no Ouro (CJF.OU); CJP.1 a CJP.3 (entradas de 25/12/2026 01:01 e 05:56).
 
 ---
 
@@ -35,7 +35,7 @@
 | V-HILARIO | levar ao Hilário uma prova contra o Dante | Periferia, sub-quest opcional | feita; não feita | testemunho útil na redenção forçada (V-DANTE) | CJ3.01 | `docs/narrative/environments/06-periferia.md` § "Mestre Hilário Murch, 64, técnico C-Arcane veterano cético" |
 | V-BUNKER | ir com o Dante ao bunker da FIR | CJ2.DAN, depois do recrutamento | vai; não vai | só soma Knowledge; não muda ramo, final nem cena (entrada de 25/12/2026 01:01) | fim da mini-quest | `docs/narrative/characters/dante-grid.md` § "Mini-quest pós-recrutamento (crise + reflexão)" |
 | V-DANTE | destino do Dante (ponto #5) | CJ3.01, depois do mini-boss | capturar; redenção com sucesso (rara, pede Knowledge alta); redenção com falha | sucesso: aliado até a Caverna, que vem antes da luta 1 (CJ3.08), e única porta do Dragon Victory; captura e falha: Caverna só depois do clímax (CJ3.16); captura: dado como morto em custódia e ritual do Bento sem o corpo | tronco do Ato 3; o sucesso volta ao tronco em CJ3.10 | `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante" |
-| V-ALMAGRE | contar ou calar ao Almagre a notícia, que é a traição | quando o Gus volta à casa do Almagre, depois de CJ3.03 | contar; calar | contar: cena na casa do Almagre (CJ3.04) e, depois dos três dias, uma semana de sumiço pelo resto do Ato 3, com a volta no Retorno (CJF.00); calar: nem cena nem semana; os três dias na Oficina Alencar (CJ3.05) acontecem sempre | CJ3.05 | `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 25/12/2026 00:20, 01:01 e 02:35 |
+| V-ALMAGRE | contar ou calar ao Almagre a notícia, que é a traição | quando o Gus volta à casa do Almagre, depois de CJ3.03 | contar; calar | contar: cena na casa do Almagre (CJ3.04), os três dias na Oficina Alencar, com o diário do Dante (CJ3.05), e, depois deles, uma semana de sumiço pelo resto do Ato 3, com a volta no Retorno (CJF.00); calar: nem cena, nem três dias, nem diário lido pelo Almagre, nem semana | CJ3.06 | `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 25/12/2026 00:20, 01:01 e 05:56 |
 | V-PERDAO | perdoar ou rejeitar o Dante | CJ3.09, na boca da Caverna, logo depois dela, só na redenção com sucesso | perdoar; rejeitar; uma vez, sem volta | perdoar: Dragon Victory na luta 1 e, no Ouro, a Oficina Alencar reaberta com o Almagre; rejeitar: o dragão olha e não vem, e no Ouro o Almagre aparece no F128 sem voltar à oficina | CJ3.10 | `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; `docs/narrative/deep/dragon-victory-deep.md` § "§1. Codinome e linhagem" |
 | V-JANELA | resposta à negociação do Patch-Zero (F099) | CJ3.12, fim da Rede Distribuída | aceitar; recusar; negociar (terceira resposta, só com Knowledge alta) | aceitar: o Sterling cai mais rápido, a janela fica aberta e fica a dúvida sobre a restauração; recusar: luta mais difícil e a janela fecha; negociar: destrava o quebra-cabeça de compilação reversa do Locke Core | dentro da luta 1 | `docs/narrative/characters/patch-zero.md` § "Proposta 3: Negociação aparente (3º encontro, luta do Sterling na Cúpula, fim da Rede Distribuída)" |
 | V-DIF | dificuldade | criação do save; depois só pode baixar; no Hardcore não muda | Fácil; Médio (padrão); Difícil; Hardcore (destravado ao terminar no Difícil) | o que a retomada de CJ3.13 restaura: tudo no Fácil, só a vida no Médio, nada no Difícil e no Hardcore; a oferta do Fácil não vale nas duas lutas finais (C-06) | não ramifica a história | `docs/design/mecanicas/modos-morte.md` § "§1. Os 4 modos (recap do canon fechado)"; `docs/narrative/arco-principal.md` § "Etapa 6: A revelação e a arena que vira floresta" |
@@ -282,7 +282,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 - **Entrada:** logo depois de CJ3.01 e do ramo de V-DANTE, em todos os ramos, antes da masmorra final (entrada de 25/12/2026 01:01).
 - **Acontece:** cena solo do Gus, à noite, sem combate, sem o cordão e sem a escolha de perdão; o conteúdo está em aberto (CJ-AB6), e o lugar diverge entre as fontes (CJ-CO1).
-- **Próximos:** CJ3.04 ou CJ3.05.
+- **Próximos:** CJ3.04, com V-ALMAGRE = contar; CJ3.06, com V-ALMAGRE = calar.
 - **Ref:** `docs/narrative/arco-principal.md` § "Caverna dos Perdidos (sem número: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax)"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 24/12/2026 22:30 e 23:24.
 
 #### CJ3.04 Cena do Almagre
@@ -295,15 +295,15 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 #### CJ3.05 Os três dias do Almagre
 
-- **Entrada:** depois de CJ3.03, e de CJ3.04 quando ela existe; acontece em todos os ramos.
-- **Acontece:** na Oficina Alencar, o Almagre lê o diário privado do Dante, que o Mateus Penkin trouxe da Periferia, e o diário confirma o aliciamento do Dante pelo Vorto (payoff do F022); ali ele se isola por três dias, numa cena de avanço rápido que não se pula, e os três dias correm enquanto o grupo segue. Com V-ALMAGRE = contar, depois dos três dias ele some por uma semana, pelo resto do Ato 3, e a volta aparece em CJF.00.
+- **Entrada:** V-ALMAGRE = contar, depois de CJ3.04. Com V-ALMAGRE = calar, a cena não existe, e o Almagre não lê o diário do Dante.
+- **Acontece:** na Oficina Alencar, o Almagre lê o diário privado do Dante, que o Mateus Penkin trouxe da Periferia, e o diário confirma o aliciamento do Dante pelo Vorto (payoff do F022); ali ele se isola por três dias, numa cena de avanço rápido que não se pula, e os três dias correm enquanto o grupo segue. Depois dos três dias ele some por uma semana, pelo resto do Ato 3, e a volta aparece em CJF.00.
 - **Variáveis:** V-ALMAGRE.
 - **Próximos:** CJ3.06.
-- **Ref:** `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 25/12/2026 01:01 e 02:35.
+- **Ref:** `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 25/12/2026 01:01 e 05:56.
 
 #### CJ3.06 Masmorra final
 
-- **Entrada:** CJ3.05, com os três dias do Almagre ainda correndo; a cadeia de missões é a única trava dura do jogo (C-02).
+- **Entrada:** CJ3.05, com os três dias do Almagre ainda correndo, quando V-ALMAGRE = contar; CJ3.03, quando V-ALMAGRE = calar; a cadeia de missões é a única trava dura do jogo (C-02).
 - **Acontece:** cadeia de missões no coração da Selve Profunda, fim da viagem; uma parada é a masmorra de oito níveis sob o Subsolo do Edifício Vance, pelo alçapão sob o tapete. O motivo da fuga do Brunus se revela aqui, e o Brunus reaparece no Ato 3 em todos os caminhos; o desfecho da cadeia fica fora deste índice.
 - **Próximos:** CJ3.07.
 - **Ref:** `docs/narrative/arco-principal.md` § "Etapa 2: Masmorra final, no coração da Selve Profunda"; `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` § "3. Cadeia de missão (beat sheet estrutural)"; `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` § "2. Conceito".
@@ -455,9 +455,9 @@ flowchart TD
   CJ3_02b --> CJ3_03
   CJ3_02c --> CJ3_03
   CJ3_03 -->|contar| CJ3_04["CJ3.04 Casa do Almagre"]
-  CJ3_03 -->|calar| CJ3_05["CJ3.05 Três dias do Almagre"]
-  CJ3_04 --> CJ3_05
-  CJ3_05 --> CJ3_06["CJ3.06 Masmorra final"]
+  CJ3_03 -->|calar| CJ3_06["CJ3.06 Masmorra final"]
+  CJ3_04 --> CJ3_05["CJ3.05 Três dias do Almagre"]
+  CJ3_05 --> CJ3_06
   CJ3_06 --> CJ3_07["CJ3.07 Ritual"]
   CJ3_07 -->|só sucesso| CJ3_08["CJ3.08 Caverna"]
   CJ3_08 --> CJ3_09{"CJ3.09 Perdoar ou rejeitar"}

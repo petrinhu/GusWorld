@@ -4800,3 +4800,17 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Regra: o Ato 2 dura cerca de seis meses e o Ato 3 cerca de três semanas. Vale sobre os "seis meses e meio" do item A5 da entrada das 02:49, porque as datas decididas pelo líder em 23/12 (21 de fevereiro ao equinócio de setembro) e a Festa 21 dias antes do equinócio não comportam mais que isso.
 - Reversível: sim, são dois valores em docs/narrative/timeline.md.
 - Decidiu: a thread principal, pela conta; o líder ratifica.
+
+## 2026-12-25 05:56 -0300, quatro respostas do líder sobre as mudanças de história da madrugada
+
+- **Diário do Dante:** os três dias do Almagre na oficina, com o diário e a fala única, só acontecem quando o Gus conta a traição. Vale sobre o "em todos os ramos vêm os três dias" do item A2 da entrada das 02:49.
+- **Belinor:** fica como mãe do Pyotor, morta semanas depois da visita aos 8 anos.
+- **Duração:** ratificado o Ato 2 de cerca de seis meses e o Ato 3 de cerca de três semanas.
+- **Inventários:** o aceite das 01:01 vale para as edições pendentes de `CHARS.md` e `PLACES.md`, só no que já tinha sido aceito.
+
+## 2026-12-25 06:39 -0300, mais quatro respostas do líder sobre a história
+
+- **Noite do Gus depois da revelação:** no apartamento da família Vance. A entrada de 24/12 23:24 que falava no apartamento do Dante fica superada nesse ponto, e os textos que dizem Vance ficam como estão.
+- **Cinco falas da morte do Dante:** procurar no histórico do repositório e mostrar o que for achado, sem escrever texto novo.
+- **Dia do Tomo:** a atividade jogável fica. Falta decidir como ela se encaixa, já que 14 de janeiro é antes do começo do jogo.
+- **Pyotor na Cúpula:** aparece, em visita discreta que só o grupo vê. A volta às claras segue em outubro, mostrada só no Retorno.

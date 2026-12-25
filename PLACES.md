@@ -98,7 +98,7 @@ Canon F5-BK.AUDIT T2-C3 resolução "modelo dois-anéis": 10 vilarejos pós-Êxo
 | **Estação Espelho Acústico (Posto 7)** | Sub-local (Zona Silêncio) | 3 | Zona do Silêncio | ⚪ abandonado funcional (Operação Espelho Acústico Sterling) | `environments/07-zona-do-silencio.md` |
 | **Câmara do Equinócio Acústico** | Sub-local (Zona Silêncio) | 1 (descoberta Era 3) | Zona do Silêncio | 🟡 lendário (Joaquim Bartolomeu descobriu -3, anti-cancelamento orgânico) | `environments/07-zona-do-silencio.md` |
 | **Vilarejo Pelicano Branco** | Sub-local Pelicano Branco | Cross-eras | Selve Profunda | ✅ canônico | `environments/08-selve-profunda.md` |
-| **Núcleo Kernbrot Interno** | Sub-local (Selve Profunda) | Cross-eras (3 GRE) | Coração Selve Profunda | ✅ canônico (climax ato 3, 3 rotas Bronze/Prata/Ouro) | `environments/08-selve-profunda.md` |
+| **Núcleo Kernbrot Interno** | Sub-local (Selve Profunda) | Cross-eras (3 GRE) | Coração Selve Profunda | ✅ canônico (ritual do arco da Jaci no Ato 3; começo das três trilhas que dão a cara das saídas da Cúpula) | `environments/08-selve-profunda.md` |
 | **Catedral do Cronômetro-Hilário** (Pátio) | Sub-local (Catedrais) | 1+2+3 | Catedrais Neo-Sylvania (wound environmental Bento) | ✅ canônico | `environments/03-catedrais-neo-sylvania.md` + `characters/bento-requiem.md` |
 | **Pilar Era 1 (canal esculpido)** | Sub-local (Dutos) | 1 | Dutos Infernais | ✅ canônico (vestígio Era 1 visível) | `environments/04-dutos-infernais.md` |
 | **Trilha dos Pioneiros** | Sub-local (Selve) | 2 | Selve Sombria | ✅ canônico (50 placas latão Era 2) | `environments/02-selve-sombria.md` |
@@ -115,7 +115,7 @@ Canon F5-BK.AUDIT T2-C3 resolução "modelo dois-anéis": 10 vilarejos pós-Êxo
 | **Caleidoscópio (Mirage)** | Sub-local (Mirage) | 3 | Setor Mirage | ✅ canônico | `environments/05-setor-mirage.md` |
 | **Catacumbas Cult (Mirage níveis -1/-2/-3)** | Sub-local (Mirage subterrâneo) | 1 (-3 nascente Neo-Sylvania) + 3 | Sob Setor Mirage | ✅ canônico (Iara descobriu nascente) | `environments/05-setor-mirage.md` |
 | **Praça Sem Eco (Zona Silêncio)** | Sub-local (Zona Silêncio) | 3 | Zona do Silêncio | ✅ canônico | `environments/07-zona-do-silencio.md` |
-| **Torre Mater (Zona Silêncio)** | Sub-local (Zona Silêncio) | 2 | Zona do Silêncio | ⚪ abandonado funcional | `environments/07-zona-do-silencio.md` |
+| **Torre Mater (Zona Silêncio)** | Sub-local (Zona Silêncio) | 2 | Zona do Silêncio | ⚪ abandonado no mapa, em uso (posto de escuta do Tiago) | `environments/07-zona-do-silencio.md` |
 | **Casa Neumann (Zona Silêncio)** | Sub-local (Zona Silêncio) | 2 | Zona do Silêncio | ✅ canônico (Linda Neumann origem) | `environments/07-zona-do-silencio.md` |
 | **Câmara Última Frequência** | Sub-local (Zona Silêncio) | 2+3 | Câmara ritual Underground Silêncio. Sede da Última Frequência (canon R9 conto 5 Linda Siren). Acesso restrito sub-célula Norte Mara Bento | 🟡 lendário (descobrível ato 2) | `factions.md` Underground + `R9 conto 5` |
 | **Estação Pythia Bio sucateada** | Sub-local (Selve Profunda) | 2 | Selve Profunda | ⚪ abandonado funcional | `environments/08-selve-profunda.md` |
