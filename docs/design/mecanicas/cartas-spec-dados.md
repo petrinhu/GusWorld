@@ -293,7 +293,7 @@ Resolvido inteiramente por modelagem, sem NENHUM caso especial em `CardCollectio
 Novo arquivo `gus/domain/deck/card_hardware_constants.hpp`, mesmo padrão de `deck_constants.hpp` (todas as constantes marcadas `//PLAYTEST`, nenhum consumidor deve hardcodar valor solto):
 
 - `battery_capacity_for(HardwareClass) -> uint32_t`: tabela de `cartas-numeros-proposta.md` §1a (Homebrew/Pirata comum/Pirata especial falso/Comum original/Especial: 8/21/34/55/144, iguais em todos os modos, decisão do líder de 23/12/2026), 5 classes completas (AMB-DADOS-01 RESOLVIDO, §8).
-- `kBatteryDegradationPerRechargeCyclePp = 13`, `kBatteryDeadSohFloorPercent = 21` (§1b, FECHADO, não escala por dificuldade).
+- `kBatteryDegradationPerRechargeCyclePp = 13`, `kBatteryDeadSohFloorPercent = 21` (`cartas-numeros-proposta.md` §1b, FECHADO, não escala por dificuldade).
 - `contamination_percent_for(HardwareClass) -> uint8_t` — tabela de `cartas-numeros-proposta.md` §3 (1/8/21/55%, Especial=0 fixo canônico), **não** parametrizada por dificuldade (FECHADO pelo líder — homebrew 55% é fixo em todo modo).
 - `kWormPropagationChancePercent = 13` (§3, propagação secundária por cast de carta já infectada).
 - `kEpromRewriteCyclesBeforeBurnout = 8` (§2, número de lore sem consumidor de gameplay, AMB-DADOS-04, §8).

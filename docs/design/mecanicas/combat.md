@@ -1322,7 +1322,7 @@ A regra de STACKING das 3 camadas e seu cap final (`multAmbiente ∈ [0.44, 2.25
 
 Encarar a batalha = o jogador **compila à mão, otimizando** (escolhe cartas, lê intent via Scan, monta combo no pipeline, usa Gambito). É o caminho ótimo e é onde o aesthetic Challenge/Discovery vive.
 
-`Resolver sem encarar` = o jogador manda o sistema **rodar o build sem otimização (`-O0`, sem as flags táticas dele)**. O build roda, mas é lento e sujo: a party joga no automático mínimo, toma mais dano, colhe menos loot, e pode crashar (party wipe → Hospital, §3.1 da battle-screen). Frase-conceito canônica:
+`Resolver sem encarar` = o jogador manda o sistema **rodar o build sem otimização (`-O0`, sem as flags táticas dele)**. O build roda, mas é lento e sujo: a party joga no automático mínimo, toma mais dano, colhe menos loot, e pode crashar (party wipe → Hospital, §3.1 da `battle-screen.md`). Frase-conceito canônica:
 
 > **Encarar = compilar à mão, otimizando (`-O2`). Não encarar = rodar o build sem otimização (`-O0`): roda, mas lento, sujo, e pode dar core dump.**
 
@@ -1419,8 +1419,8 @@ Este documento define a MECÂNICA e o PRINCÍPIO; a calibração numérica é de
 O fim de um combate pulado imprime no terminal de resultado (battle-screen §3.1) um **build NÃO-otimizado**, distinto do build à mão:
 
 - **Pulou e sobreviveu:** `building (no optimizations, -O0)...` → `warning: combat resolved unattended` → `BUILD SUCCEEDED` com loot reduzido (sem rótulo de elogio de eficiência; o `-O0` já comunica "lento/sujo").
-- **Pulou e deu wipe:** `building (no optimizations, -O0)...` → `BUILD FAILED` / `core dumped` → Hospital (fluxo §3.1).
-- **Encarou e venceu rápido:** o canon §3.1 já cobre (`clean build, -O2, blazing fast` + bônus de eficiência).
+- **Pulou e deu wipe:** `building (no optimizations, -O0)...` → `BUILD FAILED` / `core dumped` → Hospital (fluxo `battle-screen.md` §3.1).
+- **Encarou e venceu rápido:** o canon `battle-screen.md` §3.1 já cobre (`clean build, -O2, blazing fast` + bônus de eficiência).
 
 O contraste `-O0` (pulou) vs `-O2` (encarou e otimizou) é o feedback diegético da escolha (Pillar 2).
 

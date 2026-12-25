@@ -3,7 +3,7 @@
 > Tipo: **puzzle puro** (ilusão/decifrar) · Áreas secretas: **3** · Nível: conceito (ver `_INDEX.md`).
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 3 (gimmick: scan distingue real ×
-> holográfico); §7 (ecossistema neon-glitch, ofuscamento). Sub-locais canônicos (`PLACES.md`):
+> holográfico); `mundo-topologia.md` §7 (ecossistema neon-glitch, ofuscamento). Sub-locais canônicos (`PLACES.md`):
 > **Caleidoscópio (Mirage)** e **Catacumbas Cult (Mirage, níveis -1/-2/-3)**. Companion: **Iara
 > "Lumen"**, ex-Cult Mirage manipulada por Adila (`CHARS.md`), arco desta dungeon.
 > `docs/design/mecanicas/save-por-local.md` §1.2: intensidade **total**.

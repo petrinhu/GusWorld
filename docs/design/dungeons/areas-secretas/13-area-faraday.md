@@ -5,8 +5,8 @@
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 13 (câmara blindada; dentro da gaiola o
 > scan/HUD "cega", sinal morto; o Gus resolve às escuras, por dedução pura; guarda carta/item-chave;
 > nota de resolução acrescentada em 12/09/2026 nomeia o mecanismo da fechadura/porta principal
-> citado na Área secreta C abaixo — **espiral de Ulam**, decisão do líder), §2 (esta é, ela mesma,
-> a dungeon-segredo do mundo, camada distinta das áreas secretas internas aqui descritas), §9 (o
+> citado na Área secreta C abaixo — **espiral de Ulam**, decisão do líder), `mundo-topologia.md` §2 (esta é, ela mesma,
+> a dungeon-segredo do mundo, camada distinta das áreas secretas internas aqui descritas), `mundo-topologia.md` §9 (o
 > item-chave Faraday/Tesla como chave de mundo). `docs/design/mecanicas/save-por-local.md`
 > §1.2: intensidade **total**. `docs/design/mecanicas/cartas/dee.md` e a carta passiva Gaiola de
 > Faraday não são tocadas por este documento.

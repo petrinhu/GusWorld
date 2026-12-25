@@ -42,7 +42,7 @@ computável, não decreto de lore) que só cede a um pequeno teste de lógica/se
 ali a mesma leitura de padrão que a porta em forma de LP da Kola-SG3-12262 vai cobrar depois
 (`D21` beat 3). Combate é raro e concentrado perto do fim, não distribuído em toda a extensão.
 
-**Forma:** trilha curta e linear, com desvios opcionais de retorno garantido que levam às 3 áreas secretas da exceção de mundo-topologia §4.1 (2 pendentes, D61), não a caminho alternativo
+**Forma:** trilha curta e linear, com desvios opcionais de retorno garantido que levam às 3 áreas secretas da exceção de `mundo-topologia.md` §4.1 (2 pendentes, D61), não a caminho alternativo
 (triagem D66 de 22/12/2026, a ratificar), mais uma **segunda entrada**, pelos Dutos Infernais (seção 4).
 
 **Parada obrigatória na Biblioteca Cintilante** (`PLACES.md:127`, acervo do auge cooperativo da Era
@@ -87,7 +87,7 @@ Metropolitano (`mundo-topologia.md` §4, tabela atualizada) — o total de 13 fi
    (`mundo-topologia.md` §9: encurta entre dois pontos já alcançáveis, nunca é o único acesso).
 
 **Isto cabe no que o jogo tem, conferido:** é transição de mapa 2D entre duas áreas do mundo já
-existentes, sem eixo de altura (seção 6) — o mesmo mecanismo de qualquer atalho do §9. O estado da
+existentes, sem eixo de altura (seção 6) — o mesmo mecanismo de qualquer atalho do `mundo-topologia.md` §9. O estado da
 porta (aberta/fechada, visível/invisível por lado) é uma flag de progresso persistida no save, do
 mesmo tipo que qualquer outro estado de mundo (PEM desligado, item obtido) — nenhum mecanismo novo,
 nenhuma exigência que o jogo não possua.

@@ -10,7 +10,7 @@
 > que o padrão da mista (3, não 2).
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 2 (conceito da dungeon: hub com celas,
-> ondas de guardas FIR, terminais que Gus hackeia) e §4.1 (a exceção do `D27`);
+> ondas de guardas FIR, terminais que Gus hackeia) e `mundo-topologia.md` §4.1 (a exceção do `D27`);
 > `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` §4 (a dungeon completa, com as duas
 > entradas); `docs/design/mecanicas/save-por-local.md` §1.2 (intensidade **total**: só se salva na
 > porta).

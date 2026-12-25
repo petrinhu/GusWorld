@@ -4,7 +4,7 @@
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 1 (conceito da dungeon), `docs/design/mecanicas/save-por-local.md`
 > §1.2 (esta é a ÚNICA das 13 dungeons com save de intensidade **fraca**: autosave desligado, mas
-> save manual em qualquer ponto, decisão do líder de 30/08/2026) e §2.1 (o Emissor do Tesla).
+> save manual em qualquer ponto, decisão do líder de 30/08/2026) e `save-por-local.md` §2.1 (o Emissor do Tesla).
 > Companion: **Cauã "Volt"**, recrutado nesta mesma dungeon (`CHARS.md`). Nos níveis de cima dos
 > Dutos, um pilar menor da mesma obra do "Pilar Era 1 (canal esculpido)" (`PLACES.md`), cujo pilar grande, no quinto nível, fica para depois (decisão do líder de 23/12/2026).
 

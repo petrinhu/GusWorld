@@ -39,10 +39,12 @@
 #   only as a severity fallback, not as a source. So for trivy the NVD line is NOT confirmed by
 #   its docs. The log shows the data source ID of every trivy match, and the grype log shows the
 #   namespace of every grype match (for example nvd:cpe). Those lines are the measurement.
-# - OSV: NOT confirmed for EITHER tool (declared limit, ratified by the leader in TST-3a).
-#   "grype db status" does not list the upstream feeds. "grype db providers" is printed by the
-#   same step, but it is not yet measured to list OSV, so its output is not read as proof. An OSV
-#   line appears in the grype report only if a match came from OSV. For trivy, the docs name OSV only for some ecosystems
+# - OSV: covered ONLY in the sense of a feed in OSV format, and ONLY for Go packages, measured in
+#   run 51711104764 (commit d231bfc). "grype db providers" lists govulndb as the only provider in OSV
+#   format, and the Ubuntu real scan shows matches of namespace govulndb:language:go. The log shows
+#   the provider name, not its URL; per the CTO's decision of 24/12/2026, that feed comes from
+#   vuln.go.dev, not from osv.dev. osv.dev is NOT queried directly by any step. "grype db status"
+#   does not list the upstream feeds. For trivy, the docs name OSV only for some ecosystems
 #   (crates.io), not as a general source. NVD is confirmed for grype only (nvd:cpe); for trivy it
 #   is NOT confirmed, as the NVD line above says.
 # - The gap is declared in the log, never assumed: a source that did not show in a run is not

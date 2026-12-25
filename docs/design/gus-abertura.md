@@ -47,8 +47,8 @@ Estabelecer o Gus como tinkerer analítico (Pillar 4) e o pilar "magia = sistema
 
 - **Ação central:** Gus está em casa, no próprio quarto/bancada, **refinando o software do próprio Tavus-Drive**. Não é uma cutscene passiva; é gameplay mínimo desde o segundo 1 (o jogador já controla o Gus mexendo em algo).
 - **Ensino orgânico sugerido** (ligar aos verbos de `gdd.md` §6, sem fixar sequência exata):
-  - Scan (§6.1, Sintonização Ortodôntica) ensinado ao Gus escanear os próprios objetos do quarto (peças de reposição, deck de cartas guardado, foto da família) em vez de um inimigo. Reforça o pilar antes do combate existir na sessão.
-  - Compilação (§6.2) pode aparecer em miniatura: Gus testa uma carta-token sozinho, no ar do próprio quarto, sem alvo (efeito cosmético/diagnóstico, não combate).
+  - Scan (`gdd.md` §6.1, Sintonização Ortodôntica) ensinado ao Gus escanear os próprios objetos do quarto (peças de reposição, deck de cartas guardado, foto da família) em vez de um inimigo. Reforça o pilar antes do combate existir na sessão.
+  - Compilação (`gdd.md` §6.2) pode aparecer em miniatura: Gus testa uma carta-token sozinho, no ar do próprio quarto, sem alvo (efeito cosmético/diagnóstico, não combate).
   - Controles de movimento ensinados andando pelo apartamento, não por prompt de texto; a câmera é 3/4 fixa e não se ensina (GW-26; decisão do líder de 07/12/2026).
 - **Environmental storytelling (mostrar, não contar):** o quarto/bancada carrega a caracterização sem monólogo:
   - Peças de Tavus-Drive espalhadas, ferramentas de solda (ecoa o "Opening Image" preexistente em `arco-principal.md`, ver §10).
@@ -104,7 +104,7 @@ Resolver por lógica, não por pânico (Pillar 4 intacto mesmo em cena de tensã
 ### Conteúdo estrutural
 
 - **Espaço:** botica-laboratório do Brunus (cf. `brunus-vetorial.md` § "Ofício e axiologia": "tem uma botica-laboratório como base"). **Nota de continuidade:** este local ainda não está canonizado em `PLACES.md`; ao aprovar este esqueleto, adicionar entrada correspondente.
-- **Gameplay sugerido:** reutilizar o verbo scan (§6.1) recém-ensinado no beat 1, agora aplicado a um cenário real com stakes. Diegeticamente elegante: o jogador já sabe scanear, e o jogo pede que ele use a ferramenta pra achar o recado escondido ou parcialmente oculto, em vez de simplesmente andar até um objeto brilhante.
+- **Gameplay sugerido:** reutilizar o verbo scan (`gdd.md` §6.1) recém-ensinado no beat 1, agora aplicado a um cenário real com stakes. Diegeticamente elegante: o jogador já sabe scanear, e o jogo pede que ele use a ferramenta pra achar o recado escondido ou parcialmente oculto, em vez de simplesmente andar até um objeto brilhante.
 - **O que a investigação revela:** sinais de partida apressada mas não de violência explícita (evitar dark gratuito sem propósito, cf. anti-pattern do canon), e o **recado pessoal** deixado pelo Brunus para o Gus especificamente (não um bilhete genérico; endereçado).
 - **Reforço de caracterização:** a cena pode reaproveitar o objeto plantado no beat 1 (o frasco/reagente/bilhete antigo do Brunus visto no quarto do Gus) como o gatilho que faz o Gus pensar em ir à botica primeiro, antes de qualquer outra hipótese. Amarra os três primeiros beats num fio de causa e efeito único, sem exposição.
 

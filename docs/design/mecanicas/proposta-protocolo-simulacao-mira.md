@@ -36,7 +36,7 @@ de vitória mexeu na dificuldade, não só na sensação, e isso é decisão sep
 **Validade interna:** a simulação roda o **motor real** (`CombatStateMachine` headless,
 POCO puro, o mesmo caminho dos testes e do auto-resolve §19.6), nunca uma cópia das regras
 em script. É exatamente o que o líder pediu: "dados internos da nossa engine de luta".
-Fórmula de dano §11, Shield real do Defend (`resolve_defend`: Shield com Magnitude = Def,
+Fórmula de dano `combat.md` §11, Shield real do Defend (`resolve_defend`: Shield com Magnitude = Def,
 Duration 1, Replace), fila CTB real, RNG injetado e seedável (`IRandomSource`, ADR-006).
 Cada luta é reproduzível pela seed: qualquer resultado estranho pode ser re-rodado
 golpe a golpe.

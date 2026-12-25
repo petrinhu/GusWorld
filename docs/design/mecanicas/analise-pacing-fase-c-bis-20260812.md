@@ -40,7 +40,7 @@
 3. **A natureza da reprovação mudou — e isso é a notícia.** A Fase C caiu por
    propriedades do DESENHO (defesa punível pela mira, tartaruga sem término) que exigiam
    decisão de design nova. A C-bis cai por **calibragem da alavanca nova**, e as duas
-   reprovações têm **correção pré-declarada no pré-registro §9.3, fixada antes do
+   reprovações têm **correção pré-declarada no pré-registro `proposta-protocolo-simulacao-pacing.md` §9.3, fixada antes do
    dado**: G1 (o provocador atrai golpes DEMAIS: 85,1-85,7% no braço titular, teto 85%)
    se corrige mexendo em `kMiraProvokeMultiplier`, e só nele; G3 (Provocar+Defender
    trivializa: vitória 100,0%/99,9%, teto 97%) se corrige tornando as duas ações
@@ -105,7 +105,7 @@ Re-rodada da bateria de confirmação da Fase C com o sistema em volta consertad
   2026-08-01), P3/P3B (o pré-registro §9.1 não os lista), P7c/P7d (cobertura de teste
   das exceções E5/E6 da spec, não pontos oficiais).
 
-**Quem decide:** os gates G1-G6 (§9.3) e H1-H5 (§9.4) por candidato, com a regra
+**Quem decide:** os gates G1-G6 (`proposta-protocolo-simulacao-pacing.md` §9.3) e H1-H5 (`proposta-protocolo-simulacao-pacing.md` §9.4) por candidato, com a regra
 fail-closed do harness ("gate NÃO AVALIADO não aprova"). Os guarda-corpos por PONTO
 (E1/E2/E4/E8/E9) seguem impressos como leitura auxiliar: 28 de 56 pontos aprovaram neles
 (as reprovações de ponto são dominadas por P7/P7b vencendo acima do teto E1 de 97% e pelo
@@ -129,13 +129,13 @@ P6, que perde ~100% por construção — nenhuma delas decide a fase).
   Não é coincidência, é física: H1 mediu 0,0% de lutas alcançando a rodada 8, então o
   enrage nunca disparou em luta saudável — e o pareamento por seed transforma isso em
   identidade bit a bit, que é o delta 0,0 que H2 exige. O harness mediu o controle DENTRO
-  do run (não herdou da Fase C), como o pré-registro §9.5 item 6 manda.
+  do run (não herdou da Fase C), como o pré-registro `proposta-protocolo-simulacao-pacing.md` §9.5 item 6 manda.
 - **A party impressa em todo ponto** (linha PARTY): parede/provocação com
   `bento HP55/Atk10/Def13/SPD5`, P1/P6 com a Jaci — exatamente o desenho declarado em
   `BENTO-STATLINE-COMBATE`, e o rodapé de quedas rotula o ocupante real do slot.
 - **Condição de validade do enrage conferida na data do run** (cabeçalho do artefato):
   mitigação da party limitada por construção (Shield pool = Def, cura por bateria), como
-  o §9.4 exige para a âncora analítica de H3/H5 valer.
+  o `proposta-protocolo-simulacao-pacing.md` §9.4 exige para a âncora analítica de H3/H5 valer.
 
 ## 3. Camada 1: os gates como o harness os imprimiu (G2 e G4 ainda decisivos)
 
@@ -176,7 +176,7 @@ nenhuma ferramenta nova (Provocar/enrage não tocam o P2: H2 provou delta 0,0). 
 impresso e registrado como pendência real do design da defesa (seção 8.1).
 
 **Por que G4 não decide nesta rodada — e a verificação da condição exata do plano B:** o
-protocolo §9.3 pré-declara: *"Se G4 EMPATAR em 0%×0% ... a correção pré-declarada é `G4
+protocolo `proposta-protocolo-simulacao-pacing.md` §9.3 pré-declara: *"Se G4 EMPATAR em 0%×0% ... a correção pré-declarada é `G4
 vira informativo`"*. A condição é o empate EXATO, não uma isenção geral. Conferido no
 dado oficial, candidato a candidato: as quedas do provocador (Bento) são **0% no P7 E no
 P2, nos DOIS braços, nos QUATRO candidatos** — o E4 cru confirma `bento=0%` em todos os
@@ -223,7 +223,7 @@ com folga nos 4 (74,0-78,2%).
   fórmula dá 1848/(1848+242) ≈ 88,4%, e a mistura medida (85,3%) fica entre a estática e
   essa. Os aliados, protegidos, nunca sobem o próprio peso. O erro da previsão foi de
   modelo (estática × dinâmica), não de aritmética.
-- **Correção pré-declarada (§9.3, fixada antes do dado):** mexer em
+- **Correção pré-declarada (`proposta-protocolo-simulacao-pacing.md` §9.3, fixada antes do dado):** mexer em
   `kMiraProvokeMultiplier` (hoje 12,0; faixa útil declarada 6,0-20,0), **e só nele**.
   A direção é para baixo. Nenhum valor novo é proposto aqui — o número é decisão do
   líder com o `lead-game-designer`, e a rodada seguinte o mede.
@@ -264,7 +264,7 @@ combinação de correções; as opções vão ao líder na seção final.**
 ## 7. O que passou — e responde a pergunta que a onda inteira fez
 
 1. **G5 = 0,1pp nos 4 candidatos (teto 5pp).** A Fase C mediu 5,85-6,77pp de
-   sensibilidade ao braço de mira e ISSO derrubou todo mundo; o pré-registro §9.3 diz:
+   sensibilidade ao braço de mira e ISSO derrubou todo mundo; o pré-registro `proposta-protocolo-simulacao-pacing.md` §9.3 diz:
    *"G5 é o gate que responde a pergunta que a Fase C fez"*. Respondida: **com uma
    alavanca explícita no jogo, o resultado deixa de depender da esperteza da IA.** O
    escudo do tanque deixou de ser probabilístico.
@@ -283,7 +283,7 @@ combinação de correções; as opções vão ao líder na seção final.**
 5. **O critério novo do cap funcionou como método:** k impresso mesmo em zero, UB95
    visível, veredito por tripla pré-registrada. A troca "0% estrito → teto de taxa" fez
    exatamente o que a seção 8 da análise da Fase C prometeu, sem absolver o que merecia
-   reprovar (o teste do conserto interesseiro do §9.2 nem chegou a ser exercitado:
+   reprovar (o teste do conserto interesseiro do `proposta-protocolo-simulacao-pacing.md` §9.2 nem chegou a ser exercitado:
    nenhum candidato dependeu da folga).
 
 ## 8. Os informativos, sempre impressos, nunca escondidos
@@ -447,6 +447,6 @@ orquestrador via AskUserQuestion.
 *Análise escrita por Capitolino (CPO) em 2026-08-12 sobre o artefato congelado da Fase
 C-bis (md5 conferido nas duas pontas). Camada 1 = gates como impressos pelo harness;
 Camada 2 = critério aplicado com G2 informativo (decisão do líder 2026-08-11) e G4
-informativo (plano B pré-declarado do protocolo §9.3, condição de empate 0%×0%
+informativo (plano B pré-declarado do protocolo `proposta-protocolo-simulacao-pacing.md` §9.3, condição de empate 0%×0%
 verificada no dado oficial). Não é canon. Commitada localmente por ordem desta fatia;
 sem push.*

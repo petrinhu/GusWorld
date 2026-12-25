@@ -57,7 +57,7 @@ efeito em aberto (GW-11: quem decide é o líder, não o agente).
 
 **Cura de área tem de ter preço que ESCALA com o tamanho da party.** Sem essa amarra, cura
 de área é matematicamente mais barata por ponto de vida entregue do que cura individual (o
-mesmo consumo cura N atores em vez de 1), e vira sempre a melhor compra, o que fere §0.1
+mesmo consumo cura N atores em vez de 1), e vira sempre a melhor compra, o que fere `economia.md` §0.1
 ("comedido sai melhor que esbanjador, nunca empate por acidente de fórmula"). O NÚMERO da
 escala (linear por membro, degrau, teto) é do `economy-designer`, na onda de
 balanceamento; esta seção só fixa que a escala existe.

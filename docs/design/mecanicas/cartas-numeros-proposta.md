@@ -136,10 +136,10 @@ Tabela respeitando a ordem canônica **especial(0) < comum < pirata especial < p
 
 | Payload | Por quê nessa posição |
 |---|---|
-| **Backdoor** (mais brando) | passivo, sem dano funcional na carta — só vazamento de informação contínuo pra IA inimiga (§4.2). Incômodo, não destrutivo. |
+| **Backdoor** (mais brando) | passivo, sem dano funcional na carta — só vazamento de informação contínuo pra IA inimiga (`cartas-spec-logica.md` §4.2). Incômodo, não destrutivo. |
 | **Worm** | soma espera extra à ação de jogar a própria carta, enquanto ela estiver infectada, + 13% de chance de espalhar (§3, propagação secundária) — pior que Backdoor porque também contamina outras cartas, mas o dano imediato é só um debuff de status. |
-| **LogicBomb** | condicional (só dispara em turno crítico/boss/HP baixo — §4.1.1), mas quando dispara inverte o efeito nominal contra o próprio caster no pior momento possível. Mais grave que Worm por causa do timing adversarial. |
-| **ZipBomb** (mais destrutivo) | dispara sempre, todo cast, sem condição — "entope memória" (efeito exato em §4.1.3). O único dos 4 sem nenhum gate de disparo, por isso o mais temido. |
+| **LogicBomb** | condicional (só dispara em turno crítico/boss/HP baixo — `cartas-spec-logica.md` §4.1.1), mas quando dispara inverte o efeito nominal contra o próprio caster no pior momento possível. Mais grave que Worm por causa do timing adversarial. |
+| **ZipBomb** (mais destrutivo) | dispara sempre, todo cast, sem condição — "entope memória" (efeito exato em `cartas-spec-logica.md` §4.1.3). O único dos 4 sem nenhum gate de disparo, por isso o mais temido. |
 
 **Tabela de pesos por classe** (pesos relativos da escada numérica — 1/3/5/8/13 — convertidos em % dividindo pelo total da linha; cada classe é um sorteio independente, só roda depois que §3 já confirmou infecção):
 
