@@ -4907,3 +4907,11 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Selagem de -78:** termina em 30 de novembro.
 - **Conto do Brunus:** "toda primavera" passa a "todo fim de inverno", só essas palavras.
 - **Terceira peça:** "nível Ouro de Knowledge", não o final Ouro.
+
+## 2026-12-25 14:53 -0300, cena contra a edição de memória (Cheat Engine)
+
+- **Origem (verbatim do líder na sessão GlintFx, 25/12 13:37):** "Essa ideia foi de Gus + yakov".
+- **Cena, do jogo (verbatim, mesma hora):** "O framework manda sinal para o consumidor  e abrir um easteregg: uma tela de computador antigo de fósforo verde em tela cheia, com animação de sinal de não com o dedo (indicador apontando pra cima, balançando para os dois lados). Depois a tela permanece, a animação sai, abre o terminal com “hack detected! Lowering values” e aparece o valor original sendo reduzido um a um até a metade, salva e volta ao jogo. Antes de aparecer a tela verde, tem efeito de glitch de tela, com ruido de imagem com uma tv sem conexao."
+- **Castigo:** todos os valores protegidos caem juntos pela metade, e o jogo salva. A frase do terminal fica em inglês.
+- **Ratificado nesta sessão:** a cena é decisão do GusWorld; o jogo guarda o save anterior, para desfazer em caso de alarme falso; a cena obedece à opção de reduzir tremor e clarões.
+- **Em aberto no framework:** a terceira cópia do valor. Até ser ratificada, a cena não conta que o sinal traz o valor original.

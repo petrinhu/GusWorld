@@ -6,7 +6,7 @@
 
 Há uma botica numa esquina sem nome, entre a última rua iluminada da cidade e a primeira árvore da Selve, onde a noite tem cheiro de raiz cortada e de álcool de bancada. Quem entra por antídoto sai com mais do que veio buscar, e nunca sabe direito o quê. O dono atende sem pressa. Empurra os óculos de proteção para a testa, mede a dose contando devagar nos dedos manchados, e diz coisas como "isso leva três dias" para gente que queria que levasse nenhum. Chamam-no Brunus. O nome muda às vezes; o homem, não.
 
-Ninguém na cidade sabe que ele é mais velho que a cidade. Mais velho que as catedrais afundadas, mais velho que a primeira linha de código que os engenheiros comemoram toda primavera. Brunus atravessou as eras inteiras a pé e de carroça, e a única coisa que o entrega é o que ele esconde melhor: não envelhece.
+Ninguém na cidade sabe que ele é mais velho que a cidade. Mais velho que as catedrais afundadas, mais velho que a primeira linha de código que os engenheiros comemoram todo fim de inverno. Brunus atravessou as eras inteiras a pé e de carroça, e a única coisa que o entrega é o que ele esconde melhor: não envelhece.
 
 Foi um erro de juventude que o fez assim. Um erro brilhante, do tipo que só os muito capazes cometem. Brunus era químico, médico e construtor de máquinas, três ofícios num par de mãos só, e teve a ideia de uni-los para vencer a morte. Não experimentou em ninguém. Experimentou em si. E quase morreu por isso.
 
