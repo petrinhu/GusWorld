@@ -148,7 +148,6 @@ O critério de entrada é **permanência**, não tema: entra decisão que, se co
 | 12/10/2026 | a chave do `git-crypt` **não** vai ao CI | Perguntado se queria dar a chave ao CI como segredo, para o portão de mensagem de commit rodar também no servidor, ele escolheu **não dar**. O que o `C5` exige funciona sem ela: o teste do portão usa dados próprios e não decifra nada. O que se abre mão é da conferência das mensagens no servidor, além da que já acontece na máquina de quem commita. Razão medida: a chave decifra `docs/_secret/`, os dois livros, as stingers e a lista de termos proibidos, e num repositório público chave vazada não se revoga, se troca e se recifra tudo. | decisão por `AskUserQuestion`, sem verbatim | este log; o `C5` do `TODO.md` segue sem depender da chave |
 | 12/10/2026 | o `C4` se parte em `C4a` e `C4b` | O item pedia **nove** entradas de matriz e tinha **uma**. Pelo remédio que ele mesmo aplicou ao `A11` em agosto, a fatia que fechou virou item próprio: `C4a` é o Fedora, provado no CI (run `38198558806`, 12 passos verdes, `CMake 4.3.0`, sete testes, 100% passando), e `C4b` são as **oito** restantes. O `C5` e o `TST-3` passam a apoiar-se no `C4a`. ⚠️ As oito incluem o **Clang do Fedora**, porque a entrada provada é a do GCC. | *"Fatiar o C4, como fez com o A11"* | `TODO.md`, itens `C4a` e `C4b` |
 | 11/10/2026 | **o jogo engloba PÚBLICO INFANTIL, e isso governa tom e conteúdo** | Declarado pelo líder ao decidir Caim e Abel. ⚠️ **Registrado neste dia porque uma varredura mostrou que o público-alvo NÃO estava declarado em lugar nenhum:** zero ocorrências de "público-alvo", "público infantil", "faixa etária", "classificação indicativa", ESRB ou PEGI no `CLAUDE.md`, no `GODS_LAWS.md`, na `sinopse.md`, no `pillars.md`, no `gdd.md` e neste log; e zero sobre limite de violência ou tom. A **L-21 do global** exige que todo projeto declare no canon quem consome o que ele produz, e que canon omisso sobre público se resolva **perguntando ao líder, nunca presumindo**. **Alcance:** governa toda decisão futura de tom, violência, linguagem e conteúdo, e é a trava contra o drift de agentes cuja especialidade inclui horror. ⚠️ **Levado ao líder se deve virar lei no `GODS_LAWS.md` do projeto**, porque uma linha de log pode não ser visível o bastante para quem escreve cena de combate. | *"Quem for adulto e jogar vai entender que é um jogo que também enmgloba publico infantil"* | este log; decisão de alojamento definitivo pendente |
-| 11/10/2026 | Caim e Abel entram sem morte, como irmãos que não se gostam | Os dois estão na lista das **doze autoridades** do Apócrifo de João, e eu avisei o líder de que a história de origem é um fratricídio antes de ele decidir. **Não há morte no jogo**, nem insinuada, nem como passado deles, nem como presságio: são dois irmãos em desafeto. **O jogo não reescreve nem nega a história original: simplesmente não a usa**, e nenhum personagem comenta a diferença. A razão declarada é o público infantil, e fica escrita para impedir que alguem "corrija" isso depois achando que o canon foi tímido. | *"nao vai haver morte, caim e abel sao apenas irmaos que não se gostam no jogo apenas"* | `docs/narrative/deep/antagonists/arcontes.md` |
 | 11/10/2026 | os arcontes entram em TRÊS tradições, nomeados e independentes | O líder pediu *"quero tudo"*: os **sete do Apócrifo de João** com rosto de animal (Athoth ovelha, Eloaiou asno, Astaphaios hiena, Yao serpente de sete cabeças, Sabaoth dragão, Adonin macaco, e o sétimo de rosto de fogo), as **doze autoridades** da outra passagem, e a lista **ofita** de Orígenes que ele mesmo ditou, em que cada um casa com um planeta (Ialdabaoth Saturno, Iao Júpiter, Sabaoth Marte, Adonaios Sol, Astaphaios Vênus, Ailoaios Mercúrio, Horaios Lua). ⚠️ **Leviatã e Behemoth NÃO são arcontes: são as fronteiras** : o texto de Orígenes diz que o círculo chamado Leviatã **envolve** os sete círculos arcônticos. Os nomeados **vivem no mundo por conta própria**, e a magia do Yaldabaoth invoca servos **anónimos e descartáveis**, que não são estes. Os rostos entram como **descrição escrita**, e a arte fica com o líder (GW-02). A sobreposição de nomes entre as três listas é **fato histórico**, não erro. | *"behemoth, horaeus, ailoaeus, astaphaeus, adonai, sabaoth, iao, ialdabaoth, leviathan"*; *"quero tudo"* | `docs/narrative/deep/antagonists/arcontes.md` |
 | 11/10/2026 | o Bertoldo é descendente de Platão, e o apelido era literal | O `Seu Bertoldo Caím` passa a `Bertoldo "Platão" Caím`, chamado só pelo apelido, que é **deboche do bairro** porque ele filosofa e cansa quem escuta. No fim se revela literal. Ele sabe da história porque **o Demiurgo nasceu no Timeu**, texto do ancestral, e o canon já o estabelecia como quem guarda coisa antiga sem saber o peso (antologia da Gargi). Ecoa o mecanismo do próprio Gus, cujo "Dragon" vem do "Draco" perdido nas gerações Vance (`CHARS.md:64`). **E o aparelho completo confirma referência histórica**, nunca solução de enigma. A fala dele é filosófica e anacrônica. | *"No final ele se revela como descendente de Platao"*; *"a forma de falar de platao é filosófica, anacrônica e carrega frases e ideias de platao"*; *"todas as referências históricas se confirmam sempre que alguem da party olhar no aparelho"* | `docs/narrative/characters/bertoldo-platao.md` |
 | 11/10/2026 | **o mundo do jogo É a Terra real, num futuro distópico** | Fato de canon reafirmado pelo líder em 11/10/2026, ao decidir que o Yaldabaoth usa a vanglória gnóstica na forma literal. ⚠️ **Correção de um registro errado que eu fiz neste mesmo dia:** eu havia escrito aqui que o fato *não estava no canon*, apoiado numa varredura que deu zero para "terra real", "nossa terra" e "futuro distópico". **O líder apontou que está no canon, e está**: o erro foi meu, por buscar a minha própria formulação em vez do conceito. O canon fala **pelo evento**, e verbatim dele: *"fala do evento que aconteceu que a tecnologia foi destruida e da contagem de tempo ser modificada de acordo com o evento"*. **Onde está escrito, medido depois da correção:** `docs/narrative/timeline.md:89` registra em ~-700 o *"Colapso final. Civilização Neo-Sylvania cessa de existir como entidade política. Inicia o Hiato. ~550 anos de regressão tecnológica"*; o glossário do manuscrito define o **Hiato** como *"tempo escuro, -700 a -150, cinco séculos de regressão tecnológica"*; `tech-3-eras-deep.md:24` fixa o **Êxodo de -720** como *"ponto-zero canônico da história legível"*, trinta anos depois da **Queda Parcial de -750**; e a Queda tem capítulo próprio com **nove hipóteses parciais coexistentes** (`capitulo-08-a-queda-multi-hipotese-canonica.md`). **Alcance do fato, e é grande:** explica por que os vinte mestres do Codex são pessoas históricas reais com nome real, por que as patentes de Roberto Landell de Moura de 1901 e 1904 entram como fato, e por que Pellegrino Ernetti e o cronovisor do Vaticano são história e não invenção. **Consequência prática fixada pelo líder:** citação histórica LITERAL é legítima no jogo, porque a história daquele mundo é a nossa. ⚠️ **Lição de método registrada junto, porque custou uma afirmação errada ao líder:** buscar no corpus a formulação que eu usaria, em vez da que o canon usa, produz falso negativo. O canon nomeia este fato por *Queda*, *Hiato*, *regressão tecnológica* e *contagem corrente*, nunca pelas palavras que eu procurei. | *"Esse mundo É a terra real, só que num futuro distópico como já falei"*; *"eu falei sim sobre ser a terra real, está no canon sim"* | `docs/narrative/timeline.md:89`; `docs/narrative/diary/entries-manuscrito-glossario.md`; `docs/narrative/deep/ontologia/tech-3-eras-deep.md:24`; `docs/narrative/deep/eras/era-1-pre-codigo/capitulo-08-a-queda-multi-hipotese-canonica.md` |
@@ -185,7 +184,6 @@ O critério de entrada é **permanência**, não tema: entra decisão que, se co
 | 06/09/2026 | estado envenenado (Fibortorrinco) | Dois números-base (13% / 8%) e a escala inteira por dificuldade fechados pelo líder e pelo Gus Dragon juntos | "opção 2, mas marca para medir quando chegar a hora" | `docs/design/mecanicas/estado-envenenado-fibortorrinco.md` |
 | 06/09/2026 | item unha de veneno do Fibortorrinco | Design fechado pelo líder e pelo Gus Dragon em conjunto; o slug do bicho fica em inglês (`fibolatypus`), mesmo com os outros seis bichos usando português no slug de asset | - | `docs/design/mecanicas/unha-veneno-fibortorrinco-item.md` |
 | 06/09/2026 | teto do catálogo do Bestiário | O catálogo cresce até 144 espécies distintas (termo de Fibonacci seguinte a 89); o limiar da conquista de coleção é o mesmo número | - | `docs/narrative/diary/entries-fichas-bestiary.md` §5 |
-| 06/09/2026 | Pântano de Markov: interrupção do loop de reanimação | O status `SigKill` (carta comum nova de família Sônico) é a única forma de encerrar o loop de reanimação dos zumbis; sem ele nenhum número de golpes deixa o inimigo caído | "Sem o efeito de interrupção o inimigo nunca fica caído, e é isso que dá identidade à área." | `docs/narrative/environments/02-selve-sombria.md` §11 |
 | 06/09/2026 | sem profundidade tipo HD-2D | A câmera 3/4 fixa, sem giro nem órbita, sobre grade quadrada sem eixo de altura, não comporta o efeito de profundidade/tilt-shift de jogos como Octopath Traveler | - | `docs/art/style-guide.md` |
 | 06/09/2026 | dimensões do espelho de obsidiana | 22 × 18,4 cm, arbitrado pelo líder entre duas medições divergentes do objeto histórico real que inspira o artefato | - | `docs/design/dungeons/espelho-obsidiana-artefato.md` |
 | 06/09/2026 | metade pública e metade cifrada da metafísica de technomagik | O documento se parte: a metafísica das três camadas e o mecanismo do Tavus-Eco continuam públicos; uma peça nova, revelada só no fim de uma dungeon específica, vai para a área cifrada | - | `docs/design/technomagik.md` |
@@ -426,71 +424,6 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Decidiu: bigtech:capitolino-cpo (Capitolino, CPO), em todas as decisões desta entrada, salvo a do GlintFx, que é do líder do GlintFx; os 18 itens Q e QA ficam com o líder.
 - Fontes: sem URL, porque é decisão de canon interno, tomada sobre a leitura dos arquivos de canon, sem pesquisa externa: o documento de decisões do C-level da rodada 13 e do Adendo A (`decisoes-clevel-13-20261222.md`), os arquivos de respostas dos Mestres e do Bruno em `docs/narrative/characters/bfp/respostas/`, os deeps, `CHARS.md`, `PLACES.md`, `timeline.md` e os documentos das entregas de 22/12/2026; para a decisão do GlintFx, as mensagens `inbox/gusworld/archive/20261222-1848-glintfx-resposta-visibilidade-e-mover-para-celula.md` e `inbox/gusworld/archive/20261222-1851-glintfx-decisao-visibilidade-e-bloqueio.md` do barramento `gusworld_ia_autocomm`.
 
-### 22/12/2026 20:56 -0300 | Ratificação do orçamento de conteúdo (D66), decisão das árvores de habilidade (D81), fechamento da auditoria de aging e levada dos 12 itens do INBOX | decidido pelo líder
-- Pergunta: como seguir com quatro frentes em 22/12/2026: o orçamento de conteúdo (D66, `docs/design/orcamento-de-conteudo.md`), as árvores de habilidade (D81, `docs/design/mecanicas/arvores-de-habilidade.md`), o fechamento dos itens da auditoria de aging e os 12 itens do INBOX do `TODO.md` marcados "precisa de decisão do líder".
-- Decisão: quatro respostas do líder, por AskUserQuestion, todas na opção recomendada.
-  - (1) D66: ratificadas as 7 colisões já resolvidas pelo C-level (1, 2, 3, 5, 10, 14 e 15) e a regra "plural sem número vale 2". O resto do orçamento (as 15 decisões do §9, os tetos e as 10 colisões pendentes) segue como proposta.
-  - (2) D81: aceitas as opções recomendadas (a) das dez decisões, incluindo os quatro nós de partida fora da sequência. Os valores seguem marcados //PLAYTEST. Os ajustes em outros documentos (`combat.md`, GW-13) esperam ratificação própria.
-  - (3) Fechamento como ✅ Concluído dos 8 itens da auditoria de aging (D70, D47, D87, A15, D92, C16, C17 e C20), só os que têm commit de entrega achado e CI verde nesse commit, conferidos por agente. Nenhum item que espere ratificação do líder entra no fechamento.
-  - (4) INBOX: os 12 itens "precisa de decisão do líder" serão levados um a um, em lotes de até 4 perguntas, com a recomendação do C-level primeiro.
-- Por quê: o líder escolheu a opção recomendada em cada pergunta, o que dá à rodada o caminho que o C-level já tinha proposto e evita decidir de novo o que já estava em revisão.
-- Porta: mão dupla, porque tudo é texto de design e status de tabela, revisável e reversível.
-- Custo de reverter: baixo. Desfazer, por string, as marcas de ratificação dos documentos de design e voltar os status na tabela do `TODO.md`, pela skill `/bigtech:tab_pendencias`.
-- Decidiu: o líder, por AskUserQuestion.
-- Fontes: sem URL, decisão interna do projeto. Consultar `docs/design/orcamento-de-conteudo.md` (§10), `docs/design/mecanicas/arvores-de-habilidade.md` (§11) e o relatório `aging-verificacao-20261222.md`.
-
-### 22/12/2026 20:58 -0300 | Quatro itens do INBOX do TODO.md: idioma dos scripts de ferramenta, comentários do layers.yml, nota de mapeamento dos rótulos A0 a A4 e ratificação do pin de ações de terceiros (C12) | decidido pelo líder
-- Pergunta: como resolver os quatro itens do INBOX do `TODO.md` que aguardavam decisão do líder: (1) o idioma dos scripts de ferramenta frente à GW-22, (2) o comentário em português do `layers.yml`, (3) o rótulo A0 a A4 dos seis commits de atomização e (4) a ratificação do pin das ações de terceiros por SHA de commit e do Dependabot mensal (C12).
-- Decisão: quatro respostas do líder, por AskUserQuestion, todas na opção recomendada.
-  - (1) Idioma dos scripts: a GW-22 ganha uma linha de exceção para os scripts de agosto de 2026, `commit_gate.py` e `lei_zero_guard.py`, que ficam em português. Todo script novo nasce em inglês. Esta é a única mudança de lei do conjunto, e o líder a autorizou nominalmente.
-  - (2) `layers.yml`: traduzir para inglês só os comentários, sem tocar nas chaves nem nos valores.
-  - (3) Rótulo A0 a A4 dos commits de atomização (43be12f, 08c97dd, 2b3255f, 9f2de25, ad2c2ba e 9b2ca70): nota de mapeamento no `TODO.md`. Nada publicado é emendado. As fatias futuras usam outro prefixo.
-  - (4) C12: ratificado pelo líder o pin das ações de terceiros por SHA de commit e o Dependabot mensal (commit bd01b18, decisão do CISO de 20/11/2026).
-- Por quê: o líder escolheu a opção recomendada em cada pergunta. A exceção da GW-22 registra por escrito o que já existia desde agosto, sem reescrever scripts publicados. A nota de mapeamento resolve a colisão de rótulos sem reescrever commits publicados.
-- Porta: mão dupla nos itens 2 e 3, porque são texto e comentário, revisáveis e reversíveis. O item 1 muda uma lei do projeto, por isso o líder a autorizou nominalmente. O item 4 é reversível por commit.
-- Custo de reverter: baixo. Desfazer a linha de exceção na GW-22, restaurar os comentários originais do `layers.yml`, remover a nota de mapeamento do `TODO.md` e reverter o commit de ratificação do C12.
-- Decidiu: o líder, por AskUserQuestion.
-- Fontes: sem URL, decisão interna do projeto. Consultar `GODS_LAWS.md` (GW-22), `TODO.md` (seção INBOX), `.github/dependabot.yml` e o `layers.yml` do projeto.
-
-### 22/12/2026 21:10 -0300 | INBOX do TODO.md: papel de embrulho do item de cura, contagem de gerações da linhagem de cronistas, reanimação de inimigos e revelação das áreas secretas | decidido pelo líder
-- Pergunta: como resolver os quatro itens do INBOX do `TODO.md` que aguardavam decisão do líder: (1) onde mora o papel de embrulho do item de cura, que não cabe em nenhum catálogo com contagem fechada; (2) qual convenção vale para contar as gerações da linhagem de cronistas, já que quatro documentos contam a partir da ancestral e outros a incluem; (3) como tratar a proposta de reanimação de inimigos sem teto frente à regra de agosto; (4) como revelar as duas áreas secretas que mostravam vários pontos de uma vez.
-- Decisão: quatro respostas do líder, por AskUserQuestion, em 22/12/2026. Os números dos itens são os do `TODO.md` antes da limpeza.
-  - (1) Papel de embrulho: catálogo próprio pequeno de materiais de apoio. As contagens de 8 ingredientes de comida (canon do Gus Dragon), de 18 poções e dos materiais da bateria não mudam. Função do papel, nas palavras do líder: "Ele serve para embrulhar coisas compradas já que não há sacolas plásticas. E ainda evita que os vazamentos de bateria escorram, absorvendo as substâncias tóxicas". Correção ao INBOX: a fonte da bateria (`docs/design/mecanicas/cartas-hardware-pirataria-energia.md`, linhas 582 e 600) diz três materiais sólidos (zinco, cobre e grafite) mais dois insumos líquidos, não quatro materiais.
-  - (2) Gerações da linhagem de cronistas: contar a partir da ancestral. A ancestral é a geração zero e não entra na contagem. A convenção é escrita uma única vez; só o caso que diverge muda, sem renumeração em cascata e sem tocar o inventário protegido.
-  - (3) Reanimação de inimigos: teto de 2 reanimações por inimigo que reanima (número da sequência Fibonacci, marcado //PLAYTEST para validação em playtest). A marca do status `SigKill` só vale depois de um turno completo, e não logo após a primeira queda. Esta decisão REVERTE a decisão do líder de 05/09/2026 (`docs/design/mecanicas/cartas-technomagik.md`, linha 255: reanimação ilimitada, "Não existe fração residual") e a entrada de 06/09/2026 deste log (linha 190). Ambas ficam no log como histórico e são superadas por esta entrada, que as nomeia. Reverter esta decisão muda a regra de combate e o texto de três documentos.
-  - (4) Áreas secretas das vielas e da Orla: usam só a revelação ao entrar no alcance do aparelho (Óculos Táticos e Matriz Ortodôntica), sem câmera elevada e sem sistema novo. Já aplicado em `docs/design/dungeons/areas-secretas/04-periferia-vielas.md` e `docs/design/dungeons/areas-secretas/08-orla-recursiva.md`, pelos commits bc52f3e e e5bf9bc. O canon não tem revelação de mapa por ponto elevado.
-- Por quê: (1) o papel tem função de jogo (embrulhar compras e absorver vazamentos de bateria), e um catálogo próprio evita forçar contagens fechadas que já são canon; (2) uma convenção única, escrita uma vez, evita divergência sem renumerar; (3) o teto de 2 reanimações impede o inimigo infinito pela regra de agosto, e a marca só após um turno completo impede que marcar logo após a primeira queda vire jogada sempre dominante; isto supera a regra de 05 e 06/09, que não tinha teto; (4) o alcance do aparelho é mecânica existente, e a revelação por ponto elevado não existe no jogo.
-- Porta: mão dupla nos itens 1, 2 e 4, porque são texto de design, revisável e reversível. O item 3 é de mão única parcial: muda regra de combate e texto de três documentos, e reverter exige nova decisão do líder.
-- Custo de reverter: baixo nos itens 1, 2 e 4. Desfazer o catálogo próprio do papel, reescrever a convenção de gerações em um único trecho ou reverter os commits bc52f3e e e5bf9bc. Médio no item 3: voltar à reanimação ilimitada muda regra de combate e o texto de três documentos, e exige nova decisão do líder.
-- Decidiu: o líder, em AskUserQuestion. No item 3, a primeira resposta foi o teto de 2 reanimações, e a reconfirmação do líder, em 22/12/2026, manteve essa escolha ("Em reanimacao eu escolhi teto de 2!!!").
-- Fontes: `TODO.md` (seção INBOX); `docs/design/mecanicas/cartas-technomagik.md` (linha 255); `docs/design/mecanicas/cartas-hardware-pirataria-energia.md` (linhas 582 e 600); `docs/decisoes-do-lider.md` (entrada de 06/09/2026, linha 190); `docs/design/dungeons/areas-secretas/04-periferia-vielas.md`; `docs/design/dungeons/areas-secretas/08-orla-recursiva.md`. Sem URL, decisão interna do projeto.
-
-### 22/12/2026 21:44 -0300 | Respostas do líder sobre o Gödel, a corrupção do pântano, o EE-18 e a cronista terminal | decidido pelo líder
-- Pergunta: quatro perguntas feitas ao líder por AskUserQuestion, cada uma com a recomendação do C-level na primeira opção: (1) o papel do Gödel (carta Sentença Indecidível) no Pântano de Markov, agora que o teto de 2 reanimações faz o zumbi-elite cair por dano; (2) quem chefia a corrupção do Pântano de Markov; (3) se o NPC do Token-de-Coragem (EE-18), que aparece no ponto de save e no hospital, perde o hospital da fala; (4) se "Verônica Atelaiá" vira nome de título da cronista terminal.
-- Decisão: quatro respostas do líder, uma por item.
-  - (1) Gödel: resposta "Gödel mantém o papel". O que muda: o Gödel segue no Pântano de Markov, e para isso o zumbi-elite ganha imunidade ao SigKill e o efeito NullProof passa a valer também na aplicação de status. A aplicação de status é mudança de motor vizinha de combat.md §11 (GW-13), que só vale com parecer do CTO e ratificação própria do líder. Recomendação do C-level de produto (o Gödel perde o papel): NÃO seguida. Decidiu: o líder, em AskUserQuestion. Custo de reverter: médio depois de implementado.
-  - (2) Corrupção do Pântano de Markov: resposta "Uma criatura já catalogada". O que muda: quem chefia a corrupção é uma criatura já catalogada; a espécie será escolhida por C-level e o líder aprova o nome. Recomendação do C-level ("nenhuma criatura nova"): NÃO seguida. Decidiu: o líder, em AskUserQuestion. Custo de reverter: baixo enquanto a espécie não estiver em texto de canon; médio depois disso.
-  - (3) EE-18: resposta "Tirar o hospital (Recomendado)". O que muda: o NPC do Token-de-Coragem aparece só no ponto de save da cena, e a fala deixa de citar o hospital. Muda o texto de lore do corpus e mantém a leitura do corte C-06. Recomendação do C-level: seguida. Decidiu: o líder, em AskUserQuestion. Custo de reverter: baixo, porque é texto de lore, sem código.
-  - (4) Cronista terminal: resposta "Sim, Verônica Atelaiá (Recomendado)". O que muda: "Verônica Atelaiá" passa a ser o nome de título da cronista terminal; muda a linha 76 do `CHARS.md`; e o anonimato de 01/09/2026 é reinterpretado como nome de título. A decisão de anonimato de 01/09/2026, que consta no `CHARS.md` (linha 232), é superada por esta. Recomendação do C-level: seguida. Decidiu: o líder, em AskUserQuestion. Custo de reverter: baixo no texto, mas a reversão exige o líder, porque o `CHARS.md` é inventário imutável sem a sua aprovação.
-- Por quê: o líder escolheu a resposta que deu ao Gödel e à corrupção do pântano contra a recomendação do C-level, e aceitou a recomendação nos itens do EE-18 e da cronista terminal. A decisão do item 1 foi a que mais custa, por ser mudança de motor, e por isso fica como pendência de parecer do CTO e de ratificação do líder.
-- Porta: mão dupla nos itens 2, 3 e 4, porque são texto de canon e de lore, revisáveis. Mão única no item 1 enquanto não houver parecer do CTO e ratificação própria do líder, porque muda o motor de combate.
-- Fontes: sem URL, decisão interna do projeto. Consultar `CHARS.md` (linha 76), `CHARS.md` (linha 232, decisão de anonimato de 01/09/2026) e `combat.md` §11 (GW-13).
-
-### 22/12/2026 22:10 -0300 | Respostas do líder sobre o chefe da corrupção do pântano e a ratificação do desenho do Gödel | decidido pelo líder
-- Pergunta: duas rodadas de perguntas ao líder por AskUserQuestion, com a recomendação do C-level na primeira opção e uma pergunta por item. Rodada 1: qual criatura já catalogada chefia a corrupção do Pântano de Markov (continuação do item 2 da entrada de 22/12/2026 21:44); opções: Coruja-Mandelbrot (recomendada pelo C-level de produto), Fungo-Recursivo Patogênico e Anomalia Glitch. Rodada 2: ratificação, em quatro perguntas, do desenho de motor proposto pelo CTO para sustentar o "Gödel mantém o papel" (continuação do item 1 da mesma entrada).
-- Decisão: cinco respostas do líder, todas na opção recomendada pelo C-level.
-  - Rodada 1, chefe da corrupção: resposta "Coruja-Mandelbrot (Recomendado)". A causa canônica segue sendo o saque da Atelaiá em -3: uma coruja da Catedral Submersa foi a primeira criatura que o loop prendeu, no estado recursiva infinita, e é dela que a corrupção se espalha. Na Orla, a mesma espécie segue sendo o sinal de Selve sob controle. A Coruja-Mandelbrot é o zumbi-elite do Pântano.
-  - Rodada 2, (1) forma da imunidade do elite: resposta "Só status Sônico (Recomendado)". O elite é imune só à aplicação de status Sônico do tipo debuff, com dano neutro. Não toca `combat.md` §11 nem §16.
-  - Rodada 2, (2) extensão do NullProof: resposta "Sim, uma carga por alvo (Recomendado)". O NullProof do Gödel passa a furar também o portão de aplicação de status: uma carga fura um alvo e cobre dano e status no mesmo golpe. Isso edita o canon de `combat.md` §9 e §17, com ratificação expressa do líder.
-  - Rodada 2, (3) Fibortorrinco: resposta "Sim, uma vez por batalha (Recomendado)". O Gödel também fura a imunidade total a status do Fibortorrinco, uma vez por batalha.
-  - Rodada 2, (4) elite: resposta "Variante, no máximo 1 por encontro (Recomendado)". O elite é variante dentro da linha da Coruja-Mandelbrot no Bestiário, sem espécie nova; o teto de 82 se mantém; no máximo 1 elite por encontro.
-- Efeito sobre a entrada de 22/12/2026 21:44: esta entrada a complementa sem reescrevê-la. Ratifica o item 1 daquela entrada (parecer do CTO e ratificação do líder, antes pendentes) e escolhe a criatura do item 2 (aquela entrada dizia que o C-level escolheria a espécie e o líder aprovaria o nome).
-- Por quê: o líder aceitou as recomendações do C-level. Com o teto de 2 reanimações, o Gödel mais o SigKill vira o único atalho contra o elite, sem ser obrigatório: sem ele, são três barras cheias.
-- Porta: mão dupla enquanto só existe documento. Vira mão única depois do primeiro save de jogador, porque o id do elite nunca se remove do catálogo (ADR-028).
-- Custo de reverter: baixo enquanto só existe documento, cerca de seis parágrafos em cinco documentos. Depois do primeiro save de jogador, o id do elite não sai mais do catálogo (ADR-028).
-- Decidiu: o líder, por AskUserQuestion, em 22/12/2026.
-- Fontes: sem URL, decisão interna do projeto. Consultar `docs/narrative/environments/02-selve-sombria.md` (§11), `docs/design/mecanicas/cartas-technomagik.md` (§5.7), `docs/design/mecanicas/combat.md` (§9 e §17) e `docs/narrative/diary/entries-fichas-bestiary.md` (§5.2 e §5.5).
-
 ### 22/12/2026 22:53 -0300 | HP da Coruja-Mandelbrot, 16 na ficha e 13 no documento de magia | a ratificar
 - Pergunta: a Coruja-Mandelbrot tem HP 16 (`entries-fichas-bestiary.md`, §5.2) ou HP 13 (`natureza-matematica-rigida-deep.md`, §3.2)?
 - Opções: (1) os dois valem, como duas populações: 13 é o exemplar saudável da Orla e 16 o do Pântano, tocado pelo loop; (2) vale 16 nos dois; (3) vale 13 nos dois.
@@ -550,32 +483,6 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Custo de reverter: três trechos.
 - Decidiu: bigtech:caetano-cto (autopilot)
 - Fontes: https://wiki.leagueoflegends.com/en-us/Debuff, https://bitbucket.org/bbucklew/cavesofqud-public-issue-tracker/issues/10833/inconsistant-functioning-of-turns-rounds
-
-### 22/12/2026 23:00 -0300 | Critério para decidir incongruências do canon | ordem do líder
-- Data: 22/12/2026 23:00 -0300
-- Verbatim: "[…] pelo melhor plot twist, mais mistério e diversão. Nunca pelo mais simples!"
-- Regra: a incongruência de canon se resolve pela saída de melhor plot twist, mais mistério e mais diversão. A saída mais simples, de só trocar um número ou um nome para os textos baterem, não é critério.
-- Decidiu: líder
-
-### 22/12/2026 23:01 -0300 | Quem decide o quê nas incongruências: Gus, Pyotor e Yakov são do líder | ordem do líder
-- Data: 22/12/2026 23:01 -0300
-- Verbatim: "[…] Tudo que envolva Gus, Pyotor e Yakov me pergunte diretamente!"
-- Regra: tudo que envolva Gus, Pyotor ou Yakov vai direto ao líder, sem decisão de C-level.
-- Decidiu: líder
-
-### 22/12/2026 23:19 -0300 | Unha do Fibortorrinco: a explicação por Zeckendorf vira mistério | decisão do líder
-- Data: 22/12/2026 23:19 -0300
-- Pergunta: A nota diz que o teorema de Zeckendorf explica por que 144 unhas rendem 2 gotas e 72 não rendem nada, e o teorema não gera essa receita. O que fazer?
-- Verbatim (opção escolhida no AskUserQuestion): "Virar mistério (Recomendado)"
-- Regra: Os números ficam. Os cronistas acreditam que o teorema explica a receita e o jogo nunca confirma.
-- Decidiu: líder
-
-### 22/12/2026 23:19 -0300 | Família Vance: sete gerações contra oito nomes vira segredo de família | decisão do líder
-- Data: 22/12/2026 23:19 -0300
-- Pergunta: O capítulo do livro diz "sete gerações" dez vezes, e a lista com nomes e o glossário têm oito. Qual vale?
-- Verbatim (opção escolhida no AskUserQuestion): "Segredo de família (Recomendado)"
-- Regra: A família conta sete de propósito porque esconde um dos oito nomes, e o jogador descobre qual. A aplicação no livro cabe à sessão do livro, avisada pelo bus.
-- Decidiu: líder
 
 ### 22/12/2026 23:19 -0300 | HP da Raposa-fractal: 21 no deep contra 11 na ficha | a ratificar
 - Data: 22/12/2026 23:19 -0300
@@ -720,34 +627,6 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
   - Lida: https://crimereads.com/a-magicians-contract-between-reader-and-writer-rules-for-delivering-a-whodunit/ ("Concealment: Bury the key clue among innocent ... objects")
   - Só nos resultados de busca: https://tvtropes.org/pmwiki/pmwiki.php/Main/FairPlayMystery
 
-### 22/12/2026 23:21 -0300 | O leitor correto de Verônica Atelaiá é o Gus | decisão do líder
-- Data: 22/12/2026 23:21 -0300
-- Pergunta: Verônica escreve para "o leitor correto que ainda não nasceu", e três contas dela não fecham de propósito. Quem é esse leitor?
-- Verbatim (opção escolhida no AskUserQuestion): "O Gus (Recomendado)"
-- Regra: O leitor correto é o Gus. As contas que não fecham são a chave que só ele lê, porque ele conta como a Selve conta.
-- Decidiu: líder
-
-### 22/12/2026 23:21 -0300 | Cronista contemporânea: o título de Verônica está fora do sangue | decisão do líder
-- Data: 22/12/2026 23:21 -0300
-- Pergunta: A timeline chama a 5ª geração de Atelaiá de "cronista contemporânea (identidade reservada)", e o CHARS.md diz que essa 5ª geração é Cassandra. Como as duas coisas cabem juntas?
-- Verbatim (opção escolhida no AskUserQuestion): "Título fora do sangue (Recomendado)"
-- Regra: Cassandra é a 5ª geração. O título de Verônica está hoje com uma cronista terminal, de identidade reservada, que não é da linha, e volta à linha com Cassandra.
-- Decidiu: líder
-
-### 22/12/2026 23:21 -0300 | Catedral do Vento Sereno volta como saque fantasma | decisão do líder
-- Data: 22/12/2026 23:21 -0300
-- Pergunta: O nome "Catedral do Vento Sereno" foi trocado por Atelaiá. Ele volta como pista?
-- Verbatim (opção escolhida no AskUserQuestion): "Saque fantasma (Recomendado)"
-- Regra: Só as placas de inventário da Sterling citam o saque dessa catedral, que a Ordem não conhece. O texto não diz se é encobrimento ou se é a sexta.
-- Decidiu: líder
-
-### 22/12/2026 23:21 -0300 | São Camilo no documento selado: sede exilada | decisão do líder
-- Data: 22/12/2026 23:21 -0300
-- Pergunta: A Sterling saqueou São Camilo em -8, mas a ficha selada da Ordem Recursiva ainda a lista como catedral em uso ativo. Como reescrever?
-- Verbatim (opção escolhida no AskUserQuestion): "Sede exilada (Recomendado)"
-- Regra: O prédio foi saqueado e a sede da Ordem vive escondida num anexo no Núcleo, avisada a tempo por alguém que ninguém nomeia. A ficha selada se reescreve e o registro antigo que diz "ativa" sai.
-- Decidiu: líder
-
 ### 2026-12-22 23:18 -0300 | Item 85: declarar que reescrever a linha silenciada passa sem ser visto, também no portão do histórico | a ratificar
 - Pergunta: como declarar no DECLARED LIMITS do gitleaks.yml que reescrever uma linha silenciada com segredo da mesma regra passa sem ser visto?
 - Opções: (1) declarar com o mecanismo medido (as entradas sem commit valem também no modo git, em todo commit) e corrigir as duas frases do cabeçalho que dizem o contrário (2) declarar só no modo dir, como o item descreve (3) consertar já, tirando as entradas sem commit (fora do escopo, vira o Q-85b)
@@ -787,63 +666,6 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Custo de reverter: um commit que volta o caso no arquivo de teste
 - Decidiu: Narciso (CISO)
 - Fontes: https://texarkanine.github.io/slobac/taxonomy/pseudo-tested/, https://arxiv.org/html/2411.09846v1
-
-### 22/12/2026 23:31 -0300 | Gitleaks: saem as 3 entradas sem commit da allowlist | decisão do líder
-- Data: 22/12/2026 23:31 -0300
-- Pergunta: O portão de segredo tem 6 exceções aprovadas em 12/10, e as 3 sem commit deixam passar um segredo novo escrito na mesma linha. Tiro essas 3?
-- Verbatim (opção escolhida no AskUserQuestion): "Tirar as 3 (Recomendado)"
-- Regra: A allowlist fica com as 3 entradas com commit, e o número declarado passa de 6 para 3 no mesmo commit.
-- Decidiu: líder
-
-### 22/12/2026 23:31 -0300 | LEI ZERO: a isenção passa a valer para três arquivos exatos | decisão do líder
-- Data: 22/12/2026 23:31 -0300
-- Pergunta: O portão da LEI ZERO deveria isentar só o arquivo que pede, e três arquivos pedem. Como fica?
-- Verbatim (opção escolhida no AskUserQuestion): "Isentar os três (Recomendado)"
-- Regra: Isenção por caminho exato do guarda, do teste dele e da lista de termos; o resto de tools/security/ passa a ser varrido.
-- Decidiu: líder
-
-### 22/12/2026 23:34 -0300 | O cordão de 89 nós do Gus e o da Mariana foram atados pela mesma mão | decisão do líder
-- Data: 22/12/2026 23:34 -0300
-- Pergunta: De onde vem o cordão do Gus e o que ele tem a ver com o da Mariana?
-- Verbatim (opção escolhida no AskUserQuestion): "A mesma mão (Recomendado)"
-- Regra: Os dois foram atados pela mesma pessoa, que dá o último nó ao contrário; o jogo não diz quem.
-- Decidiu: líder
-
-### 22/12/2026 23:34 -0300 | A aula da ligação à Gargi é de quando o Gus tinha sete anos | decisão do líder
-- Data: 22/12/2026 23:34 -0300
-- Pergunta: A nota "origem aula -7 anos" quer dizer que ele tinha sete anos de idade?
-- Verbatim (opção escolhida no AskUserQuestion): "Sim, aos sete (Recomendado)"
-- Regra: A linha passa a dizer "aos 7 anos".
-- Decidiu: líder
-
-### 22/12/2026 23:34 -0300 | A nota do Diário troca "Tao segundo" por "Tao Berisi segundo" | decisão do líder
-- Data: 22/12/2026 23:34 -0300
-- Pergunta: Posso trocar o nome na nota escrita na voz do Gus?
-- Verbatim (opção escolhida no AskUserQuestion): "Pode (Recomendado)"
-- Regra: Só o nome muda.
-- Decidiu: líder
-
-### 22/12/2026 23:34 -0300 | Belinor materna no glossário é engano proposital | decisão do líder
-- Data: 22/12/2026 23:34 -0300
-- Pergunta: O glossário diz avó materna e o CHARS.md diz paterna. Qual vale?
-- Verbatim (opção escolhida no AskUserQuestion): "Erro é pista (Recomendado)"
-- Regra: O CHARS.md fica; o glossário mantém "materna" como engano de quem escreveu, ligado ao nome que a família esconde.
-- Decidiu: líder
-
-### 22/12/2026 23:34 -0300 | A sinopse se alinha à timeline em três pontos | decisão do líder
-- Data: 22/12/2026 23:34 -0300
-- Pergunta: Posso atualizar datas das duas Eras, a ordem das aquisições da Sterling e a idade da Iara?
-- Verbatim (opção escolhida no AskUserQuestion): "Atualizar as três (Recomendado)"
-- Regra: Aplicar O-1, O-2 e O-3 da folha 21.
-- Decidiu: líder
-
-### 22/12/2026 23:34 -0300 | CHARS.md completa o nome do Padrinho Tiago Sevroski | decisão do líder
-- Data: 22/12/2026 23:34 -0300
-- Pergunta: Posso completar o nome no CHARS.md?
-- Verbatim (opção escolhida no AskUserQuestion): "Completar (Recomendado)"
-- Regra: A linha do CHARS.md ganha o sobrenome.
-- Decidiu: líder
-
 
 ### 2026-12-22 23:20 -0300 | Cinco lições novas e a regra do nome de passo com dois-pontos | a ratificar
 - Pergunta: onde entram as lições dos itens 73, 77, 123, 127 e 147(e), e se nasce o portão de nome de passo (133)?
@@ -944,56 +766,6 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 - Custo de reverter: quatro trechos de texto.
 - Decidiu: bigtech:caetano-cto (autopilot)
 - Fontes: https://darkestdungeon.wiki.gg/wiki/Stealth_(Darkest_Dungeon)
-
-
-### 22/12/2026 23:35 -0300 | O Finalizador do Dante descarrega os disparos que restavam na torre | decisão do líder
-- Data: 22/12/2026 23:35 -0300
-- Pergunta: Como o Finalizador do Dante cobra a torre?
-- Verbatim (opção escolhida no AskUserQuestion): "Descarga (Recomendado)"
-- Regra: a torre dispara de uma vez os disparos restantes; o §11 do combate não muda.
-- Decidiu: líder
-
-### 22/12/2026 23:40 -0300 | Talita e Vesperina: -724 é o nascimento de nome | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Nome novo (Recomendado)"
-- Regra: As duas entraram com nomes novos em -724; a idade real fica em segredo.
-- Decidiu: líder
-
-### 22/12/2026 23:40 -0300 | As duas linhas de Vesperina a Pyotor e Yakov valem | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Os dois (Recomendado)"
-- Regra: Uma é a linha do nome, outra a do sangue.
-- Decidiu: líder
-
-### 22/12/2026 23:40 -0300 | A vida de Próspero atravessa o Êxodo | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Atravessa (Recomendado)"
-- Regra: As datas tardias contam a vida sob o nome novo.
-- Decidiu: líder
-
-### 22/12/2026 23:40 -0300 | Próspera XI está viva no presente do jogo | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Viva hoje (Recomendado)"
-- Regra: Nenhum texto muda.
-- Decidiu: líder
-
-### 22/12/2026 23:40 -0300 | O "século" dos textos antigos é unidade litúrgica | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Século litúrgico (Recomendado)"
-- Regra: Quem lê como anos erra.
-- Decidiu: líder
-
-### 22/12/2026 23:40 -0300 | Helíaco é nome de cargo, e o cargo cega | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Cargo que cega (Recomendado)"
-- Regra: Houve três portadores.
-- Decidiu: líder
-
-### 22/12/2026 23:40 -0300 | CHARS.md e PLACES.md ganham as seis notas da folha 22 | decisão do líder
-- Data: 22/12/2026 23:40 -0300
-- Verbatim (opção escolhida no AskUserQuestion): "Acrescentar as seis (Recomendado)"
-- Regra: CHARS:197, :175/:222/:69, :172/:173, :164 e PLACES:40 e :39.
-- Decidiu: líder
 
 ### 2026-12-22 23:40 -0300 | Colisão 3, resto: "as duas áreas secretas" no subsolo | a ratificar
 - Pergunta: subsolo `:132` diz "as duas áreas secretas", e a D27 tem 3. Quais são as duas?
@@ -2673,6 +2445,341 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ---
 
 
+### 2026-12-23 22:35 -0300 | Save do perfil em seções seladas em separado | a ratificar
+- Pergunta: com um único `[hash16].gw.sv` por perfil, como manter as garantias do Hardcore (saves normais nunca tocados; só o slot Hardcore preso à máquina; apagamento por trechos sem apagar o perfil) e as linhas T1.1 e T1.2 do ADR-007?
+- Opções: (1) seções seladas em separado, uma por espaço de save, com índice selado, chave de máquina só no Hardcore e cadeia de backup por seção; (2) um selo único sobre o arquivo, que quebra as três garantias; (3) os seis slots normais num bloco e o Hardcore à parte, em que um byte podre perde os seis; (4) Hardcore em arquivo separado, o que só o líder pode escolher.
+- Escolha: (1). Cada seção é um envelope próprio, alinhado a 4 KiB, com perfil, slot, tipo e geração dentro do conteúdo selado; gravar um slot reescreve só a seção dele; a falha de uma seção não derruba o perfil; o apagamento do Hardcore age só na seção Hardcore dos exemplares, sem remover arquivo; a âncora fora do arquivo é por perfil; criptografia só do GlintFx. Ficam com o líder: onde ficam os 3 backups e se o destravamento do Hardcore vale por perfil ou por máquina.
+- Por quê: é a única opção que mantém as garantias com o arquivo único que o líder decidiu, sem enfraquecer proteção.
+- Porta: mão dupla até o primeiro save de jogador; depois, mão única.
+- Custo de reverter: hoje, reescrever o §2.3 de `modos-morte.md` e um ADR; depois, um migrador de formato.
+- Decidiu: Caetano (CTO)
+- Fontes: https://developers.google.com/tink/bind-ciphertext, https://developers.google.com/tink/aead, https://developers.meta.com/horizon/documentation/native/ps-save-game-best-practices/, https://learn.microsoft.com/windows/win32/api/winbase/nf-winbase-replacefilew
+
+---
+
+
+### 2026-12-23 22:59 -0300 | Ordem de carga do mapa publicado com assinatura dentro do .gw.map | a ratificar
+- Pergunta: com a assinatura assimétrica dentro do `.gw.map`, sobre os elementos e não sobre os bytes, em que ordem o jogo abre, lê, confere e valida o mapa?
+- Opções: (1) abrir o pacote selado, ler pelo GlintFx, conferir a assinatura sobre o mesmo objeto lido, validar e montar o POCO dele; (2) conferir antes de ler, sobre os bytes; (3) pedir ao GlintFx uma chamada que leia e confira.
+- Escolha: (1). O objeto conferido é o consumido, sem segunda leitura; o jogo só lê conteúdo assinado; o empacotador segue a mesma ordem e recusa mapa sem assinatura.
+- Por quê: a (2) é impossível porque a assinatura cobre elementos. Ler antes de conferir é aceito porque o envelope autentica os bytes antes da leitura.
+- Porta: mão dupla.
+- Custo de reverter: uma seção do contrato de mapa.
+- Decidiu: Caetano (CTO)
+- Fontes: https://moxie.org/2011/12/13/the-cryptographic-doom-principle.html, https://www.w3.org/TR/2010/WD-xmldsig-bestpractices-20100204, https://source.android.com/docs/security/apksigning/v2
+
+---
+
+
+### 2026-12-23 23:22 -0300 | Ajustes do save Hardcore depois da revisão de segurança | a ratificar
+- Pergunta: como fechar as lacunas de gravação e de registro de morte do save Hardcore?
+- Opções: aplicar as correções da revisão no ADR-029 e no modos-morte §2.3; deixar o desenho como estava.
+- Escolha: aplicar. Na gravação normal a seção vai antes da âncora; a marca que tira uma chance vai antes à âncora; âncora ausente deixa a seção incarregável.
+- Por quê: queda de energia não pode punir o jogador nem reviver run morta.
+- Porta: mão dupla (sem código).
+- Custo de reverter: três documentos.
+- Decidiu: orquestrador, sobre revisão do security-engineer (autopilot)
+
+---
+
+
+### 2026-12-24 00:16 -0300 | Decisões técnicas da primeira fatia de código da missão (T1 a T6) | a ratificar
+- Pergunta: o que dá para escrever agora do MA1 (quarto e investigação pelo scan), e com que escolhas técnicas?
+- Opções: começar só o mecanismo, com dados de teste neutros; esperar o desenho completo.
+- Escolha: começar o mecanismo (fatias 1 a 4) no ramo onda-8, sem merge. T1: o objeto é identificado pela chave de tipo, sem id de instância próprio. T2: a leitura é um comando; alcance fica para a tela e o mapa. T3: reler não duplica o registro. T4: testes comparam com operator==. T5: app/ fica vazio. T6: sem ramo nem worktree novos.
+- Por quê: o mecanismo não depende do GlintFx nem de cânone em aberto.
+- Porta: mão dupla (T1 se revê no MA4).
+- Custo de reverter: poucos arquivos novos em content/, domain/ e tests/.
+- Decidiu: Caetano (CTO)
+
+---
+
+
+### 2026-12-24 15:44 -0300 | Chaves de mapa: seis escolhas técnicas do CTO (a ratificar)
+- A montagem não tira nada do mapa selado.
+- Lista de áreas e esquema das chaves num arquivo só, somente leitura para o editor.
+- Código de área zero reservado como não definida.
+- Chave nova gw.art para a arte de cada objeto.
+- Obstáculo de navegação não pede nada do jogo além do GlintFx.
+- O validador recusa marca de anotação que deixaria chave do jogo fora da assinatura.
+- Decidiu: o CTO. Pesquisa abaixo das dez fontes pedidas.
+
+---
+
+
+### 2026-12-24 21:15 -0300 | Decisões técnicas do CTO | a ratificar
+- Decisões técnicas do CTO de 24/12/2026, a ratificar pelo líder: nenhuma decisão do líder foi tomada aqui.
+- C2 do `TODO.md`: a frase condicional sobre sequenciar workflows saiu; o item passa a rodar em workflow próprio, `.github/workflows/layers.yml`, com o veredito em `tools/ci/check_layers.py`.
+- Briefing do monitor: nenhum artefato novo.
+- Aviso em `docs/_processo/AUDIT-T1-NOMES.md` e na seção "Auditorias de lore resgatadas" de `docs/_processo/_INDEX.md`: os números de linha citados são da árvore do legado em 22/05/2026, nunca deste repositório; localizar o trecho pelo texto citado. Corpo não tocado.
+- O item C5d não entra nesta entrada: é decisão do líder de 22/12/2026.
+- Decidiu: a ratificar.
+
+---
+
+
+### 2026-12-24 23:40 -0300 | Juízes do cppcheck e do clang-tidy e conferência do OSV no grype | a ratificar
+- Bloco de leitura repetido entre os dois juízes: fica um em cada script. O trecho igual é curto, e o sentido dos códigos de saída difere entre as ferramentas; juntar mudaria o veredito de um portão. Reverter custa um commit nos scripts.
+- OSV no grype: o passo que imprime o estado do banco em `.github/workflows/cve.yml` passa a imprimir também `grype db providers`, sem reprovar. Se nenhum provedor vier do osv.dev nem casar com pacote das quatro imagens, o limite declarado fica, agora medido; se casar, o cabeçalho declara o coberto. Consultar o osv.dev direto exigiria ferramenta nova, que é decisão do líder.
+- Decidiu: Caetano (CTO), a ratificar pelo líder.
+
+---
+
+
+### 2026-12-25 00:05 -0300 | Sorteio compilado do GlintFx e a camada de regras | a ratificar
+- Ligar o framework nas regras não reprova a conferência das camadas, que julga só o que o compilador abre, nem o portão de dependências, que aceita o alvo do GlintFx em qualquer camada.
+- Quebra a exceção da lei das camadas, feita para um cabeçalho só com a biblioteca padrão e sem link: o cabeçalho compilado traria um segundo arquivo, gerado no build, e o teste das regras passaria a ligar o framework, com as bibliotecas de janela e vídeo, sem a trava do link.
+- Resposta ao GlintFx pelo bus: hoje nada quebra; pedimos só a lista exata dos arquivos que o cabeçalho abre e o alvo que as regras ligariam. Nada mudou em código, portão ou lei.
+- Ampliar a exceção e revisar o contrato das regras é decisão do líder; até lá, as regras não incluem nem ligam o GlintFx.
+- Decidiu: Caetano (CTO), a ratificar pelo líder.
+
+---
+
+
+### 2026-12-25 01:37 -0300 | Lista de provas dos sanitizadores (C31) | a ratificar
+- Pergunta: como tratar a lista de nomes de prova repetida entre o juiz e o registro dos testes? Revisa a entrada de 22/12/2026 23:20.
+- Opções: (1) arquivo único lido pelo juiz e conferido pelo CMake (2) manter a duplicação e declarar o limite (3) o juiz mantém a lista própria e exige que o conjunto de provas registradas bata com ela
+- Escolha: (3)
+- Por quê: a expectativa continua independente do código que ela julga, e esquecer qualquer um dos dois lugares reprova.
+- Porta: mão dupla
+- Custo de reverter: um commit em um arquivo
+- Decidiu: bigtech:caetano-cto
+- Fontes: https://cmake.org/cmake/help/latest/command/file.html, https://testing.googleblog.com/2019/12/testing-on-toilet-tests-too-dry-make.html
+
+---
+
+
+## Decisões e ordens do líder, registro datado
+
+As entradas abaixo são decisões e ordens do líder. Quando uma delas traz uma decisão técnica do C-level, o texto a marca "a ratificar".
+
+### 22/12/2026 20:56 -0300 | Ratificação do orçamento de conteúdo (D66), decisão das árvores de habilidade (D81), fechamento da auditoria de aging e levada dos 12 itens do INBOX | decidido pelo líder
+- Pergunta: como seguir com quatro frentes em 22/12/2026: o orçamento de conteúdo (D66, `docs/design/orcamento-de-conteudo.md`), as árvores de habilidade (D81, `docs/design/mecanicas/arvores-de-habilidade.md`), o fechamento dos itens da auditoria de aging e os 12 itens do INBOX do `TODO.md` marcados "precisa de decisão do líder".
+- Decisão: quatro respostas do líder, por AskUserQuestion, todas na opção recomendada.
+  - (1) D66: ratificadas as 7 colisões já resolvidas pelo C-level (1, 2, 3, 5, 10, 14 e 15) e a regra "plural sem número vale 2". O resto do orçamento (as 15 decisões do §9, os tetos e as 10 colisões pendentes) segue como proposta.
+  - (2) D81: aceitas as opções recomendadas (a) das dez decisões, incluindo os quatro nós de partida fora da sequência. Os valores seguem marcados //PLAYTEST. Os ajustes em outros documentos (`combat.md`, GW-13) esperam ratificação própria.
+  - (3) Fechamento como ✅ Concluído dos 8 itens da auditoria de aging (D70, D47, D87, A15, D92, C16, C17 e C20), só os que têm commit de entrega achado e CI verde nesse commit, conferidos por agente. Nenhum item que espere ratificação do líder entra no fechamento.
+  - (4) INBOX: os 12 itens "precisa de decisão do líder" serão levados um a um, em lotes de até 4 perguntas, com a recomendação do C-level primeiro.
+- Por quê: o líder escolheu a opção recomendada em cada pergunta, o que dá à rodada o caminho que o C-level já tinha proposto e evita decidir de novo o que já estava em revisão.
+- Porta: mão dupla, porque tudo é texto de design e status de tabela, revisável e reversível.
+- Custo de reverter: baixo. Desfazer, por string, as marcas de ratificação dos documentos de design e voltar os status na tabela do `TODO.md`, pela skill `/bigtech:tab_pendencias`.
+- Decidiu: o líder, por AskUserQuestion.
+- Fontes: sem URL, decisão interna do projeto. Consultar `docs/design/orcamento-de-conteudo.md` (§10), `docs/design/mecanicas/arvores-de-habilidade.md` (§11) e o relatório `aging-verificacao-20261222.md`.
+
+### 22/12/2026 20:58 -0300 | Quatro itens do INBOX do TODO.md: idioma dos scripts de ferramenta, comentários do layers.yml, nota de mapeamento dos rótulos A0 a A4 e ratificação do pin de ações de terceiros (C12) | decidido pelo líder
+- Pergunta: como resolver os quatro itens do INBOX do `TODO.md` que aguardavam decisão do líder: (1) o idioma dos scripts de ferramenta frente à GW-22, (2) o comentário em português do `layers.yml`, (3) o rótulo A0 a A4 dos seis commits de atomização e (4) a ratificação do pin das ações de terceiros por SHA de commit e do Dependabot mensal (C12).
+- Decisão: quatro respostas do líder, por AskUserQuestion, todas na opção recomendada.
+  - (1) Idioma dos scripts: a GW-22 ganha uma linha de exceção para os scripts de agosto de 2026, `commit_gate.py` e `lei_zero_guard.py`, que ficam em português. Todo script novo nasce em inglês. Esta é a única mudança de lei do conjunto, e o líder a autorizou nominalmente.
+  - (2) `layers.yml`: traduzir para inglês só os comentários, sem tocar nas chaves nem nos valores.
+  - (3) Rótulo A0 a A4 dos commits de atomização (43be12f, 08c97dd, 2b3255f, 9f2de25, ad2c2ba e 9b2ca70): nota de mapeamento no `TODO.md`. Nada publicado é emendado. As fatias futuras usam outro prefixo.
+  - (4) C12: ratificado pelo líder o pin das ações de terceiros por SHA de commit e o Dependabot mensal (commit bd01b18, decisão do CISO de 20/11/2026).
+- Por quê: o líder escolheu a opção recomendada em cada pergunta. A exceção da GW-22 registra por escrito o que já existia desde agosto, sem reescrever scripts publicados. A nota de mapeamento resolve a colisão de rótulos sem reescrever commits publicados.
+- Porta: mão dupla nos itens 2 e 3, porque são texto e comentário, revisáveis e reversíveis. O item 1 muda uma lei do projeto, por isso o líder a autorizou nominalmente. O item 4 é reversível por commit.
+- Custo de reverter: baixo. Desfazer a linha de exceção na GW-22, restaurar os comentários originais do `layers.yml`, remover a nota de mapeamento do `TODO.md` e reverter o commit de ratificação do C12.
+- Decidiu: o líder, por AskUserQuestion.
+- Fontes: sem URL, decisão interna do projeto. Consultar `GODS_LAWS.md` (GW-22), `TODO.md` (seção INBOX), `.github/dependabot.yml` e o `layers.yml` do projeto.
+
+### 22/12/2026 21:10 -0300 | INBOX do TODO.md: papel de embrulho do item de cura, contagem de gerações da linhagem de cronistas, reanimação de inimigos e revelação das áreas secretas | decidido pelo líder
+- Pergunta: como resolver os quatro itens do INBOX do `TODO.md` que aguardavam decisão do líder: (1) onde mora o papel de embrulho do item de cura, que não cabe em nenhum catálogo com contagem fechada; (2) qual convenção vale para contar as gerações da linhagem de cronistas, já que quatro documentos contam a partir da ancestral e outros a incluem; (3) como tratar a proposta de reanimação de inimigos sem teto frente à regra de agosto; (4) como revelar as duas áreas secretas que mostravam vários pontos de uma vez.
+- Decisão: quatro respostas do líder, por AskUserQuestion, em 22/12/2026. Os números dos itens são os do `TODO.md` antes da limpeza.
+  - (1) Papel de embrulho: catálogo próprio pequeno de materiais de apoio. As contagens de 8 ingredientes de comida (canon do Gus Dragon), de 18 poções e dos materiais da bateria não mudam. Função do papel, nas palavras do líder: "Ele serve para embrulhar coisas compradas já que não há sacolas plásticas. E ainda evita que os vazamentos de bateria escorram, absorvendo as substâncias tóxicas". Correção ao INBOX: a fonte da bateria (`docs/design/mecanicas/cartas-hardware-pirataria-energia.md`, linhas 582 e 600) diz três materiais sólidos (zinco, cobre e grafite) mais dois insumos líquidos, não quatro materiais.
+  - (2) Gerações da linhagem de cronistas: contar a partir da ancestral. A ancestral é a geração zero e não entra na contagem. A convenção é escrita uma única vez; só o caso que diverge muda, sem renumeração em cascata e sem tocar o inventário protegido.
+  - (3) Reanimação de inimigos: teto de 2 reanimações por inimigo que reanima (número da sequência Fibonacci, marcado //PLAYTEST para validação em playtest). A marca do status `SigKill` só vale depois de um turno completo, e não logo após a primeira queda. Reverter esta decisão muda a regra de combate e o texto de três documentos.
+  - (4) Áreas secretas das vielas e da Orla: usam só a revelação ao entrar no alcance do aparelho (Óculos Táticos e Matriz Ortodôntica), sem câmera elevada e sem sistema novo. Já aplicado em `docs/design/dungeons/areas-secretas/04-periferia-vielas.md` e `docs/design/dungeons/areas-secretas/08-orla-recursiva.md`, pelos commits bc52f3e e e5bf9bc. O canon não tem revelação de mapa por ponto elevado.
+- Por quê: (1) o papel tem função de jogo (embrulhar compras e absorver vazamentos de bateria), e um catálogo próprio evita forçar contagens fechadas que já são canon; (2) uma convenção única, escrita uma vez, evita divergência sem renumerar; (3) o teto de 2 reanimações impede o inimigo infinito pela regra de agosto, e a marca só após um turno completo impede que marcar logo após a primeira queda vire jogada sempre dominante; (4) o alcance do aparelho é mecânica existente, e a revelação por ponto elevado não existe no jogo.
+- Porta: mão dupla nos itens 1, 2 e 4, porque são texto de design, revisável e reversível. O item 3 é de mão única parcial: muda regra de combate e texto de três documentos, e reverter exige nova decisão do líder.
+- Custo de reverter: baixo nos itens 1, 2 e 4. Desfazer o catálogo próprio do papel, reescrever a convenção de gerações em um único trecho ou reverter os commits bc52f3e e e5bf9bc. Médio no item 3: voltar à reanimação ilimitada muda regra de combate e o texto de três documentos, e exige nova decisão do líder.
+- Decidiu: o líder, em AskUserQuestion. No item 3, a primeira resposta foi o teto de 2 reanimações, e a reconfirmação do líder, em 22/12/2026, manteve essa escolha ("Em reanimacao eu escolhi teto de 2!!!").
+- Fontes: `TODO.md` (seção INBOX); `docs/design/mecanicas/cartas-technomagik.md` (linha 255); `docs/design/mecanicas/cartas-hardware-pirataria-energia.md` (linhas 582 e 600); `docs/design/dungeons/areas-secretas/04-periferia-vielas.md`; `docs/design/dungeons/areas-secretas/08-orla-recursiva.md`. Sem URL, decisão interna do projeto.
+
+### 22/12/2026 21:44 -0300 | Respostas do líder sobre o Gödel, a corrupção do pântano, o EE-18 e a cronista terminal | decidido pelo líder
+- Pergunta: quatro perguntas feitas ao líder por AskUserQuestion, cada uma com a recomendação do C-level na primeira opção: (1) o papel do Gödel (carta Sentença Indecidível) no Pântano de Markov, agora que o teto de 2 reanimações faz o zumbi-elite cair por dano; (2) quem chefia a corrupção do Pântano de Markov; (3) se o NPC do Token-de-Coragem (EE-18), que aparece no ponto de save e no hospital, perde o hospital da fala; (4) se "Verônica Atelaiá" vira nome de título da cronista terminal.
+- Decisão: quatro respostas do líder, uma por item.
+  - (1) Gödel: resposta "Gödel mantém o papel". O que muda: o Gödel segue no Pântano de Markov, e para isso o zumbi-elite ganha imunidade ao SigKill e o efeito NullProof passa a valer também na aplicação de status. A aplicação de status é mudança de motor vizinha de combat.md §11 (GW-13), que só vale com parecer do CTO e ratificação própria do líder. Recomendação do C-level de produto (o Gödel perde o papel): NÃO seguida. Decidiu: o líder, em AskUserQuestion. Custo de reverter: médio depois de implementado.
+  - (2) Corrupção do Pântano de Markov: resposta "Uma criatura já catalogada". O que muda: quem chefia a corrupção é uma criatura já catalogada; a espécie será escolhida por C-level e o líder aprova o nome. Recomendação do C-level ("nenhuma criatura nova"): NÃO seguida. Decidiu: o líder, em AskUserQuestion. Custo de reverter: baixo enquanto a espécie não estiver em texto de canon; médio depois disso.
+  - (3) EE-18: resposta "Tirar o hospital (Recomendado)". O que muda: o NPC do Token-de-Coragem aparece só no ponto de save da cena, e a fala deixa de citar o hospital. Muda o texto de lore do corpus e mantém a leitura do corte C-06. Recomendação do C-level: seguida. Decidiu: o líder, em AskUserQuestion. Custo de reverter: baixo, porque é texto de lore, sem código.
+  - (4) Cronista terminal: resposta "Sim, Verônica Atelaiá (Recomendado)". O que muda: "Verônica Atelaiá" passa a ser o nome de título da cronista terminal; muda a linha 76 do `CHARS.md`; e o anonimato de 01/09/2026 é reinterpretado como nome de título. A decisão de anonimato de 01/09/2026, que consta no `CHARS.md` (linha 232), é superada por esta. Recomendação do C-level: seguida. Decidiu: o líder, em AskUserQuestion. Custo de reverter: baixo no texto, mas a reversão exige o líder, porque o `CHARS.md` é inventário imutável sem a sua aprovação.
+- Por quê: o líder escolheu a resposta que deu ao Gödel e à corrupção do pântano contra a recomendação do C-level, e aceitou a recomendação nos itens do EE-18 e da cronista terminal. A decisão do item 1 foi a que mais custa, por ser mudança de motor, e por isso fica como pendência de parecer do CTO e de ratificação do líder.
+- Porta: mão dupla nos itens 2, 3 e 4, porque são texto de canon e de lore, revisáveis. Mão única no item 1 enquanto não houver parecer do CTO e ratificação própria do líder, porque muda o motor de combate.
+- Fontes: sem URL, decisão interna do projeto. Consultar `CHARS.md` (linha 76), `CHARS.md` (linha 232, decisão de anonimato de 01/09/2026) e `combat.md` §11 (GW-13).
+
+### 22/12/2026 22:10 -0300 | Respostas do líder sobre o chefe da corrupção do pântano e a ratificação do desenho do Gödel | decidido pelo líder
+- Pergunta: duas rodadas de perguntas ao líder por AskUserQuestion, com a recomendação do C-level na primeira opção e uma pergunta por item. Rodada 1: qual criatura já catalogada chefia a corrupção do Pântano de Markov (continuação do item 2 da entrada de 22/12/2026 21:44); opções: Coruja-Mandelbrot (recomendada pelo C-level de produto), Fungo-Recursivo Patogênico e Anomalia Glitch. Rodada 2: ratificação, em quatro perguntas, do desenho de motor proposto pelo CTO para sustentar o "Gödel mantém o papel" (continuação do item 1 da mesma entrada).
+- Decisão: cinco respostas do líder, todas na opção recomendada pelo C-level.
+  - Rodada 1, chefe da corrupção: resposta "Coruja-Mandelbrot (Recomendado)". A causa canônica segue sendo o saque da Atelaiá em -3: uma coruja da Catedral Submersa foi a primeira criatura que o loop prendeu, no estado recursiva infinita, e é dela que a corrupção se espalha. Na Orla, a mesma espécie segue sendo o sinal de Selve sob controle. A Coruja-Mandelbrot é o zumbi-elite do Pântano.
+  - Rodada 2, (1) forma da imunidade do elite: resposta "Só status Sônico (Recomendado)". O elite é imune só à aplicação de status Sônico do tipo debuff, com dano neutro. Não toca `combat.md` §11 nem §16.
+  - Rodada 2, (2) extensão do NullProof: resposta "Sim, uma carga por alvo (Recomendado)". O NullProof do Gödel passa a furar também o portão de aplicação de status: uma carga fura um alvo e cobre dano e status no mesmo golpe. Isso edita o canon de `combat.md` §9 e §17, com ratificação expressa do líder.
+  - Rodada 2, (3) Fibortorrinco: resposta "Sim, uma vez por batalha (Recomendado)". O Gödel também fura a imunidade total a status do Fibortorrinco, uma vez por batalha.
+  - Rodada 2, (4) elite: resposta "Variante, no máximo 1 por encontro (Recomendado)". O elite é variante dentro da linha da Coruja-Mandelbrot no Bestiário, sem espécie nova; o teto de 82 se mantém; no máximo 1 elite por encontro.
+- Efeito sobre a entrada de 22/12/2026 21:44: esta entrada a complementa sem reescrevê-la. Ratifica o item 1 daquela entrada (parecer do CTO e ratificação do líder, antes pendentes) e escolhe a criatura do item 2 (aquela entrada dizia que o C-level escolheria a espécie e o líder aprovaria o nome).
+- Por quê: o líder aceitou as recomendações do C-level. Com o teto de 2 reanimações, o Gödel mais o SigKill vira o único atalho contra o elite, sem ser obrigatório: sem ele, são três barras cheias.
+- Porta: mão dupla enquanto só existe documento. Vira mão única depois do primeiro save de jogador, porque o id do elite nunca se remove do catálogo (ADR-028).
+- Custo de reverter: baixo enquanto só existe documento, cerca de seis parágrafos em cinco documentos. Depois do primeiro save de jogador, o id do elite não sai mais do catálogo (ADR-028).
+- Decidiu: o líder, por AskUserQuestion, em 22/12/2026.
+- Fontes: sem URL, decisão interna do projeto. Consultar `docs/narrative/environments/02-selve-sombria.md` (§11), `docs/design/mecanicas/cartas-technomagik.md` (§5.7), `docs/design/mecanicas/combat.md` (§9 e §17) e `docs/narrative/diary/entries-fichas-bestiary.md` (§5.2 e §5.5).
+
+### 22/12/2026 23:00 -0300 | Critério para decidir incongruências do canon | ordem do líder
+- Data: 22/12/2026 23:00 -0300
+- Verbatim: "[…] pelo melhor plot twist, mais mistério e diversão. Nunca pelo mais simples!"
+- Regra: a incongruência de canon se resolve pela saída de melhor plot twist, mais mistério e mais diversão. A saída mais simples, de só trocar um número ou um nome para os textos baterem, não é critério.
+- Decidiu: líder
+
+### 22/12/2026 23:01 -0300 | Quem decide o quê nas incongruências: Gus, Pyotor e Yakov são do líder | ordem do líder
+- Data: 22/12/2026 23:01 -0300
+- Verbatim: "[…] Tudo que envolva Gus, Pyotor e Yakov me pergunte diretamente!"
+- Regra: tudo que envolva Gus, Pyotor ou Yakov vai direto ao líder, sem decisão de C-level.
+- Decidiu: líder
+
+### 22/12/2026 23:19 -0300 | Unha do Fibortorrinco: a explicação por Zeckendorf vira mistério | decisão do líder
+- Data: 22/12/2026 23:19 -0300
+- Pergunta: A nota diz que o teorema de Zeckendorf explica por que 144 unhas rendem 2 gotas e 72 não rendem nada, e o teorema não gera essa receita. O que fazer?
+- Verbatim (opção escolhida no AskUserQuestion): "Virar mistério (Recomendado)"
+- Regra: Os números ficam. Os cronistas acreditam que o teorema explica a receita e o jogo nunca confirma.
+- Decidiu: líder
+
+### 22/12/2026 23:19 -0300 | Família Vance: sete gerações contra oito nomes vira segredo de família | decisão do líder
+- Data: 22/12/2026 23:19 -0300
+- Pergunta: O capítulo do livro diz "sete gerações" dez vezes, e a lista com nomes e o glossário têm oito. Qual vale?
+- Verbatim (opção escolhida no AskUserQuestion): "Segredo de família (Recomendado)"
+- Regra: A família conta sete de propósito porque esconde um dos oito nomes, e o jogador descobre qual. A aplicação no livro cabe à sessão do livro, avisada pelo bus.
+- Decidiu: líder
+
+### 22/12/2026 23:21 -0300 | O leitor correto de Verônica Atelaiá é o Gus | decisão do líder
+- Data: 22/12/2026 23:21 -0300
+- Pergunta: Verônica escreve para "o leitor correto que ainda não nasceu", e três contas dela não fecham de propósito. Quem é esse leitor?
+- Verbatim (opção escolhida no AskUserQuestion): "O Gus (Recomendado)"
+- Regra: O leitor correto é o Gus. As contas que não fecham são a chave que só ele lê, porque ele conta como a Selve conta.
+- Decidiu: líder
+
+### 22/12/2026 23:21 -0300 | Cronista contemporânea: o título de Verônica está fora do sangue | decisão do líder
+- Data: 22/12/2026 23:21 -0300
+- Pergunta: A timeline chama a 5ª geração de Atelaiá de "cronista contemporânea (identidade reservada)", e o CHARS.md diz que essa 5ª geração é Cassandra. Como as duas coisas cabem juntas?
+- Verbatim (opção escolhida no AskUserQuestion): "Título fora do sangue (Recomendado)"
+- Regra: Cassandra é a 5ª geração. O título de Verônica está hoje com uma cronista terminal, de identidade reservada, que não é da linha, e volta à linha com Cassandra.
+- Decidiu: líder
+
+### 22/12/2026 23:21 -0300 | Catedral do Vento Sereno volta como saque fantasma | decisão do líder
+- Data: 22/12/2026 23:21 -0300
+- Pergunta: O nome "Catedral do Vento Sereno" foi trocado por Atelaiá. Ele volta como pista?
+- Verbatim (opção escolhida no AskUserQuestion): "Saque fantasma (Recomendado)"
+- Regra: Só as placas de inventário da Sterling citam o saque dessa catedral, que a Ordem não conhece. O texto não diz se é encobrimento ou se é a sexta.
+- Decidiu: líder
+
+### 22/12/2026 23:21 -0300 | São Camilo no documento selado: sede exilada | decisão do líder
+- Data: 22/12/2026 23:21 -0300
+- Pergunta: A Sterling saqueou São Camilo em -8, mas a ficha selada da Ordem Recursiva ainda a lista como catedral em uso ativo. Como reescrever?
+- Verbatim (opção escolhida no AskUserQuestion): "Sede exilada (Recomendado)"
+- Regra: O prédio foi saqueado e a sede da Ordem vive escondida num anexo no Núcleo, avisada a tempo por alguém que ninguém nomeia. A ficha selada se reescreve e o registro antigo que diz "ativa" sai.
+- Decidiu: líder
+
+### 22/12/2026 23:31 -0300 | Gitleaks: saem as 3 entradas sem commit da allowlist | decisão do líder
+- Data: 22/12/2026 23:31 -0300
+- Pergunta: O portão de segredo tem 6 exceções aprovadas em 12/10, e as 3 sem commit deixam passar um segredo novo escrito na mesma linha. Tiro essas 3?
+- Verbatim (opção escolhida no AskUserQuestion): "Tirar as 3 (Recomendado)"
+- Regra: A allowlist fica com as 3 entradas com commit, e o número declarado passa de 6 para 3 no mesmo commit.
+- Decidiu: líder
+
+### 22/12/2026 23:31 -0300 | LEI ZERO: a isenção passa a valer para três arquivos exatos | decisão do líder
+- Data: 22/12/2026 23:31 -0300
+- Pergunta: O portão da LEI ZERO deveria isentar só o arquivo que pede, e três arquivos pedem. Como fica?
+- Verbatim (opção escolhida no AskUserQuestion): "Isentar os três (Recomendado)"
+- Regra: Isenção por caminho exato do guarda, do teste dele e da lista de termos; o resto de tools/security/ passa a ser varrido.
+- Decidiu: líder
+
+### 22/12/2026 23:34 -0300 | O cordão de 89 nós do Gus e o da Mariana foram atados pela mesma mão | decisão do líder
+- Data: 22/12/2026 23:34 -0300
+- Pergunta: De onde vem o cordão do Gus e o que ele tem a ver com o da Mariana?
+- Verbatim (opção escolhida no AskUserQuestion): "A mesma mão (Recomendado)"
+- Regra: Os dois foram atados pela mesma pessoa, que dá o último nó ao contrário; o jogo não diz quem.
+- Decidiu: líder
+
+### 22/12/2026 23:34 -0300 | A aula da ligação à Gargi é de quando o Gus tinha sete anos | decisão do líder
+- Data: 22/12/2026 23:34 -0300
+- Pergunta: A nota "origem aula -7 anos" quer dizer que ele tinha sete anos de idade?
+- Verbatim (opção escolhida no AskUserQuestion): "Sim, aos sete (Recomendado)"
+- Regra: A linha passa a dizer "aos 7 anos".
+- Decidiu: líder
+
+### 22/12/2026 23:34 -0300 | A nota do Diário troca "Tao segundo" por "Tao Berisi segundo" | decisão do líder
+- Data: 22/12/2026 23:34 -0300
+- Pergunta: Posso trocar o nome na nota escrita na voz do Gus?
+- Verbatim (opção escolhida no AskUserQuestion): "Pode (Recomendado)"
+- Regra: Só o nome muda.
+- Decidiu: líder
+
+### 22/12/2026 23:34 -0300 | Belinor materna no glossário é engano proposital | decisão do líder
+- Data: 22/12/2026 23:34 -0300
+- Pergunta: O glossário diz avó materna e o CHARS.md diz paterna. Qual vale?
+- Verbatim (opção escolhida no AskUserQuestion): "Erro é pista (Recomendado)"
+- Regra: O CHARS.md fica; o glossário mantém "materna" como engano de quem escreveu, ligado ao nome que a família esconde.
+- Decidiu: líder
+
+### 22/12/2026 23:34 -0300 | A sinopse se alinha à timeline em três pontos | decisão do líder
+- Data: 22/12/2026 23:34 -0300
+- Pergunta: Posso atualizar datas das duas Eras, a ordem das aquisições da Sterling e a idade da Iara?
+- Verbatim (opção escolhida no AskUserQuestion): "Atualizar as três (Recomendado)"
+- Regra: Aplicar O-1, O-2 e O-3 da folha 21.
+- Decidiu: líder
+
+### 22/12/2026 23:34 -0300 | CHARS.md completa o nome do Padrinho Tiago Sevroski | decisão do líder
+- Data: 22/12/2026 23:34 -0300
+- Pergunta: Posso completar o nome no CHARS.md?
+- Verbatim (opção escolhida no AskUserQuestion): "Completar (Recomendado)"
+- Regra: A linha do CHARS.md ganha o sobrenome.
+- Decidiu: líder
+
+### 22/12/2026 23:35 -0300 | O Finalizador do Dante descarrega os disparos que restavam na torre | decisão do líder
+- Data: 22/12/2026 23:35 -0300
+- Pergunta: Como o Finalizador do Dante cobra a torre?
+- Verbatim (opção escolhida no AskUserQuestion): "Descarga (Recomendado)"
+- Regra: a torre dispara de uma vez os disparos restantes; o §11 do combate não muda.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | Talita e Vesperina: -724 é o nascimento de nome | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Nome novo (Recomendado)"
+- Regra: As duas entraram com nomes novos em -724; a idade real fica em segredo.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | As duas linhas de Vesperina a Pyotor e Yakov valem | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Os dois (Recomendado)"
+- Regra: Uma é a linha do nome, outra a do sangue.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | A vida de Próspero atravessa o Êxodo | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Atravessa (Recomendado)"
+- Regra: As datas tardias contam a vida sob o nome novo.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | Próspera XI está viva no presente do jogo | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Viva hoje (Recomendado)"
+- Regra: Nenhum texto muda.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | O "século" dos textos antigos é unidade litúrgica | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Século litúrgico (Recomendado)"
+- Regra: Quem lê como anos erra.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | Helíaco é nome de cargo, e o cargo cega | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Cargo que cega (Recomendado)"
+- Regra: Houve três portadores.
+- Decidiu: líder
+
+### 22/12/2026 23:40 -0300 | CHARS.md e PLACES.md ganham as seis notas da folha 22 | decisão do líder
+- Data: 22/12/2026 23:40 -0300
+- Verbatim (opção escolhida no AskUserQuestion): "Acrescentar as seis (Recomendado)"
+- Regra: CHARS:197, :175/:222/:69, :172/:173, :164 e PLACES:40 e :39.
+- Decidiu: líder
+
+---
+
+
 ### 2026-12-23 07:12 -0300 | Quatro decisões do líder
 - Trecho de `cosmologia-formal-deep.md` que expunha no arquivo público matéria tratada como secreta: **tirar do público**.
 - `era-2-boom-tecnico.md`, documento selado: **aprovadas as ordens da folha 32** como escritas; as que tocam o Gus ou os Vance são perguntadas à parte.
@@ -2919,7 +3026,6 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 
 ### 2026-12-23 11:12 -0300 | Torre do Dante como personagem, T1 a T4
 - T1: a torre tem **vida e 3 tiros**; sai no que acabar primeiro.
-- T2: **13 de vida** nas duas torres.
 - T3: **defesa 5**.
 - T4: **velocidade 8**.
 - Tudo como ponto de partida PLAYTEST. Decidiu: o líder.
@@ -3094,7 +3200,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 12:02 -0300 | Revisão da economia, itens 5 a 8
 - 5: a dificuldade mexe em **um botão de dinheiro só**, o limite de vitórias pagas; bateria e prêmio grande iguais em todos os modos; nenhuma vantagem de conhecimento pede mais vitórias do que o modo conta.
 - 6: o limite vale **só para encontro repetível**; luta marcada no mapa sempre paga; prêmio de elite 34, mini-chefe 55, chefe pelo marco da história.
-- 7: a explosão continua em todos os vivos dos dois lados; a **vida da torre sobe de 13 para 21**.
+- 7: a explosão continua em todos os vivos dos dois lados; a **vida da torre é 21**.
 - 8: achado é **sempre objeto para vender**; 13 a 34 vira preço de venda dos pequenos; os grandes de masmorra valem 55, 89 e 144, preço igual em qualquer loja.
 - Decidiu: o líder.
 
@@ -3123,8 +3229,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 
 ### 2026-12-23 12:09 -0300 | Revisão da história, pontos 1 a 4
 - 1: **virada**: Sterling cai na Cúpula, revela-se que o Patch-Zero o restaurou, a arena vira floresta e a última luta é contra o Patch-Zero, com os cinco.
-- 4: o jogo é **a partir de 12 anos**.
-- 3: o Dante **morre fora de cena**, de forma estilizada, e a palavra "executar" sai.
+- 3: o Dante morre de forma estilizada, e a palavra "executar" sai.
 - 2: a Vitória do Dragão é ajustada e ecoa: o fogo sai quando o Gus decifra a fechadura, o grupo fica em cena, a expressão é de decisão; nos outros caminhos o dragão olha e não vem.
 - Decidiu: o líder.
 
@@ -3134,7 +3239,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 12:11 -0300 | Revisão da história, pontos 5 a 8
 - 5: o Brunus está sempre um passo à frente: rastros em cada região no segundo ato, o motivo revelado na masmorra final, reaparece no terceiro ato em todos os caminhos.
 - 6: o conhecimento abre os caminhos, o jogador escolhe, e o ouro exige resolver o padrão.
-- 7: o Dante em três camadas: parece vítima, depois cínico ("eu escolhi"), e só na Caverna se descobre a ameaça à mãe que ele escondia; o gesto final segue calado.
+- 7: o Dante em três camadas: parece vítima, depois cínico ("eu escolhi"), e só na Caverna se descobre a ameaça à mãe que ele escondia.
 - 8: na emboscada encenada uma peça do aparelho se quebra de propósito e o conserto pede os dedos do Dante; o alarme conta três recrutamentos depois da entrada dele.
 - Decidiu: o líder.
 
@@ -3163,7 +3268,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 1: o GlintFx passa a ser pedido a entregar **primeiro o gerador de sorteio**, na ordem sorteio, teclado, texto, mapa, telas, som, selo. Nada de gerador provisório.
 - 2: o plano de código é **recortado pela missão de abertura**, em fatias que atravessam as camadas; nenhuma trava ou ferramenta nova até a primeira luta passar nos testes (segurança e privacidade fora).
 - 3: uma **página de exceções** no alto dos manuais de código e de testes, citada em toda ordem de código.
-- 4: a proteção do save da versão 1.0 é **só a fase 1**; as fases 2 e 3 saem do plano. É emenda de lei (GW-25), dada pelo líder; a amarra do Hardcore à máquina fica.
+- 4: a amarra do Hardcore à máquina fica.
 - Decidiu: o líder.
 
 ---
@@ -3182,7 +3287,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 12:25 -0300 | Revisão técnica, pontos 7 a 9
 - 7: os mapas da primeira fatia **esperam o editor completo**, com janela.
 - 8: abrir já o mínimo de distribuição aos testadores: um arquivo compactado por sistema, sem instalador nem assinatura, pasta de save padrão e relato gravado ao fechar por defeito.
-- 9: o GlintFx vai **dentro do executável** do jogo (revoga a decisão de 25/08 de arquivo separado).
+- 9: o GlintFx vai **dentro do executável** do jogo.
 - 6: o líder perguntou quais imagens antes de decidir.
 - Decidiu: o líder.
 
@@ -3291,7 +3396,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - 12: sem falha total e pouca variação na primeira área.
 - 13: a confusão entre "mana" e "bateria" **fica como está**.
 - 14: perguntar ao Gus Dragon se o Cauã ganha uma segunda carta rápida.
-- 15: a dificuldade pode baixar a qualquer hora; o modo mais duro abre ao zerar em qualquer modo.
+- 15: a dificuldade pode baixar a qualquer hora.
 - 16: **só o fôlego**, um medidor, onde a fase pedir.
 - 17: esperar a conta do item 1 e levar ao Gus Dragon com as perguntas da torre.
 - Decidiu: o líder.
@@ -3313,7 +3418,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 
 
 ### 2026-12-23 13:02 -0300 | Conquistas, Steam e regras gerais
-- A Steam entra no jogo, e quem fala com ela é o **GlintFx** (a LEI ZERO fica inteira); pedido enviado pelo bus. A licença vai para a revisão jurídica.
+- A Steam entra no jogo. A licença vai para a revisão jurídica.
 - Regras gerais aprovadas: 2 (sem premiar gasto, dívida ou derrota), 3 (nenhuma impossível no modo sem pressa), 5 (história escondida), 6 (enigma escondido), 7 (nada se perde por uma fala).
 - Regras **não marcadas**: 1 (sem horas, dias ou repetição) e 4 (sem comparar jogadores).
 - Decidiu: o líder.
@@ -3360,10 +3465,10 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 
 
 ### 2026-12-23 14:42 -0300 | Jurídico, itens 1 a 4
-- Steam: **ponte separada** (programa fora do jogo e do GlintFx, só no pacote da loja); substitui o "via GlintFx" das 12h59.
+- Steam: **ponte separada** (programa fora do jogo e do GlintFx, só no pacote da loja).
 - Código de fora só entra com termo assinado; de menor, assinado pelo responsável.
 - Avisos públicos em duas partes, com chave para desligar o envio.
-- Classificação: **o jogo sobe para 14 anos** (substitui o "a partir de 12").
+- Classificação: **o jogo sobe para 14 anos**.
 - Decidiu: o líder.
 
 ---
@@ -3442,7 +3547,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ### 2026-12-23 15:08 -0300 | Regras da casa e idade 14
 - Emendar a lei das perguntas com a delegação aos diretores (texto mostrado e argumento contrário dado).
 - Antes da ratificação, só conserto simples vale (linha, contagem, ortografia); história, números, regras e leis esperam o líder. Entra na mesma emenda.
-- Morte do Dante volta para a cena, calada: câmera na mãe no tiro, ele entrega o cordão, sem ferida (substitui o "fora de cena" das 12h09; "executar" continua fora).
+- Morte do Dante volta para a cena: câmera na mãe no tiro, ele entrega o cordão, sem ferida.
 - Decidiu: o líder.
 - Página da loja: só abre quando a missão de abertura for aceita pelos três testadores, com capturas reais; marca antes. Decidiu: o líder.
 
@@ -3535,8 +3640,8 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 
 ### 2026-12-23 15:27 -0300 | Telas e controles, itens 15 a 18
 - Registro de luta com linha limpa.
-- 960x540 com múltiplo inteiro e opção de esticar.
-- Um mapa em duas camadas (substitui a regra de 14/07 de não haver mapa no Médio).
+- Múltiplo inteiro e opção de esticar.
+- Um mapa em duas camadas.
 - **Tudo à vista na tela ao andar, com opção de esconder** (contra a recomendada).
 - Decidiu: o líder.
 
@@ -3584,7 +3689,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 
 
 ### 2026-12-23 15:40 -0300 | Arte, itens 1, 2 e 7
-- Tamanho: o líder escolheu *"Tela 1920x1080"*; conflita com 960x540 (telas, item 16), a confirmar.
+- Tamanho: o líder escolheu *"Tela 1920x1080"*.
 - Modelo oficial: resposta *"Vou refazer vários"*.
 - Uma técnica só para todo o elenco; o Gus se destaca pela cor.
 - Decidiu: o líder.
@@ -3594,7 +3699,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 
 ### 2026-12-23 15:43 -0300 | Arte, itens 3 e 1 (confirmação)
 - Animação na escada enxuta.
-- Tela-base 1920x1080 (substitui o 960x540 das telas, item 16).
+- Tela-base 1920x1080.
 - Decidiu: o líder.
 
 ---
@@ -3983,7 +4088,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 
 ### 2026-12-23 18:45 -0300 | Proteção do save: as três camadas
 - Verbatim: "as 3, mas isso é funcao de glintfx".
-- Revoga o ponto 4 das 12:17 (só a fase 1). A emenda da GW-25 que tirava as fases 2 e 3 **não se aplica**; a lei fica como está.
+- A emenda da GW-25 que tirava as fases 2 e 3 **não se aplica**; a lei fica como está.
 - Pedido enviado ao GlintFx: o que ele oferece de cada camada e o que fica com o jogo.
 - A frase sobre conquista de loja como prêmio deixa de ser necessária.
 - Decidiu: o líder.
@@ -4213,53 +4318,6 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ---
 
 
-### 2026-12-23 22:35 -0300 | Save do perfil em seções seladas em separado | a ratificar
-- Pergunta: com um único `[hash16].gw.sv` por perfil, como manter as garantias do Hardcore (saves normais nunca tocados; só o slot Hardcore preso à máquina; apagamento por trechos sem apagar o perfil) e as linhas T1.1 e T1.2 do ADR-007?
-- Opções: (1) seções seladas em separado, uma por espaço de save, com índice selado, chave de máquina só no Hardcore e cadeia de backup por seção; (2) um selo único sobre o arquivo, que quebra as três garantias; (3) os seis slots normais num bloco e o Hardcore à parte, em que um byte podre perde os seis; (4) Hardcore em arquivo separado, o que só o líder pode escolher.
-- Escolha: (1). Cada seção é um envelope próprio, alinhado a 4 KiB, com perfil, slot, tipo e geração dentro do conteúdo selado; gravar um slot reescreve só a seção dele; a falha de uma seção não derruba o perfil; o apagamento do Hardcore age só na seção Hardcore dos exemplares, sem remover arquivo; a âncora fora do arquivo é por perfil; criptografia só do GlintFx. Ficam com o líder: onde ficam os 3 backups e se o destravamento do Hardcore vale por perfil ou por máquina.
-- Por quê: é a única opção que mantém as garantias com o arquivo único que o líder decidiu, sem enfraquecer proteção.
-- Porta: mão dupla até o primeiro save de jogador; depois, mão única.
-- Custo de reverter: hoje, reescrever o §2.3 de `modos-morte.md` e um ADR; depois, um migrador de formato.
-- Decidiu: Caetano (CTO)
-- Fontes: https://developers.google.com/tink/bind-ciphertext, https://developers.google.com/tink/aead, https://developers.meta.com/horizon/documentation/native/ps-save-game-best-practices/, https://learn.microsoft.com/windows/win32/api/winbase/nf-winbase-replacefilew
-
----
-
-
-### 2026-12-23 22:59 -0300 | Ordem de carga do mapa publicado com assinatura dentro do .gw.map | a ratificar
-- Pergunta: com a assinatura assimétrica dentro do `.gw.map`, sobre os elementos e não sobre os bytes, em que ordem o jogo abre, lê, confere e valida o mapa?
-- Opções: (1) abrir o pacote selado, ler pelo GlintFx, conferir a assinatura sobre o mesmo objeto lido, validar e montar o POCO dele; (2) conferir antes de ler, sobre os bytes; (3) pedir ao GlintFx uma chamada que leia e confira.
-- Escolha: (1). O objeto conferido é o consumido, sem segunda leitura; o jogo só lê conteúdo assinado; o empacotador segue a mesma ordem e recusa mapa sem assinatura.
-- Por quê: a (2) é impossível porque a assinatura cobre elementos. Ler antes de conferir é aceito porque o envelope autentica os bytes antes da leitura.
-- Porta: mão dupla.
-- Custo de reverter: uma seção do contrato de mapa.
-- Decidiu: Caetano (CTO)
-- Fontes: https://moxie.org/2011/12/13/the-cryptographic-doom-principle.html, https://www.w3.org/TR/2010/WD-xmldsig-bestpractices-20100204, https://source.android.com/docs/security/apksigning/v2
-
----
-
-
-### 2026-12-23 23:22 -0300 | Ajustes do save Hardcore depois da revisão de segurança | a ratificar
-- Pergunta: como fechar as lacunas de gravação e de registro de morte do save Hardcore?
-- Opções: aplicar as correções da revisão no ADR-029 e no modos-morte §2.3; deixar o desenho como estava.
-- Escolha: aplicar. Na gravação normal a seção vai antes da âncora; a marca que tira uma chance vai antes à âncora; âncora ausente deixa a seção incarregável.
-- Por quê: queda de energia não pode punir o jogador nem reviver run morta.
-- Porta: mão dupla (sem código).
-- Custo de reverter: três documentos.
-- Decidiu: orquestrador, sobre revisão do security-engineer (autopilot)
-
----
-
-
-### 2026-12-24 00:16 -0300 | Decisões técnicas da primeira fatia de código da missão (T1 a T6) | a ratificar
-- Pergunta: o que dá para escrever agora do MA1 (quarto e investigação pelo scan), e com que escolhas técnicas?
-- Opções: começar só o mecanismo, com dados de teste neutros; esperar o desenho completo.
-- Escolha: começar o mecanismo (fatias 1 a 4) no ramo onda-8, sem merge. T1: o objeto é identificado pela chave de tipo, sem id de instância próprio. T2: a leitura é um comando; alcance fica para a tela e o mapa. T3: reler não duplica o registro. T4: testes comparam com operator==. T5: app/ fica vazio. T6: sem ramo nem worktree novos.
-- Por quê: o mecanismo não depende do GlintFx nem de cânone em aberto.
-- Porta: mão dupla (T1 se revê no MA4).
-- Custo de reverter: poucos arquivos novos em content/, domain/ e tests/.
-- Decidiu: Caetano (CTO)
-
 ### 2026-12-24 07:25 -0300 | Respostas ao acordar: conquistas, catedrais, final e save
 - Níveis das 144 conquistas: 70 bronze, 34 prata, 34 ouro, 1 platina, 5 diamante.
 - Entram as 31 conquistas recomendadas.
@@ -4270,7 +4328,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - As cinco falas da morte do Dante, verbatim: "Colocar as falas na cena".
 - Final: a saída escolhida manda; a selagem acompanha.
 - Save: as 3 cópias em arquivos ao lado do principal.
-- Hardcore: destravado por perfil; abre só depois de terminar no Difícil (revê a resposta de 23/12 sobre qualquer dificuldade).
+- Hardcore: destravado por perfil; abre só depois de terminar no Difícil.
 - Perfil apagado e recriado com o mesmo nome não herda morte nem destravamento.
 - Decidiu: o líder.
 
@@ -4441,17 +4499,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Peça provisória em teste e demonstração: o jogo desenha o retângulo com cor e nome; a versão final recusa mapa que ainda a tenha.
 - Decidiu: o líder.
 
-### 2026-12-24 15:44 -0300 | Chaves de mapa: seis escolhas técnicas do CTO (a ratificar)
-- A montagem não tira nada do mapa selado.
-- Lista de áreas e esquema das chaves num arquivo só, somente leitura para o editor.
-- Código de área zero reservado como não definida.
-- Chave nova gw.art para a arte de cada objeto.
-- Obstáculo de navegação não pede nada do jogo além do GlintFx.
-- O validador recusa marca de anotação que deixaria chave do jogo fora da assinatura.
-- Decidiu: o CTO. Pesquisa abaixo das dez fontes pedidas.
-
 ### 2026-12-24 15:47 -0300 | Sorteio do GlintFx, agente à espera da resposta, decisões de 20/11 e montagem no Windows
-- O GlintFx entra já na primeira fatia de regras, só com o sorteio visível às regras, com a trava das camadas conferindo e a tela desligada. Isso revê a confirmação de 23/12 de que ele só entraria com a camada de tela.
+- O GlintFx entra já na primeira fatia de regras, só com o sorteio visível às regras, com a trava das camadas conferindo e a tela desligada.
 - O caso do agente que esperava ver a resposta do líder vira lição do projeto, sem mexer em lei.
 - Ratificou as cinco decisões técnicas do CTO de 20/11 ainda pendentes (itens 1, 2, 3, 8-D1 e 8-D3).
 - Windows: exceção provisória à ferramenta única de montagem; volta depois que a missão de abertura passar.
@@ -4464,16 +4513,16 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Terá uma fala curta de um personagem exaltado com o termo Estilhaçamento; ele aprova antes de entrar.
 - Decidiu: o líder.
 
-### 2026-12-24 15:52 -0300 | Ficha da Ordem, Caim e Abel, Gambito e vistas do Gus
+### 2026-12-24 15:52 -0300 | Ficha da Ordem, Caim e Abel, Gambito e ferramenta paga
 - Ficha secreta da Ordem: os cinco trechos ambíguos são o acervo que a Ordem salvou no anexo; a relojoaria do prédio vizinho segue funcionando.
-- Caim e Abel: a história de origem volta com a morte, contada de forma calada, como a do Dante. Revoga a regra de outubro de que aparecem sem morte.
+- Caim e Abel: a história de origem volta com a morte, contada de forma calada, como a do Dante.
 - Quebra-cabeça de prever patrulhas: a dificuldade segue o público de 14 anos; pode pedir mais passos, ajustados no teste com jogadores.
-- Gus parado: as vistas de costas e de lado são refeitas antes da demonstração pública. Gasto com ferramenta paga continua pedindo confirmação.
+- Gasto com ferramenta paga continua pedindo confirmação.
 - Decidiu: o líder.
 
 ### 2026-12-24 15:53 -0300 | Vistas do Gus parado: usar como estão
 - Verbatim: "Vista do gus: use como está".
-- As vistas de costas e de lado não são refeitas; a demonstração pública sai com elas como estão. Substitui a escolha de refazer antes da demonstração, registrada mais cedo no mesmo dia.
+- As vistas de costas e de lado não são refeitas; a demonstração pública sai com elas como estão.
 - Decidiu: o líder.
 
 ### 2026-12-24 15:54 -0300 | Imagens 3D são geradas pelo líder
@@ -4498,16 +4547,14 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Depois da cena, a presença é só pelos postos: o de Caim em uso, o de Abel parado, sem figura.
 - Decidiu: o líder.
 
-### 2026-12-24 16:45 -0300 | Baixar a dificuldade uma única vez, destrave preso ao computador e avisos
-- Verbatim: "opcao um. E não sobe mais. Só pode mudar a dificuldade uma vez, para baixo, perde as conquistas e depois não pode mudar para nenhuma outra dificuldade nem maior nem menor."
+### 2026-12-24 16:45 -0300 | Destrave preso ao computador e avisos
 - Avisos de dificuldade: um escritor propõe os textos novos, inclusive o de baixar, e o líder aprova.
 - O destravamento do Hardcore não acompanha o perfil para outro computador.
 - Quem começou no Difícil e baixou antes do fim não destrava o Hardcore.
-- A emenda do corte C-06 (baixar uma única vez) espera a confirmação do líder.
 - Decidiu: o líder.
 
 ### 2026-12-24 17:02 -0300 | Baixar quantas vezes quiser, e aviso do GlintFx sobre o mapa
-- A dificuldade pode ser baixada quantas vezes o jogador quiser, nunca subida. Substitui a frase digitada pouco antes de que só se poderia mudar uma vez. O corte C-06 fica como está.
+- A dificuldade pode ser baixada quantas vezes o jogador quiser, nunca subida. O corte C-06 fica como está.
 - Conquistas: o líder quer uma forma de não virar fábrica de medalhas; a forma ainda espera escolha.
 - Aviso do GlintFx (mensagem do bus de 24/12 16:58, com decisão do líder dada lá): o jogo só lê o mapa; rotas, inimigos vencidos e afins ficam no save; mapa com selo que não confere é recusado com aviso.
 - Decidiu: o líder.
@@ -4526,7 +4573,7 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 ### 2026-12-24 17:26 -0300 | Dificuldade mínima das conquistas de luta e textos de aviso
 - Conquistas de vencer luta grande pedem o Médio como dificuldade mínima do jogo salvo.
 - A de aprender a trocar as cartas da mão e a de variar o grupo pedem o Fácil.
-- Textos aprovados. Ao criar o jogo: "Depois, dá pra baixar a dificuldade, mas nunca subir. Se baixar, este save deixa de ganhar algumas conquistas." Ao baixar: "Baixar para [Fácil]? Depois não dá pra subir de novo. Este save deixa de ganhar as conquistas que pedem uma dificuldade maior. As de história e de coleta continuam. As que você já ganhou ficam no seu álbum." Botões Baixar e Cancelar, com o foco em Cancelar.
+- Textos aprovados. Ao baixar: "Baixar para [Fácil]? Depois não dá pra subir de novo. Este save deixa de ganhar as conquistas que pedem uma dificuldade maior. As de história e de coleta continuam. As que você já ganhou ficam no seu álbum." Botões Baixar e Cancelar, com o foco em Cancelar.
 - Ao sair do Difícil, o aviso diz também: "Este save também não vai mais destravar o Hardcore."
 - Decidiu: o líder.
 
@@ -4676,24 +4723,11 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 ---
 
 
-### 2026-12-24 21:15 -0300 | Decisões técnicas do CTO | a ratificar
-- Decisões técnicas do CTO de 24/12/2026, a ratificar pelo líder: nenhuma decisão do líder foi tomada aqui.
-- C2 do `TODO.md`: a frase condicional sobre sequenciar workflows saiu; o item passa a rodar em workflow próprio, `.github/workflows/layers.yml`, com o veredito em `tools/ci/check_layers.py`.
-- Briefing do monitor: nenhum artefato novo.
-- Aviso em `docs/_processo/AUDIT-T1-NOMES.md` e na seção "Auditorias de lore resgatadas" de `docs/_processo/_INDEX.md`: os números de linha citados são da árvore do legado em 22/05/2026, nunca deste repositório; localizar o trecho pelo texto citado. Corpo não tocado.
-- O item C5d não entra nesta entrada: é decisão do líder de 22/12/2026.
-- Decidiu: a ratificar.
-
-### 2026-12-24 23:24 -0300 | Citação de bestiário e a noite no apartamento do Dante
+### 2026-12-24 23:24 -0300 | Citação de bestiário e a noite do Gus
 - Antes de apagar a citação da seção de bestiário, a sessão do livro procura o assunto em outra seção: achando, a citação passa a apontar para ela; não achando, é apagada. Emenda a ordem de 24/12/2026 15:50.
-- A noite do Gus no apartamento do Dante passa para antes da Caverna, sem cordão e sem escolha; a escolha de perdoar ou rejeitar, com o cordão, fica logo depois da Caverna.
+- A noite do Gus passa para antes da Caverna, sem cordão e sem escolha; a escolha de perdoar ou rejeitar, com o cordão, fica logo depois da Caverna.
 - Tirar os PDFs de perfil do controle de versão, mantendo os arquivos no disco.
 - Decidiu: o líder.
-
-### 2026-12-24 23:40 -0300 | Juízes do cppcheck e do clang-tidy e conferência do OSV no grype | a ratificar
-- Bloco de leitura repetido entre os dois juízes: fica um em cada script. O trecho igual é curto, e o sentido dos códigos de saída difere entre as ferramentas; juntar mudaria o veredito de um portão. Reverter custa um commit nos scripts.
-- OSV no grype: o passo que imprime o estado do banco em `.github/workflows/cve.yml` passa a imprimir também `grype db providers`, sem reprovar. Se nenhum provedor vier do osv.dev nem casar com pacote das quatro imagens, o limite declarado fica, agora medido; se casar, o cabeçalho declara o coberto. Consultar o osv.dev direto exigiria ferramenta nova, que é decisão do líder.
-- Decidiu: Caetano (CTO), a ratificar pelo líder.
 
 ### 2026-12-25 00:05 -0300 | Natal: Cauã, Bento e o total do diário
 - Perda do Cauã: Calixto morre no ataque e quem sobrou da turma radical vai embora dos túneis, sem voltar.
@@ -4702,17 +4736,10 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Decidiu: o líder.
 
 ### 2026-12-25 00:20 -0300 | Natal: Almagre e duas conquistas
-- Almagre depois da revelação: três dias na Oficina Alencar e, se o Gus contar a notícia, depois ele some por uma semana (as duas coisas).
+- Almagre depois da revelação: se o Gus contar a notícia, depois ele some por uma semana.
 - A cena do Almagre antes da Caverna só acontece se o Gus contar a notícia.
 - As conquistas nº 101 e nº 136 (vencer uma luta qualquer) pedem no mínimo Fácil.
 - Decidiu: o líder.
-
-### 2026-12-25 00:05 -0300 | Sorteio compilado do GlintFx e a camada de regras | a ratificar
-- Ligar o framework nas regras não reprova a conferência das camadas, que julga só o que o compilador abre, nem o portão de dependências, que aceita o alvo do GlintFx em qualquer camada.
-- Quebra a exceção da lei das camadas, feita para um cabeçalho só com a biblioteca padrão e sem link: o cabeçalho compilado traria um segundo arquivo, gerado no build, e o teste das regras passaria a ligar o framework, com as bibliotecas de janela e vídeo, sem a trava do link.
-- Resposta ao GlintFx pelo bus: hoje nada quebra; pedimos só a lista exata dos arquivos que o cabeçalho abre e o alvo que as regras ligariam. Nada mudou em código, portão ou lei.
-- Ampliar a exceção e revisar o contrato das regras é decisão do líder; até lá, as regras não incluem nem ligam o GlintFx.
-- Decidiu: Caetano (CTO), a ratificar pelo líder.
 
 ### 2026-12-25 01:00 -0300 | Bancada, linhagem, catálogo e arena da Jaci
 - O Gus tem as duas bancadas: no quarto, uma mesa pequena para o software do Tavus-Drive e o teste de carta da abertura (a primeira fatia continua só no quarto); no subsolo do Edifício Vance, a bancada pesada herdada do pai, para hardware, sobre o tapete do alçapão. "Sem bancada em casa" vale como "sem bancada de gravar cartas em casa". O baralho se monta por menu nos pontos seguros.
@@ -4745,7 +4772,7 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 ### 2026-12-25 02:35 -0300 | Termos no conteúdo, varredura, oficina e a peça soldada
 - O portão de termos proibidos passa a conferir também o conteúdo que o commit acrescenta, indicando arquivo e linha sem mostrar a lista; os casos já existentes vão ao líder, um a um.
 - Depois das edições em andamento, uma varredura única das dúvidas de história, com um revisor opus lendo os arquivos por inteiro, inclusive a área cifrada e o livro.
-- Os três dias do Padim Almagre na Oficina Alencar acontecem sempre; só a semana de sumiço depende de o Gus contar a notícia.
+- A semana de sumiço do Padim Almagre depende de o Gus contar a notícia.
 - A peça do aparelho do Gus foi soldada pela Edilma, mãe do Dante.
 - Decidiu: o líder.
 
@@ -4759,24 +4786,14 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - O trecho da ficha de Bertoldo Platão, os três trechos do perfil de Newton e o parágrafo do conto de Pyotor Vance ficam como estão.
 - Decidiu: o líder.
 
-### 2026-12-25 01:37 -0300 | Lista de provas dos sanitizadores (C31) | a ratificar
-- Pergunta: como tratar a lista de nomes de prova repetida entre o juiz e o registro dos testes? Revisa a entrada de 22/12/2026 23:20.
-- Opções: (1) arquivo único lido pelo juiz e conferido pelo CMake (2) manter a duplicação e declarar o limite (3) o juiz mantém a lista própria e exige que o conjunto de provas registradas bata com ela
-- Escolha: (3)
-- Por quê: a expectativa continua independente do código que ela julga, e esquecer qualquer um dos dois lugares reprova.
-- Porta: mão dupla
-- Custo de reverter: um commit em um arquivo
-- Decidiu: bigtech:caetano-cto
-- Fontes: https://cmake.org/cmake/help/latest/command/file.html, https://testing.googleblog.com/2019/12/testing-on-toilet-tests-too-dry-make.html
-
 ### 2026-12-25 01:46 -0300 | Trechos marcados como segredo são reescritos
 - Todos os trechos publicados que o portão de termos marca como segredo do jogo são reescritos. Decidiu: o líder.
 - Pela autorização das 01:01: os dois documentos de mecânica cujo nome carrega o termo são renomeados sem ele, e o número e a referência da porta saem do documento público da sidequest. Opção recomendada, para o líder ver.
 
 ### 2026-12-25 02:49 -0300 | Recomendações de história aplicadas pela autorização das 01:01
-- A2: o Padim Almagre tem dois momentos. Se o Gus contar a traição, a cena é na casa dele, onde ele se cala, agradece e fecha a porta da oficina dos fundos. Em todos os ramos vêm os três dias na Oficina Alencar, com o diário do Dante e a fala única. Só se o Gus contar vem a semana de sumiço, pelo resto do Ato 3, com a volta no Retorno. A parte do inventário de personagens espera o líder.
+- A2: o Padim Almagre tem dois momentos. Se o Gus contar a traição, a cena é na casa dele, onde ele se cala, agradece e fecha a porta da oficina dos fundos. Só se o Gus contar vem a semana de sumiço, pelo resto do Ato 3, com a volta no Retorno. A parte do inventário de personagens espera o líder.
 - A3: em -2 o Calixto foi expulso e a fração dele foi reduzida, não destruída. Ele tem 15 anos no Ano 0, morre no ataque desse ano, e a chapa dele vai para a caixa do Cauã depois desse ataque. A parte do inventário de personagens espera o líder.
-- A5: o Ato 2 dura cerca de seis meses e meio; cada arco ocupa de 2 a 4 semanas, e o resto do tempo passa entre os arcos. A Festa da Compilação cai no fim do Ato 2, 21 dias antes do equinócio. A atividade do Dia do Tomo ficou como estava.
+- A5: cada arco ocupa de 2 a 4 semanas, e o resto do tempo passa entre os arcos. A Festa da Compilação cai no fim do Ato 2, 21 dias antes do equinócio. A atividade do Dia do Tomo ficou como estava.
 - A7: na Caverna, o jogo não mostra se o Vorto morre ou foge. As duas versões são leituras, não ramos, e o caderno azul e a medalha podem ser achados no nível Ouro de Knowledge sem confirmar nada.
 - A8: no ritual do Núcleo Kernbrot estão a Jaci, a Mariana, o Gus e a Linda, cada um no papel que os textos já dão, e o resto do grupo está lá sem papel.
 - A9: o texto do narrador que deixa ambígua a morte do Sterling é a própria palavra "deprecado" na tela, sem frase nova.
@@ -4796,23 +4813,23 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Correções mecânicas, que seguem decisões já tomadas: a Gargi instalou o aparelho do Gus; o nome Padim Tércio Almagre; a Beatriz na décima sexta estação; a Belinor como mãe do Pyotor, morta semanas depois da visita; dois encontros do canal 3 no Ato 2 e o terceiro na luta 1; os cenários de seis meses depois dos créditos em seção própria; oito passos na missão de abertura; na Knowledge, as quatro dificuldades, o Sterling caindo no fim da luta 1 e os tetos e ganhos em porcentagem do total; a arena da Jaci na Selve Sombria; o Seu Bertoldo que conhece o Gus e finge que não em público; e, sem o perdão, o dragão que olha e não vem. A linha do inventário de lugares espera o líder.
 - Decidiu: o líder, por aceitação antecipada.
 
-### 2026-12-25 03:26 -0300 | Duração do Ato 2: conta corrigida | decisão técnica, a ratificar
-- Regra: o Ato 2 dura cerca de seis meses e o Ato 3 cerca de três semanas. Vale sobre os "seis meses e meio" do item A5 da entrada das 02:49, porque as datas decididas pelo líder em 23/12 (21 de fevereiro ao equinócio de setembro) e a Festa 21 dias antes do equinócio não comportam mais que isso.
+### 2026-12-25 03:26 -0300 | Duração dos Atos 2 e 3 | decisão técnica, ratificada pelo líder às 05:56
+- Regra: o Ato 2 dura cerca de seis meses e o Ato 3 cerca de três semanas, porque as datas decididas pelo líder em 23/12 (21 de fevereiro ao equinócio de setembro) e a Festa 21 dias antes do equinócio não comportam mais que isso.
 - Reversível: sim, são dois valores em docs/narrative/timeline.md.
-- Decidiu: a thread principal, pela conta; o líder ratifica.
+- Decidiu: a thread principal, pela conta; o líder ratificou em 25/12/2026 05:56.
 
 ## 2026-12-25 05:56 -0300, quatro respostas do líder sobre as mudanças de história da madrugada
 
-- **Diário do Dante:** os três dias do Almagre na oficina, com o diário e a fala única, só acontecem quando o Gus conta a traição. Vale sobre o "em todos os ramos vêm os três dias" do item A2 da entrada das 02:49.
+- **Diário do Dante:** os três dias do Almagre na oficina, com o diário e a fala única, só acontecem quando o Gus conta a traição.
 - **Belinor:** fica como mãe do Pyotor, morta semanas depois da visita aos 8 anos.
 - **Duração:** ratificado o Ato 2 de cerca de seis meses e o Ato 3 de cerca de três semanas.
 - **Inventários:** o aceite das 01:01 vale para as edições pendentes de `CHARS.md` e `PLACES.md`, só no que já tinha sido aceito.
 
 ## 2026-12-25 06:39 -0300, mais quatro respostas do líder sobre a história
 
-- **Noite do Gus depois da revelação:** no apartamento da família Vance. A entrada de 24/12 23:24 que falava no apartamento do Dante fica superada nesse ponto, e os textos que dizem Vance ficam como estão.
+- **Noite do Gus depois da revelação:** no apartamento da família Vance. Os textos que dizem Vance ficam como estão.
 - **Cinco falas da morte do Dante:** procurar no histórico do repositório e mostrar o que for achado, sem escrever texto novo.
-- **Dia do Tomo:** a atividade jogável fica. Falta decidir como ela se encaixa, já que 14 de janeiro é antes do começo do jogo.
+- **Dia do Tomo:** a atividade jogável fica.
 - **Pyotor na Cúpula:** aparece, em visita discreta que só o grupo vê. A volta às claras segue em outubro, mostrada só no Retorno.
 
 ## 2026-12-25 07:04 -0300, respostas do líder sobre o Dia do Tomo e o Almagre quando o Gus cala
@@ -4874,3 +4891,19 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Diferença com o jogo anterior:** "Só o que ainda não foi decidido nos últimos 10 dias (olhe as datas! Sem estimar!)". Leitura aplicada: a diferença vira pergunta, salvo se o líder decidiu aquele ponto de 15/12/2026 a 25/12/2026; a data se lê no registro.
 - **Pontas soltas:** "Na tabela, mas vamos resolver nessa rodada".
 - **Revisão final:** "Antes de se tornar irreversível".
+
+## 2026-12-25 12:20 -0300, congelamento do cânone e três contradições da morte do Dante e das estações
+
+- **Congelamento:** por área. Quando a história de uma área entra no jogo, ela congela; para mudar, o pedido diz o que muda, por que agora e quanto custa não mudar, e o líder decide.
+- **"Sabendo que foi usado":** vale só para a morte na Caverna. Na captura e na redenção que falha, o engano continua intacto.
+- **Estações (verbatim):** "Não é no primeiro dia do mês que as estações mudam". As quatro mudam nos equinócios e solstícios, no hemisfério sul.
+- **Gus cala:** na reabertura pela Edilma, a placa e o nome da cooperativa voltam.
+
+## 2026-12-25 14:26 -0300, placa da oficina, Selagem, conto do Brunus e terceira peça
+
+- **Redenção que falha:** calando, a placa e o nome da cooperativa voltam também nesse caminho.
+- **Como a placa volta:** repintada em parte, a mesma repintura do caminho em que o Gus conta.
+- **Ouro com rejeição:** a frase de que o Almagre não volta à oficina e de que a Edilma acha a caixa de ferramentas com o nó dele vale só se o Gus contou.
+- **Selagem de -78:** termina em 30 de novembro.
+- **Conto do Brunus:** "toda primavera" passa a "todo fim de inverno", só essas palavras.
+- **Terceira peça:** "nível Ouro de Knowledge", não o final Ouro.
