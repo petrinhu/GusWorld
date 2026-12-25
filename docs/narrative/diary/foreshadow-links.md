@@ -65,7 +65,7 @@ Convenções de colunas:
 | F022 | DAN | Mestre Almagre acolheu Dante aos 9 (acredita genuinamente) | Ficha-Almagre + Manuscrito | F-NPC-15 + M-021 | n/a (ambient ato 2) | **Amarela** (Almagre payoff) | Ficha NPC ambient + Manuscrito curto pós-conversa Almagre. |
 | F023 | DAN | Hilário Murch Sênior (vizinho cético): "qualquer hora que precisar de segunda opinião" | Ficha-Murch | F-NPC-16 | Knowledge média | n/a | Ficha NPC ambient; sub-quest pós-reveal destrava bilhete adicional. |
 | F024 | DAN/PAT | Patch-Zero entry no Diário (~75%): "alguém perto de você não compila. interpretam por você." | Manuscrito (Patch-Zero invasion) | M-PZ-03 | n/a (auto-trigger 75%) | **Vermelha** + **Cinza-prateado** | **Plant central canal 1 Patch-Zero.** Entry corrompida, não-cursiva Gus, glitch fonte. Detalhe pleno [[entries-manuscrito-glossario]] §Patch-Zero invasions. |
-| F025 | DAN/E2 | Memorando interno FIR (doc 8 in-world): Vorto → Dante "protocolo 0xVR-23-K", payload em 3 ondas | Pickup | P-DOC08 | Sub-quest "Auditoria Cruzada" (F125) antes do clímax, ou pós-reveal (branching #5 ou Knowledge alta); no gate Ouro só conta pela F125 | **Vermelha** + **Azul** (gate Ouro, pela F125) | **Plant crítico Ouro.** No gate, conta como parte da F125. Espelha [[in-world-docs]] §Doc 8. |
+| F025 | DAN/E2 | Memorando interno FIR (doc 8 in-world): Vorto → Dante "protocolo 0xVR-23-K", payload em 3 ondas | Pickup | P-DOC08 | Sub-quest "Auditoria Cruzada" (F125) antes do clímax, ou pós-reveal (branching #5 ou Knowledge alta) | **Vermelha** + **Azul** (gate Ouro, pela F125) | **Plant crítico Ouro.** Espelha [[in-world-docs]] §Doc 8. |
 | F026 | DAN/STE | Funeral Salviano: Vorto apareceu e ofereceu "ensinar como funciona justiça" a Dante (5 anos e meio) | Ficha-Dante double-layer | F-DAN-09 (Memória formativa pós-reveal) | sub-quest Ouro (memória formativa revelada) | **Vermelha** + **Cinza-prateado** + **Azul** | **Plant crítico Ouro.** Ficha cresce pós-reveal com "Memórias formativas" subseção. |
 | F027 | DAN/STE | Aos 10 Dante encontrou Sterling pessoalmente em FIR, "seu pai era ruim no sentido técnico" | Ficha-Dante double-layer | F-DAN-09 (Memória formativa pós-reveal) | sub-quest Ouro | **Vermelha** + **Cinza-prateado** + **Azul** | **Plant crítico Ouro.** Cresce com F026: Dante aceitou olhando nos olhos do destruidor. |
 | F028 | DAN | "Dante olha o saudação Periferia 'tá no fio' mas ele sorri largo" (2ª passada) | Manuscrito | M-052 (2ª passada) | Knowledge alta | **Vermelha** | Entry sticky-note retroativa Knowledge alta: Gus relê M-029 e nota inconsistência. |
@@ -309,13 +309,13 @@ Lista exaustiva dos plants F### ligados a gates Bronze / Prata / Ouro. Entry afe
 
 | Plant | Entry afetada | Gate destravado | Cena ending impactada |
 |---|---|---|---|
-| F021 | P-OBJ-02 + MAP-06-07 (caixa zinco Galpão Cooperativo) | **Ouro** (gate: um dos plants colhidos antes da escolha da rota) | Conta no gate Ouro de [[knowledge-gates]] §4.3; cruzada com F074 destrava +3 Mecânico-meta. |
-| F025 | P-DOC08 (memorando FIR Vorto → Dante) | **Ouro** (Auditoria Cruzada, F125, antes do clímax, ou pós-reveal; no gate só conta pela F125) | Confirma documentalmente a operação rootkit. |
+| F021 | P-OBJ-02 + MAP-06-07 (caixa zinco Galpão Cooperativo) | **Ouro** (Knowledge alta + sub-quest cruzada) | Cruzada com F074 destrava +3 Mecânico-meta. |
+| F025 | P-DOC08 (memorando FIR Vorto → Dante) | **Ouro** (Auditoria Cruzada, F125, antes do clímax, ou pós-reveal) | Confirma documentalmente a operação rootkit. |
 | F057 | P-DOC11 (pichações Polis-Vermelha) | **Ouro** (branching arco Linda + posse docs 5, 7) | Bonus epilogue cena 3 (Cauã + Linda fundando oficina mista nos Dutos; eco F088). |
 | F063 | MAP-08-11 (Câmara Neo-Sylvania) | **Ouro** (replantio bonus epilogue) | Bonus epilogue cena 1 (vilarejo Pelicano Branco em festival; F101 pena recontextualizada; F102: primeiro nó de um cordão novo, dado pela Jaci). |
 | F064 | P-DOC15 (placa cripto-glífica Catedral-Mãe) | **Ouro** (branching arco Bento + Knowledge > 80% + decifragem) | Confirmação linhagem Neo-Sylvania → Verônica → Gus em climax Sterling Fase 2 (puzzle decodificação). |
-| F074 | P-OBJ-01 + MAP-06-07 + MAP-04-03 (caixa zinco Inácia Berenger) | **Ouro** (gate: um dos plants colhidos antes da escolha da rota) | Conta no gate Ouro de [[knowledge-gates]] §4.3; cruzada com F021 destrava +3 Mecânico-meta. |
-| F077 | P-DOC13 (bilhete final Davi → Inácia) | **Ouro** (Knowledge alta + sub-quest "favor pequeno"; um dos plants do gate, colhido antes da escolha da rota) | Reveal pleno wound Cauã; Davi recontextualizado como agente. Influencia bonus epilogue cena 3. |
+| F074 | P-OBJ-01 + MAP-06-07 + MAP-04-03 (caixa zinco Inácia Berenger) | **Ouro** (Knowledge alta, cross-ref) | Cruzada com F021 destrava +3 Mecânico-meta. |
+| F077 | P-DOC13 (bilhete final Davi → Inácia) | **Ouro** (Knowledge alta + sub-quest "favor pequeno") | Reveal pleno wound Cauã; Davi recontextualizado como agente. Influencia bonus epilogue cena 3. |
 | F084 | F-IAR-01 (origem Iara) | **Ouro** (sub-quest opcional Patrício Velô + Knowledge alta) | Revelação parcial: mãe biológica era operária Polis-Vermelha. Não destrava cena epilogue exclusiva mas alimenta densidade narrativa Ouro. |
 | F094 | P-OBJ-11 (caderno Lia) | **Ouro** (revelação parcial Sterling causa real -8) | Climax Sterling Fase 2 destrava dialogue extra (Jaci confronta Sterling com prova material da morte da mãe). |
 | F099 | M-060 + F-PAT-07 (Patch-Zero canal 3 climax) | **Ouro** (Knowledge alta + terceira opção destravada) | A negociação do fim da Fase 1 destrava o puzzle de compilação reversa na Fase 2 (rota oeste). Sem F099 + Knowledge alta, terceira opção não aparece. |
@@ -324,10 +324,10 @@ Lista exaustiva dos plants F### ligados a gates Bronze / Prata / Ouro. Entry afe
 | F104 | M-PZ-08 (Patch-Zero canal 1 pós-créditos) | **Universal** (toca em todos endings; intensidade varia) | Hook 2 pós-créditos. Bronze = pulsação intensa; Prata = moderada; Ouro = leve. |
 | F105 | M-EPI-HOOK3 (voz Dante ambígua) | **Universal** (pós-créditos) | Hook 3 pós-créditos. Pillar 4 contém ambiguidade. |
 | F115 | F-NPC-29 + M-040 (Vitória Marquês) | **Ouro** (sidequest opcional FIR dissensão) | Bonus epilogue cena adicional possível: FIR fragmentada após queda Sterling (cena curta texto/visual). |
-| F125 | M-049 + P-DOC08 (Auditoria Cruzada) | **Ouro** (gate: um dos plants colhidos antes da escolha da rota; destrava o doc 8, F025) | Influencia branching #5 (redenção forçada Dante): Knowledge alta + Auditoria Cruzada completa = mais opções climax Etapa 1. |
+| F125 | M-049 + P-DOC08 (Auditoria Cruzada) | **Ouro** (Knowledge alta; destrava o doc 8, F025) | Influencia branching #5 (redenção forçada Dante): Knowledge alta + Auditoria Cruzada completa = mais opções climax Etapa 1. |
 | F128 | M-EPI-04 (Beatriz Pólvora Escola Asmódico) | **Ouro exclusivo** (cena destravada apenas Ouro) | Bonus epilogue cena 4. Payoff F073 (aprendiz reversa) + F022 (Almagre recuperado em parte). |
 
-> **Sticky note azul:** os plants desta tabela ligados a gates de ending. Plants críticos Ouro: F021, F025, F057, F063, F064, F074, F077, F099, F125, F128. O gate Ouro de [[knowledge-gates]] §4.3 só conta os plants colhidos antes da escolha da rota na Selve Profunda e pede no mínimo três entre F021, F074, F077 e F125 (com o F025 dentro da F125). Quem perde dois deles fica fora da rota Ouro, mesmo com Knowledge total alta. Os outros plants críticos não barram o Ouro: o F099 destrava, já na rota Ouro, o quebra-cabeça da Fase 2, e o F057, o F063, o F064 e o F128 pagam cenas do clímax e do epílogo.
+> **Sticky note azul:** os plants desta tabela ligados a gates de ending. Plants críticos Ouro: F021, F025, F057, F063, F064, F074, F077, F099, F125, F128. Nenhum deles abre ou fecha uma saída, que só a porcentagem da Knowledge abre, com o padrão no Ouro ([[knowledge-gates]] §4; decisão do líder de 24/12/2026): o F099 destrava, já na rota Ouro, o quebra-cabeça da Fase 2, e o F057, o F063, o F064 e o F128 pagam cenas do clímax e do epílogo.
 
 ---
 
@@ -438,9 +438,9 @@ Cross-reference manual disponível → Knowledge Mecânico-meta +2 + sticky dour
 
 ### 8.3 Endings Ouro: gate crítico ressaltado
 
-Endings Ouro requer Knowledge total ≥ 75% AND todas 9 categorias ≥ 30 AND Magia ≥ 45 AND Mecânico-meta ≥ 15 AND mínimo 3 plants críticos colhidos antes da escolha da rota na Selve Profunda, entre: **F021, F074, F077, F125** (o F025 conta dentro da F125) ([[knowledge-gates]] §4.3).
+Endings Ouro requer Knowledge total ≥ 75% e o padrão resolvido pelo jogador, e nada mais: nenhuma categoria e nenhum plant entram nessa conta ([[knowledge-gates]] §4.3; decisão do líder de 24/12/2026).
 
-[[foreshadow-links]] §5 lista todos plants críticos Ouro com entry específica. Player que quer Ouro pode usar este doc como checklist operacional. Não é spoiler do plot, e sim exposição transparente do critério.
+[[foreshadow-links]] §5 lista todos plants críticos Ouro com entry específica.
 
 ---
 
@@ -480,4 +480,4 @@ Aplicáveis a foreshadow-link Diário:
 
 ---
 
-**Última revisão:** 2026-12-24: o F100 inclui o desenho no musgo, um por trilha, que é um dos cripto-glifos da Era 1 das rochas musgosas do Núcleo Kernbrot, nas pedras em que começam as trilhas e nas saídas da arena, sem pista do melhor final, pelas decisões do líder de 24/12/2026 sobre o sinal das saídas e os desenhos das trilhas (§2.10, §5), como no tracker mestre. Revisão anterior: 2026-05-16. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI). Toda alteração no tracker mestre [[foreshadowing]] **DEVE** refletir aqui; o doc é espelho operacional do Bloco I dentro do Diário Bloco H.
+**Última revisão:** 2026-12-24: o F100 inclui o desenho no musgo, um por trilha, que é um dos cripto-glifos da Era 1 das rochas musgosas do Núcleo Kernbrot, nas pedras em que começam as trilhas e nas saídas da arena, sem pista do melhor final, pelas decisões do líder de 24/12/2026 sobre o sinal das saídas e os desenhos das trilhas (§2.10, §5), como no tracker mestre; a saída do Ouro pede só os 75% e o padrão, sem categoria e sem plant, pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída (§2, §5, §8.3). Revisão anterior: 2026-05-16. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI). Toda alteração no tracker mestre [[foreshadowing]] **DEVE** refletir aqui; o doc é espelho operacional do Bloco I dentro do Diário Bloco H.

@@ -161,14 +161,14 @@ O Yaldabaoth, os arcontes, o Pleroma e a Barbelo ficam no jogo, amarrados à his
 
 ### Catedrais Neo-Sylvania (canon §2 deep-lore)
 
-Estrutura Era 1 (origem -950) com seis catedrais canônicas, das quais quatro funcionalmente ativas no presente. Cada catedral menor tem uma face na cidade e uma raiz na floresta, ligadas por baixo:
+Estrutura Era 1 (origem -950) com oito catedrais canônicas: as cinco conhecidas abaixo, a Catedral Submersa e duas perdidas; a Catedral-Mãe, origem delas, fica fora das oito. Cada catedral menor tem uma face na cidade e uma raiz na floresta, ligadas por baixo:
 
 - **São Camilo** (subroutine acústica): catedral menor ativa, sede primaz da Ordem Recursiva no presente.
 - **Quarta** (subroutine archive lítico, nome próprio perdido em inscrição parcial): sede informal Ordem.
 - **Quinta** (subroutine calendário, nome próprio perdido em inscrição parcial): sede informal Ordem.
 - **Atelaiá** (subroutine irrigação): saqueada por operação Sterling em -3.
 - **São Vargas** (subroutine sementeira): saqueada por operação Sterling em -3.
-- **Catedral-Mãe** (mainframe litúrgico, lacrada por dentro em -750; havia gente vivendo dentro dela, e os Vance são os que saíram): submersa, lendária (adjetivo comum, distinto do nome próprio **Era Lendária** — ver §1 e `docs/narrative/timeline.md`), possivelmente afundada. Cristal piezo pareado Boca-da-Funda preservado em câmara central (calibrado originalmente pelo Helíaco Vyr, Primeiro Cantor-de-Pedras Era 1).
+- **Catedral-Mãe** (mainframe litúrgico, lacrada por dentro em -750; havia gente vivendo dentro dela, e os Vance são os que saíram): fora das oito, é a origem delas, submersa em lugar desconhecido; lendária (adjetivo comum, distinto do nome próprio **Era Lendária** — ver §1 e `docs/narrative/timeline.md`), possivelmente afundada. Cristal piezo pareado Boca-da-Funda preservado em câmara central (calibrado originalmente pelo Helíaco Vyr, Primeiro Cantor-de-Pedras Era 1).
 
 ## §8. Famílias-Pilastra (axiologia binária)
 

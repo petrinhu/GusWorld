@@ -160,7 +160,7 @@ O critério de entrada é **permanência**, não tema: entra decisão que, se co
 | 12/09/2026 | recompensa do vitral das quatro cores | A recompensa é **dupla**: lore da Ordem Recursiva mais material de vidro-tech. O puzzle entra **dentro** de área secreta existente, sem criar área nova, então a contagem de 34 áreas e o par 21 mais 34 igual a 55 não se mexem. | - | `docs/design/dungeons/areas-secretas/catedrais-vitral-quatro-cores.md` |
 | 12/09/2026 | alcance da dependência do rádio do padre Landell | A dependência do rádio **não alcança o Helion Tusk**. Registrado como fato técnico de propagação; a caracterização da pessoa real que circulava em mensagem de commit fica fora do canon, por ordem do líder de 11/10/2026 (GW-16 e L-28). | - | `docs/design/mecanicas/radio-padre-landell.md` |
 | 11/10/2026 | piso de versão do CMake | O piso sobe para `cmake_minimum_required(VERSION 4.1)`, que é o que o GlintFx exige de quem o consome; as quatro entradas Linux atendem pelo próprio gerenciador de pacote e o job Windows da matriz instala CMake explicitamente | - | `docs/tech/adr/ADR-022-cmake-versao-minima-fixada.md` |
-| 11/10/2026 | momento de entrada do submódulo GlintFx | O submódulo entra na árvore **quando a camada `present/` nascer**, não na fundação de build; o mecanismo do `ADR-023` (submódulo git pinado em `framework/GlintFx`, linkado compartilhado) segue valendo integralmente, o que foi decidido aqui é o momento | - | `docs/tech/adr/ADR-023-glintfx-submodulo-git-pinado.md`; `docs/tech/adr/ADR-022-cmake-versao-minima-fixada.md` (seção do piso declarado antes de ser exercitado) |
+| 11/10/2026 | momento de entrada do submódulo GlintFx | O submódulo entra na árvore **quando a camada `present/` nascer**, não na fundação de build; o mecanismo do `ADR-023` (submódulo git pinado em `framework/GlintFx`, embutido no executável) segue valendo integralmente, o que foi decidido aqui é o momento | - | `docs/tech/adr/ADR-023-glintfx-submodulo-git-pinado.md`; `docs/tech/adr/ADR-022-cmake-versao-minima-fixada.md` (seção do piso declarado antes de ser exercitado) |
 | 11/10/2026 | imagens de container no espelho local | Autorizado baixar `ubuntu:latest` e `archlinux:latest` para a máquina do líder, para que o espelho local do CI (`C7`) alcance as quatro entradas Linux; `fedora:latest` e `cachyos/cachyos:latest` já estavam presentes (GW-28) | - | `TODO.md` itens `C4` e `C7` |
 | 11/10/2026 | o guard de TDD roda em container | O `test_command` do `.claude/tdd-guard.json` passa a invocar container, em vez de rodar `ctest` na sessão viva do líder, porque a GW-35 proíbe teste dinâmico fora de container; a troca é fatia à parte, não parte da fundação de build | - | `GODS_LAWS.md` §GW-35; `TODO.md` item `C8` e INBOX de 11/10/2026 |
 | 11/10/2026 | matriz de CI em `:latest` nos cinco alvos | Nenhum alvo da matriz fixa versão de imagem, inclusive o Fedora primário; o custo fica aceito de forma explícita (o CI pode ficar vermelho por atualização de distro, não só por mudança de código) | - | `GODS_LAWS.md` §GW-09 |
@@ -230,7 +230,7 @@ O critério de entrada é **permanência**, não tema: entra decisão que, se co
 | 25/08/2026 | item A11 fatiado | O item `A11` (gabarito SPDX + prática de aplicá-lo) foi fatiado em `A11a` (fecha uma vez) e `A11b` (prática contínua, sem status `🟡 Parcial`) | - | `TODO.md` |
 | 25/08/2026 | mesma física de pirataria para os três tiers | A física de pirataria de cartas é a mesma para COMUM, ESPECIAL e SUPER; o que muda é o teto de fidelidade alcançável, porque só a COMUM tem original em circulação | - | `docs/design/mecanicas/cartas-hardware-pirataria-energia.md` §15 |
 | 25/08/2026 | ADR-022: CMake como build | CMake é o sistema de build do projeto, com versão mínima fixada e medida, e Ninja como gerador | - | `docs/tech/adr/ADR-022-cmake-versao-minima-fixada.md` |
-| 25/08/2026 | ADR-023: GlintFx como submódulo pinado | O GlintFx entra no build como submódulo git, pinado num commit, linkado compartilhado (não vendorizado) | - | `docs/tech/adr/ADR-023-glintfx-submodulo-git-pinado.md` |
+| 25/08/2026 | ADR-023: GlintFx como submódulo pinado | O GlintFx entra no build como submódulo git, pinado num commit, embutido no executável (não vendorizado) | - | `docs/tech/adr/ADR-023-glintfx-submodulo-git-pinado.md` |
 | 25/08/2026 | ADR-024: CI das cinco plataformas | Dois compiladores no Linux, MSVC no Windows, CachyOS via container oficial | - | `docs/tech/adr/ADR-024-ci-cinco-plataformas-cachyos-container.md` |
 | 25/08/2026 | ADR-025: harness de teste próprio | O projeto usa harness de teste próprio e mínimo, sem depender de framework externo de teste | - | `docs/tech/adr/ADR-025-harness-teste-proprio-minimo.md` |
 | 25/08/2026 | pedido do Gus Dragon é prioridade sempre respondida | Toda mensagem do Gus Dragon, em qualquer dos cinco canais, recebe confirmação imediata de recebimento que interrompe a fatia em andamento | - | `GODS_LAWS.md` §GW-34 |
@@ -4672,3 +4672,14 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - A citação da seção de acústica sobre as linhagens passa a apontar para a genealogia Vance; a frase não muda.
 - Enviar pelo bus ao Gus Dragon o aviso de que F1 a F6 passaram para depois da missão de abertura.
 - Decidiu: o líder.
+
+---
+
+
+### 2026-12-24 21:15 -0300 | Decisões técnicas do CTO | a ratificar
+- Decisões técnicas do CTO de 24/12/2026, a ratificar pelo líder: nenhuma decisão do líder foi tomada aqui.
+- C2 do `TODO.md`: a frase condicional sobre sequenciar workflows saiu; o item passa a rodar em workflow próprio, `.github/workflows/layers.yml`, com o veredito em `tools/ci/check_layers.py`.
+- Briefing do monitor: nenhum artefato novo.
+- Aviso em `docs/_processo/AUDIT-T1-NOMES.md` e na seção "Auditorias de lore resgatadas" de `docs/_processo/_INDEX.md`: os números de linha citados são da árvore do legado em 22/05/2026, nunca deste repositório; localizar o trecho pelo texto citado. Corpo não tocado.
+- O item C5d não entra nesta entrada: é decisão do líder de 22/12/2026.
+- Decidiu: a ratificar.

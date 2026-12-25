@@ -48,7 +48,7 @@ Knowledge total é a **soma de categorias independentes**, cada uma com cap teó
 
 ### 2.2 Por que multi-categoria, não score único
 
-Categoria única teria fluxo trivial: farme até X, ganhe Ouro. Multi-categoria força o player a **explorar diversificadamente**. Quem só lê docs Era 3 chega cap categoria 3 mas Era 1 fica zerada; gate Ouro exige cap mínimo por categoria. Player Bronze invariavelmente tem 1-3 categorias razoáveis e 8-12 vazias. Player Ouro tem todas razoáveis e 4-5 plenas.
+Categoria única teria fluxo trivial: farme até X, ganhe Ouro. Multi-categoria força o player a **explorar diversificadamente**. Quem só lê docs Era 3 chega cap categoria 3 mas Era 1 fica zerada. Player Bronze invariavelmente tem 1-3 categorias razoáveis e 8-12 vazias. Player Ouro tem todas razoáveis e 4-5 plenas.
 
 Plus: cada categoria corresponde a um eixo do mundo (eras + companions + magia + natureza + setting + cultura + auto-leitura). Knowledge alta em uma categoria significa que **o jogador entende aquela faceta de GusWorld**, não que ele moeu pontos. O score é proxy de compreensão, não de tempo investido.
 
@@ -99,7 +99,7 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 
 ### 4.1 Bronze (rota de fuga, low-knowledge)
 
-**Threshold canônico:** nenhum, porque a saída leste abre sempre (decisão do líder de 24/12/2026). Com Knowledge total **abaixo de 50% do cap operacional (~380 pontos absolutos)**, ou sem o resto do gate Prata (uma das categorias críticas zerada), ela é a única aberta.
+**Threshold canônico:** nenhum, porque a saída leste abre sempre (decisão do líder de 24/12/2026). Com Knowledge total **abaixo de 50% do cap operacional (~380 pontos absolutos)**, ela é a única aberta (decisão do líder de 24/12/2026: só a porcentagem abre as saídas).
 
 **Filosofia:** vitória amarga, sobrevivência apertada. Sterling cai mas Patch-Zero quase escapa. Selagem parcial. GusWorld City beira o destino de Polis-Vermelha (foreshadow F113 paga como espelho).
 
@@ -115,11 +115,11 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 - Cena final: Gus na bancada, soldando. Mãe entra com chá. Janela: holografia Sterling apagou, mas neon ainda fraco. Sem som de pássaro mecânico Catedrais.
 - Diário entry final F104 ("sinal anômalo detectado em [cidade-irmã]") toca em pulsação intensa.
 
-**Gate negativo identificável:** se uma das categorias Sterling/Patch-Zero, Lore-Era1, ou Magia formal está **abaixo de 15 pontos**, só a saída leste abre, mesmo com total agregado mais alto. O jogo entende que o player não entendeu o sistema.
+**Sem trava por categoria:** nenhuma categoria com poucos pontos fecha a saída norte ou a oeste; só a porcentagem do total conta, e no Ouro também o padrão (decisão do líder de 24/12/2026).
 
 ### 4.2 Prata (rota de confronto direto, médio-knowledge)
 
-**Threshold canônico:** Knowledge total **≥ 50% (~380 pontos)** AND **média dos 3 companions com mais pontos ≥ 30** AND **Sterling/Patch-Zero ≥ 25 pontos**. Sem cap mínimo por categoria (apenas total + média companion + agregado antagonista).
+**Threshold canônico:** Knowledge total **≥ 50% (~380 pontos)**, e só isso abre a saída norte (decisão do líder de 24/12/2026).
 
 **Filosofia:** vitória limpa, ainda melancólica. Sterling derrotado em batalha direta. GRE desligado mas Selve sofre dano residual. Companions saem com 1-2 ferimentos sérios (incapacitação temporária, P4 contém; vão pro hospital pós-jogo).
 
@@ -139,7 +139,7 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 
 ### 4.3 Ouro (rota de compilação reversa, high-knowledge)
 
-**Threshold canônico:** Knowledge total **≥ 75% (~600 pontos)** AND **TODAS as 9 categorias agregadas ≥ 30 pontos** AND **Magia formal ≥ 45** AND **Cross-reference (Mecânico-meta) ≥ 15 pontos** AND **mínimo 3 plants F### específicos colhidos antes da escolha da saída, na arena**, entre: F021 (caixa zinco Galpão Cooperativo), F074 (caixa zinco Inácia Berenger), F077 (bilhete final Davi → Inácia, doc 13), F125 (Auditoria Cruzada completa, que destrava o memorando FIR Vorto→Dante, F025, e conta com ele). O F099 (negociação Patch-Zero terceira opção) não entra no gate: com Knowledge alta, ele destrava o quebra-cabeça de compilação reversa do Locke Core. A saída do Ouro, além do gate, só abre se o jogador resolver o padrão com a própria cabeça; o jogo nunca aponta a resposta (GW-38). O F128 (Cena 4 Beatriz) também não entra: é o payoff do epílogo.
+**Threshold canônico:** Knowledge total **≥ 75% (~600 pontos)** e o padrão resolvido pelo jogador com a própria cabeça, e só isso abre a saída oeste (decisão do líder de 24/12/2026); o jogo nunca aponta a resposta (GW-38). O F099 (negociação Patch-Zero terceira opção), com Knowledge alta, destrava o quebra-cabeça de compilação reversa do Locke Core.
 
 **Filosofia:** vitória plena, esperança fundada. Doc 15 (F064) confirma linhagem Neo-Sylvania → Verônica → Gus: "selar, não erradicar". Sterling redirected pela própria DRE (auto-compilação reversa via diálogo + puzzle: Gus aplica o paradigma do inimigo contra ele mesmo, alegoria perfeita do theme). GRE desfeito limpo. Selve preserved.
 
@@ -195,7 +195,7 @@ Knowledge score numérico é **visível no HUD principal** (decisão macro fecha
 ### 5.2 Layers visuais
 
 - **Layer principal (sempre visível):** HP + AP + Knowledge total. Compacto, canto superior esquerdo.
-- **Layer micro (expandível em pause):** 9 barras micro categorias (a Mecânico-meta não aparece no HUD de propósito: é o critério do Ouro que o player não vê medido) + carta-mestria top 3 + status hardware (degradação rootkit Dante visível aqui; foreshadow F013).
+- **Layer micro (expandível em pause):** 9 barras micro categorias (a Mecânico-meta não aparece no HUD de propósito) + carta-mestria top 3 + status hardware (degradação rootkit Dante visível aqui; foreshadow F013).
 - **Layer Diário (separado):** abrir Diário = nova UI, abas, conteúdo narrativo. Knowledge não aparece como número aqui; aparece como estado de entry (texto borrado / parcial / cristalino / com sticky note conectivo).
 
 ### 5.3 Barras micro: comportamento
@@ -228,9 +228,9 @@ Em pause menu, ao expandir Layer micro, aparece linha "Próximo gate". Exemplo B
 ```
 Próximo gate: Prata (saída norte)
   Faltam: ~135 pontos de Knowledge total
-  + média Companions deve atingir 30 (atualmente 22)
-  + Sterling/PZ deve atingir 25 (atualmente 18)
 ```
+
+Nenhuma categoria entra na conta: só o total abre a saída (decisão do líder de 24/12/2026).
 
 Player tem **visibilidade integral do critério**. Nada de "obscuro misterioso". O critério é técnico e legível. A escolha de como atingir é do player (continuar arco companion? decifrar cripto-glifo? sub-quest opcional?).
 
@@ -282,7 +282,7 @@ Estimativas por perfil de player observado em playtests internos hipotéticos (c
 - Joga no ritmo mais curto dos quatro perfis. Skipa cutscenes pós-1ª. Mata o que precisa, ignora ambient.
 - **Knowledge total final:** ~220-300 pontos.
 - **Categorias plenas:** zero. Companions médios ~3-4 (os recrutados em arco direto). E1 / E2 / E3 baixos. Cultural quase zero.
-- **Endings disponíveis:** Bronze garantido. Prata bloqueado por categoria zerada.
+- **Endings disponíveis:** Bronze garantido. Prata fechada: o total fica abaixo do piso da Prata (~380).
 - **Sentimento esperado:** "Eu venci, mas o mundo tá meio quebrado." Sterling some da cadeira, e o Diário anota o boato de fuga; cidade-irmã não nomeada pulsa.
 
 ### 7.2 Player Prata (Default explorador)
@@ -290,7 +290,7 @@ Estimativas por perfil de player observado em playtests internos hipotéticos (c
 - Joga num ritmo médio, sem pressa e sem varrer tudo. Lê docs principais, conversa com NPCs, completa sub-quests óbvias. Não decifra todo cripto-glifo. Não cruza todos os documentos.
 - **Knowledge total final:** ~400-550 pontos.
 - **Categorias plenas:** 2-3 (companions arco-âncora pessoal + uma das eras + setting principal).
-- **Endings disponíveis:** Prata garantido. Ouro bloqueado por 1-2 critérios (Mecânico-meta < 15, ou Magia < 45, ou ausência de plant específico).
+- **Endings disponíveis:** Prata garantido. Ouro fechado: o total fica abaixo do piso do Ouro (~600).
 - **Sentimento esperado:** "Foi bonito. Algumas coisas eu não entendi de tudo. Mas o Gus voltou pra casa."
 
 ### 7.3 Player Ouro (Detetive / completionist analítico)
@@ -305,7 +305,7 @@ Estimativas por perfil de player observado em playtests internos hipotéticos (c
 
 - Joga num ritmo médio, gasto em combate repetido. Mata todos os inimigos repetidamente até cap. Ignora docs, ignora NPCs.
 - **Knowledge total final:** ~280-340 pontos (Bestiary cap Natureza + Magia mas Cultural / Eras quase zero).
-- **Endings disponíveis:** Bronze. A faixa fica abaixo do piso da Prata (~380), e mesmo um farmer extremo que passasse do piso ficaria no Bronze, porque quem ignora NPCs não atende a média de companions que a Prata exige (§4.2).
+- **Endings disponíveis:** Bronze. A faixa fica abaixo do piso da Prata (~380).
 - **Sentimento esperado:** o jogo entende e responde. **Ending Bronze é o espelho.**
 
 ---
@@ -341,7 +341,7 @@ Pares canônicos exemplo (lista completa em [[foreshadow-links]] §3):
 
 ### 8.2 Limite de mecânico-meta
 
-Categoria Mecânico-meta tem cap baixo (~30) intencionalmente. Não pode "destravar Ouro só fazendo cross-references". Outras categorias precisam estar substanciais. Mecânico-meta é tempero, não prato principal.
+Categoria Mecânico-meta tem cap baixo (~30) intencionalmente. Não pode "destravar Ouro só fazendo cross-references": sem as outras categorias substanciais, o total não chega aos 75%. Mecânico-meta é tempero, não prato principal.
 
 ---
 
@@ -431,7 +431,7 @@ Aplicáveis a sistemas Knowledge:
 - **Moral-meter visível.** Reprovado: zero "bom/mau". Score é compreensão, não virtude.
 - **Grind como atalho.** Reprovado: combate repetido não rende; veja §8.
 - **Categoria única.** Reprovado: 9 agregadas, intencionalmente.
-- **Ending escolhido por menu.** Reprovado: ending emerge de Knowledge total + categorias + plants colhidos.
+- **Ending escolhido por menu.** Reprovado: a Knowledge total abre as saídas, e o jogador escolhe andando, na arena.
 - **Notificações invasivas.** Reprovado: notificação dura 3-4s, não pausa, não força ação.
 - **Lore dump no Diário pra subir score.** Reprovado: lore vira entry curta com voice de Gus, nunca tratado.
 - **Em-dash horizontal (`U+2014`) em narrativa.** Reprovado (anti-pattern global CLAUDE.md raiz).
@@ -455,4 +455,4 @@ Aplicáveis a sistemas Knowledge:
 
 ---
 
-**Última revisão:** 2026-12-24. A saída leste abre sempre e o gate negativo só fecha as outras (§4.1), o Ouro não depende do ramo do Dante e a morte do Sterling fica ambígua (§4.3), pelas decisões do líder de 24/12/2026; o Patch-Zero em laboratório controlado no Prata (§4.2), pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo, e no Ouro a selagem reforçada de `characters/patch-zero.md` (§4.3); no Bronze, as sementes recuperadas na missão do Ato 2 se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4.1). Revisão anterior: 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).
+**Última revisão:** 2026-12-24. A saída leste abre sempre (§4.1), o Ouro não depende do ramo do Dante e a morte do Sterling fica ambígua (§4.3), pelas decisões do líder de 24/12/2026; só a porcentagem do total abre a saída norte e a oeste, que pede também o padrão, sem requisito extra e sem trava por categoria (§2.2, §4, §5, §7, §8.2, §12), pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída; o Patch-Zero em laboratório controlado no Prata (§4.2), pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo, e no Ouro a selagem reforçada de `characters/patch-zero.md` (§4.3); no Bronze, as sementes recuperadas na missão do Ato 2 se perdem no desfecho, pela decisão do líder de 24/12/2026 sobre as sementes no Bronze (§4.1). Revisão anterior: 2026-12-23. Finais escolhidos na arena, depois da luta, pelas decisões do líder de 23/12/2026. Canônico Bloco H. Atualizações exigem aprovação do criador supremo. Implementação técnica delegada à Fase 2 (squad engine + UI).

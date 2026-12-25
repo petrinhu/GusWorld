@@ -25,7 +25,7 @@ Foram trazidos para cá em 21/08/2026 para não se perderem.
 
 ## Auditorias de lore resgatadas do `gusworld_legacy` (25/08/2026)
 
-Trazidas inteiras pelo `technical-writer`, na varredura profunda de narrativa, com cabeçalho de aviso no topo de cada uma (o que já foi confirmado resolvido contra a árvore atual, o que não foi reconferido). Nenhuma foi declarada morta (GW-14 do `GODS_LAWS.md`).
+Trazidas inteiras pelo `technical-writer`, na varredura profunda de narrativa, com cabeçalho de aviso no topo de cada uma (o que já foi confirmado resolvido contra a árvore atual, o que não foi reconferido). Nenhuma foi declarada morta (GW-14 do `GODS_LAWS.md`). Os números de linha citados nas auditorias são da árvore do legado em 22/05/2026, nunca deste repositório; localize o trecho pelo texto citado.
 
 - `AUDIT-T1-NOMES.md` — auditoria v1 (22/05/2026) de nomes de personagem cross-doc, 98 achados; sucedida pela v2 abaixo.
 - `AUDIT-T1-NOMES-V2.md` — auditoria v2 de nomes; os 4 críticos residuais já estão resolvidos na árvore atual (conferido 25/08/2026).
