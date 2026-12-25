@@ -4666,3 +4666,9 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - A cena no apartamento Vance e os três dias na oficina Alencar passam a acontecer antes da Caverna.
 - Atualizar a sinopse: oito catedrais, a Catedral-Mãe fora delas.
 - Decidiu: o líder.
+
+### 2026-12-24 22:39 -0300 | Itens sem base nos perfis, citação de acústica e aviso ao Gus Dragon
+- Perfis: onde o canon não dá base, usa-se a inclinação mais plausível.
+- A citação da seção de acústica sobre as linhagens passa a apontar para a genealogia Vance; a frase não muda.
+- Enviar pelo bus ao Gus Dragon o aviso de que F1 a F6 passaram para depois da missão de abertura.
+- Decidiu: o líder.
