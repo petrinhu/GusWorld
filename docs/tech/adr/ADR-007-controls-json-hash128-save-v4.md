@@ -33,7 +33,7 @@ O lider adicionou 3 camadas de defesa ao save:
 
 **Negativas / aceitas como custo:**
 
-- As três linhas dependem do selo, e o selo e a KDF só podem vir do GlintFx (LEI ZERO, GW-25), que
+- A T2.2 depende do selo, e o selo e a KDF só podem vir do GlintFx (LEI ZERO, GW-25), que
   ainda não os tem e não dá data. O selo é o último pedido da ordem que o líder fixou ao GlintFx em
   23/12/2026, e a GW-05 proíbe dublê até lá. Como a estrutura do envelope e o caminho de fallback
   da configuração, que o `TODO.md` dá como escrevíveis já (itens `E1` e `E5`), a classificação dos
@@ -94,7 +94,8 @@ ponto 7). A chave da T2.2 sela todo save gravado: a fonte do código da derivaç
 compatibilidade só enquanto derivar a mesma chave, porque o algoritmo, o contexto e os parâmetros
 da derivação determinam a chave. Trocar a chave, ou qualquer um deles, sem caminho de migração
 deixa todo save já gravado com selo inválido: é quebra de compatibilidade sentida pelo jogador, que
-entra na Fase 0 de `DEPLOY_CHECKLIST.md` como mudança irreversível e sobe o componente A da versão
-(GW-23; Fase 2 do mesmo checklist). A T1.1 não grava nada: é comportamento da carga, e a lista de
+entra na Fase 0 de `DEPLOY_CHECKLIST.md` como quebra de compatibilidade sentida pelo jogador, sobe o
+componente A da versão (GW-23; Fase 2 do mesmo checklist) e, ao ser publicada, cai na Fase 3 do mesmo
+checklist, passo irreversível. A T1.1 não grava nada: é comportamento da carga, e a lista de
 motivos e a forma de devolvê-los trocam com código e teste, sem migrador, dentro do ponto 6(b) do
 `ADR-028`.
