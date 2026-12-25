@@ -4654,3 +4654,8 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - Bronze: as sementes recuperadas na missão do ato 2 perdem-se depois, no desfecho.
 - Bilhete do vilão: o redator traz três propostas (texto, lugar, assinatura) para o líder escolher.
 - Decidiu: o líder.
+
+### 2026-12-24 21:06 -0300 | Bilhete ameaçador do vilão
+- Escolha: preso na cerca do Pátio de Sucata, na boca dos Dutos, ao sair da missão de abertura; envelope com o nome do Gus; assinado só com o selo da Sterling Corp.
+- Texto: "Gus. / Você compila. Eu interpreto. / De hoje em diante, eu cuido de você pessoalmente."
+- Decidiu: o líder.
