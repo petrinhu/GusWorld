@@ -74,6 +74,7 @@ Cite these laws as GW-NN and those of the global GODS_LAWS as L-NN. Read a proje
 | [GW-37](#gw-37) | edit, review or propose a change to a line, aside, retort, scene or already approved characterization trait that defines the original Gus |
 | [GW-38](#gw-38) | design, review or implement any riddle, puzzle or logic chamber of the game |
 | [GW-39](#gw-39) | write text that reaches the player, or format a number, date or unit for them |
+| [GW-40](#gw-40) | design, change, cut or estimate a mechanic, challenge, dungeon, puzzle, encounter, difficulty or game length |
 
 ---
 
@@ -324,3 +325,9 @@ Make every riddle of the game, in every dungeon, chamber or secret area, yield o
 **Data:** ordem do líder, 07/12/2026. **Verbatim:** *"deixe já a lei de que o jogo deve ter o codigo preparado para i18n"*. A redação é do agente; o texto do líder é só o da citação.
 
 Prepare the game code for internationalization from the first line. Do not put text that reaches the player as a literal in the code: refer to it by a stable key, resolved in the active language's catalog. Resolve plural, gender and argument order in the catalog, never by concatenating pieces in the code. Format numbers, dates and units by the active language. Text that does not reach the player (diagnostic log, identifier, test message) stays outside this law. The complete content in Portuguese and in English at launch is cut C-09 of GW-29; this law prepares the code for it.
+
+## GW-40
+
+**Data:** ordem do líder, 25/12/2026. **Verbatim:** *"Lei: não tente simplificar o gameplay. Quanto mais desafios aliados à diversão, melhor."* A redação é do agente; o texto do líder é só o da citação.
+
+Do not propose or make a simplification of the gameplay. Do not cut, shorten, merge or automate a mechanic, challenge, dungeon, puzzle or encounter to reduce work or difficulty. When a design problem appears, solve it by keeping or adding challenge joined to fun. Removing or reducing any of them is the leader's decision alone.
