@@ -5182,3 +5182,20 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Distritos inferiores:** são a origem da família e da engenharia do Gus; a casa fica onde está.
 - **Luta contra os três ecos:** entra como encontro novo, sem tirar nenhum outro.
 - **Labirinto dos Ferrovelhos:** os Ferrovelhos ganham uma segunda dungeon; o total do jogo sobe de 13 para 14 (exceção ao orçamento aprovada pelo líder).
+
+## 2026-12-25 19:15 -0300, camada funda, mistérios e escola
+
+- **Camada aprofundada de personagens e lugares:** entra inteira no jogo, como leituras e cenas acháveis, cada uma com momento.
+- **Pistas guardadas para uma continuação:** a pista aparece no jogo com momento; só a resposta fica para a continuação.
+- **Seis peças da primeira era:** o líder pediu explicação melhor antes de decidir onde entram.
+- **Escola da sala 213:** capítulo com rotina (escola de manhã, oficina à tarde, provas como enigmas), voltando nos Atos 2 e 3.
+
+## 2026-12-25 19:20 -0300, as seis peças da primeira era, uma a uma
+
+- **Onde ficam (verbatim sobre o agrupamento):** "você agrupou tudo numa coisa só, não gostei assim". Cada peça tem lugar próprio.
+- **Tehul:** descoberto na própria Catedral-Mãe, juntando as três placas.
+- **Placa escrita uma vez só (verbatim):** "Ela tem padrao de cor diferente e a fonte que aparece quando abrir a caixa de texto dizendo o que tem escrito nela tem efeito diferente. Fica em lugar secreto".
+- **Poema:** num marco de divisa entre duas áreas, por onde o jogador passa a pé.
+- **Diário da Atelaiá:** páginas soltas em lugares diferentes; a última tem a frase.
+- **Frase dos quarenta nomes:** ouvida numa recitação em que o jogador está presente.
+- **Silêncio de trinta segundos:** é contado por alguém.
