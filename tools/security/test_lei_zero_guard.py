@@ -214,5 +214,247 @@ class TestIsencaoEhDeArquivoExato(unittest.TestCase):
         )
 
 
+def _gate_e_arvore(arquivos: list[tuple[str, str]]):
+    """Planta os arquivos staged (gate --staged) e depois commita e varre a arvore.
+
+    Devolve (resultado_do_gate, resultado_da_arvore). Mesmo caso nos dois modos:
+    um buraco que so fecha em um dos modos continua aberto.
+    """
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp)
+        repo_git_novo(repo)
+        commitar(repo, "base.txt", "arquivo base\n")
+        for caminho, conteudo in arquivos:
+            alvo = repo / caminho
+            alvo.parent.mkdir(parents=True, exist_ok=True)
+            alvo.write_text(conteudo, encoding="utf-8")
+            git(repo, "add", "--", caminho)
+        gate = rodar_guard(repo, "--staged")
+        git(repo, "commit", "-q", "-m", "c")
+        arvore = rodar_guard(repo)
+        return gate, arvore
+
+
+def _saida(r: subprocess.CompletedProcess) -> str:
+    return f"rc={r.returncode} stdout={r.stdout!r} stderr={r.stderr!r}"
+
+
+class TestCaixaEFronteira(unittest.TestCase):
+    def test_minuscula_em_include_reprova(self):
+        gate, arvore = _gate_e_arvore(
+            [("a.cpp", "#include <catch2/catch_test_macros.hpp>\n")]
+        )
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_minuscula_em_texto_reprova(self):
+        gate, arvore = _gate_e_arvore([("notas.txt", "linkamos a glfw aqui\n")])
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_prefixo_lib_colado_reprova(self):
+        gate, arvore = _gate_e_arvore([("notas.txt", "linkamos contra libSDL2.a\n")])
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+
+class TestPalavraComumSoForma(unittest.TestCase):
+    """Palavra comum do ingles so conta na forma de dependencia (include, link, prefixo)."""
+
+    def test_palavra_comum_em_prosa_passa(self):
+        gate, arvore = _gate_e_arvore([
+            ("prompt.md", "Iluminacao: warm sodium glint, unreal scale, unity of purpose\n"
+                          "fonte: https://discussions.unity.com/t/boss/64719\n"),
+        ])
+        self.assertEqual(gate.returncode, 0, _saida(gate))
+        self.assertEqual(arvore.returncode, 0, _saida(arvore))
+
+    def test_forma_de_dependencia_de_palavra_comum_reprova(self):
+        for trecho in ("linkamos com -lsodium\n", "usamos UnityEngine\n",
+                       "veja UnrealEngine\n", "#include <sodium.h>\n",
+                       "#include <Unity/unity.h>\n", '#include "Unreal/core.h"\n',
+                       "usamos Unity\n", "usamos Unreal\n"):
+            with self.subTest(trecho=trecho):
+                gate, arvore = _gate_e_arvore([("notas.txt", trecho)])
+                self.assertEqual(gate.returncode, 2, _saida(gate))
+                self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+
+class TestListaDePermissao(unittest.TestCase):
+    def test_find_package_fora_da_lista_reprova(self):
+        gate, arvore = _gate_e_arvore(
+            [("CMakeLists.txt", "find_package(terceiro REQUIRED)\n")]
+        )
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_target_link_fora_da_lista_reprova(self):
+        gate, arvore = _gate_e_arvore(
+            [("app/CMakeLists.txt",
+              "target_link_libraries(gusworld_app PUBLIC terceiro)\n")]
+        )
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_target_link_em_varias_linhas_reprova(self):
+        gate, arvore = _gate_e_arvore(
+            [("app/CMakeLists.txt",
+              "target_link_libraries(gusworld_app\n  PUBLIC\n  terceiro)\n")]
+        )
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_fetchcontent_fora_da_lista_reprova(self):
+        gate, arvore = _gate_e_arvore(
+            [("CMakeLists.txt",
+              "FetchContent_Declare(terceiro GIT_REPOSITORY "
+              "https://example.invalid/terceiro.git)\n")]
+        )
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_fetchcontent_glintfx_com_url_estranha_reprova(self):
+        gate, arvore = _gate_e_arvore(
+            [("CMakeLists.txt",
+              "FetchContent_Declare(GlintFx GIT_REPOSITORY "
+              "https://example.invalid/terceiro.git)\n")]
+        )
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_url_glintfx_de_outro_host_reprova(self):
+        gate, arvore = _gate_e_arvore(
+            [("CMakeLists.txt",
+              "FetchContent_Declare(GlintFx GIT_REPOSITORY "
+              "https://example.invalid/petrinhu/GlintFx.git)\n")]
+        )
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_url_glintfx_de_outro_dono_reprova(self):
+        gate, arvore = _gate_e_arvore(
+            [("CMakeLists.txt",
+              "FetchContent_Declare(GlintFx GIT_REPOSITORY "
+              "https://github.com/outro-dono/GlintFx.git)\n")]
+        )
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_url_glintfx_com_sufixo_extra_reprova(self):
+        gate, arvore = _gate_e_arvore(
+            [("CMakeLists.txt",
+              "FetchContent_Declare(GlintFx GIT_REPOSITORY "
+              "https://github.com/petrinhu/GlintFx.git.evil.invalid)\n")]
+        )
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_segundo_valor_de_url_e_validado(self):
+        gate, arvore = _gate_e_arvore(
+            [("CMakeLists.txt",
+              "FetchContent_Declare(GlintFx URL "
+              "https://github.com/petrinhu/GlintFx.git https://example.invalid/x.tgz)\n")]
+        )
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_origens_que_nao_sao_git_reprovam(self):
+        for chave, valor in (
+            ("SVN_REPOSITORY", "https://example.invalid/svn"),
+            ("HG_REPOSITORY", "https://example.invalid/hg"),
+            ("CVS_REPOSITORY", "https://example.invalid/cvs"),
+            ("DOWNLOAD_COMMAND", "curl https://example.invalid/x"),
+        ):
+            with self.subTest(chave=chave):
+                gate, arvore = _gate_e_arvore(
+                    [("CMakeLists.txt",
+                      f"FetchContent_Declare(GlintFx {chave} {valor})\n")]
+                )
+                self.assertEqual(gate.returncode, 2, _saida(gate))
+                self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_external_project_com_url_de_outro_dono_reprova(self):
+        gate, arvore = _gate_e_arvore(
+            [("CMakeLists.txt",
+              "ExternalProject_Add(GlintFx GIT_REPOSITORY "
+              "https://github.com/outro-dono/GlintFx.git)\n")]
+        )
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_lista_legitima_passa(self):
+        gate, arvore = _gate_e_arvore([
+            ("CMakeLists.txt",
+             "find_package(GlintFx REQUIRED)\n"
+             "FetchContent_Declare(GlintFx GIT_REPOSITORY "
+             "https://github.com/petrinhu/GlintFx.git)\n"),
+            ("app/CMakeLists.txt",
+             "target_link_libraries(gusworld_app PUBLIC gusworld_domain GlintFx)\n"),
+        ])
+        self.assertEqual(gate.returncode, 0, _saida(gate))
+        self.assertEqual(arvore.returncode, 0, _saida(arvore))
+
+    def test_url_ssh_canonica_do_glintfx_passa(self):
+        gate, arvore = _gate_e_arvore([
+            ("CMakeLists.txt",
+             "FetchContent_Declare(GlintFx GIT_REPOSITORY "
+             "git@github.com:petrinhu/GlintFx.git)\n"),
+        ])
+        self.assertEqual(gate.returncode, 0, _saida(gate))
+        self.assertEqual(arvore.returncode, 0, _saida(arvore))
+
+    def test_variavel_de_foreach_resolvida_passa(self):
+        gate, arvore = _gate_e_arvore([
+            ("tests/CMakeLists.txt",
+             "foreach(alvo IN ITEMS gusworld_a gusworld_b)\n"
+             "  target_link_libraries(${alvo} PRIVATE gusworld_test_harness)\n"
+             "endforeach()\n"),
+        ])
+        self.assertEqual(gate.returncode, 0, _saida(gate))
+        self.assertEqual(arvore.returncode, 0, _saida(arvore))
+
+    def test_variavel_de_foreach_com_item_de_fora_reprova(self):
+        gate, arvore = _gate_e_arvore([
+            ("tests/CMakeLists.txt",
+             "foreach(dep IN ITEMS terceiro)\n"
+             "  target_link_libraries(gusworld_x PRIVATE ${dep})\n"
+             "endforeach()\n"),
+        ])
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_variavel_nao_resolvida_reprova(self):
+        gate, arvore = _gate_e_arvore([
+            ("app/CMakeLists.txt",
+             "target_link_libraries(gusworld_app PRIVATE ${DESCONHECIDA})\n"),
+        ])
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+
+class TestNomeDeArquivoEQuoting(unittest.TestCase):
+    def test_nome_de_arquivo_com_nome_proibido_reprova(self):
+        gate, arvore = _gate_e_arvore([("src/SDL_wrapper.cpp", "int x = 0;\n")])
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_caminho_nao_ascii_nao_herda_isencao(self):
+        gate, arvore = _gate_e_arvore([
+            ("TODO.md", "ok\n"),
+            ("docs/coração.md", "linkamos contra a SDL\n"),
+        ])
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+
+class TestAutotesteNoCI(unittest.TestCase):
+    def test_workflow_roda_o_autoteste(self):
+        workflow = GUARD.parents[2] / ".github" / "workflows" / "lei-zero.yml"
+        self.assertIn(
+            "test_lei_zero_guard.py", workflow.read_text(encoding="utf-8"),
+            "o autoteste do guard tem de rodar no CI, nao so na maquina",
+        )
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

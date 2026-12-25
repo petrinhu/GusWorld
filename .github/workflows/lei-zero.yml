@@ -34,6 +34,11 @@ jobs:
           # Needs the history to compare what the push ADDS.
           fetch-depth: 0
 
+      - name: Autoteste do guard (antes de confiar nele)
+        # Um guard que nao foi provado mordendo nao e prova de nada. Se os testes
+        # quebrarem, o gate nao roda: o CI fica vermelho e ninguem toma o passe por bom.
+        run: python3 -I tools/security/test_lei_zero_guard.py
+
       - name: Regressao — o que este push acrescenta
         # Bites the DIFF first: it blocks a NEW forbidden name even while the old
         # debt is still being removed. Without this, the gate would block even the

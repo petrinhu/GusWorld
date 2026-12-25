@@ -7,7 +7,9 @@ Existe porque a LEI ZERO estava escrita e NADA a fazia cumprir: toda violacao
 dependia de o lider notar e repetir a ordem. Este script tira essa carga dele.
 
 Nao substitui julgamento -- ele acha NOME de dependencia proibida em arquivo
-rastreado.
+rastreado, nome de dependencia fora da lista de permissao nos comandos CMake
+que trazem dependencia (target_link_libraries, find_package, FetchContent,
+ExternalProject_Add) e nome proibido no caminho do arquivo.
 
 A REGUA (reforma da LEI ZERO, decisao do lider em 28/08/2026):
 
@@ -31,42 +33,61 @@ comprometido no caminho de build injeta no artefato sem nunca aparecer como
 dependencia do binario. Quanto menos ferramenta, menor a superficie.
 
 Uso:  python3 tools/security/lei_zero_guard.py [--quiet]
+      python3 tools/security/lei_zero_guard.py --staged
+      python3 tools/security/lei_zero_guard.py --range <base> <head>
 Saida: 0 = limpo | 2 = violacao encontrada | 1 = erro de execucao
 """
 from __future__ import annotations
+import bisect
 import re
 import subprocess
 import sys
 from pathlib import Path
 
+# Prefixo comum: a dependencia aparece colada a "lib" (libSDL2.a, libfmt) ou sozinha.
+# A fronteira e a ESQUERDA (nao pode vir letra antes); sem ela, "libSDL2" passava.
+_L = r"(?<![A-Za-z])(?:lib)?"
+
 # Dependencias que a LEI ZERO proibe o executavel ligar. Nome canonico -> regex.
 # So bibliotecas/engines que entrariam no binario ou o substituiriam.
+# Casamento SEM diferenciar maiusculas: "catch2/", "glfw" e "#include <sodium.h>"
+# em minusculas tambem sao a dependencia.
 PROIBIDOS = {
-    "Qt":          r"\bQt[0-9]?\b|\bQt(Gamepad|RHI|Quick|Widgets|Core)\b",
-    "SDL":         r"\bSDL[0-9]?\b|\bSDL_[A-Za-z]+\b",
+    "Qt":          _L + r"Qt[0-9]?\b|" + _L + r"Qt(?:Gamepad|RHI|Quick|Widgets|Core)\b",
+    "SDL":         _L + r"SDL[0-9]?\b|" + _L + r"SDL_[A-Za-z]+\b",
     # ATENCAO: RCSS e RML sao do GLINTFX, nao do RmlUi -- sao a linguagem de
     # estilo e a marcacao NATIVAS do framework que a LEI ZERO autoriza. Estavam
     # neste padrao por engano meu, e o guard apontava a arma contra a unica
     # dependencia legitima do projeto. Achado pelo agente da extirpacao em
     # 28/08/2026 e confirmado no repositorio do proprio GlintFx.
-    "RmlUi":       r"\bRmlUi\b",
-    "Godot":       r"\bGodot\b|\bGDScript\b",
-    "Unity":       r"\bUnity\b",
-    "Unreal":      r"\bUnreal\b",
-    "Monocypher":  r"\bMonocypher\b",
-    "OpenSSL":     r"\bOpenSSL\b",
-    "libsodium":   r"\blibsodium\b",
-    "Catch2":      r"\bCatch2\b",
-    "GoogleTest":  r"\bGoogleTest\b|\bgtest\b",
-    "doctest":     r"\bdoctest\b",
-    "Dear ImGui":  r"\bImGui\b",
-    "raylib":      r"\braylib\b",
-    "bgfx":        r"\bbgfx\b",
-    "GLFW":        r"\bGLFW\b",
-    "EnTT":        r"\bEnTT\b",
-    "fmt":         r"\bfmtlib\b|\bfmt::\b",
-    "spdlog":      r"\bspdlog\b",
+    "RmlUi":       _L + r"RmlUi\b",
+    "Godot":       _L + r"Godot\b|" + _L + r"GDScript\b",
+    # Unity e Unreal sao palavras comuns do ingles ("unity", "unreal"): so contam na
+    # forma de dependencia (motor, include, prefixo), nunca a palavra solta em prosa.
+    # Forma de dependencia: nome do motor, prefixo lib ou include com <> ou "".
+    # Host de URL (discussions.unity.com) e palavra em prosa NAO casam.
+    # A palavra com maiuscula exata (o nome do motor em prosa) conta sempre; "unity of
+    # purpose" em minuscula nao conta. (?-i:...) desliga a caixa so nesse trecho.
+    "Unity":       r"(?-i:" + _L + r"Unity\b)|" + _L + r"Unity(?:Engine|3d)\b|"
+                   + r'#include\s*[<"]Unity|' + _L + r"Unity\.h\b",
+    "Unreal":      r"(?-i:" + _L + r"Unreal\b)|" + _L + r"Unreal(?:Engine)\b|"
+                   + r'#include\s*[<"]Unreal|' + _L + r"Unreal\.h\b",
+    "Monocypher":  _L + r"Monocypher\b",
+    "OpenSSL":     _L + r"OpenSSL\b",
+    # "sodium" sozinho e palavra comum ("warm sodium glint"): so a forma de dependencia.
+    "libsodium":   r"(?<![A-Za-z])libsodium\b|" + _L + r"sodium\.h\b|" + _L + r"sodium/|-lsodium\b",
+    "Catch2":      _L + r"Catch2\b",
+    "GoogleTest":  _L + r"GoogleTest\b|" + _L + r"gtest\b",
+    "doctest":     _L + r"doctest\b",
+    "Dear ImGui":  _L + r"ImGui\b",
+    "raylib":      _L + r"raylib\b",
+    "bgfx":        _L + r"bgfx\b",
+    "GLFW":        _L + r"GLFW\b",
+    "EnTT":        _L + r"EnTT\b",
+    "fmt":         _L + r"fmtlib\b|" + _L + r"fmt::|" + _L + r"fmt/",
+    "spdlog":      _L + r"spdlog\b",
 }
+_PADROES = {nome: re.compile(p, re.IGNORECASE) for nome, p in PROIBIDOS.items()}
 
 # Caminhos que legitimamente citam nome morto e NAO sao violacao:
 # relatorio datado de processo (registro do que foi minerado/auditado), o
@@ -84,6 +105,33 @@ ISENTOS = (
     "tools/security/lei_zero_guard.py",       # este guard: PROIBIDOS nomeia a stack banida
     "tools/security/test_lei_zero_guard.py",  # o teste planta a violacao de proposito
 )
+
+# LISTA DE PERMISSAO para o que TRAZ dependencia para o build (CMake). Regra: o que
+# nao esta aqui e violacao, mesmo que o nome nao esteja em PROIBIDOS.
+#   - target_link_libraries: so gusworld_* e GlintFx (e GlintFx::alvo).
+#   - find_package e FetchContent/ExternalProject: so GlintFx, e a URL, quando ha,
+#     tem de terminar em /glintfx (.git).
+# Nenhum pacote terceiro e usado pela arvore atual: a lista esta vazia de terceiros
+# de proposito. Acrescentar um nome aqui e decisao do lider (LEI ZERO), nao do build.
+PERMITIDO_TARGET = re.compile(r"(?:gusworld_\w+|GlintFx(?:::\w+)?)", re.IGNORECASE)
+PERMITIDO_PACOTE = "glintfx"
+# URL CANONICA do GlintFx (remote origin do clone ../GlintFx e README do projeto),
+# ancorada na URL INTEIRA: host, dono e repositorio. Qualquer outro host, dono ou
+# sufixo e violacao.
+URL_PERMITIDA = re.compile(
+    r"https://github\.com/petrinhu/GlintFx(?:\.git)?/?"
+    r"|git@github\.com:petrinhu/GlintFx(?:\.git)?",
+    re.IGNORECASE,
+)
+# Origens que nao sao o git canonico, ou que executam comando arbitrario: nenhuma
+# delas e permitida, em nenhum comando de busca de dependencia.
+ORIGENS_PROIBIDAS = {"SVN_REPOSITORY", "HG_REPOSITORY", "CVS_REPOSITORY", "DOWNLOAD_COMMAND"}
+ORIGENS_GIT = {"GIT_REPOSITORY", "URL"}
+_RE_PALAVRA_CHAVE = re.compile(r"[A-Z][A-Z0-9_]*")
+PALAVRAS_LINK = {"PUBLIC", "PRIVATE", "INTERFACE", "LINK_PUBLIC", "LINK_PRIVATE",
+                 "LINK_INTERFACE_LIBRARIES", "DEBUG", "OPTIMIZED", "GENERAL"}
+COMANDOS_FETCH_NOME = {"fetchcontent_declare", "externalproject_add"}
+COMANDOS_FETCH_LISTA = {"fetchcontent_makeavailable", "fetchcontent_populate"}
 
 
 MSG_COMO_APAGAR = """
@@ -104,8 +152,13 @@ Como apagar, conforme o caso:
      web". Apagar so a palavra ja corrompeu "firmly" neste repositorio,
      comendo o "rml" do meio.
 
+  4. A DEPENDENCIA no CMake (find_package, FetchContent, target_link_libraries)
+     -> apague a LINHA do comando inteiro. Se a dependencia so existia para ele,
+     apague tambem o que ficou orfao.
+
 Depois de apagar, confira:  python3 tools/security/lei_zero_guard.py
 """
+
 
 def rastreados() -> list[str]:
     out = subprocess.run(["git", "ls-files", "-z"], capture_output=True, text=True, check=True)
@@ -116,12 +169,90 @@ def isento(caminho: str) -> bool:
     c = caminho.replace("\\", "/")
     return any(c.startswith(p) if p.endswith("/") else c == p for p in ISENTOS)
 
+def eh_cmake(caminho: str) -> bool:
+    return caminho.endswith("CMakeLists.txt") or caminho.endswith(".cmake")
+
 
 class GitDiffError(RuntimeError):
     """O comando git que monta o diff falhou. Fail-secure: isto NUNCA vira
     lista vazia em silencio -- lista vazia por falha de git e lista vazia por
     ausencia legitima de mudanca de texto sao coisas diferentes, e so a
     segunda pode passar."""
+
+
+def _cmd_diff(intervalo: str | None, extra: list[str]) -> list[str]:
+    # core.quotePath=false: nome com acento sai cru, nao entre aspas octais.
+    # --no-renames: cada lado do renomear aparece como arquivo proprio.
+    base = ["git", "-c", "core.quotePath=false", "diff", "--no-color", "--no-renames"]
+    base += extra
+    base += ["--cached"] if intervalo is None else intervalo.split()
+    return base
+
+
+def _desquotar(s: str) -> str:
+    """Desfaz o quoting C do git (\"b/...\" com escapes octais) quando ele aparece."""
+    if len(s) < 2 or s[0] != '"' or s[-1] != '"':
+        return s
+    corpo = s[1:-1]
+    esc = {"a": 7, "b": 8, "t": 9, "n": 10, "v": 11, "f": 12, "r": 13, '"': 34, "\\": 92}
+    out = bytearray()
+    i = 0
+    while i < len(corpo):
+        c = corpo[i]
+        if c == "\\" and i + 1 < len(corpo):
+            m = re.match(r"[0-7]{1,3}", corpo[i + 1:])
+            if m:
+                out.append(int(m.group(0), 8) & 0xFF)
+                i += 1 + len(m.group(0))
+                continue
+            d = corpo[i + 1]
+            if d in esc:
+                out.append(esc[d])
+            else:
+                out.extend(d.encode("utf-8"))
+            i += 2
+            continue
+        out.extend(c.encode("utf-8"))
+        i += 1
+    return out.decode("utf-8", errors="surrogateescape")
+
+
+def _rodar_diff(cmd: list[str]) -> str:
+    try:
+        out = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8",
+                             errors="surrogateescape")
+    except OSError as e:                              # git ausente do PATH
+        raise GitDiffError(f"nao consegui executar `{' '.join(cmd)}`: {e}") from e
+    if out.returncode != 0:
+        raise GitDiffError(
+            f"`{' '.join(cmd)}` saiu com codigo {out.returncode}: "
+            f"{out.stderr.strip() or '(git nao explicou o erro no stderr)'}"
+        )
+    return out.stdout
+
+
+def caminhos_alterados(intervalo: str | None = None) -> list[str]:
+    """Arquivos que o diff ACRESCENTA ou MODIFICA (nome novo). Delecao fica de fora:
+    apagar um arquivo proibido e a limpeza que a lei pede, nao uma violacao."""
+    cmd = _cmd_diff(intervalo, ["--diff-filter=ACMRT", "--name-only", "-z"])
+    return [p for p in _rodar_diff(cmd).split("\0") if p]
+
+
+def conteudo_novo(caminho: str, intervalo: str | None) -> str:
+    """Texto do arquivo como fica depois do commit (indice ou revisao --range)."""
+    spec = f":{caminho}" if intervalo is None else f"{intervalo.split()[-1]}:{caminho}"
+    cmd = ["git", "show", spec]
+    try:
+        out = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8",
+                             errors="surrogateescape")
+    except OSError as e:
+        raise GitDiffError(f"nao consegui executar `{' '.join(cmd)}`: {e}") from e
+    if out.returncode != 0:
+        raise GitDiffError(
+            f"`{' '.join(cmd)}` saiu com codigo {out.returncode}: "
+            f"{out.stderr.strip() or '(git nao explicou o erro no stderr)'}"
+        )
+    return out.stdout
 
 
 def linhas_adicionadas(intervalo: str | None = None) -> list[tuple[str, int, str]]:
@@ -135,28 +266,239 @@ def linhas_adicionadas(intervalo: str | None = None) -> list[tuple[str, int, str
     repo raso, erro de leitura) -- nunca devolve lista vazia como se o diff
     legitimamente nao tivesse nada.
     """
-    cmd = ["git", "diff", "--unified=0", "--no-color"]
-    cmd += ["--cached"] if intervalo is None else intervalo.split()
-    try:
-        out = subprocess.run(cmd, capture_output=True, text=True)
-    except OSError as e:                              # git ausente do PATH
-        raise GitDiffError(f"nao consegui executar `{' '.join(cmd)}`: {e}") from e
-    if out.returncode != 0:
-        raise GitDiffError(
-            f"`{' '.join(cmd)}` saiu com codigo {out.returncode}: "
-            f"{out.stderr.strip() or '(git nao explicou o erro no stderr)'}"
-        )
+    texto = _rodar_diff(_cmd_diff(intervalo, ["--unified=0"]))
     achados, caminho, linha = [], None, 0
-    for l in out.stdout.split("\n"):
-        if l.startswith("+++ b/"):
-            caminho = l[6:]
+    for l in texto.split("\n"):
+        if l.startswith("+++ "):
+            alvo = l[4:]
+            if alvo == "/dev/null":
+                caminho = None
+                continue
+            alvo = _desquotar(alvo.rstrip("\t") if not alvo.startswith('"') else alvo)
+            caminho = alvo[2:] if alvo.startswith("b/") else alvo
         elif l.startswith("@@"):
             m = re.search(r"\+(\d+)", l)
             linha = int(m.group(1)) if m else 0
-        elif l.startswith("+") and not l.startswith("+++") and caminho:
+        elif l.startswith("+") and caminho:
             achados.append((caminho, linha, l[1:]))
             linha += 1
     return achados
+
+
+# --- CMake: tokenizador e lista de permissao -------------------------------------
+
+_RE_BRACKET = re.compile(r"\[(=*)\[")
+_RE_BRACKET_COMENT = re.compile(r"#\[(=*)\[")
+_RE_VAR = re.compile(r"\$\{(\w+)\}")
+
+
+def _tokens_cmake(texto: str) -> list[tuple[str, str, int]]:
+    """(tipo, valor, posicao). tipo: '(' ')' 'word' 'arg'. Comentario some."""
+    toks: list[tuple[str, str, int]] = []
+    i, n = 0, len(texto)
+    while i < n:
+        c = texto[i]
+        if c.isspace():
+            i += 1
+            continue
+        if c == "#":
+            m = _RE_BRACKET_COMENT.match(texto, i)
+            if m:
+                fecho = "]" + m.group(1) + "]"
+                fim = texto.find(fecho, m.end())
+                i = n if fim < 0 else fim + len(fecho)
+            else:
+                fim = texto.find("\n", i)
+                i = n if fim < 0 else fim
+            continue
+        if c in "()":
+            toks.append((c, c, i))
+            i += 1
+            continue
+        if c == '"':
+            j, buf = i + 1, []
+            while j < n and texto[j] != '"':
+                if texto[j] == "\\" and j + 1 < n:
+                    buf.append(texto[j:j + 2])
+                    j += 2
+                else:
+                    buf.append(texto[j])
+                    j += 1
+            toks.append(("arg", "".join(buf), i))
+            i = j + 1
+            continue
+        m = _RE_BRACKET.match(texto, i)
+        if m:
+            fecho = "]" + m.group(1) + "]"
+            fim = texto.find(fecho, m.end())
+            fim = n if fim < 0 else fim
+            toks.append(("arg", texto[m.end():fim], i))
+            i = min(n, fim + len(fecho))
+            continue
+        j = i
+        while j < n and not texto[j].isspace() and texto[j] not in '()"#':
+            j += 1
+        toks.append(("word", texto[i:j], i))
+        i = j
+    return toks
+
+
+def _chamadas_cmake(toks):
+    """[(comando_minusculo, [(valor, pos, eh_string)], pos_do_comando)]."""
+    out = []
+    i = 0
+    while i < len(toks):
+        tipo, valor, pos = toks[i]
+        if tipo == "word" and i + 1 < len(toks) and toks[i + 1][0] == "(":
+            args, depth, j = [], 0, i + 2
+            while j < len(toks):
+                t, v, p = toks[j]
+                if t == "(":
+                    depth += 1
+                elif t == ")":
+                    if depth == 0:
+                        break
+                    depth -= 1
+                else:
+                    args.append((v, p, t == "arg"))
+                j += 1
+            out.append((valor.lower(), args, pos))
+            i = j + 1
+        else:
+            i += 1
+    return out
+
+
+def _ligacoes(chamadas) -> dict[str, list[tuple[str, int]]]:
+    """Valores que cada variavel pode assumir (set e foreach IN ITEMS).
+
+    Variavel de foreach fora de ITEMS vira valor vazio ("") de proposito: "" nunca
+    esta na lista de permissao, entao o uso dela aparece como violacao.
+    """
+    b: dict[str, list[tuple[str, int]]] = {}
+    for nome, args, _pos in chamadas:
+        if not args:
+            continue
+        if nome == "set":
+            b.setdefault(args[0][0], []).extend((v, p) for v, p, _ in args[1:])
+        elif nome == "foreach":
+            var = args[0][0]
+            if len(args) >= 3 and args[1][0] == "IN" and args[2][0] == "ITEMS":
+                b.setdefault(var, []).extend((v, p) for v, p, _ in args[3:])
+            else:
+                b.setdefault(var, []).append(("", args[0][1]))
+    return b
+
+
+def _expandir(valor: str, pos: int, b, prof: int = 0) -> list[tuple[str, int]]:
+    """Resolve ${VAR} por substituicao. Nome nao resolvido vira "" (fail-secure)."""
+    m = _RE_VAR.search(valor)
+    if not m:
+        return [(valor, pos)]
+    if prof > 8 or m.group(1) not in b:
+        return [("", pos)]
+    saida: list[tuple[str, int]] = []
+    for val, p in b[m.group(1)]:
+        novo = valor[:m.start()] + val + valor[m.end():]
+        saida.extend(_expandir(novo, p, b, prof + 1))
+    return saida
+
+
+def achados_cmake(texto: str) -> list[tuple[set[int], int, str, str]]:
+    """Violacoes da lista de permissao num arquivo CMake.
+
+    Devolve (linhas_envolvidas, linha_principal, motivo, trecho). linhas_envolvidas
+    inclui a linha do uso E a linha da ligacao de variavel que o resolveu, para o
+    gate reprovar quando QUALQUER uma delas e acrescentada pelo commit.
+    """
+    nl = [m.start() for m in re.finditer("\n", texto)]
+    linhas_txt = texto.splitlines()
+
+    def linha(pos: int) -> int:
+        return bisect.bisect_left(nl, pos) + 1
+
+    chamadas = _chamadas_cmake(_tokens_cmake(texto))
+    b = _ligacoes(chamadas)
+    out: list[tuple[set[int], int, str, str]] = []
+
+    def registra(pos_uso: int, pos_origem: int, motivo: str) -> None:
+        lu, lo = linha(pos_uso), linha(pos_origem)
+        trecho = linhas_txt[lu - 1].strip()[:100] if lu <= len(linhas_txt) else ""
+        out.append(({lu, lo}, lu, motivo, trecho))
+
+    for nome, args, pos in chamadas:
+        if nome == "target_link_libraries":
+            for v, p, _ in args[1:]:                       # args[0] e o alvo, nao dependencia
+                if not _ehlink_palavra(v):
+                    for nm, po in _expandir(v, p, b):
+                        if not PERMITIDO_TARGET.fullmatch(nm):
+                            registra(p, po, f"target_link_libraries fora da lista: '{nm or v}'")
+        elif nome == "find_package":
+            if not args:
+                registra(pos, pos, "find_package sem nome")
+            else:
+                for nm, po in _expandir(args[0][0], args[0][1], b):
+                    if nm.casefold() != PERMITIDO_PACOTE:
+                        registra(args[0][1], po, f"find_package fora da lista: '{nm or args[0][0]}'")
+        elif nome in COMANDOS_FETCH_NOME or nome in COMANDOS_FETCH_LISTA:
+            nomes = args[:1] if nome in COMANDOS_FETCH_NOME else args
+            if not nomes:
+                registra(pos, pos, f"{nome} sem nome")
+            for v, p, _ in nomes:
+                for nm, po in _expandir(v, p, b):
+                    if nm.casefold() != PERMITIDO_PACOTE:
+                        registra(p, po, f"{nome} fora da lista: '{nm or v}'")
+            if nome in COMANDOS_FETCH_NOME:
+                _origens_fetch(nome, args, pos, b, registra)
+    return out
+
+
+def _origens_fetch(nome, args, pos, b, registra) -> None:
+    """Origem de download: so a URL canonica do GlintFx, em TODOS os valores da chave.
+
+    Um valor de URL e tudo o que vem depois da chave ate a proxima palavra-chave
+    (token so de maiusculas, que nunca e URL). Origem que nao e git canonico
+    (SVN, HG, CVS, DOWNLOAD_COMMAND) reprova em qualquer posicao.
+    """
+    for k, (v, p, _) in enumerate(args):
+        if v in ORIGENS_PROIBIDAS:
+            registra(p, p, f"{nome} com origem proibida: '{v}'")
+        elif v in ORIGENS_GIT:
+            j = k + 1
+            if j >= len(args):
+                registra(p, p, f"{nome}: '{v}' sem valor")
+            while j < len(args) and not _RE_PALAVRA_CHAVE.fullmatch(args[j][0]):
+                vv, pv, _ = args[j]
+                for nm, po in _expandir(vv, pv, b):
+                    if not URL_PERMITIDA.fullmatch(nm):
+                        registra(pv, po, f"{nome} com URL fora da lista: '{nm or vv}'")
+                j += 1
+
+
+def _ehlink_palavra(v: str) -> bool:
+    return v.upper() in PALAVRAS_LINK and "${" not in v
+
+
+# --- varredura ----------------------------------------------------------------------
+
+def achados_de_nome(caminho: str) -> list[tuple[str, int, str, str]]:
+    """Nome proibido no CAMINHO do arquivo (o nome do arquivo tambem e texto)."""
+    return [(caminho, 0, nome, caminho[:100])
+            for nome, padrao in _PADROES.items() if padrao.search(caminho)]
+
+
+def achados_de_texto(caminho: str, texto: str) -> list[tuple[str, int, str, str]]:
+    """Varredura do conteudo inteiro: nome proibido + lista de permissao CMake."""
+    out = []
+    linhas = texto.splitlines()
+    for nome, padrao in _PADROES.items():
+        for m in padrao.finditer(texto):
+            linha = texto.count("\n", 0, m.start()) + 1
+            out.append((caminho, linha, nome, linhas[linha - 1].strip()[:100]))
+    if eh_cmake(caminho):
+        for _linhas, linha, motivo, trecho in achados_cmake(texto):
+            out.append((caminho, linha, motivo, trecho))
+    return out
 
 
 def main() -> int:
@@ -182,6 +524,7 @@ def main() -> int:
     for caminho in arquivos:
         if isento(caminho):
             continue
+        achados += achados_de_nome(caminho)
         p = Path(caminho)
         if not p.is_file():
             continue
@@ -190,11 +533,7 @@ def main() -> int:
         except (UnicodeDecodeError, OSError):
             continue                              # binario, cifrado ou ilegivel: fora do escopo
         varridos += 1
-        for nome, padrao in PROIBIDOS.items():
-            for m in re.finditer(padrao, texto):
-                linha = texto.count("\n", 0, m.start()) + 1
-                trecho = texto.splitlines()[linha - 1].strip()[:100]
-                achados.append((caminho, linha, nome, trecho))
+        achados += achados_de_texto(caminho, texto)
 
     if not quiet:
         print(f"lei-zero-guard: {varridos} arquivos de texto varridos, "
@@ -205,7 +544,10 @@ def main() -> int:
         if not quiet:
             print("lei-zero-guard: LIMPO. Nenhuma dependencia proibida no corpus.")
         return 0
+    return _relatorio_de_arvore(achados)
 
+
+def _relatorio_de_arvore(achados) -> int:
     porNome: dict[str, int] = {}
     for _, _, nome, _ in achados:
         porNome[nome] = porNome.get(nome, 0) + 1
@@ -223,7 +565,6 @@ def main() -> int:
     return 2
 
 
-
 def gate(intervalo: str | None = None, quiet: bool = False) -> int:
     """Portao de pre-commit/CI: bloqueia commit que ACRESCENTA dependencia proibida.
 
@@ -239,29 +580,37 @@ def gate(intervalo: str | None = None, quiet: bool = False) -> int:
     """
     try:
         adicionadas = linhas_adicionadas(intervalo)
+        caminhos = caminhos_alterados(intervalo)
     except GitDiffError as e:
-        print("\n" + "=" * 68, file=sys.stderr)
-        print("LEI ZERO: commit BLOQUEADO -- nao consegui medir o diff.", file=sys.stderr)
-        print("=" * 68, file=sys.stderr)
-        print(f"\n{e}\n", file=sys.stderr)
-        print("Isto NAO e um passe silencioso: git falhou, entao o gate reprova\n"
-              "por seguranca (fail-secure). Nao houve varredura nenhuma.\n",
-              file=sys.stderr)
-        return 2
+        return _bloqueio_de_diff(e)
 
-    arquivos_no_diff = sorted({caminho for caminho, _, _ in adicionadas})
-    arquivos_varridos = [c for c in arquivos_no_diff if not isento(c)]
+    por_arquivo: dict[str, set[int]] = {}
+    for caminho, linha, _texto in adicionadas:
+        por_arquivo.setdefault(caminho, set()).add(linha)
 
-    violacoes = []
+    violacoes: list[tuple[str, int, str, str]] = []
     for caminho, linha, texto in adicionadas:
         if isento(caminho):
             continue
-        for nome, padrao in PROIBIDOS.items():
-            if re.search(padrao, texto):
+        for nome, padrao in _PADROES.items():
+            if padrao.search(texto):
                 violacoes.append((caminho, linha, nome, texto.strip()[:100]))
 
+    varridos = [c for c in caminhos if not isento(c)]
+    for caminho in varridos:
+        violacoes += achados_de_nome(caminho)
+        if eh_cmake(caminho):
+            try:
+                texto = conteudo_novo(caminho, intervalo)
+            except GitDiffError as e:
+                return _bloqueio_de_diff(e)
+            acrescidas = por_arquivo.get(caminho, set())
+            for envolvidas, linha, motivo, trecho in achados_cmake(texto):
+                if envolvidas & acrescidas:
+                    violacoes.append((caminho, linha, motivo, trecho))
+
     if not quiet:
-        print(f"lei-zero-guard: {len(arquivos_varridos)} arquivo(s) do diff "
+        print(f"lei-zero-guard: {len(varridos)} arquivo(s) do diff "
               f"varrido(s), {len(violacoes)} violacao(oes).")
 
     if not violacoes:
@@ -287,6 +636,17 @@ def gate(intervalo: str | None = None, quiet: bool = False) -> int:
           file=sys.stderr)
     print("ja deveria estar isento -- veja ISENTOS neste arquivo.", file=sys.stderr)
     print("Para uma excecao pontual e consciente:  LEI_ZERO_GUARD=off git commit ...\n",
+          file=sys.stderr)
+    return 2
+
+
+def _bloqueio_de_diff(e: GitDiffError) -> int:
+    print("\n" + "=" * 68, file=sys.stderr)
+    print("LEI ZERO: commit BLOQUEADO -- nao consegui medir o diff.", file=sys.stderr)
+    print("=" * 68, file=sys.stderr)
+    print(f"\n{e}\n", file=sys.stderr)
+    print("Isto NAO e um passe silencioso: git falhou, entao o gate reprova\n"
+          "por seguranca (fail-secure). Nao houve varredura nenhuma.\n",
           file=sys.stderr)
     return 2
 
