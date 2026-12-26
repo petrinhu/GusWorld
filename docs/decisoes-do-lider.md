@@ -5408,3 +5408,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Ao instalar o módulo (verbatim do líder; a linguagem é o C-Arcane):** Gus: "Legal, funfou. Agora vou ajeitar aqui umas variáveis, classes, vai, compila... [O display da tela onde aparecem as mensagens simula uma tela de compilação de c em poucos segundos]. Pronto".
 - **Na primeira abertura do mapa (verbatim):** Gus: "Bem intesserante, essa linguagem é maravilhosa. Já consegui abrir no mapa o Núcleo e os distritos... É onde eu moro né? O mínimo... O restante só andando por lá depois." [Ele gosta de fazer tracadilhos internos com as silabas e letras das palavras]. [Troque C pela linguagem equivalente no jogo]
 - **Cidade inicial revelada:** Núcleo e Distritos.
+
+## 2026-12-26 00:23 -0300, Faraday na primeira dungeon, Lemon-Gama e nomes dos módulos
+
+- **Faraday (verbatim):** "Ele fala algo relativo à carta, mas que falta algo, em tom misterioso. Elabore a fala e mostre para aprovacao".
+- **Base do Tavus-Drive (verbatim):** "A base é a Lemon-Gama. O rádio liga nela".
+- **Módulo de Rastro (verbatim):** "Sucata do Pátio. Precisamos dar um nome a esse módulo e todos os outros. Nome técnico para quem mexe em tecnologia no jogo e nome coloquial. Coloquial é Módulo de Rastro. E técnico? Ou outros médulos devem ser assim tb."
+- **O que o 100% destrava (verbatim):** "Gus já deu a ideia do Novo Jogo+". A condição de liberação está em confirmação.
