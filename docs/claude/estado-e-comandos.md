@@ -28,7 +28,7 @@ Nenhum conteúdo se corta por não caber num jogo curto, e a duração só se me
 - **A espinha de cinco camadas existe como alvos:** `core/`, `content/`, `domain/`, `app/` e `present/`, cada uma com `CMakeLists.txt` próprio e dependência só para baixo (GW-17). ⚠️ **`present/` nasce DESLIGADA**, atrás da opção `GUSWORLD_PRESENT`, porque a GW-06 e a GW-27 a mantêm bloqueada até o GlintFx ter entrada e texto.
 - **`tests/` existe**, com o harness próprio em `tests/harness/` (sem framework de terceiro, ADR-025) e os autotestes em `tests/selftest/`. `grep -cE '^add_test' tests/CMakeLists.txt` responde quantos testes são registrados sem condição. Os testes do `-Werror` e dos sanitizadores ficam dentro de `if(...)` e indentados, então essa conta não os inclui. O total depende das opções de configuração, e o número que vale é o do `ctest -N` sobre o build configurado.
 - **Não há `include/` nem `src/`**, e isso é desenho, não falta: o código mora nas cinco camadas.
-- **Nada do GlintFx entra ainda.** Nenhum `find_package`, nenhum `add_subdirectory` de framework, nenhum diretório `framework/`. O submódulo entra quando `present/` for desbloqueada, por decisão do líder de 11/10/2026.
+- **Nada do GlintFx entra ainda.** Nenhum `find_package`, nenhum `add_subdirectory` de framework, nenhum diretório `framework/`. O submódulo entra já na primeira fatia de regras, só com o sorteio visível às regras, com a trava das camadas conferindo e a tela desligada (decisão do líder de 24/12/2026).
 
 **O que existe hoje, fora de código de jogo** (contado por `find`/`ls`):
 
