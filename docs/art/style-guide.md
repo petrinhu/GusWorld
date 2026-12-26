@@ -130,6 +130,8 @@ Decisão do líder de 23/12/2026: o jogo tem dois vermelhos, cada um com nome e 
 
 A marca muda pouco de tom. **Hex escolhido pelo líder em 24/12/2026:** o vermelho do dragão é `#D13C24`, do mock B ("Brasa"), entre os três mocks mostrados no Firefox.
 
+**Exceção registrada (decisão do líder de 26/12/2026, 12:51):** o desenho do Diário usa um terceiro tom de vermelho, permitido como exceção à regra dos dois vermelhos. A exceção vale para esse desenho; nos demais desenhos do jogo, os dois vermelhos da tabela seguem como regra.
+
 ## 5. Lighting bible
 
 **Quem ilumina é o GlintFx (decisão do líder de 23/12/2026).** A luz sai do motor, em tempo de execução, sobre a imagem comum: nenhuma imagem leva segundo desenho para a luz, como mapa de relevo (normal map), e a arte não depende de desenho novo para a luz funcionar. A sombra no chão e a luz com volume sobre o sprite estão na §13.
@@ -292,5 +294,5 @@ Pontos da spec 2D detalhada; os que já têm decisão do líder dizem onde ela e
 
 ---
 
-**Última revisão:** 2026-12-23: os oito ambientes sonoros aprovados pelo líder entram na coluna de som da §4.5; decisões de arte do líder de 23/12/2026: as três âncoras de referência (§2), a faixa do laranja do Gus (§1, §3, §4.3), os dois vermelhos (§4.6), a luz do GlintFx sem segundo desenho (§5), a regra de chão (§7), a tela-base de 1920x1080 (§8), uma técnica só para o elenco (§9), o efeito à parte (§11, §13), a marca em duas camadas (§12), a ficha de 8 conferências (§14), a produção de imagem (§15), a bancada de arte (§16) e a abertura do monitor antigo (§17).
+**Última revisão:** 2026-12-26: o terceiro vermelho do desenho do Diário entra como exceção registrada em §4.6 (decisão do líder de 26/12/2026, 12:51). Revisão anterior: 2026-12-23: os oito ambientes sonoros aprovados pelo líder entram na coluna de som da §4.5; decisões de arte do líder de 23/12/2026: as três âncoras de referência (§2), a faixa do laranja do Gus (§1, §3, §4.3), os dois vermelhos (§4.6), a luz do GlintFx sem segundo desenho (§5), a regra de chão (§7), a tela-base de 1920x1080 (§8), uma técnica só para o elenco (§9), o efeito à parte (§11, §13), a marca em duas camadas (§12), a ficha de 8 conferências (§14), a produção de imagem (§15), a bancada de arte (§16) e a abertura do monitor antigo (§17).
 

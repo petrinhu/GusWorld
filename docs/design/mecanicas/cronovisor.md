@@ -43,7 +43,7 @@ Separação de condições, como no rádio (`radio-padre-landell.md` §9): a **c
 
 ## 4. A placa Lemon-Gama
 
-A interface entre os dois aparelhos analógicos e o Tavus-Drive é uma placa de Lemon-Gama. É uma placa de computador de placa única, pequena e montada por um técnico só, sobre a qual o Joaquim fabrica a interface do Cronovisor e do rádio.
+A interface entre os dois aparelhos analógicos e o Tavus-Drive é uma placa de Lemon-Gama. É uma placa de computador de placa única, pequena e montada por um técnico só, sobre a qual o Joaquim fabrica a interface do Cronovisor e do rádio. Lemon-Gama é o nome comercial de uma SBC (computador de placa única) muito usada no GusWorld, e a placa do Gus é modificada por ele (decisão do líder de 26/12/2026, 12:51).
 
 Por que uma placa de computador faz sentido aqui: o rádio e o Cronovisor são aparelhos analógicos (bobina, diafragma, tubo, cristal), e o Tavus-Drive é o executor digital, que roda o eco compilado. Alguma coisa precisa ler o sinal analógico, convertê-lo e entregar pulso ao executor, e fazer o caminho inverso para a imagem. Um computador de placa única é exatamente esse meio-termo, e é o que um técnico analógico consegue manter com as próprias mãos.
 
@@ -220,4 +220,4 @@ Estas seis questões não foram decididas por agente. Não se resolvem sem o lí
 
 **Grounding de pesquisa** (verbetes em inglês `Pellegrino_Ernetti` e `Chronovisor`, consultados em 11/10/2026, sem o verbete em português disponível): nascimento em 13/10/1925, Rocca Santo Stefano; morte em 08/04/1994, Veneza; entrada na Abadia de San Giorgio Maggiore em 1941; alegação de 1972 sobre um visor mudo do passado; foto da Crucificação identificada como escultura de Lorenzo Coullaut Valera, espelhada em relação ao original, segundo a página do Cronovisor; Gemelli num gravador em 15/09/1952, segundo o relato de Peter Krassa; confissão de leito de morte, citada na Wikipedia. A versão de que Ernetti sustentou a alegação até morrer vem de uma fonte do líder e não foi encontrada nas consultas. Os itens não confirmados estão em §9.
 
-**Última revisão:** 2026-12-26: a câmera espectral (`docs/design/mecanicas/filmadora-espectral.md`) mostra o presente e este mostra o passado; o parágrafo sobre as duas peças foi acrescentado na §1 (decisão do líder de 08:35).
+**Última revisão:** 2026-12-26: Lemon-Gama é o nome comercial de uma SBC muito usada no GusWorld, e a placa do Gus é modificada por ele, no começo da §4 (decisão do líder de 26/12/2026, 12:51); a câmera espectral (`docs/design/mecanicas/filmadora-espectral.md`) mostra o presente e este mostra o passado; o parágrafo sobre as duas peças foi acrescentado na §1 (decisão do líder de 08:35).

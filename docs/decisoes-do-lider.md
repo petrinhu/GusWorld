@@ -5622,3 +5622,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Bráquete depois da traição:** quem cola é a Gargi.
 - **Exo-botas:** continuam, como mais um aparelho vestível do Gus.
 - **Terceiro vermelho no desenho do Diário:** permitido; a regra de arte ganha a exceção.
+
+## 2026-12-26 12:54 -0300, sorteio espera a GlintFx, antena indica o PEM e o doutor fora da FIR
+
+- **Sorteio da GlintFx na primeira parte das regras:** esperar o aviso da GlintFx sobre as funções que faltam. Revê a decisão de 24/12 ("o GlintFx entra já na primeira fatia de regras, só com o sorteio visível").
+- **Antena do lado esquerdo:** além do rádio e dos fantasmas, a força do chiado indica a direção da fonte de interferência dentro da dungeon.
+- **Doutor que ajusta o aparelho:** não trabalha na oficina da FIR, que só vende peça.
+- **Incômodo do aparelho (verbatim):** "ja respondi isso".
