@@ -23,6 +23,8 @@ Diary entry registra: *"Existe um reino abaixo da cidade. Não consigo descer. Q
 NPC inseto com lentes redondas vende mapas dos Dutos Infernais por moedas. Fala:
 > "Compre o mapa primeiro. Explorar sem mapa é desperdício de juventude."
 
+> **Nota de gíria (a fala não muda):** "moeda" é gíria para token-rádio, e em gusworld não existe dinheiro físico. O mapa se paga em token-rádio. Decisão do líder de 26/12/2026 (12:29).
+
 Se Gus tenta atravessar a região sem comprar, o NPC suspira: *"Você vai voltar."*
 
 ---

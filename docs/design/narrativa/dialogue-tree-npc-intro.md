@@ -10,7 +10,7 @@
 
 ## 1. Papel e identidade (canônico)
 
-**Função dramática:** "âncora de chegada". Estabelece tom (cidade ciber-gótica habitada, não vazia), valida a curiosidade do Gus (P4), e dá o gancho diegético para o 1º nó de lore SEM entregar a solução (P1: info, não poder). NÃO dá quest, NÃO dá item, NÃO ensina botão.
+**Função dramática:** "âncora de chegada". Estabelece tom (cidade ciber-gótica habitada, não vazia), valida a curiosidade do Gus (P4), e dá o gancho diegético para o 1º nó de lore SEM entregar a solução (P1: info, não poder). NÃO dá quest, NÃO dá item, NÃO ensina botão. Desde 26/12/2026 (decisão do líder), ele também explica o token-rádio no primeiro encontro, e o saldo de token-rádio aparece a partir dali; a intenção fica no nó `n3_reconverge` (§2), sem fala escrita.
 
 **Tom de voz (stub):** velho técnico de praça, seco-afetuoso, fala em meia-frase, trata Gus como adulto-pequeno (respeita a inteligência, não infantiliza). Contraponto geracional: ele lembra a Era 2, Gus lê o presente. Subtexto > texto: ele sabe mais do que diz. A meia-frase é com o Gus, que ele não conhece; com o bairro, ele fala demais e filosofa, e é por isso que o bairro o chama de Platão.
 
@@ -47,7 +47,7 @@ Tabela de nós (ID + intent stub):
 | `n2a_curioso` | resposta a "[Perguntar o que e aquilo]"; ele devolve enigma, nao resposta (P1) | -> `n3` |
 | `n2b_pragmatico` | resposta a "[Perguntar se e perigoso / por onde sigo]"; aponta direcao, tom util | -> `n3` |
 | `n2c_seco` | resposta a "[Encerrar / so acenar]"; respeita o silencio, fecha curto | -> `n3` |
-| `n3_reconverge` | despedida comum + 1 frase de cor (Era 2 echo, foreshadow leve); seta flags de saida | -> `[EXIT]` |
+| `n3_reconverge` | despedida comum + 1 frase de cor (Era 2 echo, foreshadow leve); no first-visit, explica o token-rádio antes da saída (intenção, sem fala; decisão de 26/12/2026); seta flags de saida | -> `[EXIT]` |
 | `n7_revisit_hub` | dispatcher de revisita por estado (§7) | -> n8a/n8b/n8c |
 
 **Voz do Gus nas escolhas (P4):** as 3 opções de jogador são deduzidas/curiosas, nunca power-fantasy. Ex. de intent: `[Curioso: o padrao naquilo nao fecha]`, `[Pragmatico: por onde se anda aqui?]`, `[Seco: acenar e seguir]`. Prose final = narrative-writer.

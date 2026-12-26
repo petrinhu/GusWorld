@@ -4,6 +4,8 @@
 
 **Contexto:** Cauã testa um conjuro rápido. Funciona instantâneo. Tenta de novo, falha.
 
+> **Nota de gíria (a fala não muda):** a piada é de ouvido, "cache" lido como "cash". Em gusworld não existe dinheiro físico, e "moeda" é gíria para token-rádio; a pergunta "Você quer dinheiro?" fica como está, porque o equívoco é a graça. Decisão do líder de 26/12/2026 (12:29).
+
 ```
 [DUTOS INFERNAIS, Cauã se exibe.]
 

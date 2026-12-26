@@ -5608,3 +5608,17 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 
 - **Emenda da GW-17, confirmada pelo líder depois do argumento contra:** a lista fechada leva um nome só, o cabeçalho de entrada do sorteio, que pode incluir os arquivos internos do sorteio da GlintFx; o conferidor reprova se algo de fora da pasta do sorteio for puxado por ele. Nada se liga. Resposta: "Confirmo assim (Recomendado)".
 - **Quem explica o token-rádio ao Gus:** Seu Bertoldo.
+
+## 2026-12-26 12:29 -0300, preços ancorados no dólar, token conhecido cedo, "moeda" como gíria e eremita
+
+- **Preços (verbatim):** "Aprovo incialemnte mas recalcule se necessario: O crédito do jogo deve ser 1:1 com dolar para facilitar o calculo dos bens de consumo e servicos no jogo (sempre pesquise o mais proximo possivel ao produto/servico no mercado dos USA no momento da pesquisa e o token-radio deve ser equivalente a 3x o credito do jogo. Com essa ancoragem fica mais fácil ao agente da economia ou atrapalha a jogabilidade? Pesquise na web e comunidades".
+- **Quando o token aparece:** o Seu Bertoldo explica no começo e o saldo aparece daí; as cartas piratas vêm depois. Vale sobre o saldo oculto até as cartas piratas.
+- **Dinheiro físico (verbatim):** "moeda é gíria pra token-radio".
+- **Eremita antes de o jogador conhecer o token:** ele explica em uma frase, e o jogador volta quando puder pagar.
+
+## 2026-12-26 12:51 -0300, Lemon-Gama, bráquete, exo-botas e terceiro vermelho
+
+- **Lemon-Gama (verbatim):** "Nome comercial de uma SBC amplamente usada em gusworld. A de Gus é modificado por ele".
+- **Bráquete depois da traição:** quem cola é a Gargi.
+- **Exo-botas:** continuam, como mais um aparelho vestível do Gus.
+- **Terceiro vermelho no desenho do Diário:** permitido; a regra de arte ganha a exceção.
