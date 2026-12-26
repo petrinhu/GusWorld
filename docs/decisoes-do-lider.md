@@ -5338,3 +5338,31 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Soldas:** são duas, por duas mãos; valem a entrada da Gargi e a da Edilma.
 - **O avô sem nome:** pista nas genealogias no Ato 2, resposta no Ato 3.
 - **Motivo do Seu Bertoldo:** resolvido neste jogo, na revelação do banco.
+
+## 2026-12-25 22:09 -0300, borracha, Gargi, primos e aparelho do Yakov
+
+- **Borracha do mapa:** o GlintFx faz.
+- **Gargi é Vance:** ficha nas árvores de família do arquivo, no Ato 2.
+- **Gus e Bento primos:** nível Ouro, nas genealogias, antes da subida.
+- **Aparelho do Yakov e Patch-Zero:** documento da empresa no nível Ouro.
+
+## 2026-12-25 22:11 -0300, Tehul, placas do Tehul, missão da chave e nome pulado
+
+- **Tehul:** descoberto numa câmara ligada à Catedral-Mãe, sem o jogador saber onde ela fica.
+- **Placas do Tehul:** são três novas, além das três do mestre-engenheiro.
+- **Missão da chave do Newton:** existe em todos os ramos; no de sucesso o líder dá depois a causa do lacre.
+- **Nome pulado na recitação:** o do irmão-aprendiz do Bento.
+
+## 2026-12-25 22:14 -0300, silêncio, quarenta nomes, sumidos, livros e placas em pedaços
+
+- **Silêncio do calendário:** respondido em parte no Ato 3, com texto do líder.
+- **"Quarenta nomes":** a frase fica; é o número em que quem fala acredita.
+- **Ardenia, Cândido Rui e Bartolo Penkin (verbatim):** "livro na biblioteca (vamos depois discutir que livros existem, por titulo e qual o conteudo). Exemplo: pagan ultima VIII tem inumeros livros. Pesquise"
+- **Placas que viraram sucata (verbatim):** "opcao 1. Remonta na bancada pública ou do ap do gus ou do porao do predio"
+
+## 2026-12-25 22:18 -0300, Lia, cordão do Dante, vilarejo e força antiga
+
+- **Por que a Lia durou (verbatim):** "livro"
+- **O que é "antigo" no cordão do Dante:** resposta no Retorno, neste jogo.
+- **Vilarejo que não lembra de ter se mudado:** respondido neste jogo, no ritual.
+- **Força antiga (verbatim):** "Nome agora, mas quem diz o nome é interrompido no meio da fala por [evento] e para de falar quando diz: Se chama [nome], o motivo é... [acontece o evento e ele não fala mais]"
