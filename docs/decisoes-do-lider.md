@@ -5276,3 +5276,9 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Limite de tempo de jogo (verbatim):** "Controle no jogo com opcao de limitar tempo de jogo com controle paterno, controlado por senha dos pais. Peça ao glintfx a feature de contar tempo internaemnte, obter data para o bloqueio sair no outro dia e ele fazer o  bloqueio do jogo. QUando der o tempo, você salva o jogo no slot auto, bloqueia tela, abre letreiro de tempo diário acabado e os botoes ok [volta ao menu inicial], seguir jogando [abre nova tela pedindo senha dos pais, se acertar, opcao de [veja as do iphone]]"
 - **Novo Jogo + (verbatim):** "Nunca na V1. Ideia do Gus Dragon: após zerar no difícil ou hardcore aparece no menu a opcao \"Novo Jogo +\" com algum bonus, como dungeon extra, ou missão extra etc [sugira] e continua com os mesmos itens nessa opcao."
 - **Tabela de mistérios (verbatim):** "sim e aponte pra ela pra nao esquecer".
+
+## 2026-12-25 21:10 -0300, opções da senha, recuperação e Novo Jogo +
+
+- **Depois da senha dos pais:** as opções do iPhone (mais 15 minutos, mais 1 hora, o dia todo, cancelar).
+- **Senha esquecida:** pergunta secreta.
+- **Novo Jogo + (verbatim):** as quatro (dungeon extra, missão extra, eremita revelado, diálogos novos) e "Uma missão extra, num dungeon extra. Chegando ao fim, estarão todos os membros da party como se fossem atores (por isso não tem ninguém morto) pulando e festejando (fazendo as dancas dos easter eggs de codigos de jogos sem o botao de acao e o eremita. Música festiva exclusiva da área toca. Focos de holofote (5) vagam pelo cenário. Ao falar com os personagens: eremita: explica sua lore. Membros da party: uma mensagem de congratulações dentro de sua personalidade e com trocadilhos de sua linguagem de programação."
