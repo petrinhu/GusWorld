@@ -5665,3 +5665,10 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Linha do tempo pausada:** quando voltar, é corrigida pelas respostas de 25/12.
 - **Sete dungeons com lugar e sem momento (verbatim):** "vamos discutir".
 - **123 nomes sem momento:** todos aparecem no jogo, cada um com lugar e gatilho (morador, documento achável ou voz no rádio).
+
+## 2026-12-26 13:54 -0300, momento de quatro dungeons
+
+- **Cordas Emaranhadas (Catedrais):** o jogador entra para buscar o Bento; resolver as cordas é o que faz ele entrar no grupo.
+- **Jardim de Conway (Selve Sombria):** o jogador entra para buscar a Jaci; atravessar o jardim é como ela entra no grupo.
+- **Esconderijo do Dante (Ferrovelhos):** depois da traição, o grupo vai lá e acha as provas do que ele fazia e por quê.
+- **Dungeon-segredo do Faraday:** é a primeira dungeon; as duas viram a mesma. A contagem de 21 fica com uma vaga, a decidir.
