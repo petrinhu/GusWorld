@@ -5564,3 +5564,7 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Três efeitos sonoros de menu provisórios (verbatim):** "eu criei".
 - **Suno:** a nota pública de uso de IA passa a citar a música da arena.
 - **GlintFx na primeira fatia de regras:** em aberto; o líder pediu explicação.
+
+## 2026-12-26 09:36 -0300, sorteio da GlintFx: pedir e esperar
+
+- O líder escolheu primeiro ampliar a lei; ouvido o argumento contra, decidiu: **pedir à GlintFx o sorteio num arquivo só, sem ligar o framework, e esperar**. A GW-17 não muda e as regras começam sem sorteio. Vale sobre a decisão de 24/12 de usá-lo já na primeira fatia.
