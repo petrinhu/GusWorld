@@ -22,6 +22,7 @@ In short: the author and director of this game is human. The AI is the tool.
 - **[Gemini](https://gemini.google.com/) ("nano banana") and [Grok](https://grok.com/) (xAI):** 2D concept image generation, from prompts derived from the game's lore and my decisions.
 - **[Tripo3D](https://www.tripo3d.ai/):** 3D concept art (image-to-3D), a production tool only, feeding a bake-to-sprite pipeline. The game itself is 2D at runtime.
 - **[PixelLab](https://www.pixellab.ai/):** AI-assisted pixel art and sprite generation and animation (multi-direction characters, animation from a single reference image).
+- **[Suno](https://suno.com/):** AI music generation; the arena music was generated with it.
 
 All prompts used for image and sprite generation were derived from the game's lore and from decisions I had already made; nothing was generated blind or left unsupervised.
 
@@ -81,6 +82,7 @@ Em resumo: o autor e diretor do jogo é humano; a IA é a ferramenta.
 - **[Gemini](https://gemini.google.com/) ("nano banana") e [Grok](https://grok.com/) (xAI):** geração de imagem conceitual 2D, a partir de prompts derivados da lore do jogo e das minhas decisões.
 - **[Tripo3D](https://www.tripo3d.ai/):** arte conceitual 3D (image-to-3D), só ferramenta de produção, alimentando um pipeline de bake-para-sprite. O jogo em si é 2D em runtime.
 - **[PixelLab](https://www.pixellab.ai/):** geração e animação de pixel art assistida por IA (personagens multi-direção, animação a partir de uma única imagem de referência).
+- **[Suno](https://suno.com/):** geração de música por IA; a música da arena foi gerada com ele.
 
 Todos os prompts usados na geração de imagem e sprite foram derivados da lore do jogo e de decisões que eu já tinha tomado; nada foi gerado às cegas ou sem supervisão.
 
@@ -122,4 +124,4 @@ O autor e diretor deste jogo é humano. A IA é uma ferramenta: uma digitadora r
 
 ---
 
-*Last updated / última atualização: 2026-12-23.*
+*Last updated / última atualização: 2026-12-26.*

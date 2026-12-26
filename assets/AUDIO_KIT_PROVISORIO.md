@@ -1,6 +1,6 @@
 # Kit de áudio provisório
 
-**Kit provisório de som: oito arquivos, duas músicas e seis efeitos.** As duas músicas tocam só na primeira fatia jogável (`docs/design/primeira-fatia-jogavel.md`), por decisão do líder de 23/12/2026, e não seguem além dela: a música final sai do gerador de música, e o desenho do som do jogo está na bíblia musical (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §4 e §7). Nada aqui é a assinatura sonora do combate, o leitmotiv de Gus nem o canal 4 de Patch-Zero. Cada arquivo tem a origem declarada abaixo; os três efeitos de menu não têm origem escrita, ficam no repositório até o líder dizer de onde vieram e saem se a origem não se confirmar.
+**Kit provisório de som: oito arquivos, duas músicas e seis efeitos.** As duas músicas tocam só na primeira fatia jogável (`docs/design/primeira-fatia-jogavel.md`), por decisão do líder de 23/12/2026, e não seguem além dela: a música final sai do gerador de música, e o desenho do som do jogo está na bíblia musical (`docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md` §4 e §7). Nada aqui é a assinatura sonora do combate, o leitmotiv de Gus nem o canal 4 de Patch-Zero. Cada arquivo tem a origem declarada abaixo.
 
 As fontes de terceiros abaixo são **CC0, domínio público**, sem atribuição a gerir; a música da arena é conteúdo gerado, declarado.
 
@@ -37,9 +37,9 @@ As fontes de terceiros abaixo são **CC0, domínio público**, sem atribuição 
 
 ### `assets/sfx/menu_click_provisorio.wav`, `menu_hover_provisorio.wav` e `menu_blocked_provisorio.wav`: sons de menu
 
-- **Fonte:** não escrita em nenhum documento. Vieram do projeto anterior, com as demais mídias.
+- **Fonte:** criados pelo líder, que confirmou a autoria em 26/12/2026. Vieram do projeto anterior, com as demais mídias.
 - **Formato medido:** WAV PCM 16-bit, 44.1kHz, estéreo; 0.089s (`menu_click`), 0.055s (`menu_hover`) e 0.28s (`menu_blocked`).
-- **Estado:** ficam até o líder dizer de onde vieram; sem origem confirmada, saem do repositório (decisão do líder de 23/12/2026).
+- **Estado:** ficam no repositório.
 
 ---
 
@@ -84,4 +84,4 @@ As fontes de terceiros abaixo são **CC0, domínio público**, sem atribuição 
 
 ---
 
-**Última revisão:** 2026-12-23: o kit segue as decisões de som do líder de 23/12/2026: as duas músicas tocam só na primeira fatia; cada arquivo tem origem declarada, e os três efeitos de menu sem origem ficam até o líder dizer de onde vieram e saem se ela não se confirmar; o jogo usa dois formatos, efeito sem compressão e música e ambiente comprimidos.
+**Última revisão:** 2026-12-26: o líder confirmou em 26/12/2026 que criou os três efeitos de menu, que ficam no repositório. Revisão anterior: 2026-12-23: o kit segue as decisões de som do líder de 23/12/2026: as duas músicas tocam só na primeira fatia; cada arquivo tem origem declarada, e os três efeitos de menu sem origem ficam até o líder dizer de onde vieram e saem se ela não se confirmar; o jogo usa dois formatos, efeito sem compressão e música e ambiente comprimidos.

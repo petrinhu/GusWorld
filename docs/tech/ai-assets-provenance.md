@@ -68,7 +68,7 @@ Vale como regra geral do repo pra qualquer asset de IA que venha com proveniênc
 
 O restante do kit de áudio ativo (`assets/music/cidade_tema_provisorio.mp3` + os 3 SFX documentados de `assets/sfx/`: `hit_digital_provisorio.wav`, `hit_digital_alt_provisorio.wav`, `ui_confirm_provisorio.wav`) **não é gerado por IA**: é curadoria de bancos CC0 de terceiro (Kenney, OpenGameArt), com proveniência já documentada faixa a faixa em [`assets/AUDIO_KIT_PROVISORIO.md`](../../assets/AUDIO_KIT_PROVISORIO.md). Esses arquivos ficam fora da tabela acima porque a base legal deles é a licença CC0 da fonte original, não um ToS de ferramenta de IA.
 
-Há ainda 3 arquivos SFX versionados sem entrada de proveniência em nenhum doc (`menu_hover_provisorio.wav`, `menu_click_provisorio.wav`, `menu_blocked_provisorio.wav`, todos em `assets/sfx/`). Presumem-se do mesmo lote CC0 curado (mesmo padrão de nome `_provisorio`), mas isso **não está confirmado por escrito** em nenhum documento existente. Recomenda-se abrir um item de TODO para o criador confirmar a fonte desses 3 arquivos e atualizar `assets/AUDIO_KIT_PROVISORIO.md` de acordo (fora do escopo desta tarefa de correção de licença).
+Os 3 arquivos SFX de menu (`menu_hover_provisorio.wav`, `menu_click_provisorio.wav`, `menu_blocked_provisorio.wav`, todos em `assets/sfx/`) foram criados pelo líder, que confirmou a autoria em 26/12/2026; a ficha deles fica em [`assets/AUDIO_KIT_PROVISORIO.md`](../../assets/AUDIO_KIT_PROVISORIO.md).
 
 ---
 

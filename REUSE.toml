@@ -81,8 +81,8 @@ SPDX-License-Identifier = "LicenseRef-GusWorld-Assets-Reserved"
 # regime de todos os direitos reservados: a regra acima NAO vale para estes
 # arquivos. Titularidade conferida em assets/AUDIO_KIT_PROVISORIO.md (ficha
 # faixa a faixa). Vem DEPOIS de assets/** para vencer (ultima que casa vence,
-# REUSE Spec 3.3). Os menu_*_provisorio.wav NAO estao aqui: origem ainda nao
-# confirmada pelo lider (ver a mesma ficha).
+# REUSE Spec 3.3). Os menu_*_provisorio.wav NAO estao aqui: foram criados
+# pelo lider e ficam na regra assets/** acima (ver a mesma ficha).
 [[annotations]]
 path = ["assets/sfx/hit_digital_provisorio.wav", "assets/sfx/hit_digital_alt_provisorio.wav", "assets/sfx/ui_confirm_provisorio.wav"]
 SPDX-FileCopyrightText = "Kenney Vleugels (kenney.nl)"
