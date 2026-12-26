@@ -5456,3 +5456,9 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **100% (verbatim):** "Panteao dos chefes e sub-chefes, igual hollow-knight, mas com outro nome. E batalhas solo com (sub)chefe selecionado e cenário de luta selecionado. O jogador pode escolher os membros da party (gus obrigatório no meio sempre) para ajudar e as cartas/itens".
 - **Tavus-Drive e gadgets (verbatim):** "mini computador no antebraço, veja nos png que tem lá. Tem também uma antena do lado esquerdo da cabeça, os óculos especiais e o aparelho ortodôntico que também serve de antena. Você nao achou isso no lore antigo? Nada implantado, todos gadgets weareables criados por ele, o único fixo é o aparelho dentário que ele detesta [ver como isso manifesta no jogo], mas que Gus acabou achando um uso tecnológico pra ele".
 - **Módulos de partida (verbatim):** "esses e os gadgets que falei".
+
+## 2026-12-26 01:34 -0300, nome do panteão, lanterna e ficha dos gadgets
+
+- **Panteão dos chefes:** o nome é "Core Dump".
+- **Lanterna do Tavus-Drive:** raio de 3 casas, ajustável até 5 (a 5 a luz fica mais fraca).
+- **Gadgets (verbatim):** "sim, temos que achar função para os gadgets todos. pesquise se já tem alguns". Vale como autorização para atualizar a ficha e os documentos.
