@@ -5395,3 +5395,8 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 
 - **Token-rádio (verbatim):** "quando descobre a venda/uso de cartas pirata". Isso substitui a previsão de economia.md de só ativar o token-rádio numa fase posterior.
 - **Busca no projeto antigo (verbatim):** "busque tudo! lore, itens, decisoes, linha do tempo, tudo!"
+
+## 2026-12-25 23:23 -0300, base da janela de itens confirmada
+
+- **Verbatim:** "é isso mesmo da janela de itens".
+- **Confirmado:** o inventário guarda o conteúdo do SSD (hardware, códigos e algoritmos achados) e os créditos; a VRAM tem lugar próprio na tela, com arte de trilhas de cobre; a ação "Abrir inventário" fica na tecla I, como no mockup antigo de controles. A janela mostra também os tokens-rádio, pela decisão anterior.
