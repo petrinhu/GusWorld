@@ -5760,3 +5760,9 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Entrada pela área do Faraday:** livre, sem carta; a carta da gaiola abre só o lugar secreto daquela área, numa volta depois.
 - **Áreas secretas da primeira dungeon:** 5 (criar uma nova).
 - **Baú do claustro:** abre uma vez só por partida; entra nas contas da economia.
+
+## 2026-12-26 18:40 -0300, sorteio entregue pela GlintFx: G34 e D2 liberados | a ratificar
+
+- Ordem do líder sobre a mensagem 20261226-1741 do bus (verbatim): "Abra, entenda, arquive, responda e tome providencias. Depois pause".
+- Liberados G34 e D2: o aviso que o líder mandou esperar (entrada de 12:54) chegou, e o cabeçalho `glintfx/core/rng.hpp` da v0.18.0.0 compilou e rodou aqui sem ligar a biblioteca, puxando do framework só a pasta do sorteio.
+- Diverge da nota do CTO de 13:35, que mantinha o G34 bloqueado até o congelamento da forma do estado: a `RNG-API-REVIEW` da GlintFx segue pendente, e a forma do estado gravado se confere de novo antes de fixar o save.
