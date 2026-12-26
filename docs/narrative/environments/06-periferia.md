@@ -29,7 +29,7 @@ A regra cultural: aqui se trabalha com a mão. Quem terceiriza para Sterling é 
 
 ### 2.1 Oficina Alencar (Dante)
 
-Galpão pequeno na Rua dos Tornos, esquina com Travessa do Compilador Velho. Fachada de chapa galvanizada com placa pintada à mão: **"ALENCAR, Manutenção Honesta"**. Sob a placa atual, riscado mal, ainda visível: a placa anterior, **"ALENCAR & FILHOS, Cooperativa de Mecânica Justa"**. Riscada por Dante aos 9 (Knowledge média percebe a sobreposição).
+Galpão pequeno na Praça da Marreta, esquina com Travessa do Compilador Velho. Fachada de chapa galvanizada com placa pintada à mão: **"ALENCAR, Manutenção Honesta"**. Sob a placa atual, riscado mal, ainda visível: a placa anterior, **"ALENCAR & FILHOS, Cooperativa de Mecânica Justa"**. Riscada por Dante aos 9 (Knowledge média percebe a sobreposição).
 
 Interior: bancada principal de madeira, ferramentas organizadas por uso (mais usadas perto da mão dominante), terminal C-Arcane funcionando bem, **um segundo terminal a leste**, mais novo, **com porta ofuscada e cabo que sai pelo teto** (foreshadow visível §3). Cadeira giratória do Salviano (pai morto) ainda no canto, vazia. Dante deixou de propósito.
 
@@ -41,7 +41,7 @@ Na bancada principal: caderno C-Arcane aberto em uma página com loop de força 
 
 Três quarteirões a leste da oficina atual. Galpão maior, vazio, parcialmente coberto por grafite e cartazes Festival do Reaproveitamento (FIR cínico, [[tradicoes-cultura]] §7). Portão de aço com cadeado novo. Por dentro, sucata empilhada Sterling-Corp-padrão.
 
-Aqui ficava o galpão lateral da **cooperativa familiar Alencar** destruída em -8 ([[timeline]]); a oficina da família é a da Rua dos Tornos (§2.1), reaberta em -3 como oficina do Dante. Hoje, FIR usa este galpão como depósito de reaproveitamento (ironia direta). Dante não passa em frente. Faz desvio. NPCs do bairro respeitam o desvio.
+Aqui ficava o galpão lateral da **cooperativa familiar Alencar** destruída em -8 ([[timeline]]); a oficina da família é a da Praça da Marreta (§2.1), reaberta em -3 como oficina do Dante. Hoje, FIR usa este galpão como depósito de reaproveitamento (ironia direta). Dante não passa em frente. Faz desvio. NPCs do bairro respeitam o desvio.
 
 Acesso: portão lacrado oficialmente; cadeado violável com hack rápido (sub-quest Knowledge média). Interior: prateleiras quase vazias, restos de bancadas Era 2 cortados pela metade, marca de óleo no piso onde ficava a bancada principal de Salviano (marca permanente, óleo penetrou no cimento). Em arco Dante setup (cena 4, `comic-reliefs/cena-04-force-push.md`, contexto), Gus pode visitar a sós. Encontra: caixa de zinco escondida atrás de prateleira, **idêntica à da Inácia Berenger** (mesmo modelo Era 2, mesma fabricante). Vazia. Subtexto: Edilma escondeu papéis aqui em algum momento; alguém retirou. (Knowledge alta + sub-quest cruzada: Edilma confirma silenciosamente; Vorto retirou pessoalmente em -5.)
 

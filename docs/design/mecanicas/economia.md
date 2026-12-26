@@ -69,7 +69,7 @@ tier de periculosidade, e seeds de entrega narrativa: ver `proposta-economia-com
 ## §1. Moeda
 
 **Moeda única no VS:** `crédito` (digital, rastreável, canon lore-bible §11.4).  
-**Token-rádio** (analógico, underground): lore dormido no VS; promove a dual-currency em F3+ quando a Periferia/Setor Mirage abrir mecanicamente. Sem dual-currency prematura.
+**Token-rádio** (analógico, underground): lore dormido no VS; passa a valer quando o jogador descobre a venda ou o uso de cartas pirata. Sem dual-currency prematura.
 
 ---
 
