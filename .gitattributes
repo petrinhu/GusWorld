@@ -44,4 +44,11 @@ docs/book/** filter=git-crypt diff=git-crypt
 # puro ELA seria o vazamento). Ja registrado na tabela dos quatro caminhos
 # cifrados da GODS_LAWS.md GW-25. Ver docs/security/commit-gate.md.
 tools/security/termos_proibidos.txt filter=git-crypt diff=git-crypt
+
+# export-ignore (TODO C27): o git archive de prova nao leva as quatro areas cifradas.
+# Linhas separadas do filtro: o atributo export-ignore nao muda filter=git-crypt.
+docs/_secret/** export-ignore
+docs/narrative/deep/stinger/** export-ignore
+docs/book/** export-ignore
+tools/security/termos_proibidos.txt export-ignore
 *.gw.schema binary
