@@ -24,11 +24,10 @@
 
 A tabela de tipos (`mundo-topologia.md` §4, "Tipos de dungeon") diz: tutorial 1 · puzzle puro 4 ·
 só batalhas 2 · labirinto 3 · mista 4, nas 14 dungeons principais, e as sete dungeons extras ficam
-sem tipo até o líder decidir (`mundo-topologia.md` §10, item 5): 21 dungeons ao todo. A conta das
-34 áreas secretas, como a do `mundo-topologia.md` §4.1, deixa de fora a dungeon 14, o labirinto dos
-Ferrovelhos, cujo número de áreas secretas segue a decidir pelo líder, e as sete extras, que são
-"sem segredo" (decisão do líder de 25/12/2026); entram nela as 13 dungeons desta pasta: tutorial 1 ·
-puzzle puro 4 · só batalhas 2 · labirinto 2 · mista 4. A dungeon do Núcleo Metropolitano
+sem tipo até o líder decidir (`mundo-topologia.md` §10, item 5): 21 dungeons ao todo. A dungeon 14,
+o labirinto dos Ferrovelhos, não tem área secreta, e as sete extras também não (decisões do líder de
+25/12/2026; `mundo-topologia.md` §4.1); por isso as 34 áreas secretas ficam todas nas 13 dungeons desta
+pasta: tutorial 1 · puzzle puro 4 · só batalhas 2 · labirinto 2 · mista 4. A dungeon do Núcleo Metropolitano
 (subsolo do Edifício Vance, `D27`) é do tipo mista e recebe a exceção nomeada em
 `mundo-topologia.md` §4.1 (uma área secreta a mais que o padrão da mista, por ser a maior das
 21 e ter duas entradas); nesta pasta ela aparece no arquivo 2, pelo lado da entrada dos Dutos
@@ -37,14 +36,14 @@ Infernais (laboratório FIR):
 | Tipo | Dungeons | Áreas secretas cada | Subtotal |
 |---|---|---|---|
 | labirinto | 2 | 5 | 10 |
-| labirinto (dungeon 14, Ferrovelhos, ímãs e guindastes) | 1 | a decidir pelo líder (`mundo-topologia.md` §4.1) | a decidir |
+| labirinto (dungeon 14, Ferrovelhos, ímãs e guindastes) | 1 | 0 (decisão do líder de 25/12/2026) | 0 |
 | puzzle puro | 4 | 3 | 12 |
 | mista (padrão) | 3 | 2 | 6 |
 | mista (`D27`, exceção) | 1 | 3 | 3 |
 | só batalhas | 2 | 1 | 2 |
 | tutorial | 1 | 1 | 1 |
-| sem tipo (as sete extras) | 7 | fora da conta: "sem segredo" (decisão do líder de 25/12/2026) | fora da conta |
-| **Total** | **21** | | **34**, sem a dungeon 14 |
+| sem tipo (as sete extras) | 7 | 0 (decisão do líder de 25/12/2026) | 0 |
+| **Total** | **21** | | **34** |
 
 ## A régua aplicada (por que cada área é área secreta, não sala extra)
 

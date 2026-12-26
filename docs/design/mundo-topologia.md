@@ -280,8 +280,8 @@ Camada de lugares secretos **DENTRO de cada dungeon**, distinta da camada por di
 | só batalhas | **1** |
 | tutorial | **1** |
 
-**Aritmética** (contagem de tipos da tabela de §4 sem a dungeon 14, que fica fora desta conta até o
-líder decidir o número dela, nota abaixo: tutorial 1 · puzzle puro 4 · só batalhas 2 · labirinto 2 ·
+**Aritmética** (contagem de tipos da tabela de §4 sem a dungeon 14 e sem as sete extras, que não têm
+área secreta, nota abaixo: tutorial 1 · puzzle puro 4 · só batalhas 2 · labirinto 2 ·
 mista 4):
 
 - labirinto: 2 dungeons × 5 = 10
@@ -300,10 +300,10 @@ esta exceção a soma fecharia em 33; com ela, fecha em 34.
 Somadas às **21** lugares secretos do §5, o jogo tem **55 lugares secretos ao todo**. **Os três
 números são Fibonacci, e essa é a razão da escolha, não coincidência: 21 + 34 = 55.**
 
-**A dungeon 14, o labirinto dos Ferrovelhos (decisão do líder de 25/12/2026):** pela tabela acima, o
-labirinto tem 5 áreas secretas, e com elas a soma iria a 39 dentro das dungeons e a 60 ao todo, fora da
-sequência 21 + 34 = 55. O número dela segue a decidir pelo líder, e os 34 e os 55 ficam como estão até lá
-(`docs/design/orcamento-de-conteudo.md`, colisão 18). As sete dungeons extras são "sem segredo" (decisão do líder de 25/12/2026, §4) e não entram nesta conta.
+**A dungeon 14, o labirinto dos Ferrovelhos, não tem área secreta** (decisão do líder de 25/12/2026,
+entrada das 21:40 de `docs/decisoes-do-lider.md`), exceção à tabela por tipo acima, e as sete
+dungeons extras também não têm área secreta (mesma entrada). A conta fecha em 34 dentro das
+dungeons e em 55 ao todo.
 
 **As duas camadas são DISTINTAS, não a mesma coisa contada duas vezes:**
 
