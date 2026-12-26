@@ -5480,3 +5480,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Total de plantar e pagar (verbatim):** "144". Ficam as 130 gravadas e 14 previstas; saem 11 previstas, a escolher.
 - **Controle da party (verbatim):** "Controla só o Gus no Geral. Nas lutas, pode selecionar quem é a vez de dar o golpe (da party)".
 - **Carta Gaiola de Faraday na redenção do Dante com falha:** não volta (verbatim: "Não voltam. Que carta de Faraday?").
+
+## 2026-12-26 08:14 -0300, Era 2, Emissor, módulos e a palavra pulso
+
+- **Texto da Era 2 (verbatim):** "se o texto é apenas de uso interno, deixe como está. Se for para leitura de quem joga o jogo, use /humanizar junto com com essa sua alteracao já feita." Aplicado como documento de referência interna: fica com a alteração feita.
+- **Emissor do Tesla (verbatim):** "É o único na prática, pois na primeira Dungeon ele gastam todas as baterias dando golpes na fonte de interferência para conseguir quebrar a estrutura, algo que se mostra pouco eficaz e perigoso."
+- **Categoria "Implantes" (verbatim):** "Módulos weareables conectados por fio ou sem fio por [escolhemos o nome da tecnologia já, inspirada em blue tooth]". O nome da tecnologia está em aberto.
+- **Falas do Gus com "pulso" (verbatim):** "Deixar".
