@@ -217,6 +217,8 @@ A simetria (Comum ↔ Homebrew espelhados; Pirata especial ↔ Pirata comum espe
 
 Escada 13/21/34/55, todos dentro da faixa "pequeno investimento" já usada em `deck-mao-sistema.md` §8c (comum 12-18cr) e em `economia.md` §2 (achado pequeno vendido por 13 a 34 cr): nenhum desses itens compete de preço com craft de tier 2/3 (~150-400cr).
 
+Os quatro itens são bens comuns com análogo nos EUA, e entram na âncora de 1 crédito por dólar com a pesquisa de 26/12/2026 para a lista inteira (`economia.md` §1). Os valores não mudam com a âncora.
+
 ### 7.2 Pirata × original (preço direto) — desconto FECHADO PELO LÍDER (2026-07-18): ESCALA POR DIFICULDADE
 
 **Decisão do líder (§8.4):** ao contrário da minha proposta original (50% flat em todo modo), o desconto **escala por dificuldade, na direção "mais difícil = MAIOR desconto"**, o oposto do que se faria "pra facilitar o modo fácil": aqui é o **modo difícil que fica mais tentador**, de propósito. **Exceção declarada (decisão do líder de 23/12/2026):** o desconto continua por modo, a única exceção à regra de que a dificuldade mexe num botão de dinheiro só, o teto de vitórias pagas (`economia.md` §2.2). **Regra (decisão do líder de 23/12/2026):** em qualquer modo, a carta pirata sai **em média mais cara** que a original, somado o custo do vírus; os números do vírus são acertados à mão para cumprir a regra, antes do código da economia. No modo de desconto maior, a pirata comum poupa uns 10 cr e vem contaminada 21% das vezes (§3), então cada infecção tem de custar mais de ~48 cr (10 ÷ 0,21).
@@ -320,10 +322,14 @@ Cobre `cartas-hardware-pirataria-energia.md` §15 (craft de cópia pirata de ESP
 | Grau de falha: funciona pior | 53,3% | 53,3% |
 | Grau de falha: faz outra coisa | 33,3% | 33,3% |
 | Grau de falha: só o nome, sem função | 13,3% | 13,3% |
-| Craft na bancada | 150 cr + 1 componente raro | 400 cr + 1 componente de chefe |
-| Comprada pronta no mercado negro | 233 cr | 610 cr |
+| Cópia pronta por craft na bancada do mercado negro | 55 token-rádio + 1 componente raro | 144 token-rádio + 1 componente de chefe |
+| Comprada pronta no mercado negro | 89 token-rádio | 233 token-rádio |
+| Taxa de bancada do mercado negro, por uso | 5 token-rádio | 5 token-rádio |
+| Reparo no mercado negro | 3 token-rádio | 3 token-rádio |
 
-**Racional declarado da proposta:** os três graus de falha usam a mesma distribuição para os dois níveis; o preço de mercado negro é o degrau da régua numérica logo acima de uma vez e meia o custo de craft (150 × 1,5 = 225, que sobe para 233; 400 × 1,5 = 600, que sobe para 610).
+**Moeda:** as cartas piratas, a taxa de bancada e o reparo do mercado negro são pagos em token-rádio, 1 token-rádio = 3 créditos (decisões do líder de 26/12/2026, 10:16 e 10:51). Os preços de crédito anteriores (craft 150 e 400 cr; compra pronta 233 e 610 cr) saem desta tabela.
+
+**Tabela aprovada pelo líder em 26/12/2026 (12:29 e 13:29): provisória, a recalcular se preciso.** Os valores são degraus da sequência de Fibonacci. A medição contra combate (`D42`) segue como a fonte para recalcular, conforme a decisão de 05/09/2026.
 
 ## 11. Bateria caseira: capacidade, refino e riscos (PROPOSTA, PENDENTE DE MEDIÇÃO, adicionada 2026-09-05)
 
@@ -389,4 +395,4 @@ Cobre `cartas-technomagik.md` §5.7 (o efeito `SigKill`, carta comum "Eco de Enc
 
 **Rodada 3, 2026-09-05: três propostas novas registradas (§9 gastos de standby/disparo das dez passivas, §10 craft e mercado negro da pirataria de ESPECIAL/SUPER, §11 bateria caseira), a revisão adversarial que auditou as três e achou nove defeitos (§12), e a decisão do líder de adiar todo o balanceamento numérico deste documento para depois de existir combate jogável para medir.** Os itens `D41`, `D42` e `D43` do `TODO.md` seguem bloqueados por essa decisão, apontando para cá. Nenhum número desta rodada, nem os das rodadas anteriores, vira canon nem é copiado para o jogo antes da medição. Próximo passo: nenhum, até existir combate jogável; quando existir, a calibração parte do dado medido, usando §1-§11 como hipótese de forma, nunca como valor pronto.
 
-**Última revisão:** 2026-12-23: capacidade da bateria igual em todos os modos (§1a, §8.1, §11), recarga de base 8 cr (§1b, com o sink e o payback do §1a e do §7.1), carta especial a 5 de carga (§1a), a carta pirata em média mais cara que a original em qualquer modo e o desconto por modo como exceção declarada ao botão único da dificuldade (§7.2), pelas decisões do líder de 23/12/2026; derivação dos preços de mercado negro (§10, §12, achado 1); a nota do topo cobre também o §13; ponteiros do §12 realinhados; explicações da escada de contaminação, do payback e da vida da bateria corrigidas, sem mudar valor.
+**Última revisão:** 2026-12-26 (preços): §10 em token-rádio (cópia especial 55 e super 144; compra pronta 89 e 233; taxa de bancada 5; reparo 3), com 1 token-rádio = 3 créditos, pelas decisões do líder de 26/12/2026 (10:16, 10:51, 12:29 e 13:29); tabela provisória, a recalcular se preciso; §7.1 ancorado na pesquisa de 26/12/2026, sem mudança de valor. Revisão anterior: 2026-12-23: capacidade da bateria igual em todos os modos (§1a, §8.1, §11), recarga de base 8 cr (§1b, com o sink e o payback do §1a e do §7.1), carta especial a 5 de carga (§1a), a carta pirata em média mais cara que a original em qualquer modo e o desconto por modo como exceção declarada ao botão único da dificuldade (§7.2), pelas decisões do líder de 23/12/2026; derivação dos preços de mercado negro (§10, §12, achado 1); a nota do topo cobre também o §13; ponteiros do §12 realinhados; explicações da escada de contaminação, do payback e da vida da bateria corrigidas, sem mudar valor.

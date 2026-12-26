@@ -71,6 +71,12 @@ tier de periculosidade, e seeds de entrega narrativa: ver `proposta-economia-com
 **Moeda única no VS:** `crédito` (digital, rastreável, canon lore-bible §11.4).  
 **Token-rádio** (moeda paralela livre, sem lastro e sem controle, aos moldes do bitcoin, criada para contrapor a moeda controlada pelo governo). Não existe dinheiro físico: o governo o proibiu para ter mais controle sobre as movimentações financeiras, apesar de negar. Em gusworld o token-rádio circula mais que a moeda oficial e é tão fácil de usar quanto ela. O jogador o conhece cedo: o Seu Bertoldo explica o que é no primeiro encontro com ele, e o saldo de token-rádio aparece a partir dali. As cartas piratas vêm depois, e a compra delas usa esse saldo. "Moeda" é gíria para token-rádio (ver o glossário do Diário). Sem dual-currency prematura.
 
+**Âncora de preço (decisões do líder de 26/12/2026, 12:29 e 13:29):**
+- **Crédito = 1 dólar, só como âncora de bens e serviços comuns** (café, pão, manutenção de computador, carregadores, multímetro, pedágio de makerspace, aluguel). Cada item usa o número da sequência de Fibonacci mais próximo do preço de um análogo nos EUA. A lista inteira vale pela pesquisa de 26/12/2026; uma nova pesquisa refaz a lista toda de uma vez, nunca item a item.
+- **Fora da âncora:** hospital, cartas, melhorias de tier e os demais itens de jogo seguem o equilíbrio do jogo (§2 a §7). O hospital varia com a dificuldade dentro da escala americana de 90 a 180 créditos (§3.1), sem número fixo por nível (por decidir).
+- **Token-rádio = 3 créditos.** A tabela de token-rádio (cartas piratas, taxa de bancada e reparo no mercado negro) está em `cartas-numeros-proposta.md` §10, provisória e a recalcular se preciso.
+- **Dólar fora do jogo:** o dólar é régua de design. Nenhum texto do jogo (diálogo, menu, Diário, tela) cita dólar ou a regra de conversão.
+
 ---
 
 ## §2. Sources (entrada de crédito)
@@ -121,6 +127,7 @@ A missão-capstone do Helion Tusk (a carta 21, "A Carta Perdida de Tusk") paga u
 
 ### 3.1 Cura paga (instantânea)
 - HP faltando: **1 cr por 3 HP** (arredonda pra cima). Quem apanhou pouco paga pouco.
+- **Sessão rápida:** o preço da cura paga por sessão varia com a dificuldade dentro da escala americana de 90 a 180 créditos (decisão do líder de 26/12/2026, 13:29). O número por nível está por decidir; ele não entra na âncora de bens comuns (§1).
 - Reativar incapacitado: **21 cr** por companheiro e **13 cr** para o Gus (decisão do líder de 23/12/2026). Consequência real, reversível.
 - **A queda de um nunca custa mais que a queda de todos** (decisões do líder de 23/12/2026): a soma das contas dos companheiros que caíram tem teto no preço da derrota total (§3.3) e nunca passa dele.
 
@@ -416,6 +423,8 @@ Anti-grind: ingredientes raros/épicos vêm de Knowledge-gated drops (inimigos-m
 
 **Regra geral:** craft numa bancada que NÃO é uma das 3 estações da party (§7.1: Bancada de Compilação/Jaci, Forja de Firmware/Gus, Patch/Recompilação/Gus) cobra um **pedágio de acesso de 13 cr fixo por uso** (Fibonacci), em cima do custo normal do craft (§7.7). As 3 estações da party seguem 100% grátis — sem mudança.
 
+**Mercado negro (decisão do líder de 26/12/2026, 10:51):** a taxa de bancada do mercado negro é paga em token-rádio, 5 por uso (tabela provisória, `cartas-numeros-proposta.md` §10). O pedágio de 13 cr desta seção segue como está até o líder confirmar se a bancada do mercado negro é a mesma bancada de terceiro aqui descrita.
+
 **Reward do Tusk:** ao concluir a missão-capstone (§2.1), a party ganha acesso grátis pra sempre à **rede de 5 bancadas do Tusk** (1 na Montadora Confluência + 4 nas frentes do consórcio dele, ver `21-helion-tusk.md` §"Fluxo da missão"): o pedágio de 13 cr zera nessas 5 estações especificamente, pelo resto do jogo. Economia poupada estimada em **~130-195 cr** no pós-jogo (10-15 usos × 13 cr).
 
 - **Hardcore reseta a rede grátis também** — consistente com o save isolado (§2.1): a concessão está ligada ao save daquela corrida, não é permanente cross-save.
@@ -443,7 +452,7 @@ Anti-grind: ingredientes raros/épicos vêm de Knowledge-gated drops (inimigos-m
 
 ---
 
-**Última revisão:** 26/12/2026: o nome da categoria "Implantes" registrado na Forja de Firmware (§7.1, item 2), que fica por escolha do Gus, pela decisão do líder de 26/12/2026; o token-rádio é explicado pelo Seu Bertoldo no primeiro encontro, e o saldo aparece daí, antes das cartas piratas (§1), pela decisão do líder de 26/12/2026 (12:29, e 11:35 para quem explica); "moeda" é gíria para token-rádio. Os preços não mudam nesta revisão. Revisão anterior: 23/12/2026: selos de domínio do Bestiário com os nomes Visto, Conhecido e Dominado, no §2.2 e no §3.4, pela decisão do líder de 23/12/2026 que deu os cinco metais aos níveis das conquistas (`conquistas.md`); §2, §2.2, §2.3 e §3.1 pelas decisões do líder de 23/12/2026 sobre as contradições achadas na aplicação (a luta marcada no mapa paga uma vez só; o desconto da carta pirata segue por modo, exceção ao botão único da dificuldade; a folha decide o acerto entre dominar um tipo e o teto do Hardcore; a queda dos companheiros tem teto na soma); antes, no mesmo dia, §0.5, §2, §2.1, §2.2, §2.3, §3.1, §3.3 e §3.5 pelas decisões do líder de 23/12/2026 sobre a revisão da economia; pela mesma revisão, a dívida máxima de ~72 cr quitada em ~18 vitórias (§3.3.2) e o preço maior em crédito (§5, §7.7); e, mais cedo, §2, §2.2 e §7.1. Revisão anterior: 2026-08-25, mesma data, mais uma rodada (§5.5 extraída inteira para
+**Última revisão:** 26/12/2026 (preços): a âncora de 1 crédito = 1 dólar para bens e serviços comuns, com a pesquisa de 26/12/2026 para a lista inteira, e o token-rádio = 3 créditos (§1); o hospital varia com a dificuldade na escala de 90 a 180, número por nível por decidir (§3.1); a taxa de bancada do mercado negro em token-rádio (§7.9), pelas decisões do líder de 26/12/2026 (10:16, 10:51, 12:29 e 13:29). Revisão anterior, mesmo dia: o nome da categoria "Implantes" registrado na Forja de Firmware (§7.1, item 2), que fica por escolha do Gus, pela decisão do líder de 26/12/2026; o token-rádio é explicado pelo Seu Bertoldo no primeiro encontro, e o saldo aparece daí, antes das cartas piratas (§1), pela decisão do líder de 26/12/2026 (12:29, e 11:35 para quem explica); "moeda" é gíria para token-rádio. Revisão anterior: 23/12/2026: selos de domínio do Bestiário com os nomes Visto, Conhecido e Dominado, no §2.2 e no §3.4, pela decisão do líder de 23/12/2026 que deu os cinco metais aos níveis das conquistas (`conquistas.md`); §2, §2.2, §2.3 e §3.1 pelas decisões do líder de 23/12/2026 sobre as contradições achadas na aplicação (a luta marcada no mapa paga uma vez só; o desconto da carta pirata segue por modo, exceção ao botão único da dificuldade; a folha decide o acerto entre dominar um tipo e o teto do Hardcore; a queda dos companheiros tem teto na soma); antes, no mesmo dia, §0.5, §2, §2.1, §2.2, §2.3, §3.1, §3.3 e §3.5 pelas decisões do líder de 23/12/2026 sobre a revisão da economia; pela mesma revisão, a dívida máxima de ~72 cr quitada em ~18 vitórias (§3.3.2) e o preço maior em crédito (§5, §7.7); e, mais cedo, §2, §2.2 e §7.1. Revisão anterior: 2026-08-25, mesma data, mais uma rodada (§5.5 extraída inteira para
 `comidas-ingredientes-craft.md`, GW-33: economia de crédito e sistema de comida mudam por razão
 diferente; decisão do líder sobre a forma da extração, verbatim: "opcao um e deixe o ponteiro no
 economia.md para o novo arquivo". Nenhuma outra seção deste documento foi renumerada ou tocada;
