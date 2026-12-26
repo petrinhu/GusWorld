@@ -5,13 +5,13 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # EM-Shield (`faraday`)
 
-**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 23/12/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
+**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 26/12/2026, 15:03: o gasto contínuo da face passiva ligada (decisão do líder de 26/12/2026, 15:03). **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
 
 Dado completo em [`resources/cards/faraday.gw.card`](../../../../resources/cards/faraday.gw.card).
 
 ## Ficha rápida
 
-Família **Elétrico** · categoria **Híbrida** · especial · mana 5 (decisão do líder de 23/12/2026) · 1×/batalha (face de combate) · face passiva com dois gastos de mana/bateria (standby + disparo, números pendentes; decisão do líder, 03/09/2026, ver `cartas-hardware-pirataria-energia.md` §5).
+Família **Elétrico** · categoria **Híbrida** · especial · mana 5 (decisão do líder de 23/12/2026) · 1×/batalha (face de combate) · face passiva com dois gastos de mana/bateria (standby + disparo, números pendentes; decisão do líder, 03/09/2026, ver `cartas-hardware-pirataria-energia.md` §5). Ligada, a face passiva gasta bateria também o tempo todo, e mais ao salvar e com o mapa aberto (decisão do líder de 26/12/2026, 15:03, verbatim: "tambem o tempo todo se estiver ligada"; `save-por-local.md` §2.2 e §2.3).
 
 ## Como funciona
 

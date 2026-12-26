@@ -5754,3 +5754,9 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Gus na porta da dungeon:** "Ei! Cadê meu refrão? Isso não é bug da playlist... é o lugar."
 - **Gus depois da fala:** "Então era meio verdade: rádio fora de sintonia pega voz de fantasma. Meio verdade não compila, é como declarar header que não existe. Preciso descobrir essa peça de um jeito melhor."
 - **Pedido (verbatim):** "frase 1, modifique: ... Meio verdade não compila, é como declarar header que não existe. Preciso descobrir essa peça de um jeito melhor."
+
+## 2026-12-26 15:11 -0300, entrada da primeira dungeon, segredos e baú do claustro
+
+- **Entrada pela área do Faraday:** livre, sem carta; a carta da gaiola abre só o lugar secreto daquela área, numa volta depois.
+- **Áreas secretas da primeira dungeon:** 5 (criar uma nova).
+- **Baú do claustro:** abre uma vez só por partida; entra nas contas da economia.

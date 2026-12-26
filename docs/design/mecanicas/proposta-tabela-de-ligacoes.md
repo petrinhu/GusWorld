@@ -39,7 +39,7 @@ Toda ligação tem volta, salvo quando a coluna diz outra coisa.
 | 20 | Selve Sombria | Selve Profunda | a travessia do Pântano de Markov | aberta | sim | canon (`02-selve-sombria.md` §9; `08-selve-profunda.md` §9) |
 | 21 | Selve Profunda | Montadora Confluência | a borda da Selve Profunda | aberta | sim | canon (`21-helion-tusk.md`) |
 | 22 | Selve Profunda (coração da floresta) | Núcleo Metropolitano (debaixo da Cúpula Sterling) | as drenagens por onde o Patch-Zero fugiu da Cúpula | abre no fim da viagem, no coração da floresta | sem volta até a última luta acabar; depois, atalho permanente dos dois lados | decisão de 23/12/2026; drenagens: canon (`08-selve-profunda.md` §5) |
-| 23 | Zona do Silêncio | Dutos Infernais | a Área faraday, entre as duas | a carta do Faraday, cujo mestre fica nos Dutos | sim, como atalho | proposta; a área é a entrada da primeira dungeon, ligada aos Dutos (decisão do líder de 26/12/2026, 14:20); a ligação com a Zona do Silêncio segue proposta |
+| 23 | Zona do Silêncio | Dutos Infernais | a Área faraday, entre as duas | livre até a Área faraday, sem carta (decisão do líder de 26/12/2026, 15:11); da área até a Zona do Silêncio, a decidir | sim, como atalho | proposta; a área é a entrada da primeira dungeon, ligada aos Dutos (decisão do líder de 26/12/2026, 14:20), e a carta da gaiola abre só o lugar secreto dela, numa volta depois (decisão do líder de 26/12/2026, 15:11); a ligação com a Zona do Silêncio segue proposta |
 
 Nenhuma ligação nova liga as Catedrais aos Dutos nem a Selve Profunda aos Dutos, ao Mirage ou à Periferia: os textos de ambiente dizem que não há passagem entre eles.
 
@@ -89,9 +89,11 @@ A cadeia está em `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` §3
 ## 4. O que fica para o líder
 
 1. Aprovar ou mudar cada linha marcada "proposta", e o tipo de lugar de cada área e interior.
-2. As portas a decidir: Núcleo e Mirage; a ponta da rota dos caminhões; a porta entre a Área faraday e os Dutos, que o líder ligou em 26/12/2026, 14:20.
+2. As portas a decidir: Núcleo e Mirage; a ponta da rota dos caminhões; a porta entre a Área faraday e os Dutos, que o líder ligou em 26/12/2026, 14:20, e que abre sem carta (decisão do líder de 26/12/2026, 15:11).
 3. O jeito de juntar o valor do pedágio do Anel Verde, que sempre se paga (decisão do líder de 25/12/2026, entrada das 17:58).
 4. De que área é o Mercado, e se o portão sul dos Distritos passa por ele.
 5. O lugar da porta soterrada e da Subestação 7, que dois textos põem em lugares diferentes (`04-dutos-infernais.md` §9; `PLACES.md`).
 6. Se o jogador pode achar o alçapão sob o tapete do Gus, que o próprio Gus nunca notou, antes de a missão da Kola-SG3-12262 apontar para ele, no Ato 3 (`subsolo-vance-disco-de-ouro.md` §1 e §4). A porta soterrada tranca só o atalho da linha 7, e a cadeia da última masmorra é a única trava de acesso (decisão do líder de 23/12/2026).
 7. Se a ligação por baixo entre a face de cada catedral menor na cidade e a raiz dela na floresta (decisão do líder de 23/12/2026; `sinopse.md`, Catedrais Neo-Sylvania) é uma passagem que o jogador anda, entre quais áreas, e se entra nesta tabela como ligação ou como atalho.
+
+**Última revisão:** 26/12/2026, 15:11: a entrada da Área faraday livre, sem carta, e a carta da gaiola só para o lugar secreto dela, numa volta depois (linha 23 e seção 4, item 2), pela decisão do líder de 26/12/2026, 15:11.

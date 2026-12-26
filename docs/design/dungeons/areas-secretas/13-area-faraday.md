@@ -2,7 +2,7 @@
 
 > Tipo: **puzzle puro** (EM/Faraday) · Áreas secretas: **3** · Nível: conceito (ver `_INDEX.md`).
 >
-> **Momento no jogo (decisões do líder de 26/12/2026, 13:54 e 14:04):** esta câmara é o fim da primeira dungeon, a dos Dutos (`01-dutos-aparato-abertura.md`), que é obrigatória, e todo jogador ganha ali a carta da gaiola, na abertura. A Área faraday segue área própria do mapa, a entrada dessa dungeon, ligada aos Dutos (decisão do líder de 26/12/2026, 14:20). A dungeon conta uma vez nas 21, na linha dos Dutos (`docs/design/mundo-topologia.md` §4).
+> **Momento no jogo (decisões do líder de 26/12/2026, 13:54 e 14:04):** esta câmara é o fim da primeira dungeon, a dos Dutos (`01-dutos-aparato-abertura.md`), que é obrigatória, e todo jogador ganha ali a carta da gaiola, na abertura. A Área faraday segue área própria do mapa, a entrada dessa dungeon, ligada aos Dutos (decisão do líder de 26/12/2026, 14:20). A dungeon conta uma vez nas 21, na linha dos Dutos (`docs/design/mundo-topologia.md` §4). A fala do Faraday na entrega, aprovada, está em `docs/narrative/dialogos/chiado-e-fala-do-faraday.md` (decisão do líder de 26/12/2026, 15:09). A entrada da Área faraday é livre, sem carta, e a carta da gaiola abre só o lugar secreto da área, numa volta depois (decisão do líder de 26/12/2026, 15:11); esse lugar é da camada do §5 de `mundo-topologia.md`, não uma das áreas secretas deste arquivo.
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 13 (câmara blindada; dentro da gaiola o
 > scan/HUD "cega", sinal morto; o Gus resolve às escuras, por dedução pura; guarda carta/item-chave;
@@ -80,4 +80,4 @@ exato: produção.
 descobrir isso é confiar no raciocínio próprio até o ponto de testá-lo contra o espaço de novo,
 sem apoio de tecnologia nenhuma.
 
-**Última revisão:** 26/12/2026, 14:20: a Área faraday segue área própria, a entrada da primeira dungeon, ligada aos Dutos, e esta câmara fecha essa dungeon (decisões do líder de 26/12/2026, 14:04 e 14:20). Revisão anterior: 26/12/2026: fundida no fim da primeira dungeon, a dos Dutos, obrigatória (decisão do líder de 26/12/2026, 14:04); sai a vaga a decidir na contagem de 21, que fecha com o Novo Jogo+.
+**Última revisão:** 26/12/2026, 15:11: a fala do Faraday na entrega, aprovada (decisão do líder de 26/12/2026, 15:09), e a entrada livre da Área faraday, com a carta da gaiola só para o lugar secreto da área, numa volta depois (decisão do líder de 26/12/2026, 15:11). Revisão anterior: 26/12/2026, 14:20: a Área faraday segue área própria, a entrada da primeira dungeon, ligada aos Dutos, e esta câmara fecha essa dungeon (decisões do líder de 26/12/2026, 14:04 e 14:20). Revisão anterior: 26/12/2026: fundida no fim da primeira dungeon, a dos Dutos, obrigatória (decisão do líder de 26/12/2026, 14:04); sai a vaga a decidir na contagem de 21, que fecha com o Novo Jogo+.

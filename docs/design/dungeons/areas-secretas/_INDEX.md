@@ -43,7 +43,7 @@ Infernais (laboratório FIR):
 | mista (padrão) | 3 | 2 | 6 |
 | mista (`D27`, exceção) | 1 | 3 | 3 |
 | só batalhas | 2 | 1 | 2 |
-| tutorial, com a câmara do Faraday, puzzle puro, no fim | 1 | 1 do tutorial e 3 da câmara | 4 |
+| tutorial, com a câmara do Faraday, puzzle puro, no fim | 1 | 1 do tutorial e 3 da câmara, mais 1 em proposta (decisão do líder de 26/12/2026, 15:11: 5 na primeira dungeon) | 4, mais 1 em proposta e fora do total até o líder fechar a conta |
 | sem tipo (as sete extras) | 7 | 0 (decisão do líder de 25/12/2026) | 0 |
 | Novo Jogo+, tipo a decidir | 1 | fora da conta | 0 |
 | **Total** | **21** | | **34** |
@@ -66,7 +66,7 @@ exploração.
 
 | # | Arquivo | Dungeon | Tipo | Áreas | Status |
 |---|---|---|---|---|---|
-| 1 | `01-dutos-aparato-abertura.md` | Dutos Infernais: aparato (abertura) | tutorial | 1 | fechado |
+| 1 | `01-dutos-aparato-abertura.md` | Dutos Infernais: aparato (abertura) | tutorial | 1, mais a quinta da primeira dungeon, em proposta | fechado; a quinta, a aprovar |
 | 2 | `02-dutos-laboratorio-fir.md` | Núcleo Metropolitano: subsolo do Edifício Vance (`D27`), entrada dos Dutos Infernais/laboratório FIR | mista (`D27`, exceção) | 3 (1 escrita, 2 pendentes) | 🔧 pendente |
 | 3 | `03-mirage-festival.md` | Setor Mirage: o Festival | puzzle puro | 3 | fechado |
 | 4 | `04-periferia-vielas.md` | Periferia (residencial): vielas | labirinto | 5 | fechado |
@@ -92,3 +92,5 @@ subsolo do Edifício Vance (`D27`, tipo mista, com a exceção do Núcleo Metrop
 entrada dos Dutos Infernais; ela tem direito a 3 áreas secretas, e só 1 (a "Área secreta A: A cela
 armada") está escrita. As outras 2 não foram inventadas aqui: ficam para o líder decidir, junto do
 `level-designer`, quando este arquivo voltar a ser trabalhado.
+
+**Última revisão:** 26/12/2026, 15:11: cinco áreas secretas na primeira dungeon, com a quinta em proposta em `01-dutos-aparato-abertura.md` e fora do total de 34 até o líder fechar a conta (decisão do líder de 26/12/2026, 15:11).
