@@ -5679,3 +5679,25 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Zona do Silêncio #1:** entra em busca de uma peça do rádio.
 - **Zona do Silêncio #2:** logo depois da primeira, na mesma visita; a parte do Tusk segue opcional lá dentro.
 - **Vaga 21:** é a dungeon extra do Novo Jogo+, com a festa dos personagens.
+
+## 2026-12-26 14:04 -0300, choques das dungeons e tamanho dos mapas
+
+- **Bento:** resolver as cordas é o caminho até a luta contra o Patch-Zero nas Catedrais, e ele entra ao fim dela.
+- **Jaci:** o jardim leva até ela, e ela entra ao fim da luta contra o Patch-Zero.
+- **Esconderijo do Dante:** mostra só o que ele fez; o porquê fica para a Caverna dos Perdidos.
+- **Primeira dungeon:** é a dos Dutos, da missão de abertura com o Cauã; o Faraday aparece no fim, com a carta da gaiola.
+- **Tamanho dos mapas (verbatim, pedido no meio do trabalho):** "depois quero discutir tamanho dos mapas para caber tantas coisas e personagens. Olhe o tamanho máximo permitido no map editor nas decisoes tomadas antes de fazermos a discussao".
+
+## 2026-12-26 14:04 -0300, a primeira dungeon é obrigatória
+
+- **Área do Faraday como primeira dungeon:** sai o "contornável"; é obrigatória, e todo jogador ganha a carta da gaiola na abertura.
+
+## 2026-12-26 14:06 -0300, raridade, Mises e John Dee
+
+- **Raridade das cartas dos mestres:** cada uma é única, uma só cópia no jogo; sai o "lendária"; "raro ou comum" é marca provisória.
+- **Carta do Mises:** o ponto de ação a mais vale só para quem usa, com atraso ao reordenar e desconto fixo de mira.
+- **Carta do John Dee:** vale o efeito de 29/08 (acha inimigos escondidos e dá a Cifra Arcana); a frase de aula volta para o líder aprovar.
+
+## 2026-12-26 14:07 -0300, o canon é o lore do jogo
+
+- **Textos dos mestres que discordam (verbatim):** "canon é lore do jogo, mande mensagem ao livro pelo bus para mudar depois os textos dele". As propostas antigas não ganham aviso no topo.

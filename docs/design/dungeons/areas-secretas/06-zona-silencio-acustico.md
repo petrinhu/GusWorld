@@ -2,6 +2,8 @@
 
 > Tipo: **puzzle puro** (acústica/silêncio) · Áreas secretas: **3** · Nível: conceito (ver `_INDEX.md`).
 >
+> **Momento no jogo (decisão do líder de 26/12/2026, 14:01):** o jogador entra nesta dungeon em busca de uma peça do rádio.
+>
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 6 (câmaras ressonantes; Matriz Ortodôntica
 > UHF/vibração). Sub-locais canônicos (`PLACES.md`): **Câmara do Equinócio Acústico**, **Praça Sem
 > Eco**, **Torre Mater**, **Casa Neumann**. Companion: **Linda "Siren"**, toca-discos histórico
@@ -76,7 +78,7 @@ vez de deixar um bilhete.
 
 ---
 
-**Última revisão:** 26/12/2026: no cabeçalho, a exceção da carta Gaiola de Faraday equipada e da
+**Última revisão:** 26/12/2026: momento no jogo, em busca de uma peça do rádio (decisão do líder de 26/12/2026, 14:01); no cabeçalho, a exceção da carta Gaiola de Faraday equipada e da
 fonte da interferência destruída, que devolvem o save e o mini-mapa, pelas decisões do líder de
 25/12/2026 sobre a interferência nas dungeons. Revisão anterior: 25/12/2026: interferência no
 cabeçalho, sem save nem mini-mapa lá dentro, pelas decisões do líder de 25/12/2026 sobre a
