@@ -2,6 +2,8 @@
 
 > Tipo: **puzzle puro** (EM/Faraday) · Áreas secretas: **3** · Nível: conceito (ver `_INDEX.md`).
 >
+> **Momento no jogo (decisão do líder de 26/12/2026, 13:54):** é a primeira dungeon do jogo. A dungeon-segredo do Faraday e a primeira dungeon são a mesma; a contagem de 21 (`docs/design/mundo-topologia.md` §4) fica com uma vaga a decidir pelo líder.
+>
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 13 (câmara blindada; dentro da gaiola o
 > scan/HUD "cega", sinal morto; o Gus resolve às escuras, por dedução pura; guarda carta/item-chave;
 > nota de resolução acrescentada em 12/09/2026 nomeia o mecanismo da fechadura/porta principal
@@ -77,3 +79,5 @@ exato: produção.
 **O que conta:** fecha o tema da câmara: nem toda regra vale duas vezes, e a única forma de
 descobrir isso é confiar no raciocínio próprio até o ponto de testá-lo contra o espaço de novo,
 sem apoio de tecnologia nenhuma.
+
+**Última revisão:** 26/12/2026: momento no jogo, primeira dungeon do jogo, a mesma que a dungeon-segredo do Faraday (decisão do líder de 26/12/2026, 13:54); a vaga a decidir na contagem de 21 fica com o líder.

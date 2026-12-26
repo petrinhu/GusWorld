@@ -2,6 +2,8 @@
 
 > Tipo: **só batalhas** · Áreas secretas: **1** · Nível: conceito (ver `_INDEX.md`).
 >
+> **Momento no jogo (decisão do líder de 26/12/2026, 13:54):** depois da traição, o grupo vai a este esconderijo e acha as provas do que o Dante fazia. O porquê não entra aqui, porque a ameaça à mãe só se revela na Caverna dos Perdidos (`docs/narrative/arco-principal.md`, Dante, terceira camada); a conciliar pelo líder.
+>
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 5 (arena em camadas de sucata, ondas até o
 > núcleo; FIR presente; mercado espontâneo dos economistas nos cantos). Companion: **Dante
 > "Grid"**, traidor canônico (`CHARS.md`; fato já aberto no corpus não-cifrado, citado também em
@@ -37,3 +39,5 @@ produção.
 Dante, um canto que ele mesmo não deixa os próprios aprendizes verem. O jogo não precisa dizer que o
 Dante guarda segredos; o próprio reduto dele já mostra, antes de qualquer cena, que uma parte
 dele é reservada e trancada mesmo dos seus.
+
+**Última revisão:** 26/12/2026: momento no jogo, depois da traição (decisão do líder de 26/12/2026, 13:54); o porquê do Dante fica fora desta dungeon, a conciliar pelo líder.

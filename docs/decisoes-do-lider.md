@@ -5672,3 +5672,10 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Jardim de Conway (Selve Sombria):** o jogador entra para buscar a Jaci; atravessar o jardim é como ela entra no grupo.
 - **Esconderijo do Dante (Ferrovelhos):** depois da traição, o grupo vai lá e acha as provas do que ele fazia e por quê.
 - **Dungeon-segredo do Faraday:** é a primeira dungeon; as duas viram a mesma. A contagem de 21 fica com uma vaga, a decidir.
+
+## 2026-12-26 14:01 -0300, momento das outras três dungeons e a vaga 21
+
+- **Catedrais #2 (claustro-arena):** o jogador entra em busca de um mestre, que está no altar.
+- **Zona do Silêncio #1:** entra em busca de uma peça do rádio.
+- **Zona do Silêncio #2:** logo depois da primeira, na mesma visita; a parte do Tusk segue opcional lá dentro.
+- **Vaga 21:** é a dungeon extra do Novo Jogo+, com a festa dos personagens.

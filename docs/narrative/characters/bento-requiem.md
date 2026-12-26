@@ -119,4 +119,4 @@ Velhusto chama Bento à biblioteca privada. Estende a arca de cedro com o diári
 
 ---
 
-**Última revisão:** 2026-12-24: a catedral lacrada como perda sem volta do arco, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos (Hero's Journey mini); na captura do Dante, o ritual sem o corpo quando chega a notícia da morte, pela decisão do líder de 24/12/2026 (Conflito intra-party). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-26: momento no jogo, o jogador entra na dungeon das Cordas Emaranhadas para buscar o Bento (decisão do líder de 26/12/2026, 13:54); a entrada no grupo não está escrita aqui, porque o arco do Bento (Ketsu, combate contra o Patch-Zero) diverge da decisão, a conciliar pelo líder. Revisão anterior: 2026-12-24: a catedral lacrada como perda sem volta do arco, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos (Hero's Journey mini); na captura do Dante, o ritual sem o corpo quando chega a notícia da morte, pela decisão do líder de 24/12/2026 (Conflito intra-party). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).

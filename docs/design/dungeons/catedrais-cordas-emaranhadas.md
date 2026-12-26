@@ -1,5 +1,7 @@
 # Puzzle das Cordas Emaranhadas (Catedrais #1)
 
+> **Momento no jogo (decisão do líder de 26/12/2026, 13:54):** o jogador entra nesta dungeon para buscar o Bento. A entrada dele no grupo não está escrita aqui: o arco do Bento (`docs/narrative/arco-principal.md`, Arco Bento, Ketsu) diz que ele se junta no combate contra o Patch-Zero, e a decisão diz que é resolver as cordas; a conciliar pelo líder.
+>
 > **Status:** CONCEITO (mesmo grão que as demais dungeons registradas em
 > `docs/design/mundo-topologia.md` §4: tema, gimmick e forma; layout sala a sala fica para
 > produção, quando a engine de mapa existir e o GlintFx tiver `present/`, GW-06/GW-27). Nada aqui é
@@ -129,3 +131,5 @@ a única leitura que a câmara pede. A resposta exata está na área cifrada (to
 - Se este puzzle guarda algum item ou carta além de liberar o caminho ao campanário, o conteúdo
   exato fica para produção, no mesmo padrão já usado nas áreas secretas desta dungeon
   (`docs/design/dungeons/areas-secretas/10-catedrais-liturgico.md`).
+
+**Última revisão:** 26/12/2026: momento no jogo, para buscar o Bento (decisão do líder de 26/12/2026, 13:54); a entrada no grupo fica a conciliar com o arco do Bento.

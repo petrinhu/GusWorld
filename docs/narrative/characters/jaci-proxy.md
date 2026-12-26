@@ -120,4 +120,4 @@ Jaci nota algo errado nas folhas de uma planta-índice (planta que ela monitora 
 
 ---
 
-**Última revisão:** 2026-12-24: quantas sementes-relíquia voltam depende do final, nenhuma no Bronze, ~60% na Prata e todas no Ouro, e no Bronze as recuperadas na missão se perdem no desfecho, pelas decisões do líder de 24/12/2026 sobre as sementes (Mini-quest pós-recrutamento). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-26: momento no jogo, o jogador entra na dungeon do Jardim, na Selve Sombria, para buscar a Jaci (decisão do líder de 26/12/2026, 13:54); a entrada no grupo não está escrita aqui, porque o arco da Jaci (Ketsu, combate contra o Patch-Zero) diverge da decisão, a conciliar pelo líder. Revisão anterior: 2026-12-24: quantas sementes-relíquia voltam depende do final, nenhuma no Bronze, ~60% na Prata e todas no Ouro, e no Bronze as recuperadas na missão se perdem no desfecho, pelas decisões do líder de 24/12/2026 sobre as sementes (Mini-quest pós-recrutamento). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).
