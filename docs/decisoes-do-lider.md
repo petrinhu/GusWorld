@@ -5415,3 +5415,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Base do Tavus-Drive (verbatim):** "A base é a Lemon-Gama. O rádio liga nela".
 - **Módulo de Rastro (verbatim):** "Sucata do Pátio. Precisamos dar um nome a esse módulo e todos os outros. Nome técnico para quem mexe em tecnologia no jogo e nome coloquial. Coloquial é Módulo de Rastro. E técnico? Ou outros médulos devem ser assim tb."
 - **O que o 100% destrava (verbatim):** "Gus já deu a ideia do Novo Jogo+". A condição de liberação está em confirmação.
+
+## 2026-12-26 00:26 -0300, 100%, palavra nos livros, símbolos e carta do Volta
+
+- **100% (verbatim):** "Errei. Vamos elaborar outra coisa. Novo Jogo+ é pra quem zera dificil/hardcore".
+- **A palavra 'prodígio' nos livros (verbatim):** "Não, pode ficar".
+- **Símbolos (verbatim):** "Se vai para área cifrada, pode deixar nomeado". Nos documentos públicos eles são descritos sem nome.
+- **Carta do Volta (verbatim):** "Suga-Volt".
