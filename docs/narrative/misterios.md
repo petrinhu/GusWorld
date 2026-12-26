@@ -3,6 +3,7 @@
 Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para nada ficar sem lógica. Pedido do líder em 25/12/2026, 20:27 (verbatim): "sim e aponte pra ela pra nao esquecer". A ordem dele que vale para tudo aqui: "tudo entra na linha do tempo do jogo e temos de discutir momento e local, nao pode ficar nada de fora e sem lógica na historia".
 
 - **Status:** levantamento de 25/12/2026, feito só com leitura. Nenhum texto canônico mudou, nada foi aplicado e não houve commit.
+- **Atualização de 26/12/2026:** entraram as decisões de 26/12 (00:13 a 01:39) de `docs/decisoes-do-lider.md`, com as entradas de 25/12 que elas retomam: a MI-11 virou contradição, nasceram as linhas MI-103 a MI-107 e a pergunta P22. Fora das duas metades desta tabela, nada mudou, e não houve commit.
 - **Parte cifrada:** existe uma segunda metade em `docs/_secret/misterios.md` (GW-42). Ela guarda os mistérios que dependem de área cifrada e as perguntas ligadas a eles. Este arquivo não diz o que ela contém.
 - **O que este arquivo não traz:** nenhuma fala nova do Gus (GW-37) e nenhuma solução de enigma (GW-38). Onde falta resposta, a linha diz que falta: nada foi inventado.
 
@@ -32,6 +33,7 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 - `docs/narrative/caminho-do-jogador.md`, `arco-principal.md`, `foreshadowing.md` (F001 a F155), e buscas em `timeline.md`, `in-world-docs.md`, `characters/brunus-vetorial.md` e `characters/bertoldo-platao.md`.
 - Documentos de trabalho fora do repositório: `~/gusworld-lore-sem-momento.md`, `~/gusworld-missoes-das-cartas.md` (§2 a §9), `~/gusworld-busca-de-caminhos.md` (§13) e `~/gusworld-tres-itens-antigos.md`.
 - A área cifrada foi lida (GW-42), com as exceções listadas na parte cifrada, e o que depende dela foi para lá.
+- Na atualização de 26/12: as entradas de 26/12 (00:13 a 01:39) de `docs/decisoes-do-lider.md`, inteiras, e as de 25/12 que elas retomam (17:48, 17:53, 19:27, 21:53 e as das 22:03 às 23:23); `docs/narrative/characters/gus.md` (Externo e memórias formativas); `docs/design/mecanicas/save-por-local.md` §4; `docs/narrative/caminho-do-jogador.md` (CJ3.01 a CJ3.03); e, por busca, `radio-padre-landell.md`, `gus-abertura.md`, `gdd.md`, `folha-dutos-infernais.md`, `deep/eras/era-2-boom-tecnico.md` e `deep/characters/gus-dragon.md`. Fora do repositório, as duas propostas de 26/12, sem aprovação do líder: `~/gusworld-fala-faraday.md` (revisão 3) e `~/gusworld-gadgets.md`. A área cifrada foi lida nos assuntos desta atualização.
 
 ---
 
@@ -54,7 +56,7 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 | MI-08 | O objeto antigo do Brunus no quarto do Gus | CJ1.01 | nenhuma | "a determinar" (ABERTURA-3); a pergunta B2 da busca de caminhos está pendente | não | falta resposta |
 | MI-09 | O ruído sem nome | CJ1.07 | a primeira entrada do Patch-Zero (CJX.01) | quando o Patch-Zero ganha nome; esse momento não tem nó no texto lido | V-ORDEM | falta momento |
 | MI-10 | O Cauã reage mal à Subestação 7 | CJ1.09 | as anotações do Davi falam dos cabos da subestação (doc 13) | no arco do Cauã (CJ2.CAU) | não | fechado |
-| MI-11 | Os dois artefatos que reagem e ficam mudos | Ato 1, interiores do Faraday e do Volta, nos Dutos | o bilhete na cerca só aparece com as duas provas resolvidas (CJ2.00) | o rádio abre o Ato 2, e fala primeiro o artefato a cujo lugar o jogador voltar primeiro (19:27); o rádio e a primeira voz não têm nó no caminho do jogador | a ordem da volta | falta momento |
+| MI-11 | Os dois artefatos que reagem e ficam mudos | Ato 1, interiores do Faraday e do Volta, nos Dutos | o bilhete na cerca só aparece com as duas provas resolvidas (CJ2.00) | o rádio abre o Ato 2, e fala primeiro o artefato a cujo lugar o jogador voltar primeiro (19:27); o rádio e a primeira voz não têm nó no caminho do jogador. Choque: no fim da primeira dungeon, o Faraday entrega a carta Gaiola de Faraday (21:53) e fala dela (26/12 00:23), e o líder diz que "Faraday não era mudo" (26/12 01:39); isso vai contra o Ato 1 que termina com dois artefatos que ainda não funcionam (17:53) e contra `radio-padre-landell.md:23`, onde sem rádio nenhuma carta especial existe para o jogador. Em aberto, a explicar ao líder (26/12 01:39) | a ordem da volta | contradição |
 | MI-12 | De quem o Seu Bertoldo descende | o apelido de filósofo (`characters/bertoldo-platao.md:28`) | ninguém pergunta por que um técnico usaria aquele nome | na revelação do banco (CJX.06): o nome é herança de família | não | fechado |
 | MI-13 | O motivo do Seu Bertoldo | F149 ("o motivo é mistério") | nenhuma | não está escrito | não | falta resposta |
 | MI-14 | Por que a empresa escolhe o Gus | F142, a carta do Calveri | o catálogo de crianças: a página do Gus como "substituto do primeiro ativo", guardada na pasta pendente | a revelação não tem nó; envolve o Gus | V-KNOW (o catálogo inteiro só no Ouro) | falta momento |
@@ -135,6 +137,9 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 | MI-59 | O doutor do aparelho some, e é obra da empresa | decisão 2g (`decisoes-do-lider.md:3467`): o Dante entra por isso | nenhuma | quando o jogador sabe do sumiço e da autoria não tem nó | não | falta momento |
 | MI-60 | A solda que não é do Dante | a noite depois da traição: sem fala, o Gus desmonta a peça na mesa do quarto (15:41) | a emboscada do Ato 2 (21:40) | a peça foi soldada pela Edilma (02:35); mas a peça se perde na perda do arco do Dante (24/12 09:21), e a mesa do quarto é de software (CJ-CO13) | V-DANTE | contradição |
 | MI-61 | O sonho do dragão, do Gus e do Pyotor | registro de 25/12 | nenhuma | sem momento | não | falta momento |
+| MI-105 | O aparelho dentário, o único fixo, que o Gus detesta e para o qual achou um uso tecnológico (26/12 01:32) | a abertura, na cena do quarto (`gus-abertura.md` §2): o aparelho fica à mostra, e a arte rejeita aparelho coberto (`docs/art/characters/gus.md:56`) | nenhuma com lugar | como o desgosto aparece no jogo está por ver, pela própria ordem do líder (26/12 01:32); e a ficha põe lado a lado "orgulho técnico, não esconde" (`characters/gus.md:14`) e "que ele detesta" (`:15`), e o texto fundo diz que ele o exibe sem vergonha (`deep/characters/gus-dragon.md:43`); como as duas coisas convivem não está decidido | não | contradição |
+| MI-106 | Quem fez o Tavus-Drive: presente dos 9 anos ou obra do Gus | a abertura, no quarto: peças do Tavus-Drive espalhadas e o Gus refinando o software dele (`gus-abertura.md` §2) | nenhuma com lugar | tudo o que o Gus usa no corpo foi criado por ele (26/12 01:32), e o Tavus-Drive é feito sobre uma placa Lemon-Gama e precisa de módulos (26/12 00:13 e 00:23); mas aos 9 anos ele ganha o primeiro Tavus-Drive de uso, presente de aniversário pago com a economia da Gargi, que chega com um bilhete do Pyotor (`characters/gus.md:212-214`), e a história das eras dá às três peças uma cadeia de invenção que começa na Era 2 e acaba em hardware comercial na Era 3 (`deep/eras/era-2-boom-tecnico.md:277`) | não | contradição |
+| MI-107 | Para que serve a antena no lado esquerdo da cabeça do Gus | a abertura: a antena está no corpo do Gus desde a cena do quarto (`gus-abertura.md` §2; 26/12 01:32) | nenhuma | nenhum texto lhe dá função no jogo; o líder mandou achar função para todos os gadgets (26/12 01:34) | não | falta resposta |
 
 ## 9. Abertos de propósito, de fundo
 
@@ -167,6 +172,8 @@ Fonte das linhas dos Mestres: `~/gusworld-missoes-das-cartas.md` e as aprovaçõ
 | MI-74 | Onde estão os vinte Mestres | os boatos: a lenda do povo acerta o lugar e erra a pessoa | o Diário lista os nomes sem dica; o lugar do Mestre não brilha no mapa (21:28); a ajuda dos moradores é vaga (21:28) | a lição de cada eco corrige a lenda; quem conta cada boato e onde segue em proposta (§4.0 das missões), sem aprovação item a item | a ordem é livre, e a lista é prazo por ato | falta momento |
 | MI-75 | Faraday: a cadeira vazia | Ato 1, interior do Faraday, quando a ilha de silêncio fecha e a luz mostra a mesa (19:34) | o rádio no Ato 2 | Ato 2, interior do Maxwell: a sala acende inteira e mostra a mesa do Faraday; a lição do eco responde que um construiu sobre as linhas do outro (19:34) | não | fechado |
 | MI-76 | Faraday: o convite fechado sobre a mesa | o mesmo momento (19:34) | a imagem da sala no Maxwell | o que o convite diz e para quem não está escrito | não | falta resposta |
+| MI-103 | Faraday: o que falta, dito em tom de mistério na entrega da carta | Ato 1, fim da primeira dungeon: o Faraday entrega a carta Gaiola de Faraday (21:53) e fala dela, dizendo em tom de mistério que falta algo (26/12 00:23); onde e como, na folha da dungeon, segue a decidir (`folha-dutos-infernais.md:57`) | nenhuma com lugar | o que falta não está decidido; a fala foi reprovada (26/12 01:39) e segue em proposta, sem aprovação (`~/gusworld-fala-faraday.md`) | não | falta resposta |
+| MI-104 | Faraday: o fio dele, que vai na carta | o clímax, quando o Dante queima a carta Gaiola de Faraday e o fio do Faraday queima junto (26/12 01:39); a queima não tem nó, acontece "em algum ponto do clímax" (`save-por-local.md` §4) | nenhuma com lugar | o fio volta na redenção do Dante (26/12 01:39), e só a redenção recupera a carta (`save-por-local.md` §4); na captura não há redenção, e a carta não volta; na redenção com falha (CJ3.02c), o Dante morre tentando, e o texto não diz se a carta e o fio voltam | V-DANTE | falta resposta |
 | MI-77 | Volta: faísca vem de bicho ou de metal? | Ato 1, interior do Volta, ao tocar o pote do rival, uma pista falsa honesta (19:34) | o boato das duas oficinas brigando | a lição do eco do Volta, com o rádio | não | fechado |
 | MI-78 | Menger: a moeda que ninguém combinou | Ato 2, feira de trocas, quando a cadeia fecha (19:34) | a célula de pilha, que as cartas também gastam | o jogador reconhece a ligação, e o eco diz que ninguém inventou | não | fechado |
 | MI-79 | Haineck: por que decidir de cima falha | Ato 2, câmara dos autômatos, ao ligar o console (19:34) | o mapa atrasado; o jogador nota por um pensamento com dois anos a preencher (19:39) | os dois anos estão em branco | não | falta resposta |
@@ -215,6 +222,7 @@ São choques de momento entre textos, sem mistério próprio. Ficam registrados,
 - As festas fora da janela do jogo: pergunta 12 do inventário.
 - O Brunus e o Tusk juntos no passo 2 da masmorra final: pergunta 13 do inventário.
 - A contagem de 155 contra 130 (inventário de 25/12). Sem pergunta própria ainda: vai no próximo lote.
+- Quando o triângulo do Gus começa a funcionar: o documento de jogo dá uma ponta nos capítulos 1 e 2 e o triângulo completo nos capítulos 5 e 6 (`docs/design/gdd.md:109-111`), a abertura já ensina o scan do aparelho (`docs/design/gus-abertura.md:50`), e os módulos de partida são "esses e os gadgets que falei" (26/12 01:32). Decisão: pergunta 4 de `~/gusworld-gadgets.md`.
 
 ## Texto velho que uma decisão de 25/12 já venceu
 
@@ -333,6 +341,10 @@ Uma decisão cada, a recomendada primeiro. As que envolvem o Gus, o Pyotor ou o 
 2. Só a Gargi soldou, e a entrada das 02:35 cai. Prós: uma mão só. Contras: a perda do arco do Dante e a noite do Gus perdem a solda da Edilma. Impacto: médio. Esforço: médio.
 3. Só a Edilma soldou a peça, e a Gargi só instalou o aparelho. Prós: a noite do Gus fica como está. Contras: muda a entrada das 19:12. Impacto: médio. Esforço: baixo.
 
+**P22. A carta e o fio do Faraday na redenção com falha (MI-104).**
+1. (Recomendada) Não voltam: a carta só volta quando o Dante tira o vírus que ele mesmo instalou, e na falha ele morre tentando. Prós: segue `save-por-local.md` §4 ao pé da letra, e a falha no mini-puzzle pesa. Contras: quem falha perde o Faraday de vez, e o que ele ainda tinha a dizer (MI-103) fica sem pagamento nesse ramo, se a resposta depender do fio. Impacto: o sucesso na redenção vale mais. Esforço: baixo.
+2. Voltam: o Dante tira o vírus antes de morrer. Prós: o jogador não perde o Faraday por um erro no mini-puzzle. Contras: a falha pesa menos, e o sucesso perde parte do prêmio. Impacto: médio. Esforço: baixo.
+
 ## Perguntas que já existem e não se repetem aqui
 
 - A solda e a mesa do quarto (MI-60): CJ-CO13, em `caminho-do-jogador.md`.
@@ -340,6 +352,8 @@ Uma decisão cada, a recomendada primeiro. As que envolvem o Gus, o Pyotor ou o 
 - O portão do doc 15 (MI-34): pergunta 16 de `~/gusworld-lore-sem-momento.md`. As perguntas 10 a 15 de lá seguem sem resposta.
 - O objeto antigo do Brunus (MI-08) e o que cada andar guarda (MI-89): B2 e B5 de `~/gusworld-busca-de-caminhos.md`, §13.
 - A pergunta 8 do documento das missões: os consertos caso a caso.
+- O Faraday antes do rádio (MI-11): a explicação do "Faraday não era mudo" está em `~/gusworld-fala-faraday.md`, a proposta de 26/12, sem aprovação; a decisão é do líder.
+- O "detesta" e o "orgulho" (MI-105), o presente dos 9 anos (MI-106) e a função da antena (MI-107): perguntas 2, 3 e 1 de `~/gusworld-gadgets.md`, a proposta de 26/12 sobre os gadgets, sem aprovação.
 
 ## Respostas que faltam escrever, sem pergunta de estrutura
 
@@ -351,23 +365,25 @@ O lugar já existe ou não depende de escolha: falta o texto, do líder ou de pr
 - MI-76, o convite do Faraday; MI-79, os dois anos do Haineck; MI-81, quem rasgou o mural do Bastiat, ou se fica aberto de propósito; MI-83, a mensagem do cartão órfão.
 - MI-86, a carta 21; MI-87, o destino do Cardoso; MI-88, as cenas do Cronovisor; MI-89, quem reabriu a Biblioteca.
 - MI-99, o selo do Castelo Vance; MI-100, os oito técnicos; MI-102, quem avisou a Ordem.
+- MI-103, o que falta na fala do Faraday: a fala está em proposta, em duas versões, em `~/gusworld-fala-faraday.md`.
 
 ## Momentos a propor
 
-As linhas em "falta momento" pedem lugar e gatilho. A proposta é levá-las ao líder em lote, por área, cada uma com o lugar, o gatilho e o nó do caminho do jogador: MI-02, 03, 04, 09, 11, 14, 15, 20, 21, 24, 26, 29, 36, 38, 44, 45, 50, 51, 52, 54, 57, 59, 61, 62, 63, 64, 71, 74, 92, 94, 95, 96, 97, 98 e 101. As da família do Gus (de 50 a 61) vão direto ao líder.
+As linhas em "falta momento" pedem lugar e gatilho. A proposta é levá-las ao líder em lote, por área, cada uma com o lugar, o gatilho e o nó do caminho do jogador: MI-02, 03, 04, 09, 14, 15, 20, 21, 24, 26, 29, 36, 38, 44, 45, 50, 51, 52, 54, 57, 59, 61, 62, 63, 64, 71, 74, 92, 94, 95, 96, 97, 98 e 101. As da família do Gus (de 50 a 61) vão direto ao líder.
 
 ## O que este levantamento não cobriu
 
 - A maior parte de `docs/narrative/` (268 arquivos) foi lida por busca, não inteira. Mistério que só existe num deep de personagem ou de lugar pode faltar aqui.
 - Não foram lidos `~/gusworld-mestres-por-ato.md`, `gusworld-como-achar-encontros.md` e `gusworld-incongruencias-e-buracos.md` (este só por busca).
 - Cada linha com "conferir" pede abrir o trecho citado antes de decidir.
+- As respostas do líder de 25/12, das 22:07 às 22:39, às perguntas P1 a P21 (todas menos a P12) ainda não entraram nas linhas nem nas perguntas: a atualização de 26/12 cobriu só as entradas de 26/12 e as de 25/12 que elas retomam.
 
 ## Contagem
 
 | Estado | Linhas |
 |---|---|
 | fechado | 25 |
-| falta momento | 35 |
-| falta resposta | 36 |
-| contradição | 6 |
-| **Total** | **102** |
+| falta momento | 34 |
+| falta resposta | 39 |
+| contradição | 9 |
+| **Total** | **107** |
