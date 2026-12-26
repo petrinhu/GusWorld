@@ -95,7 +95,7 @@ A tabela acima é a fonte-de-verdade para os testes de balance (F2-D.1) e para o
 ## 6. O Diário de Campo (Bestiário leve) — ponte Eixo A↔B
 
 O Diário JÁ existe como sistema narrativo (diary/, 8 docs canônicos Bloco H) e como UI (diary/ui-spec.md:
-livro desenhado na tela LCD layer 1 + texto limpo layer 2). Esta spec só fixa a regra de **quando a entry aparece e cresce**,
+caderno escolar desenhado layer 1 + texto limpo layer 2). Esta spec só fixa a regra de **quando a entry aparece e cresce**,
 alinhada à curva §5, e confirma o tom (Pillar 4).
 
 - **Trigger de abertura:** stub aparece **após o 1º combate** com o tipo (não após Scan), conforme
@@ -166,4 +166,4 @@ ambos tipo Cinético / fraqueza Elétrica (Cauã é o DPS natural).
 
 ---
 
-**Última revisão:** 26/12/2026: a UI do Diário é o livro desenhado na tela LCD, layer 1, mais o texto limpo, layer 2 (§6), pela decisão do líder de 26/12/2026 sobre o Diário, ebook do Gus numa tela LCD sobre a tela de jogo em pausa (`docs/decisoes-do-lider.md`, linha 5443).
+**Última revisão:** 26/12/2026: a UI do Diário é o caderno escolar desenhado, layer 1, mais o texto limpo, layer 2 (§6), pela decisão do líder de 26/12/2026 sobre o Diário, caderno escolar do Gus sobre a tela de jogo em pausa (`docs/decisoes-do-lider.md`, entradas das 09:06 e 09:07 de 26/12/2026).

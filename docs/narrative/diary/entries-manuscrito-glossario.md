@@ -14,9 +14,9 @@
 
 ## Princípio de voz (Manuscrito)
 
-O Manuscrito é escrito **pelo Gus, com a mão dele**, no Diário, o ebook do Gus gravado no SSD, que aparece numa tela LCD sobre a tela de jogo em pausa como um livro desenhado, de páginas para tocar e virar sem animação (decisão do líder de 26/12/2026, `docs/decisoes-do-lider.md`, linha 5443; [[ui-spec]] §1). Letra cursiva de criança de 11 anos: legível, mas com loops abertos demais, "t" cortado por traço curto, "y" e "g" descem demais. Margens estreitas; Gus escreve até a borda; quando acaba o espaço da página, vira pra trás e continua nas margens.
+O Manuscrito é escrito **pelo Gus, com a mão dele**, no Diário, o caderno escolar do Gus, de papel, desenhado à mão, que aparece sobre a tela de jogo em pausa, com páginas para tocar e virar sem animação (decisão do líder de 26/12/2026, `docs/decisoes-do-lider.md`, entradas das 09:06 e 09:07 de 26/12/2026; [[ui-spec]] §1). Letra cursiva de criança de 11 anos: legível, mas com loops abertos demais, "t" cortado por traço curto, "y" e "g" descem demais. Margens estreitas; Gus escreve até a borda; quando acaba o espaço da página, vira pra trás e continua nas margens.
 
-**Em aberto, aguarda o líder** (a aparência do livro, [[ui-spec]] §1.1): se as páginas do livro desenhado levam a aparência e a tinta abaixo.
+**Em aberto, aguarda o líder** (a aparência do livro, [[ui-spec]] §1.1): se as páginas do caderno escolar desenhado levam a aparência e a tinta abaixo.
 
 - **Aparência:** caderno escolar barato, capa de papelão duro, espiral de arame nas bordas que enferruja em zona úmida.
 - **Tinta:** caneta esferográfica azul, exceto entries pós-acidente que o player notar (algumas em lápis, outras em caneta vermelha quando Gus sublinhou re-leitura).
@@ -113,7 +113,7 @@ Distribuição por ato + arco companion. ID formato `MG-###` sequencial. Cada en
 
 ## Amostras de prosa Manuscrito (7 entries integrais)
 
-As entries abaixo aparecem **inteiras** no Diário do Gus quando triggeradas. Player relê quando quiser. Visual: livro desenhado na tela LCD, com letra cursiva 11 anos e texto limpo embaixo para acessibilidade (Pillar 4; `accessibility-specialist` mandate); a capa de papelão e a espiral ficam em aberto, aguardando o líder (§Princípio de voz; [[ui-spec]] §1.1).
+As entries abaixo aparecem **inteiras** no Diário do Gus quando triggeradas. Player relê quando quiser. Visual: caderno escolar desenhado, com letra cursiva 11 anos e texto limpo embaixo para acessibilidade (Pillar 4; `accessibility-specialist` mandate); a capa de papelão e a espiral ficam em aberto, aguardando o líder (§Princípio de voz; [[ui-spec]] §1.1).
 
 ### MG-001: "Dia 1 do mês do Compilador"
 
@@ -453,4 +453,4 @@ Cada termo tem **três níveis de definição**, destravados conforme Knowledge 
 
 ---
 
-**Última revisão:** 2026-12-26: o Manuscrito escrito no Diário, o ebook do Gus gravado no SSD, que aparece numa tela LCD sobre a tela de jogo em pausa como um livro desenhado de páginas para tocar e virar sem animação (Escopo; Princípio de voz; Catálogo de Manuscrito; MG-018; Amostras de prosa), pela decisão do líder de 26/12/2026, com a aparência e a tinta das páginas em aberto, aguardando o líder (Princípio de voz); o Tavus-Drive como mini computador vestível no antebraço esquerdo (Glossário, Hardware Gus), pela decisão do líder de 26/12/2026 sobre os gadgets. Revisão anterior: 2026-12-25: o verbete Dia do Tomo e o gatilho dele em 13 de março, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo; o gatilho da página MG-004 é o fim do Ato 2, pela aceitação antecipada do líder de 25/12/2026; o conteúdo da página fica como está. Revisão anterior: 2026-05-16. Canônico (Bloco H, doc 1 de 2). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-26: o Manuscrito escrito no Diário, o caderno escolar do Gus, de papel, que aparece sobre a tela de jogo em pausa como um caderno escolar desenhado de páginas para tocar e virar sem animação (Escopo; Princípio de voz; Catálogo de Manuscrito; MG-018; Amostras de prosa), pela decisão do líder de 26/12/2026, com a aparência e a tinta das páginas em aberto, aguardando o líder (Princípio de voz); o Tavus-Drive como mini computador vestível no antebraço esquerdo (Glossário, Hardware Gus), pela decisão do líder de 26/12/2026 sobre os gadgets. Revisão anterior: 2026-12-25: o verbete Dia do Tomo e o gatilho dele em 13 de março, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo; o gatilho da página MG-004 é o fim do Ato 2, pela aceitação antecipada do líder de 25/12/2026; o conteúdo da página fica como está. Revisão anterior: 2026-05-16. Canônico (Bloco H, doc 1 de 2). Atualizações exigem aprovação do criador supremo.

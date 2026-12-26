@@ -593,7 +593,7 @@ Nada aqui é decisão; cada item espera o líder ou o documento de referência.
 - **CJ-AB27.** A regra de quando o dia do calendário avança: o calendário espera a trava de cada ato (entrada de 25/12/2026 17:53), e as cenas por data (CJX.10 a CJX.12) dependem dessa regra. Em aberto, aguarda o líder.
 - **CJ-AB28.** O texto do aviso antes da subida sem volta (CJ3.10; entrada de 25/12/2026 17:58). Em aberto, aguarda o líder.
 - **CJ-AB29.** O lugar, o caminho e o método da carta 21, sem os quais a lista do Ato 3 não fecha (`docs/design/roster-analogos/21-helion-tusk.md` § "O clímax: a chegada até a Carta 21"). Em aberto, aguarda o líder.
-- **CJ-AB30.** A escola da sala 213: o Dante ainda estuda, com escola de manhã e oficina à tarde, e a escola é lugar do jogo, num capítulo com rotina que volta nos Atos 2 e 3 (entradas de 25/12/2026 18:08 e 19:15); a área em que ela fica e os nós do capítulo não estão escritos. Em aberto, aguarda o líder.
+- **CJ-AB30.** A escola da sala 213: o Dante ainda estuda, com escola de manhã e oficina à tarde, e a escola é lugar do jogo, num capítulo com rotina que volta nos Atos 2 e 3 (entradas de 25/12/2026 18:08 e 19:15); a área em que ela fica e os nós do capítulo não estão escritos. No Ato 1 o Dante aparece como colega de escola do Gus, sem arco (decisão do líder de 26/12/2026, entrada das 09:06). Em aberto, aguarda o líder.
 
 ---
 

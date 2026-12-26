@@ -5,6 +5,7 @@
 > **Idade:** 13. **Role mecânico:** Suporte logístico / fortificação, torres modulares, manutenção de implantes, coberturas temporárias. **Linguagem-âncora:** **Asmódico** (publicamente) → **muda para C-Arcane no late game** (sinal sutil de corrupção Sterling).
 >
 > **Cross-ref:** spec mestre `Resources/gusworld/character-spec-dante-grid.md` · facção `factions.md` (FIR, vassalo encoberto) · setting `lore-bible.md` (Periferia Industrial) · climax `arco-principal.md` (mini-boss).
+> **Ato 1 (decisão do líder de 26/12/2026, entrada das 09:06):** o Dante aparece como colega de escola do Gus, sem arco; o arco dele começa no Ato 2.
 >
 > **Etimologia:** Italiano+BR, "Duradouro / Obstinado".
 >

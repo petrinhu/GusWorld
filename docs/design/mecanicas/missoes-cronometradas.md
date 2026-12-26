@@ -46,3 +46,10 @@ Ponteiro (GW-30): `TODO.md` item `F4` (o item que governa este documento inteiro
 **Última revisão:** 23/12/2026: com o modo sem pressa ligado, estourar o tempo fora da batalha só perde o bônus, em qualquer dificuldade, pelas decisões do líder de 23/12/2026 (`docs/decisoes-do-lider.md`, "Acessibilidade, itens 1 a 4" e "Mini-mapa, id no mapa, parede falsa e modo sem pressa").
 
 **Revisão anterior:** 22/12/2026, item `D71`: o relógio de missão na batalha espera o jogador com o modo sem pressa ligado, pela decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 33).
+
+## Relógio do jogo e passagem do tempo (decisões do líder de 26/12/2026, entradas das 08:55 e 09:06)
+
+- **Como se lê a hora:** a cidade é de noite contínua. O relógio do jogo aparece na tela em formato digital antigo, com caracteres de 7 segmentos em forma de 8, em cor verde ou vermelha, a escolher.
+- **Passagem da hora:** a hora corre fora da luta, e o jogador pode esperar em ponto de descanso para ela passar. A regra da missão cronometrada na batalha, acima, não muda com isso.
+- **Avanço do dia:** o dia do calendário avança com a história; a duração do ato é o limite.
+- **Rotinas dos moradores:** a rotina anda com a hora fora da luta, como a hora em si.

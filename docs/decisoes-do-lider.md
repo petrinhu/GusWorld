@@ -5516,3 +5516,51 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Fundo falso:** na base da bobina de Ruhmkorff do próprio Landell, achada na sucata do reduto do Dante (verbatim: "Opcao 1. É uma base de madeira").
 - **O que o fundo falso guarda:** anotações de Landell de 1907 sobre o efeito que o Gus chama de Kirlian.
 - **Sustos na noite do circuito (verbatim):** "1+2": faísca na ferramenta e mini-choques no corpo, só de susto.
+
+## 2026-12-26 08:46 -0300, filmadora: ajudante, apelido e quem ouve
+
+- **Quem ajuda, dá a bateria e os planos e entra no nome:** Yakov.
+- **Apelido da filmadora:** Fantascópio.
+- **Quem da party sugere o apelido:** Cauã.
+- **Quem ouve o Faraday na primeira dungeon:** só o Gus, pela antena.
+
+## 2026-12-26 08:52 -0300, usos, cortes, sorteio e mochila da filmadora
+
+- **Usos da bateria especial (verbatim):** "Se for muito, perde o desafio deles craftarem outra ou comprarem. Muda com a dificuldade do jogo". Os números por dificuldade estão em aberto.
+- **Corte de cada plano:** de 8% a 13%.
+- **Sorteio do percentual:** na criação do save.
+- **Mochila e aperfeiçoamento (verbatim):** "Ocupa sempre até o quinto. Como ele precisa deixar com Yakov pra ele avaliar e aperfeiçoar, Gus precisa sempre voltar pra pegar quando percebe na sua antena esquerda a presença de um fantasma/eco. Quando volta lá, Yakov fornece ela melhorada. A última melhoria é transformação em um módulo 100% eletrônico pra Tavus, mas ainda com alto consumo, dentro das melhorias calculadas, já sem ocupar espaço na mochila e de uso permanente".
+
+## 2026-12-26 08:54 -0300, usos por dificuldade, Gaiola, clímax e o que conta como eco
+
+- **Usos da bateria especial:** fácil 8, normal 5, difícil 3, hardcore 2.
+- **Gaiola na filmadora:** cobre só a placa; a antena fica de fora e o rádio continua ouvindo.
+- **Clímax:** a queima da carta Gaiola não muda a filmadora.
+- **Eco que rende um plano do Yakov:** cada eco de mestre ouvido com o rádio.
+
+## 2026-12-26 08:55 -0300, reposição da bateria, cortes, hora e data do jogo
+
+- **Quando a bateria especial acaba (verbatim):** "opcao 1 ou usar bateria comum que só serve para um uso da camera", sendo a opção 1 craftar ou comprar.
+- **Cortes dos planos do Yakov:** um sobre o outro.
+- **Passagem da hora:** corre fora da luta, e dá para esperar em ponto de descanso.
+- **Avanço do dia:** com a história; a duração do ato é o limite.
+
+## 2026-12-26 09:06 -0300, Dante no ato 1, relógio do jogo e Diário de papel
+
+- **Dante no ato 1:** aparece como colega de escola, sem arco; o arco começa no ato 2.
+- **Como se lê a hora (verbatim):** "Noite contínua. Relógio do jogo na tela. Formato digital antigo com caracteres de 7 leds em forma de 8, cor verde ou vermelha a escolher".
+- **Diário (verbatim):** "Se for Diário digital, perde tudo isso, tem de ser escrito mesmo, até por segurança. Entao volta a ter todos os elementos (capa, etiqueta, mancha, adesivos, fita)" e "O diário volta a ser de papel". Vale sobre a decisão anterior de ebook no SSD com tela LCD.
+
+## 2026-12-26 09:07 -0300, caderno do Diário, brilho, jeito do Faraday e Codeberg
+
+- **Aparência do Diário:** caderno escolar, capa de papelão e fita amarelada.
+- **Brilho do mini computador do Gus:** ciano.
+- **Jeito do Faraday (verbatim):** "já mandei buscar na web. Se não achar, opcao 1", sendo a opção 1 manter "quieto; teimoso" e somar "caloroso quando ensina".
+- **Projeto antigo no Codeberg:** o líder vai torná-lo privado no site.
+
+## 2026-12-26 09:13 -0300, canal do Gus Dragon, sons de menu e Suno
+
+- **Aviso ao Gus Dragon (verbatim):** "foi ele mesmo depois que pediu que fosse por discussion". Vale a discussão; a lei do projeto fica como está.
+- **Três efeitos sonoros de menu provisórios (verbatim):** "eu criei".
+- **Suno:** a nota pública de uso de IA passa a citar a música da arena.
+- **GlintFx na primeira fatia de regras:** em aberto; o líder pediu explicação.

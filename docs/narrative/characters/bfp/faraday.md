@@ -170,6 +170,14 @@ A pressão que o canon registra é a da segunda recusa, que fechava porta a um r
 
 ---
 
+## Jeito na fala: o Faraday histórico (decisão do líder de 26/12/2026)
+
+O líder mandou buscar na web como o Faraday histórico era. Achado com fonte: o verbete da *Dictionary of National Biography* (1885-1900), em [Wikisource](https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Faraday,_Michael). O texto diz que ele era de estatura baixa, com "extraordinary animation of countenance"; que era "generous, charitable, sympathising with human suffering"; que era "too sensitive to bear the browbeating of cross-examining counsel"; que recusava por escrito, "a short and decisive note", a pensão e um cargo; que nunca trazia o assunto por conta própria em conversa; e que, como palestrante, a força estava "in the grace, earnestness, and refinement of his whole demeanour", com a clareza no auge nas palestras para crianças.
+
+Texto proposto para o jeito dele, aplicado: **quieto e firme.** Recusa com frase curta e decidida, sem discutir. Sensível a ser pressionado, e não responde a pressão com volume. **Caloroso e claro quando ensina,** sobretudo crianças e iniciantes. Fala pouco do próprio talento, e o que fez, ele conta pelo método.
+
+Lacuna: a frase "quieto; teimoso" da tabela de personagens vem de outra fonte, em `CHARS.md`, que este trabalho não altera. O verbete foi o único com trecho citável; um texto de Tyndall apareceu na busca, mas não foi lido na íntegra e fica de fora.
+
 ## Fontes e limites
 
 - **Respostas, somas e diferenças:** `docs/narrative/characters/bfp/respostas/faraday-respostas.md`. As somas, as faixas e as diferenças deste perfil são as de lá. Lá, cada domínio foi conferido pela soma dos 24 itens e pela soma das 6 facetas, e nenhuma faceta tem 5 e 5, nem 1 e 1, entre frase direta e frase reversa (regra 8 da bateria). A conferência por script fica para quem revisar (regra 9).
