@@ -5462,3 +5462,9 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Panteão dos chefes:** o nome é "Core Dump".
 - **Lanterna do Tavus-Drive:** raio de 3 casas, ajustável até 5 (a 5 a luz fica mais fraca).
 - **Gadgets (verbatim):** "sim, temos que achar função para os gadgets todos. pesquise se já tem alguns". Vale como autorização para atualizar a ficha e os documentos.
+
+## 2026-12-26 01:39 -0300, falas do Faraday reprovadas e a carta no clímax
+
+- **Falas (verbatim):** "Está mecânico, parece um robô falando. Ele é humano. Nao consegui entender nenhuma das opcoes. Falei didático!" Vale para as falas em que cada personagem explica o que é ligado a ele: humanas e didáticas.
+- **Sobre falar sem rádio (verbatim):** "Nao entendi. Faraday não era mudo". Em aberto, a explicar ao líder.
+- **Clímax:** quando o Dante queimar a carta, o fio do Faraday queima junto e volta na redenção do Dante.
