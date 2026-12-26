@@ -362,10 +362,10 @@ Costumes não-festivos do dia a dia em GusWorld. Apareciam em ambient, dialogue 
 |---|---|---|
 | Café-de-neurônio | 3 créditos | 1 token-rádio |
 | Pão-de-bit (loaf) | 5 créditos | 2 token-rádio |
-| Manutenção básica Tavus-Drive | 50 créditos | 15 token-rádio |
-| Manutenção Matriz Ortodôntica (oficina FIR) | 200 créditos | (não-aplicável; FIR rejeita token-rádio) |
-| Cura paga hospital (1 sessão rápida) | 100 créditos | 30 token-rádio |
-| Aluguel mensal apartamento Periferia | 800 créditos | (não-aplicável; aluguel só em crédito) |
+| Manutenção básica Tavus-Drive | 55 créditos | 15 token-rádio |
+| Manutenção Matriz Ortodôntica (oficina FIR) | 233 créditos | (não-aplicável; FIR rejeita token-rádio) |
+| Cura paga hospital (1 sessão rápida) | 89 créditos | 30 token-rádio |
+| Aluguel mensal apartamento Periferia | 987 créditos | (não-aplicável; aluguel só em crédito) |
 
 Underground recusa crédito Sterling sempre que possível. Não-Underground aceita token-rádio só em bairros específicos (Zona do Silêncio, fronteira-Selve, alguns becos da Periferia). Gus carrega ambos (Pillar: neutralidade técnica, sobrevivência prática).
 
@@ -428,4 +428,4 @@ Nenhum grupo proselitiza ofensivamente. Conflito ideológico é técnico/políti
 
 ---
 
-**Última revisão:** 2026-12-25: o Dia do Tomo, a Vigília e o Dia das Sementes são cenas por data, na versão curta ou completa conforme o companheiro já tenha entrado, pela decisão do líder de 25/12/2026 sobre as festas (§2, §3 e §4, No jogo); as estações do hemisfério sul, as quatro mudando nos equinócios e solstícios, e o 13 de março no fim do verão, pelas decisões do líder de 25/12/2026 sobre as estações (Calendário in-world detalhado); o Dia do Tomo é em 13 de março, com a atividade jogável mantida, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo (tabela das festividades e §2); a Festa da Compilação cai no fim do Ato 2, 21 dias antes do equinócio, pela aceitação antecipada do líder de 25/12/2026 (§1, No jogo). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-26: os preços da tabela de economia cotidiana em créditos (manutenção básica do Tavus-Drive 55, manutenção da Matriz Ortodôntica 233, cura paga do hospital 89, aluguel 987), pela decisão do líder de 26/12/2026 (10:16); a coluna de token-rádio não mudou. Revisão anterior: 2026-12-25: o Dia do Tomo, a Vigília e o Dia das Sementes são cenas por data, na versão curta ou completa conforme o companheiro já tenha entrado, pela decisão do líder de 25/12/2026 sobre as festas (§2, §3 e §4, No jogo); as estações do hemisfério sul, as quatro mudando nos equinócios e solstícios, e o 13 de março no fim do verão, pelas decisões do líder de 25/12/2026 sobre as estações (Calendário in-world detalhado); o Dia do Tomo é em 13 de março, com a atividade jogável mantida, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo (tabela das festividades e §2); a Festa da Compilação cai no fim do Ato 2, 21 dias antes do equinócio, pela aceitação antecipada do líder de 25/12/2026 (§1, No jogo). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G). Atualizações exigem aprovação do criador supremo.

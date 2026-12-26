@@ -5589,3 +5589,17 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Preços das tradições:** passam a 55, 89, 233 e 987.
 - **Mercado negro (verbatim):** "Apenas token-radio". Só aceita token-rádio.
 - **Aos 9 anos:** o Gus ganha só a placa-base e monta o Tavus-Drive em cima dela; a cena aprovada muda.
+
+## 2026-12-26 10:30 -0300, lista de personagens, vaga da filmadora, gadgets básicos e antena no 3D
+
+- **Ardênia e Cândido no CHARS.md:** escrever só "desaparecido", sem revelar que estão vivos. Autorizado.
+- **Filmadora como módulo:** ocupa uma das vagas do Tavus-Drive.
+- **Óculos, aparelho dentário e Tavus-Drive:** funcionam os três desde o começo, no básico.
+- **Antena dos óculos na imagem 3D (verbatim):** "já fiz, mas ficou errado, depois conserto à mão". Nada a mudar no pedido.
+
+## 2026-12-26 10:51 -0300, sorteio num arquivo, token-rádio, preços e lanterna
+
+- **Sorteio (verbatim):** "pinar em um arquivo que acione os outros, a superfície de glintfx era pra ser opaca". A redação da lei fica a confirmar.
+- **Token-rádio (verbatim):** "Conversa com alguém que explica o que é. o token-radio é uma moeda paralela livre sem lastro e fiduciária sem controle, aos moldes do bitcoin, criada para contrapor a moeda controlada pelo governo. Em gusworld ela circula mais que a moeda oficial e é tão fácil de usar quanto a oficial. Não existe dinheiro físico, foi proibido pelo governo para ter mais controle sobre movimentacoes financeiras, apesar de negar."
+- **Cartas piratas e taxa de bancada no mercado negro:** passam a token-rádio, com tabela em números de Fibonacci para o líder aprovar.
+- **Lanterna (verbatim):** "a lanterna é uma fita de leds grudada com fita adesiva encontrada no Mercado da Sucata".

@@ -46,7 +46,7 @@ Decidido (decisão do líder de 26/12/2026, 08:52):
 - O Gus volta a buscá-la quando a antena do lado esquerdo da cabeça percebe a presença de um fantasma ou eco.
 - Cada plano do Yakov vem depois de um eco de mestre ouvido com o rádio (decisão do líder de 26/12/2026, 08:54).
 - Ao voltar, o Yakov entrega a filmadora melhorada. Cada plano corta de 8% a 13%, sorteado na criação do save, e os cortes se somam um sobre o outro (decisão do líder de 26/12/2026, 08:55).
-- A última melhoria transforma a filmadora em módulo 100% eletrônico para o Tavus-Drive. Esse módulo continua com alto consumo, mas já não ocupa espaço na mochila e é de uso permanente.
+- A última melhoria transforma a filmadora em módulo 100% eletrônico para o Tavus-Drive. Esse módulo continua com alto consumo, mas já não ocupa espaço na mochila e é de uso permanente. Como módulo, ocupa uma das vagas limitadas do Tavus-Drive, que crescem 2, 3, 5 e 8 (decisão do líder de 26/12/2026, 10:30).
 - Mochila: a filmadora ocupa sempre até o quinto (o sentido de "quinto" está na §9).
 
 ## 5. Botão do rádio
@@ -93,4 +93,4 @@ Cada item diz o que falta decidir. Nada abaixo é canon.
 
 ---
 
-**Última revisão:** 2026-12-26: primeira versão, com as decisões das 08:35 e 08:38; depois, ajudante (Yakov), nomes (Fantascópio, Cauã), Faraday na primeira dungeon (só o Gus ouve) botão walkie-talkie como decisão final; depois, usos, cortes de 8% a 13%, sorteio na criação do save, aperfeiçoamento com o Yakov e mochila (08:52); usos por dificuldade (8, 5, 3 e 2), a Gaiola que cobre só a placa, o clímax e o eco que rende um plano (08:54); por fim, a reposição da bateria por craft ou compra, com bateria comum para um único uso, e os cortes somados (08:55).
+**Última revisão:** 2026-12-26: primeira versão, com as decisões das 08:35 e 08:38; depois, ajudante (Yakov), nomes (Fantascópio, Cauã), Faraday na primeira dungeon (só o Gus ouve) botão walkie-talkie como decisão final; depois, usos, cortes de 8% a 13%, sorteio na criação do save, aperfeiçoamento com o Yakov e mochila (08:52); usos por dificuldade (8, 5, 3 e 2), a Gaiola que cobre só a placa, o clímax e o eco que rende um plano (08:54); por fim, a reposição da bateria por craft ou compra, com bateria comum para um único uso, e os cortes somados (08:55); por fim, a vaga da filmadora como módulo do Tavus-Drive, que ocupa uma das vagas 2, 3, 5 e 8 (10:30).
