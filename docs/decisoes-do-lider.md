@@ -5442,3 +5442,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Peso do SSD (verbatim):** "SSD nvme é só uma placa! Quase nao pesa nada".
 - **Livros e Diário (verbatim):** "Opcao 1. E o diário é ebook, que grava no ssd. Na tela do jogo, é tela lcd que sobrepoe a tela de jogo (que fica em pausa). E, na tela, um livro desenhado, detalhado, bonito (depois peça para eu gerar a tela e o \"livro\", ou se puder, tudo num prompt unico) que tem as páginas para tocar e virar pra frente ou trás (sem animação)."
 - **Mercado negro:** cobra em tokens-rádio.
+
+## 2026-12-26 01:18 -0300, gaiolas na rocha, bateria e máquinas da dungeon
+
+- **Yakov (verbatim):** "Na cúpula. Ele conta que encontrou uma malha de cobre que parecia cobrir tudo internamente e verificou escavando pequenos pontos em vários locais e voltava a encontrar a malha. [isso depois pode ser um misterio a ser explorado: quem colocou isso dentro da rocha solida e como fez, com qual intenção]. [Quem explica o que é a gaiola é o proprio faraday, cada personagem tem de explicar o que é ligado a ele no jogo de maneira didatica e sem ser prolixo, depois temos que ver essas falas]"
+- **Custo de salvar e de ver o mapa (verbatim):** "carga da bateria, valor fixo. Usar mapa gasta valor por segundo que o mapa fica aberto. A bateria nao precisa de carga de arranque a frio alto (CCA)".
+- **Bateria vazia (verbatim):** "Todos os aparelhos. Entao tudo gasta mais bateria, pois tem o gasto nominal do aparelho + o gasto da carta".
+- **Máquina de passagens e fonte da interferência:** são duas máquinas.
