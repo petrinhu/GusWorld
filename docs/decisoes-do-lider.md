@@ -5400,3 +5400,11 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 
 - **Verbatim:** "é isso mesmo da janela de itens".
 - **Confirmado:** o inventário guarda o conteúdo do SSD (hardware, códigos e algoritmos achados) e os créditos; a VRAM tem lugar próprio na tela, com arte de trilhas de cobre; a ação "Abrir inventário" fica na tecla I, como no mockup antigo de controles. A janela mostra também os tokens-rádio, pela decisão anterior.
+
+## 2026-12-26 00:13 -0300, Tavus-Drive, mapa na dungeon e falas do Módulo de Rastro
+
+- **Tavus-Drive (verbatim):** "o tavus é feito a partir de algo tipo um orange py futurista. Precisa dos módulos para funcionar. Depois diga mais alguns que pode ser que precise para as funcoes que já existem em discussoes, ao longo do jogo."
+- **Mapa grande na dungeon com o sinal ligado (verbatim):** "tela com ruído visual".
+- **Ao instalar o módulo (verbatim do líder; a linguagem é o C-Arcane):** Gus: "Legal, funfou. Agora vou ajeitar aqui umas variáveis, classes, vai, compila... [O display da tela onde aparecem as mensagens simula uma tela de compilação de c em poucos segundos]. Pronto".
+- **Na primeira abertura do mapa (verbatim):** Gus: "Bem intesserante, essa linguagem é maravilhosa. Já consegui abrir no mapa o Núcleo e os distritos... É onde eu moro né? O mínimo... O restante só andando por lá depois." [Ele gosta de fazer tracadilhos internos com as silabas e letras das palavras]. [Troque C pela linguagem equivalente no jogo]
+- **Cidade inicial revelada:** Núcleo e Distritos.
