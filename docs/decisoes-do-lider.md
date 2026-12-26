@@ -5772,3 +5772,9 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - Ordem do líder sobre a mensagem 20261226-1841 do bus (verbatim): "leia e tome providencias e pause".
 - A GlintFx confirmou que o formato em bytes do estado dos três geradores está congelado (PCG32 16 bytes, SplitMix64 8, xoshiro256** 32), o que encerra a ressalva que sustentava a divergência da entrada anterior com a nota do CTO.
 - Fica um ponto a conferir: a promessa vale enquanto o primeiro número da versão não mudar, e a 1.0 da GlintFx o muda.
+
+## 2026-12-26 20:01 -0300, ratificação: liberação do sorteio e decisões técnicas do CTO de 26/12
+
+- **Verbatim:** "ratifico", em resposta à mensagem que citava as duas coisas marcadas "a ratificar".
+- **Alcance, na leitura do agente:** a entrada "2026-12-26 18:40" (G34 e D2 liberados) e a entrada "2026-12-26 13:35" do CTO (Caetano): selo CRC-32 sem pedido ao GlintFx, conserto de número de linha em relatório de auditoria sem nota do valor antigo, o portão RCSS fica no projeto antigo, e a política da aresta direta no portão de camadas.
+- **Fora do alcance:** decisões "a ratificar" de outros dias, e o que aquelas entradas deixam para o líder (item 6 da seção 17 da especificação do `.gw.schema`; instalação nova no CI).
