@@ -5422,3 +5422,11 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **A palavra 'prodígio' nos livros (verbatim):** "Não, pode ficar".
 - **Símbolos (verbatim):** "Se vai para área cifrada, pode deixar nomeado". Nos documentos públicos eles são descritos sem nome.
 - **Carta do Volta (verbatim):** "Suga-Volt".
+
+## 2026-12-26 00:27 -0300, carteira, salvamento automático, rotinas, chefes e nome da carta
+
+- **Carteira:** uma só para o grupo, para créditos e tokens-rádio.
+- **Salvamento automático (verbatim):** "busque na web". Em decisão.
+- **Rotinas de moradores e inimigos:** o pedido de julho continua valendo (hora do dia, estação e momento da história). Falta a proposta.
+- **Chefes:** continua o estilo Zelda (ponto fraco a descobrir, uso do cenário e de itens-chave).
+- **Carta do Volta (verbatim):** "Suga-Volt: pt | Volt-Leech en".
