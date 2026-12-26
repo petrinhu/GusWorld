@@ -5568,3 +5568,24 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 ## 2026-12-26 09:36 -0300, sorteio da GlintFx: pedir e esperar
 
 - O líder escolheu primeiro ampliar a lei; ouvido o argumento contra, decidiu: **pedir à GlintFx o sorteio num arquivo só, sem ligar o framework, e esperar**. A GW-17 não muda e as regras começam sem sorteio. Vale sobre a decisão de 24/12 de usá-lo já na primeira fatia.
+
+## 2026-12-26 09:52 -0300, Ardênia, Cândido, oficina Murch e viagem do ano -8
+
+- **Ardênia:** está viva, retida em Heliópolis-Nova por um contrato; hoje é um dos sete mestres do capítulo clandestino. A revelação vem num livro da biblioteca.
+- **Cândido:** foi por vontade própria: assinou o contrato da Sterling para proteger o filho e está vivo, do lado de quem levou a Ardênia.
+- **Oficina Murch:** fica na Rua dos Tornos; sai só a menção de ser vizinha da oficina do Dante.
+- **Mariana e Jaci no ano -8:** estavam no Pelicano Roxo.
+
+## 2026-12-26 09:55 -0300, Menger, abertura, vagas de módulo e lanterna
+
+- **Menger, na lista de personagens:** "disputou o tratado de método e descreveu a moeda que ninguém cunhou". O líder aprovou a mudança no CHARS.md.
+- **Abertura:** o Cauã entra na party durante a missão de abertura; o jogador controla só o Gus.
+- **Tavus-Drive:** vagas limitadas para módulos, crescendo 2, 3, 5 e 8; o jogador escolhe o que ligar e só troca fora da dungeon.
+- **Lanterna:** o Gus não começa com ela; precisa achar.
+
+## 2026-12-26 10:16 -0300, lanterna, preços, mercado negro e aparelho aos 9 anos
+
+- **Lanterna:** o Gus a acha na sucata da cidade, antes da primeira dungeon.
+- **Preços das tradições:** passam a 55, 89, 233 e 987.
+- **Mercado negro (verbatim):** "Apenas token-radio". Só aceita token-rádio.
+- **Aos 9 anos:** o Gus ganha só a placa-base e monta o Tavus-Drive em cima dela; a cena aprovada muda.

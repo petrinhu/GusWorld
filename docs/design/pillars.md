@@ -88,7 +88,7 @@ QTE; real-time twitch; HP-sponge boss; dano inflacionado por level; "spam habili
 
 **Frase-âncora:** Toda habilidade do Gus passa por **Óculos Táticos** (input/scan), **Matriz Ortodôntica** (range/amplificação) ou **Tavus-Drive** (executor). Mecânica nova encaixa no triângulo ou justifica exceção explícita.
 
-**O hardware no corpo do Gus (decisões do líder de 26/12/2026):** tudo o que ele usa é vestível e foi criado por ele, e nada é implantado; o único fixo é o aparelho dentário, a Matriz Ortodôntica. O Tavus-Drive é um mini computador no antebraço esquerdo, montado sobre uma placa Lemon-Gama, e precisa de módulos para funcionar; a lanterna é um deles. A antena no lado esquerdo da cabeça também é dele.
+**O hardware no corpo do Gus (decisões do líder de 26/12/2026):** tudo o que ele usa é vestível e foi criado por ele, e nada é implantado; o único fixo é o aparelho dentário, a Matriz Ortodôntica. O Tavus-Drive é um mini computador no antebraço esquerdo, montado sobre uma placa Lemon-Gama, e precisa de módulos para funcionar; a lanterna é um deles, e o Gus não começa com ela: precisa achar, e o lugar ainda está em aberto. O Tavus-Drive tem vagas limitadas para módulos, que crescem 2, 3, 5 e 8; o jogador escolhe o que liga, e só troca fora da dungeon (decisão do líder de 26/12/2026, 09:55). A antena no lado esquerdo da cabeça também é dele.
 
 ### Mecânicas que servem
 
@@ -214,7 +214,7 @@ Romance; gore explícito centrado no Gus; fan-service edgy; dilema moral cínico
 
 ### Estrutura de capítulos
 
-- **Ato 1**: cidade (Gus solo + introdução ao mundo + 1-2 recrutamentos).
+- **Ato 1**: cidade (o jogador controla só o Gus, e o Cauã entra na party na missão de abertura; introdução ao mundo + 1-2 recrutamentos).
 - **Ato 2**: incursões radiais (recruta resto dos companions, explora 5-7 settings).
 - **Ato 3**: Catedrais de Silício corrompidas (todos reconvergem; Dante revela traição) → masmorra final na Selve Profunda, o fim da viagem → ritual do Núcleo Kernbrot, clímax do arco Jaci → subida pelas drenagens → duas lutas seguidas na Cúpula Sterling: a do Sterling, em 2 fases (Rede + Locke Core), em chão de cidade, e, depois do ponto de retomada, a do Patch-Zero, a última, com os cinco, em chão de floresta. Os finais se escolhem na arena, depois da luta. A Caverna dos Perdidos vem antes da luta do Sterling na redenção bem-sucedida do Dante, e depois do clímax nos outros caminhos (decisões do líder de 05/09, 23/12 e 24/12/2026; `docs/narrative/arco-principal.md`, Ato 3).
 
@@ -295,7 +295,7 @@ D híbrido (P3 / narrative):
 - **Anti-pillars são checklist de rejeição** em design review.
 - **Sistemas-âncora** ganham doc próprio assim que entrarem em produção; este aqui é o índice de referência.
 
-**Última revisão:** 26/12/2026: o hardware do Gus é todo vestível e criado por ele, nada é implantado e só o aparelho dentário é fixo; o Tavus-Drive é um mini computador no antebraço esquerdo, sobre a placa Lemon-Gama e com módulos, a lanterna entre eles, e a antena no lado esquerdo da cabeça também é dele (Pillar 3), pelas decisões do líder de 26/12/2026 sobre os gadgets.
+**Última revisão:** 26/12/2026: as vagas de módulo do Tavus-Drive (2, 3, 5 e 8), a troca só fora da dungeon, a lanterna que o Gus precisa achar e o Cauã na party a partir da missão de abertura, pela decisão do líder de 26/12/2026 (09:55); o hardware do Gus é todo vestível e criado por ele, nada é implantado e só o aparelho dentário é fixo; o Tavus-Drive é um mini computador no antebraço esquerdo, sobre a placa Lemon-Gama e com módulos, a lanterna entre eles, e a antena no lado esquerdo da cabeça também é dele (Pillar 3), pelas decisões do líder de 26/12/2026 sobre os gadgets.
 
 **Revisão anterior:** 25/12/2026: a morte do Dante em cena e sem discurso, com o cordão entregue uma vez só, junto da quinta fala (Temas dark), pela decisão do líder de 25/12/2026 sobre a morte do Dante; a Selve Profunda é o fim da viagem, sem dono, e a arena da Jaci é a Selve Sombria (Pillar 5, "Os 8 settings"), pela decisão do líder de 25/12/2026 sobre a arena da Jaci.
 

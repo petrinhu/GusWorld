@@ -106,7 +106,7 @@ Sinergia com 6.1 e 6.2: scan dá input, gambito dá output, deck é a ferramenta
 - **Biomas:** 2 macro-biomas (Megacidade ciber-gótica, Selve Sombria tecnorgânica); **8 settings de identidade visual/sonora/mecânica distinta** distribuídos entre eles. Detalhe completo: [[pillars]] §Pillar 5.
 - **Party:** Gus + **6 companions canônicos**: Cauã "Volt" Berenger, Iara "Lumen" Koslov, Bento "Requiem" Chevalier, Linda "Siren" Neumann, Dante "Grid" Alencar (traidor), Jaci "Proxy" Vanderbist. Em combate: Gus + 2 ativos rotativos. Detalhe: `docs/narrative/characters/party.md`.
 - **Progressão qualitativa:**
-  - Cap 1-2: Gus solo, 1 vértice ativo (Tavus-Drive básico, ~10 cartas). Tutorial diegético.
+  - Cap 1-2: o jogador controla só o Gus, e o Cauã entra na party na missão de abertura; 1 vértice ativo (Tavus-Drive básico, ~10 cartas). Tutorial diegético.
   - Cap 3-4: 2 companions, 2 vértices, ~20 cartas, primeiros upgrades de hardware.
   - Cap 5-6: triângulo completo, deck-building real, boss exige coordenação dos três vértices + party.
 
@@ -157,6 +157,6 @@ Crafting não é corte, mas carta não se fabrica, só se copia (decisão do lí
 
 ---
 
-**Última revisão:** 24/12/2026: §9, linha da dificuldade: o jogo nunca muda a dificuldade sozinho, o jogador pode baixá-la e nunca subi-la, ela não muda no save Hardcore, e a oferta do Fácil, fora das duas lutas finais, é a única ajuda que depende de derrotas, pelo corte `C-06` emendado em 24/12/2026 e pelas decisões do líder de 23/12/2026 e de 24/12/2026.
+**Última revisão:** 26/12/2026: no Cap 1-2, o jogador controla só o Gus e o Cauã entra na party na missão de abertura, pela decisão do líder de 26/12/2026 (09:55). Revisão anterior: 24/12/2026: §9, linha da dificuldade: o jogo nunca muda a dificuldade sozinho, o jogador pode baixá-la e nunca subi-la, ela não muda no save Hardcore, e a oferta do Fácil, fora das duas lutas finais, é a única ajuda que depende de derrotas, pelo corte `C-06` emendado em 24/12/2026 e pelas decisões do líder de 23/12/2026 e de 24/12/2026.
 
 **Revisão anterior:** 23/12/2026: §9, linha das conquistas: álbum da máquina, jogo salvo e Steam, com a ponte separada e a chave que desliga o envio, pelas decisões do líder de 23/12/2026; §7.1, a porta soterrada tranca só um atalho e a masmorra sob o Edifício Vance se entra pelo alçapão, pela decisão do líder de 23/12/2026.
