@@ -5766,3 +5766,9 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - Ordem do líder sobre a mensagem 20261226-1741 do bus (verbatim): "Abra, entenda, arquive, responda e tome providencias. Depois pause".
 - Liberados G34 e D2: o aviso que o líder mandou esperar (entrada de 12:54) chegou, e o cabeçalho `glintfx/core/rng.hpp` da v0.18.0.0 compilou e rodou aqui sem ligar a biblioteca, puxando do framework só a pasta do sorteio.
 - Diverge da nota do CTO de 13:35, que mantinha o G34 bloqueado até o congelamento da forma do estado: a `RNG-API-REVIEW` da GlintFx segue pendente, e a forma do estado gravado se confere de novo antes de fixar o save.
+
+## 2026-12-26 19:59 -0300, formato do estado do sorteio confirmado como congelado
+
+- Ordem do líder sobre a mensagem 20261226-1841 do bus (verbatim): "leia e tome providencias e pause".
+- A GlintFx confirmou que o formato em bytes do estado dos três geradores está congelado (PCG32 16 bytes, SplitMix64 8, xoshiro256** 32), o que encerra a ressalva que sustentava a divergência da entrada anterior com a nota do CTO.
+- Fica um ponto a conferir: a promessa vale enquanto o primeiro número da versão não mudar, e a 1.0 da GlintFx o muda.
