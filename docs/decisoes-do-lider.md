@@ -5303,3 +5303,31 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Placa achada:** volta ao poste vazio, e o vilarejo reage.
 - **Primeira placa:** Ato 1, no lugar secreto da superfície dos Dutos.
 - **Último andar da Biblioteca:** abre na última preparação, antes da subida.
+
+## 2026-12-25 21:40 -0300, segunda dungeon, família, catedral, save e baú
+
+- **Segunda dungeon dos Ferrovelhos:** nenhuma área secreta; tipo labirinto; aberta no Ato 2 por exploração.
+- **Família:** origem de rua; um vizinho lembra a oficina no Ato 1, na primeira saída.
+- **Invenção do aparelho:** o Dante abre a peça na emboscada do Ato 2 e vê o desenho e a solda.
+- **Cronômetro Ressonante:** destrava na luta contra os ecos.
+- **Mortos da Ordem:** a contagem fica vaga.
+- **Desafio extra:** nas 14 principais, inclusive o tutorial e a da área faraday; as 7 extras sem área secreta.
+- **Luta dos ecos e Newton:** (verbatim) "mesma sala, momentos diferentes do jogo".
+- **Save em dungeon (verbatim):** "todas as dungeons NÃO tem save por interferência! A não ser que use a carta da gaiola de farday. Isso foi uma das primeiras coisas que falei!"
+- **Baú das extras:** dá uma peça de valor, não créditos.
+
+## 2026-12-25 21:53 -0300, interferência nas dungeons, mini-mapa e mapa grande
+
+- **Save, baú e Emissor:** o Emissor do Tesla continua; o baú dá peça cujo preço de venda segue as faixas aprovadas.
+- **Interferência e mapa (verbatim):** "TODAS AS DUNGEONS! Isso é do deprecado! E também não tem mini-mapa! So com a carta gaiola de faraday. Inclusive a fonte da interferência SEMPRE está dentro das dungeons e deve er encontrada e destruída para desligar o sinal de interferência (um PEM que não se espalha fora da dungeon pois ela mesma tem uma gaiola de faraday por dentro da rocha (ninguém vê, mas yakov diz que encontrou uma vez escavando uma dungeon e desconfia que todas são do mesmo jeito pois sempre os instrumentos falham dentro mas não fora. E na primeira dungeon, no final, se encontra faraday e ele da a carta da gaiola de faraday. Sua pesquisa no deprecado falhou ou você esqueceu da pasta criptografada (de novo)? A chave é a mesma. Sobre mapa: quero mini-mapa em lugar fixo da tela de jogo, que ativa/desativa com tab ou nas configs (ligado por default). O mini mapa só ativa quando encontrar o módulo de [vamos inventar nome que nao seja a ver com gps pois nao tem satelites, todos caíram de órbita] do tavus-drive ainda no início (antes ou depois da 1a dungeon, depende do jogador). O mapa grande (tab mais uma vez. Terceiro tab fecha mapa grande e quarto tab fecha mini-mapa ou [sugestao]) deve ter um botao com caneta que abre caneta para desenho livre com opcao de [] cores simples e botao de teclado que muda para posicionar cursor e escrever [mesmas cores a escolher de texto que a caneta]. Também só tem mapa grande se encontrar o mesmo item do mini-mapa."
+
+## 2026-12-25 21:58 -0300, módulo do mapa, Tab e desenhos
+
+- **Nome:** Módulo de Rastro. (verbatim) "opcao um, mas entao o mapa so vai se revelando à medida da exploração, exceto a cidade inicial onde ele já mora".
+- **Tab:** três passos (mini-mapa, mapa grande, nada).
+- **Cores e desenhos (verbatim):** "8. E alguns desenhos como feitos à mao: X, O, setas nas 4 direcoes [busque outros na web como project zomboid] já prontos para usar."
+
+## 2026-12-25 22:03 -0300, desenhos prontos e borracha do mapa grande
+
+- **Desenhos prontos:** X, O, setas nas 4 direções, interrogação, exclamação, caveira, casa, cadeado, chave, baú, estrela, círculo grande, linha tracejada, pessoa e moeda.
+- **Verbatim:** "Converse com glintfx sobre o que vai precisar dele para fazer esses desenhos/textos/posicionar imagens. Deve ter um terceiro botao, de borracha de apagar para uso livre com mouse ou teclas de seta do teclado"
