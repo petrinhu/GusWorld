@@ -1,6 +1,6 @@
 # Cronovisor e a placa Lemon-Gama
 
-> **Status:** FECHADO em 11/10/2026, com as decisões do líder aplicadas: o Cronovisor é a metade que vê do rádio e é **opcional**; a fabricação é do Joaquim Bartolomeu, com a cadeia de encomenda que segue; a visita acontece **depois** do rádio montado; a interface é uma placa de Lemon-Gama, que pertence a uma família; e o espelhamento da imagem é **defeito do aparelho**. Seis pontas continuam abertas e estão em §12. Documento novo, público (a partição está em §11).
+> **Status:** FECHADO em 11/10/2026, com as decisões do líder aplicadas: o Cronovisor é a metade que vê do rádio; ter o aparelho é **obrigatório no Ato 2**, e ver as cenas é **opcional** (decisão do líder de 25/12/2026, entrada das 17:53); a fabricação é do Joaquim Bartolomeu, com a cadeia de encomenda que segue; a visita acontece **depois** do rádio montado; a interface é uma placa de Lemon-Gama, que pertence a uma família; e o espelhamento da imagem é **defeito do aparelho**. Seis pontas continuam abertas e estão em §12. Documento novo, público (a partição está em §11).
 >
 > **Cross-ref:** `docs/design/mecanicas/radio-padre-landell.md` (peça irmã, mesma regra de acesso e mesma trava), `docs/design/technomagik.md` (seção Tavus-Eco, cena de encontro), `docs/design/mundo-topologia.md` §2 (grafo de 13 áreas e dificuldade), `CHARS.md` (Padrinho Tiago, linha 86; Joaquim Bartolomeu, linha 90, revisão 22/12/2026; Gargi Vance e Pyotor na §4), `PLACES.md` (Edifício Vance, linha 83; Subsolo do Edifício Vance, linha 84; Zona do Silêncio), `GODS_LAWS.md` GW-38 (o jogador resolve o enigma), GW-29 (cortes C-02, C-04 e C-15), `docs/narrative/comic-reliefs/easter-eggs-educacionais.md` (EE-25).
 
@@ -12,7 +12,7 @@ O Cronovisor é a metade que vê do rádio do padre Landell. O rádio dá ao Gus
 
 Efeito que o jogador observa: depois que ele acerta o puzzle de um mestre, com o rádio já ligado, o Cronovisor mostra uma cena que aquele mestre deixou no eco. A cena vem de uma lista fechada e aprovada para cada mestre (§3).
 
-**O Cronovisor é opcional, e recompensa quem busca** (decisão do líder, 11/10/2026). Sem ele, a carta e a conversa do eco acontecem do mesmo jeito, porque o rádio basta para isso. O que se perde é a camada de imagem, o registro visual que o eco deixou. Consequência: **a narrativa não pode contar com o que o Cronovisor mostra.** Nada que o jogador precise entender para seguir pode existir só ali.
+**Ter o Cronovisor é obrigatório no Ato 2, e ver as cenas é opcional** (decisão do líder de 25/12/2026, entrada das 17:53): o aparelho na mão conta para a lista do ato (`docs/design/mundo-topologia.md` §6.1), e as cenas recompensam quem as busca. Sem ver as cenas, a carta e a conversa do eco acontecem do mesmo jeito, porque o rádio basta para isso. O que se perde é a camada de imagem, o registro visual que o eco deixou. Consequência: **a narrativa não pode contar com o que o Cronovisor mostra.** Nada que o jogador precise entender para seguir pode existir só ali.
 
 ## 2. Por que é a metade que vê, e acopla no Tavus-Drive
 
@@ -125,7 +125,7 @@ Efeito que o jogador observa: o Joaquim não é comprado com moeda. Ele entrega 
 2. Um capacitor de alta tensão, para o estágio de conversão da Lemon-Gama.
 3. Um cristal de quartzo de frequência fixa, para o oscilador que sincroniza o pulso enviado ao executor.
 
-**Por que a missão não é gate:** o Cronovisor é opcional (§1 e §10). A missão é o pagamento de uma encomenda, e não o único acesso a algo essencial.
+**A missão e a lista do Ato 2:** a missão é o pagamento da encomenda, e o aparelho que ela entrega conta para a lista do Ato 2 (§1 e §10); ver as cenas segue opcional.
 
 ## 7. Quem referencia o Joaquim: Padrinho Tiago
 
@@ -175,7 +175,7 @@ A página do Cronovisor trata a confissão como suposta, sem detalhar o conteúd
 ## 10. Cortes que o Cronovisor respeita
 
 - **C-04 (sem voz):** o Cronovisor mostra imagem, como o visor da própria lenda, que era mudo (§9). Qualquer fala de mestre ou do Joaquim continua em texto. Nenhuma dublagem entra por este caminho.
-- **C-02 (sem gating por barreira dura):** o Cronovisor é opcional, por decisão do líder de 11/10/2026. Ele não barra o caminho principal, e a carta do eco não depende dele (§1).
+- **C-02 (sem gating por barreira dura):** o Cronovisor é trava de história do Ato 2, não trava de acesso (decisão do líder de 25/12/2026, entrada das 17:53): nenhuma porta fecha sem ele, e a carta do eco não depende dele (§1).
 - **C-15 (duração e orçamento):** o Cronovisor é mecânica nova, e só entra se couber no orçamento de conteúdo da área onde vive. A missão de pagamento vive na dungeon das vielas (linha 4 do D66); busca de item não consome coluna (decisão 9).
 
 ## 11. Partição público e cifrado
@@ -199,7 +199,6 @@ Estas seis questões não foram decididas por agente. Não se resolvem sem o lí
 
 **Decisões do líder de 11/10/2026, já aplicadas no documento:**
 
-- O Cronovisor é opcional e não é gate: §1, §10 e §6.
 - A visita acontece depois do rádio montado: §5.
 - A família de placas existe: §4.1.
 - O espelhamento é defeito do aparelho, com a regra de não virar pista: §4.2 e §3.
@@ -207,6 +206,10 @@ Estas seis questões não foram decididas por agente. Não se resolvem sem o lí
 **Decisões do líder de 23/12/2026, já aplicadas no documento:**
 
 - Uma cena pesada por região e uma cena impossível, sem nenhuma cena que ajude a resolver enigma: §12, ponta 5.
+
+**Decisão do líder de 25/12/2026, entrada das 17:53, já aplicada no documento:**
+
+- Ter o aparelho é obrigatório no Ato 2, e ver as cenas é opcional: §1, §6 e §10.
 - O alçapão sob o carpete do subsolo é a entrada da masmorra de oito níveis: §8.
 
 ---

@@ -414,6 +414,8 @@ Domínios lado a lado: N 49 e 62; E 62 e 63; O 96 e 95; A 73 e 70; C 98 e 92 (au
 
 Em cada item: o que cada fonte diz, o que este teste usou e a recomendação pela hierarquia CHARS.md, ficha, deep, antologia (as cenas e os documentos de facção e cenário ficam abaixo da ficha e do deep). Nenhum conflito foi resolvido aqui.
 
+**Resolução:** o líder decidiu em 25/12/2026, nas entradas das 18:10, 18:13 e 18:18, os conflitos 1, 3 a 12, 17 a 20, 22 e 23, e a decisão de cada um está no perfil (`../iara-lumen.md`, "Decisões sobre o canon"). Os conflitos 16, 25, 26 e 27 seguem em aberto, aguarda o líder.
+
 1. **Idade em que ela foi deixada na catedral e idade do Sérgio naquela noite.**
    - Ficha, linhas 95 a 97: "Aos 4 anos, deixada à porta de catedral menor"; o Sérgio tinha "16 anos na época"; o registro civil veio depois.
    - Deep, linha 13: "ano -12, recém-nascida, poucos meses de idade"; o Sérgio tinha "doze anos".

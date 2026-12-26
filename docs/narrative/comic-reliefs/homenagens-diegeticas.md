@@ -168,7 +168,7 @@ Placa na entrada do vilarejo:
 
 NPC saudando: *"Olá! Sou o prefeito. Antes era difícil. Agora é só plantar e esperar."*
 
-A linha "Estações: 4 por ano" é piada da homenagem (o Stardew Valley tem quatro estações), não o calendário do vilarejo, que tem oito estações sub-anuais (`deep/characters/jaci-proxy.md` §8).
+A linha "Estações: 4 por ano" diz a verdade do mundo, que tem quatro estações; o vilarejo divide cada uma em duas no calendário das ervas, as oito estações sub-anuais (`deep/characters/jaci-proxy.md` §8). A placa é pista (decisão do líder de 25/12/2026, entrada das 18:08); de que ela é pista: em aberto, aguarda o líder (`docs/narrative/misterios.md`, MI-42).
 
 ---
 

@@ -142,7 +142,7 @@ Em ato 3 (cenário hipotético cross-act), se ending Ouro, hierofantes artistas 
 
 #### Sérgio Brimber, 24, holografista, aliado de Iara
 
-Encontrou Iara aos quatro anos, à porta da catedral menor, em -8, quando era holografista de dezesseis ([[iara-lumen]] memórias formativas). Performador da Cult Mirage juvenil desde -6; hoje vive dilacerado entre lealdade pública à Adila e dívida moral com a Iara. Carrega culpa contida.
+Encontrou Iara aos quatro anos, à porta da catedral menor, em -8, quando era holografista de dezesseis ([[iara-lumen]] memórias formativas). Performador da Cult Mirage juvenil desde -6; hoje vive dilacerado entre lealdade pública à Adila e dívida moral com a Iara. Carrega culpa contida. Os artistas esconderam a Iara nas primeiras noites depois da fuga, e por isso ele foi mandado para a reorientação; ele é aliado dela, e "ex-mentor" da Iara só existe na boca do culto (decisão do líder de 25/12/2026, entrada das 18:13).
 
 - **Onde:** ateliê pequeno no Beco dos Vestígios; cobertura: "designer de imersão freelancer Cult".
 - **Visual:** alto, magro, cabelo curto descolorido violeta-pálido (cor Cult mas desbotada deliberadamente). Cicatriz de queimadura no antebraço direito (acidente de festival, ano -3). Veste Holohaute simples, sem refração ativa.
@@ -231,6 +231,8 @@ Iara: "Tem três que eu sei, espalhadas onde ninguém
 
 (Continua andando. Não olha pra trás.)
 ```
+
+> **Reescrita pendente** (`narrative-writer`): a fala da Iara é longa diante de gente e curta só sem plateia, numa vinheta, que é esta (decisão do líder de 25/12/2026, entrada das 18:18). As falas dela acima estão no registro longo e passam ao curto, como em "Tinha 10 quando achei. Voltei seis vezes."
 
 ### Vinheta B: "Corredor-de-espelhos, perseguição"
 

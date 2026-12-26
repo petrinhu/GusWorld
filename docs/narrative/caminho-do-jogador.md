@@ -4,9 +4,9 @@
 > **O que é:** índice denso do percurso do jogador, sem canon novo. Não substitui `docs/narrative/timeline.md` (cronologia do mundo) nem `docs/narrative/arco-principal.md` (espinha da história) e não repete a prosa deles.
 > **Precedência:** `docs/decisoes-do-lider.md` vence tudo; o documento de referência citado em cada nó vence este índice. Onde fontes divergem, o caso fica em §7, sem resolução.
 > **Quando atualizar:** a cada entrada nova de `docs/decisoes-do-lider.md` ou edição de documento de referência que mude ordem, condição de entrada, ramo ou final; ao fechar um item de §6 ou de §7, retire-o daqui e aponte a decisão. Os IDs são estáveis: não renumere; nó novo entre dois existentes ganha sufixo de letra.
-> **Estado:** conferido contra as fontes em 25/12/2026, com as entradas de 24 e 25/12/2026 de `docs/decisoes-do-lider.md`, inclusive as recomendações de história aplicadas pela aceitação antecipada da entrada de 25/12/2026 01:01; conferido também com as entradas de 25/12/2026 15:36, 15:41, 15:50 e 15:52, menos duas partes da entrada de 15:50: a ordem de trabalho do confronto final da masmorra (CJ-AB5 segue aberto) e os encontros obrigatórios dos vinte Mestres, da busca da última carta e do Cronovisor, que ainda não têm nós aqui; o orador da busca já tem o dele (CJX.09).
+> **Estado:** conferido contra as fontes em 25/12/2026, com as entradas de 24 e 25/12/2026 de `docs/decisoes-do-lider.md`, inclusive as recomendações de história aplicadas pela aceitação antecipada da entrada de 25/12/2026 01:01; conferido também com as entradas de 25/12/2026 15:36, 15:41, 15:50 e 15:52, menos a ordem de trabalho do confronto final da masmorra, da entrada de 15:50 (CJ-AB5 segue aberto); conferido também com as entradas de 25/12/2026 17:53 e 17:58 (travas por ato e consertos) e 18:27 (como achar os Mestres), com as partes delas que as entradas de 19:27 e 19:41 retomam: os encontros obrigatórios têm os nós CJ2.00a, CJX.13 e CJX.14 e as entradas de CJ2.00, CJ2.99 e CJ3.11.
 > **Uso:** fonte da página HTML da linha do tempo que o líder guarda fora do repositório (`docs/decisoes-do-lider.md`, entrada de 25/12/2026 01:15).
-> **Fontes conferidas:** `docs/narrative/arco-principal.md`, `docs/narrative/timeline.md`, `docs/narrative/diary/knowledge-gates.md`, `docs/design/gus-abertura.md`, as fichas de `docs/narrative/characters/` (Cauã, Iara, Bento, Linda, Dante, Jaci, Patch-Zero, Sterling, Brunus, Bertoldo), `docs/narrative/deep/characters/dante-grid.md`, `docs/narrative/deep/dragon-victory-deep.md`, `docs/narrative/environments/` (06, 07, 08 e o índice), `docs/narrative/factions.md`, `sinopse.md`, `docs/narrative/foreshadowing.md`, `docs/design/mecanicas/modos-morte.md`, `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md`, `docs/design/dungeons/subsolo-vance-disco-de-ouro.md`.
+> **Fontes conferidas:** `docs/narrative/arco-principal.md`, `docs/narrative/timeline.md`, `docs/narrative/diary/knowledge-gates.md`, `docs/design/gus-abertura.md`, as fichas de `docs/narrative/characters/` (Cauã, Iara, Bento, Linda, Dante, Jaci, Patch-Zero, Sterling, Brunus, Bertoldo), `docs/narrative/deep/characters/dante-grid.md`, `docs/narrative/deep/dragon-victory-deep.md`, `docs/narrative/environments/` (06, 07, 08 e o índice), `docs/narrative/factions.md`, `sinopse.md`, `docs/narrative/foreshadowing.md`, `docs/design/mecanicas/modos-morte.md`, `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md`, `docs/design/dungeons/subsolo-vance-disco-de-ouro.md`, `docs/design/mundo-topologia.md`, `docs/design/mecanicas/radio-padre-landell.md`, `docs/design/mecanicas/cronovisor.md`, `docs/design/roster-analogos/21-helion-tusk.md`.
 > **Leis que governam este texto:** GW-13 (contradição se registra, não se resolve), GW-24, GW-29, GW-37 (nenhuma fala nova do Gus), GW-38, L-32, L-76.
 
 ---
@@ -17,7 +17,7 @@
 - **Campos de cada nó, nesta ordem:** Entrada; Posição (só quando a ordem não está decidida); Acontece; Variáveis (só quando o nó lê ou grava uma); Próximos; Ref.
 - **Ponteiro:** caminho a partir da raiz do repositório, `§` e o título exato da seção entre aspas. Título com travessão, crase ou negrito é citado pelo número. Decisão do líder é citada como "entrada de DD/MM/AAAA HH:MM" de `docs/decisoes-do-lider.md`.
 - **Sem fala:** diálogo, bilhete e frases internas ficam só nos documentos de referência.
-- **Tronco, em ordem:** CJ1.01 a CJ1.09; CJ2.00; CJ2.HUB com os seis slots; CJ2.99; CJ3.01; um entre CJ3.02a, CJ3.02b e CJ3.02c; CJ3.03; CJ3.04 e CJ3.05 só com V-ALMAGRE = contar; CJ3.06; CJ3.07; CJ3.08 e CJ3.09 só na redenção com sucesso; CJ3.10 a CJ3.15; CJ3.16 só na captura e na redenção com falha; um entre CJF.BR, CJF.PR e CJF.OU; CJF.00 em todos; o epílogo bônus só no Ouro (CJF.OU); CJP.1 a CJP.3 (entradas de 25/12/2026 01:01 e 05:56).
+- **Tronco, em ordem:** CJ1.01 a CJ1.09; CJ2.00; CJ2.00a; CJ2.HUB com os seis slots; CJ2.99; CJ3.01; um entre CJ3.02a, CJ3.02b e CJ3.02c; CJ3.03; CJ3.04 e CJ3.05 só com V-ALMAGRE = contar; CJ3.06; CJ3.07; CJ3.08 e CJ3.09 só na redenção com sucesso; CJ3.10 a CJ3.15; CJ3.16 só na captura e na redenção com falha; um entre CJF.BR, CJF.PR e CJF.OU; CJF.00 em todos; o epílogo bônus só no Ouro (CJF.OU); CJP.1 a CJP.3 (entradas de 25/12/2026 01:01 e 05:56).
 
 ---
 
@@ -83,7 +83,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 #### CJ1.05 Fecho da abertura
 
 - **Entrada:** CJ1.04.
-- **Acontece:** o Gus decide sair para investigar, sem trava dura. Há um beat curto e opcional com a Gargi, que pede que ele não vá, por cuidado com o Brunus.
+- **Acontece:** o Gus decide sair para investigar, sem trava de acesso. Há um beat curto e opcional com a Gargi, que pede que ele não vá, por cuidado com o Brunus.
 - **Próximos:** CJ1.06.
 - **Ref:** `docs/design/gus-abertura.md` § "6. Beat 5: O fecho (enxuto)"; `docs/narrative/arco-principal.md` § "Setup".
 
@@ -119,14 +119,21 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 #### CJ2.00 O bilhete na cerca
 
-- **Entrada:** CJ1.09, ao sair pela boca dos Dutos.
+- **Entrada:** CJ1.09 e a lista do Ato 1 completa: os encontros com o Faraday e o Volta feitos, e os dois artefatos ainda sem funcionar (CJX.13; trava de história, entrada de 25/12/2026 17:53); ao sair pela boca dos Dutos. Se o Faraday fala sem o rádio: em aberto, aguarda o líder (entrada de 26/12/2026 01:39; CJ-CO15).
 - **Acontece:** preso na cerca do Pátio de Sucata, um envelope com o nome do Gus e só o selo da Sterling Corp: o vilão declara o Gus alvo pessoal, e o Cauã reage calado. O texto do bilhete é verbatim do líder e fica só no documento de referência.
+- **Próximos:** CJ2.00a.
+- **Ref:** `docs/narrative/arco-principal.md` § "Estrutura de três atos (visão alto nível)"; `docs/design/mundo-topologia.md` § "6.1 Encontros obrigatórios por ato: as travas de história (decisões do líder de 25/12/2026, entradas das 17:53 e 17:58)"; entradas de 24/12/2026 21:06 e 25/12/2026 17:53.
+
+#### CJ2.00a O rádio do padre Landell
+
+- **Entrada:** CJ2.00.
+- **Acontece:** o rádio abre o Ato 2: o Gus acha o blueprint e as cinco peças e monta o rádio sobre o Tavus-Drive. Quando o rádio liga, fala primeiro o artefato a cujo lugar o jogador voltar primeiro (entrada de 25/12/2026 19:27). Sem o rádio, nenhuma carta especial existe.
 - **Próximos:** CJ2.HUB.
-- **Ref:** `docs/narrative/arco-principal.md` § "Estrutura de três atos (visão alto nível)"; entrada de 24/12/2026 21:06.
+- **Ref:** `docs/design/mecanicas/radio-padre-landell.md` § "3. Gate: obrigatório, abre o Ato 2" e § "7. O primeiro contato"; entradas de 25/12/2026 17:53 e 19:27.
 
 #### CJ2.HUB Ordem livre dos seis slots
 
-- **Entrada:** CJ2.00.
+- **Entrada:** CJ2.00a.
 - **Acontece:** o jogador faz, na ordem que quiser, o retorno do Cauã e os cinco recrutamentos (Iara, Bento, Linda, Dante, Jaci); cada slot segue Ki, Sho, Ten e Ketsu e deixa uma perda sem volta. Os transversais CJX.01 a CJX.06 disparam por condição durante o hub, e as cenas por data CJX.10 a CJX.12, pelo calendário do jogo.
 - **Variáveis:** V-ORDEM.
 - **Próximos:** CJ2.CAU, CJ2.IAR, CJ2.BEN, CJ2.LIN, CJ2.DAN e CJ2.JAC, em qualquer ordem; no fim do Ato 2, CJ2.99.
@@ -181,7 +188,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 #### CJ2.99 Invasão da Tetra-Torre Janelarum
 
-- **Entrada:** fim do Ato 2, qualquer que seja a ordem dos slots.
+- **Entrada:** fim do Ato 2, qualquer que seja a ordem dos slots, com a lista do Ato 2 completa: os 13 Mestres do ato, o Cronovisor com o aparelho na mão e a parte 1 da busca da última carta (CJX.13, CJX.14 e CJX.09; trava de história, entrada de 25/12/2026 17:53).
 - **Acontece:** o grupo entra nos andares escondidos da Tetra-Torre, a antena do protocolo de reabsorção, e sobe.
 - **Próximos:** CJ3.01.
 - **Ref:** `docs/narrative/arco-principal.md` § "Arco Linda (Zona do Silêncio)" e § "Estrutura de três atos (visão alto nível)".
@@ -249,8 +256,8 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 #### CJX.09 Orador da praça (Vitório Cardoso)
 
-- **Entrada:** na busca da última carta, a missão do Helion Tusk, quando a party ouve o Vitório Cardoso discursar na Praça da Compilação; ato sem dado.
-- **Acontece:** o Vitório Cardoso é antagonista só desta busca lateral, fora do arco principal (entrada de 25/12/2026 15:50). O destino dele está a escrever (CJ-AB24).
+- **Entrada:** na busca da última carta, a missão do Helion Tusk, quando a party ouve o Vitório Cardoso discursar na Praça da Compilação, no Dia do Tomo; o discurso se repete até ser ouvido (entrada de 25/12/2026 19:27).
+- **Acontece:** o Vitório Cardoso é antagonista só desta busca, fora do arco principal e dos seis slots (entrada de 25/12/2026 15:50). A busca é obrigatória, em duas partes: a parte 1, do discurso até achar o Tusk dormindo na Montadora, conta para a lista do Ato 2; a parte 2, o encaixe dos vinte nós e a carta 21, para a do Ato 3 (entrada de 25/12/2026 17:53). Quem recusa volta ao caminho comum e pode retomar (entrada de 25/12/2026 17:58), e o bloqueio do Cardoso nunca tira acesso ao que um ato exige (entrada de 25/12/2026 19:41). O destino dele está a escrever (CJ-AB24).
 - **Próximos:** volta ao nó em curso.
 - **Ref:** `docs/design/roster-analogos/21-helion-tusk.md` § "O antagonista Vitório Cardoso: exilado de Polis-Vermelha, espelho invertido do Tusk" e § "Fluxo da missão (beat a beat)"; `CHARS.md` § "3. Antagonistas".
 
@@ -274,6 +281,20 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 - **Acontece:** cena por data, completa se a Jaci já entrou na party e curta se ainda não; o texto das duas versões está a escrever (CJ-AB25).
 - **Próximos:** volta ao nó em curso.
 - **Ref:** `docs/narrative/tradicoes-cultura.md` § "4. Dia das Sementes (22 junho, solstício inverno)"; `docs/narrative/timeline.md` § "Calendário in-world".
+
+#### CJX.13 Os Mestres do Codex e a lista do ato
+
+- **Entrada:** o interior do Mestre achado e a prova resolvida; com o rádio presente, a partir de CJ2.00a.
+- **Acontece:** o Ato 1 termina com os dois artefatos do Faraday e do Volta, que ainda não funcionam (entrada de 25/12/2026 17:53); se o Faraday fala sem o rádio: em aberto, aguarda o líder (entrada de 26/12/2026 01:39; CJ-CO15). Com o rádio, o eco do Mestre entrega a carta. Cada Mestre conta para a lista do ato dele: 2 no Ato 1, 13 no Ato 2 e 5 no Ato 3 (entrada de 25/12/2026 17:53). O Diário lista os nomes já ouvidos, sem lugar nem dica; nenhuma porta fecha. O jogador acha cada Mestre por pistas no mundo e pode pedir ajuda em três degraus aos moradores (entradas de 25/12/2026 18:27, 21:24, 21:28 e 22:32).
+- **Próximos:** volta ao nó em curso.
+- **Ref:** `docs/design/mundo-topologia.md` § "6.1 Encontros obrigatórios por ato: as travas de história (decisões do líder de 25/12/2026, entradas das 17:53 e 17:58)" e § "6.2 Como o jogador acha os Mestres (decisões do líder de 25/12/2026, entradas das 18:27, 21:24, 21:28 e 22:32)"; `docs/design/technomagik.md` § "Tavus-Eco (canon aprovado 2026-07-12)".
+
+#### CJX.14 O Cronovisor
+
+- **Entrada:** Ato 2, depois do rádio (CJ2.00a).
+- **Acontece:** ter o aparelho na mão conta para a lista do Ato 2, e ver as cenas segue opcional; a narrativa não conta com o que o Cronovisor mostra (entrada de 25/12/2026 17:53).
+- **Próximos:** volta ao nó em curso.
+- **Ref:** `docs/design/mecanicas/cronovisor.md` § "1. O que ele é, e por que existe" e § "5. A cadeia da encomenda, em seis beats"; entrada de 25/12/2026 17:53.
 
 ### Ato 3 (CJ3)
 
@@ -331,7 +352,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 #### CJ3.06 Masmorra final
 
-- **Entrada:** CJ3.05, com os três dias do Almagre ainda correndo, quando V-ALMAGRE = contar; CJ3.03, quando V-ALMAGRE = calar; a cadeia de missões é a única trava dura do jogo (C-02).
+- **Entrada:** CJ3.05, com os três dias do Almagre ainda correndo, quando V-ALMAGRE = contar; CJ3.03, quando V-ALMAGRE = calar; a cadeia de missões é a única trava de acesso do jogo (C-02), e as listas por ato são travas de história (CJX.13).
 - **Acontece:** cadeia de missões no coração da Selve Profunda, fim da viagem; uma parada é a masmorra de oito níveis sob o Subsolo do Edifício Vance, pelo alçapão sob o tapete. O motivo da fuga do Brunus se revela aqui, e o Brunus reaparece no Ato 3 em todos os caminhos; o desfecho da cadeia fica fora deste índice.
 - **Próximos:** CJ3.07.
 - **Ref:** `docs/narrative/arco-principal.md` § "Etapa 2: Masmorra final, no coração da Selve Profunda"; `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` § "3. Cadeia de missão (beat sheet estrutural)"; `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` § "2. Conceito".
@@ -361,13 +382,13 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 #### CJ3.10 Última preparação
 
 - **Entrada:** CJ3.07, ou CJ3.09 na redenção com sucesso.
-- **Acontece:** a última preparação fica no coração da floresta, antes da subida.
+- **Acontece:** a última preparação fica no coração da floresta, antes da subida. O Núcleo segue aberto no Ato 3 até a subida sem volta, e o jogo avisa antes dela (entrada de 25/12/2026 17:58); o texto do aviso está a escrever (CJ-AB28).
 - **Próximos:** CJ3.11.
 - **Ref:** `docs/narrative/arco-principal.md` § "Etapa 4: Subida pelas drenagens".
 
 #### CJ3.11 Subida pelas drenagens
 
-- **Entrada:** CJ3.10.
+- **Entrada:** CJ3.10, com a lista do Ato 3 completa: os cinco Mestres do Núcleo e a parte 2 da busca da última carta (CJX.13 e CJX.09; trava de história, entrada de 25/12/2026 17:53).
 - **Acontece:** o grupo sobe pelas drenagens e sai debaixo da Cúpula, pelo caminho que o Patch-Zero fez na fuga, ao contrário. Não há volta até a luta acabar; depois o trecho vira atalho permanente.
 - **Próximos:** CJ3.12.
 - **Ref:** `docs/narrative/arco-principal.md` § "Etapa 4: Subida pelas drenagens".
@@ -471,7 +492,8 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 ```mermaid
 flowchart TD
   CJ1["CJ1.01 a CJ1.09 Ato 1"] --> CJ2_00["CJ2.00 Bilhete"]
-  CJ2_00 --> CJ2_HUB{"CJ2.HUB ordem livre"}
+  CJ2_00 --> CJ2_00a["CJ2.00a Rádio"]
+  CJ2_00a --> CJ2_HUB{"CJ2.HUB ordem livre"}
   CJ2_HUB --> SLOTS["Seis slots: CAU, IAR, BEN, LIN, DAN, JAC"]
   SLOTS --> CJ2_HUB
   CJ2_HUB --> CJ2_99["CJ2.99 Tetra-Torre"]
@@ -568,6 +590,10 @@ Nada aqui é decisão; cada item espera o líder ou o documento de referência.
 - **CJ-AB24.** O destino do Vitório Cardoso, que a entrada de 25/12/2026 15:50 manda escrever (CJX.09).
 - **CJ-AB25.** O texto das versões curta e completa das cenas por data (CJX.10 a CJX.12), e qual companheiro decide a versão do Dia do Tomo.
 - **CJ-AB26.** Quem são os adultos na arena fora do Dragon Victory: a entrada de 25/12/2026 15:41 diz por onde chegam e o que fazem, não quem são (CJ3.12; `docs/narrative/arco-principal.md` § "O que está em aberto", item 5).
+- **CJ-AB27.** A regra de quando o dia do calendário avança: o calendário espera a trava de cada ato (entrada de 25/12/2026 17:53), e as cenas por data (CJX.10 a CJX.12) dependem dessa regra. Em aberto, aguarda o líder.
+- **CJ-AB28.** O texto do aviso antes da subida sem volta (CJ3.10; entrada de 25/12/2026 17:58). Em aberto, aguarda o líder.
+- **CJ-AB29.** O lugar, o caminho e o método da carta 21, sem os quais a lista do Ato 3 não fecha (`docs/design/roster-analogos/21-helion-tusk.md` § "O clímax: a chegada até a Carta 21"). Em aberto, aguarda o líder.
+- **CJ-AB30.** A escola da sala 213: o Dante ainda estuda, com escola de manhã e oficina à tarde, e a escola é lugar do jogo, num capítulo com rotina que volta nos Atos 2 e 3 (entradas de 25/12/2026 18:08 e 19:15); a área em que ela fica e os nós do capítulo não estão escritos. Em aberto, aguarda o líder.
 
 ---
 
@@ -577,3 +603,4 @@ Registradas sem resolução (GW-13). Onde uma das fontes é decisão do líder, 
 
 - **CJ-CO13.** A peça do aparelho: a perda sem volta do arco do Dante é a peça soldada pela Edilma (CJ2.DAN; entrada de 24/12/2026 09:21), e na noite de CJ3.03, no Ato 3, o Gus desmonta a peça na mesa do quarto (entrada de 25/12/2026 15:41); pela entrada de 25/12/2026 01:00, a mesa do quarto é de software, e o hardware fica na bancada pesada do subsolo.
 - **CJ-CO14.** Na borda da arena, quem fica fora das quatro vagas segura a linha com os adultos (CJ3.14; entrada de 25/12/2026 01:01), e os adultos seguram a porta (entrada de 25/12/2026 15:41); o texto não diz se a linha e a porta são a mesma coisa.
+- **CJ-CO15.** O Faraday no Ato 1: o Ato 1 termina com dois artefatos que ainda não funcionam, porque o rádio abre o Ato 2 (CJ2.00 e CJ2.00a; entrada de 25/12/2026 17:53), e pela entrada de 25/12/2026 21:53 o Faraday entrega a carta Gaiola de Faraday no fim da primeira dungeon. O líder pediu explicação do ponto (entrada de 26/12/2026 01:39; `docs/narrative/misterios.md`, MI-11).

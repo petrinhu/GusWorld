@@ -127,7 +127,7 @@ da porta (entre `N1` e `N2`) não muda com este canon.**
 Nenhum corte é contradito. **C-02** (gating nunca é trava dura): a porta soterrada tranca só um
 atalho, nunca o único acesso — a masmorra se entra pelo alçapão sob o tapete do Gus, e a entrada
 pelo Edifício Vance sempre funciona sozinha (decisão do líder de 23/12/2026). **Cabe.** A cadeia da
-última masmorra segue como a única trava dura do jogo (decisão do líder de 23/12/2026;
+última masmorra é a única trava de acesso do jogo (decisão do líder de 23/12/2026;
 `mundo-topologia.md` §1).
 
 ## 6. Handoff

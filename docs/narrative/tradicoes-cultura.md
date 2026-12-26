@@ -209,7 +209,7 @@ Movimento original (Era 2 tardia) era performance artística genuína. Anual, mo
 
 ### No jogo
 
-- Catalyst do arco Iara (sub-beat Ki). Festival acontece no Ato 2, depois que Iara entra na party. Sabotado por Iara + Gus na resolução pós-recrutamento, em que Adila desce do palco silenciada.
+- Catalyst do arco Iara (sub-beat Ki). Festival em duas noites (decisão do líder de 25/12/2026, entrada das 18:18): a empresa cancela a primeira, e a segunda acontece no Ato 2, depois que Iara entra na party, sabotada por Iara + Gus na resolução pós-recrutamento, em que Adila desce do palco silenciada. Quando cai a primeira noite: em aberto, aguarda o líder.
 - A sabotagem e a queda pública de Adila geram reverberação social: NPCs do Setor Mirage discutem.
 
 ---

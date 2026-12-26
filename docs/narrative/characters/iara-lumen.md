@@ -13,10 +13,10 @@
 ## Externo
 
 - **Goal:** sabotar Cult Mirage por dentro; libertar a facção artista do controle Sterling.
-- **Aparência:** alva, ectomorfa alongada, cabelo longo trançado com fibra óptica violeta/esmeralda, traje preto matte, capa de refração holográfica.
+- **Aparência:** alva, ectomorfa alongada, cabelo longo trançado com fibra óptica violeta/esmeralda, traje preto matte, capa de refração holográfica. Os clones de luz guardam o visual antigo dela (decisão do líder de 25/12/2026, entrada das 18:18).
 - **Voice:**
   - **Vocabulário:** termos de filmagem, holografia, manipulação de imagem. Latim ocasional misturado.
-  - **Sintaxe:** frases longas elegantes, com pausas calculadas. Quase poesia.
+  - **Sintaxe:** frases longas elegantes, com pausas calculadas. Quase poesia. Assim diante de gente; curta só sem plateia, numa vinheta (decisão do líder de 25/12/2026, entrada das 18:18).
   - **Tic:** termina frases sussurrando levemente, como se sempre estivesse meio escondida.
   - **Linguagem-âncora cômica:** **Óxido**. Defende elegância opaca. "Quatro caracteres fazem o trabalho de oitenta linhas em C-Arcane" (Cena 5 `comic-reliefs/cena-05-expressao-regular.md`). Vs Pythia: "Pythia é prosa. Óxido é poesia."
 
@@ -25,7 +25,7 @@
 ## Interno
 
 - **Wound:** **manipulação pessoal pela hierofante Adila Murmúrio** (`factions.md` §5). Adila adotou Iara formalmente aos 6 anos (órfã, como "promessa artística" da Cult Mirage). Adila ensinou-a a "tornar mentiras belas". Iara desertou aos 11 ao entender o que Adila colhia (dados psicológicos de adeptos via espetáculos).
-- **Want:** vingança fria contra Adila + libertar facção artista genuína.
+- **Want:** vingança fria contra Adila + libertar facção artista genuína. Ela diz a si mesma que é arte, e o jogador vê que é vingança (decisão do líder de 25/12/2026, entrada das 18:13).
 - **Need:** descobrir que pode criar **arte sem ser arma**. Que beleza pode servir à vida, não consumir.
 - **Belief:** "tudo é encenação. quem não percebe, é encenado."
 - **Flaw:** opacidade defensiva. Esconde sentimento por reflexo de auto-preservação. Difícil de ler, até para a party.
@@ -39,7 +39,7 @@
 |---|---|
 | **Chamado** | Cult Mirage planeja festival "atualização sensorial" patrocinado Sterling. Iara quer sabotar mas precisa parceiro técnico. |
 | **Recusa** | Recusa [[gus]] como "criança honesta demais pra esse trabalho". |
-| **Mentor** | Gus prova competência decifrando regex Óxido enquanto Iara o observa sem se anunciar ("Pra você, é múmia falando. Pra mim, é poesia."). Iara aceita parceria. A Cena 5 (`comic-reliefs/cena-05-expressao-regular.md`) é pós-recrutamento. |
+| **Mentor** | Gus prova competência decifrando regex Óxido enquanto Iara o observa sem se anunciar ("Pra você, é múmia falando. Pra mim, é poesia."). Iara aceita parceria. Na galeria, a cena é desafio. A Cena 5 (`comic-reliefs/cena-05-expressao-regular.md`) é pós-recrutamento, e nela a Iara repete a cena com as partes trocadas (decisão do líder de 25/12/2026, entrada das 18:18). |
 | **Prova** | Infiltração no núcleo do Cult. Confronto Sterling holograma alta fidelidade (manipulação filosófica). Iara quase cede ("Você acha que está sabotando, mas está apenas alimentando o sistema com escolha. Cada negação é uma instrução que ele lê."); Gus a ancora. |
 | **Retorno do arco** | Iara junta-se à party. Conjuro novo: **Decoy Lumen**. Reveal: facção artista existe internamente; futuro arco pós-recrutamento. |
 
@@ -56,6 +56,8 @@ Iara já é desertora. Disputa de facção: ala pró-Sterling (Adila) vs ala art
 **Reflexão filosófica:** Iara duvida: "ela me ensinou tudo. eu sou a aluna que ataca o mestre. e se eu virar igual a ela por matar ela?" Gus responde: "você não está matando. está fechando o programa que ela escreveu em você. compilando seu próprio binário."
 
 **Resolução:** invasão clandestina ao Cult Mirage central + libertação ala artista. Confronto Adila não-letal (Pillar 4): Iara desativa Adila com decoy lumen + denúncia pública. Adila desce do palco silenciada.
+
+**O festival tem duas noites** (decisão do líder de 25/12/2026, entrada das 18:18): a empresa cancela a primeira, e a segunda, a desta resolução, termina com a Adila silenciada. Quando cai a primeira noite em relação ao recrutamento: em aberto, aguarda o líder.
 
 Destrava: **upgrade capa de refração** (clone holográfico permanente: Iara mantém um decoy passivo durante combate gratuito).
 
@@ -84,7 +86,7 @@ Destrava: **upgrade capa de refração** (clone holográfico permanente: Iara ma
 
 - Não eroticização. Tem 12 anos. Beleza referida = elegância, postura, voz, não corporal.
 - Não fan-service "femme fatale juvenil". Iara é grave, não sedutora.
-- Não redemption arc Adila. Adila cai e fica caída.
+- Não redemption arc Adila. O destino dela depende do final (decisão do líder de 25/12/2026, entrada das 18:18); o que acontece com ela em cada final: em aberto, aguarda o líder.
 
 ---
 
@@ -94,7 +96,7 @@ Destrava: **upgrade capa de refração** (clone holográfico permanente: Iara ma
 
 ### Aos 4 anos, deixada à porta de catedral menor anexa Setor Mirage (anônima)
 
-Não lembra. Não sabe quem deixou. Sabe que foi noite porque uma das primeiras coisas que registra ao ser acolhida pela Cult Mirage é alguém comentando "tava chovendo". Foi encontrada por **Sérgio Brimber** (holografista jovem aos 16 anos na época, futuro performador Cult). Sérgio nunca esquece. Iara não pergunta sobre os pais biológicos. Sterling Corp tem ficha (sub-quest opcional Ouro pode descobrir parcialmente: mãe biológica era operária de Polis-Vermelha; pai não-identificado). *Importa porque:* origem da identidade fluida. Iara nunca teve nome próprio antes do registro civil; "Iara Koslov" foi escolhido por funcionário Cult Mirage. Ela aceita mas sabe que é construção.
+Não lembra. Não sabe quem deixou. Sabe que foi noite porque uma das primeiras coisas que registra ao ser acolhida pela Cult Mirage é alguém comentando "tava chovendo". Foi encontrada por **Sérgio Brimber** (holografista jovem aos 16 anos na época, futuro performador Cult). Sérgio nunca esquece. A Adila conta que foi ela quem a achou (decisão do líder de 25/12/2026, entrada das 18:10). Uma das pastas do culto diz "bebê" de propósito (mesma entrada). Iara não pergunta sobre os pais biológicos. Sterling Corp tem ficha (sub-quest opcional Ouro pode descobrir parcialmente: mãe biológica era operária de Polis-Vermelha; pai não-identificado). *Importa porque:* origem da identidade fluida. Iara nunca teve nome próprio antes do registro civil; "Iara Koslov" foi escolhido por funcionário Cult Mirage, e a funcionária do cartório registrou o nome com data inventada (decisão do líder de 25/12/2026, entrada das 18:10). Ela aceita mas sabe que é construção.
 
 ### Aos 6 anos, primeira sessão de treinamento com **Adila Murmúrio**
 
@@ -102,12 +104,12 @@ Adila se ajoelha pra ficar na altura dela. "Você sabe o que é mentir bonito?" 
 
 ### Aos 9 anos, primeira vez decifra que Adila mente pra ela diretamente
 
-Festival pequeno. Adila promete a Iara uma performance solo (Iara treinou meses). Na hora, Adila redireciona para um adepto mais velho. Justifica depois: "você estava nervosa demais. Era pelo seu bem." Iara aceita. Mas naquela noite, escondida atrás da cortina dos bastidores, ouve Adila falando com Cleomir Vasta: "ela é boa, mas é cedo demais pra investir tempo nela. Espera ela ter algo a perder." *Importa porque:* primeira fissura. Iara não confronta Adila; começa a observar. Origem da inteligência emocional aplicada como criptografia inversa. Aos 9 anos vira espiã interna sem se chamar de espiã.
+Festival pequeno. Adila promete a Iara uma performance solo (Iara treinou meses). Na hora, Adila redireciona para um adepto mais velho. Justifica depois: "você estava nervosa demais. Era pelo seu bem." Iara aceita. Mas naquela noite, escondida atrás da cortina dos bastidores, ouve Adila falando com Cleomir Vasta: "ela é boa, mas é cedo demais pra investir tempo nela. Espera ela ter algo a perder." *Importa porque:* primeira fissura. Iara não confronta Adila; começa a observar. Origem da inteligência emocional aplicada como criptografia inversa. Aos 9 anos vira espiã interna sem se chamar de espiã. No mesmo mês, a Adila treina a Iara escondido, a primeira mentira do culto que ela pega (decisão do líder de 25/12/2026, entrada das 18:13). Daí vêm dois anos observando sem saber para quê.
 
 ### Aos 11 anos, dia da deserção (canônico em [[timeline]] ano -1)
 
-Iara estava em sub-quest opaca: ajudar Adila com "monitoramento de adeptos sensíveis" para um novo "ritual de cura sensorial". Iara abre, por curiosidade, uma pasta restrita que Adila esqueceu aberta. Descobre os contratos Sterling Corp + as planilhas de dados psicológicos coletados de adeptos durante a década. Fica 17 minutos lendo. Quando termina, fecha a pasta, levanta, sai. Passa em sua cabine, pega 3 objetos pessoais (um livro de poesia que Adila NÃO conhece, uma agulha de tatuagem que ela mesma comprou no Setor Mirage com seu próprio crédito, o registro civil dela). Sai pelo portão de serviço às 04h. Sérgio Brimber a vê sair; não impede. Ele entende. *Importa porque:* origem do canon "Iara desertora aos 11". Ela não fugiu por medo. Saiu por escolha técnica. Decidiu em 17 minutos. Quando assumir o arco no jogo, está pronta pra desmontar Adila: preparou por um ano.
+Iara estava em sub-quest opaca: ajudar Adila com "monitoramento de adeptos sensíveis" para um novo "ritual de cura sensorial". Iara abre, por curiosidade, uma pasta restrita que a Adila deixou aberta de propósito; o jogador só percebe no fim do arco (decisão do líder de 25/12/2026, entrada das 18:13). Descobre os contratos Sterling Corp + as planilhas de dados psicológicos coletados de adeptos durante a década. Fica 17 minutos lendo. Quando termina, fecha a pasta, levanta, sai. Passa em sua cabine, pega 3 objetos pessoais (um livro de poesia que Adila NÃO conhece, uma agulha de tatuagem que ela mesma comprou no Setor Mirage com seu próprio crédito, o registro civil dela). Sai pelo portão de serviço às 04h. Sérgio Brimber a vê sair; não impede. Ele entende. Fora do culto, os artistas a escondem nas primeiras noites, e é por isso que o Sérgio é mandado para a reorientação; depois, os dois só se falam por cartas, e uma única conversa num corredor, que os dois fingem que não houve (decisão do líder de 25/12/2026, entrada das 18:13). O Sérgio é aliado dela, e "ex-mentor" só existe na boca do culto (mesma entrada). *Importa porque:* origem do canon "Iara desertora aos 11". Ela não fugiu por medo. Saiu por escolha técnica. Decidiu em 17 minutos. Quando assumir o arco no jogo, está pronta pra desmontar Adila: preparou por um ano.
 
 ---
 
-**Última revisão:** 2026-12-25. Na Prova, a fala do Sterling à Iara é a versão longa, pela decisão do líder de 25/12/2026 sobre a fala do vilão para a Iara (Hero's Journey mini). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-26. As decisões do líder de 25/12/2026, entradas das 18:10, 18:13 e 18:18, sobre a Iara: a pasta do "bebê", o nome e o registro, quem a achou, o treino escondido aos 9, a pasta deixada aberta de propósito, os artistas que a esconderam e a reorientação do Sérgio, as cartas e o corredor, arte ou vingança, os clones de luz, a cena da galeria e a da Cena 5, a fala com e sem plateia, as duas noites do festival e o destino da Adila. Revisão de 2026-12-25: na Prova, a fala do Sterling à Iara é a versão longa, pela decisão do líder de 25/12/2026 sobre a fala do vilão para a Iara (Hero's Journey mini). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).

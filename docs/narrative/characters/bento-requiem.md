@@ -46,7 +46,7 @@
 | **Recusa** | Bento hesita: brigar contra mestres mais velhos viola tradição. Conflito interno. |
 | **Mentor** | [[gus]] aparece como aliado externo improvável. Os dois discutem. Mestre-Hierofante intervém calmamente, com a forma curta da frase que disse ao Bento numa tarde de novembro, no jardim externo da São Camilo: "tradição que não admite o novo morre velha." |
 | **Prova** | Eco dos mortos na catedral menor: contaminação residual do Mestre Garante e dos mestres pró-Sterling, mortos off-screen em -0.5 (P4) pela interferência ressonante da Sterling Corp, que agitou o resíduo dormente do Patch-Zero na Catedral Menor; o registro oficial diz queda em ruína. Bento confronta Patch-Zero canal 3 ("limite do conhecimento"). Cripto-glifos lidos. |
-| **Retorno do arco** | Bento junta-se à party. Conjuro novo: **Cronômetro Ressonante**. Ordem Recursiva oficialmente toma posição anti-Sterling. A perda sem volta do arco: a catedral é lacrada. |
+| **Retorno do arco** | Bento junta-se à party. Conjuro novo: **Cronômetro Ressonante**. Ordem Recursiva oficialmente toma posição anti-Sterling. A perda sem volta do arco: a catedral é lacrada. O lacre fecha, e uma missão intermediária leva o jogador a encontrar a chave (decisão do líder de 25/12/2026, entrada das 17:58): é a missão da chave do Newton, com encomenda, nichos vazios e lacre (entrada das 19:27), que existe em todos os ramos (entrada das 22:11). Os detalhes da chave ficam na metade cifrada das missões das cartas (`docs/_secret/missoes-das-cartas.md` §1.4), que ainda não segue a entrada das 17:58: em aberto, aguarda o líder. |
 
 ---
 

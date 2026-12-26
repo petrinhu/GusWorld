@@ -756,7 +756,7 @@ Iara tem pouca gíria de rua (não é registro de comunidade como o Cauã); a "g
 | Frases longas com pausas calculadas | cadência de encenação fria, "quase poesia" | manter subordinação equivalente; pausas marcadas por reticências ou beat de ação | inglês aceita a mesma arquitetura de frase longa; cortar em frases curtas mataria o registro |
 | Registro geral (fora dos momentos pesados) | gélido, nunca caloroso, nunca aconchegante | inglês literário moderno e afiado; contração normal do dia a dia, sem soar robótica | contraste deliberado com o Bento: **zero thee/thy/thou** (exclusivo dele, ver §5 do guia do Bento acima); a formalidade da Iara é estética, não arcaica |
 
-**Nota de blindagem vs Linda (a outra Óxido):** quando a Linda ganhar guia próprio, ela ocupa o eixo silêncio/anti-estética; a Iara fica travada no eixo estetização/ilusão/lâmina de veludo. Nenhuma fala da Iara deve soar seca, econômica ou monossilábica demais (isso é território da Linda); nenhuma fala futura da Linda deve soar "quase poesia" (isso é território da Iara).
+**Nota de blindagem vs Linda (a outra Óxido):** quando a Linda ganhar guia próprio, ela ocupa o eixo silêncio/anti-estética; a Iara fica travada no eixo estetização/ilusão/lâmina de veludo. Nenhuma fala da Iara deve soar seca, econômica ou monossilábica demais (isso é território da Linda); nenhuma fala futura da Linda deve soar "quase poesia" (isso é território da Iara). A exceção da Iara: a fala dela é curta só sem plateia, numa vinheta, a vinheta A do Setor Mirage (decisão do líder de 25/12/2026, entrada das 18:18).
 
 **Nota:** sem emoji. A paleta-piloto de emoji (§5 do guia da Jaci acima) é exclusiva dela por ora.
 
@@ -764,7 +764,7 @@ Iara tem pouca gíria de rua (não é registro de comunidade como o Cauã); a "g
 
 - Não eroticizar. Tem 12 anos. Beleza referida = elegância, postura, voz, nunca corporal (herdado, `iara-lumen.md`).
 - Não fan-service "femme fatale juvenil": Iara é grave, não sedutora (herdado, `iara-lumen.md`).
-- Não redemption arc pra Adila: ela cai e fica caída (herdado, `iara-lumen.md`).
+- Não redemption arc pra Adila: o destino dela depende do final (decisão do líder de 25/12/2026, entrada das 18:18; `iara-lumen.md`); o que acontece com ela em cada final: em aberto, aguarda o líder.
 - Não deixar o latim virar devocional/litúrgico tipo Bento: o latim da Iara é ornamento irônico, nunca reza (decisão do líder, ponto 3).
 - Não cunhar frase-latim nova sem marcar **PENDENTE aprovação do líder**: regra distinta da já-aprovada do Bento (bloco de topo deste guia).
 - Não usar thee/thy/thou: registro arcaico-litúrgico é exclusivo do Bento.
@@ -772,7 +772,7 @@ Iara tem pouca gíria de rua (não é registro de comunidade como o Cauã); a "g
 - Não deixar o sussurro sumir fora de um momento pesado real: a raridade é o peso, mesma lógica das outras regras de raridade da party (emoji da Jaci, "vossa mercê" do Bento).
 - Não fazer banter de rivalidade fraterna tipo Cauã com o Gus: é jogo de leitura, ninguém marca ponto, ninguém vence.
 - Não deixar outro personagem comentar ou perceber quando o sussurro da Iara some: mataria a sutileza, mesma regra do subtexto Jaci x Gus.
-- Não deixar a voz da Iara soar seca, econômica ou monossilábica demais: colide com o eixo reservado pra Linda (nota de blindagem §5).
+- Não deixar a voz da Iara soar seca, econômica ou monossilábica demais: colide com o eixo reservado pra Linda (nota de blindagem §5). A exceção é a vinheta A do Setor Mirage, sem plateia (decisão do líder de 25/12/2026, entrada das 18:18).
 - Não usar travessão/em-dash em nenhuma fala (convenção do projeto: só aspas; beat de ação ou reticências resolvem interrupção).
 - Teste de voz única (herdado de `party.md`): se uma fala da Iara sair igualmente natural na boca do Gus, do Cauã ou da Jaci, ela está errada, refazer.
 
@@ -964,7 +964,7 @@ Vocabulário técnico de áudio fundido a slang pós-punk atemporal (mesma disci
 | Jargão de mixagem usado como metáfora cotidiana ("isso vazou no grave", "tá puro ruído") | usa vocabulário técnico de áudio pra descrever situações fora de contexto sonoro | **"that leaked into the low end"** / **"that's just noise"** | jargão de indústria musical é quase idêntico entre os dois idiomas; poucas perdas |
 | Slang pós-punk geral (registro, não léxico fixo) | frases curtas, cortadas, secas; contraste deliberado com pós-punk "de pose" | inglês pós-punk atemporal, sem trend datável; cru, monossilábico quando possível | mesma disciplina do guia do Cauã: teste mental "isso soaria estranho em 1979 e em 2050?"; se sim, ainda serve |
 
-**Nota de blindagem vs Iara (a outra Óxido):** Iara ocupa o eixo visual/cinema, "elegância opaca", quase poesia, sussurro; Linda ocupa o eixo auditivo/ritmo, "precisão sônica", secura vigilante, cadência. Nenhuma fala da Linda deve soar cinematográfica, ornamentada ou "quase poesia" (território da Iara); nenhuma fala da Iara deve soar seca, econômica ou monossilábica demais (território da Linda, regra já registrada no §5 do guia dela acima).
+**Nota de blindagem vs Iara (a outra Óxido):** Iara ocupa o eixo visual/cinema, "elegância opaca", quase poesia, sussurro; Linda ocupa o eixo auditivo/ritmo, "precisão sônica", secura vigilante, cadência. Nenhuma fala da Linda deve soar cinematográfica, ornamentada ou "quase poesia" (território da Iara); nenhuma fala da Iara deve soar seca, econômica ou monossilábica demais (território da Linda, regra já registrada no §5 do guia dela acima), salvo sem plateia, na vinheta A do Setor Mirage (decisão do líder de 25/12/2026, entrada das 18:18).
 
 **Nota:** sem emoji (paleta-piloto exclusiva da Jaci) e sem latim/thee-thy-thou (registro litúrgico exclusivo do Bento; a Linda não é litúrgica, é pós-punk).
 

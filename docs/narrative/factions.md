@@ -520,7 +520,7 @@ Cor institucional: gradient violeta-magenta-cyan saturado.
 - **-6**: Adila consolida tutela operacional plena. Iara adotada formalmente aos 6 anos.
 - **-1**: Iara deserta aos 11.
 - **-1**: Operação Atualização Sensorial planejada para ano 0.
-- **Ano 0 (durante jogo)**: Festival sabotado por Iara + Gus (resolução pós-recrutamento do arco Iara; Adila desce do palco silenciada). Crise reverberante para a facção.
+- **Ano 0 (durante jogo)**: Festival em duas noites (decisão do líder de 25/12/2026, entrada das 18:18): a empresa cancela a primeira, e a segunda é sabotada por Iara + Gus (resolução pós-recrutamento do arco Iara; Adila desce do palco silenciada). Quando cai a primeira noite em relação ao recrutamento: em aberto, aguarda o líder. Crise reverberante para a facção.
 
 ### Não fazer
 

@@ -429,7 +429,7 @@ Em ordem de importância: primeiro os que mudam fatos da biografia, por último 
    - Destruição: CHARS.md, linha 31 ("destruído por Sterling+FIR"); in-world-docs.md, linha 258 ("antes do toca-discos cair") e linha 263 ("batida que destruiu o toca-discos").
    - Outra perda e outro autor: CHARS.md, linha 71 ("oficina Neumann destruída por batida Calveri/Sterling -8"); era-2, linha 731 (perda da oficina e do toca-discos); ordem-recursiva.md, linha 195 (Brígida, "oficina Underground técnica"). A ficha e o deep não falam de oficina nem de Calveri.
    - Usado: apreensão do toca-discos pela FIR, a pedido da Sterling (ficha e deep).
-   - Resolução: decidido pelo líder em 22/12/2026 (L2): o toca-discos foi apreendido, e não há oficina Neumann nem Calveri na batida. Confirma o que o teste usou. Segue aberto (segunda rodada, L-a): a linha 98 do CHARS.md ainda fala da "oficina Neumann" e espera o líder.
+   - Resolução: decidido pelo líder em 22/12/2026 (L2): o toca-discos foi apreendido, e não há oficina Neumann nem Calveri na batida. Confirma o que o teste usou. A linha do Calveri no CHARS.md deixou a oficina Neumann fora da ação dele, e a edição fica (decisão do líder de 25/12/2026, entrada das 18:10).
 
 3. **Quem estava na batida, quem chorou e quando a agulha chegou ao pescoço dela.**
    - Ficha, linha 97, e deep, linha 13: o Otmar desparafusa a agulha, ajoelha e a põe no pescoço dela antes de a FIR chegar ao quarto; "Otmar não brigou. Brígida chorou. Linda não chorou"; os três vão juntos para a sala. Nenhum outro adulto na casa.
@@ -451,7 +451,7 @@ Em ordem de importância: primeiro os que mudam fatos da biografia, por último 
    - CHARS.md, linha 124, timeline.md, linha 163, e factions.md, linha 602: o Otmar é engenheiro analógico; só a Brígida é musicista.
    - Zona, linha 60: o Otmar foi engenheiro de estação de transmissão por dezessete anos e se aposentou em -2; zona, linha 66: a placa do banco diz "22 anos" de turnos.
    - Usado: pai engenheiro, mãe musicista.
-   - Resolução: decidido pelo líder em 22/12/2026 (L5): pai engenheiro analógico e mãe musicista, e o Otmar tem 22 anos de turnos. Confirma o que o teste usou.
+   - Resolução: decidido pelo líder em 22/12/2026 (L5): pai engenheiro analógico e mãe musicista, e o Otmar tem 22 anos de turnos. Confirma o que o teste usou. O toca-discos veio do avô engenheiro, a avó musicista o tocava, e o Otmar e a Brígida repetem o par (decisão do líder de 25/12/2026, entrada das 18:08).
 
 6. **A pasta pré-natal da Linda e as datas do Bartolo Penkin.**
    - Documento 17 (in-world-docs.md, linha 745): o nome dela estaria numa pasta pré-natal de monitoramento genético-cognitivo de "prole de funcionários-chave" da Apex-Data, e o Bartolo saberia disso "com quatro anos de antecedência ao nascimento". Nem CHARS.md, nem a ficha, nem o deep dizem que um dos pais foi funcionário da Apex-Data, e o item 5 acima põe os dois em outros ofícios.
@@ -541,7 +541,7 @@ Em ordem de importância: primeiro os que mudam fatos da biografia, por último 
    - Timeline.md, linha 244: "Tamara Neumann (~-110) → 4 gerações → Otmar + Brígida"; era-2, linha 731: "cinco elos" até a Linda.
    - Antologia, linha 83: Camila Neumann, "sua bisavó-tia", tradutora do Tablete da Pancada de Neve (também em era-2 e ordem-recursiva.md, linha 195); a Camila não está no CHARS.md.
    - Usado: nada.
-   - Resolução: decidido pelo líder em 22/12/2026 (L18): Neumann é o sobrenome do Otmar, e a Brígida é Neumann por casamento; a Tamara é ancestral do Otmar, e a Camila é bisavó-tia, sem entrar no CHARS.md. Segue aberto (segunda rodada, L-a e L-c): a linha 72 do CHARS.md ainda chama a Tamara de ancestral direta da Brígida e da Linda, fora das edições aprovadas, e a Camila aparece na linha 73 do CHARS.md, contra a decisão de deixá-la fora dele; as duas esperam o líder.
+   - Resolução: decidido pelo líder em 22/12/2026 (L18): Neumann é o sobrenome do Otmar, e a Brígida é Neumann por casamento; a Tamara é ancestral do Otmar, e a Camila é bisavó-tia, sem entrar no CHARS.md. A linha da Tamara no CHARS.md passa pelo Otmar, e a edição fica (decisão do líder de 25/12/2026, entrada das 18:10). Segue aberto (segunda rodada, L-c): a Camila aparece no CHARS.md, contra a decisão de deixá-la fora dele, e espera o líder.
 
 19. **A Noite Calada: onde é e quem canta.**
    - Ficha, linha 101, e deep, linha 19: na antena morta do pátio da Zona, com a música em transmissão simultânea entre células.
@@ -555,7 +555,7 @@ Em ordem de importância: primeiro os que mudam fatos da biografia, por último 
    - Deep, linha 147: "herdados da bisavó luthier".
    - Antologia, linhas 7 e 121: o eixo, o esquadro e o compasso são "do bisavô da Mara".
    - Usado: nada.
-   - Resolução: decidido pelo líder em 22/12/2026 (L20): o compasso e o esquadro são do bisavô do Joaquim. Segue aberto (segunda rodada, L-g): o lugar deles diverge, debaixo do banco do Posto 7 ou num prego de cobre.
+   - Resolução: decidido pelo líder em 22/12/2026 (L20): o compasso e o esquadro são do bisavô do Joaquim. O lugar deles é a bancada do Joaquim (decisão do líder de 25/12/2026, entrada das 18:08).
 
 21. **O cordão de 89 nós.**
    - CHARS.md, linha 87, e antologia, linha 37: é da Mara.

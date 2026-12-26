@@ -24,7 +24,7 @@
 
 ## Interno
 
-- **Wound:** pai engenheiro analógico e mãe musicista, do circuito Underground, perderam toca-discos histórico, apreendido em batida Sterling Corp + FIR quando Linda tinha 4 anos (Linda viu, criança). Toca-discos era passado de geração. Linda guardou agulha intacta, usa como pingente no pescoço.
+- **Wound:** pai engenheiro analógico e mãe musicista, do circuito Underground, perderam toca-discos histórico, apreendido em batida Sterling Corp + FIR quando Linda tinha 4 anos (Linda viu, criança). Toca-discos era passado de geração: veio do avô engenheiro, a avó musicista o tocava, e o Otmar e a Brígida repetem o par (decisão do líder de 25/12/2026, entrada das 18:08). Linda guardou agulha intacta, usa como pingente no pescoço.
 - **Want:** vingar perda simbólica do toca-discos + organizar resistência sonora.
 - **Need:** entender que **escutar não é vigiar**: escuta com atenção plena não exige varredura constante. Underground não é só anti-ruído; é cultivo de espaço pra escuta. Linda confunde escutar com vigiar inicialmente.
 - **Belief:** "quem ouve mais, sobrevive mais."

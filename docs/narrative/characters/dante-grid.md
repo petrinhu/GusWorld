@@ -15,6 +15,7 @@
 ## Externo
 
 - **Goal aparente:** manter oficina independente na Periferia Industrial, longe da FIR.
+- **Rotina:** ainda estuda, na sala 213, com escola de manhã e oficina à tarde (decisão do líder de 25/12/2026, entrada das 18:08). A escola é lugar do jogo, num capítulo com rotina, com provas como enigmas, que volta nos Atos 2 e 3 (entrada das 19:15); em que área do mapa ela fica: em aberto, aguarda o líder.
 - **Goal real (oculto):** servir Sterling Corp como operativo encoberto. Instalar rootkit progressivo no Gus via manutenções do aparelho ortodôntico. Espelhar telemetria para mainframe Sterling.
 - **Aparência:** endomorfo atarracado, mãos superdimensionadas, indumentária industrial amarela com graxa, dedos modulares cibernéticos (mão esquerda), óculos de solda na testa. **Foreshadow visual escalonado:** ao longo do jogo, expressão facial torna-se progressivamente mais fria; manchas de graxa migram para mãos mais limpas (upgrade Sterling); óculos de solda na testa têm reflexo cyber-corporativo sutil no late game.
 - **Voice:**

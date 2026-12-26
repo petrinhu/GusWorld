@@ -10,7 +10,7 @@
 
 ## 1. Princípio de acesso (canon, gdd §7.1)
 
-Mundo **sem gate duro de acesso às áreas, por design**, e sem mundo aberto (corte C-02 do GW-29): as 13 áreas formam um grafo com charneiras, e todas as áreas principais são alcançáveis desde o começo. O acesso às áreas **nunca** passa por barreira dura: só por **dificuldade** (mais longe da origem = ecossistema + inimigos mais duros) e por **áreas especiais contornáveis** (destravam com item/carta/habilidade e viram atalhos, nunca o único caminho). A origem do grafo é os **Distritos Inferiores**: a primeira área de exploração livre, não a casa do Gus (ver nota em §2). **A única trava dura do jogo fica dentro da última masmorra** (decisão do líder de 23/12/2026): a cadeia de idas e vindas da Kola-SG3-12262, na Selve Profunda (§4, conceito 12), tranca o avanço dentro daquela masmorra, nunca o acesso a uma área; cada fechadura da cadeia é mostrada ao jogador antes da chave, e cada perna concluída ganha um atalho permanente (§9). Orientação e ligações entre as áreas: §12.
+Mundo **sem gate duro de acesso às áreas, por design**, e sem mundo aberto (corte C-02 do GW-29): as 13 áreas formam um grafo com charneiras, e todas as áreas principais são alcançáveis desde o começo. O acesso às áreas **nunca** passa por barreira dura: só por **dificuldade** (mais longe da origem = ecossistema + inimigos mais duros) e por **áreas especiais contornáveis** (destravam com item/carta/habilidade e viram atalhos, nunca o único caminho). A origem do grafo é os **Distritos Inferiores**: a primeira área de exploração livre, não a casa do Gus (ver nota em §2). **O jogo tem dois tipos de trava** (decisão do líder de 25/12/2026, entrada das 17:53). **A trava de acesso é uma só e fica dentro da última masmorra** (decisão do líder de 23/12/2026): a cadeia de idas e vindas da Kola-SG3-12262, na Selve Profunda (§4, conceito 12), tranca o avanço dentro daquela masmorra, nunca o acesso a uma área; cada fechadura da cadeia é mostrada ao jogador antes da chave, e cada perna concluída ganha um atalho permanente (§9). **As travas de história** são as listas de encontros obrigatórios de cada ato (§6.1): sem a lista do ato, a história espera, e nenhuma porta fecha. Orientação e ligações entre as áreas: §12.
 
 ## 2. As 13 áreas (híbrido ancorado no canon) + gradiente de dificuldade
 
@@ -30,6 +30,8 @@ Mundo **sem gate duro de acesso às áreas, por design**, e sem mundo aberto (co
 > **Nota de canon (Periferia × Ferrovelhos, reconciliado 2026-07-12):** os dois são **duas zonas jogáveis do MESMO setting canônico "Periferia"** — **Periferia** (residencial oeste; Praça do Compilador, refugiados Tesla/Zweistein) + **Ferrovelhos = "Periferia Industrial", distrito 2** (lore-bible §5.1: ferro-velho, oficinas, **lar do Dante**, atuação da FIR, economistas austríacos). Contíguos no mundo, divididos em dois mapas por gameplay.
 
 > **Nota de canon (as catedrais menores, decisão do líder de 23/12/2026):** cada catedral menor das Catedrais Neo-Sylvania tem uma face na cidade e uma raiz na floresta, ligadas por baixo (`sinopse.md`, Catedrais Neo-Sylvania). Em que área da cidade fica cada face, e se a ligação por baixo é passagem que o jogador anda, segue a decidir (`docs/design/mecanicas/proposta-tabela-de-ligacoes.md` §4, item 7).
+
+> **Nota de canon (a escola da sala 213, decisões do líder de 25/12/2026, entradas das 18:08 e 19:15):** o Dante ainda estuda, com escola de manhã e oficina à tarde, e a escola é lugar do jogo, num capítulo com rotina (provas como enigmas) que volta nos Atos 2 e 3. Em que área do grafo a escola fica: em aberto, aguarda o líder.
 
 ## 3. Densidade (5 cheias + 8 enxutas = 13)
 
@@ -72,7 +74,7 @@ Nota: os **Dutos** são "enxuta" de população mas já **densos de enredo** (mi
 2. **Visível do lado dos Dutos Infernais desde o início, e soterrada.** O jogador vê a fechadura antes da chave, e a porta só abre quando o Cauã termina o arco dele; é de lá que a party a abre pela primeira vez (decisão do líder de 23/12/2026).
 3. **Depois de aberta uma vez, visível e utilizável dos dois lados, para sempre** — vira caminho alternativo entre as duas áreas, no mesmo padrão de atalho já canônico (§9: encurta entre dois pontos já alcançáveis, nunca é o único acesso).
 
-A porta soterrada tranca só esse atalho: a masmorra de oito níveis se entra pelo alçapão sob o tapete do Gus, no subsolo do Edifício Vance, e a cadeia da última masmorra segue como a única trava dura do jogo (§1) (decisão do líder de 23/12/2026).
+A porta soterrada tranca só esse atalho: a masmorra de oito níveis se entra pelo alçapão sob o tapete do Gus, no subsolo do Edifício Vance, e a cadeia da última masmorra é a única trava de acesso do jogo (§1) (decisão do líder de 23/12/2026).
 
 Especificação completa da dungeon (os 8 níveis, a segunda entrada, o objeto no fundo): `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` (`D27`).
 
@@ -127,7 +129,7 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
 9. **Selve Sombria — mista:** trilha orgânica ramificada; gimmick = flora matemática (plantas em sequência — abrir caminho lendo o padrão de crescimento) + fauna-bug. Entrada da Selve, lar da Jaci. **Mecanismo de resolução (decisão do líder, 12/09/2026): o jardim, o Jogo da Vida de Conway** (ver nota abaixo).
 10. **Catedrais #1 — puzzle litúrgico:** vertical (nave + campanário); gimmick = engrenagens/carrilhões que o Gus sincroniza (a liturgia é um programa mecânico); a sequência abre a cripta. Lar do Bento, Ordem Recursiva. **Mecanismo de resolução do obstáculo que guarda a subida ao campanário (decisão do líder, 12/09/2026): as cordas emaranhadas** (ver nota abaixo). Convive com o gimmick de carrilhão acima, não o substitui.
 11. **Catedrais #2 — só batalhas:** claustro-arena; gimmick = guardiões-autômatos da catedral; o pavimento tesselado dá buffs posicionais; onda até o altar.
-12. **Selve Profunda (final) — mista (clímax):** culminante longa; gimmick = tudo junto (puzzle + labirinto + batalha), paletas fundidas (recompensa ato 3), rumo ao confronto final. O ápice. É o fim da viagem; a cadeia dela é a única trava dura do jogo (§1), e a última luta é na Cúpula Sterling, depois da volta pelas drenagens (§11).
+12. **Selve Profunda (final) — mista (clímax):** culminante longa; gimmick = tudo junto (puzzle + labirinto + batalha), paletas fundidas (recompensa ato 3), rumo ao confronto final. O ápice. É o fim da viagem; a cadeia dela é a única trava de acesso do jogo (§1), e a última luta é na Cúpula Sterling, depois da volta pelas drenagens (§11).
 13. **Área faraday — puzzle EM (contornável/atalho):** câmara blindada; gimmick = dentro da gaiola o scan/HUD "cega" (sinal morto) — o Gus resolve às escuras, por dedução pura. **Mecanismo de resolução (decisão do líder, 12/09/2026): a espiral de Ulam** — ver nota abaixo. Guarda carta/item-chave (§9).
 14. **Ferrovelhos (Periferia Industrial) — labirinto com ímãs e guindastes:** a segunda dungeon dos Ferrovelhos (decisões do líder de 25/12/2026). Os ímãs e os guindastes vêm da decisão; o resto do conceito (tema, gimmick e forma) segue a escrever, com o líder (§10, item 4). Momento no jogo (GW-41): nos Ferrovelhos, aberta no Ato 2, por exploração (decisão do líder de 25/12/2026, entrada das 21:40 de `docs/decisoes-do-lider.md`).
 
@@ -381,6 +383,36 @@ Hubs populados (cheias) têm poucos/zero; os ermos concentram (Zona do Silêncio
 
 Notas: (a) 6 das 13 áreas hospedam os interiores (as demais não têm mestre — concentração temática, ok); (b) **flag de canon a resolver:** o roster trata "Periferia Industrial" = "Ferrovelhos" (glossário lore-bible), mas o mapa atual os separa — decidir depois se Ferrovelhos é sub-distrito da Periferia ou área própria; (c) o Núcleo (5), as Catedrais e os Ferrovelhos (4), e os Dutos e a Periferia (3) são densos de interiores, coerente com serem campi.
 
+### 6.1 Encontros obrigatórios por ato: as travas de história (decisões do líder de 25/12/2026, entradas das 17:53 e 17:58)
+
+Cada ato tem uma lista de encontros obrigatórios. Sem a lista do ato completa, a história espera, e nenhuma porta fecha (§1).
+
+| Ato | Lista do ato | Onde a história espera |
+|---|---|---|
+| Ato 1 | 2 Mestres: **Faraday** e **Volta** (Dutos Infernais); o Ato 1 termina com os dois artefatos, que ainda não funcionam. Se o Faraday fala sem o rádio: em aberto, aguarda o líder (entrada de 26/12/2026 01:39; `docs/narrative/misterios.md`, MI-11) | o bilhete na cerca (`docs/narrative/caminho-do-jogador.md`, CJ2.00) |
+| Ato 2 | 13 Mestres: **Maxwell** (Dutos); **Tesla**, **Zweistein** e **Euler** (Periferia); **Menger**, **Haineck**, **Mises** e **Bastiat** (Ferrovelhos); **Newton**, **Giordano Bruno**, **John Dee** e **Pythagoras** (Catedrais); **Kernbrot** (Orla). O **Cronovisor**, que conta com o aparelho na mão; ver as cenas segue opcional. A **parte 1 da busca da última carta** | o beat que fecha o Ato 2 (CJ2.99) |
+| Ato 3 | 5 Mestres do Núcleo: **Ada Lovelace**, **Turing**, **von Neumann**, **Planck** e **Gödel**. A **parte 2 da busca da última carta** | a subida sem volta (CJ3.11) |
+
+- **O rádio do padre Landell abre o Ato 2** (`docs/design/mecanicas/radio-padre-landell.md` §3); fala primeiro o artefato a cujo lugar o jogador voltar primeiro (entrada das 19:27).
+- **Como o jogador percebe a trava:** o Diário lista os nomes já ouvidos, sem lugar nem dica (GW-38).
+- **Calendário:** espera a trava (entrada das 17:53); como ele espera: em aberto, aguarda o líder.
+- **Consertos contra ficar preso, decididos caso a caso (entrada das 17:58):**
+  - busca do Tusk: quem recusa volta ao caminho comum e pode retomar (`docs/design/roster-analogos/21-helion-tusk.md`);
+  - alavanca do Bastiat: o que ela sela se desfaz (`docs/design/roster-analogos/20-bastiat.md` §4);
+  - pedágio do Anel Verde: sempre se paga, com um jeito de juntar o valor (`docs/design/mecanicas/proposta-tabela-de-ligacoes.md`, linha 10); o jeito: em aberto, aguarda o líder;
+  - lacre da catedral do Bento: fecha, e uma missão intermediária leva à chave (`docs/narrative/characters/bento-requiem.md`);
+  - áreas escuras do Maxwell: coisa obrigatória pode ficar no escuro, com um jeito garantido de iluminar (`docs/design/roster-analogos/_EFEITOS-ESCOLHIDOS.md`); o jeito: em aberto, aguarda o líder;
+  - Núcleo: segue aberto no Ato 3 até a subida sem volta, com aviso antes; o texto do aviso: em aberto, aguarda o líder.
+- **A carta 21:** o lugar, o caminho e o método seguem com o líder (`21-helion-tusk.md`), e a lista do Ato 3 só fecha quando ele decidir.
+
+### 6.2 Como o jogador acha os Mestres (decisões do líder de 25/12/2026, entradas das 18:27, 21:24, 21:28 e 22:32)
+
+- **Pistas no mundo:** o boato, o emblema na porta e o sinal do campo do Mestre. O boato acerta o lugar e erra a pessoa: quem conta viu um vulto ou uma luz perto da porta (22:32).
+- **Ajuda pedida, em três degraus:** a área, o marco e a porta. A ajuda nunca toca o enigma. Quem ajuda são os moradores, com informação vaga (21:28); a pista da área vem de qualquer morador, e o lugar e a porta, só de morador da área (22:32). Só ganha o próximo degrau quem chegou aonde o anterior apontou (21:28). A ajuda em três degraus não vale para lugares secretos (21:24).
+- **Mapa:** o lugar do Mestre não brilha (21:28; `docs/design/mecanicas/mini-mapa.md`).
+- **Frase-guarda (GW-38):** qualquer solução em que o jogo aponte a resposta contradiz esta decisão.
+- O texto dos boatos e das falas dos moradores fica com a narrativa.
+
 ## 7. Ecossistemas por área + contraste Pillar 5 (criador, 2026-07-12)
 
 Cada área tem **UMA paleta clara** (barato: uma paleta por área, sem híbridos espalhados), agrupada numa das oito famílias de cenário (ver abaixo). O eixo Pillar 5 (megacidade ciber-gótica × Selve) usa **contraste DURO** entre as famílias da cidade e as da Selve. A fronteira mostra a mistura sempre, e a fusão plena fica no clímax final (decisão de 07/12/2026, `docs/decisoes-do-lider.md` linha 29, "Regra do mapa vence"), na Selve Profunda (decisão do líder de 23/12/2026).
@@ -451,7 +483,7 @@ Quantos por área, decisão do líder de 23/12/2026 (`docs/design/orcamento-de-c
 
 ## 9. Itens-chave e atalhos (seed #7, decisões do líder 2026-07-18)
 
-O acesso às áreas é sempre por **dificuldade, nunca barreira dura** (§1); a única trava dura do jogo é a cadeia da última masmorra, e cada perna dela concluída ganha um atalho permanente (decisão do líder de 23/12/2026). As drenagens entre o coração da Selve Profunda e o subsolo da Cúpula Sterling são caminho de ida só, até a última luta acabar, e depois atalho permanente (decisão do líder de 23/12/2026; §11). A proposta de atalho por perna e da tabela de ligações está em `docs/design/mecanicas/proposta-tabela-de-ligacoes.md`. As **áreas especiais contornáveis** viram **atalhos** — encurtam entre dois pontos **já alcançáveis pelo caminho longo**, NUNCA são o único acesso. O que destrava um atalho vem de **três fontes misturadas**:
+O acesso às áreas é sempre por **dificuldade, nunca barreira dura** (§1); a única trava de acesso do jogo é a cadeia da última masmorra, e cada perna dela concluída ganha um atalho permanente (decisão do líder de 23/12/2026); as listas por ato são travas de história e não fecham passagem (§6.1). As drenagens entre o coração da Selve Profunda e o subsolo da Cúpula Sterling são caminho de ida só, até a última luta acabar, e depois atalho permanente (decisão do líder de 23/12/2026; §11). A proposta de atalho por perna e da tabela de ligações está em `docs/design/mecanicas/proposta-tabela-de-ligacoes.md`. As **áreas especiais contornáveis** viram **atalhos** — encurtam entre dois pontos **já alcançáveis pelo caminho longo**, NUNCA são o único acesso. O que destrava um atalho vem de **três fontes misturadas**:
 
 1. **Cartas do roster** com efeito temático que serve de chave: **Euler** (atalho/grafo, ver abaixo), **Newton** (gravidade: puxar-se / atravessar um vão), **Tesla** (pulso EM: desligar uma barreira eletrônica), **Kernbrot** (fractal: navegar o labirinto da Orla Recursiva), **Turing** (decifrar uma fechadura cifrada), **Faraday** (anti-PEM: a área faraday, §2/§4). As cartas já existem no Codex; alguns efeitos **duplicam como chave de mundo**.
 2. **Upgrades de hardware do Gus** (triângulo Pillar 3): óculos táticos (scan/revelar), Matriz Ortodôntica (UHF/vibração: "ver" ou ressoar o que não se ouve, ex.: Zona do Silêncio), exo-botas / mobilidade.

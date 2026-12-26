@@ -12,7 +12,7 @@
 
 **Ponto de partida, canon já existente.** Bertoldo Caím é o NPC de 62 anos, técnico aposentado da Era 2, que lê jornal de papel no banco da Praça da Compilação entre 7h e 9h (`CHARS.md`, §7, linha 119; `docs/narrative/environments/01-cidade-cyber-gotica.md`, linha 82). Já é o guia do Vertical Slice por decisão DA-1 (`docs/design/narrativa/dialogue-tree-npc-intro.md`, linhas 17 e 114), com a classificação "aliado passivo" e um hook sobre Lin Tórun (`docs/narrative/diary/entries-fichas-bestiary.md`, linha 395). Não é companion nem antagonista: é NPC com ficha própria.
 
-**O que o líder acrescenta.** O mesmo homem é `Bertoldo "Platão" Caím`. Como o bairro o chama, é só Platão. Na caixa de diálogo do primeiro encontro com o Gus, o rótulo é "Seu Bertoldo"; "Platão" aparece quando quem o chama é o bairro. Na primeira conversa, ele continua sendo o velho erudito cansado do banco, e não sabe do *Timeu* nem do Demiurgo: tem só a erudição de técnico. Na volta à cidade, depois de a party ter avançado, ele passa a ter uma camada nova: sabe da história do Demiurgo e dos setianos, e fala disso com a voz herdada de outra época.
+**O que o líder acrescenta.** O mesmo homem é `Bertoldo "Platão" Caím`. Como o bairro o chama, é só Platão. Na caixa de diálogo do primeiro encontro com o Gus, o rótulo é "Seu Bertoldo"; "Platão" aparece quando quem o chama é o bairro. Na primeira conversa, ele continua sendo o velho erudito cansado do banco, e a ignorância dele é fingida: ele sabe o que guarda (decisão do líder de 25/12/2026, entrada das 18:08). Na volta à cidade, depois de a party ter avançado, ele fala da história do Demiurgo e dos setianos com a voz herdada de outra época.
 
 **O que não muda.** O VS continua inteiro sem nenhuma revelação nova. A camada do Platão é aditiva: quem não volta a ele não perde nada que seja necessário para seguir.
 
@@ -42,8 +42,8 @@
 ## 4. Por que ele sabe
 
 - **O texto desceu pela família.** O conceito de Demiurgo nasceu num diálogo de Platão, o *Timeu* (ver seção 5 sobre a fonte). O Platão de Neo-Sylvania descende do autor: o ancestral é quem escreveu o texto, e a família guardou a cópia de geração em geração. Esse ancestral não aparece como personagem, e os elos entre ele e o Bertoldo são a ponta P-D.
-- **O que ele tem na mão é um texto, não uma lembrança.** No primeiro encontro, ele guarda o texto sem saber o que é. A camada vem depois: quando a party volta à cidade, ele já leu o original, e por isso sabe o que o Demiurgo era antes de virar a figura das Catedrais.
-- **Herança guardada sem consciência do valor já é padrão deste personagem.** A antologia da Gargi (`docs/narrative/deep/antologia/11-gargi-vance-mae.md`, §IV, linhas 58 e 78) traz a Vanda levando à mãe do Gus uma placa Tavus "embrulhada num pano de prato", dita como "do tio Bertoldo, ele guardava no armário e nunca me disse se funcionava". A Gargi decide guardar e arquivar a peça, porque "o coincidir é gordo demais para ser só coincidência". Ou seja, o Bertoldo já guarda coisa antiga sem saber o peso dela, e a mãe do Gus já desconfiou de uma dessas coisas. Isso é função narrativa, não parentesco: a mesma forma serve ao texto do Timeu, herdado e guardado sem se saber o que é. A escolha de desenho repete um gesto que o canon já fez uma vez.
+- **O que ele tem na mão é um texto, não uma lembrança.** No primeiro encontro, a ignorância dele é fingida: ele sabe o que guarda (decisão do líder de 25/12/2026, entrada das 18:08). A camada vem depois: quando a party volta à cidade, ele fala do que leu no original, o que o Demiurgo era antes de virar a figura das Catedrais.
+- **Herança guardada em silêncio já é padrão deste personagem.** A antologia da Gargi (`docs/narrative/deep/antologia/11-gargi-vance-mae.md`, §IV, linhas 58 e 78) traz a Vanda levando à mãe do Gus uma placa Tavus "embrulhada num pano de prato", dita como "do tio Bertoldo, ele guardava no armário e nunca me disse se funcionava". A Gargi decide guardar e arquivar a peça, porque "o coincidir é gordo demais para ser só coincidência". Ou seja, o Bertoldo já guarda coisa antiga e não diz o peso dela, e a mãe do Gus já desconfiou de uma dessas coisas. Isso é função narrativa, não parentesco: a mesma forma serve ao texto do Timeu, herdado e guardado por quem sabe o que é e não diz. A escolha de desenho repete um gesto que o canon já fez uma vez.
 - **Ponta P-D.** Os elos intermediários da família, entre o autor do *Timeu* e o Bertoldo, precisam de nome em canon? Proposta: não. O texto basta, e nomear cada elo faria da família uma árvore a justificar. O líder decide.
 
 ## 5. O que ele conta sobre Yaldabaoth e os setianos, sem explicar a origem do mundo
@@ -109,7 +109,7 @@ O documento do Yaldabaoth (`demiurgo.md`) usa a caracterização valentiniana co
 
 ## 8. As duas versões da cena
 
-A cena da revelação tem de funcionar inteira sem o aparelho, porque o Cronovisor é opcional (`cronovisor.md`, seção 1).
+A cena da revelação tem de funcionar inteira sem o aparelho, porque ver as cenas do Cronovisor é opcional, mesmo com o aparelho obrigatório no Ato 2 (decisão do líder de 25/12/2026, entrada das 17:53; `cronovisor.md`, seção 1).
 
 **Versão A, sem aparelho.**
 
@@ -150,4 +150,4 @@ Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção re
 
 ---
 
-**Última revisão:** 2026-12-25. A condição mínima da revelação (seção 3), pela aceitação antecipada do líder de 25/12/2026; o Seu Bertoldo conhece o Gus, porque o observava no xadrez sem se mostrar, e finge em público que não o conhece (seções 1 e 2), pelas decisões do líder de 23/12/2026. Revisão anterior: 2026-10-11. Proposta N4, aguardando o líder nas pontas P-A a P-H.
+**Última revisão:** 2026-12-26. A ignorância do primeiro encontro é fingida (seções 1 e 4), pela decisão do líder de 25/12/2026, entrada das 18:08, e a cena sem aparelho segue porque ver as cenas do Cronovisor é opcional (seção 8), pela entrada das 17:53. Revisão de 2026-12-25: a condição mínima da revelação (seção 3), pela aceitação antecipada do líder de 25/12/2026; o Seu Bertoldo conhece o Gus, porque o observava no xadrez sem se mostrar, e finge em público que não o conhece (seções 1 e 2), pelas decisões do líder de 23/12/2026. Revisão anterior: 2026-10-11. Proposta N4, aguardando o líder nas pontas P-A a P-H.

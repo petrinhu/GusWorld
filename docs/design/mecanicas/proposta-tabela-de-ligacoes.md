@@ -7,7 +7,7 @@
 **Regras que a tabela segue:**
 
 - Toda área se alcança desde o início (corte C-02 do GW-29). Nenhuma ligação entre áreas tem trava dura; o que se tranca é atalho, que encurta entre dois pontos já alcançáveis (`docs/design/mundo-topologia.md` §1 e §9).
-- A única trava dura do jogo é a cadeia da última masmorra. Cada fechadura é mostrada antes da chave, e cada perna concluída ganha um atalho permanente (decisão do líder de 23/12/2026; seção 3).
+- A única trava de acesso do jogo é a cadeia da última masmorra; as listas de encontros obrigatórios de cada ato são travas de história e não fecham ligação nenhuma (decisão do líder de 25/12/2026, entrada das 17:53; `docs/design/mundo-topologia.md` §1 e §6.1). Cada fechadura é mostrada antes da chave, e cada perna concluída ganha um atalho permanente (decisão do líder de 23/12/2026; seção 3).
 - Cada saída de área é sinalizada no próprio cenário, sempre do mesmo jeito (decisão do líder de 23/12/2026).
 - Em toda dungeon, nenhum castigo de um erro faz o jogador andar mais de 89 s no Fácil e 144 s no Médio para tentar de novo, e o Difícil e o Hardcore ficam sem teto (decisão do líder de 23/12/2026). Os pontos de save e os atalhos que abrem por dentro respeitam esse teto.
 
@@ -26,7 +26,7 @@ Toda ligação tem volta, salvo quando a coluna diz outra coisa.
 | 7 | Dutos Infernais | Núcleo Metropolitano (masmorra sob o Edifício Vance) | a porta soterrada; lugar proposto: os destroços da Subestação 7, onde o laboratório FIR ficou sob os escombros | visível do lado dos Dutos desde o início, soterrada; abre quando o Cauã termina o arco dele. Tranca só este atalho: a masmorra se entra pelo alçapão sob o tapete do Gus, no subsolo do Edifício Vance | depois de aberta, dos dois lados para sempre; do lado do Vance, invisível até abrir | decisões de 06/09/2026 e de 23/12/2026; lugar: proposta |
 | 8 | Núcleo Metropolitano | Zona do Silêncio | a Avenida Ressoante, com postes cromados do lado da cidade e de ferro escuro do lado do distrito | aberta | sim | canon (`07-zona-do-silencio.md` §9) |
 | 9 | Núcleo Metropolitano | Setor Mirage | a decidir: as duas áreas são vizinhas, e a luz e o som do Mirage vazam no Núcleo | aberta | sim | canon da vizinhança (`01-cidade-cyber-gotica.md` §9); porta: proposta |
-| 10 | Núcleo Metropolitano | Orla Recursiva | o arco do Anel Verde, na fronteira leste; o Anel Verde não é nenhuma das 13 áreas e fica como passagem | aberta; como passa quem não paga o pedágio dos drones FIR, a decidir, para o pedágio não virar tranca | sim | canon (`01-cidade-cyber-gotica.md` §2 e §9; `02-selve-sombria.md` §9) |
+| 10 | Núcleo Metropolitano | Orla Recursiva | o arco do Anel Verde, na fronteira leste; o Anel Verde não é nenhuma das 13 áreas e fica como passagem | aberta; o pedágio dos drones FIR sempre se paga, e o jogo dá um jeito de juntar o valor (decisão do líder de 25/12/2026, entrada das 17:58); que jeito é esse: em aberto, aguarda o líder | sim | canon (`01-cidade-cyber-gotica.md` §2 e §9; `02-selve-sombria.md` §9) |
 | 11 | Periferia | Ferrovelhos | contíguas, divididas em dois mapas | aberta | sim | canon (`mundo-topologia.md` §2) |
 | 12 | Periferia | Zona do Silêncio | a borda do quintal da família Neumann | aberta | sim | proposta (`06-periferia.md` §9 dá a Zona como vizinha) |
 | 13 | Dutos Infernais | Setor Mirage | o Duto Periférico Norte, até a rachadura sob o nível -3 das Catacumbas, dentro da masmorra do Festival | só o Cauã conhece; usada na sub-quest da Iara com o Cauã | sim | canon (`04-dutos-infernais.md` §9; `05-setor-mirage.md` §9) |
@@ -90,8 +90,8 @@ A cadeia está em `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` §3
 
 1. Aprovar ou mudar cada linha marcada "proposta", e o tipo de lugar de cada área e interior.
 2. As portas a decidir: Núcleo e Mirage; a ponta da rota dos caminhões; o lugar da Área faraday.
-3. O pedágio do Anel Verde e quem não paga.
+3. O jeito de juntar o valor do pedágio do Anel Verde, que sempre se paga (decisão do líder de 25/12/2026, entrada das 17:58).
 4. De que área é o Mercado, e se o portão sul dos Distritos passa por ele.
 5. O lugar da porta soterrada e da Subestação 7, que dois textos põem em lugares diferentes (`04-dutos-infernais.md` §9; `PLACES.md`).
-6. Se o jogador pode achar o alçapão sob o tapete do Gus, que o próprio Gus nunca notou, antes de a missão da Kola-SG3-12262 apontar para ele, no Ato 3 (`subsolo-vance-disco-de-ouro.md` §1 e §4). A porta soterrada tranca só o atalho da linha 7, e a cadeia da última masmorra segue como a única trava dura (decisão do líder de 23/12/2026).
+6. Se o jogador pode achar o alçapão sob o tapete do Gus, que o próprio Gus nunca notou, antes de a missão da Kola-SG3-12262 apontar para ele, no Ato 3 (`subsolo-vance-disco-de-ouro.md` §1 e §4). A porta soterrada tranca só o atalho da linha 7, e a cadeia da última masmorra é a única trava de acesso (decisão do líder de 23/12/2026).
 7. Se a ligação por baixo entre a face de cada catedral menor na cidade e a raiz dela na floresta (decisão do líder de 23/12/2026; `sinopse.md`, Catedrais Neo-Sylvania) é uma passagem que o jogador anda, entre quais áreas, e se entra nesta tabela como ligação ou como atalho.

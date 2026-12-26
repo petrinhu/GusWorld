@@ -44,7 +44,7 @@ A sombra que paira sobre toda a estrutura é Sonja Murmúrio, morta em -34 aos t
 - **-6.** Adila consolida tutela administrativa plena sob argumento de modernização operacional, 28 anos após a morte de Sonja. Companhia rebatizada Cult Mirage. Pacto Sensorial canonizado em oitenta e nove cláusulas. Iara Koslov adotada formalmente por Adila aos seis anos.
 - **-3.** Marlena Aurora internada em reabilitação sensorial após protestar contra Adila no palco do festival de -3.
 - **-1.** Iara Koslov deserta aos onze anos. Operação Atualização Sensorial planejada para o Ano 0 entra em fase de calibração.
-- **Ano 0.** Festival de Atualização Sensorial sabotado por Iara e Gus na resolução pós-recrutamento do arco Iara, depois que ela entra na party; Adila desce do palco silenciada. Crise reverberante para a facção pró-Sterling. Ala artista respira pela primeira vez em anos.
+- **Ano 0.** Festival de Atualização Sensorial em duas noites (decisão do líder de 25/12/2026, entrada das 18:18): a empresa cancela a primeira, e a segunda é sabotada por Iara e Gus na resolução pós-recrutamento do arco Iara, depois que ela entra na party; Adila desce do palco silenciada. Quando cai a primeira noite em relação ao recrutamento: em aberto, aguarda o líder. Crise reverberante para a facção pró-Sterling. Ala artista respira pela primeira vez em anos.
 
 ## 5. Camadas materiais cross-era
 
