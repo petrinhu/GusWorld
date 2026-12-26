@@ -367,7 +367,7 @@ Costumes não-festivos do dia a dia em GusWorld. Apareciam em ambient, dialogue 
 | Cura paga hospital (1 sessão rápida) | 89 créditos | 30 token-rádio |
 | Aluguel mensal apartamento Periferia | 987 créditos | (não-aplicável; aluguel só em crédito) |
 
-Underground recusa crédito Sterling sempre que possível. Não-Underground aceita token-rádio só em bairros específicos (Zona do Silêncio, fronteira-Selve, alguns becos da Periferia). Gus carrega ambos (Pillar: neutralidade técnica, sobrevivência prática).
+O token-rádio circula mais que o crédito e é tão fácil de usar quanto ele. O crédito segue como moeda oficial, rastreável, e a FIR continua recusando o token-rádio (ver a tabela). Gus carrega ambos (Pillar: neutralidade técnica, sobrevivência prática).
 
 ---
 

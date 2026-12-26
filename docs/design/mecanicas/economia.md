@@ -69,7 +69,7 @@ tier de periculosidade, e seeds de entrega narrativa: ver `proposta-economia-com
 ## §1. Moeda
 
 **Moeda única no VS:** `crédito` (digital, rastreável, canon lore-bible §11.4).  
-**Token-rádio** (analógico, underground): lore dormido no VS; passa a valer quando o jogador descobre a venda ou o uso de cartas pirata. Sem dual-currency prematura.
+**Token-rádio** (moeda paralela livre, sem lastro e sem controle, aos moldes do bitcoin, criada para contrapor a moeda controlada pelo governo). Não existe dinheiro físico: o governo o proibiu para ter mais controle sobre as movimentações financeiras, apesar de negar. Em gusworld o token-rádio circula mais que a moeda oficial e é tão fácil de usar quanto ela. O jogador o conhece numa conversa com alguém que explica o que é (quem, em aberto), e isso só acontece quando ele descobre a venda ou o uso de cartas pirata. Antes disso o token-rádio não aparece no jogo. Sem dual-currency prematura.
 
 ---
 

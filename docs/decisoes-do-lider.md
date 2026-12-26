@@ -5603,3 +5603,8 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Token-rádio (verbatim):** "Conversa com alguém que explica o que é. o token-radio é uma moeda paralela livre sem lastro e fiduciária sem controle, aos moldes do bitcoin, criada para contrapor a moeda controlada pelo governo. Em gusworld ela circula mais que a moeda oficial e é tão fácil de usar quanto a oficial. Não existe dinheiro físico, foi proibido pelo governo para ter mais controle sobre movimentacoes financeiras, apesar de negar."
 - **Cartas piratas e taxa de bancada no mercado negro:** passam a token-rádio, com tabela em números de Fibonacci para o líder aprovar.
 - **Lanterna (verbatim):** "a lanterna é uma fita de leds grudada com fita adesiva encontrada no Mercado da Sucata".
+
+## 2026-12-26 11:35 -0300, emenda da GW-17 confirmada e quem explica o token
+
+- **Emenda da GW-17, confirmada pelo líder depois do argumento contra:** a lista fechada leva um nome só, o cabeçalho de entrada do sorteio, que pode incluir os arquivos internos do sorteio da GlintFx; o conferidor reprova se algo de fora da pasta do sorteio for puxado por ele. Nada se liga. Resposta: "Confirmo assim (Recomendado)".
+- **Quem explica o token-rádio ao Gus:** Seu Bertoldo.

@@ -442,7 +442,7 @@ Pós-punk eletrônico domina a cidade. Underground do Silêncio cultiva rádio a
 
 ### 11.4 Economia
 
-Moeda corrente: **crédito** (digital, gerido por Sterling Corp; rastreável). Underground usa **token-rádio** (analógico, anônimo). Companions usam o que tem; Gus prefere crédito para invisibilidade civil, troca pra token-rádio quando vai em zonas underground.
+Moeda oficial: **crédito** (digital, gerido por Sterling Corp; rastreável). **Token-rádio** (anônimo): moeda paralela livre, sem lastro e sem controle, aos moldes do bitcoin, criada para contrapor a moeda controlada pelo governo. Circula mais que o crédito e é tão fácil de usar quanto ele. Não existe dinheiro físico: o governo o proibiu para ter mais controle sobre as movimentações financeiras, apesar de negar. Companions usam o que têm; Gus prefere crédito para invisibilidade civil e usa o token-rádio onde for mais prático.
 
 Hospital cobra crédito por cura rápida (Pillar 4 / hospital + economia). Cura gratuita demora dias de jogo; cura paga é instantânea. Cria pressão econômica natural.
 

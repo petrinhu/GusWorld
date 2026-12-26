@@ -828,7 +828,7 @@ Atravessar parede é o bug clássico de jogo (o *clip* de speedrun); num mundo o
 - **Bazar noturno dedicado:** um hub concentrado e memorável.
 
 ### Moeda
-- **Só token-rádio.** O mercado negro não aceita crédito Sterling; cobra em tokens-rádio (decisão do líder de 26/12/2026, 00:48, e 10:16, verbatim: "Apenas token-radio"). O saldo de token-rádio fica oculto até o jogador descobrir as cartas piratas (decisão de 26/12/2026, 00:48).
+- **Só token-rádio.** O mercado negro não aceita crédito Sterling; cobra em tokens-rádio (decisão do líder de 26/12/2026, 00:48, e 10:16, verbatim: "Apenas token-radio"). O saldo de token-rádio fica oculto até o jogador descobrir as cartas piratas (decisão de 26/12/2026, 00:48). O jogador conhece o token-rádio numa conversa com alguém que explica o que é (quem, em aberto; decisão de 26/12/2026, 10:51).
 
 ### Vendedores
 - **Vários, com REPUTAÇÕES diferentes** (confiáveis, golpistas, caóticos): a lição do **Bastiat** virada mecânica — escolher de quem comprar É o jogo. Cabe um vendedor-âncora recorrente entre eles pra dar personalidade/humor.
