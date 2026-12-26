@@ -5430,3 +5430,8 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Rotinas de moradores e inimigos:** o pedido de julho continua valendo (hora do dia, estação e momento da história). Falta a proposta.
 - **Chefes:** continua o estilo Zelda (ponto fraco a descobrir, uso do cenário e de itens-chave).
 - **Carta do Volta (verbatim):** "Suga-Volt: pt | Volt-Leech en".
+
+## 2026-12-26 00:34 -0300, quando o jogo salva sozinho e quantos espaços há
+
+- **Gatilhos (verbatim):** "opcao um, menos os lugares que não pode". Antes da luta, depois da vitória, ao sair e ao entrar numa área nova, sempre onde o lugar permite salvar.
+- **Espaços (verbatim):** "um auto e 6 manuais, todos dentro do mesmo binário de save com nome, extensao e as protecoes ja discutidas".
