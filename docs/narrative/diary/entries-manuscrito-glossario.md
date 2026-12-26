@@ -332,7 +332,7 @@ Cada termo tem **três níveis de definição**, destravados conforme Knowledge 
 
 | Termo | N1 | N2 | N3 | Trigger N1 |
 |---|---|---|---|---|
-| **Tavus-Drive** | "o aparelho do pulso do Gus" | "executor pessoal de tokens; mini computador vestível no antebraço esquerdo; aceita 3 slots simultâneos" | "vértice executor do triângulo Pillar 3 (óculos ↔ matriz ↔ tavus); presente do aniversário de 9 anos (memória formativa); compatível com C-Arcane nativo, com Pythia via adaptador, incompatível com Asmódico (Bento usa engrenagem). [[characters/gus|gus]] §Memória 9 anos." | 1º conjuro lançado |
+| **Tavus-Drive** | "o aparelho do antebraço do Gus" | "executor pessoal de tokens; mini computador vestível no antebraço esquerdo; aceita 3 slots simultâneos" | "vértice executor do triângulo Pillar 3 (óculos ↔ matriz ↔ tavus); presente do aniversário de 9 anos (memória formativa); compatível com C-Arcane nativo, com Pythia via adaptador, incompatível com Asmódico (Bento usa engrenagem). [[characters/gus|gus]] §Memória 9 anos." | 1º conjuro lançado |
 | **Óculos Tático** | "óculos de visão técnica do Gus" | "óculos cyan com HUD integrado; varredura ambient; lê bioluminescência como log" | "vértice varredura do triângulo Pillar 3; foco curto, scan ativo de Selve; falha (estática) em zonas Patch-Zero; vetor canon de leitura ambient. [[lore-bible]] §6.2." | Cena abertura Gus |
 | **Matriz Ortodôntica** | "o aparelho de dente do Gus" | "aparelho bio-integrado; antena amplificadora UHF/VHF; alcance de Tavus-Drive" | "vértice amplificador do triângulo Pillar 3; bandas UHF/VHF; manutenção é vetor crítico do plant Dante (rootkit instalado durante manutenção, [[foreshadowing]] F001-F013); orgulho técnico não esconde. [[lore-bible]] §7.10." | 1ª menção visual |
 

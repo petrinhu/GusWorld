@@ -117,7 +117,7 @@ Atravesso o corredor descalça. Tenho oitenta e nove nós no cordão de oitenta 
 
 Empurro a porta com a ponta dos dedos. Empurro só o suficiente para o cyan da lupa, no fundo do corredor, projetar dentro do quarto uma faixa fina que toca o lado direito do rosto do Gus.
 
-Ele dorme com o aparelho aparecendo um pouco. Boca entreaberta, respiração lenta, ombro esquerdo para fora do lençol. Cabelo ruivo asimétrico desarrumado, o tufo da nuca dobrado de um jeito que parece um caractere de uma língua que eu não falo. O óculos tático está dobrado na mesinha de cabeceira, lente para baixo, hastes paralelas. O Tavus-Drive do pulso esquerdo, descansando, fechado, fivela sobre fivela.
+Ele dorme com o aparelho aparecendo um pouco. Boca entreaberta, respiração lenta, ombro esquerdo para fora do lençol. Cabelo ruivo asimétrico desarrumado, o tufo da nuca dobrado de um jeito que parece um caractere de uma língua que eu não falo. O óculos tático está dobrado na mesinha de cabeceira, lente para baixo, hastes paralelas. O Tavus-Drive do antebraço esquerdo, descansando, fechado, fivela sobre fivela.
 
 Olho para ele oito segundos. Conto os oito sem perceber que estou contando. Sempre conto.
 

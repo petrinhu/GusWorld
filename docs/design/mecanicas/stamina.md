@@ -9,7 +9,7 @@ palavra "carga" com o recurso de bateria/mana das cartas (`cartas-hardware-pirat
 O `pillars.md` tem anti-pillar literal ("nao e souls-like, sem stamina-management") e o Pillar 4 define o Gus como prodigio ANALITICO (HP baixo, sem forca bruta, nao atleta). O nome Estamina designa a energia do hardware (Tavus-Drive) no overworld, nunca um recurso que trava ou penaliza combate: "cansaco fisico gerenciavel" continua VETADO. A REGRA DE OURO (abaixo) e o que garante isso na pratica, proibindo que a barra trave o deslocamento basico.
 
 ## Natureza: ACOPLAMENTO (decisao-mae)
-A barra e a **Estamina do Tavus-Drive** (energia do aparato de pulso; o poder vem do hardware, Pillar 3). Quando a Estamina esgota, quem paga o **overflow** e o **corpo do Gus**: tontura, ofegancia (Pillar 4 = vulnerabilidade do corpo, sem virar atleta). Uma barra, dupla leitura: numero = hardware; feedback corporal = consequencia. A respiracao ofegante ja implementada (idle "cansado") e o feedback canonico desse overflow.
+A barra e a **Estamina do Tavus-Drive** (energia do aparato de antebraço; o poder vem do hardware, Pillar 3). Quando a Estamina esgota, quem paga o **overflow** e o **corpo do Gus**: tontura, ofegancia (Pillar 4 = vulnerabilidade do corpo, sem virar atleta). Uma barra, dupla leitura: numero = hardware; feedback corporal = consequencia. A respiracao ofegante ja implementada (idle "cansado") e o feedback canonico desse overflow.
 
 ## Escopo: recursos DISTINTOS por camada (mesma fonte diegetica = o aparato)
 - **Overworld**: barra de **Estamina** (continua). E o que entra no vertical slice.

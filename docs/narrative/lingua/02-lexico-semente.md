@@ -13,7 +13,7 @@ nova de raiz ja existente.
 | :--- | :--- | :--- | :--- |
 | 1 | **sylva-** | a mata viva, a Selve | Sylvarin, Neo-Sylvania, Selve Sombria |
 | 2 | **vyr-** | fogo draconico, poder sagrado | Vyrdragon, Vyrcatrix, Heliaco Vyr; codinome "Dragon" |
-| 3 | **tavus-** | o pulso que executa, motor-coracao | Tavus-Drive (aparato de pulso do Gus) |
+| 3 | **tavus-** | o pulso que executa, motor-coracao | Tavus-Drive (aparato de antebraço do Gus) |
 | 4 | **nenh-** | agua corrente | Aguas-de-Espelho (rio canon, in-world-docs) |
 | 5 | **ondh-** | pedra, construcao, alicerce | Neo-Sylvania (cidade de pedra), cantaria da Era 1 |
 | 6 | **cale-** | luz, claridade | biolumen da Selve; "modo scan" dos oculos |

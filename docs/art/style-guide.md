@@ -152,7 +152,7 @@ Vigente, agnóstico de dimensão.
 
 - **Silhouette test obrigatório:** screenshot da cena em preto puro contra BG branco. Protagonista, inimigo e objetivo identificáveis em 3s. Vigente.
 - **Character read multi-direcional:** **Direções: decididas pela GW-26 (12/09/2026).** Quatro direções cardeais desenhadas à mão, sem espelhar uma na outra; no deslocamento diagonal, o jogo mostra a cardeal mais próxima do vetor.
-- **Gus:** triângulo invertido (cabelo asimétrico dominando **quadrante superior DIREITO** + ombros do sobretudo + base estreita das pernas finas). Aparelho ortodôntico visível mesmo em silhueta lateral (mandíbula com "linha" extra). Tavus-Drive saliente no pulso ESQUERDO. Traços de identidade — vigentes, agnósticos de dimensão. Sheet completo: `docs/art/characters/gus.md`.
+- **Gus:** triângulo invertido (cabelo asimétrico dominando **quadrante superior DIREITO** + ombros do sobretudo + base estreita das pernas finas). Aparelho ortodôntico visível mesmo em silhueta lateral (mandíbula com "linha" extra). Tavus-Drive saliente no antebraço ESQUERDO. Traços de identidade — vigentes, agnósticos de dimensão. Sheet completo: `docs/art/characters/gus.md`.
 - **Inimigos cidade:** ângulos agudos, simetria quebrada (corporativo = uncanny). Triangular shape language. Vigente.
 - **Inimigos Selve:** fractal/orgânico, ramificação em razão recorrente visível. Curvas com pontas (cipó + espinho). Vigente.
 - **NPCs amigáveis:** silhueta arredondada, simetria estável. Quadrado/círculo dominante. Vigente.
@@ -234,7 +234,7 @@ A linguagem de cor/forma/movimento por família é **agnóstica de dimensão** e
 - VFX usando família errada (ex: rúnico cyan dentro da Selve sem motivo) → reprovado. Vigente.
 - Efeito pintado dentro do personagem (raio, onda, magia), parado, andando ou lutando → reprovado: o efeito é peça à parte (§11). Vigente.
 - Gus com cabelo em qualquer hex ≠ `#FF6B1A` → reprovado. Vigente.
-- Gus com Tavus-Drive em pulso direito → reprovado (canônico: pulso ESQUERDO). Vigente.
+- Gus com Tavus-Drive em antebraço direito → reprovado (canônico: antebraço ESQUERDO). Vigente.
 - Gus com mechas dominando lado esquerdo → reprovado (canônico: quadrante superior DIREITO). Vigente.
 
 ## 14. Arte final: a ficha de 8 conferências

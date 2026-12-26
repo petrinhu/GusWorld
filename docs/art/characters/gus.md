@@ -15,7 +15,7 @@
 | **Olhos / Óculos** | Lentes cyan emissivas `#22D3EE`, linhas de varredura animadas |
 | **Aparelho ortodôntico** | Microcubos metálicos especulares + filamento prata-escuro (grafeno/tântalo). Visível em fala/sorriso |
 | **Indumentária** | Sobretudo gótico cinza-escuro carbonizado, fibra sintética. Normal map em jaqueta + botas (Kevlar/couro sintético fosco) |
-| **Tavus-Drive** | Pulso ESQUERDO. Módulo saliente. Glow violeta `#A78BFA` |
+| **Tavus-Drive** | Antebraço ESQUERDO. Módulo saliente. Glow violeta `#A78BFA` |
 | **Cor única no jogo** | Laranja `#FF6B1A` do cabelo — nenhum outro asset usa |
 
 ## Poly budget (revisado para SD)
@@ -44,7 +44,7 @@ Texture maps:
 ## VFX associadas
 
 - **Modo scan** (óculos ativos): scanline cyan emergindo das lentes, partículas hexágono.
-- **Tavus-Drive ativando carta**: glow violeta no pulso esquerdo → carta holográfica projetada acima da mão.
+- **Tavus-Drive ativando carta**: glow violeta no antebraço esquerdo → carta holográfica projetada acima da mão.
 - **Sintonização Ortodôntica**: ondas concêntricas cyan/violeta saindo da mandíbula durante uso (foreshadowing visual sutil).
 
 ## Don'ts (revisão)
@@ -54,7 +54,7 @@ Texture maps:
 - Cabelo simétrico → **REJEITADO**. Sempre asimétrico, quadrante superior direito.
 - Cabelo em hex ≠ `#FF6B1A` → **REJEITADO**.
 - Aparelho ortodôntico ausente/coberto → **REJEITADO**. Visível em fala/sorriso.
-- Tavus-Drive no pulso direito → **REJEITADO**. Pulso ESQUERDO é canônico.
+- Tavus-Drive no antebraço direito → **REJEITADO**. Antebraço ESQUERDO é canônico.
 - PBR metallic em qualquer coisa fora dos braquetes → **REJEITADO**.
 - Normal map fora de jaqueta/botas → **REJEITADO**.
 - Cute/fofo/kawaii expressão default → **REJEITADO**. Expressão analítica/sério/sorriso irônico ocasional.

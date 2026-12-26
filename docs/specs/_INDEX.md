@@ -9,7 +9,7 @@ Specs técnicas canônicas reaproveitáveis do projeto GusWorld (`Projects/guswo
 **Padrão visual vigente:** 2D pixel-art estilizado via pipeline PixelLab. Cada spec mantém os TRAÇOS DE IDENTIDADE canônicos (nome, idade, cor-marca, acessório-assinatura, silhueta, role) — agnósticos de dimensão. As specs continuam a fonte canônica de aparência (proporção, paleta, traços-assinatura) e alimentam os prompts de geração de sprite. **Peças da spec 2D detalhada já decididas pelo líder:** resolução de sprite (180×180 canônico para todo o elenco, sem regerar o que já está em 256×256 — ajuste em tempo de execução pelo GlintFx; 30/08/2026), uma técnica só para todo o elenco (cor chapada com contorno, com teto de cores, e o Gus destacado pela cor; 23/12/2026), o número de desenhos por papel (escada enxuta de `docs/design/mecanicas/animation-plan.md`; 23/12/2026) e as quatro direções cardeais sem espelhar (GW-26). O prompt PixelLab por personagem é **decisão pendente do criador supremo**, ainda não definida (ver `Projects/gusworld/docs/art/style-guide.md`, §8, §9 e seção "Pendências consolidadas").
 
 ### Protagonista
-- [`character-spec-gus.md`](character-spec-gus.md) — **Gus "Dragon" Vector Tavus Vance** (11 anos, ruivo asimétrico, óculos cyan, aparelho ortodôntico, sobretudo gótico, Tavus-Drive pulso esquerdo)
+- [`character-spec-gus.md`](character-spec-gus.md) — **Gus "Dragon" Vector Tavus Vance** (11 anos, ruivo asimétrico, óculos cyan, aparelho ortodôntico, sobretudo gótico, Tavus-Drive antebraço esquerdo)
 
 ### Party (6 companions, idades 11-14)
 - [`character-spec-caua-volt.md`](character-spec-caua-volt.md) — **Cauã "Volt" Berenger** (13, Striker EMP cinético, Dutos Infernais)

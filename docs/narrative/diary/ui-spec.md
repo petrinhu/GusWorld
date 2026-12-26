@@ -422,7 +422,7 @@ Quando Knowledge atinge gate específico, entry-setup ganha **sticky note adicio
 |   Eu mostrei. Ele perguntou se podia ajustar    |
 |   o firmware. Eu disse não."                     |
 |                                                  |
-|  [esboço: pulso esquerdo com Tavus em destaque]  |
+|  [esboço: antebraço esquerdo com Tavus em destaque]  |
 |                                                  |
 |  ___________________________________________     |
 |  [Sticky-note laranja, ADICIONADO depois]        |

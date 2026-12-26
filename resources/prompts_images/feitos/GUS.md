@@ -7,7 +7,7 @@
 **Classe:** Utility / Control. **Linguagem-ancora:** C-Arcane.
 **Mundo:** ciber-gotico onde magia = software (feiticos sao scripts runicos compilados). Gus resolve TUDO por logica e otimizacao (xadrez, TCG, padroes), NUNCA por forca fisica. Prodigio analitico, nao power-fantasy de guerreiro.
 
-**Tres amarras de hardware (Pillar 3 - sempre visiveis, definem a silhueta):** Oculos Taticos (varredura/HUD) <-> Matriz Ortodontica (antena UHF/VHF nos dentes) <-> Tavus-Drive de pulso (executor de cartoes). Os tres SAO o personagem - sem eles nao e o Gus.
+**Tres amarras de hardware (Pillar 3 - sempre visiveis, definem a silhueta):** Oculos Taticos (varredura/HUD) <-> Matriz Ortodontica (antena UHF/VHF nos dentes) <-> Tavus-Drive de antebraço (executor de cartoes). Os tres SAO o personagem - sem eles nao e o Gus.
 
 ---
 
@@ -33,7 +33,7 @@ GLASSES (Pillar 3 hardware vertex - MUST be present): low-profile polygonal TACT
 
 BRACES (Pillar 3 hardware vertex - MUST be visible, shown with PRIDE): the Matriz Ortodontica orthodontic apparatus on his teeth, visible in an ironic confident half-smile - tiny metallic micro-cube brackets with high specular highlights connected by a dark-silver graphene/tantalum tensor wire that catches the light. This is a functional UHF/VHF antenna amplifier, a source of TECHNICAL PRIDE, never a deformity, never hidden.
 
-WRIST DEVICE (Pillar 3 hardware vertex - MUST be present): on his LEFT wrist, the Tavus-Drive, a chunky protruding burnished-brass card-executor module. It is a tool, NOT a weapon.
+FOREARM DEVICE (Pillar 3 hardware vertex - MUST be present): on his LEFT forearm, the Tavus-Drive, a chunky protruding burnished-brass card-executor module. It is a tool, NOT a weapon.
 
 CLOTHING: long dark cyber-gothic synthetic TRENCH COAT in carbonized dark grey, fitted to the 1:1:1 proportion; coat folds and high-shaft boots use matte synthetic Kevlar and dark leather with normal-mapped relief.
 
@@ -49,7 +49,7 @@ POSE: standing, full body visible, frontal view, orthographic projection, direct
 
 **Lore Notes for AI (reforco - tracos fracos a IA apaga, manter fortes):**
 - Idade 11 e CANONICA - crianca, nunca adulto.
-- As 3 amarras de hardware (oculos taticos cyan + Matriz Ortodontica nos dentes + Tavus-Drive no pulso ESQUERDO) sao OBRIGATORIAS e visiveis - elas definem o personagem (Pillar 3).
+- As 3 amarras de hardware (oculos taticos cyan + Matriz Ortodontica nos dentes + Tavus-Drive no antebraço ESQUERDO) sao OBRIGATORIAS e visiveis - elas definem o personagem (Pillar 3).
 - Cor-marca: cabelo LARANJA NEON + emissao CYAN. Pele PALIDA Stokeriana.
 - Cabelo cobre majoritariamente o quadrante superior DIREITO da face.
 - Matriz Ortodontica = ORGULHO TECNICO, mostrar com sorriso ironico confiante, jamais como defeito.

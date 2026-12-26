@@ -37,7 +37,7 @@ Toda magia é um **sistema formal computável** rodando num substrato físico. C
 
 No jogo cujo tema É "magia = software", o próprio código encarna a tese: **`techMagic` será o nome de um símbolo de código MUITO importante** — especificamente **o executor de conjuros**: o runtime que pega um cartão COMPILADO do Codex e EXECUTA o efeito no combate.
 
-Encaixe canônico que fecha o triângulo **conceito ↔ hardware do personagem ↔ código real**: o `techMagic` executor **modela o Tavus-Drive de pulso do Gus** — o "executor de cartões" do Pillar 3 (óculos táticos ↔ matriz ortodôntica ↔ Tavus-Drive executor).
+Encaixe canônico que fecha o triângulo **conceito ↔ hardware do personagem ↔ código real**: o `techMagic` executor **modela o Tavus-Drive de antebraço do Gus** — o "executor de cartões" do Pillar 3 (óculos táticos ↔ matriz ortodôntica ↔ Tavus-Drive executor).
 
 ### Fork de arquitetura (decisão PARA A IMPLEMENTAÇÃO, não agora)
 

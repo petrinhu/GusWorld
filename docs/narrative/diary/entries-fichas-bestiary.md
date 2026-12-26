@@ -55,7 +55,7 @@ Cada companion tem ficha com 3 estados de Knowledge canônicos:
 | Setting home | Núcleo Metropolitano (apartamento Vance, 6º andar Edifício Vance) |
 | Role mecânico | Utility / Control |
 | Signature | Compilação do Codex (3 tokens, 5 famílias, 6 tipos) |
-| Hardware-âncora | Óculos Táticos + Matriz Ortodôntica (antena UHF/VHF) + Tavus-Drive de pulso |
+| Hardware-âncora | Óculos Táticos + Matriz Ortodôntica (antena UHF/VHF) + Tavus-Drive de antebraço |
 | Cross-ref produção | [[characters/gus]] · `Resources/gusworld/character-spec-gus.md` |
 | Cross-ref Bloco I | foreshadow sem ID no mestre (Gus pausa 1s antes de falar), F001 ("histórico é como a gente sabe pra onde a coisa vai") |
 

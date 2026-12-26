@@ -15,7 +15,7 @@
 - **Aparelho ortodôntico (Matriz Ortodôntica):** braquetes metálicos visíveis em fala/sorriso — hardware canônico do Pillar 3 (antena UHF/VHF amplificadora), não é só estética.
 - **Óculos táticos:** lentes cyan (`#22D3EE`, mesmo cyan da cidade — link visual ao "modo scan"), exibem linhas de varredura de dados.
 - **Indumentária:** sobretudo gótico cinza-escuro carbonizado, botas de cano alto.
-- **Tavus-Drive:** módulo saliente no **pulso ESQUERDO**, glow violeta (`#A78BFA`) — link visual à magia/Selve, terceiro vértice do Pillar 3.
+- **Tavus-Drive:** módulo saliente no **antebraço ESQUERDO**, glow violeta (`#A78BFA`) — link visual à magia/Selve, terceiro vértice do Pillar 3.
 - **Silhueta-assinatura:** triângulo invertido (cabelo dominando quadrante superior direito + ombros do sobretudo + base estreita das pernas finas). Reconhecível mesmo em silhueta lateral (aparelho = "linha" extra na mandíbula).
 - **Regra-ouro cross-bioma:** Gus é o único personagem da cena com laranja vibrante + dois neons simultâneos (cyan óculos + violeta drive) ao mesmo tempo.
 

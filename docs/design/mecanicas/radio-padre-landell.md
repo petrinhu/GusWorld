@@ -14,7 +14,7 @@ Efeito que o jogador observa: antes de montar o rádio, artefatos de mestre (con
 
 ## 2. Por que acopla no Tavus-Drive
 
-O Pillar 3 fixa que toda habilidade do Gus passa por um dos três vértices do triângulo de hardware: óculos táticos, matriz ortodôntica, Tavus-Drive. O rádio **não é uma quarta peça**. É um acessório antigo, anterior à linhagem Tavus, que o Gus liga no executor de pulso para lhe dar uma saída que ele não tem de fábrica: sintonizar sinal compilado que não é dele. O triângulo continua de pé com três vértices; o rádio é um upgrade plugado num deles, exatamente como qualquer outro upgrade descrito em `pillars.md` §3 ("upgrades plugados em um dos três vértices").
+O Pillar 3 fixa que toda habilidade do Gus passa por um dos três vértices do triângulo de hardware: óculos táticos, matriz ortodôntica, Tavus-Drive. O rádio **não é uma quarta peça**. É um acessório antigo, anterior à linhagem Tavus, que o Gus liga no executor de antebraço para lhe dar uma saída que ele não tem de fábrica: sintonizar sinal compilado que não é dele. O triângulo continua de pé com três vértices; o rádio é um upgrade plugado num deles, exatamente como qualquer outro upgrade descrito em `pillars.md` §3 ("upgrades plugados em um dos três vértices").
 
 A escolha importa porque o Tavus-Drive já é o executor: é o vértice que faz coisa acontecer no mundo (conjuro disparado, efeito resolvido), e receber um eco compilado de um morto é, na lógica do próprio Pillar 2 (magia como sistema formal computável), executar um programa alheio. Plugar no óculos (que só lê e escaneia) ou na matriz (que amplifica alcance) não faria o mesmo sentido causal.
 
