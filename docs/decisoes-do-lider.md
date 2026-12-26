@@ -5494,3 +5494,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Tecnologia sem fio dos módulos (verbatim):** "procure no projeto antigo, se não encontrar, fica pink-thumb". Procurado nos arquivos e no histórico do projeto antigo, sem nome: fica "pink-thumb".
 - **Tavus-Drive (verbatim):** "Opcao 2. São bastante modulares. Mas o do Gus é bastante modificado em hardware e software". É nome de tipo.
 - **Eremita sem token-rádio (verbatim):** "Pede todas as vezes. Se não tiver, ele diz que volte depois quando puder pagar."
+
+## 2026-12-26 08:29 -0300, família do Gus, malha de cobre, antena e aparelho dentário
+
+- **"Origem de rua", vizinho que lembra a oficina:** fala da família do Gus.
+- **Malha de cobre na rocha das dungeons:** o mistério entra na tabela aberta.
+- **Antena da cabeça:** além de ouvir música e rádio, capta rádios oficiais e piratas, com senhas em Morse.
+- **Aparelho dentário:** valem as duas: detesta o tratamento, tem orgulho do que fez com ele e não esconde.
