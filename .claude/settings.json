@@ -31,6 +31,15 @@
             "command": "$HOME/.claude/skills/github-gossips/bin/check-tunnel.sh"
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/tools/claude-hooks/area_cifrada.py\" prompt",
+            "timeout": 5
+          }
+        ]
       }
     ],
     "PreToolUse": [
@@ -40,6 +49,16 @@
           {
             "type": "command",
             "command": "python3 \"${CLAUDE_PROJECT_DIR}/tools/tdd/notice.py\" || true",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "Agent|Task",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/tools/claude-hooks/area_cifrada.py\" pretool",
             "timeout": 5
           }
         ]
