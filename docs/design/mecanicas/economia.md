@@ -349,7 +349,9 @@ Craft = **compilação de componentes via hardware de Gus** (Pillar 2: magia=sis
 | Calibração de Def | +Def flat |
 | Sincronização de SPD | +Spd (afeta o relógio de ação, `combat.md` §4) |
 
-### 7.4 Implantes (5, ancorados no triângulo Pillar 3 — NUNCA cria 4º vértice)
+### 7.4 Módulos vestíveis (5, ancorados no triângulo Pillar 3: NUNCA cria 4º vértice)
+
+> Categoria que o jogador vê: **módulos vestíveis ligados por fio ou sem fio por pink-thumb** (decisão do líder de 26/12/2026, 08:14; nome da tecnologia de 26/12/2026, 08:23). Nada no Gus é implantado.
 
 | # | Implante | Vértice | Efeito |
 |---|---|---|---|

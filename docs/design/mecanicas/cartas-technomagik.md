@@ -312,7 +312,7 @@ Mapa completo de slots do jogador, consolidando cartas + implantes + gadgets + c
 | Categoria | Regra de slot |
 |---|---|
 | Deck / Codex | coleção na bolsa, com a capacidade de `deck-mao-sistema.md` §8c; **em campo, a mão-loadout do Gus: cinco comuns e um espaço único de especial** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 41; gdd.md §6.2) |
-| Implantes do triângulo (Gus) | **1 por vértice, 3 total.** Gus escolhe 1 candidato de 3-4 por vértice (Óculos / Matriz / Tavus-Drive, Pillar 3) |
+| Módulos vestíveis do triângulo (Gus, ligados por pink-thumb) | **1 por vértice, 3 total.** Gus escolhe 1 candidato de 3-4 por vértice (Óculos / Matriz / Tavus-Drive, Pillar 3) |
 | Companions | **1 slot de hardware-análogo cada.** Peça própria, distinta do triângulo do Gus: assimetria proposital, o triângulo (Pillar 3) é regra exclusiva do Gus, companions não herdam os 3 vértices |
 | Gadget | **1 por personagem ativo em campo** = 3 gadgets equipados simultaneamente na party (§7.1) |
 | Injetor | **1** (equipado ou não; ver §3.2) |

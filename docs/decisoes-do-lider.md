@@ -5501,3 +5501,18 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Malha de cobre na rocha das dungeons:** o mistério entra na tabela aberta.
 - **Antena da cabeça:** além de ouvir música e rádio, capta rádios oficiais e piratas, com senhas em Morse.
 - **Aparelho dentário:** valem as duas: detesta o tratamento, tem orgulho do que fez com ele e não esconde.
+
+## 2026-12-26 08:35 -0300, energia, Cronovisor, filmadora, Ato 1 e orgulho do aparelho
+
+- **Energia do rádio (verbatim):** "Você esqueceu que tudo no jogo usa bateria? Até as cartas? As cartas são imagem artística na frente e atrás bluprint de código e circuito de módulo para o tavus ou mini aparelho que carrega na bolsa ou bolsos (quem não tem tavus)".
+- **Cronovisor e filmadora (verbatim):** "Cronovisor mostra imagens históricas de locais e de pessoas que eram vivas nas cenas mostradas do passado. A Câmera mostra fantasmas/ecos que existem agora".
+- **Uso da filmadora (verbatim):** "Interface para falar com os ecos + opcao 1", sendo a opção 1 o álbum dos ecos no Diário, opcional, com conquista por filmar todos.
+- **Fim do Ato 1:** o artefato do Faraday funciona pela metade, num sentido só (o Gus ouve e não responde); o do Volta fica mudo.
+- **Aparelho dentário (verbatim):** "Ele tem orgulho do aparelho que modificou e faz questão de mostrar, pois as pessoas perguntam sobre ele e acaba \"sendo obrigado\" a falar da modificação".
+
+## 2026-12-26 08:38 -0300, botão, fundo falso, notas de Landell e sustos
+
+- **Botão do rádio adaptado:** como walkie-talkie: solto escuta, apertado fala; a alta tensão só liga com o dedo no botão.
+- **Fundo falso:** na base da bobina de Ruhmkorff do próprio Landell, achada na sucata do reduto do Dante (verbatim: "Opcao 1. É uma base de madeira").
+- **O que o fundo falso guarda:** anotações de Landell de 1907 sobre o efeito que o Gus chama de Kirlian.
+- **Sustos na noite do circuito (verbatim):** "1+2": faísca na ferramenta e mini-choques no corpo, só de susto.

@@ -194,8 +194,8 @@ Três leituras: a oficial (do coração), o engano de remédio e a suspeita da e
 
 ### Outras pistas que o jogador junta
 
-- **O Gus já tinha visto o Vorto (F141):** o Gus viu e ouviu o Vorto anos antes do jogo, sem ligar; a ligação vem quando o Vorto entra na história do Dante.
-- **A entrada do Diário que é do Dante (F134):** entre as entradas do Diário que ninguém escreveu, uma não é do Patch-Zero; era do Dante, na letra copiada do Gus, e o jogador só a reconhece relendo depois da Caverna. Texto da entrada: decisão do líder.
+- **O Gus já tinha visto o Vorto (F133):** o Gus viu e ouviu o Vorto anos antes do jogo, sem ligar; a ligação vem quando o Vorto entra na história do Dante.
+- **A entrada do Diário que é do Dante (F133):** entre as entradas do Diário que ninguém escreveu, uma não é do Patch-Zero; era do Dante, na letra copiada do Gus, e o jogador só a reconhece relendo depois da Caverna. Texto da entrada: decisão do líder.
 
 ---
 

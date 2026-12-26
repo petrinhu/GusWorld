@@ -85,7 +85,7 @@ boca do Pátio → descida → porta da masmorra (save)
 3. Os dois tipos de inimigo das lutas livres e o número de inimigos por luta, que espera a conta da duração da luta (revisão do desenho do jogo, item 1). As lutas livres não cabem na folga de encontros de nenhuma linha do orçamento (`orcamento-de-conteudo.md`).
 4. O chão da primeira luta, a reconciliar com a pendência 6 da primeira fatia.
 5. Se o teto de 144 s do Médio vale também para a volta do Hospital depois da morte, o que fixa onde fica o Hospital, lugar que é do líder.
-6. Se a entrega da carta Gaiola de Faraday, que o Faraday faz no fim da masmorra de abertura (decisão do líder de 25/12/2026), entra na primeira fatia: em aberto, aguarda o líder. Se entrar, em que momento do caminho principal (momentos 4 a 6) ela acontece; e onde fica a fonte da interferência da masmorra; se ela só se destrói com o Emissor do Tesla, que chega no Ato 2: em aberto, aguarda o líder (`save-por-local.md` §2.1 e §6, item 9). A fonte da interferência e a máquina de passagens são duas máquinas (decisão do líder de 26/12/2026); qual das duas é o aparato: em aberto, aguarda o líder.
+6. Se a entrega da carta Gaiola de Faraday, que o Faraday faz no fim da masmorra de abertura (decisão do líder de 25/12/2026), entra na primeira fatia: em aberto, aguarda o líder. Se entrar, em que momento do caminho principal (momentos 4 a 6) ela acontece; e onde fica a fonte da interferência da masmorra; ela só se destrói com o Emissor do Tesla, que chega no Ato 2 (decisão do líder de 26/12/2026, 08:14; `save-por-local.md` §2.1 e §6, item 9). A fonte da interferência e a máquina de passagens são duas máquinas (decisão do líder de 26/12/2026); qual das duas é o aparato: em aberto, aguarda o líder.
 
 ## No teste
 

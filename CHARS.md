@@ -300,7 +300,7 @@ Personagens da pré-história descrita em `docs/narrative/timeline.md`, seção 
 - `docs/narrative/diary/entries-*.md` (Bloco H pode mencionar NPCs novos em fichas-bestiary)
 - `docs/narrative/deep/*` (futuros docs deep-lore vão introduzir NPCs cronista in-character)
 - `docs/narrative/comic-reliefs.md` (índice; NPCs cômicos em `docs/narrative/comic-reliefs/`)
-- `docs/narrative/foreshadowing.md` (130 plants, alguns referenciam NPCs)
+- `docs/narrative/foreshadowing.md` (144 plants, alguns referenciam NPCs)
 
 Quando varredura sistemática rodar (via narrative-designer agent em modo auditor), adicionar entries faltantes preservando convenção da tabela.
 

@@ -6,7 +6,7 @@
 > §1.2 (interferência, como em todas as dungeons: sem save nem mini-mapa lá dentro, decisões do
 > líder de 25/12/2026) e `save-por-local.md` §2 (com a carta Gaiola de Faraday equipada ou com a fonte
 > da interferência destruída, há save e mini-mapa lá dentro; a carta, o Faraday entrega no fim desta
-> dungeon; se destruir a fonte exige o Emissor do Tesla, que chega no Ato 2: em aberto, aguarda o líder).
+> dungeon; destruir a fonte exige o Emissor do Tesla, que chega no Ato 2, porque sem ele a party gasta todas as baterias golpeando a fonte, o que se mostra pouco eficaz e perigoso (decisão do líder de 26/12/2026, 08:14)).
 > Companion: **Cauã "Volt"**, recrutado nesta mesma dungeon (`CHARS.md`). Nos níveis de cima dos
 > Dutos, um pilar menor da mesma obra do "Pilar Era 1 (canal esculpido)" (`PLACES.md`), cujo pilar grande, no quinto nível, fica para depois (decisão do líder de 23/12/2026).
 

@@ -48,7 +48,7 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 | MI-01 | O "silêncio": o calendário da cidade conta até ele, e o jogo se passa quando a conta acaba | Ato 1, o calendário da cidade; sem nó (`timeline.md:204`; o plantio do silêncio em `foreshadowing.md`) | o manual de menos 1 | em parte no Ato 3, com texto do líder (22:14); o texto não está escrito, e o momento no Ato 3 não tem nó | não | falta resposta |
 | MI-02 | A irmandade mais velha | pista sem nó (F138; sinopse §10) | nenhuma com lugar | continuação; pela decisão das 19:15, a pista aparece no jogo com momento | não | falta momento |
 | MI-03 | Os objetos em volta do Gus | pista sem nó (F139) | nenhuma com lugar | continuação (19:15) | não | falta momento |
-| MI-04 | A carta ao tio | pista sem nó (F153) | nenhuma com lugar | continuação (19:15); envolve o Yakov | não | falta momento |
+| MI-04 | A carta ao tio | pista sem nó (F139) | nenhuma com lugar | continuação (19:15); envolve o Yakov | não | falta momento |
 
 ## 2. Ato 1 e a abertura
 
@@ -62,7 +62,7 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 | MI-10 | O Cauã reage mal à Subestação 7 | CJ1.09 | as anotações do Davi falam dos cabos da subestação (doc 13) | no arco do Cauã (CJ2.CAU) | não | fechado |
 | MI-11 | Os dois artefatos que reagem e ficam mudos | Ato 1, interiores do Faraday e do Volta, nos Dutos | o bilhete na cerca só aparece com as duas provas resolvidas (CJ2.00) | o rádio abre o Ato 2, e fala primeiro o artefato a cujo lugar o jogador voltar primeiro (19:27); o rádio e a primeira voz não têm nó no caminho do jogador. Choque: no fim da primeira dungeon, o Faraday entrega a carta Gaiola de Faraday (21:53) e fala dela (26/12 00:23); isso vai contra o Ato 1 que termina com dois artefatos que ainda não funcionam (17:53) e contra `radio-padre-landell.md:23`, onde sem rádio nenhuma carta especial existe para o jogador. O líder não entendeu a pergunta sobre o Faraday falar sem rádio ("Nao entendi. Faraday não era mudo"), e o ponto segue em aberto, à espera de explicação (26/12 01:39) | a ordem da volta | contradição |
 | MI-12 | De quem o Seu Bertoldo descende | o apelido de filósofo (`characters/bertoldo-platao.md:28`) | ninguém pergunta por que um técnico usaria aquele nome | na revelação do banco (CJX.06): o nome é herança de família | não | fechado |
-| MI-13 | O motivo do Seu Bertoldo | F149 ("o motivo é mistério") | nenhuma | neste jogo, na revelação do banco (CJX.06; 22:07); o motivo não está escrito | não | falta resposta |
+| MI-13 | O motivo do Seu Bertoldo | F132 | nenhuma | neste jogo, na revelação do banco (CJX.06; 22:07); o motivo não está escrito | não | falta resposta |
 | MI-14 | Por que a empresa escolhe o Gus | F142, a carta do Calveri | o catálogo de crianças: a página do Gus como "substituto do primeiro ativo", guardada na pasta pendente | a revelação não tem nó; envolve o Gus | V-KNOW (o catálogo inteiro só no Ouro) | falta momento |
 
 ## 3. Ato 2: o Diário, o Dante e a casa dos Vance
@@ -73,7 +73,7 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 | MI-16 | A entrada do Diário que é do Dante | CJX.03 | nenhuma | o texto da entrada é do líder e não está escrito | não | falta resposta |
 | MI-17 | A letra copiada | CJX.03 | o alarme do Dante (CJX.02) | na revelação da traição (CJ3.01) | não | fechado |
 | MI-18 | Quem é o traidor | CJX.02 | a letra copiada (CJX.03) | CJ3.01 | não | fechado |
-| MI-19 | Quem visitou a casa dos Vance sem causar dano | CJX.04, numa noite do Ato 2, sem data, com três suspeitos (F146; `arco-principal.md:221`) | os três suspeitos: o Brunus e outros dois, que ganham nome numa proposta (22:07) | foi o Brunus (22:07), e a resposta chega no Ato 3 (CJX.08), sem data; envolve o Gus | não | falta momento |
+| MI-19 | Quem visitou a casa dos Vance sem causar dano | CJX.04, numa noite do Ato 2, sem data, com três suspeitos (F131; `arco-principal.md:221`) | os três suspeitos: o Brunus e outros dois, que ganham nome numa proposta (22:07) | foi o Brunus (22:07), e a resposta chega no Ato 3 (CJX.08), sem data; envolve o Gus | não | falta momento |
 | MI-20 | O que é "deprecar" | um documento do caminho normal faz o jogador reler a palavra (CJX.08) | a lista completa no nível Ouro | CJX.08, momento sem data | V-KNOW | falta momento |
 | MI-21 | As três leituras da morte do pai do Dante: a oficial, o engano de remédio e a suspeita da empresa | arco do Dante (CJ2.DAN; F144) | três peças, a terceira só no Ouro | ficam em parte abertas de propósito; as três peças não têm lugar | V-DANTE, V-KNOW | falta momento |
 
@@ -132,8 +132,8 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 | MI-50 | Os Vance são fundadores caídos: a cidade leva o nome e ninguém repara, e a empresa repara | decisão 2a (`decisoes-do-lider.md:3455`) | a família vem dos Distritos Inferiores (19:12); um vizinho lembra a oficina no Ato 1, na primeira saída (21:40; a entrada não diz de que família fala, e pela das 19:12 é a do Gus) | a revelação não tem momento | não | falta momento |
 | MI-51 | A Gargi também é Vance | pela linha da ficha do Próspero | nenhuma | na ficha das árvores de família do arquivo da Ordem, no Ato 2 (22:09); o arquivo não tem nó | não | falta momento |
 | MI-52 | O Gus e o Bento são primos | "só no caminho de ouro", que é o nível Ouro de Knowledge (22:09; A20, das 02:49) | nenhuma | nas genealogias do arquivo da Ordem, no nível Ouro, antes da subida pelas drenagens (CJ3.11; 22:09); o arquivo não tem nó | V-KNOW | falta momento |
-| MI-53 | O avô sem nome | F150 | a pista nas genealogias do arquivo da Ordem, no Ato 2 (22:07) | no Ato 3 (22:07), sem nó; quem é o avô não está escrito | não | falta resposta |
-| MI-54 | O apelido Dragon do personagem, dentro da ficção | F154 | nenhuma com lugar | sem momento; o provável é o Dragon Victory | V-PERDAO | falta momento |
+| MI-53 | O avô sem nome | F142 | a pista nas genealogias do arquivo da Ordem, no Ato 2 (22:07) | no Ato 3 (22:07), sem nó; quem é o avô não está escrito | não | falta resposta |
+| MI-54 | O apelido Dragon do personagem, dentro da ficção | F142 | nenhuma com lugar | sem momento; o provável é o Dragon Victory | V-PERDAO | falta momento |
 | MI-55 | O selo com o prumo | F155 | nenhuma | não está escrito | não | falta resposta |
 | MI-56 | Os sinais do conto do Pyotor | F140 | o alçapão sob o tapete do quarto, achado no Ato 3 (`arco-principal.md:299`) | o alçapão se paga na cadeia final; os outros três sinais do F140 não têm pagamento escolhido | não | falta resposta |
 | MI-57 | O aparelho do Yakov ajudou a achar o Patch-Zero | registro de 25/12 | nenhuma | num documento da empresa, no nível Ouro de Knowledge (22:09; A20, das 02:49); o documento não está escrito nem tem lugar | V-KNOW | falta momento |
@@ -177,7 +177,7 @@ Fonte das linhas dos Mestres: `~/gusworld-missoes-das-cartas.md` e as aprovaçõ
 | MI-75 | Faraday: a cadeira vazia | Ato 1, interior do Faraday, quando a ilha de silêncio fecha e a luz mostra a mesa (19:34) | o rádio no Ato 2 | Ato 2, interior do Maxwell: a sala acende inteira e mostra a mesa do Faraday; a lição do eco responde que um construiu sobre as linhas do outro (19:34) | não | fechado |
 | MI-76 | Faraday: o convite fechado sobre a mesa | o mesmo momento (19:34) | a imagem da sala no Maxwell | o que o convite diz e para quem não está escrito | não | falta resposta |
 | MI-103 | Faraday: o que falta, dito em tom de mistério na entrega da carta | Ato 1, fim da primeira dungeon: o Faraday entrega a carta Gaiola de Faraday (21:53) e fala dela, dizendo em tom de mistério que falta algo (26/12 00:23); onde e como, na folha da dungeon, segue a decidir (`folha-dutos-infernais.md:57`) | nenhuma com lugar | o que falta não está decidido; a fala foi reprovada (26/12 01:39) e segue em proposta, sem aprovação (`~/gusworld-fala-faraday.md`) | não | falta resposta |
-| MI-104 | Faraday: o fio dele, que vai na carta | o clímax, quando o Dante queima a carta Gaiola de Faraday e o fio do Faraday queima junto (26/12 01:39); a queima não tem nó, acontece "em algum ponto do clímax" (`save-por-local.md` §4) | nenhuma com lugar | o fio volta na redenção do Dante (26/12 01:39), e só a redenção recupera a carta (`save-por-local.md` §4); na captura não há redenção, e a carta não volta; na redenção com falha (CJ3.02c), o Dante morre tentando, e o texto não diz se a carta e o fio voltam | V-DANTE | falta resposta |
+| MI-104 | Faraday: o fio dele, que vai na carta | o clímax, quando o Dante queima a carta Gaiola de Faraday e o fio do Faraday queima junto (26/12 01:39); a queima não tem nó, acontece "em algum ponto do clímax" (`save-por-local.md` §4) | nenhuma com lugar | o fio volta na redenção do Dante (26/12 01:39), e só a redenção recupera a carta (`save-por-local.md` §4); na captura não há redenção, e a carta não volta; na redenção com falha (CJ3.02c), o Dante morre tentando, e a carta e o fio não voltam (decisão do líder de 26/12/2026, 07:50) | V-DANTE | respondido |
 | MI-77 | Volta: faísca vem de bicho ou de metal? | Ato 1, interior do Volta, ao tocar o pote do rival, uma pista falsa honesta (19:34) | o boato das duas oficinas brigando | a lição do eco do Volta, com o rádio | não | fechado |
 | MI-78 | Menger: a moeda que ninguém combinou | Ato 2, feira de trocas, quando a cadeia fecha (19:34) | a célula de pilha, que as cartas também gastam | o jogador reconhece a ligação, e o eco diz que ninguém inventou | não | fechado |
 | MI-79 | Haineck: por que decidir de cima falha | Ato 2, câmara dos autômatos, ao ligar o console (19:34) | o mapa atrasado; o jogador nota por um pensamento com dois anos a preencher (19:39) | os dois anos estão em branco | não | falta resposta |
@@ -208,12 +208,13 @@ Fonte das linhas dos Mestres: `~/gusworld-missoes-das-cartas.md` e as aprovaçõ
 | MI-94 | Procure por Pauli | a sidequest | a piada nunca se explica | a sidequest não tem nó | não | falta momento |
 | MI-95 | O faro da Inácia | o Mercado | nenhuma | o lugar dele não tem nó | não | falta momento |
 | MI-96 | A Beatriz e o nome de sangue | o livro das cronistas, que entra com o arquivo da Ordem, com o rádio, no Ato 2 | nenhuma | o arquivo não tem nó | não | falta momento |
-| MI-97 | As datas da Atelaiá | F151 | nenhuma | sem momento | não | falta momento |
+| MI-97 | As datas da Atelaiá | F152 | nenhuma | sem momento | não | falta momento |
 | MI-98 | O catálogo de crianças da empresa | CJX.08: a capa e a página do Dante no caminho normal | todas as páginas no Ouro | momento sem data | V-KNOW | falta momento |
 | MI-99 | O selo sem nome do Castelo Vance | registro de 25/12 | nenhuma | não está escrito | não | falta resposta |
 | MI-100 | Os oito técnicos sumidos antes de -50 | registro de 25/12 | nenhuma | não está escrito | não | falta resposta |
 | MI-101 | A Matriz grava sussurros desde o Dia 1 | registro de 25/12 | nenhuma | sem momento | não | falta momento |
 | MI-102 | Quem avisou a Ordem antes de -8 | gancho registrado (`decisoes-do-lider.md:525`) | a facção pró-Sterling de Felippe Garante, morta em -0.5, é a suspeita natural | o texto não diz, e o gancho não tem lugar | não | falta resposta |
+| MI-108 | Quem pôs a malha de cobre dentro da rocha das dungeons, como e por quê | decisão do líder de 26/12/2026, 08:29 (tabela aberta) | a definir | a definir | não | falta resposta |
 
 ---
 
@@ -232,11 +233,10 @@ São choques de momento entre textos, sem mistério próprio. Ficam registrados,
 
 Não é contradição em aberto: o líder já decidiu, e falta só corrigir o texto (D142).
 
-- F138, F139 e F153 dizem "sem cena nova"; a decisão das 19:15 pede pista com momento no jogo.
 - Os docs 1, 14 e 21 ficam no clímax do Ato 3 em `in-world-docs.md:1049`; a decisão das 19:54 passou a invasão da Cúpula para o fim do Ato 2.
 - `06-newton.md:42` põe o Newton num observatório sobre ruína sem nome; as 19:27 o põem na Atelaiá, e as 21:40 juntam a luta dos ecos e o Newton na mesma sala, em momentos diferentes.
 - `arco-principal.md:145` diz que a força antiga é "segredo de origem, nunca nomeado"; as 22:18 dão nome a ela neste jogo.
-- F149 e `lore-bible.md:530` dizem que o motivo do Seu Bertoldo "é mistério"; as 22:07 o resolvem neste jogo, na revelação do banco.
+- `lore-bible.md:530` diz que o motivo do Seu Bertoldo "é mistério"; as 22:07 o resolvem neste jogo, na revelação do banco.
 - As perguntas 1 a 7 do documento das missões foram respondidas às 19:27 (todas na opção 1), e as perguntas B1, B3, B4 e B6 da busca de caminhos às 21:24, 21:28 e 21:32.
 
 ---
@@ -249,10 +249,10 @@ Uma decisão cada, a recomendada primeiro. As que envolvem o Gus, o Pyotor ou o 
 - Esta pergunta depende de uma da parte cifrada, que se responde antes.
 1. (Recomendada) A pista nas genealogias do arquivo, no Ato 2, e o Dragon Victory confirma. Prós: dois momentos, pista e pagamento. Contras: depende de V-PERDAO para a confirmação. Impacto: médio. Esforço: baixo.
 2. Só no Dragon Victory. Prós: um momento só. Contras: sem pista antes. Impacto: baixo. Esforço: baixo.
-3. Na continuação. Prós: gancho. Contras: o F154 fica sem lugar. Impacto: baixo. Esforço: nenhum.
+3. Na continuação. Prós: gancho. Contras: o apelido Dragon (F142) fica sem lugar. Impacto: baixo. Esforço: nenhum.
 
 **P22. A carta e o fio do Faraday na redenção com falha (MI-104).**
-1. (Recomendada) Não voltam: a carta só volta quando o Dante tira o vírus que ele mesmo instalou, e na falha ele morre tentando. Prós: segue `save-por-local.md` §4 ao pé da letra, e a falha no mini-puzzle pesa. Contras: quem falha perde o Faraday de vez, e o que ele ainda tinha a dizer (MI-103) fica sem pagamento nesse ramo, se a resposta depender do fio. Impacto: o sucesso na redenção vale mais. Esforço: baixo.
+1. (Decidida pelo líder em 26/12/2026, 07:50) Não voltam: a carta só volta quando o Dante tira o vírus que ele mesmo instalou, e na falha ele morre tentando. Prós: segue `save-por-local.md` §4 ao pé da letra, e a falha no mini-puzzle pesa. Contras: quem falha perde o Faraday de vez, e o que ele ainda tinha a dizer (MI-103) fica sem pagamento nesse ramo, se a resposta depender do fio. Impacto: o sucesso na redenção vale mais. Esforço: baixo.
 2. Voltam: o Dante tira o vírus antes de morrer. Prós: o jogador não perde o Faraday por um erro no mini-puzzle. Contras: a falha pesa menos, e o sucesso perde parte do prêmio. Impacto: médio. Esforço: baixo.
 
 ## Perguntas que já existem e não se repetem aqui

@@ -11,7 +11,7 @@
 ## Externo
 
 - **Goal:** decodificar Sterling Locke (e a cascata de problemas que ele criou).
-- **Aparência:** ectomorfo, ruivo asimétrico, óculos cyan, aparelho ortodôntico visível (canon técnico: **Matriz Ortodôntica**, vértice 2 do triângulo Pillar 3, antena UHF/VHF amplificadora; orgulho técnico, não esconde), antena no lado esquerdo da cabeça, Tavus-Drive (mini computador no antebraço esquerdo), sobretudo gótico.
+- **Aparência:** ectomorfo, ruivo asimétrico, óculos cyan, aparelho ortodôntico visível (canon técnico: **Matriz Ortodôntica**, vértice 2 do triângulo Pillar 3, antena UHF/VHF amplificadora, que capta rádios oficiais e piratas, com senhas em Morse; detesta o tratamento, tem orgulho do que fez com ele e não esconde), antena no lado esquerdo da cabeça, Tavus-Drive (mini computador no antebraço esquerdo), sobretudo gótico.
 - **Gadgets:** tudo o que o Gus usa no corpo é vestível e foi criado por ele: os óculos, a antena no lado esquerdo da cabeça e o Tavus-Drive, um mini computador montado sobre uma placa Lemon-Gama, que precisa de módulos para funcionar. Nada é implantado. O único fixo é o aparelho dentário, que ele detesta e para o qual achou um uso tecnológico (decisões do líder de 26/12/2026).
 - **Voice:**
   - **Vocabulário:** técnico aplicado a tudo (chama almoço de "input calórico").

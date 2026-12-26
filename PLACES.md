@@ -179,7 +179,7 @@ Canon F5-BK.AUDIT T2-C3 resolução "modelo dois-anéis": 10 vilarejos pós-Êxo
 - `docs/narrative/tradicoes-cultura.md` (locais de celebrações)
 - `docs/narrative/diary/entries-mapas-timeline.md` (9 mapas Bloco H, sub-locais)
 - `docs/narrative/deep/*` (futuros docs deep-lore vão introduzir lugares novos)
-- `docs/narrative/foreshadowing.md` (130 plants, alguns referenciam lugares)
+- `docs/narrative/foreshadowing.md` (144 plants, alguns referenciam lugares)
 
 Quando varredura sistemática rodar (via narrative-designer agent em modo auditor), adicionar entries faltantes preservando convenção da tabela.
 
