@@ -40,7 +40,7 @@ Parte do mesmo conjunto de [`idcodes_ee.md`](idcodes_ee.md): as regras de entrad
 ### dnweapons
 
 1. Este código entregava todas as armas e toda a munição. Arma não é comigo, então o pedido voltou para o remetente.
-2. No meu pulso só cabe o Tavus-Drive, e ele não tem encaixe para munição. Código recusado por incompatibilidade de formato.
+2. No meu antebraço só cabe o Tavus-Drive, e ele não tem encaixe para munição. Código recusado por incompatibilidade de formato.
 3. No original, isso enchia as mãos de opções barulhentas. Aqui continua o silêncio, que me ajuda muito mais a pensar.
 4. Chegar à Selve Sombria com um arsenal só assustaria o ecossistema inteiro. Por sorte, o código não trouxe nada.
 5. Munição cheia, no original. Aqui a munição recebida foi zero, que é exatamente a quantidade de que eu preciso.
@@ -734,7 +734,7 @@ Parte do mesmo conjunto de [`idcodes_ee.md`](idcodes_ee.md): as regras de entrad
 4. Sentido horário, como o relógio. O relógio gira assim o dia inteiro e nunca brigou com ninguém.
 5. Somando tudo, o saldo é uma casa para a direita e uma para baixo. Seis movimentos para andar uma diagonal, e eu nem saí do lugar.
 6. Conflito se resolve na mesa de negociação. Você trouxe seis setas, eu trouxe a pauta.
-7. O drive no meu pulso processa dados, não golpes. Ele leu as seis setas e arquivou.
+7. O drive no meu antebraço processa dados, não golpes. Ele leu as seis setas e arquivou.
 8. Na Selve Sombria, até o vento segue uma regra. A minha é simples: briga não entra.
 
 ### Sonya: → → ← ← + Ação

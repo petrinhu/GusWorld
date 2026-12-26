@@ -5629,3 +5629,17 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Antena do lado esquerdo:** além do rádio e dos fantasmas, a força do chiado indica a direção da fonte de interferência dentro da dungeon.
 - **Doutor que ajusta o aparelho:** não trabalha na oficina da FIR, que só vende peça.
 - **Incômodo do aparelho (verbatim):** "ja respondi isso".
+
+## 2026-12-26 12:57 -0300, implantes, antebraço e Emissor do Tesla
+
+- **"Implante" (verbatim):** "opcao 2. Gus chama de implantes pois é \"mais legal\" chamar assim". A categoria "Implantes" fica; continua valendo que nada é implantado nele.
+- **Pulso vira antebraço:** trocar nos três lugares, na sinopse e nas duas falas do Gus, só essa palavra.
+- **Emissor do Tesla e a interferência (verbatim):** "ja respondi. Vc está com retrabalho!" Vale a resposta já dada de que ele é o único na prática.
+- **Emissor do Tesla:** é um módulo do Tavus-Drive, na mesma placa do rádio: o rádio escuta, o Emissor transmite.
+
+## 2026-12-26 13:29 -0300, âncora no dólar, hospital, aparelho e data dos preços
+
+- **Alcance da âncora (1 crédito = 1 dólar):** só bens e serviços comuns; hospital, cartas e melhorias seguem o equilíbrio do jogo.
+- **Hospital (verbatim):** "varia na escala americana de acordo com dificuldade".
+- **Manutenção do aparelho do Gus na oficina da FIR:** fica em 233 créditos, caro de propósito, como monopólio da FIR.
+- **Data dos preços:** a lista inteira vale pela pesquisa de 26/12/2026; numa nova pesquisa, todos são refeitos juntos.
