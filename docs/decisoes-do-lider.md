@@ -5390,3 +5390,8 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Moeda (verbatim):** "Token-Radio. Tem de abrir dois espaços na janela de itens: creditos e tokens-radio. Já discutimos a janela de itens? Lembro de ter algo no deprecado (nao esqueca da area cifrada)."
 - **Bento no grupo diante do eremita:** reconhece e cala, devolvendo o sinal da Ordem.
 - **Registro sobre o sobrevivente sênior (verbatim, primeira parte):** "Nome comum e nome na ordem." O restante da resposta está registrado na área cifrada.
+
+## 2026-12-25 23:21 -0300, quando o token-rádio passa a existir e a busca no projeto antigo
+
+- **Token-rádio (verbatim):** "quando descobre a venda/uso de cartas pirata". Isso substitui a previsão de economia.md de só ativar o token-rádio numa fase posterior.
+- **Busca no projeto antigo (verbatim):** "busque tudo! lore, itens, decisoes, linha do tempo, tudo!"
