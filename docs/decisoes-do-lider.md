@@ -5449,3 +5449,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Custo de salvar e de ver o mapa (verbatim):** "carga da bateria, valor fixo. Usar mapa gasta valor por segundo que o mapa fica aberto. A bateria nao precisa de carga de arranque a frio alto (CCA)".
 - **Bateria vazia (verbatim):** "Todos os aparelhos. Entao tudo gasta mais bateria, pois tem o gasto nominal do aparelho + o gasto da carta".
 - **Máquina de passagens e fonte da interferência:** são duas máquinas.
+
+## 2026-12-26 01:32 -0300, bateria, lanterna, chefes e os gadgets do Gus
+
+- **Sem bateria (verbatim):** "Bateria reserva ou se tiver um vela (item) pode usar para iluminar o caminho e o jogador tenta encontrar de memória a saída ou segue pela dungeon e tenta encontrar o aparelho do PEM para desligar e tudo voltar a funcionar. Na dungeon a lanterna do tavus (outro módulo) consome bateria com o tempo também, mas pouco, pois é na verdade uma fita de led colada nele que emite luz difusa (discutir raio) que reduz iluminacao proporcionalmente ao aumento do raio. Glintfx já tem foco de luz circular, mas peça a ele esse efeito de realismo com a luz reduzir com a distância da fonte, com a fórmula física real." Pedido enviado ao framework pelo bus.
+- **100% (verbatim):** "Panteao dos chefes e sub-chefes, igual hollow-knight, mas com outro nome. E batalhas solo com (sub)chefe selecionado e cenário de luta selecionado. O jogador pode escolher os membros da party (gus obrigatório no meio sempre) para ajudar e as cartas/itens".
+- **Tavus-Drive e gadgets (verbatim):** "mini computador no antebraço, veja nos png que tem lá. Tem também uma antena do lado esquerdo da cabeça, os óculos especiais e o aparelho ortodôntico que também serve de antena. Você nao achou isso no lore antigo? Nada implantado, todos gadgets weareables criados por ele, o único fixo é o aparelho dentário que ele detesta [ver como isso manifesta no jogo], mas que Gus acabou achando um uso tecnológico pra ele".
+- **Módulos de partida (verbatim):** "esses e os gadgets que falei".
