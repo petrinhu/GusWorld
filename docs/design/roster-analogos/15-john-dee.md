@@ -36,7 +36,7 @@
 
 Carta-tema **cifra arcana / scrying** (revelar o oculto, decifrar, ou buff arcano), ligada diretamente ao instrumento real de Dee.
 
-✅ **EFEITO DECIDIDO PELO LÍDER em 29/08/2026:** a carta é **passiva + Cifra Arcana**. A passiva revela, na varredura dos óculos táticos, portas, objetos e passagens ocultas dentro do raio de exploração (extensão do sistema de scan já existente). A ativa **Cifra Arcana** é a que segue abaixo.
+✅ **EFEITO DECIDIDO PELO LÍDER em 29/08/2026, confirmado em 26/12/2026, 14:06 e 14:20:** a carta é **passiva + Cifra Arcana**. A passiva revela, na varredura dos óculos táticos, só portas, objetos e passagens ocultas dentro do raio de exploração (extensão do sistema de scan já existente). A ativa **Cifra Arcana** é a que segue abaixo.
 
 ⚠️ **O líder escolheu contra a recomendação deste dossiê, e sabendo do custo:** a recomendação era o desenho de *scrying* (revelar a próxima ação do inimigo), e o alerta de que a Cifra Arcana **mexe na progressão e no gating**, tendo por isso o maior risco de efeito colateral no balanceamento, foi apresentado junto da escolha. A decisão é dele e está tomada; o que fica é a **obrigação de exercitar esse risco no balanceamento**, não de reabrir o desenho.
 

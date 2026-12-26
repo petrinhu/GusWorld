@@ -2,6 +2,8 @@
 
 > Tipo: **só batalhas** · Áreas secretas: **1** · Nível: conceito (ver `_INDEX.md`).
 >
+> **Momento no jogo (decisão do líder de 26/12/2026, 14:01):** o jogador entra nesta dungeon em busca de um mestre. No altar há um baú com um bilhete, sorteado entre cinco, e o grupo recebe de 0 a 5 créditos, também por sorteio (decisões do líder de 26/12/2026, 14:16 e 14:20). O jogador volta todo o caminho e acha o mestre do lado de fora, ao lado da dungeon, à espera do grupo. Os cinco bilhetes estão em `docs/design/mundo-topologia.md` §4 item 11.
+>
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 11 (claustro-arena; guardiões-autômatos;
 > pavimento tesselado com buffs posicionais; onda até o altar). `docs/design/mecanicas/save-por-local.md`
 > §1.2: interferência, sem save nem mini-mapa lá dentro; com a carta Gaiola de Faraday equipada ou com a
@@ -33,3 +35,5 @@ exato: produção.
 **O que conta:** a própria Ordem construiu o claustro para testar quem domina o espaço de
 combate, não só quem sobrevive a ele, reforço ambiental do tema "sagrado como programa" que
 já atravessa as duas Catedrais.
+
+**Última revisão:** 26/12/2026: momento no jogo, em busca de um mestre, com o baú do altar, um bilhete sorteado entre cinco, de 0 a 5 créditos por sorteio e o mestre à espera do lado de fora (decisões do líder de 26/12/2026, 14:01, 14:16 e 14:20).

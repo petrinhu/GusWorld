@@ -15,17 +15,17 @@ Família **Universal** · categoria **Híbrida** · especial · face ativa **Cif
 
 ## Como funciona
 
-Decisão do líder de 29/08/2026, confirmada em 26/12/2026 (`docs/design/roster-analogos/_EFEITOS-ESCOLHIDOS.md`, linha 15; `docs/design/roster-analogos/15-john-dee.md`): a carta tem passiva e ativa, e o Scrying sai da carta.
+Decisão do líder de 29/08/2026, confirmada em 26/12/2026, 14:06 e 14:20 (`docs/design/roster-analogos/_EFEITOS-ESCOLHIDOS.md`, linha 15; `docs/design/roster-analogos/15-john-dee.md`): a carta tem passiva e ativa, e o Scrying sai da carta.
 
 1. **Cifra Arcana (ativa, decidida, NÃO implementada):** decifra temporariamente um Conjuro ou carta ainda selada, bloqueada por nível ou gate, do próprio Codex, e libera o uso uma única vez fora de sequência, a troco de custo alto. O custo e o número de usos ficam para o balanceamento.
-2. **Espelho Negro (passiva de exploração, decidida, NÃO implementada):** na varredura dos óculos táticos, revela portas, objetos e passagens ocultas dentro do raio de exploração. Depende do sistema de ocultos, que ainda não existe em nenhum projeto.
+2. **Espelho Negro (passiva de exploração, decidida, NÃO implementada):** na varredura dos óculos táticos, revela só portas, objetos e passagens ocultas dentro do raio de exploração (decisão do líder de 26/12/2026, 14:20). Depende do sistema de ocultos, que ainda não existe em nenhum projeto.
 3. **Scan aprimorado (passiva de combate, implementada hoje):** enquanto a carta está equipada, a ação de Scan revela também status ativos e posição na fila do alvo. O registro de 29/08 não o menciona: fica até o líder decidir se permanece.
 
 **Divergência de código, não tratada aqui:** a implementação atual ainda aplica o buff `Scrying` (3 turnos) e revela a intenção dos inimigos (`docs/design/mecanicas/cartas-technomagik.md` §2.3, ENTREGUE). A decisão de 26/12/2026 põe a Cifra Arcana no lugar dele; o motor fica para o desenvolvimento.
 
 ## Por que é assim
 
-A Cifra Arcana faz de Dee o personagem da decifração: uma grade, uma chave, um padrão sistemático revela o oculto, não sorte nem força (`docs/design/roster-analogos/15-john-dee.md`, ângulo de ensino). A frase de aula sobre o personagem aguarda a aprovação do líder e não é redigida aqui.
+A Cifra Arcana faz de Dee o personagem da decifração: uma grade, uma chave, um padrão sistemático revela o oculto, não sorte nem força (`docs/design/roster-analogos/15-john-dee.md`, ângulo de ensino). A frase de aula, aprovada pelo líder em 26/12/2026, 14:20, é esta: "John Dee não adivinhava: decifrava. Uma grade, uma chave, e o que estava oculto aparece a quem segue o padrão." (`docs/design/roster-analogos/_EFEITOS-ESCOLHIDOS.md`, frases pedagógicas).
 
 ## Pontas soltas
 

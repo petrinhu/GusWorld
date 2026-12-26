@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Índice das 26 cartas: 25 extraídas do projeto anterior e o Bastiat
 
-**Tipo Diátaxis:** Reference (índice). **Audiência:** quem procura uma carta específica ou quer o panorama das 26. **Last-reviewed:** 23/12/2026. **Owner:** `technical-writer`, sob a tarefa de extração de conhecimento do projeto anterior (GW-01, GODS_LAWS.md deste projeto).
+**Tipo Diátaxis:** Reference (índice). **Audiência:** quem procura uma carta específica ou quer o panorama das 26. **Last-reviewed:** 26/12/2026. **Owner:** `technical-writer`, sob a tarefa de extração de conhecimento do projeto anterior (GW-01, GODS_LAWS.md deste projeto).
 
 > Este é um **índice**, não um ensaio. Uma linha por carta, com o dado (`.gw.card`) e a prosa (`.md`) apontados — nunca o conteúdo deles repetido aqui (GW-30, GW-33: um documento por assunto, e um índice não é o lugar do assunto). Formato: lista de bullets, nunca tabela com coluna de status (contrato deste projeto para tabelas fora da tabela de pendências canônica).
 
@@ -32,7 +32,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 - `tesla` — Ativa, Elétrico. Descarga em cadeia que salta e decai a cada inimigo. Uma das duas cartas com poder-base próprio, com a `maxwell`. [dado](../../../../resources/cards/tesla.gw.card) · [prosa](tesla.md)
 - `einstein` — Ativa, Cinético. Empurra a ação de um inimigo para o fim da fila da rodada; adianta um aliado no modo-benefício. [dado](../../../../resources/cards/einstein.gw.card) · [prosa](einstein.md)
 - **Quantum-Lock** (`planck`) — Passiva, Universal, dois gastos de mana/bateria (standby + disparo, números pendentes, decisão do líder, 02/09/2026, ver `_vocabulario.md` §9). Quantiza o dano em 3 degraus fixos, com chances fechadas pelo líder; média preservada. [dado](../../../../resources/cards/planck.gw.card) · [prosa](planck.md)
-- **Black-Mirror** (`dee`) — Híbrida, Universal, alvo próprio. Revela a intenção de todos os inimigos; a face de mundo ainda não tem sistema para se apoiar. [dado](../../../../resources/cards/dee.gw.card) · [prosa](dee.md)
+- **Black-Mirror** (`dee`) — Híbrida, Universal. Passiva Espelho Negro, que acha só portas, objetos e passagens ocultas, e ativa Cifra Arcana (decisão do líder de 29/08/2026, confirmada em 26/12/2026, 14:06 e 14:20); o dado ainda traz o Scrying (`TODO.md`, item `D146`). [dado](../../../../resources/cards/dee.gw.card) · [prosa](dee.md)
 - **Spectra-Wave** (`maxwell`) — Híbrida, Elétrico, Grupo. Dano de área puro, sem nenhum efeito declarativo — reusa o caminho de área do Newton. [dado](../../../../resources/cards/maxwell.gw.card) · [prosa](maxwell.md)
 - **Free-Order** (`hayek`) — Passiva, Universal, dois gastos de mana/bateria (standby + disparo, números pendentes, decisão do líder, 02/09/2026, ver `_vocabulario.md` §9). Bônus escalonado ao lado inteiro quando os aliados agem de formas diferentes na rodada; nunca pune. [dado](../../../../resources/cards/hayek.gw.card) · [prosa](hayek.md)
 - **Calc-Edge** (`mises`) — Passiva, Universal, dois gastos de mana/bateria (standby + disparo, números pendentes, decisão do líder, 02/09/2026, ver `_vocabulario.md` §9). Passiva dupla: AP extra ao dono, atraso e desconto de dano a inimigos de "comando central". [dado](../../../../resources/cards/mises.gw.card) · [prosa](mises.md)

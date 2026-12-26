@@ -5705,3 +5705,52 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 ## 2026-12-26 14:16 -0300, o altar do claustro das Catedrais
 
 - **Mestre e altar (verbatim):** "aparece um baú com um bilhete "Aguardo você do lado de fora..." [crie 5 variações - RNG] e o grupo recebe [rng 0-5] créditos". Os espaços dos mestres seguem na superfície.
+
+## 2026-12-26 14:20 -0300, bilhetes do baú, John Dee e 13 áreas
+
+- **Bilhetes (verbatim):** "1- ok, 2-acrescente "do lado de fora", 3-ok, 4-acrescente: "aguardo você do lado de fora", 5-acrescente: "aqui fora". Explico: o jogador deve retornar todo o caminho da dungeon e encontrar o personagem do lado de fora da dungeon, ao lado dela, esperando pela party." Os "..." da pergunta abreviavam a frase "Aguardo você do lado de fora.", que os cinco já traziam; no quinto, a abertura vira "Aguardo você aqui fora." (leitura do agente, a confirmar).
+- **Frase de aula do John Dee, aprovada:** "John Dee não adivinhava: decifrava. Uma grade, uma chave, e o que estava oculto aparece a quem segue o padrão."
+- **Carta do John Dee:** acha só portas, objetos e passagens ocultas (e segue dando a Cifra Arcana).
+- **Áreas:** o mapa segue com 13; o lugar do Faraday fica como área própria, a entrada da primeira dungeon, ligada aos Dutos.
+
+## 2026-12-26 14:45 -0300, forma dos mapas, vilarejos e dungeons extras
+
+- **Porte e forma (verbatim):** "Gus: médio. Eu (lider supremo): Cenários externos quadrados, dungeons retangulares, interior de construcoes quadrados. Raciocine assim."
+- **Velocidade (verbatim):** "diga a velocidade de outros jogos do estilo"
+- **Vilarejos sem área:** cada um é um mapa próprio, ligado à área que o inventário de lugares já aponta.
+- **Sete dungeons extras:** o sorteio é entre todas as áreas com superfície.
+
+## 2026-12-26 14:45 -0300, dungeon extra fora de mapa urbano
+
+- **Regra (verbatim):** "nunca dungeon extra em mapa urbano". Restringe o sorteio entre as áreas com superfície decidido antes; quais áreas contam como urbanas ainda vai ao líder.
+
+## 2026-12-26 14:48 -0300, velocidade, áreas urbanas e salas de dungeon
+
+- **Velocidade do Gus:** anda 4 e corre 7,5 casas por segundo.
+- **Áreas urbanas (sem dungeon extra):** Núcleo Metropolitano, Distritos Inferiores, Periferia, Setor Mirage, Ferrovelhos, Montadora Confluência e Dutos Infernais.
+- **Salas de dungeon de 34x21 recusadas (verbatim):** "dungeon 34x21? nao cabe nada". O tamanho segue em aberto.
+
+## 2026-12-26 14:49 -0300, salas de dungeon e sorteio das extras
+
+- **Cada sala de dungeon:** 89x55 casas, com atalhos que abrem por dentro.
+- **Sete dungeons extras:** o sorteio é entre as cinco áreas não urbanas (Zona do Silêncio, Orla Recursiva, Selve Sombria, Catedrais, Selve Profunda) e os vilarejos.
+
+## 2026-12-26 14:55 -0300, tamanhos de área, vilarejo, interior e hospital
+
+- **Áreas externas (quadradas):** 144x144 para Núcleo, Selve Profunda, Catedrais, Ferrovelhos e Selve Sombria; 89x89 para as outras.
+- **Vilarejos:** 55x55, o Pelicano Branco com 89x89. (verbatim) "55x55. A entrada da dungeon deve ficar sempre na periferia e os moradores da área devem ter falas Ao mesmo tempo induzindo entrar nele + medo por isso ninguém entrou + frase engmática sobre quem está lá dentro".
+- **Interiores:** 13x13 para casas e lojas, 21x21 por andar nos prédios grandes.
+- **Hospital:** um por área.
+
+## 2026-12-26 15:03 -0300, golpes na fonte, gasto da carta e falas do Gus
+
+- **Golpes na fonte da primeira dungeon:** depois da fala do Faraday.
+- **Carta Gaiola de Faraday (verbatim):** "tambem o tempo todo se estiver ligada".
+- **Falas do Gus na cena do chiado:** o líder quer três propostas de cada.
+
+## 2026-12-26 15:09 -0300, fala do Faraday e falas do Gus na cena do chiado, aprovadas
+
+- **Fala do Faraday:** aprovadas as nove caixas, como o Gus as ouve (um "(chiado)" por caixa; a caixa 6 com o gasto contínuo da carta ligada). Texto em gusworld-fala-faraday.md (fora do repositório), revisão 4, com a caixa 6 trocada por: "Toda proteção custa alguma coisa. Ligada, a gaiola gasta um pouquinho de bateria o tempo todo, e um tanto (chiado) mais quando você salva ou abre o mapa."
+- **Gus na porta da dungeon:** "Ei! Cadê meu refrão? Isso não é bug da playlist... é o lugar."
+- **Gus depois da fala:** "Então era meio verdade: rádio fora de sintonia pega voz de fantasma. Meio verdade não compila, é como declarar header que não existe. Preciso descobrir essa peça de um jeito melhor."
+- **Pedido (verbatim):** "frase 1, modifique: ... Meio verdade não compila, é como declarar header que não existe. Preciso descobrir essa peça de um jeito melhor."

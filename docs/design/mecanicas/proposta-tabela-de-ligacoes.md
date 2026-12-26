@@ -39,7 +39,7 @@ Toda ligação tem volta, salvo quando a coluna diz outra coisa.
 | 20 | Selve Sombria | Selve Profunda | a travessia do Pântano de Markov | aberta | sim | canon (`02-selve-sombria.md` §9; `08-selve-profunda.md` §9) |
 | 21 | Selve Profunda | Montadora Confluência | a borda da Selve Profunda | aberta | sim | canon (`21-helion-tusk.md`) |
 | 22 | Selve Profunda (coração da floresta) | Núcleo Metropolitano (debaixo da Cúpula Sterling) | as drenagens por onde o Patch-Zero fugiu da Cúpula | abre no fim da viagem, no coração da floresta | sem volta até a última luta acabar; depois, atalho permanente dos dois lados | decisão de 23/12/2026; drenagens: canon (`08-selve-profunda.md` §5) |
-| 23 | Zona do Silêncio | Dutos Infernais | a Área faraday, entre as duas | a carta do Faraday, cujo mestre fica nos Dutos | sim, como atalho | proposta; a área não tem lugar no mundo, e o lugar é do líder |
+| 23 | Zona do Silêncio | Dutos Infernais | a Área faraday, entre as duas | a carta do Faraday, cujo mestre fica nos Dutos | sim, como atalho | proposta; a área é a entrada da primeira dungeon, ligada aos Dutos (decisão do líder de 26/12/2026, 14:20); a ligação com a Zona do Silêncio segue proposta |
 
 Nenhuma ligação nova liga as Catedrais aos Dutos nem a Selve Profunda aos Dutos, ao Mirage ou à Periferia: os textos de ambiente dizem que não há passagem entre eles.
 
@@ -61,7 +61,7 @@ Os três tipos são decisão do líder de 23/12/2026, com a regra em `docs/desig
 | Selve Sombria | área aberta perigosa | floresta com fauna hostil |
 | Catedrais Neo-Sylvania | área aberta perigosa | as trilhas da mata entre as catedrais; as catedrais em uso são lugar seguro |
 | Selve Profunda | área aberta perigosa | o fim da viagem; o vilarejo do Pelicano Branco é lugar seguro |
-| Área faraday | masmorra | ela mesma é a masmorra |
+| Área faraday | em aberto, aguarda o líder | é a entrada da primeira dungeon, ligada aos Dutos (decisão do líder de 26/12/2026, 14:20) |
 
 | Interior ou lugar | Tipo |
 |---|---|
@@ -89,7 +89,7 @@ A cadeia está em `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` §3
 ## 4. O que fica para o líder
 
 1. Aprovar ou mudar cada linha marcada "proposta", e o tipo de lugar de cada área e interior.
-2. As portas a decidir: Núcleo e Mirage; a ponta da rota dos caminhões; o lugar da Área faraday.
+2. As portas a decidir: Núcleo e Mirage; a ponta da rota dos caminhões; a porta entre a Área faraday e os Dutos, que o líder ligou em 26/12/2026, 14:20.
 3. O jeito de juntar o valor do pedágio do Anel Verde, que sempre se paga (decisão do líder de 25/12/2026, entrada das 17:58).
 4. De que área é o Mercado, e se o portão sul dos Distritos passa por ele.
 5. O lugar da porta soterrada e da Subestação 7, que dois textos põem em lugares diferentes (`04-dutos-infernais.md` §9; `PLACES.md`).

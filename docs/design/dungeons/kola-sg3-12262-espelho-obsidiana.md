@@ -84,9 +84,9 @@ este documento é edição pontual de outro arquivo, fora do escopo desta fatia 
 `docs/design/mundo-topologia.md:55` orça **uma** dungeon, a própria `D27`, com uma segunda entrada
 pelos Dutos Infernais por uma porta de três estados (`docs/design/mundo-topologia.md:69`).
 Ela conta dentro do total de 21, na linha do Núcleo, e não toca o orçamento de 1 dungeon da
-Selve Profunda, que segue sendo a Kola-SG3-12262. A Área faraday especial também está dentro
-do total de 21, como uma das áreas orçadas na própria tabela
-(`docs/design/mundo-topologia.md:17,26,66`). O único precedente real de algo fora do cômputo
+Selve Profunda, que segue sendo a Kola-SG3-12262. A câmara do Faraday também está dentro
+do total de 21, no fim da primeira dungeon, a dos Dutos, e a Área faraday é a entrada dela
+(decisões do líder de 26/12/2026, 14:04 e 14:20; `docs/design/mundo-topologia.md` §2 e §4). O único precedente real de algo fora do cômputo
 das 21 é o repositório leve do mini-mapa que a filial da Montadora Confluência ganha
 (`docs/design/mundo-topologia.md:64`), explicitamente não-dungeon. Especificação completa da
 dungeon de 8 níveis e da porta: `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` (`D27`).

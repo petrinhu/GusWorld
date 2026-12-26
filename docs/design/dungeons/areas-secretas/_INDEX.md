@@ -9,25 +9,27 @@
 > da `TODO.md` repete a mesma reserva: "este item só fixa a quantidade". Esta pasta portanto
 > **não fecha posição em grade, coordenada de sala nem item exato de recompensa**; isso segue
 > deferido, porque a engine de mapa não existe. O que ela entrega é o mesmo nível de detalhe que
-> `mundo-topologia.md` §4 já usa para as 14 dungeons principais, das 21 ("só conceito": tema + gimmick +
+> `mundo-topologia.md` §4 já usa para as 13 dungeons principais, das 21 ("só conceito": tema + gimmick +
 > forma); aqui, aplicado a cada área secreta: a **pista** que a torna encontrável, o **verbo**
 > que abre ela, a **categoria** de recompensa (não o item exato) e o **beat** de storytelling
 > ambiental que ela carrega. Quando a engine de mapa e o `level-designer` de produção chegarem à
 > fase de layout fino, este documento é o ponto de partida, não o substituto dele.
 >
-> **Cross-refs:** `docs/design/mundo-topologia.md` §4 (as 21 dungeons e o conceito das 14 principais), §4.1 (a
+> **Cross-refs:** `docs/design/mundo-topologia.md` §4 (as 21 dungeons e o conceito das 13 principais), §4.1 (a
 > aritmética que gera os 34), §10 (o que fica para produção); `docs/design/mecanicas/save-por-local.md`
 > (regra de save por dungeon, relevante para o risco de cada desvio); `CHARS.md`, `PLACES.md`
 > (personagens e sub-locais citados); TODO.md item `D34`.
 
 ## Aritmética conferida contra o `mundo-topologia.md` (12/09/2026 e 26/12/2026)
 
-A tabela de tipos (`mundo-topologia.md` §4, "Tipos de dungeon") diz: tutorial 1 · puzzle puro 4 ·
-só batalhas 2 · labirinto 3 · mista 4, nas 14 dungeons principais, e as sete dungeons extras ficam
-sem tipo até o líder decidir (`mundo-topologia.md` §10, item 5): 21 dungeons ao todo. A dungeon 14,
-o labirinto dos Ferrovelhos, não tem área secreta, e as sete extras também não (decisões do líder de
-25/12/2026; `mundo-topologia.md` §4.1); por isso as 34 áreas secretas ficam todas nas 13 dungeons desta
-pasta: tutorial 1 · puzzle puro 4 · só batalhas 2 · labirinto 2 · mista 4. A dungeon do Núcleo Metropolitano
+A tabela de tipos (`mundo-topologia.md` §4, "Tipos de dungeon") diz: tutorial 1, com o fim em puzzle
+puro · puzzle puro 3 · só batalhas 2 · labirinto 3 · mista 4, nas 13 dungeons principais; as sete
+dungeons extras ficam sem tipo até o líder decidir (`mundo-topologia.md` §10, item 5), e o tipo da do
+Novo Jogo+ também fica a decidir: 21 dungeons ao todo. A dungeon 14, o labirinto dos Ferrovelhos, não
+tem área secreta, e as sete extras também não (decisões do líder de 25/12/2026; `mundo-topologia.md`
+§4.1); a do Novo Jogo+ fica fora da conta. Por isso as 34 áreas secretas ficam todas nos 13 arquivos
+desta pasta, um por dungeon ou câmara: a primeira dungeon tem dois, o do tutorial (arquivo 1) e o da
+câmara do Faraday, que fecha essa dungeon (arquivo 13; decisões do líder de 26/12/2026, 14:04 e 14:20). A dungeon do Núcleo Metropolitano
 (subsolo do Edifício Vance, `D27`) é do tipo mista e recebe a exceção nomeada em
 `mundo-topologia.md` §4.1 (uma área secreta a mais que o padrão da mista, por ser a maior das
 21 e ter duas entradas); nesta pasta ela aparece no arquivo 2, pelo lado da entrada dos Dutos
@@ -37,12 +39,13 @@ Infernais (laboratório FIR):
 |---|---|---|---|
 | labirinto | 2 | 5 | 10 |
 | labirinto (dungeon 14, Ferrovelhos, ímãs e guindastes) | 1 | 0 (decisão do líder de 25/12/2026) | 0 |
-| puzzle puro | 4 | 3 | 12 |
+| puzzle puro | 3 | 3 | 9 |
 | mista (padrão) | 3 | 2 | 6 |
 | mista (`D27`, exceção) | 1 | 3 | 3 |
 | só batalhas | 2 | 1 | 2 |
-| tutorial | 1 | 1 | 1 |
+| tutorial, com a câmara do Faraday, puzzle puro, no fim | 1 | 1 do tutorial e 3 da câmara | 4 |
 | sem tipo (as sete extras) | 7 | 0 (decisão do líder de 25/12/2026) | 0 |
+| Novo Jogo+, tipo a decidir | 1 | fora da conta | 0 |
 | **Total** | **21** | | **34** |
 
 ## A régua aplicada (por que cada área é área secreta, não sala extra)
@@ -59,7 +62,7 @@ pedem leitura de padrão/repetição; dungeon só de batalha ganha 1, e essa ún
 orientação espacial: ela é gate de maestria de combate ou risco extra, nunca puzzle de
 exploração.
 
-## Os 13 arquivos, um por dungeon
+## Os 13 arquivos, um por dungeon ou câmara
 
 | # | Arquivo | Dungeon | Tipo | Áreas | Status |
 |---|---|---|---|---|---|
@@ -75,13 +78,13 @@ exploração.
 | 10 | `10-catedrais-liturgico.md` | Catedrais #1: puzzle litúrgico | puzzle puro | 3 | fechado |
 | 11 | `11-catedrais-batalhas.md` | Catedrais #2: só batalhas | só batalhas | 1 | fechado |
 | 12 | `12-selve-profunda-kola.md` | Selve Profunda: Kola-SG3-12262 (final) | mista (clímax) | 2 | fechado |
-| 13 | `13-area-faraday.md` | Área faraday especial | puzzle puro (EM) | 3 | fechado |
+| 13 | `13-area-faraday.md` | Câmara do Faraday, no fim da primeira dungeon (a do arquivo 1); a entrada fica na Área faraday | puzzle puro (EM) | 3 | fechado |
 | | | | **Total** | **34 (32 escritas)** | |
 
 ## Estado de aprovação (05/09/2026, decisão do líder por `AskUserQuestion`; item 2 corrigido em
 12/09/2026; item 12 aprovado em 12/09/2026)
 
-**12 arquivos fechados, 1 pendente.** Os arquivos 1, 3 a 12 e 13 (12 dungeons) tiveram a
+**12 arquivos fechados, 1 pendente.** Os arquivos 1, 3 a 12 e 13 (12 arquivos) tiveram a
 granularidade de design confirmada pelo líder e seguem como estão.
 
 **O arquivo 2 (`02-dutos-laboratorio-fir.md`) está PENDENTE.** A dungeon que ele descreve é o

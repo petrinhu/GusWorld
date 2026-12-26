@@ -1,6 +1,6 @@
 # Dungeon do Subsolo do Edifício Vance: conceito e o disco de ouro (`D27`)
 
-> **Status:** CONCEITO (mesmo grão que as 14 dungeons principais, das 21, já registradas em `docs/design/mundo-topologia.md`
+> **Status:** CONCEITO (mesmo grão que as 13 dungeons principais, das 21, já registradas em `docs/design/mundo-topologia.md`
 > §4; o grão é decisão do líder de 12/07/2026: só tema + gimmick + forma; **layout fino fica para produção**,
 > com a engine de mapa existindo e o `level-designer` da vez — nenhuma das duas condições vale hoje
 > (o projeto não tem código, e a camada que desenha nasce bloqueada pelo GlintFx). Nada aqui é

@@ -37,7 +37,7 @@
 |---|---|---|---|---|
 | 13 | **von Neumann** | **B: "Construtor Universal" (passiva: Token consumido volta 1×/combate) + "Molde Fiel" (ativa: clona 1 aliado por N turnos, stats reduzidos, repete a última ação dele)** | passiva + ativa mana 5 (decisão do líder de 23/12/2026) | as 2 descobertas reais; nicho unidade-extra |
 | 14 | **Giordano Bruno** | **B: eco do próprio Gus** (ativa: invoca um "Gus de outro ramo" temporário, repete a última ação, stats reduzidos) | ativa mana 5 (decisão do líder de 23/12/2026) | evita colisão com o clone do von Neumann; imagem forte (dois Gus) |
-| 15 | **John Dee** | **B: "Espelho Negro" (passiva: revela portas, objetos e passagens ocultas na varredura, decisão de 29/08/2026) + "Cifra Arcana" (ativa: decifra temporariamente uma carta selada do Codex, uso único fora de sequência, custo alto; decisão de 29/08/2026, que substitui o "Scrying" na decisão de 26/12/2026)** | passiva + ativa, custo a balancear | desbloqueio fora de sequência, nicho novo |
+| 15 | **John Dee** | **B: "Espelho Negro" (passiva: revela só portas, objetos e passagens ocultas na varredura, decisão de 29/08/2026, confirmada pelo líder em 26/12/2026, 14:20) + "Cifra Arcana" (ativa: decifra temporariamente uma carta selada do Codex, uso único fora de sequência, custo alto; decisão de 29/08/2026, que substitui o "Scrying" na decisão de 26/12/2026)** | passiva + ativa, custo a balancear | desbloqueio fora de sequência, nicho novo |
 | 16 | **Pythagoras** | **A: "Hipotenusa"** (passiva) — quando 2 aliados atacam o mesmo alvo, golpe-bônus de potência = √(a²+b²) dos dois (maior que cada, menor que a soma). É o teorema literal | passiva, dois gastos (standby e disparo, decisão do líder de 02/09/2026; combo) | **VFX definido pelo criador:** traça uma linha vertical + uma horizontal até o inimigo, e o poder sai pela **hipotenusa** (diagonal). Barato (linhas geométricas). |
 
 ## Lote 5 (mestres 17-20, os economistas) — decidido 2026-07-12 — **20/20 COMPLETO**
@@ -100,7 +100,7 @@ A linha didática que cada carta mostra ao ser usada (desperta curiosidade sobre
 | **Decrypt-All** (Turing) | "A máquina de Turing resolve QUALQUER problema com o método certo. Nenhuma cifra resiste." |
 | **Fork** (von Neumann) | "von Neumann imaginou uma máquina que se copia sozinha. Sua jogada virou dado, e pôde ser lida outra vez." |
 | **Echo-Self** (Bruno) | "Giordano Bruno foi queimado por dizer que existem infinitos mundos. Em um deles vive outro você, e ele veio lutar ao seu lado." |
-| **Black-Mirror** (John Dee) | "John Dee consultava um espelho negro para ver o que ainda não tinha acontecido. Agora você vê o próximo golpe do inimigo." |
+| **Black-Mirror** (John Dee) | "John Dee não adivinhava: decifrava. Uma grade, uma chave, e o que estava oculto aparece a quem segue o padrão." (aprovada pelo líder em 26/12/2026, 14:20) |
 | **Hypotenuse** (Pythagoras) | "a² + b² = c². Dois golpes viraram um só, maior: a hipotenusa do triângulo que eles formaram." |
 | **Free-Order** (Hayek) | "Hayek mostrou que a melhor ordem nasce sozinha, sem um chefe mandando. Sua party rendeu mais porque cada um fez algo diferente." |
 | **Calc-Edge** (Mises) | "Sem preço real, ninguém calcula o que vale a pena (Mises). Quem obedece um comando central erra a conta. Você, não." |

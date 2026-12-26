@@ -2,7 +2,7 @@
 
 > Tipo: **puzzle puro** (EM/Faraday) · Áreas secretas: **3** · Nível: conceito (ver `_INDEX.md`).
 >
-> **Momento no jogo (decisões do líder de 26/12/2026, 13:54 e 14:04):** é o fim da primeira dungeon, a dos Dutos (`01-dutos-aparato-abertura.md`), obrigatória; não é mais dungeon à parte nem atalho contornável. A contagem de 21 fecha com o Novo Jogo+ (`docs/design/mundo-topologia.md` §4).
+> **Momento no jogo (decisões do líder de 26/12/2026, 13:54 e 14:04):** esta câmara é o fim da primeira dungeon, a dos Dutos (`01-dutos-aparato-abertura.md`), que é obrigatória, e todo jogador ganha ali a carta da gaiola, na abertura. A Área faraday segue área própria do mapa, a entrada dessa dungeon, ligada aos Dutos (decisão do líder de 26/12/2026, 14:20). A dungeon conta uma vez nas 21, na linha dos Dutos (`docs/design/mundo-topologia.md` §4).
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 13 (câmara blindada; dentro da gaiola o
 > scan/HUD "cega", sinal morto; o Gus resolve às escuras, por dedução pura; guarda carta/item-chave;
@@ -18,10 +18,10 @@
 
 ## Por que 3, e por que jogam justamente com o scan desligado
 
-Verbo: dedução pura, sem HUD, sem scan; a única dungeon do jogo em que a tecnologia do jogador
+Verbo: dedução pura, sem HUD, sem scan; a única câmara do jogo em que a tecnologia do jogador
 não ajuda. As 3 áreas secretas exploram essa ausência ao pé da letra: cada uma é encontrável
-justamente PORQUE o scan está desligado, não apesar disso, o oposto de toda outra dungeon do
-jogo, coerente com o peso 3 de puzzle puro e com a identidade única desta área.
+justamente PORQUE o scan está desligado, não apesar disso, o oposto de todo outro lugar do
+jogo, coerente com o peso 3 de puzzle puro e com a identidade única desta câmara.
 
 ## Área secreta A: O oco que só se ouve chegando perto
 
@@ -80,4 +80,4 @@ exato: produção.
 descobrir isso é confiar no raciocínio próprio até o ponto de testá-lo contra o espaço de novo,
 sem apoio de tecnologia nenhuma.
 
-**Última revisão:** 26/12/2026: fundida no fim da primeira dungeon, a dos Dutos, obrigatória (decisão do líder de 26/12/2026, 14:04); sai a vaga a decidir na contagem de 21, que fecha com o Novo Jogo+.
+**Última revisão:** 26/12/2026, 14:20: a Área faraday segue área própria, a entrada da primeira dungeon, ligada aos Dutos, e esta câmara fecha essa dungeon (decisões do líder de 26/12/2026, 14:04 e 14:20). Revisão anterior: 26/12/2026: fundida no fim da primeira dungeon, a dos Dutos, obrigatória (decisão do líder de 26/12/2026, 14:04); sai a vaga a decidir na contagem de 21, que fecha com o Novo Jogo+.
