@@ -5366,3 +5366,27 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **O que é "antigo" no cordão do Dante:** resposta no Retorno, neste jogo.
 - **Vilarejo que não lembra de ter se mudado:** respondido neste jogo, no ritual.
 - **Força antiga (verbatim):** "Nome agora, mas quem diz o nome é interrompido no meio da fala por [evento] e para de falar quando diz: Se chama [nome], o motivo é... [acontece o evento e ele não fala mais]"
+
+## 2026-12-25 22:32 -0300, frases de pista e jeitos dos Mestres
+
+- **Como o morador "viu" o Mestre:** o boato acerta o lugar e erra a pessoa (vulto ou luz perto da porta).
+- **Pista da área:** qualquer morador; o lugar e a porta, só o morador da área.
+- **Jeito da pessoa (verbatim):** "foi um exemplo para você usar e criar as falas"
+- **Lista de jeitos (verbatim):** "aprovar temporariamente ele e os demais, mas pesquise na internet e traga novamente. Os que nao encontrar, deixe as suas frases". Os 13 primeiros foram aprovados um a um; de Giordano Bruno em diante, aprovação temporária até a pesquisa.
+
+## 2026-12-25 22:35 -0300, força antiga e área cifrada
+
+- **Evento que corta a fala sobre a força antiga:** um ataque. O nome sai de 3 propostas a apresentar.
+- **Área cifrada (verbatim):** "nao quero ler no firefox, quero aqui! Quantas vezes eu vou dizer que você deve acessar a parte cifrada? Isso está atrapalhando o processo do jogo, você sempre esquece. A área cifrada é para observador externos, nós somos equipe de devs, não tem segredos do jogo para nós! Como garantir que você vai parar essa fobia de acessar o cifrado?"
+
+## 2026-12-25 22:39 -0300, eremita e trava da área cifrada
+
+- **Eremita:** "o terceiro", sem nome (opção 1). (verbatim) "Mas o objeto que ele dá é aleatorio numa lista. lembro que ele não dá apenas objeto raro, pode ser item ou objeto de venda"
+- **Pistas da origem:** já na V1, cada uma com momento; só a resposta fica para o Novo Jogo +.
+- **Trava no projeto:** criar, recusando o lançamento de agente sem a ordem de ler a área cifrada e lembrando a sessão principal a cada mensagem.
+
+## 2026-12-25 22:44 -0300, moeda do eremita, janela de itens, Bento diante do eremita e nomes na Ordem
+
+- **Moeda (verbatim):** "Token-Radio. Tem de abrir dois espaços na janela de itens: creditos e tokens-radio. Já discutimos a janela de itens? Lembro de ter algo no deprecado (nao esqueca da area cifrada)."
+- **Bento no grupo diante do eremita:** reconhece e cala, devolvendo o sinal da Ordem.
+- **Registro sobre o sobrevivente sênior (verbatim, primeira parte):** "Nome comum e nome na ordem." O restante da resposta está registrado na área cifrada.
