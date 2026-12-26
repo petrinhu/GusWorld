@@ -3,7 +3,7 @@ SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
 SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 
-# Volt-Leech (`volta`)
+# Suga-Volt (`volta`), Volt-Leech em inglês
 
 **Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 11/10/2026. **Owner:** `technical-writer`; mecânica de recurso fechada por decisão do líder (dado herdado do projeto anterior via GW-01 está revogado, ver abaixo).
 
@@ -44,4 +44,4 @@ Duas consequências da especificação numérica, registradas e **não resolvida
 - ⚠️ **MARCADO PARA O LÍDER, NÃO RESOLVIDO AQUI:** o princípio canônico de `cartas-hardware-pirataria-energia.md` §3 exige responder, ao planejar cada carta, **"o que muda se ela for original × pirata × homebrew?"** — essa resposta **não existe em lugar nenhum** para o Volta. Não inventada aqui.
 - ⚠️ **ACHADO ADICIONAL, MESMA CATEGORIA, TAMBÉM NÃO RESOLVIDO:** o mesmo §3 exige responder, para toda carta, uma segunda pergunta — **"o que muda se a bateria estiver nova × degradada?"** — e essa resposta também não foi encontrada em lugar nenhum para o Volta. Marcado junto, sem inventar resposta.
 - `resources/cards/volta.gw.card` usa `trigger: OnCast`, `percent: 21` (ver topo deste documento). O split 55/45 (conversão à party × perda em calor) e a escolha cronometrada por dificuldade seguem sem campo próprio no schema.
-- A chave `CARD_EXEC_VOLTA_NAME` resolve para **"Volt-Leech"** em `resources/translations/pt_br.md` — sem mudança.
+- A chave `CARD_EXEC_VOLTA_NAME` resolve para **"Volt-Leech"** em `resources/translations/pt_br.md` — o nome em português é "Suga-Volt" (ordem do líder de 26/12/2026; `pt_br.md:936` já trocado); em inglês, "Volt-Leech" (`en_intl.md`).

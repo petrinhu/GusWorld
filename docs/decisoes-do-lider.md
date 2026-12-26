@@ -5435,3 +5435,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 
 - **Gatilhos (verbatim):** "opcao um, menos os lugares que não pode". Antes da luta, depois da vitória, ao sair e ao entrar numa área nova, sempre onde o lugar permite salvar.
 - **Espaços (verbatim):** "um auto e 6 manuais, todos dentro do mesmo binário de save com nome, extensao e as protecoes ja discutidas".
+
+## 2026-12-26 00:48 -0300, janela de itens: saldo oculto, SSD, livros, Diário e mercado negro
+
+- **Saldo de tokens-rádio:** escondido até o jogador descobrir as cartas piratas.
+- **Peso do SSD (verbatim):** "SSD nvme é só uma placa! Quase nao pesa nada".
+- **Livros e Diário (verbatim):** "Opcao 1. E o diário é ebook, que grava no ssd. Na tela do jogo, é tela lcd que sobrepoe a tela de jogo (que fica em pausa). E, na tela, um livro desenhado, detalhado, bonito (depois peça para eu gerar a tela e o \"livro\", ou se puder, tudo num prompt unico) que tem as páginas para tocar e virar pra frente ou trás (sem animação)."
+- **Mercado negro:** cobra em tokens-rádio.

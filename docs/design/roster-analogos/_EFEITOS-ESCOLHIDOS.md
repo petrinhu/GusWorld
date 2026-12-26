@@ -60,7 +60,7 @@ Estilo: curto, techno-científico, evoca o feito real (o criador deu "Grav-Wave"
 | 1 | Faraday | **EM-Shield** |
 | 2 | Maxwell | **Spectra-Wave** |
 | 3 | Tesla | **Coil-Arc** |
-| 4 | Volta | **Volt-Leech** |
+| 4 | Volta | **Suga-Volt** (Volt-Leech em inglês) |
 | 5 | Einstein | **Time-Dilate** |
 | 6 | Newton | **Force-Law** |
 | 7 | Planck | **Quantum-Lock** |
@@ -89,7 +89,7 @@ A linha didática que cada carta mostra ao ser usada (desperta curiosidade sobre
 | **EM-Shield** (Faraday) | "Dentro de uma gaiola de metal, nenhum pulso entra nem sai. Faraday provou em 1836: você está blindado." |
 | **Spectra-Wave** (Maxwell) | "Maxwell mostrou que luz, eletricidade e magnetismo são a MESMA onda. Por isso a luz também ataca." |
 | **Coil-Arc** (Tesla) | "O arco de Tesla salta de inimigo em inimigo, mais fraco a cada salto. Ele sonhava em enviar energia sem fios." |
-| **Volt-Leech** (Volta) | "Você drenou energia, mas só parte virou mana e HP. O resto escapou como calor: nenhuma pilha é perfeita (2ª lei da termodinâmica)." |
+| **Suga-Volt** (Volta, Volt-Leech em inglês) | "Você drenou energia, mas só parte virou mana e HP. O resto escapou como calor: nenhuma pilha é perfeita (2ª lei da termodinâmica)." |
 | **Time-Dilate** (Einstein) | "Einstein descobriu que o tempo é relativo. Do seu referencial, o inimigo passou a se mover em câmera lenta." |
 | **Force-Law** (Newton) | "Toda ação tem uma reação igual e oposta (Newton). O golpe que acerta você também volta pra quem o deu." |
 | **Quantum-Lock** (Planck) | "A energia não vem em qualquer quantidade, só em pacotes fixos. Planck descobriu isso, e por isso seu dano agora cai em degraus certos." |

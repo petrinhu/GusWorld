@@ -20,7 +20,7 @@ Volta relatou os resultados à Royal Society de Londres (carta publicada em 1800
 - **Tece na timeline:** Era 2, sem tocar datas/eventos canônicos; o legado dele (o princípio da pilha) é o alicerce técnico que o presente herda, do mesmo jeito que a Gaiola de Faraday herda o campo.
 - **Verdade enterrada (endgame):** como os demais análogos, Volta é um eco convergente do arquétipo "domador de carga estática" que recorre pela multiplicação do Transbordamento (ver `cosmologia-origem-deep.md`).
 
-## 3. A CARTA "Volt-Leech"
+## 3. A CARTA "Suga-Volt" (Volt-Leech em inglês)
 
 Carta-chave BÁSICA (obtida relativamente cedo, cluster eletromagnetismo/energia), domínio eletromag, ligada à contribuição real de armazenar e liberar carga sob demanda. **A especificação está fechada e vive em `docs/design/mecanicas/cartas/volta.md`**: dreno de 21% da energia do alvo por uso, 55% convertido à party com escolha cronometrada entre mana e vida, piso de ativação 6 e consumo da carga inteira. Nenhuma mecânica se decide neste documento.
 

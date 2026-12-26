@@ -933,7 +933,7 @@ Raiz Curativa
 ### Cartas especiais dos mestres (executor techMagic; alcunha do efeito, valor provisorio)
 
 ## CARD_EXEC_VOLTA_NAME
-Volt-Leech
+Suga-Volt
 
 ## CARD_EXEC_NEWTON_NAME
 Force-Law
