@@ -5487,3 +5487,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Emissor do Tesla (verbatim):** "É o único na prática, pois na primeira Dungeon ele gastam todas as baterias dando golpes na fonte de interferência para conseguir quebrar a estrutura, algo que se mostra pouco eficaz e perigoso."
 - **Categoria "Implantes" (verbatim):** "Módulos weareables conectados por fio ou sem fio por [escolhemos o nome da tecnologia já, inspirada em blue tooth]". O nome da tecnologia está em aberto.
 - **Falas do Gus com "pulso" (verbatim):** "Deixar".
+
+## 2026-12-26 08:23 -0300, fusões das pistas, pink-thumb, Tavus-Drive e eremita
+
+- **Plantar e pagar em 144:** aceitas as 11 fusões propostas (verbatim: "Aceito as 11"); nenhuma pista se perde.
+- **Tecnologia sem fio dos módulos (verbatim):** "procure no projeto antigo, se não encontrar, fica pink-thumb". Procurado nos arquivos e no histórico do projeto antigo, sem nome: fica "pink-thumb".
+- **Tavus-Drive (verbatim):** "Opcao 2. São bastante modulares. Mas o do Gus é bastante modificado em hardware e software". É nome de tipo.
+- **Eremita sem token-rádio (verbatim):** "Pede todas as vezes. Se não tiver, ele diz que volte depois quando puder pagar."
