@@ -5,30 +5,30 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Black-Mirror (`dee`)
 
-**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 23/12/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
+**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 26/12/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
 
 Dado completo em [`resources/cards/dee.gw.card`](../../../../resources/cards/dee.gw.card).
 
 ## Ficha rápida
 
-Família **Universal** · categoria **Híbrida** · especial · mana 5 (decisão do líder de 23/12/2026) · alvo **próprio conjurador** · 1×/batalha (face ativa) · face passiva com dois gastos de mana/bateria (standby + disparo, números pendentes; decisão do líder, 03/09/2026, ver `cartas-hardware-pirataria-energia.md` §5).
+Família **Universal** · categoria **Híbrida** · especial · face ativa **Cifra Arcana** (custo alto, número a balancear) · face passiva **Espelho Negro**, com dois gastos de mana/bateria (standby + disparo, números pendentes; decisão do líder, 03/09/2026, ver `cartas-hardware-pirataria-energia.md` §5).
 
 ## Como funciona
 
-A carta tem **três** faces, mas só uma tem programa de combate implementado:
+Decisão do líder de 29/08/2026, confirmada em 26/12/2026 (`docs/design/roster-analogos/_EFEITOS-ESCOLHIDOS.md`, linha 15; `docs/design/roster-analogos/15-john-dee.md`): a carta tem passiva e ativa, e o Scrying sai da carta.
 
-1. **Scrying (ativa, implementada):** aplica o buff `Scrying` no próprio conjurador (3 turnos) e revela, sem gastar sorteio, a intenção prevista de cada inimigo vivo. Enquanto **qualquer** aliado vivo portar o buff, a intenção é revelada de novo a cada fronteira de rodada — não é preciso jogar a carta de novo.
-2. **Scan aprimorado (passiva, implementada):** enquanto a carta está equipada, a ação de Scan do jogo passa a revelar também status ativos e posição na fila do alvo escaneado, além do que já revelava.
-3. **Espelho Negro (fora de combate, NÃO implementada):** a face de mundo original — revelar baús e passagens ocultas na exploração — fica como registro posse-only, porque o sistema de "ocultos no overworld" ainda não existe em nenhum projeto.
+1. **Cifra Arcana (ativa, decidida, NÃO implementada):** decifra temporariamente um Conjuro ou carta ainda selada, bloqueada por nível ou gate, do próprio Codex, e libera o uso uma única vez fora de sequência, a troco de custo alto. O custo e o número de usos ficam para o balanceamento.
+2. **Espelho Negro (passiva de exploração, decidida, NÃO implementada):** na varredura dos óculos táticos, revela portas, objetos e passagens ocultas dentro do raio de exploração. Depende do sistema de ocultos, que ainda não existe em nenhum projeto.
+3. **Scan aprimorado (passiva de combate, implementada hoje):** enquanto a carta está equipada, a ação de Scan revela também status ativos e posição na fila do alvo. O registro de 29/08 não o menciona: fica até o líder decidir se permanece.
 
-Contra um inimigo de comportamento caótico (um "boss" cujo padrão é deliberadamente imprevisível), a Scrying **não fura essa proteção**: devolve ruído em vez do dado real, tanto no dump quanto no Scan aprimorado.
+**Divergência de código, não tratada aqui:** a implementação atual ainda aplica o buff `Scrying` (3 turnos) e revela a intenção dos inimigos (`docs/design/mecanicas/cartas-technomagik.md` §2.3, ENTREGUE). A decisão de 26/12/2026 põe a Cifra Arcana no lugar dele; o motor fica para o desenvolvimento.
 
 ## Por que é assim
 
-O nome vem do ocultista histórico: "John Dee consultava um espelho negro para ver o que ainda não tinha acontecido. Agora você vê o próximo golpe do inimigo" (`_EFEITOS-ESCOLHIDOS.md`). A decisão de manter o comportamento caótico opaco (`_EFEITOS-ESCOLHIDOS.md` AMB-07, D2) não é tratada como uma limitação da carta: é telegraph **honesto** de um sistema que é, por definição, imprevisível — "a Scrying não é um trunfo genérico, é telegraph honesto, e telegraph honesto de um sistema caótico é ruído por definição". A escolha de revelar só dados que **já existem** no modelo (status, posição na fila, intenção prevista) e nunca inventar um atributo oculto novo foi restrição explícita do criador.
+A Cifra Arcana faz de Dee o personagem da decifração: uma grade, uma chave, um padrão sistemático revela o oculto, não sorte nem força (`docs/design/roster-analogos/15-john-dee.md`, ângulo de ensino). A frase de aula sobre o personagem aguarda a aprovação do líder e não é redigida aqui.
 
 ## Pontas soltas
 
-- A face de mundo "Espelho Negro" está sem sistema para se apoiar — não é corte de escopo, é dependência de um sistema (ocultos no overworld) que ainda não existe em lugar nenhum.
-- A duração do Scrying (3 turnos) é um número **fechado pelo líder**, não `//PLAYTEST`-livre — mesma categoria dos números do Planck.
+- O Espelho Negro está sem sistema para se apoiar: não é corte de escopo, é dependência de um sistema (ocultos no overworld) que ainda não existe em lugar nenhum.
+- O custo da Cifra Arcana (número e unidade) não está fixado pelo registro de 29/08; fica para o balanceamento, e o risco de furar a progressão está registrado em `docs/design/roster-analogos/15-john-dee.md`.
 - A chave `CARD_EXEC_DEE_NAME` resolve para **"Black-Mirror"**.

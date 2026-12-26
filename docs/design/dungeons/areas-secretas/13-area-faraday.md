@@ -2,13 +2,13 @@
 
 > Tipo: **puzzle puro** (EM/Faraday) · Áreas secretas: **3** · Nível: conceito (ver `_INDEX.md`).
 >
-> **Momento no jogo (decisão do líder de 26/12/2026, 13:54):** é a primeira dungeon do jogo. A dungeon-segredo do Faraday e a primeira dungeon são a mesma; a contagem de 21 (`docs/design/mundo-topologia.md` §4) fica com uma vaga a decidir pelo líder.
+> **Momento no jogo (decisões do líder de 26/12/2026, 13:54 e 14:04):** é o fim da primeira dungeon, a dos Dutos (`01-dutos-aparato-abertura.md`), obrigatória; não é mais dungeon à parte nem atalho contornável. A contagem de 21 fecha com o Novo Jogo+ (`docs/design/mundo-topologia.md` §4).
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 13 (câmara blindada; dentro da gaiola o
 > scan/HUD "cega", sinal morto; o Gus resolve às escuras, por dedução pura; guarda carta/item-chave;
 > nota de resolução acrescentada em 12/09/2026 nomeia o mecanismo da fechadura/porta principal
-> citado na Área secreta C abaixo — **espiral de Ulam**, decisão do líder), `mundo-topologia.md` §2 (esta é, ela mesma,
-> a dungeon-segredo do mundo, camada distinta das áreas secretas internas aqui descritas), `mundo-topologia.md` §9 (o
+> citado na Área secreta C abaixo — **espiral de Ulam**, decisão do líder), `mundo-topologia.md` §2 (esta câmara fecha
+> a primeira dungeon, a dos Dutos, camada distinta das áreas secretas internas aqui descritas), `mundo-topologia.md` §9 (o
 > item-chave Faraday/Tesla como chave de mundo). `docs/design/mecanicas/save-por-local.md`
 > §1.2: interferência, sem save nem mini-mapa lá dentro; com a carta Gaiola de Faraday equipada ou com a
 > fonte da interferência destruída, há save e mini-mapa (§2). Se a Gaiola equipada devolve os dois também
@@ -80,4 +80,4 @@ exato: produção.
 descobrir isso é confiar no raciocínio próprio até o ponto de testá-lo contra o espaço de novo,
 sem apoio de tecnologia nenhuma.
 
-**Última revisão:** 26/12/2026: momento no jogo, primeira dungeon do jogo, a mesma que a dungeon-segredo do Faraday (decisão do líder de 26/12/2026, 13:54); a vaga a decidir na contagem de 21 fica com o líder.
+**Última revisão:** 26/12/2026: fundida no fim da primeira dungeon, a dos Dutos, obrigatória (decisão do líder de 26/12/2026, 14:04); sai a vaga a decidir na contagem de 21, que fecha com o Novo Jogo+.

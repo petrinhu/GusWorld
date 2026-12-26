@@ -2,7 +2,7 @@
 
 > Tipo: **puzzle puro** (engrenagem litúrgica) · Áreas secretas: **3** · Nível: conceito (ver `_INDEX.md`).
 >
-> **Momento no jogo (decisão do líder de 26/12/2026, 13:54):** o jogador entra nesta dungeon para buscar o Bento. A entrada dele no grupo não está escrita aqui, pelo mesmo motivo das cordas (`docs/design/dungeons/catedrais-cordas-emaranhadas.md`); a conciliar pelo líder.
+> **Momento no jogo (decisão do líder de 26/12/2026, 13:54):** o jogador entra nesta dungeon para buscar o Bento. Ele entra ao fim da luta contra o Patch-Zero nas Catedrais, à qual as cordas levam (decisão do líder de 26/12/2026, 14:04; `docs/design/dungeons/catedrais-cordas-emaranhadas.md`).
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 10 (vertical: nave + campanário;
 > engrenagens/carrilhões sincronizados; a sequência abre a cripta). Sub-local canônico
@@ -70,4 +70,4 @@ Conteúdo exato: produção.
 **O que conta:** a Ordem Recursiva já escondeu algo aqui antes do jogador chegar: a diferença de
 idade da pedra é a assinatura de um segredo institucional, não um acidente de construção.
 
-**Última revisão:** 26/12/2026: momento no jogo, para buscar o Bento (decisão do líder de 26/12/2026, 13:54); a entrada no grupo fica a conciliar com o arco do Bento.
+**Última revisão:** 26/12/2026: momento no jogo, para buscar o Bento (decisão do líder de 26/12/2026, 13:54); ele entra ao fim da luta contra o Patch-Zero (decisão do líder de 26/12/2026, 14:04).

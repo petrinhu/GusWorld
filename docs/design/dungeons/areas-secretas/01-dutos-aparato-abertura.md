@@ -9,6 +9,7 @@
 > dungeon; destruir a fonte exige o Emissor do Tesla, que chega no Ato 2, porque sem ele a party gasta todas as baterias golpeando a fonte, o que se mostra pouco eficaz e perigoso (decisão do líder de 26/12/2026, 08:14)).
 > Companion: **Cauã "Volt"**, recrutado nesta mesma dungeon (`CHARS.md`). Nos níveis de cima dos
 > Dutos, um pilar menor da mesma obra do "Pilar Era 1 (canal esculpido)" (`PLACES.md`), cujo pilar grande, no quinto nível, fica para depois (decisão do líder de 23/12/2026).
+> **Fusão (decisão do líder de 26/12/2026, 14:04):** esta é a primeira dungeon do jogo, obrigatória, e a área faraday (`13-area-faraday.md`) fecha o fim dela: a câmara da gaiola é a última parte desta dungeon, e a carta da gaiola sai dali.
 
 ## Por que só 1, e por que ela é a mais gentil de todas
 
@@ -43,3 +44,5 @@ o caráter de baixo risco/baixo custo do tutorial. Conteúdo exato: produção.
 FIR e antes de Cauã: a marca da Era 1 estava ali desde sempre, escondida atrás de um cano que
 ninguém precisava seguir. É a primeira vez que o jogo mostra, em vez de dizer, que o mundo tem
 camadas mais velhas do que a crise atual.
+
+**Última revisão:** 26/12/2026: fusão com a área faraday no fim da dungeon, primeira do jogo e obrigatória (decisão do líder de 26/12/2026, 14:04).

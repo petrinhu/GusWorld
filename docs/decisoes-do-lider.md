@@ -5701,3 +5701,7 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 ## 2026-12-26 14:07 -0300, o canon é o lore do jogo
 
 - **Textos dos mestres que discordam (verbatim):** "canon é lore do jogo, mande mensagem ao livro pelo bus para mudar depois os textos dele". As propostas antigas não ganham aviso no topo.
+
+## 2026-12-26 14:16 -0300, o altar do claustro das Catedrais
+
+- **Mestre e altar (verbatim):** "aparece um baú com um bilhete "Aguardo você do lado de fora..." [crie 5 variações - RNG] e o grupo recebe [rng 0-5] créditos". Os espaços dos mestres seguem na superfície.

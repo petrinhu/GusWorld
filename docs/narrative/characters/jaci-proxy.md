@@ -42,7 +42,7 @@
 | **Recusa** | Hesita aceitar ajuda de fora ("Gus é de cidade, não conhece Selve"). A hesitação é procedimento herdado, não desconfiança pessoal: forasteiro passa por calibração antes de operar substrato local. Com o Gus aprovado pela avó, ela aceita rápido. |
 | **Mentor** | Anciã Mariana aprova Gus ("ele respeita o substrato"). Jaci cede. |
 | **Prova** | Jaci + Gus na Orla Recursiva colhendo sementes-relíquia. Boss-encontro [[patch-zero]] canal 3 (proposta filosófica: "eu paro o surto se você me deixar passar pelo vilarejo"). Jaci recusa horrorizada. |
-| **Retorno do arco** | Jaci junta-se à party. Conjuros novos: **Antídoto Sintético** + **Bio-Sutura Rápida**. Antídoto pra surto sintetizado; vilarejo salvo. Patch-Zero escapou pra zona profunda. |
+| **Retorno do arco** | Jaci junta-se à party ao fim da luta contra o Patch-Zero na Orla Recursiva, à qual o jardim leva (decisão do líder de 26/12/2026, 14:04). Conjuros novos: **Antídoto Sintético** + **Bio-Sutura Rápida**. Antídoto pra surto sintetizado; vilarejo salvo. Patch-Zero escapou pra zona profunda. |
 
 ---
 
@@ -120,4 +120,4 @@ Jaci nota algo errado nas folhas de uma planta-índice (planta que ela monitora 
 
 ---
 
-**Última revisão:** 2026-12-26: momento no jogo, o jogador entra na dungeon do Jardim, na Selve Sombria, para buscar a Jaci (decisão do líder de 26/12/2026, 13:54); a entrada no grupo não está escrita aqui, porque o arco da Jaci (Ketsu, combate contra o Patch-Zero) diverge da decisão, a conciliar pelo líder. Revisão anterior: 2026-12-24: quantas sementes-relíquia voltam depende do final, nenhuma no Bronze, ~60% na Prata e todas no Ouro, e no Bronze as recuperadas na missão se perdem no desfecho, pelas decisões do líder de 24/12/2026 sobre as sementes (Mini-quest pós-recrutamento). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-26: momento no jogo, o jogador entra na dungeon do Jardim, na Selve Sombria, para buscar a Jaci (decisão do líder de 26/12/2026, 13:54); ela entra ao fim da luta contra o Patch-Zero na Orla Recursiva, à qual o jardim leva (decisão do líder de 26/12/2026, 14:04). Revisão anterior: 2026-12-24: quantas sementes-relíquia voltam depende do final, nenhuma no Bronze, ~60% na Prata e todas no Ouro, e no Bronze as recuperadas na missão se perdem no desfecho, pelas decisões do líder de 24/12/2026 sobre as sementes (Mini-quest pós-recrutamento). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).

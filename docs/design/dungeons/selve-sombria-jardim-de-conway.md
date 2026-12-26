@@ -1,6 +1,6 @@
 # Puzzle do Jardim (Selve Sombria)
 
-> **Momento no jogo (decisão do líder de 26/12/2026, 13:54):** o jogador entra nesta dungeon para buscar a Jaci. A entrada dela no grupo não está escrita aqui: o arco da Jaci (`docs/narrative/arco-principal.md`, Arco Jaci, Ketsu) diz que ela se junta no combate contra o Patch-Zero, e a decisão diz que é atravessar o jardim; a conciliar pelo líder.
+> **Momento no jogo (decisão do líder de 26/12/2026, 13:54):** o jogador entra nesta dungeon para buscar a Jaci. Ela entra ao fim da luta contra o Patch-Zero na Orla Recursiva, à qual o jardim leva (decisão do líder de 26/12/2026, 14:04; o arco da Jaci, `docs/narrative/arco-principal.md`, Ketsu, já a põe nessa luta).
 >
 > **Status:** CONCEITO (mesmo grão que as demais dungeons registradas em
 > `docs/design/mundo-topologia.md` §4: tema, gimmick e forma; layout sala a sala fica para
@@ -160,4 +160,4 @@ encontro novo; o laço completo é área cifrada.
 - Redação em prosa da cena (o que a party vê e diz ao entrar no jardim, se algo é dito) fica para
   `narrative-writer`, só depois de aprovação deste conceito.
 
-**Última revisão:** 26/12/2026: momento no jogo, para buscar a Jaci (decisão do líder de 26/12/2026, 13:54); a entrada no grupo fica a conciliar com o arco da Jaci.
+**Última revisão:** 26/12/2026: momento no jogo, para buscar a Jaci (decisão do líder de 26/12/2026, 13:54); ela entra ao fim da luta contra o Patch-Zero na Orla Recursiva, à qual o jardim leva (decisão do líder de 26/12/2026, 14:04).
