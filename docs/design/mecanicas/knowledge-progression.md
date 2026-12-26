@@ -95,7 +95,7 @@ A tabela acima é a fonte-de-verdade para os testes de balance (F2-D.1) e para o
 ## 6. O Diário de Campo (Bestiário leve) — ponte Eixo A↔B
 
 O Diário JÁ existe como sistema narrativo (diary/, 8 docs canônicos Bloco H) e como UI (diary/ui-spec.md:
-caderno layer 1 + texto limpo layer 2). Esta spec só fixa a regra de **quando a entry aparece e cresce**,
+livro desenhado na tela LCD layer 1 + texto limpo layer 2). Esta spec só fixa a regra de **quando a entry aparece e cresce**,
 alinhada à curva §5, e confirma o tom (Pillar 4).
 
 - **Trigger de abertura:** stub aparece **após o 1º combate** com o tipo (não após Scan), conforme
@@ -163,3 +163,7 @@ ambos tipo Cinético / fraqueza Elétrica (Cauã é o DPS natural).
 | DA-2 | Scan sem derrota conta como kill? | **Não conta (0)** — kill = ciclo completo em combate; KnowledgeKills permanece int |
 | DA-3 | Estágios de documentação do Diário por tier | **5 estágios de documentação, igual para toda espécie** (entries-fichas-bestiary.md §5); **resolvido em 05/09/2026:** a profundidade não varia por tier, só a capacidade de cada espécie alcançar os 5 estágios varia, ver §6 |
 | DA-4 | Tom do Diário | **Híbrido** — stats técnicos sempre; lore/origem só na última página, voz analítica de Gus (Pillar 4) |
+
+---
+
+**Última revisão:** 26/12/2026: a UI do Diário é o livro desenhado na tela LCD, layer 1, mais o texto limpo, layer 2 (§6), pela decisão do líder de 26/12/2026 sobre o Diário, ebook do Gus numa tela LCD sobre a tela de jogo em pausa (`docs/decisoes-do-lider.md`, linha 5443).

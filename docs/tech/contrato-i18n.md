@@ -437,7 +437,7 @@ natural da fonte, e todo texto fica nesse tamanho base ou no dobro dele, nunca m
 | Carta | título na faixa, apelido menor na linha de tipo | letras da faixa, da linha de tipo e da caixa de efeito |
 | Fala e narração (`warm`, `terminal`) | só avança por comando | letras por linha e linhas por caixa |
 | Botão, rótulo e dica | nada | letras |
-| Diário e telas da família caderno | fonte própria | tudo: a fonte do caderno ainda não foi escolhida, e, se não tiver largura fixa, o limite vira medida em vez de conta |
+| Diário e telas da família caderno | fonte própria | tudo: a fonte dessa família ainda não foi escolhida, e, se não tiver largura fixa, o limite vira medida em vez de conta |
 
 ### 8.3 A conta na fonte do aparelho
 
@@ -555,3 +555,7 @@ para os itens abaixo, a resposta for sim:
 placeholder/plural/gênero — decisão do líder em 01/09/2026, registrada no §6.2. Idiomas futuros
 (§2.1), nome interno (§4.4), limite de caixa com idioma falso, tamanho base da letra e caracteres
 (§8) — decisões do líder de 23/12/2026.
+
+---
+
+**Última revisão:** 26/12/2026: na tabela de caixas, a linha do Diário e das telas da família caderno cita a fonte da família (§8.2), pela decisão do líder de 26/12/2026 sobre o Diário, ebook do Gus aberto numa tela LCD como um livro desenhado.

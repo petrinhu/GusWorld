@@ -10,7 +10,7 @@
 
 ## Princípio do Diário
 
-O Diário do Gus é o **veículo tangível da Knowledge Progression** (Pillar 1 / sistema-âncora) e, ao mesmo tempo, **extensão diegética do prodígio analítico de 11 anos** (Pillar 4). Não é wiki abstrata flutuando fora do mundo: é caderno físico que Gus carrega, escreve à mão (cursiva infantil de 11 anos), cola adesivo, dobra ponta, mancha de café-de-neurônio do pai. Toda página que aparece dentro dele responde a uma cena vivida, um item recolhido, um inimigo derrotado, ou uma anomalia observada na Selve.
+O Diário do Gus é o **veículo tangível da Knowledge Progression** (Pillar 1 / sistema-âncora) e, ao mesmo tempo, **extensão diegética do prodígio analítico de 11 anos** (Pillar 4). Não é wiki abstrata flutuando fora do mundo: é o **ebook** do Gus, gravado no SSD, que ele escreve à mão (cursiva infantil de 11 anos). No jogo, o Diário aparece numa **tela LCD que se sobrepõe à tela de jogo**, que fica em pausa, e na tela há um **livro desenhado**, com as páginas para tocar e virar para a frente ou para trás, sem animação (decisão do líder de 26/12/2026, `docs/decisoes-do-lider.md`, linha 5443; [[ui-spec]] §1). Em aberto, aguarda o líder: se o livro desenhado mostra o adesivo que Gus cola, a ponta que ele dobra e a mancha de café-de-neurônio do pai ([[ui-spec]] §1.1). Toda página que aparece dentro dele responde a uma cena vivida, um item recolhido, um inimigo derrotado, ou uma anomalia observada na Selve.
 
 Funcionalmente, o Diário traduz "mostre, não conte" para interface: **lore não vira monólogo expositivo; vira página descobrível**. Bestiário cresce por kill repetido (Knowledge Progression). Cartas de carta cresceram por uso (Pillar 1, mestria por uso). Documentos in-world (ver [[in-world-docs]]) entram como pickup. Fichas de personagens se atualizam quando Gus aprende algo novo sobre o companion. Mapas se preenchem com exploração. Timeline cresce automatica conforme beats canônicos passam. **O número exato de Knowledge fica no HUD principal (técnico); o Diário é a versão narrativa do mesmo dado** (entries parciais com texto borrado e esboços incompletos = baixa Knowledge; entries cristalinas = alta).
 
@@ -23,7 +23,7 @@ Tudo o que está aqui amarra direto a Pillar 1 (Lógica vence força, Knowledge 
 | # | Doc | Linha descritiva |
 |---|---|---|
 | 1 | [[_INDEX]] (este) | Princípio, decisões macro, cross-refs. |
-| 2 | [[ui-spec]] | UI/UX do Diário in-game: caderno diegético, 4 abas, wireframes ASCII, interação, popup HUD, estados de Knowledge, acessibilidade, save, plataforma. |
+| 2 | [[ui-spec]] | UI/UX do Diário in-game: livro desenhado na tela LCD, 4 abas, wireframes ASCII, interação, popup HUD, estados de Knowledge, acessibilidade, save, plataforma. |
 | 3 | [[entries-manuscrito-glossario]] | Tipo 1: entries autobiográficas de Gus (manuscrito cursivo) + glossário técnico (C-Arcane, Asmódico, Óxido, Pythia, Tavus-Drive, etc.). |
 | 4 | [[entries-docs-descobriveis]] | Tipo 2: pickup catalog dos 15 documentos in-world ([[in-world-docs]]) com metadata de descoberta, gates, função no Diário. |
 | 5 | [[entries-fichas-bestiary]] | Tipo 3: fichas dos 6 companions + Sterling + Patch-Zero + bestiary (inimigos comuns/raros/bosses) com Knowledge gating progressivo. |
@@ -38,8 +38,8 @@ Tudo o que está aqui amarra direto a Pillar 1 (Lógica vence força, Knowledge 
 1. **Escopo:** pasta modular `docs/narrative/diary/` com 8 docs (este + ui-spec + 4 entries + knowledge-gates + foreshadow-links).
 2. **Tipos de entry:** 4 categorias canônicas: (a) manuscrito + glossário, (b) docs descobríveis, (c) fichas de personagem + bestiary, (d) mapas + timeline.
 3. **Knowledge Progression, modelo híbrido:** score numérico **visível em HUD principal** (técnico, calculado); Diário é **manifestação narrativa** do mesmo score (entries não exibem número exato; mostram estado: parcial / completo / com cross-links). Player olha HUD para saber "quanto"; abre Diário para entender "o quê".
-4. **Visual, híbrido caderno diegético:**
-   - **Layer 1 (frame):** caderno físico estilizado. Capa rabiscada, etiqueta escolar riscada, adesivos, dobra de canto, manchas de café-de-neurônio, fita adesiva consertando lombada, abas físicas separando categorias, sticky notes coloridos como atalhos.
+4. **Visual, híbrido livro desenhado na tela LCD:**
+   - **Layer 1 (frame):** a tela LCD que se sobrepõe à tela de jogo, em pausa, e nela o livro desenhado, com abas separando categorias e sticky notes coloridos como atalhos; as páginas se tocam e viram para a frente ou para trás, sem animação (decisão do líder de 26/12/2026, `docs/decisoes-do-lider.md`, linha 5443). Em aberto, aguarda o líder ([[ui-spec]] §1.1): se o livro leva capa rabiscada, etiqueta escolar riscada, adesivos, dobra de canto, manchas de café-de-neurônio e fita adesiva consertando lombada.
    - **Layer 2 (conteúdo):** fonte clara legível dentro das páginas. Cursiva de Gus aparece em margens (anotações curtas) e cabeçalhos. Justificativa: imersão visual + acessibilidade de leitura.
 5. **Trigger, misto contextual:**
    - **Manuscrito:** auto-gera pós-cenas chave (beats Kishōtenketsu, mortes off-screen, primeiros encontros emocionais); player tem insight opcional pra forçar entrada de reflexão extra.
@@ -66,8 +66,8 @@ Tudo o que está aqui amarra direto a Pillar 1 (Lógica vence força, Knowledge 
 | [[tradicoes-cultura]] | 9 tradições → entries de glossário cultural quando Gus participa. |
 | `characters/gus.md` + `characters/*.md` | Voice (cursiva 11 anos), wounds dos companions, memórias formativas. |
 | [[sinopse]] | Base imutável; Diário nunca contradiz. |
-| `Resources/gusworld/_INDEX.md` | Specs visuais canônicas: caderno usa paleta caderno-papel-envelhecido + acento do Gus (laranja `#FF6B1A` em sticky notes-âncora). |
-| `art/style-guide.md` | Paleta restrita; Diário respeita pillars visuais (silhueta caderno reconhecível em 3s; sticky notes funcionam em daltonismo via forma + posição além de cor). |
+| `Resources/gusworld/_INDEX.md` | Specs visuais canônicas: o livro desenhado usa a paleta de papel envelhecido + acento do Gus (laranja `#FF6B1A` em sticky notes-âncora). |
+| `art/style-guide.md` | Paleta restrita; Diário respeita pillars visuais (silhueta do livro reconhecível em 3s; sticky notes funcionam em daltonismo via forma + posição além de cor). |
 
 ---
 
@@ -78,7 +78,7 @@ Tudo o que está aqui amarra direto a Pillar 1 (Lógica vence força, Knowledge 
 - **Diário é safe space narrativo.** Mesmo quando o jogo escurece (arco Dante, Polis-Vermelha, ato 3), abrir o Diário **não disponibiliza nem jumpscare nem horror direto**. Patch-Zero **invade** o Diário em momentos específicos (4-canais, ver [[lore-bible]] §8.3 canal 1). Quando invade, é evento, não ambient.
 - **Pillar 4 obrigatório:** zero linguagem profana, zero "droga"/"merda". Quando Gus quer expressar frustração: tecnicismo ("isso aqui é um vazamento de memória emocional") ou metáfora científica.
 - **Acessibilidade:** layer 2 (texto limpo) tem fonte ajustável + opção de substituir cursiva da layer 1 por bloco-letra. WCAG AA mínimo. Detalhes em `ui-spec.md` §8.
-- **Performance:** caderno é sprite atlas único; entries renderizam texto on-demand. Save serializa apenas IDs de entries destravadas + estado de leitura. Envelope binário selado e versionado `save_version: 1` (alinhado com decisão Fase 1).
+- **Performance:** a tela LCD e o livro desenhado são um sprite atlas único ([[ui-spec]] §9.1); entries renderizam texto on-demand. Save serializa apenas IDs de entries destravadas + estado de leitura. Envelope binário selado e versionado `save_version: 1` (alinhado com decisão Fase 1).
 
 ---
 
@@ -109,4 +109,4 @@ Tudo o que está aqui amarra direto a Pillar 1 (Lógica vence força, Knowledge 
 
 ---
 
-**Última revisão:** 2026-05-16. Canônico Bloco H. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-26. O Diário é o ebook do Gus, gravado no SSD, numa tela LCD sobre a tela de jogo em pausa, com um livro desenhado de páginas para tocar e virar sem animação (Princípio do Diário; quick-ref, doc 2; decisão macro 4; cross-refs de visual; nota de performance), pela decisão do líder de 26/12/2026; o adesivo, a ponta dobrada, a mancha de café-de-neurônio, a capa, a etiqueta e a fita ficam em aberto, aguardando o líder. Revisão anterior: 2026-05-16. Canônico Bloco H. Atualizações exigem aprovação do criador supremo.

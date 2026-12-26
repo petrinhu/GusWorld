@@ -12,13 +12,13 @@
 
 ## Princípio
 
-Os **Mapas** são as páginas mais visuais do Diário. Gus desenha à mão: topologia geral em traço pesado de caneta nanquim infantil cuidada, pins coloridos coladinhos (sticky pins de cor canônica do caderno: azul-frio para visitado, cinza para conhecido-não-visitado, laranja `#FF6B1A` para sticky-notes-âncora, "?" rabiscado a lápis quando Knowledge alta destrava landmark oculto que ele intuiu mas não confirmou). Em margem cursiva: "fonte Engrenagem-Mestra → tique exato → Era 1"; anotações de quem está cruzando dados sensoriais com hipótese técnica. O mapa é simultaneamente memória e ferramenta de inferência.
+Os **Mapas** são as páginas mais visuais do Diário. Gus desenha à mão: topologia geral em traço pesado de caneta nanquim infantil cuidada, pins coloridos coladinhos (sticky pins de cor canônica do livro: azul-frio para visitado, cinza para conhecido-não-visitado, laranja `#FF6B1A` para sticky-notes-âncora, "?" rabiscado a lápis quando Knowledge alta destrava landmark oculto que ele intuiu mas não confirmou). Em margem cursiva: "fonte Engrenagem-Mestra → tique exato → Era 1"; anotações de quem está cruzando dados sensoriais com hipótese técnica. O mapa é simultaneamente memória e ferramenta de inferência.
 
 A **Timeline** é a página mais retrospectiva. Cresce sozinha. Gus não precisa anotar manualmente; o sistema do Diário (em diegese: a "Pilha do próprio Gus" rodando atrás dos Óculos + Matriz) cruza fichas, docs descobríveis, manuscrito autobiográfico, dialogue com NPCs lore-importantes, e auto-gera entries datadas. **Datas in-world**, calendário canônico Era 2 herdado por convenção ([[lore-bible]] §11.2; [[tradicoes-cultura]] §3 §4 §5): 12 meses de 30-31 dias, ano 0 = presente do jogo, ano negativo = passado. Gus aceita o calendário herdado (não tenta refazer; isso seria perda de tempo de prodígio que respeita substrato; Pillar 2 aplicado a convenção).
 
 Cada entry timeline tem: ano, evento (1 frase técnica), trigger no jogo (quando Gus aprende), Knowledge contribuída (qual ficha/doc/manuscrito plantou a linha), cross-ref a entry visual (mapa associado, se houver). Knowledge baixa = entries esparsas com lacunas explícitas ("?" entre ~-1100 e ~-700, Era 1 mal conhecida). Knowledge alta = densificação progressiva; padrões emergem (cooperativas familiares destruídas em sequência -19 → -13 → -8 = canibalismo Sterling visível como padrão, não como acidentes isolados).
 
-A regra **mostre, não conte** vale duplamente aqui: os mapas mostram cidades inteiras antes de qualquer NPC falar; a timeline mostra padrão histórico antes de qualquer ficha verbalizar. Player infere causa e efeito olhando o caderno do Gus. Quando ele entende, o Diário já entendeu, porque os dados já estavam lá, esperando o cruzamento.
+A regra **mostre, não conte** vale duplamente aqui: os mapas mostram cidades inteiras antes de qualquer NPC falar; a timeline mostra padrão histórico antes de qualquer ficha verbalizar. Player infere causa e efeito olhando o Diário do Gus. Quando ele entende, o Diário já entendeu, porque os dados já estavam lá, esperando o cruzamento.
 
 ---
 
@@ -278,7 +278,7 @@ Cada mapa segue padrão fixo:
 
 ### Mapa 6: Periferia Industrial
 
-> *Visual:* traçado mais sujo (Gus aplicou intencionalmente menos cuidado; Periferia é áspera; o caderno reflete). Quintal Penkin desenhado em detalhe (foreshadow plant denso). Oficina Alencar com porta lateral marcada. Antena no telhado da casa Penkin desenhada com cabo descendo até a oficina lateral leste (Gus traçou o cabo em uma sessão tarde após ler doc; sticky-note depois conecta).
+> *Visual:* traçado mais sujo (Gus aplicou intencionalmente menos cuidado; Periferia é áspera; o Diário reflete). Quintal Penkin desenhado em detalhe (foreshadow plant denso). Oficina Alencar com porta lateral marcada. Antena no telhado da casa Penkin desenhada com cabo descendo até a oficina lateral leste (Gus traçou o cabo em uma sessão tarde após ler doc; sticky-note depois conecta).
 
 **Topologia.** Quebrada em ruas estreitas + becos. Era 2 (oficinas independentes) + Era 3 (FIR vassalo presença). Sem grid.
 
@@ -681,4 +681,4 @@ Cada wound canônico de companion = entry timeline + entry de ficha ([[entries-f
 
 ---
 
-**Última revisão:** 2026-12-25: na entrada 70, o hook é texto na tela escura, sem dono declarado, pela decisão do líder de 25/12/2026 sobre o terceiro gancho; na entrada 16, o Dia do Tomo em 13 de março, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo; na entrada 42, a causa real do surto de -8 se revela no nível Ouro de Knowledge, que não é o final, e, na entrada 63, o alarme do Dante dispara três recrutamentos depois da entrada dele ou no fim do último arco do Ato 2, o que vier primeiro, pela aceitação antecipada do líder de 25/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H Tipo 4. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-26: os pins têm a cor canônica do livro desenhado, e o player infere olhando o Diário do Gus (Princípio), que reflete o traçado da Periferia (Mapa 6), pela decisão do líder de 26/12/2026 sobre o Diário. Revisão anterior: 2026-12-25: na entrada 70, o hook é texto na tela escura, sem dono declarado, pela decisão do líder de 25/12/2026 sobre o terceiro gancho; na entrada 16, o Dia do Tomo em 13 de março, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo; na entrada 42, a causa real do surto de -8 se revela no nível Ouro de Knowledge, que não é o final, e, na entrada 63, o alarme do Dante dispara três recrutamentos depois da entrada dele ou no fim do último arco do Ato 2, o que vier primeiro, pela aceitação antecipada do líder de 25/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H Tipo 4. Atualizações exigem aprovação do criador supremo.

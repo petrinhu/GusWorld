@@ -93,7 +93,7 @@
 | jogo salvo | save | o substantivo; nunca "save" no português (decidido); o verbo é "salvar" |
 | salvamento automático | autosave | nunca "autosave" no português (decidido) |
 | perfil | profile | perfil de jogador |
-| Diário | diary | o caderno do Gus |
+| Diário | diary | o ebook do Gus, aberto numa tela LCD como um livro desenhado |
 | legendas dos sons | captions | "descrição de áudio" (*audio description*) é outra coisa, a narração para quem não vê |
 | tremor da tela | screen shake | |
 | rastro de movimento | motion blur | |
@@ -158,4 +158,4 @@ Na tela-base de 1920x1080, o tamanho base da letra é o dobro do tamanho natural
 
 ---
 
-**Última revisão:** 2026-12-23: guia, glossário e tabela de nomes da primeira missão aprovados pelo líder como estão, e tamanho base da letra no dobro do natural na tela-base de 1920x1080 (§6), pelas decisões do líder de 23/12/2026.
+**Última revisão:** 2026-12-26: a nota do Diário no glossário, o ebook do Gus aberto numa tela LCD como um livro desenhado (§4), pela decisão do líder de 26/12/2026 sobre o Diário. Revisão anterior: 2026-12-23: guia, glossário e tabela de nomes da primeira missão aprovados pelo líder como estão, e tamanho base da letra no dobro do natural na tela-base de 1920x1080 (§6), pelas decisões do líder de 23/12/2026.

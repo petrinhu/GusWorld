@@ -2,7 +2,7 @@
 
 > **Status:** Canônico (Bloco H, doc 1 de 2 de catálogo de entries). Revisão 1 (2026-05-16).
 >
-> **Escopo:** catálogo de entries do Diário do Gus que pertencem a duas categorias: (a) **Manuscrito Gus**, texto de 1ª pessoa do protagonista, página datada de caderno escolar; (b) **Glossário in-universe**, verbete de termo do mundo, expandido em três níveis conforme Knowledge Progression.
+> **Escopo:** catálogo de entries do Diário do Gus que pertencem a duas categorias: (a) **Manuscrito Gus**, texto de 1ª pessoa do protagonista, página datada do Diário; (b) **Glossário in-universe**, verbete de termo do mundo, expandido em três níveis conforme Knowledge Progression.
 >
 > **Trigger:**
 > - **Manuscrito:** auto-gera após cenas-chave (beats narrativos canônicos + sub-beats Ki-Sho-Ten-Ketsu) **e** opcional via "insight" ativado pelo player (botão dedicado, gasta 1 ciclo de jogo, abre página em branco que Gus preenche se há observação pendente).
@@ -14,7 +14,12 @@
 
 ## Princípio de voz (Manuscrito)
 
-O Manuscrito é escrito **pelo Gus, com a mão dele**. Caderno escolar barato, capa de papelão duro, espiral de arame nas bordas que enferruja em zona úmida. Caneta esferográfica azul, exceto entries pós-acidente que o player notar (algumas em lápis, outras em caneta vermelha quando Gus sublinhou re-leitura). Letra cursiva de criança de 11 anos: legível, mas com loops abertos demais, "t" cortado por traço curto, "y" e "g" descem demais. Margens estreitas; Gus escreve até a borda; quando acaba o espaço da página, vira pra trás e continua nas margens.
+O Manuscrito é escrito **pelo Gus, com a mão dele**, no Diário, o ebook do Gus gravado no SSD, que aparece numa tela LCD sobre a tela de jogo em pausa como um livro desenhado, de páginas para tocar e virar sem animação (decisão do líder de 26/12/2026, `docs/decisoes-do-lider.md`, linha 5443; [[ui-spec]] §1). Letra cursiva de criança de 11 anos: legível, mas com loops abertos demais, "t" cortado por traço curto, "y" e "g" descem demais. Margens estreitas; Gus escreve até a borda; quando acaba o espaço da página, vira pra trás e continua nas margens.
+
+**Em aberto, aguarda o líder** (a aparência do livro, [[ui-spec]] §1.1): se as páginas do livro desenhado levam a aparência e a tinta abaixo.
+
+- **Aparência:** caderno escolar barato, capa de papelão duro, espiral de arame nas bordas que enferruja em zona úmida.
+- **Tinta:** caneta esferográfica azul, exceto entries pós-acidente que o player notar (algumas em lápis, outras em caneta vermelha quando Gus sublinhou re-leitura).
 
 A voz é a do prodígio que ainda é criança. Vocabulário é misto deliberadamente: ele escreve "input calórico" e duas linhas depois escreve "achei bonito o galho da árvore". Não filtra um pelo outro. Sintaxe declarativa curta (Pillar 4 / `characters/gus.md`: "frases curtas declarativas"), com pausas marcadas em ponto final mais do que vírgula. Quando ele observa, ele observa pequeno (uma folha, um número, um som). Quando ele deduz, ele deduz grande (um sistema inteiro a partir da folha). A surpresa do texto é a oscilação: parece tópico de exercício escolar, vira engenharia reversa, volta pra anotação que a mãe gostou do café. Não escreve como adulto (sem auto-reflexão psicológica articulada; Gus não sabe nomear o que sente; mostra). Não escreve como criança limitada (lógica formal, vocabulário técnico aplicado, hipótese testável). Escreve como Gus.
 
@@ -24,7 +29,7 @@ A voz é a do prodígio que ainda é criança. Vocabulário é misto deliberadam
 
 ## Catálogo de Manuscrito (38 entries)
 
-Distribuição por ato + arco companion. ID formato `MG-###` sequencial. Cada entry: trigger (cena/beat de [[arco-principal]] ou sub-beat), título de página do caderno, resumo do conteúdo, contribuição para Knowledge (categoria + +X arbitrário), cross-ref para [[foreshadowing]] quando plant ou payoff.
+Distribuição por ato + arco companion. ID formato `MG-###` sequencial. Cada entry: trigger (cena/beat de [[arco-principal]] ou sub-beat), título de página do Diário, resumo do conteúdo, contribuição para Knowledge (categoria + +X arbitrário), cross-ref para [[foreshadowing]] quando plant ou payoff.
 
 ### Ato 1: Setup
 
@@ -62,7 +67,7 @@ Distribuição por ato + arco companion. ID formato `MG-###` sequencial. Cada en
 | **MG-015** | Bento entrega diário Atelaiá Chevalier (sub-beat Sho) | "Atelaiá viu o que escolheu falar. Em -80. Eu não tô vendo coisa nova." | Transcreve trecho fragmento 1 do doc 3 ("eu vi a coisa olhar. não tinha olhos. olhou"). Anota: "ela não foi a primeira. eu não vou ser o último." Em letra menor, no canto: "13 mestres. 4 sobreviveram. Bento sobreviveu aos 7. quero perguntar mas não pergunto." Pillar 4. | +3 Lore-Era1, +2 Lore-Patch-Zero, +1 Lore-Companion-Bento | [[in-world-docs]] doc 3, [[foreshadowing]] F055 + F070, [[characters/bento-requiem|bento-requiem]] |
 | **MG-016** | Pátio do Cronômetro-Hilário (vinheta ambient) | "Pátio sem som. Cronômetro parado às 14:37. Não pergunto." | Entry curta, 4 linhas. Descreve o pátio. Cronômetro de bolso quebrado. Placa de latão. Gus anota o horário (14:37) mas não comenta por quê. Bento não disse nada. Gus não perguntou. Última linha em branco. | +1 Lore-Companion-Bento | [[foreshadowing]] F070, [[environments/03-catedrais-neo-sylvania|03-catedrais]] |
 | **MG-017** | Leitura do tratado anônimo (doc 10, biblioteca pública) | "Selar, não erradicar." | Frase isolada no topo da página, sublinhada três vezes. Embaixo: "ela morreu pobre porque ninguém leu." (citação Velhusto se Knowledge alta). Em letra menor: "vai ser pillar 2 até o final. é pillar 2 antes de mim ter nascido. é pillar 2 antes do meu bisavô ter nascido." | +3 Lore-Era2, +2 Lore-Patch-Zero | [[in-world-docs]] doc 10, [[foreshadowing]] F056 + F064 (linhagem) |
-| **MG-018** | Climax arco Bento: expedição catedral perdida | "Aldebrando Chevalier deixou um diário. Sterling matou ele." | Bento abriu o diário do pai em frente ao Gus. Não leu junto; leu sozinho a 3 metros de distância. Gus não pergunta. Anota: "o pai dele descobriu interferência precoce em -0.5. duas semanas depois morreu na Vigília da Catedral Menor de Atelaiá. registro oficial diz 'queda em ruína'. ninguém usa aspas em queda em ruína. Velhusto usou." Sterling agora tem nome funcional no caderno: "destruidor de pais". | +3 Lore-Era3 (Sterling), +2 Lore-Companion-Bento | [[foreshadowing]] F072, [[lore-bible]] §13 (linha -0.5) |
+| **MG-018** | Climax arco Bento: expedição catedral perdida | "Aldebrando Chevalier deixou um diário. Sterling matou ele." | Bento abriu o diário do pai em frente ao Gus. Não leu junto; leu sozinho a 3 metros de distância. Gus não pergunta. Anota: "o pai dele descobriu interferência precoce em -0.5. duas semanas depois morreu na Vigília da Catedral Menor de Atelaiá. registro oficial diz 'queda em ruína'. ninguém usa aspas em queda em ruína. Velhusto usou." Sterling agora tem nome funcional no Diário: "destruidor de pais". | +3 Lore-Era3 (Sterling), +2 Lore-Companion-Bento | [[foreshadowing]] F072, [[lore-bible]] §13 (linha -0.5) |
 
 ### Ato 2: Arco Linda (Zona do Silêncio)
 
@@ -108,7 +113,7 @@ Distribuição por ato + arco companion. ID formato `MG-###` sequencial. Cada en
 
 ## Amostras de prosa Manuscrito (7 entries integrais)
 
-As entries abaixo aparecem **inteiras** no Diário do Gus quando triggeradas. Player relê quando quiser. Visual: caderno diegético (capa de papelão, espiral, letra cursiva 11 anos), texto limpo embaixo para acessibilidade (Pillar 4; `accessibility-specialist` mandate).
+As entries abaixo aparecem **inteiras** no Diário do Gus quando triggeradas. Player relê quando quiser. Visual: livro desenhado na tela LCD, com letra cursiva 11 anos e texto limpo embaixo para acessibilidade (Pillar 4; `accessibility-specialist` mandate); a capa de papelão e a espiral ficam em aberto, aguardando o líder (§Princípio de voz; [[ui-spec]] §1.1).
 
 ### MG-001: "Dia 1 do mês do Compilador"
 
@@ -327,7 +332,7 @@ Cada termo tem **três níveis de definição**, destravados conforme Knowledge 
 
 | Termo | N1 | N2 | N3 | Trigger N1 |
 |---|---|---|---|---|
-| **Tavus-Drive** | "o aparelho do pulso do Gus" | "executor pessoal de tokens; implante de pulso esquerdo; aceita 3 slots simultâneos" | "vértice executor do triângulo Pillar 3 (óculos ↔ matriz ↔ tavus); presente do aniversário de 9 anos (memória formativa); compatível com C-Arcane nativo, com Pythia via adaptador, incompatível com Asmódico (Bento usa engrenagem). [[characters/gus|gus]] §Memória 9 anos." | 1º conjuro lançado |
+| **Tavus-Drive** | "o aparelho do pulso do Gus" | "executor pessoal de tokens; mini computador vestível no antebraço esquerdo; aceita 3 slots simultâneos" | "vértice executor do triângulo Pillar 3 (óculos ↔ matriz ↔ tavus); presente do aniversário de 9 anos (memória formativa); compatível com C-Arcane nativo, com Pythia via adaptador, incompatível com Asmódico (Bento usa engrenagem). [[characters/gus|gus]] §Memória 9 anos." | 1º conjuro lançado |
 | **Óculos Tático** | "óculos de visão técnica do Gus" | "óculos cyan com HUD integrado; varredura ambient; lê bioluminescência como log" | "vértice varredura do triângulo Pillar 3; foco curto, scan ativo de Selve; falha (estática) em zonas Patch-Zero; vetor canon de leitura ambient. [[lore-bible]] §6.2." | Cena abertura Gus |
 | **Matriz Ortodôntica** | "o aparelho de dente do Gus" | "aparelho bio-integrado; antena amplificadora UHF/VHF; alcance de Tavus-Drive" | "vértice amplificador do triângulo Pillar 3; bandas UHF/VHF; manutenção é vetor crítico do plant Dante (rootkit instalado durante manutenção, [[foreshadowing]] F001-F013); orgulho técnico não esconde. [[lore-bible]] §7.10." | 1ª menção visual |
 
@@ -448,4 +453,4 @@ Cada termo tem **três níveis de definição**, destravados conforme Knowledge 
 
 ---
 
-**Última revisão:** 2026-12-25: o verbete Dia do Tomo e o gatilho dele em 13 de março, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo; o gatilho da página MG-004 é o fim do Ato 2, pela aceitação antecipada do líder de 25/12/2026; o conteúdo da página fica como está. Revisão anterior: 2026-05-16. Canônico (Bloco H, doc 1 de 2). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-26: o Manuscrito escrito no Diário, o ebook do Gus gravado no SSD, que aparece numa tela LCD sobre a tela de jogo em pausa como um livro desenhado de páginas para tocar e virar sem animação (Escopo; Princípio de voz; Catálogo de Manuscrito; MG-018; Amostras de prosa), pela decisão do líder de 26/12/2026, com a aparência e a tinta das páginas em aberto, aguardando o líder (Princípio de voz); o Tavus-Drive como mini computador vestível no antebraço esquerdo (Glossário, Hardware Gus), pela decisão do líder de 26/12/2026 sobre os gadgets. Revisão anterior: 2026-12-25: o verbete Dia do Tomo e o gatilho dele em 13 de março, pela decisão do líder de 25/12/2026 sobre o Dia do Tomo; o gatilho da página MG-004 é o fim do Ato 2, pela aceitação antecipada do líder de 25/12/2026; o conteúdo da página fica como está. Revisão anterior: 2026-05-16. Canônico (Bloco H, doc 1 de 2). Atualizações exigem aprovação do criador supremo.

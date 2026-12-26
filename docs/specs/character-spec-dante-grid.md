@@ -11,7 +11,7 @@
 - **Rosto:** expressão neutra e focada, manchas de fuligem/graxa.
 - **Indumentária:** macacão industrial amarelo-escuro (padrão de segurança), manchado de graxa.
 - **Acessórios-assinatura:** mão esquerda com implantes modulares (dedos com ponteiras metálicas intercambiáveis, micro-ferro de solda com emissão térmica laranja na ponta) + óculos de solda na testa.
-- **Role mecânico:** Suporte Logístico / Fortificação — coberturas temporárias, reparo de implantes (incluindo o aparelho ortodôntico do Gus), torres metralhadoras automatizadas de curto alcance.
+- **Role mecânico:** Suporte Logístico / Fortificação — coberturas temporárias, reparo de implantes e dos gadgets do Gus (incluindo o aparelho ortodôntico), torres metralhadoras automatizadas de curto alcance.
 - **Vinculação ao setting:** Periferia Industrial (Distrito dos Ferrovelhos).
 - **Arco narrativo CRÍTICO — TRAIDOR canônico:** aliado funcional até o clímax; Renfield-like submetido a Sterling Locke. Único com permissão de root físico nos dispositivos do Gus — instala rootkit gradualmente durante "manutenções" da Matriz Ortodôntica e óculos táticos. Toda telemetria de Gus espelhada pra mainframe Sterling.
 - **Foreshadow visual (arco híbrido):** ao longo do jogo, expressão facial fica progressivamente mais fria; manchas de graxa migram pra mãos mais limpas (recebe upgrade Sterling); óculos de solda na testa ganham reflexo cyber-corporativo sutil no late game. **Este arco de mudança gradual de sprite é traço de identidade narrativa — precisa ser preservado seja qual for a spec 2D final.**
@@ -24,4 +24,8 @@
 - Nº de desenhos e direções de sprite: o número de desenhos por papel segue a escada enxuta de `docs/design/mecanicas/animation-plan.md` (decisão do líder de 23/12/2026); as direções são as quatro cardeais, cada uma desenhada, sem espelhar (GW-26).
 - Prompt PixelLab: não definido.
 - **Importante:** como representar o foreshadow visual progressivo (variantes de sprite ao longo do arco) em pixel-art — pendente, mas não pode ser perdido no pivô.
+
+---
+
+**Última revisão:** 26/12/2026: o reparo do Dante cobre implantes e os gadgets do Gus, com o aparelho ortodôntico entre eles, e nada no Gus é implantado (Traços de identidade, Role mecânico), pela decisão do líder de 26/12/2026 sobre os gadgets (`docs/decisoes-do-lider.md`, linha 5457).
 

@@ -283,7 +283,7 @@ Gus não consegue copiar Locke Core. Não tem implante cortical. Não tem rede m
 ### Por que Gus não copia
 
 - Implante cortical não é tecnologia repetível em curto prazo (engenharia corporativa exclusiva).
-- Gus tem 11 anos; pillar 4 rejeita implantes pesados em criança.
+- Gus tem 11 anos; pillar 4 rejeita implantes pesados em criança, e nada no Gus é implantado: tudo o que ele usa é vestível e foi criado por ele (decisão do líder de 26/12/2026, `docs/decisoes-do-lider.md`, linha 5457).
 - **Filosoficamente:** copiar Locke Core seria ceder à filosofia DRE. Gus vence preservando o paradigma C-Arcane.
 
 ---
@@ -386,4 +386,4 @@ Sterling fica lá, sentado, enquanto a party luta contra o Patch-Zero; quando o 
 
 ---
 
-**Última revisão:** 2026-12-25. No confronto com a Iara, a fala é a versão longa, pela decisão do líder de 25/12/2026 sobre a fala do vilão para a Iara (Pulled quotes). Revisão anterior: 2026-12-24. O bilhete com que ele declara o Gus alvo pessoal no começo do Ato 2, assinado só com o selo da Sterling Corp, pelas decisões do líder de 24/12/2026 sobre a declaração do vilão e o bilhete (Presença constante). Revisão anterior: 2026-12-23. A luta do Sterling como a primeira das duas lutas da Cúpula, a restauração revelada como obra do Patch-Zero e a última luta contra o Patch-Zero, pelas decisões do líder de 23/12/2026. Canônico. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-26. Nada no Gus é implantado, e tudo o que ele usa é vestível e foi criado por ele (Por que Gus não copia), pela decisão do líder de 26/12/2026 sobre os gadgets. Revisão anterior: 2026-12-25. No confronto com a Iara, a fala é a versão longa, pela decisão do líder de 25/12/2026 sobre a fala do vilão para a Iara (Pulled quotes). Revisão anterior: 2026-12-24. O bilhete com que ele declara o Gus alvo pessoal no começo do Ato 2, assinado só com o selo da Sterling Corp, pelas decisões do líder de 24/12/2026 sobre a declaração do vilão e o bilhete (Presença constante). Revisão anterior: 2026-12-23. A luta do Sterling como a primeira das duas lutas da Cúpula, a restauração revelada como obra do Patch-Zero e a última luta contra o Patch-Zero, pelas decisões do líder de 23/12/2026. Canônico. Atualizações exigem aprovação do criador supremo.
