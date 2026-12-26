@@ -88,6 +88,8 @@ QTE; real-time twitch; HP-sponge boss; dano inflacionado por level; "spam habili
 
 **Frase-âncora:** Toda habilidade do Gus passa por **Óculos Táticos** (input/scan), **Matriz Ortodôntica** (range/amplificação) ou **Tavus-Drive** (executor). Mecânica nova encaixa no triângulo ou justifica exceção explícita.
 
+**O hardware no corpo do Gus (decisões do líder de 26/12/2026):** tudo o que ele usa é vestível e foi criado por ele, e nada é implantado; o único fixo é o aparelho dentário, a Matriz Ortodôntica. O Tavus-Drive é um mini computador no antebraço esquerdo, montado sobre uma placa Lemon-Gama, e precisa de módulos para funcionar; a lanterna é um deles. A antena no lado esquerdo da cabeça também é dele.
+
 ### Mecânicas que servem
 
 - **Upgrades plugados em um dos três vértices**.
@@ -293,7 +295,9 @@ D híbrido (P3 / narrative):
 - **Anti-pillars são checklist de rejeição** em design review.
 - **Sistemas-âncora** ganham doc próprio assim que entrarem em produção; este aqui é o índice de referência.
 
-**Última revisão:** 25/12/2026: a morte do Dante em cena e sem discurso, com o cordão entregue uma vez só, junto da quinta fala (Temas dark), pela decisão do líder de 25/12/2026 sobre a morte do Dante; a Selve Profunda é o fim da viagem, sem dono, e a arena da Jaci é a Selve Sombria (Pillar 5, "Os 8 settings"), pela decisão do líder de 25/12/2026 sobre a arena da Jaci.
+**Última revisão:** 26/12/2026: o hardware do Gus é todo vestível e criado por ele, nada é implantado e só o aparelho dentário é fixo; o Tavus-Drive é um mini computador no antebraço esquerdo, sobre a placa Lemon-Gama e com módulos, a lanterna entre eles, e a antena no lado esquerdo da cabeça também é dele (Pillar 3), pelas decisões do líder de 26/12/2026 sobre os gadgets.
+
+**Revisão anterior:** 25/12/2026: a morte do Dante em cena e sem discurso, com o cordão entregue uma vez só, junto da quinta fala (Temas dark), pela decisão do líder de 25/12/2026 sobre a morte do Dante; a Selve Profunda é o fim da viagem, sem dono, e a arena da Jaci é a Selve Sombria (Pillar 5, "Os 8 settings"), pela decisão do líder de 25/12/2026 sobre a arena da Jaci.
 
 **Revisão anterior:** 24/12/2026: a dificuldade escolhida ao criar o save, que o jogador pode baixar e nunca subir e que no save Hardcore não muda ("Game over" e Sistemas-âncora), pelo corte `C-06` emendado em 24/12/2026 e pelas decisões do líder de 23/12/2026 e de 24/12/2026; as duas lutas finais fora da oferta do Fácil e a oferta aceita contando como luta pulada ("Game over"), pelas decisões do líder de 24/12/2026; o save Hardcore apagado na morte, que o jogo não consegue mais carregar ("Game over" e Sistemas-âncora), pela decisão do líder de 24/12/2026; o ritual do Núcleo Kernbrot como clímax do arco Jaci e a Caverna dos Perdidos antes da luta do Sterling na redenção bem-sucedida do Dante ("Estrutura de capítulos"), pelas decisões do líder de 24/12/2026 sobre os pontos em aberto do enredo.
 

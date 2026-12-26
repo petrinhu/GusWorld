@@ -52,6 +52,7 @@ Estabelecer o Gus como tinkerer analítico (Pillar 4) e o pilar "magia = sistema
   - Controles de movimento ensinados andando pelo apartamento, não por prompt de texto; a câmera é 3/4 fixa e não se ensina (GW-26; decisão do líder de 07/12/2026).
 - **Environmental storytelling (mostrar, não contar):** o quarto/bancada carrega a caracterização sem monólogo:
   - Peças de Tavus-Drive espalhadas, ferramentas de solda (ecoa o "Opening Image" preexistente em `arco-principal.md`, ver §10).
+  - O que o Gus usa no corpo é obra dele: os óculos, a antena no lado esquerdo da cabeça e o Tavus-Drive, mini computador no antebraço esquerdo, montado sobre uma placa Lemon-Gama, que precisa de módulos para funcionar. Tudo é vestível e nada é implantado; o único fixo é o aparelho dentário (decisões do líder de 26/12/2026).
   - Jogo de xadrez visível (tio Yakov, sinopse §4).
   - Retrato de família separada mas afetuosa (Pyotor + Gargi + Gus, sem clima de ruptura, cf. `project_familia_vance_canonica`).
   - Um objeto de origem do Brunus (frasco, reagente, ou bilhete antigo de visita) plantado no cenário **antes** do sumiço, como Chekhov's gun barata: o jogador vê e esquece; beat 2 reativa.
@@ -360,3 +361,7 @@ Após a proposta do `narrative-designer`, o criador decidiu os pontos de reconci
 | **Escolha do companion #1** (branching foldback #1) | **Removida** (Cauã é fixo como #1) — consequência aceita da decisão da abertura | Rejogabilidade de ordem passa a valer só pros 5 companions restantes (#2-6); a tabela de branching foldback do `arco-principal.md` perde/reescreve o ponto #1 |
 
 **Handoff de execução ao `narrative-designer`** (aplicar, não redecidir): editar `arco-principal.md` §Ato 1 Setup (Opening Image → software; Tutorial → doméstico sem combate; Catalyst → sumiço do Brunus; Recrutamento #1 → Cauã via esta missão; mover foreshadow Sterling pro Ato 2; reescrever o "Arco Cauã" do Ato 2 como aprofundamento; recalcular o "50%" do foreshadow Dante sobre a nova base; reancorar o conjuro Pulso EM e a cena "Não é magia, é cache" no retorno) e `characters/caua-volt.md` (reescrever a tabela Story Circle pro novo recrutamento na abertura + retorno de aprofundamento). ZERO em-dash, segredo de origem velado, sem push.
+
+---
+
+**Última revisão:** 26/12/2026: o hardware que o Gus usa no corpo na cena do quarto (§2, environmental storytelling), todo vestível e criado por ele, com a antena no lado esquerdo da cabeça, o Tavus-Drive como mini computador no antebraço esquerdo sobre a placa Lemon-Gama e só o aparelho dentário fixo, pelas decisões do líder de 26/12/2026 sobre os gadgets.

@@ -19,7 +19,7 @@
 
 | Nome | Apelido / codinome | Características | 1ª aparição | Status |
 |---|---|---|---|---|
-| Gustaf "Gus" Vector Tavus Vance | **"Dragon"** | 11 anos, prodígio analítico, ruivo asimétrico, óculos cyan, aparelho ortodôntico, Tavus-Drive pulso esquerdo, sobretudo gótico cinza, Utility/Control, fala C-Arcane (vence climax). Nome formal **Gustaf VII** (canon 2026-05-20): apelido infantil "Gus" estabilizou aos 5 anos; sobrenome Tavus preservado linhagem | `sinopse.md` + `docs/narrative/characters/gus.md` + conto `gus-conto.md` | ✅ canônico |
+| Gustaf "Gus" Vector Tavus Vance | **"Dragon"** | 11 anos, prodígio analítico, ruivo asimétrico, óculos cyan, aparelho ortodôntico, antena no lado esquerdo da cabeça, Tavus-Drive (mini computador no antebraço esquerdo), sobretudo gótico cinza, Utility/Control, fala C-Arcane (vence climax). Nome formal **Gustaf VII** (canon 2026-05-20): apelido infantil "Gus" estabilizou aos 5 anos; sobrenome Tavus preservado linhagem | `sinopse.md` + `docs/narrative/characters/gus.md` + conto `gus-conto.md` | ✅ canônico |
 
 ## 2. Party (6 companions, peers 11-14)
 
