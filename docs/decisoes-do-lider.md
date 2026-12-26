@@ -5282,3 +5282,24 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Depois da senha dos pais:** as opções do iPhone (mais 15 minutos, mais 1 hora, o dia todo, cancelar).
 - **Senha esquecida:** pergunta secreta.
 - **Novo Jogo + (verbatim):** as quatro (dungeon extra, missão extra, eremita revelado, diálogos novos) e "Uma missão extra, num dungeon extra. Chegando ao fim, estarão todos os membros da party como se fossem atores (por isso não tem ninguém morto) pulando e festejando (fazendo as dancas dos easter eggs de codigos de jogos sem o botao de acao e o eremita. Música festiva exclusiva da área toca. Focos de holofote (5) vagam pelo cenário. Ao falar com os personagens: eremita: explica sua lore. Membros da party: uma mensagem de congratulações dentro de sua personalidade e com trocadilhos de sua linguagem de programação."
+
+## 2026-12-25 21:24 -0300, Biblioteca, ajuda e eremita
+
+- **Segundo andar da Biblioteca:** abre com o saber do arquivo da Ordem, trazido pelo rádio.
+- **Salas de desafio da Selve Profunda (verbatim):** "5".
+- **Ajuda em três degraus:** não vale para lugares secretos.
+- **História do eremita:** um agente propõe três origens ligadas ao lore e o líder escolhe.
+
+## 2026-12-25 21:28 -0300, ajuda dos moradores, mapa e primeiro andar
+
+- **Quem dá a ajuda (verbatim):** "Opcao um, mas informação vaga: \"certa vez vi ele vagando em [] usando uma roupa de cor [], os cabelos são [] mas isso se muda. [Depois sobre ele: é um cara [legal/calado/etc]\". Crie outras frases do tipo."
+- **Preço dos degraus:** só ganha o próximo quem chegou aonde o anterior apontou.
+- **Mapa:** o lugar do Mestre não brilha.
+- **Primeiro andar da Biblioteca:** reaberto no Ato 1, com boato.
+
+## 2026-12-25 21:32 -0300, placas sumidas e último andar da Biblioteca
+
+- **Por que as 23 estão escondidas:** a polícia analisou parte, que virou sucata; as outras ficaram num laboratório que abre no Ato 2.
+- **Placa achada:** volta ao poste vazio, e o vilarejo reage.
+- **Primeira placa:** Ato 1, no lugar secreto da superfície dos Dutos.
+- **Último andar da Biblioteca:** abre na última preparação, antes da subida.
