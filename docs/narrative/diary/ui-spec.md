@@ -4,7 +4,7 @@
 >
 > **Escopo:** spec de interface, interação, wireframes textuais. **Não** trata conteúdo das entries (ver `entries-*.md`).
 >
-> **Visual canônico:** híbrido caderno diegético (layer 1: frame físico) + texto limpo legível (layer 2: conteúdo).
+> **Visual canônico:** híbrido livro desenhado na tela LCD (layer 1: frame) + texto limpo legível (layer 2: conteúdo).
 >
 > **Knowledge:** score numérico **visível em HUD principal** (separado do Diário). Diário é manifestação narrativa do mesmo dado.
 >
@@ -12,14 +12,20 @@
 
 ---
 
-## 1. Conceito visual: caderno diegético (layer 1)
+## 1. Conceito visual: livro desenhado na tela LCD (layer 1)
 
-O Diário é um caderno físico tangível pertencente a Gus, 11 anos. Toda a interface se apresenta como folhear esse caderno: o player não abre "menu de wiki"; ele vê **a mão do Gus virando uma capa rabiscada**.
+O Diário é um **ebook** do Gus, 11 anos, gravado no SSD. No jogo, ele aparece numa **tela LCD que se sobrepõe à tela de jogo**, que fica em pausa. Na tela LCD há um **livro desenhado, detalhado e bonito**, que tem as páginas para tocar e virar para a frente ou para trás, sem animação (decisão do líder de 26/12/2026, `docs/decisoes-do-lider.md`, linha 5443). Toda a interface se apresenta como folhear esse livro: o player não abre "menu de wiki".
+
+- **Arte:** a tela LCD e o livro são gerados pelo líder, a partir de prompt da equipe, se possível um prompt único para tudo (mesma decisão).
+- **Paleta layer 1:** papel envelhecido `#E8DDC4` (base), tinta azul-marinho `#1B2238` (cursiva, mesmo BG mid da cidade, link visual sutil), acentos vermelho-correção `#C03030` (rabiscos de revisão), laranja Gus `#FF6B1A` em sticky notes-âncora (laranja é cor canônica exclusiva do Gus, ver `style-guide.md` §4.3).
+- **Em aberto, aguarda o líder:** se a tela LCD é de um aparelho do Gus no mundo do jogo e, se for, de qual.
 
 ### 1.1 Capa
 
-- **Material:** papelão escolar barato, marrom-mostarda, manchado.
-- **Decoração canônica:**
+**Em aberto, aguarda o líder:** se o livro desenhado tem capa e se ela leva a aparência e a decoração abaixo, que envolvem o Gus e o pai Pyotor.
+
+- **Aparência:** papelão escolar barato, marrom-mostarda, manchado.
+- **Decoração:**
   - Etiqueta escolar Educacional Padrão (formato retangular branco, canto superior esquerdo). Campo "Nome:" preenchido com letra cursiva de Gus: "**Gus V. T. Vance**". Campo "Turma:" riscado três vezes (Gus passou de série e nunca atualizou).
   - Adesivo pequeno de **Pilha Sobrecarregada** (referência [[tradicoes-cultura]] §Dia do Tomo: pequeno logo estilizado de livro aberto com símbolo de pilha, ~3cm canto inferior direito).
   - Adesivo de **fractal recorrente** desenhado a caneta (não impresso; Gus copiou de fragmento Selve aos 10, ver `characters/gus.md` §Memórias formativas, primeira incursão).
@@ -27,21 +33,22 @@ O Diário é um caderno físico tangível pertencente a Gus, 11 anos. Toda a int
   - **Mancha** circular escura inferior-centro: café-de-neurônio derramado pelo pai Pyotor (canônico, `lore-bible` §11.4 + `characters/gus.md` §pai itinerante). Mancha funciona como **leitmotiv visual**: o pai está presente mesmo ausente.
   - **Fita adesiva amarelada** consertando lombada (caderno foi rasgado uma vez; Gus consertou ele mesmo, com cuidado técnico).
 - **Tipografia da etiqueta:** cursiva infantil 11 anos. Letras irregulares mas legíveis. "i" às vezes sem pingo. Tamanho consistente (Gus é organizado).
-- **Paleta layer 1:** papel envelhecido `#E8DDC4` (base), tinta azul-marinho `#1B2238` (cursiva, mesmo BG mid da cidade, link visual sutil), acentos vermelho-correção `#C03030` (rabiscos de revisão), laranja Gus `#FF6B1A` em sticky notes-âncora (laranja é cor canônica exclusiva do Gus, ver `style-guide.md` §4.3).
 
-### 1.2 Animação de abertura
+### 1.2 Abertura e virada de página
 
-- Duração: **2-3 segundos** (não pula se for primeira abertura; pulável em re-aberturas).
-- Frames-chave: (1) caderno fechado no centro da tela; (2) mão direita do Gus aparece pelo canto inferior direito e abre a capa; (3) páginas folheiam até a última aba aberta (memória da última posição); (4) settle em interface idle.
-- Áudio diegético: papelão dobrando + páginas viradas (foley capturado, não trilha sonora; ver [[_INDEX]] §Princípio).
-- Frame zero antes da animação: blur leve do mundo de fundo (gameplay pausada visualmente; sem freeze rígido; pausa diegética).
+- **Abertura:** a tela LCD aparece sobre a tela de jogo, que fica em pausa (§8), com blur leve do mundo de fundo, e o Diário reabre na última aba e na última entry abertas (`current_tab` e `last_entry_open`, §9.2).
+- **Virada de página:** o livro tem as páginas para tocar e virar para a frente ou para trás, sem animação (decisão do líder de 26/12/2026).
+- **Em aberto, aguarda o líder:**
+  - como o toque na página chega pelo teclado, pelo controle e pelo mouse, já que o toque na tela não é suportado (§4.1, §10), e que comando vira a página (§4.2);
+  - se a tela LCD tem transição ao aparecer e ao sair e, se tiver, qual;
+  - o som ao abrir o Diário e ao virar a página.
 
-### 1.3 Elementos persistentes ao redor do caderno
+### 1.3 Elementos persistentes ao redor do livro
 
-Quando aberto, o caderno ocupa ~80% da tela. Os 20% periféricos mostram:
+Quando aberto, o livro ocupa ~80% da tela. Os 20% periféricos mostram:
 
-- **Borda esquerda:** abas físicas verticais (4 abas), cores diferentes, posições fixas, dobras visíveis indicando uso.
-- **Borda direita:** lombada, sticky notes coloridos pendurados (saem pra fora do caderno).
+- **Borda esquerda:** abas verticais (4 abas), cores diferentes, posições fixas, dobras visíveis indicando uso.
+- **Borda direita:** lombada, sticky notes coloridos pendurados (saem pra fora do livro).
 - **Topo:** tira de papel com o título "**DIÁRIO DO GUS**" escrito a mão por Gus, levemente torto.
 - **Rodapé:** rodapé funcional com hint de input (texto cursivo curto) + número de página relativo à aba.
 
@@ -49,7 +56,7 @@ Quando aberto, o caderno ocupa ~80% da tela. Os 20% periféricos mostram:
 
 ## 2. Layout macro: 4 abas
 
-O caderno tem **4 abas físicas** correspondendo aos 4 tipos canônicos de entry. Cada aba tem cor própria (compatível com daltonismo: além de cor, posição vertical fixa e ícone-glyph desenhado a mão).
+O livro tem **4 abas** correspondendo aos 4 tipos canônicos de entry. Cada aba tem cor própria (compatível com daltonismo: além de cor, posição vertical fixa e ícone-glyph desenhado a mão).
 
 | Aba | Cor base | Ícone (desenho cursiva) | Tipo | Posição vertical |
 |---|---|---|---|---|
@@ -269,7 +276,7 @@ Timeline expande por era: clicar em "Era 3 [NEW]" abre lista cronológica filtra
 
 Dentro da página visível (área de detalhe direita), o conteúdo da entry **renderiza em fonte clara legível**, não em cursiva pura. Razões:
 
-1. **Imersão visual** preservada (frame ainda é caderno).
+1. **Imersão visual** preservada (frame ainda é o livro desenhado).
 2. **Acessibilidade de leitura** (cursiva infantil é difícil para dislexia, idiomas localizados, fonte pequena).
 3. **Escalabilidade** (cursiva renderizada como SDF para 30+ entries longas é caro em perf).
 
@@ -304,7 +311,7 @@ Tamanho (decisões do líder de 23/12/2026; regra geral em `docs/design/pillars.
 - **PC keyboard:** tecla **`J`** (de Diário; mnemonic) abre/fecha.
 - **Gamepad:** botão **MENU** (Start) → seleciona "Diário" no menu de pausa OU atalho direto via **D-pad up** (configurável).
 - **Touch:** não suportado em G1 (decisão Fase 1).
-- **Mouse:** clique no ícone do caderno no canto do HUD principal (sempre visível, discreto).
+- **Mouse:** clique no ícone do Diário no canto do HUD principal (sempre visível, discreto).
 
 ### 4.2 Navegação
 
@@ -313,9 +320,10 @@ Tamanho (decisões do líder de 23/12/2026; regra geral em `docs/design/pillars.
 | `Tab` | RB / R1 | Próxima aba |
 | `Shift+Tab` | LB / L1 | Aba anterior |
 | `↑` `↓` | D-pad vertical / stick L | Navegar lista de entries |
+| em aberto, aguarda o líder | em aberto, aguarda o líder | Virar a página para a frente ou para trás (§1.2) |
 | `Enter` | A / X | Abrir entry selecionada |
 | `Backspace` / `Esc` | B / O | Voltar para lista |
-| `J` | START / Menu | Fechar caderno |
+| `J` | START / Menu | Fechar o Diário |
 | `M` (na aba 4) | Y / Triangle | Alternar entre Mapa e Timeline dentro da aba 4 |
 | `V` (na aba 2) | Y / Triangle | Ver doc físico fullscreen |
 | `F` (em entry com foreshadow ativo) | Y / Triangle | Saltar para entry conectada (cross-link Bloco I) |
@@ -337,7 +345,7 @@ Quando nova entry chega no Diário durante gameplay, **popup discreto** aparece 
 
 ```
 +--- HUD popup (canto superior direito) -----+
-|  [ícone caderno]  Nova página no Diário    |
+|  [ícone Diário]   Nova página no Diário    |
 |                   "Manuscrito atualizado"  |
 +--------------------------------------------+
 ```
@@ -384,7 +392,7 @@ Knowledge é dado **técnico** mostrado no HUD principal, **não dentro do Diár
 - **Estrelas** ★ representam tier de gating (Bronze/Prata/Ouro → 0/3/5 estrelas). Ver [[knowledge-gates]].
 - **Diário NÃO repete esses números.** Diário mostra **estado narrativo** (entry parcial/completa/cross-linked). Player consulta HUD para "quanto preciso ainda"; consulta Diário para "o quê descobri".
 
-Justificativa de separação: Pillar 1 quer Knowledge Progression como **anti-grind real**, então o número precisa ser legível e perseguível (HUD). Pillar 4 + diegese narrativa querem o Diário como caderno de criança, e criança de 11 anos prodígio **não rotula a si própria com porcentagem**. Os dois sistemas coexistem sem se anular.
+Justificativa de separação: Pillar 1 quer Knowledge Progression como **anti-grind real**, então o número precisa ser legível e perseguível (HUD). Pillar 4 + diegese narrativa querem o Diário como diário de criança, e criança de 11 anos prodígio **não rotula a si própria com porcentagem**. Os dois sistemas coexistem sem se anular.
 
 ---
 
@@ -450,10 +458,9 @@ Lista completa de plants/payoffs em [[foreshadow-links]] (130 plants canônicos 
 
 ### 9.1 Render
 
-- **Caderno (layer 1):** sprite atlas único de ~2048² contendo capa, abas, sticky notes (todas as cores), bordas, fita adesiva, manchas. Tudo pré-renderizado em Krita/Aseprite, exportado uma vez. Custo runtime: 1 draw call para frame.
+- **Tela LCD e livro (layer 1):** sprite atlas único de ~2048² contendo a tela LCD, o livro desenhado, abas, sticky notes (todas as cores), bordas, fita adesiva, manchas. Tudo pré-renderizado, exportado uma vez. Custo runtime: 1 draw call para frame. A arte da tela LCD e do livro é gerada pelo líder (§1). Em aberto, aguarda o líder: se a capa entra no atlas (§1.1) e se a arte gerada pelo líder passa por Krita/Aseprite antes de ir para o atlas.
 - **Conteúdo (layer 2):** text rendering on-demand via a UI da engine própria (glintfx sobre C++23). Cache de strings recentes. Nunca pre-renderiza todas as entries simultaneamente.
 - **Esboços:** sprites pequenos pré-renderizados, atlas separado por aba (4 atlas no total). Carregados sob demanda.
-- **Animação de abertura:** sequência de 4-6 sprites do papelão dobrando. ~120 KB total.
 - **Custo total estimado de Diário aberto:** ~5-10 draw calls + 1-2 MB VRAM. Negligível frente ao gameplay.
 
 ### 9.2 Save (envelope binário selado, versionado `save_version: 1`)
@@ -473,7 +480,7 @@ Salva **apenas state mínimo**, dentro do mesmo envelope binário selado e versi
 
 - Diário não pré-carrega conteúdo na boot. Lazy load por aba ao abrir pela primeira vez na sessão.
 - Cache em memória durante sessão (entries já vistas ficam quentes).
-- Reset de cache ao fechar caderno (recupera ~1-2 MB se RAM apertada).
+- Reset de cache ao fechar o Diário (recupera ~1-2 MB se RAM apertada).
 
 ---
 
@@ -490,7 +497,7 @@ Tecla padrão PC: **`J`**. Remapeable em opções (Pillar acessibilidade; `acces
 
 Gamepad padrão: **MENU + D-pad up** para abrir; **B/O** para fechar. Remapeable.
 
-Resolução suportada: 1280×720 mínimo (caderno renderiza ok em 720p), 1920×1080 alvo, 2560×1440 e superiores escalam via UI anchors. 4:3, 16:9, 21:9 suportados (caderno mantém aspect 4:3 interno; letterbox preto orgânico nas bordas em 21:9, simulando "moldura de mesa").
+Resolução suportada: 1280×720 mínimo (o livro renderiza ok em 720p), 1920×1080 alvo, 2560×1440 e superiores escalam via UI anchors. 4:3, 16:9, 21:9 suportados (o livro mantém aspect 4:3 interno). Em aberto, aguarda o líder: o que preenche as bordas em 21:9, se letterbox preto ou a tela de jogo em pausa por trás da tela LCD.
 
 ---
 
@@ -499,7 +506,7 @@ Resolução suportada: 1280×720 mínimo (caderno renderiza ok em 720p), 1920×1
 - **Diário durante combate:** abrir Diário **fora do turno do Gus** é instantâneo (combate pausa). **Durante o turno do Gus**: bloqueado (player não fica abrindo wiki para vencer combate; isso vai contra Pillar 1, Knowledge precisa ser farmado antes, não consultado no meio da luta). Tooltip explica: "Você consultará o Diário melhor depois deste turno."
 - **Diário durante diálogo:** bloqueado. Diálogo é prioridade narrativa; Diário disponível antes ou depois.
 - **Diário durante cutscene:** bloqueado.
-- **Diário durante combate boss (turno inimigo)\:** disponível (player ansioso pode ler bestiary do boss enquanto inimigo joga; permite Knowledge farming reativo).
+- **Diário durante combate boss (turno inimigo)\:** disponível (player ansioso pode ler bestiary do boss no turno do inimigo, com a luta em pausa; permite Knowledge farming reativo).
 - **Diário no menu principal (antes de game iniciar):** indisponível (faz parte do save, não meta-jogo).
 - **Diário em new game+:** persiste IDs Bronze (sem reset) MAS reseta entries Prata/Ouro (incentiva re-descobrir gates). Decisão preliminar; revalidar pós-vertical-slice.
 - **Diário pós-final:** sempre acessível. Player pode revisitar tudo. Knowledge total congelada no valor final atingido.
@@ -521,9 +528,11 @@ Resolução suportada: 1280×720 mínimo (caderno renderiza ok em 720p), 1920×1
 - **`art/style-guide.md`**: paleta canônica (papel envelhecido `#E8DDC4`, tinta `#1B2238`, laranja Gus `#FF6B1A` em sticky notes-âncora).
 - **`characters/gus.md`**: voice/cursiva do Gus aos 11 anos.
 - **`docs/decisoes-do-lider.md`**, linha 31: lugar das páginas de cartas, base do §2.1.1.
+- **`docs/decisoes-do-lider.md`**, linha 5443: o Diário como ebook gravado no SSD, na tela LCD sobre a tela de jogo em pausa, com o livro desenhado de páginas para tocar e virar sem animação, base do §1.
+- **`docs/decisoes-do-lider.md`**, linha 5402: o SSD do mundo do jogo, cujo conteúdo o inventário guarda, citado no §1.
 - **`docs/design/mecanicas/deck-mao-sistema.md`** §5: a bancada, tela de montar o baralho, onde vivem a coleção e a mestria das cartas.
 - **`docs/design/mecanicas/combat.md`** §10: tabela de receitas de combo, que dispara a página de combo do §2.1.1.
 
 ---
 
-**Última revisão:** 23/12/2026: página de combo (§2.1.1) pelas decisões do líder de 23/12/2026; tamanho de letra, com o tamanho base no dobro do natural na tela-base de 1920x1080 (§3, §3.1 e §8), e par na tela do som do popup (§5) pelas decisões de acessibilidade e de letra do líder de 23/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H, UI/UX Spec do Diário. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 26/12/2026: o Diário como ebook gravado no SSD, numa tela LCD sobre a tela de jogo em pausa, com um livro desenhado de páginas para tocar e virar sem animação e a arte da tela e do livro gerada pelo líder (§1, §1.2, §1.3 e §9.1; a linha de virar a página em §4.2; o nome do objeto em §2, §3, §4.1, §4.2, §5, §6, §9.3 e §10; a luta em pausa em §11), pela decisão do líder de 26/12/2026; a capa (§1.1), o aparelho da tela LCD, o comando de virar a página, o som de abrir e de virar a página, a transição da tela LCD, o acabamento da arte e as bordas em 21:9 ficam em aberto, aguardando o líder. Revisão anterior: 23/12/2026: página de combo (§2.1.1) pelas decisões do líder de 23/12/2026; tamanho de letra, com o tamanho base no dobro do natural na tela-base de 1920x1080 (§3, §3.1 e §8), e par na tela do som do popup (§5) pelas decisões de acessibilidade e de letra do líder de 23/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H, UI/UX Spec do Diário. Atualizações exigem aprovação do criador supremo.
