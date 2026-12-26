@@ -6,7 +6,7 @@
 
 ## Por que o jogador vem
 
-Na primeira missão, a fonte do defeito transmite de baixo. O Gus desce pela boca do Pátio de Sucata aos níveis de cima, acha o aparato da Era 1 num pilar menor da mesma obra antiga, encontra o Cauã hostil, desliga o aparato com ele e luta na saída. Depois, os Dutos são o lar do Cauã, a volta de aprofundamento do arco dele (a disputa dos runners, o laboratório FIR e o payoff da Subestação 7) e o caminho até o pilar grande do nível 5, que fica para depois (decisão do líder de 23/12/2026).
+Na primeira missão, a fonte do defeito transmite de baixo. O Gus desce pela boca do Pátio de Sucata aos níveis de cima, acha o aparato da Era 1 num pilar menor da mesma obra antiga, encontra o Cauã hostil, desliga o aparato com ele e luta na saída. A fonte da interferência da masmorra e a máquina de passagens são duas máquinas (decisão do líder de 26/12/2026); qual das duas é o aparato: em aberto, aguarda o líder (`save-por-local.md` §6, item 9). Depois, os Dutos são o lar do Cauã, a volta de aprofundamento do arco dele (a disputa dos runners, o laboratório FIR e o payoff da Subestação 7) e o caminho até o pilar grande do nível 5, que fica para depois (decisão do líder de 23/12/2026).
 
 ## Marcos dos níveis de cima, vistos de longe na tela
 
@@ -54,7 +54,7 @@ Uma coisa nova por luta: a primeira ensina jogar carta e examinar, a segunda pre
 
 ## Onde se salva
 
-- **Masmorra de abertura:** masmorra de intensidade fraca. O save manual vale em qualquer ponto, e carregar devolve o Gus à porta de entrada (`save-por-local.md` §1.2).
+- **Masmorra de abertura:** masmorra com interferência, como todas (decisões do líder de 25/12/2026). Lá dentro não há save, manual nem automático, nem mini-mapa; salva-se na porta, e carregar devolve o Gus a ela (`save-por-local.md` §1.2). No fim dela, o Faraday entrega a carta Gaiola de Faraday (`save-por-local.md` §2.2); onde e como, nesta folha, segue **a decidir**. Se a entrega entra na primeira fatia, que termina na boca do Pátio (momento 8): em aberto, aguarda o líder.
 - **O resto da área:** área aberta perigosa (proposta da tabela de ligações), com ponto fixo antes de cada trecho tenso. Na primeira missão, a porta da masmorra serve aos dois papéis.
 - **QG dos Runners:** lugar seguro (proposta).
 - **Teto da volta depois de um erro:** 89 s no Fácil, 144 s no Médio, sem teto no Difícil e no Hardcore (decisão do líder de 23/12/2026). Na masmorra de abertura, o laço põe a primeira luta a poucos passos da porta, e um erro nos três circuitos recomeça o circuito ali mesmo (proposta), dentro de qualquer teto.
@@ -85,6 +85,7 @@ boca do Pátio → descida → porta da masmorra (save)
 3. Os dois tipos de inimigo das lutas livres e o número de inimigos por luta, que espera a conta da duração da luta (revisão do desenho do jogo, item 1). As lutas livres não cabem na folga de encontros de nenhuma linha do orçamento (`orcamento-de-conteudo.md`).
 4. O chão da primeira luta, a reconciliar com a pendência 6 da primeira fatia.
 5. Se o teto de 144 s do Médio vale também para a volta do Hospital depois da morte, o que fixa onde fica o Hospital, lugar que é do líder.
+6. Se a entrega da carta Gaiola de Faraday, que o Faraday faz no fim da masmorra de abertura (decisão do líder de 25/12/2026), entra na primeira fatia: em aberto, aguarda o líder. Se entrar, em que momento do caminho principal (momentos 4 a 6) ela acontece; e onde fica a fonte da interferência da masmorra, que só se destrói com o Emissor do Tesla, no Ato 2 (`save-por-local.md` §2.1 e §6, item 9). A fonte da interferência e a máquina de passagens são duas máquinas (decisão do líder de 26/12/2026); qual das duas é o aparato: em aberto, aguarda o líder.
 
 ## No teste
 

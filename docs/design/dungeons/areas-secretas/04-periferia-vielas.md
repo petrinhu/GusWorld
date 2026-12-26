@@ -7,7 +7,8 @@
 > acrescentada em 12/09/2026 nomeia o mecanismo do labirinto inteiro, decisão do líder: **as Sete
 > Pontes de Königsberg**, especificação completa em
 > `docs/design/dungeons/periferia-pontes-de-konigsberg.md`); §9 (cartas Tesla/Newton como chave de
-> mundo, tema compatível). `docs/design/mecanicas/save-por-local.md` §1.2: intensidade **total**.
+> mundo, tema compatível). `docs/design/mecanicas/save-por-local.md` §1.2: interferência, sem save nem mini-mapa lá dentro; com a
+> carta Gaiola de Faraday equipada ou com a fonte da interferência destruída, há save e mini-mapa (§2).
 
 ## Por que 5, e por que todas pedem orientação espacial
 
@@ -48,7 +49,8 @@ essa célula, várias bocas entram de uma vez só no alcance de Scan que ela já
 captando, Matriz Ortodôntica amplificando, o mesmo raio de sempre, upgradável como em qualquer outro
 lugar do jogo, sem raio dedicado a esta célula), a partir do ponto onde a party está, no plano de jogo,
 sem câmera elevada e sem sistema novo. A recompensa é essa revelação simultânea no HUD
-(reorientação, não item). Conteúdo material: produção.
+(reorientação, não item). Conteúdo material: produção. Se essa revelação no HUD conta como mapa, e some
+com o mini-mapa quando o sinal da dungeon está ligado (`save-por-local.md` §1.2): em aberto, aguarda o líder.
 
 **O que conta:** ao ver várias bocas de viela acenderem juntas no HUD, de um ponto que só o varal
 alcança, o jogador enxerga que o labirinto de vielas tem uma lógica de bairro remendado que

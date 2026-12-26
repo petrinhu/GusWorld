@@ -6,7 +6,8 @@
 > padrão recursivo; a dobradiça cidade↔Selve); `mundo-topologia.md` §6 (mestre do Codex associado: Kernbrot). Sub-locais
 > canônicos (`PLACES.md`): **Rio Verdor**, **Rio Vesperal** (espelho fractal do Verdor), **Rio
 > Lentíssimo**, catalogados por Anhuera Vanderbist (144 organismos, `docs/narrative/deep/magic/natureza-matematica-rigida-deep.md`
-> R6). `docs/design/mecanicas/save-por-local.md` §1.2: intensidade **total**.
+> R6). `docs/design/mecanicas/save-por-local.md` §1.2: interferência, sem save nem mini-mapa lá dentro; com a
+> carta Gaiola de Faraday equipada ou com a fonte da interferência destruída, há save e mini-mapa (§2).
 
 ## Por que 5, e por que todas jogam com auto-similaridade
 
@@ -73,7 +74,8 @@ repetindo em escala maior, à frente e não atrás.
 **Como se entra:** reconhecer, na própria grade, o ponto onde a dobra aproxima o caminho andado
 do braço ainda não percorrido, e ler nos ícones revelados a disposição de ramificação repetida
 pra prever o caminho antes de andá-lo, coerente com o verbo da dungeon (ler a regra recursiva
-antes de se perder nela).
+antes de se perder nela). Se a revelação dos nós no HUD conta como mapa, e some com o mini-mapa
+quando o sinal da dungeon está ligado (`save-por-local.md` §1.2): em aberto, aguarda o líder.
 
 **O que guarda:** categoria: a maior recompensa das 5 (fecha o conjunto), crafting raro/lore
 denso. Conteúdo exato: produção.

@@ -25,7 +25,7 @@
 > `docs/_secret/dungeons/pesquisa-profundidade-temperatura.md` (Kola real, gradiente geotérmico,
 > limite humano).
 >
-> **Cross-refs:** `docs/design/mundo-topologia.md` (orçamento de 13 dungeons),
+> **Cross-refs:** `docs/design/mundo-topologia.md` (orçamento de 21 dungeons),
 > `docs/design/roster-analogos/15-john-dee.md` (a carta Espelho Negro, já pública),
 > `docs/design/mecanicas/cartas/dee.md` (implementação da carta), `docs/design/technomagik.md`
 > (metafísica de 3 camadas, alvo da propagação do `D30`), `docs/design/mecanicas/save-por-local.md`
@@ -68,7 +68,7 @@ já reservava, na tabela de distribuição de dungeons (13 no total, padrão num
 uma** dungeon para a Selve Profunda, rotulada "a dungeon final". Esta decisão (líder, 29/08/2026,
 registrada em `docs/_secret/dungeons/CAPTURA-BRUTA-kola-espelho-obsidiana.md`, secão "Decisões do
 líder, 29/08/2026, após a conferência de canon", item 1) preenche esse slot com a Kola-SG3-12262: não
-se cria dungeon nova, não se altera o total de 13, e a cerca do `mundo-topologia.md` fica intacta (triagem D66 de 22/12/2026, a ratificar).
+se cria dungeon nova, não se altera o total de dungeons (21, `mundo-topologia.md` §4), e a cerca do `mundo-topologia.md` fica intacta (triagem D66 de 22/12/2026, a ratificar).
 
 O conceito já registrado em `docs/design/mundo-topologia.md:125` para essa dungeon única ("mista
 (clímax): culminante longa; gimmick = tudo junto (puzzle + labirinto + batalha)... rumo ao confronto
@@ -83,11 +83,11 @@ este documento é edição pontual de outro arquivo, fora do escopo desta fatia 
 é uma estrutura **separada** desta, geograficamente no Núcleo Metropolitano, área para a qual
 `docs/design/mundo-topologia.md:53` orça **uma** dungeon, a própria `D27`, com uma segunda entrada
 pelos Dutos Infernais por uma porta de três estados (`docs/design/mundo-topologia.md:67`).
-Ela conta dentro do total de 13, na linha do Núcleo, e não toca o orçamento de 1 dungeon da
+Ela conta dentro do total de 21, na linha do Núcleo, e não toca o orçamento de 1 dungeon da
 Selve Profunda, que segue sendo a Kola-SG3-12262. A Área faraday especial também está dentro
-do total de 13, como uma das áreas orçadas na própria tabela
+do total de 21, como uma das áreas orçadas na própria tabela
 (`docs/design/mundo-topologia.md:17,26,64`). O único precedente real de algo fora do cômputo
-das 13 é o repositório leve do mini-mapa que a filial da Montadora Confluência ganha
+das 21 é o repositório leve do mini-mapa que a filial da Montadora Confluência ganha
 (`docs/design/mundo-topologia.md:62`), explicitamente não-dungeon. Especificação completa da
 dungeon de 8 níveis e da porta: `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` (`D27`).
 A lacuna 6.1 fica fechada por esta mesma decisão (secão 6).
@@ -134,7 +134,7 @@ causal circular entre carta e espelho.
 1. **Primeira descida (a pé), até a rocha pastosa.** A party desce a Kola-SG3-12262 e resolve, na
    camada mais funda de todas, o **puzzle de achar e desligar o dispositivo EMP/PEM mais forte do
    jogo** (aplicação em escala máxima da mecânica já canônica de PEM-por-dungeon,
-   `docs/design/mecanicas/save-por-local.md:36-42`, item-chave "Emissor do Tesla" e carta passiva
+   `docs/design/mecanicas/save-por-local.md` §2, item-chave "Emissor do Tesla" e carta passiva
    "Gaiola de Faraday" já existentes; nenhuma mecânica nova aqui, só a instância mais forte dela).
    Chegando perto do fundo, a temperatura torna a descida impossível sem equipamento; a party volta
    à superfície de mãos vazias quanto ao fundo, mas já tendo desligado o PEM mais forte do jogo.
@@ -210,7 +210,7 @@ Destas sete pontas, seis seguem em aberto depois de toda a apuração e todas as
 líder já registradas, e a 1 fechou em 06/09 (triagem D66 de 22/12/2026, a ratificar); nenhuma foi resolvida por este documento, por dever da GW-13/GW-14:
 
 1. **Orçamento da segunda dungeon (8 níveis, `D27`): fechada, orçada no Núcleo desde 06/09
-   (`docs/design/mundo-topologia.md` §4)** (triagem D66 de 22/12/2026, a ratificar). Conta dentro do total de 13
+   (`docs/design/mundo-topologia.md` §4)** (triagem D66 de 22/12/2026, a ratificar). Conta dentro do total de 21
    dungeons, na linha do Núcleo Metropolitano (`docs/design/mundo-topologia.md:53`); o precedente
    de algo fora do cômputo segue sendo só o repositório leve da Montadora Confluência
    (`docs/design/mundo-topologia.md:62`), explicitamente não-dungeon. Ver secão 1.
@@ -264,18 +264,18 @@ canon nos dois documentos: aqui, e em `docs/narrative/deep/settings/08-selve-pro
 sequência ao final daquele documento, que não altera mais nada do texto já aprovado em 19/05/2026).
 
 **Consequência resolvida pelo líder em 05/09/2026, por `AskUserQuestion`:** o ritual do Núcleo
-Kernbrot **não conta contra o total de 13 dungeons**. Ele é cena de clímax de área, categoria que
+Kernbrot **não conta contra o total de dungeons** (21, `docs/design/mundo-topologia.md` §4). Ele é cena de clímax de área, categoria que
 `docs/design/mundo-topologia.md` já reservava para os interiores de missão (secão 6 daquele
 documento) e que agora tem critério explícito e um segundo membro (secão 4.2 daquele documento): o
 jogador vive um evento central, o ritual, não navega uma sequência de salas com desafios em série,
 como uma dungeon exige; os finais se escolhem na arena da Cúpula Sterling, depois da última luta
 (decisão do líder de 23/12/2026). O orçamento de 1 dungeon para a Selve Profunda
-(a Kola-SG3-12262) fica intacto, e o total de 13 não muda.
+(a Kola-SG3-12262) fica intacto, e o total de 21 não muda.
 
 **A dungeon de 8 níveis do Vance (`D27`, secão 1) não usa esta saída:** é dungeon de exploração de
 verdade (level design sala-a-sala), não cena de clímax, e por isso fica fora da secão 4.2 de
 `mundo-topologia.md`; está orçada no Núcleo desde 06/09 (mundo-topologia §4), dentro do total de
-13 (triagem D66 de 22/12/2026, a ratificar).
+21 (triagem D66 de 22/12/2026, a ratificar).
 
 ---
 

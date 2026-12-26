@@ -65,7 +65,7 @@ Os três tipos são decisão do líder de 23/12/2026, com a regra em `docs/desig
 
 | Interior ou lugar | Tipo |
 |---|---|
-| As 13 masmorras | masmorra: a de abertura com intensidade fraca, as outras 12 com intensidade total (`save-por-local.md` §1.2) |
+| As 21 masmorras | masmorra: todas com interferência, sem save nem mini-mapa lá dentro, a não ser com a carta Gaiola de Faraday equipada ou com a fonte destruída (`save-por-local.md` §1.2 e §2) |
 | A casa do Gus, no Edifício Vance | lugar seguro |
 | Os 20 interiores dos mestres | lugar seguro |
 | O QG dos Runners, o vilarejo do Pelicano Branco e as catedrais em uso | lugar seguro |

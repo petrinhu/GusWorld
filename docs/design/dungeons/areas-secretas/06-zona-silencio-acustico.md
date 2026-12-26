@@ -6,7 +6,8 @@
 > UHF/vibração). Sub-locais canônicos (`PLACES.md`): **Câmara do Equinócio Acústico**, **Praça Sem
 > Eco**, **Torre Mater**, **Casa Neumann**. Companion: **Linda "Siren"**, toca-discos histórico
 > apreendido por Sterling+FIR quando ela tinha 4 anos (`CHARS.md`, decisão do líder de 22/12/2026), sem que a família saiba para onde ele foi depois do termo de apreensão; lar desta dungeon. `docs/design/mecanicas/save-por-local.md`
-> §1.2: intensidade **total**.
+> §1.2: interferência, sem save nem mini-mapa lá dentro; com a carta Gaiola de Faraday equipada ou com a
+> fonte da interferência destruída, há save e mini-mapa (§2).
 
 ## Por que 3, e por que todas jogam com o silêncio
 
@@ -75,5 +76,10 @@ vez de deixar um bilhete.
 
 ---
 
-**Última revisão:** 23/12/2026: par na tela para tudo o que a Matriz Ortodôntica capta, pela
-decisão de acessibilidade do líder de 23/12/2026.
+**Última revisão:** 26/12/2026: no cabeçalho, a exceção da carta Gaiola de Faraday equipada e da
+fonte da interferência destruída, que devolvem o save e o mini-mapa, pelas decisões do líder de
+25/12/2026 sobre a interferência nas dungeons. Revisão anterior: 25/12/2026: interferência no
+cabeçalho, sem save nem mini-mapa lá dentro, pelas decisões do líder de 25/12/2026 sobre a
+interferência nas dungeons. Revisão anterior:
+23/12/2026: par na tela para tudo o que a Matriz Ortodôntica capta, pela decisão de
+acessibilidade do líder de 23/12/2026.

@@ -6,7 +6,8 @@
 > núcleo; FIR presente; mercado espontâneo dos economistas nos cantos). Companion: **Dante
 > "Grid"**, traidor canônico (`CHARS.md`; fato já aberto no corpus não-cifrado, citado também em
 > `mundo-topologia.md` §2/§8; nenhuma revelação nova aqui). `docs/design/mecanicas/save-por-local.md`
-> §1.2: intensidade **total**.
+> §1.2: interferência, sem save nem mini-mapa lá dentro; com a carta Gaiola de Faraday equipada ou com a
+> fonte da interferência destruída, há save e mini-mapa (§2).
 
 > **Cross-ref:** uma das cinco peças do Rádio do Padre Landell, a bobina de Ruhmkorff, é achada
 > entre a sucata dos Ferrovelhos (`docs/design/mecanicas/radio-padre-landell.md` §6).

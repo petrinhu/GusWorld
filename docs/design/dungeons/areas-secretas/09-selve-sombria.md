@@ -5,7 +5,8 @@
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 9 (trilha orgânica ramificada; flora
 > matemática + fauna-bug). Sub-local canônico (`PLACES.md`): **Trilha dos Pioneiros** (50 placas
 > de latão, Era 2). Companion: **Jaci "Proxy"**, vilarejo Pelicano Branco, lar desta dungeon
-> (`CHARS.md`). `docs/design/mecanicas/save-por-local.md` §1.2: intensidade **total**.
+> (`CHARS.md`). `docs/design/mecanicas/save-por-local.md` §1.2: interferência, sem save nem mini-mapa lá dentro; com a
+> carta Gaiola de Faraday equipada ou com a fonte da interferência destruída, há save e mini-mapa (§2).
 >
 > ⚠️ **O que esta dungeon NÃO usa:** a Caverna dos Perdidos (`PLACES.md`) é subterrânea profunda
 > desta mesma área, mas é palco de um reveal de enredo específico (arco do Dante) já fixado em

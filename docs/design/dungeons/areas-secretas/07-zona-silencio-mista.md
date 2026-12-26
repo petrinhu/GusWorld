@@ -4,7 +4,8 @@
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 7 (linear com bolsões; combate abafado,
 > inimigos que só reagem a vibração, + pequenos puzzles acústicos; respiro de variedade após a
-> #1). `docs/design/mecanicas/save-por-local.md` §1.2: intensidade **total**.
+> #1). `docs/design/mecanicas/save-por-local.md` §1.2: interferência, sem save nem mini-mapa lá dentro; com a
+> carta Gaiola de Faraday equipada ou com a fonte da interferência destruída, há save e mini-mapa (§2).
 
 ## Por que 2, e por que combina combate com puzzle
 

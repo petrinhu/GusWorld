@@ -3,8 +3,10 @@
 > Tipo: **tutorial** · Áreas secretas: **1** · Nível: conceito (ver `_INDEX.md`).
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 1 (conceito da dungeon), `docs/design/mecanicas/save-por-local.md`
-> §1.2 (esta é a ÚNICA das 13 dungeons com save de intensidade **fraca**: autosave desligado, mas
-> save manual em qualquer ponto, decisão do líder de 30/08/2026) e `save-por-local.md` §2.1 (o Emissor do Tesla).
+> §1.2 (interferência, como em todas as dungeons: sem save nem mini-mapa lá dentro, decisões do
+> líder de 25/12/2026) e `save-por-local.md` §2 (com a carta Gaiola de Faraday equipada ou com a fonte
+> da interferência destruída, há save e mini-mapa lá dentro; a carta, o Faraday entrega no fim desta
+> dungeon, e o Emissor do Tesla, que dá acesso à fonte, chega no Ato 2).
 > Companion: **Cauã "Volt"**, recrutado nesta mesma dungeon (`CHARS.md`). Nos níveis de cima dos
 > Dutos, um pilar menor da mesma obra do "Pilar Era 1 (canal esculpido)" (`PLACES.md`), cujo pilar grande, no quinto nível, fica para depois (decisão do líder de 23/12/2026).
 
@@ -13,10 +15,10 @@
 O verbo desta dungeon é ensinar, não desafiar: cadeia de 3 sub-circuitos, roteamento de energia
 cooperativo (Gus lê o circuito, Cauã é a corrente). O tipo "tutorial" ganha 1 área secreta porque
 o próprio ato de achar uma é parte do que a abertura precisa ensinar: este é o primeiro lugar do
-jogo em que o jogador aprende que "nem todo cano leva a algum lugar óbvio", e a intensidade de
-save fraca (única do jogo) já sinaliza, por regra e não por texto, que aqui o risco de explorar é
-baixo: é o espaço seguro certo para praticar o hábito de desviar do caminho principal antes de
-esse hábito custar caro nas outras 12 dungeons.
+jogo em que o jogador aprende que "nem todo cano leva a algum lugar óbvio", e o laço curto, com a
+saída ao lado da entrada e a primeira luta a poucos passos da porta (`mundo-topologia.md` §4 item
+1), deixa baixo o risco de explorar: é o espaço seguro certo para praticar o hábito de desviar do
+caminho principal antes de esse hábito custar caro nas outras dungeons.
 
 ## Área secreta A: O quarto cano
 

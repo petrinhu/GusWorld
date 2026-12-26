@@ -8,7 +8,10 @@
 > citado na Área secreta C abaixo — **espiral de Ulam**, decisão do líder), `mundo-topologia.md` §2 (esta é, ela mesma,
 > a dungeon-segredo do mundo, camada distinta das áreas secretas internas aqui descritas), `mundo-topologia.md` §9 (o
 > item-chave Faraday/Tesla como chave de mundo). `docs/design/mecanicas/save-por-local.md`
-> §1.2: intensidade **total**. `docs/design/mecanicas/cartas/dee.md` e a carta passiva Gaiola de
+> §1.2: interferência, sem save nem mini-mapa lá dentro; com a carta Gaiola de Faraday equipada ou com a
+> fonte da interferência destruída, há save e mini-mapa (§2). Se a Gaiola equipada devolve os dois também
+> aqui, onde o scan e o HUD ficam cegos de propósito: em aberto, aguarda o líder (`save-por-local.md` §6,
+> item 10). `docs/design/mecanicas/cartas/dee.md` e a carta passiva Gaiola de
 > Faraday não são tocadas por este documento.
 
 ## Por que 3, e por que jogam justamente com o scan desligado

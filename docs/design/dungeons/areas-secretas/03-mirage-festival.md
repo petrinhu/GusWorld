@@ -6,7 +6,8 @@
 > holográfico); `mundo-topologia.md` §7 (ecossistema neon-glitch, ofuscamento). Sub-locais canônicos (`PLACES.md`):
 > **Caleidoscópio (Mirage)** e **Catacumbas Cult (Mirage, níveis -1/-2/-3)**. Companion: **Iara
 > "Lumen"**, ex-Cult Mirage manipulada por Adila (`CHARS.md`), arco desta dungeon.
-> `docs/design/mecanicas/save-por-local.md` §1.2: intensidade **total**.
+> `docs/design/mecanicas/save-por-local.md` §1.2: interferência, sem save nem mini-mapa lá dentro; com a
+> carta Gaiola de Faraday equipada ou com a fonte da interferência destruída, há save e mini-mapa (§2).
 
 ## Por que 3, e por que todas jogam com o scan
 

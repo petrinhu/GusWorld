@@ -6,14 +6,15 @@
 > **Correção de 12/09/2026:** esta dungeon é o subsolo do Edifício Vance (`D27`), a mesma
 > estrutura subterrânea dos Dutos Infernais, vista aqui pela entrada do lado dos Dutos (o
 > laboratório FIR); ela não é uma dungeon separada de tipo "só batalhas". Por ser a maior das
-> treze dungeons e ter duas entradas, `mundo-topologia.md` §4.1 dá a ela uma área secreta a mais
+> 21 dungeons e ter duas entradas, `mundo-topologia.md` §4.1 dá a ela uma área secreta a mais
 > que o padrão da mista (3, não 2).
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 2 (conceito da dungeon: hub com celas,
 > ondas de guardas FIR, terminais que Gus hackeia) e `mundo-topologia.md` §4.1 (a exceção do `D27`);
 > `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` §4 (a dungeon completa, com as duas
-> entradas); `docs/design/mecanicas/save-por-local.md` §1.2 (intensidade **total**: só se salva na
-> porta).
+> entradas); `docs/design/mecanicas/save-por-local.md` §1.2 (interferência: só se salva na
+> porta, e não há mini-mapa lá dentro) e §2 (com a carta Gaiola de Faraday equipada ou com a fonte
+> da interferência destruída, há save e mini-mapa lá dentro).
 
 ## Por que esta área não é puzzle, mesmo sendo combate sob pressão
 

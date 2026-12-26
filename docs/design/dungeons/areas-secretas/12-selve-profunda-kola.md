@@ -7,8 +7,9 @@
 > `docs/_secret/dungeons/kola-sg3-12262-desfecho.md`). As duas áreas abaixo são desvios opcionais
 > ancoradas só nos beats já públicos (1 e 3), sem alterar a cadeia de missão fixada, sem tocar
 > nenhum beat cifrado, e sem inventar fato de lore novo sobre o espelho, a Era Lendária ou o
-> confronto final. `docs/design/mecanicas/save-por-local.md` §1.2: intensidade **total** (como as
-> outras 12; a Kola não é a exceção fraca, que é só a dungeon de abertura).
+> confronto final. `docs/design/mecanicas/save-por-local.md` §1.2: interferência, sem save nem
+> mini-mapa lá dentro, como em todas as dungeons; com a carta Gaiola de Faraday equipada ou com a
+> fonte da interferência destruída, há save e mini-mapa (§2).
 >
 > Área secreta B segue a mesma régua do `_INDEX.md`: nenhuma área secreta pode depender de o
 > jogador já ter feito a escolha, às cegas, que a própria área premia.

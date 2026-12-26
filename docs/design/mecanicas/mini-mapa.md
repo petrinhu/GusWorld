@@ -1,6 +1,8 @@
 # Sistema de mapa / mini-mapa (GusWorld)
 
-> **Status:** PROPOSTA (brainstorm interativo do criador, 2026-07-13/14). Design; implementação é feat seguinte (consome o `.gmap`/tile_map do domínio de mapa). **O criador pediu VÁRIOS brainstorms de detalhe** para os pontos abaixo; este doc CAPTURA as decisões e marca o que falta.
+> **Status:** PROPOSTA do brainstorm interativo do criador (2026-07-13/14), com as partes decididas pelo líder em 25/12/2026 e 26/12/2026 listadas na linha abaixo. Design; implementação é feat seguinte (consome o `.gmap`/tile_map do domínio de mapa). **O criador pediu VÁRIOS brainstorms de detalhe** para os pontos abaixo; este doc CAPTURA as decisões e marca o que falta.
+>
+> **Decididos pelo líder em 25/12/2026 e 26/12/2026:** o Módulo de Rastro, sem o qual não há mini-mapa nem mapa grande, o lugar dele, na sucata do Pátio, e a revelação só pela exploração, fora a cidade inicial, que é o Núcleo Metropolitano e os Distritos Inferiores (§0); o baú das dungeons extras (§0.1); o Tab em três passos e o mini-mapa em lugar fixo, ligado por padrão (§1); a caneta, o teclado, a borracha, as 8 cores e os desenhos prontos do mapa grande (§1.1); o lugar do Mestre, que não brilha (§4); e, dentro das dungeons, o mini-mapa apagado, o mapa grande com ruído visual e os gastos de bateria (§6). O resto segue proposta.
 >
 > **Filtro de produção (dev solo, ver `gus-abertura.md` §filtro de produção):** faseável se o escopo apertar.
 >
@@ -8,11 +10,15 @@
 
 ## 0. Princípio central: o mini-mapa é DIEGÉTICO e CONQUISTADO (decisão do criador 2026-07-14)
 
-**O mini-mapa NÃO existe no início do jogo — mesmo com a config LIGADA.** Ele é montado peça por peça via hardware/software que a party encontra, cada camada com uma causa diegética real (Pillar 3 levado ao extremo). São **3 missões paralelas**, e cada uma destrava uma camada:
+**O mini-mapa NÃO existe no início do jogo — mesmo com a config LIGADA.** Ele é montado peça por peça via hardware/software que a party encontra, cada camada com uma causa diegética real (Pillar 3 levado ao extremo).
+
+**A primeira peça é o Módulo de Rastro, do Tavus-Drive (decisões do líder de 25/12/2026 e 26/12/2026).** Sem ele não há mini-mapa nem mapa grande (verbatim: "Também só tem mapa grande se encontrar o mesmo item do mini-mapa."). Ele fica na sucata do Pátio (decisão do líder de 26/12/2026, verbatim: "Sucata do Pátio."), e o jogador o acha ainda no começo, antes ou depois da primeira dungeon, conforme o caminho que fizer (verbatim: "ainda no início (antes ou depois da 1a dungeon, depende do jogador)"). O módulo grava o rastro do próprio Gus, e por isso **o mapa só se revela à medida que o jogador explora, exceto a cidade inicial, onde o Gus já mora**, que o mapa já traz inteira (verbatim: "o mapa so vai se revelando à medida da exploração, exceto a cidade inicial onde ele já mora"). A cidade inicial é o Núcleo Metropolitano e os Distritos Inferiores (decisão do líder de 26/12/2026).
+
+Por cima do módulo, são **3 missões paralelas**, e cada uma destrava uma camada:
 
 | Missão | O que encontra | O que destrava | Distância da origem | Dificuldade |
 |---|---|---|---|---|
-| **1** | **O implante** (implante removível de visão) | o **mini-mapa em si** aparece | menor | menor |
+| **1** | **O implante** (implante removível de visão) | **a decidir pelo líder** (o mini-mapa em si vem do Módulo de Rastro, decisão do líder de 25/12/2026; §8) | menor | menor |
 | **2** | Um **repositório perdido** (ver §0.1) com código compilável | a **skill de marcar pontos** no mapa (os marcadores/POIs) | média | média |
 | **3** | **VRAM extra** (chip minúsculo, montado a partir do repositório) | acaba o **OOM** da GPU que renderiza o mapa → **desliga o glitch/fog** de área distante | **média** (filial da Montadora) | maior |
 
@@ -24,20 +30,21 @@
     - **(a) Pagar** pela fabricação: **CARO** para o momento do jogo (valor exato = economy-designer; ver `LOOT-REPOSITORIOS` / TODO), OU
     - **(b) Mini-missão de sucata:** buscar **materiais de sucata com sobra** que justifiquem o gasto da empresa (a filial fabrica de graça se a party traz o insumo excedente). Casa com o Pillar econômico ("faz-se dinheiro/valor com trabalho").
 - **Reconciliação 13-vs-14 dungeons — RESOLVIDA (decisão do criador 2026-07-14, achados PS-R4+PS-R5):** as 3 missões do mini-mapa são **repositórios LEVES** (tier "lugar secreto": 1-2 salas + 1 puzzle), **NÃO dungeons principais**. Consequências:
-  - As **13 dungeons de `mundo-topologia.md` §4 permanecem 13** (o Fibonacci-13 velado fica intacto). Os 3 ficam **dentro dos 21 lugares secretos** do §5 de `mundo-topologia.md`, em vagas já contadas: M1 e M3 nas 2 dos Ferrovelhos, M2 numa das 3 da Zona do Silêncio; a soma 21 + 34 = 55 fica inteira.
+  - As **dungeons de `mundo-topologia.md` §4 não ganham vaga com elas** (hoje são 21, decisão do líder de 25/12/2026). Os 3 ficam **dentro dos 21 lugares secretos** do §5 de `mundo-topologia.md`, em vagas já contadas: M1 e M3 nas 2 dos Ferrovelhos, M2 numa das 3 da Zona do Silêncio; a soma 21 + 34 = 55 fica inteira.
   - A **Zona do Silêncio mantém suas 2 dungeons** (#1 puzzle acústico / #2 mista); o **M2** é um **repositório leve** ao lado delas, não um 3º slot de dungeon.
-  - A **filial da Montadora**, nos Ferrovelhos, ganha **1 repositório leve visitável** (o M3), sem virar 14ª dungeon; a **Montadora principal** segue "lore/quest, não-dungeon" (encontro do Tusk, endgame).
+  - A **filial da Montadora**, nos Ferrovelhos, ganha **1 repositório leve visitável** (o M3), sem virar dungeon; a **Montadora principal** segue "lore/quest, não-dungeon" (encontro do Tusk, endgame).
 - **Fog por marco NÃO — a VRAM segue sendo o conserto de vez (PS-Y9):** o criador escolheu ADIANTAR a VRAM (filial média) em vez de fatiar o raio da névoa por marco. O fog continua binário (liga/desliga), só que a chave chega mais cedo.
-- **Mapa-TAB da ÁREA ATUAL por dificuldade (decisão do criador 2026-07-14, achado PS-Y11):**
-  - **Fácil:** o mapa-TAB da área ONDE o jogador está fica **liberado desde o início** (só o tilemap cru, sem marcadores, sem mundo-múndi). Resolve a janela inicial sem navegação.
-  - **Médio+ (Médio/Difícil/Hardcore):** **zero mapa até achar o implante (M1)** — a conquista diegética vale integral. Consistente com o resto da escala de dificuldade (ex.: névoa só no Médio+).
+- **Mapa da ÁREA ATUAL por dificuldade (decisão do criador 2026-07-14, achado PS-Y11; as diferenças por dificuldade do mini-mapa foram mantidas pelo líder em 23/12/2026):**
+  - **Fácil:** o mapa grande da área ONDE o jogador está fica **liberado desde o início** (só o tilemap cru, sem marcadores, sem mundo-múndi). Resolve a janela inicial sem navegação. **Em conflito (GW-13):** a decisão do líder de 25/12/2026 diz que só há mapa grande com o Módulo de Rastro, sem ressalva de modo; qual das duas vale no Fácil é decisão do líder (§8).
+  - **Médio+ (Médio/Difícil/Hardcore):** **zero mapa até achar o Módulo de Rastro** — a conquista diegética vale integral. Consistente com o resto da escala de dificuldade (ex.: névoa só no Médio+).
 - **O implante e o Gus (Pillar 3):** os membros da party usam o implante real; o **Gus faz reverse-engineering (RE) no hardware dos implantes da party e cria um app que EMULA a função do implante nos óculos dele.** (O Gus não põe implante; ele hackeia/emula, coerente com os óculos táticos + o triângulo de hardware.)
 
 ### 0.1. "Não existem tesouros; existem REPOSITÓRIOS PERDIDOS" (insight canônico, expandido 2026-07-14)
 
 Baús/tesouros clássicos não existem. Detalhamento canônico (nesta seção, §0.1):
-- **TODAS as dungeons SÃO repositórios perdidos / corrompidos** (as 13 de `mundo-topologia.md`).
+- **TODAS as dungeons SÃO repositórios perdidos / corrompidos** (as 21 de `mundo-topologia.md` §4).
 - **O loot nunca é dinheiro/joia.** É **peça de hardware**, **código compilável** (mais barato) ou **algoritmo** (mais caro), **gravado no SSD da party** até ser **vendido** (vira Crédito) ou **usado**. Preço de venda (decisão do líder de 23/12/2026): o achado pequeno vale **13 a 34 cr**; o objeto grande de masmorra, **55, 89 ou 144 cr**; o preço é o mesmo em qualquer loja (`economia.md` §2).
+- **O baú da única dungeon extra que tem baú dá uma peça de valor, não créditos** (decisões do líder de 25/12/2026). O preço de venda dela segue as faixas que o líder aprovou para o baú, pela dificuldade: **21 a 55 cr no Fácil, 13 a 34 no Médio, 8 a 21 no Difícil**; o Hardcore não está nas faixas (§8).
 - **Dois pools distintos de drop (decisão do criador 2026-07-14, achado PS-R3):** não confundir os dois sistemas canônicos:
   - **Pool A — loot de repositório/dungeon:** hardware/código/algoritmo grande, **só-pra-vender** (Pillar "faz-se dinheiro com trabalho"), exceto os 3 do mini-mapa. É o que este doc descreve.
   - **Pool B — insumos de craft:** os **18 ingredientes** dropáveis de `economia.md` (§ craft F3-Alpha) que **entram em receita** e são **usáveis via compilação**. Não são "loot de repositório vendável"; são matéria-prima de craft.
@@ -56,16 +63,29 @@ Casa com Pillar 2 (magia = software) e a compilação-no-cast das cartas.
   - **Clarificação canônica (criador):** as fábricas do Tusk usam sucata pra **baratear a produção E ser eco-friendly**, MAS **não usam só sucata** (são indústrias de tecnologia de PONTA; combinam sucata reciclada + materiais de ponta).
   - **Beat cômico (criador):** em algum ponto aqui, o **Gus se queima de leve na solda elétrica** (perde só **1 HP**, diebegético/humor) e solta uma **rage-line** de hardware (ex.: *"Ai! Viu? É por isso que eu CODO. Software não queima o dedo de ninguém."*; cross-ref o banco de rage em `vozes-party.md`).
 
-## 1. Forma + comportamento visual (decidido 2026-07-14)
+## 1. Forma + comportamento visual (decidido 2026-07-14; Tab e mini-mapa, decisões do líder de 25/12/2026)
 
-**Ambos**, com config no menu (mas ver §0: nada aparece antes da missão 1):
-- **Mapa cheio no TAB — DOIS NÍVEIS:** TAB abre o mapa da **ÁREA atual** (tilemap real em escala menor); um botão/scroll afasta pro **mapa-múndi das 13 áreas** (nós conectados + distância-dificuldade visível). O mapa-múndi é barato (nós+linhas, não tiles).
-- **Mini-mapa de canto: NORTE-FIXO**, raio pequeno ao redor da party (party = ponto/seta no centro). Norte sempre pra cima (mais legível + mais barato que rotacionar). Ligável/desligável nas opções.
-- **Faseável:** se o escopo apertar, mapa-TAB primeiro, mini-mapa de canto depois.
+**Ambos**, com config no menu (mas ver §0: nada aparece antes do Módulo de Rastro):
+- **O Tab passa por três estados, nesta ordem, e volta ao primeiro:** mini-mapa, mapa grande, nada (decisão do líder de 25/12/2026). O mini-mapa é o estado de partida, porque vem ligado por padrão.
+- **Mini-mapa em lugar fixo da tela de jogo, NORTE-FIXO** (o canto, proposta de 2026-07-14), raio pequeno ao redor da party (party = ponto/seta no centro). Norte sempre pra cima (mais legível + mais barato que rotacionar). Ligado por padrão; liga e desliga pelo Tab ou nas opções (decisão do líder de 25/12/2026, verbatim: "quero mini-mapa em lugar fixo da tela de jogo, que ativa/desativa com tab ou nas configs (ligado por default)").
+- **Mapa grande — DOIS NÍVEIS:** o segundo passo do Tab abre o mapa da **ÁREA atual** (tilemap real em escala menor); um botão/scroll afasta pro **mapa-múndi das 13 áreas** (nós conectados + distância-dificuldade visível). O mapa-múndi é barato (nós+linhas, não tiles). As anotações do jogador ficam no mapa grande (§1.1).
+- **Faseável:** se o escopo apertar, mapa grande primeiro, mini-mapa depois.
+
+## 1.1. Anotações no mapa grande: caneta, teclado e borracha (decisões do líder de 25/12/2026)
+
+O mapa grande tem três botões:
+
+1. **Caneta:** abre a caneta para desenho livre sobre o mapa, com **8 cores** simples (decisão do líder de 25/12/2026, verbatim: "8").
+2. **Teclado:** muda para o modo de posicionar um cursor no mapa e escrever, nas mesmas 8 cores da caneta (verbatim: "botao de teclado que muda para posicionar cursor e escrever [mesmas cores a escolher de texto que a caneta]").
+3. **Borracha:** apaga, de uso livre com o mouse ou com as setas do teclado (verbatim: "Deve ter um terceiro botao, de borracha de apagar para uso livre com mouse ou teclas de seta do teclado").
+
+**Desenhos prontos, como feitos à mão (lista fechada pelo líder):** X, O, setas nas 4 direções, interrogação, exclamação, caveira, casa, cadeado, chave, baú, estrela, círculo grande, linha tracejada, pessoa e moeda. Qual botão os põe no mapa, ou se eles ganham botão próprio, segue em aberto (§8).
+
+**Dependência do GlintFx (LEI ZERO, GW-05):** o desenho livre, o texto digitado com cursor, os desenhos prontos posicionados e a borracha dependem de funções do framework, e a borracha é feita pelo GlintFx (decisão do líder de 25/12/2026). O pedido está no barramento, em `inbox/glintfx`, na conversa `mapa-anotacoes`; nada disso se contorna no jogo enquanto a função não existir.
 
 ## 2. Revelação + fog (com causa diegética)
 
-- **Fog of war (revela ao andar):** área não-visitada = escondida; revela conforme a party caminha.
+- **Fog of war (revela ao andar):** área não-visitada = escondida; revela conforme a party caminha, gravada pelo Módulo de Rastro. A exceção é a cidade inicial, que o mapa já traz inteira (decisão do líder de 25/12/2026; §0).
 - **Fog/névoa de área distante = OOM de VRAM:** a GPU dos implantes/óculos tem **pouca VRAM** e sofre **OOM** ao renderizar o mapa longe → o distante aparece **corrompido** (ver §3). **A missão 3 (VRAM extra) resolve o OOM e desliga esse fog distante.**
 - **Gate por dificuldade:** no **Fácil**, a **VRAM extra vem JUNTO com o implante na missão 1** (sem animação extra — é só citado em diálogo, algo como *"Veja, tem uns chips de vram aqui, podemos usar nos nossos implantes e você no seu óculos, Gus."*). Logo, no Fácil não há glitch/fog distante desde cedo. Do **Médio pra cima**, a VRAM é a missão 3 separada, então o fog distante persiste até achá-la. (A MESMA fala de diálogo aparece nos outros níveis quando a party enfim encontra a VRAM extra.)
 
@@ -81,7 +101,7 @@ Depois de compilar o repositório (missão 2), aparecem no mapa:
 - **Sempre:** party; entradas/saídas entre áreas; objetivo atual; **save points / zonas PEM-Faraday**.
 - **Pontos de interesse JÁ descobertos:** dungeons, os 20 interiores de mestre, atalhos (pontes do Euler).
 - **Segredos "?" — EARNED:** um "?" só aparece num local quando **uma carta/poder/NPC avisa** que há algo ali (ex.: cartas-lente Turing/Dee/Bastiat). NÃO há "?" de todos os segredos por padrão. Ao descobrir, o "?" some. Sinergia com as cartas-lente.
-- **Missões (principal/paralela):** **glow neon** ao redor da **área próxima** do objetivo, **sem** o local exato.
+- **Missões (principal/paralela):** **glow neon** ao redor da **área próxima** do objetivo, **sem** o local exato. O lugar do Mestre não brilha (decisão do líder de 25/12/2026): o interior dele só aparece no mapa depois de achado, como os demais pontos de interesse.
 - **Config:** o jogador escolhe o que aparece no mini-mapa, mas **NUNCA** há opção de ligar TODOS os segredos (sem cheat "revelar tudo").
 - **Estilo dos ícones (decidido 2026-07-14): glífos tech/software minimalistas** (monocromáticos, estilo símbolo de terminal/app; ex.: dungeon = colchetes, save = disquete, mestre = glífo de código, "?" = query). Legíveis por FORMA (não só cor → acessível a daltônicos), baratos (sprites pequenos/vetoriais), coerentes com magia=software e a estética do cockpit.
 - **Igual em todos os modos:** a skill de marcar pontos funciona do mesmo jeito em toda dificuldade e não gasta Créditos (decisão do líder de 23/12/2026).
@@ -91,20 +111,23 @@ Depois de compilar o repositório (missão 2), aparecem no mapa:
 - **Slot específico no inventário pra a VRAM**, com **arte de trilhas de cobre se interligando** no slot (estética PCB).
 - **Peso da VRAM extra = 0** (chip minúsculo, tecnologia avançadíssima).
 
-## 6. PEM / Faraday (decisão do criador)
+## 6. Interferência nas dungeons e a carta Gaiola de Faraday (decisões do líder de 25/12/2026 e 26/12/2026)
 
-O **efeito PEM das dungeons** (que já bloqueia save, `save-por-local.md`) **TAMBÉM desativa o mini-mapa / VRAM / skill de marcadores** (a GPU do implante apanha do pulso). A **carta Faraday (EM-Shield)** evita esse efeito ruim — reforça o valor da carta (não protege só o save, protege o mini-mapa também). Cross-ref `_EFEITOS-ESCOLHIDOS.md` (Faraday).
+Dentro de qualquer uma das 21 dungeons, enquanto o sinal está ligado, **não há mini-mapa** (decisão do líder de 25/12/2026, verbatim: "E também não tem mini-mapa! So com a carta gaiola de faraday."; `save-por-local.md` §1.2), e com ele somem lá dentro as camadas que vivem sobre o mapa, a VRAM e os marcadores (§4, §5). **O mapa grande, com o sinal ligado, abre numa tela com ruído visual** (decisão do líder de 26/12/2026, verbatim: "tela com ruído visual"). O mini-mapa volta com a carta **Gaiola de Faraday (EM-Shield)** equipada, ou depois que o jogador acha e destrói a fonte da interferência daquela dungeon, com o Emissor do Tesla (`save-por-local.md` §2). A carta protege o save e o mini-mapa ao mesmo tempo, o que reforça o valor dela. Se o Módulo de Rastro grava o rastro com o sinal ligado, e se o mapa grande sai do ruído com a Gaiola equipada, está em aberto (§8). Cross-ref `_EFEITOS-ESCOLHIDOS.md` (Faraday).
+
+**Bateria lá dentro (decisões do líder de 26/12/2026; regra completa em `save-por-local.md` §2.3):** salvar gasta carga da bateria, um valor fixo, e o mapa gasta carga por segundo que fica aberto (verbatim: "carga da bateria, valor fixo. Usar mapa gasta valor por segundo que o mapa fica aberto"), e o gasto de cada aparelho é o nominal dele mais o da carta (verbatim: "tudo gasta mais bateria, pois tem o gasto nominal do aparelho + o gasto da carta"). Bateria zerada desliga todos os aparelhos, o do mapa inclusive (verbatim: "Todos os aparelhos."). Seguem pendentes os números, que são do `economy-designer`, e, com o líder, se esses gastos valem só dentro da dungeon e qual dos mapas gasta por segundo aberto (`save-por-local.md` §6, item 8).
 
 ## 7. Economia (handoff economy-designer)
 
-- **Vender os implantes:** a party PODE vender os implantes, com **trade-off de perder a feature do mini-mapa**.
+- **Vender os implantes:** a party PODE vender os implantes, com **trade-off de perder a feature do mini-mapa**. Com o mini-mapa vindo do Módulo de Rastro (§0), o que se perde ao vendê-los segue com o líder (§8).
 - **Recompra:** depois dá pra comprar de volta no **comércio de um bairro específico**, por **preço alto o bastante pra ser impossível comprar no início do jogo**. **Handoff `economy-designer`** pra achar esse preço (ancorado na curva de Crédito).
 
 ## 7.5. Persistência no save (requisito FORTE do criador 2026-07-14: "o engine de save deve ser muito robusto!")
 
 **TODO o progresso do mini-mapa/loot fica no save do jogador — nada se perde** (exceto a penalidade intencional de morte, ex.: Hardcore permadeath). Campos que o schema do save passa a guardar:
-- **Hardware/skills:** implante por membro da party + o app emulado do Gus; VRAM; skill de marcadores (compilada); implantes/skills vendidos ou recomprados.
-- **Exploração:** fog-of-war por área (bitmap de tiles descobertos); "?" de segredos já resolvidos; POIs achados.
+- **Hardware/skills:** o Módulo de Rastro; implante por membro da party + o app emulado do Gus; VRAM; skill de marcadores (compilada); implantes/skills vendidos ou recomprados.
+- **Exploração:** fog-of-war por área (bitmap de tiles descobertos, o rastro que o Módulo de Rastro gravou); "?" de segredos já resolvidos; POIs achados.
+- **Anotações do mapa grande (§1.1):** os traços da caneta, os textos escritos e os desenhos prontos postos, com a cor e a posição de cada um, por mapa.
 - **Inventário:** conteúdo do SSD (loot de hardware/código/algoritmo em posse); Créditos.
 - **Config:** mini-mapa on/off, o que os marcadores mostram, nível de zoom preferido.
 - **Estado:** modo de dificuldade.
@@ -113,9 +136,9 @@ O **efeito PEM das dungeons** (que já bloqueia save, `save-por-local.md`) **TAM
 
 ## 8. Fios abertos — VÁRIOS brainstorms pedidos pelo criador
 
-Fios VISUAIS resolvidos 2026-07-14: mapa-TAB dois níveis (§1); mini-mapa de canto norte-fixo (§1); transição do glitch = de-glitch "compilar" ~0.5s (§3); ícones = glífos tech minimalistas (§4); persistência no save (§7.5).
+Fios VISUAIS resolvidos 2026-07-14: mapa grande em dois níveis (§1); mini-mapa de canto norte-fixo (§1); transição do glitch = de-glitch "compilar" ~0.5s (§3); ícones = glífos tech minimalistas (§4); persistência no save (§7.5).
 
-Fios das 3 MISSÕES resolvidos 2026-07-14: lotação (M1 Ferrovelhos / M2 Zona do Silêncio / M3 filial da Montadora nos Ferrovelhos, §0) + coração de cada (§0.2) + **reconciliação 13-vs-14 dungeons** (RESOLVIDA — missões do mini-mapa = repositórios leves fora das 13 principais, ver §0). Resta: puzzle fino de cada, NPCs envolvidos, blocking.
+Fios das 3 MISSÕES resolvidos 2026-07-14: lotação (M1 Ferrovelhos / M2 Zona do Silêncio / M3 filial da Montadora nos Ferrovelhos, §0) + coração de cada (§0.2) + **reconciliação 13-vs-14 dungeons** (RESOLVIDA — missões do mini-mapa = repositórios leves fora das dungeons principais, ver §0). Resta: puzzle fino de cada, NPCs envolvidos, blocking.
 
 Restam:
 - O **repositório perdido** + **loot** como mecânica geral (o que é, como se compila; tipos+valores de hardware; inventário de códigos/algoritmos: quantos, quais, nomes, efeitos).
@@ -124,3 +147,23 @@ Restam:
 - Diálogo canônico da fala da VRAM ("uns chips de vram aqui…") — redação final via `narrative-writer`.
 - Interação com a venda: se vender o implante, o que acontece com a VRAM/skill já compiladas (perde tudo? só o mapa?).
 - Feat de código (`backend-engineer`): estender o schema do save com os campos de §7.5 (bump `save_version` + migrator + teste roundtrip/tamper).
+- Funções do GlintFx para as anotações do mapa grande (§1.1): pedido no barramento, conversa `mapa-anotacoes`, sem contorno.
+
+Abertos pelas decisões do líder de 25/12/2026 e 26/12/2026, cada um uma decisão do líder:
+
+1. **O caminho feito antes do módulo:** se o rastro conta o que o Gus andou antes de achá-lo, ou só dali em diante (§0, §2).
+2. **O Fácil:** o mapa da área desde o início (§0) contra "só tem mapa grande se encontrar o mesmo item do mini-mapa" (decisão de 25/12/2026), com a decisão de 23/12/2026 que manteve as diferenças por dificuldade do mini-mapa no meio.
+3. **O M1, o implante:** o que ele destrava agora que o mini-mapa vem do módulo, e onde fica a VRAM do Fácil, que vinha com ele (§2). A conquista "Mapa Montado" conta as três peças do mini-mapa (`docs/design/mecanicas/conquistas.md`, conquista 65).
+4. **O rastro e o mapa grande dentro da dungeon com o sinal ligado:** se o Módulo de Rastro grava lá dentro o caminho andado, e se o mapa grande sai do ruído visual com a Gaiola equipada, como o mini-mapa volta com ela (§6).
+5. **O Tab com o mini-mapa desligado nas opções:** se o ciclo pula o mini-mapa ou se o Tab o liga de novo (§1).
+6. **Os desenhos prontos:** qual botão os põe no mapa, ou se eles ganham botão próprio (§1.1).
+7. **A caneta e o cursor do teclado pelas setas:** a borracha anda pelo mouse ou pelas setas (§1.1); a caneta e o cursor, ainda não dito.
+8. **As 8 cores:** quais são, e se seguem distintas para quem não distingue cores, com o `art-director` e o `accessibility-specialist`.
+9. **As anotações:** se valem só no mapa da área ou também no mapa-múndi; o tamanho do texto; e as letras que a fonte do jogo desenha, que limitam o que o teclado escreve.
+10. **O Módulo de Rastro na economia:** se ele se vende, como os implantes (§7), e o que se perde ao vender os implantes agora.
+11. **O Hardcore nas faixas do baú das dungeons extras** (§0.1).
+12. **O mapa grande e a aba de mapas do Diário** (`docs/narrative/diary/entries-mapas-timeline.md`), que também se preenche pela exploração: se são o mesmo mapa ou dois.
+
+---
+
+**Última revisão:** 26/12/2026: o lugar do Módulo de Rastro, na sucata do Pátio, e a cidade inicial, o Núcleo Metropolitano e os Distritos Inferiores (§0); o mapa grande com ruído visual dentro das dungeons com o sinal ligado e os gastos de bateria lá dentro (§6); e a lista de fios abertos da §8, pelas decisões do líder de 26/12/2026.

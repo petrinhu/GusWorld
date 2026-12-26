@@ -4,7 +4,8 @@
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 11 (claustro-arena; guardiões-autômatos;
 > pavimento tesselado com buffs posicionais; onda até o altar). `docs/design/mecanicas/save-por-local.md`
-> §1.2: intensidade **total**.
+> §1.2: interferência, sem save nem mini-mapa lá dentro; com a carta Gaiola de Faraday equipada ou com a
+> fonte da interferência destruída, há save e mini-mapa (§2).
 
 ## Por que só 1, e por que ela é gate de maestria, não puzzle
 
