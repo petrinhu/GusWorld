@@ -5331,3 +5331,10 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 
 - **Desenhos prontos:** X, O, setas nas 4 direções, interrogação, exclamação, caveira, casa, cadeado, chave, baú, estrela, círculo grande, linha tracejada, pessoa e moeda.
 - **Verbatim:** "Converse com glintfx sobre o que vai precisar dele para fazer esses desenhos/textos/posicionar imagens. Deve ter um terceiro botao, de borracha de apagar para uso livre com mouse ou teclas de seta do teclado"
+
+## 2026-12-25 22:07 -0300, visitante, soldas, avô e Seu Bertoldo
+
+- **Quem visitou a casa dos Vance:** o Brunus; os outros suspeitos ganham nome numa proposta.
+- **Soldas:** são duas, por duas mãos; valem a entrada da Gargi e a da Edilma.
+- **O avô sem nome:** pista nas genealogias no Ato 2, resposta no Ato 3.
+- **Motivo do Seu Bertoldo:** resolvido neste jogo, na revelação do banco.
