@@ -129,7 +129,7 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
 11. **Catedrais #2 — só batalhas:** claustro-arena; gimmick = guardiões-autômatos da catedral; o pavimento tesselado dá buffs posicionais; onda até o altar.
 12. **Selve Profunda (final) — mista (clímax):** culminante longa; gimmick = tudo junto (puzzle + labirinto + batalha), paletas fundidas (recompensa ato 3), rumo ao confronto final. O ápice. É o fim da viagem; a cadeia dela é a única trava dura do jogo (§1), e a última luta é na Cúpula Sterling, depois da volta pelas drenagens (§11).
 13. **Área faraday — puzzle EM (contornável/atalho):** câmara blindada; gimmick = dentro da gaiola o scan/HUD "cega" (sinal morto) — o Gus resolve às escuras, por dedução pura. **Mecanismo de resolução (decisão do líder, 12/09/2026): a espiral de Ulam** — ver nota abaixo. Guarda carta/item-chave (§9).
-14. **Ferrovelhos (Periferia Industrial) — labirinto com ímãs e guindastes:** a segunda dungeon dos Ferrovelhos (decisões do líder de 25/12/2026). Os ímãs e os guindastes vêm da decisão; o resto do conceito (tema, gimmick e forma) segue a escrever, com o líder. Momento no jogo (GW-41): nos Ferrovelhos; o ato e o gatilho seguem a decidir pelo líder (§10, item 4).
+14. **Ferrovelhos (Periferia Industrial) — labirinto com ímãs e guindastes:** a segunda dungeon dos Ferrovelhos (decisões do líder de 25/12/2026). Os ímãs e os guindastes vêm da decisão; o resto do conceito (tema, gimmick e forma) segue a escrever, com o líder (§10, item 4). Momento no jogo (GW-41): nos Ferrovelhos, aberta no Ato 2, por exploração (decisão do líder de 25/12/2026, entrada das 21:40 de `docs/decisoes-do-lider.md`).
 
 **Nota de resolução (as cordas emaranhadas, decisão do líder, 12/09/2026):**
 
@@ -470,7 +470,7 @@ Restam:
 1. **Layout FINO de cada dungeon** (level design sala-a-sala) — fase de PRODUÇÃO, com o `level-designer` + a engine de mapa. NÃO fazer antes da engine (retrabalho).
 2. **`ENGINE-MAPA-ONDA`** — onda de implementação do loader/compilador de mapa (`convencao-formatos-gw.md`), pré-req de tudo isto virar jogável.
 3. Detalhe: qual carta/item-chave cada lugar secreto e a área faraday guardam (liga a `cartas-technomagik.md` + FARADAY-DUNGEON-ITENS). **O princípio e os tipos de chave já estão fechados em §9 (seed #7); resta só o CONTEÚDO específico por lugar, fase de produção.**
-4. **Dungeon 14, o labirinto dos Ferrovelhos** (decisões do líder de 25/12/2026; §4, conceito 14), com o líder: o conceito, a partir dos ímãs e dos guindastes; o número de áreas secretas dela (§4.1); a vizinhança de tipo com as vielas da Periferia (§4, tipos); a classificação natural × construído; e o ato e o gatilho em que o jogo a mostra (GW-41).
+4. **Dungeon 14, o labirinto dos Ferrovelhos** (decisões do líder de 25/12/2026; §4, conceito 14), com o líder: o conceito, a partir dos ímãs e dos guindastes; a vizinhança de tipo com as vielas da Periferia (§4, tipos); e a classificação natural × construído.
 5. **As sete dungeons extras e o desafio extra das principais** (decisões do líder de 25/12/2026; entradas de 25/12/2026, de 20:01 a 21:53, de `docs/decisoes-do-lider.md`; §4), com o líder: qual das sete áreas recebe cada extra; o tipo e a classificação natural × construído; a lista dos itens que o eremita pode dar; as frases dele; o ato, o lugar e o gatilho em que o jogo mostra cada uma (GW-41); e a forma do desafio extra de cada dungeon principal, com o segredo que o abre.
 
 ## 11. Fim da viagem e última luta (decisão do líder de 23/12/2026)
