@@ -27,6 +27,12 @@ name: Portões de código
 # The list is the union of the four workflows this one replaces.
 on:
   push:
+    # Branch pushes of dependabot/** are covered by pull_request. tags stay on: declaring
+    # branches-ignore alone would stop tag pushes (GitHub rule), so tags is declared too.
+    branches-ignore:
+      - "dependabot/**"
+    tags:
+      - "**"
     paths:
       - "core/**"
       - "content/**"
