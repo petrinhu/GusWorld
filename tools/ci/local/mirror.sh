@@ -90,13 +90,13 @@ GATES="build sanitizadores estatica-cppcheck estatica-clang-tidy segredo segredo
 title_of() {
   case "$1" in
     build) echo "portão 1, zero aviso e testes (build.yml)" ;;
-    sanitizadores) echo "portão 2, sanitizadores (sanitizers.yml)" ;;
-    estatica-cppcheck) echo "portão 3, análise estática cppcheck (cppcheck.yml)" ;;
-    estatica-clang-tidy) echo "portão 3, análise estática clang-tidy (clang-tidy.yml)" ;;
+    sanitizadores) echo "portão 2, sanitizadores (portoes-codigo.yml, job portoes)" ;;
+    estatica-cppcheck) echo "portão 3, análise estática cppcheck (portoes-codigo.yml, job portoes)" ;;
+    estatica-clang-tidy) echo "portão 3, análise estática clang-tidy (portoes-codigo.yml, job portoes)" ;;
     segredo) echo "portão 4, varredura de segredo com histórico (gitleaks.yml)" ;;
     segredo-autotestes) echo "autotestes do guard de segredo e da lista de exceções (gitleaks.yml)" ;;
     gancho-commit) echo "portão 5, mensagem de commit, suíte e gancho (commit-gate.yml)" ;;
-    formatacao) echo "formatação clang-format (clang-format.yml)" ;;
+    formatacao) echo "formatação clang-format (portoes-codigo.yml, job portoes)" ;;
     piso-cmake) echo "piso do CMake 4.1 (cmake_floor.sh, em cada job)" ;;
     camadas) echo "camadas do código (layers.yml)" ;;
     lei-zero) echo "LEI ZERO (lei-zero.yml)" ;;

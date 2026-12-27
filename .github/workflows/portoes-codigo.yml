@@ -1,0 +1,258 @@
+# SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
+# SPDX-License-Identifier: AGPL-3.0-or-later
+#
+# Code gates in ONE job (GW-19 portoes 2 and 3, and the formatting gate of TODO C11).
+# It replaces four workflows (clang-format.yml, clang-tidy.yml, cppcheck.yml and
+# sanitizers.yml) that each paid for their own container, checkout and toolchain install.
+# The four gates run in sequence in this job and the job stops at the first red step.
+#
+# Order: clang-format, clang-tidy, cppcheck, then sanitizers. The sanitizer build lives
+# in build-sanitizers/ inside the checkout, and the file enumerators use find, so the
+# sanitizer build runs LAST: no earlier enumeration can see its generated .cpp files.
+#
+# This file is orchestration only. The logic lives in tools/ci/clang_format/,
+# tools/ci/clang_tidy/, tools/ci/cppcheck/ and tools/ci/sanitizers/, one responsibility each.
+#
+# Declared limit, accepted under the project's GW-09 (latest image, measure it): clang-tools-extra
+# and cppcheck come unpinned from the dnf of fedora:latest. A newer clang-format can change the
+# LLVM style output and turn the tree red with no file changed. Measured so far: clang-format
+# 23.1.5 (Fedora 23.1.5-2.fc45), run 44799179231.
+name: Portões de código
+
+# L-35 and the leader's order of 23/12/2026 ("CI apenas para código, texto não"):
+# this workflow runs only when code, build or CI changes. A push of text only
+# (docs, Markdown, art) does not start it. The list is positive on purpose: a new
+# kind of file stays out until someone names it here. Tag pushes ignore paths.
+# No test reads a docs path as text (checked 23/12/2026), so no text path is listed.
+# The list is the union of the four workflows this one replaces.
+on:
+  push:
+    paths:
+      - "core/**"
+      - "content/**"
+      - "domain/**"
+      - "app/**"
+      - "present/**"
+      - "tests/**"
+      - "cmake/**"
+      - "CMakeLists.txt"
+      - ".clang-format"
+      - ".clang-tidy"
+      - "tools/ci/**"
+      - ".github/workflows/**"
+      - ".gitattributes"
+  pull_request:
+    paths:
+      - "core/**"
+      - "content/**"
+      - "domain/**"
+      - "app/**"
+      - "present/**"
+      - "tests/**"
+      - "cmake/**"
+      - "CMakeLists.txt"
+      - ".clang-format"
+      - ".clang-tidy"
+      - "tools/ci/**"
+      - ".github/workflows/**"
+      - ".gitattributes"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# L-35: a new push on the same branch cancels the old run of THIS workflow.
+# The group carries the workflow name, so the workflows of one push never cancel
+# each other. No deploy runs here, so nothing in progress is lost.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  portoes:
+    name: Formatação, clang-tidy, cppcheck e sanitizadores na mesma imagem
+    runs-on: ubuntu-latest
+    # The job runs inside the distro image. The runner is only the host.
+    container: fedora:latest
+    steps:
+      # The image ships without git. Install it first, so the checkout is a real git
+      # clone (same reason as build.yml, runs 38196743681 and 74fc8eb).
+      - name: Install git (before the checkout)
+        run: dnf -y install git
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # Container jobs run as root, and root sees the workspace as "dubious ownership".
+      - name: Git safe.directory for the container
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
+      # Toolchain from the repository copy. It exports CC and CXX and installs cmake.
+      - name: Install toolchain
+        run: bash tools/ci/env/fedora.sh
+
+      # The one preparation of this job. Every package of the four gates is installed here,
+      # and every tool prints its version, so the log shows what judged the tree.
+      # clang-tools-extra provides clang-format and clang-tidy (the clang package comes from
+      # fedora.sh). libasan and libubsan are the sanitizer runtimes, subpackages of gcc source.
+      # rpm -q exits non-zero for a missing package, which fails the step under set -e.
+      - name: Install the tools of the four gates
+        run: |
+          set -eu
+          dnf -y install clang-tools-extra cppcheck libasan libubsan
+          rpm -q gcc-c++ clang clang-tools-extra cppcheck libasan libubsan
+          clang-format --version
+          clang-tidy --version
+          cppcheck --version
+
+      # Floor from the project's cmake_minimum_required(4.1). Same check as build.yml.
+      - name: Version floor (CMake 4.1)
+        run: bash tools/ci/cmake_floor.sh
+
+      # ---- clang-format -------------------------------------------------------------------
+
+      # Every C and C++ source of the tree, into the list file. Zero is a failure (L-36).
+      - name: clang-format, enumerate the sources (zero is a failure)
+        run: bash tools/ci/clang_format/enumerate.sh "$RUNNER_TEMP/clang-format-sources.txt"
+
+      # Red proof: a badly formatted file must be REJECTED (exit 1 and the id
+      # clang-format-violations), and the output of clang-format must be ACCEPTED.
+      - name: clang-format, red proof (a badly formatted file must be rejected)
+        run: bash tools/ci/clang_format/proof.sh "$RUNNER_TEMP/clang-format-proof"
+
+      # The gate on the real tree: one clang-format process per file. The verdict comes
+      # from judge.sh, not from this file.
+      - name: clang-format, gate on the real tree, one process per file
+        run: bash tools/ci/clang_format/judge.sh "$RUNNER_TEMP/clang-format-sources.txt" "$RUNNER_TEMP/clang-format-real.log"
+
+      # Runs even when the gate is red (always): the patch is the deliverable of a red
+      # gate. patch.sh rewrites the files in place and writes the diff; it never judges.
+      - name: clang-format, reformatting patch
+        if: always()
+        run: bash tools/ci/clang_format/patch.sh "$RUNNER_TEMP/clang-format-sources.txt" "$RUNNER_TEMP/clang-format.patch"
+
+      # The patch is attached to the run as the artifact clang-format-patch. A missing
+      # file is an error, not a silent empty upload.
+      - name: clang-format, upload the patch as the clang-format-patch artifact
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: clang-format-patch
+          path: ${{ runner.temp }}/clang-format.patch
+          if-no-files-found: error
+
+      # ---- clang-tidy ---------------------------------------------------------------------
+
+      # Configure only, to generate the compile database. GUSWORLD_PRESENT is ON here
+      # for the database alone: nothing is compiled. present/ stays blocked for BUILD
+      # (GW-06 and GW-27 of the project laws). This exception was authorized by the project
+      # lead on 12/10/2026 (explicit state, L-02 of the global laws). It applies ONLY to
+      # this step. No other file, job or step inherits this permission: whoever needs it
+      # again asks again.
+      # Module scanning OFF: Ninja would otherwise write GCC module-scan flags into the
+      # database, which clang-tidy rejects. This project uses no C++ modules.
+      - name: clang-tidy, configure only, with present/ in the database
+        run: |
+          set -eu
+          cmake -S . -B "$RUNNER_TEMP/clang-tidy-build" \
+            -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DGUSWORLD_PRESENT=ON \
+            -DCMAKE_CXX_SCAN_FOR_MODULES=OFF
+          test -s "$RUNNER_TEMP/clang-tidy-build/compile_commands.json"
+
+      # Every .cpp of the tree, fixtures excluded. The script refuses an empty list (L-36).
+      - name: clang-tidy, enumerate the sources (zero is a failure)
+        run: bash tools/ci/clang_tidy/enumerate.sh "$RUNNER_TEMP/tidy-sources.txt"
+
+      # The compile database must match the tree in both directions, before the gate runs.
+      - name: clang-tidy, compile database matches the tree exactly (both directions)
+        run: bash tools/ci/clang_tidy/check_db.sh "$RUNNER_TEMP/clang-tidy-build/compile_commands.json" "$RUNNER_TEMP/tidy-sources.txt" "$RUNNER_TEMP"
+
+      # The gate on the real tree: one clang-tidy process per file. Verdict from judge.sh.
+      - name: clang-tidy, gate on the real tree, one process per file
+        run: bash tools/ci/clang_tidy/scan.sh real "$RUNNER_TEMP/tidy-real.log" "$RUNNER_TEMP/tidy-records.txt" "$RUNNER_TEMP/clang-tidy-build" "$RUNNER_TEMP/tidy-sources.txt"
+
+      # Red proof, case WITH the option. Must exit non-zero and print the check id.
+      - name: clang-tidy, red proof, WITH --warnings-as-errors (must fail and name the check)
+        run: bash tools/ci/clang_tidy/scan.sh with "$RUNNER_TEMP/with.log" tests/fixtures/clang_tidy/clang_tidy_fixture.cpp
+
+      # Red proof for a header: the defect sits in a header under <layer>/include/, reached
+      # only by the fixture's #include. It shows the gate reaches a header; it does not by
+      # itself prove the HeaderFilterRegex (see .clang-tidy).
+      - name: clang-tidy, red proof, header under <layer>/include/ with WITH --warnings-as-errors
+        run: bash tools/ci/clang_tidy/scan.sh with "$RUNNER_TEMP/header-with.log" tests/fixtures/clang_tidy/header_fixture.cpp
+
+      # Red proof, case WITHOUT the option: the trap. Must exit 0 with the finding in the log.
+      - name: clang-tidy, red proof, WITHOUT --warnings-as-errors (the trap, must exit 0 with the finding)
+        run: bash tools/ci/clang_tidy/scan.sh without "$RUNNER_TEMP/without.log" tests/fixtures/clang_tidy/clang_tidy_fixture.cpp
+
+      # ---- cppcheck -----------------------------------------------------------------------
+
+      # Configure only, no build. This proves the tree still configures and leaves the
+      # compile database in a directory of its own, outside the checkout.
+      - name: cppcheck, configure only, to generate compile_commands.json
+        run: |
+          set -eu
+          cmake -S . -B "$RUNNER_TEMP/cppcheck-build" -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+          test -s "$RUNNER_TEMP/cppcheck-build/compile_commands.json"
+
+      # Every .cpp and .hpp of the tree, fixtures excluded. Headers are input too. The script
+      # refuses an empty list (zero is a failure, L-36).
+      - name: cppcheck, enumerate the sources (zero is a failure)
+        run: bash tools/ci/cppcheck/enumerate.sh "$RUNNER_TEMP/cc-sources.txt"
+
+      # The gate on the real tree: one cppcheck process over the whole file list. Verdict
+      # from scan.sh and judge.sh. Limit: cppcheck runs without --enable, so a clean result
+      # covers only the default checks (error severity).
+      - name: cppcheck, gate on the real tree
+        run: bash tools/ci/cppcheck/scan.sh real "$RUNNER_TEMP/real.log" "$RUNNER_TEMP/cc-sources.txt"
+
+      # Red proof, case WITH the option. The fixture has one deliberate defect, uninitvar.
+      # judge.sh requires exit 1 AND the finding id in the log.
+      - name: cppcheck, red proof, WITH --error-exitcode=1 (must exit 1 and name uninitvar)
+        run: bash tools/ci/cppcheck/scan.sh with "$RUNNER_TEMP/with.log" tests/fixtures/cppcheck/cppcheck_fixture.cpp
+
+      # Red proof for a header under <layer>/include/: must exit 1 with the finding id.
+      - name: cppcheck, red proof, header under <layer>/include/ with WITH --error-exitcode=1
+        run: bash tools/ci/cppcheck/scan.sh with "$RUNNER_TEMP/cc-header-with.log" tests/fixtures/cppcheck/core/include/gusworld/core/header_probe.hpp
+
+      # Red proof, case WITHOUT the option: THE TRAP. Same fixture, same defect, no
+      # --error-exitcode. judge.sh requires exit 0 WITH the finding in the log.
+      - name: cppcheck, red proof, WITHOUT --error-exitcode (the trap, must exit 0 with the finding)
+        run: bash tools/ci/cppcheck/scan.sh without "$RUNNER_TEMP/without.log" tests/fixtures/cppcheck/cppcheck_fixture.cpp
+
+      # ---- sanitizers (LAST: its build directory lives inside the checkout) ----------------
+
+      # A separate build in build-sanitizers/, never in build/, so the platform build of
+      # build.yml stays free of instrumentation. Sanitizer flags go in CMAKE_CXX_FLAGS and
+      # CMAKE_EXE_LINKER_FLAGS, so every target, the fixtures included, is instrumented.
+      # GUSWORLD_WERROR stays OFF on purpose: the warnings gate is build.yml (portao 1).
+      # -fno-sanitize-recover=all: UBSan recovers by default and the process can exit 0.
+      - name: sanitizers, configure with sanitizers
+        run: |
+          cmake -S . -B build-sanitizers -G Ninja \
+            -DCMAKE_CXX_COMPILER="$CXX" \
+            -DCMAKE_CXX_FLAGS="-fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer -g" \
+            -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=address,undefined" \
+            -DGUSWORLD_SANITIZER_FIXTURES=ON
+
+      - name: sanitizers, build
+        run: cmake --build build-sanitizers
+
+      # The verdict on the inventory is in tools/ci/sanitizers/judge_inventory.sh. This
+      # step only writes the inventory and shows it.
+      - name: sanitizers, count registered tests (zero is a failure)
+        run: |
+          set -eu
+          ctest --test-dir build-sanitizers -N > inventory.txt 2>&1 \
+            || { cat inventory.txt; exit 1; }
+          cat inventory.txt
+          bash tools/ci/sanitizers/judge_inventory.sh inventory.txt
+
+      # The whole suite must be green under the sanitizers. The exit codes 55 and 89
+      # (Fibonacci numbers, below 128 and outside the harness codes 0, 1 and 2) are set on
+      # this step only, so no other gate of the job inherits them.
+      - name: sanitizers, run tests (ctest)
+        env:
+          ASAN_OPTIONS: exitcode=55
+          UBSAN_OPTIONS: exitcode=89
+        run: ctest --test-dir build-sanitizers --output-on-failure
