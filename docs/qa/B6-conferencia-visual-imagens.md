@@ -43,9 +43,9 @@ das 1263), `chunk_00..12`, `manifests/manifest_00..12.txt`, `sheets/sheet_00..12
 | sheet_07 | 100 | `resources/sprites/personagens_inspirados/gus/anims/attack_melee_east/f6.png` → `resources/sprites/personagens_inspirados/gus/anims/run_east/f8.png` |
 | sheet_08 | 100 | `resources/sprites/personagens_inspirados/gus/anims/run/f0.png` → `resources/sprites/solange_vix/east.png` |
 | sheet_09 | 100 | `resources/sprites/solange_vix/north.png` → `resources/vfx/boot_pixel/frame_16.png` |
-| sheet_10 | 100 | `resources/vfx/boot_pixel/frame_17.png` → `resources/vfx/transition_test/boot/boot_00092.png` |
-| sheet_11 | 100 | `resources/vfx/transition_test/boot/boot_00093.png` → `resources/vfx/transition_test/boot/boot_00192.png` |
-| sheet_12 | 63 | `resources/vfx/transition_test/boot/boot_00193.png` → `resources/vfx/transition_test/concept_b_scanline/variant_3.png` |
+| sheet_10 | 100 | `resources/vfx/boot_pixel/frame_17.png` → `resources/vfx/transition_test/boot/boot_00092.png` (removida do repositório em 27/12/2026 por ordem do líder) |
+| sheet_11 | 100 | `resources/vfx/transition_test/boot/boot_00093.png` (removida do repositório em 27/12/2026 por ordem do líder) → `resources/vfx/transition_test/boot/boot_00192.png` (removida do repositório em 27/12/2026 por ordem do líder) |
+| sheet_12 | 63 | `resources/vfx/transition_test/boot/boot_00193.png` (removida do repositório em 27/12/2026 por ordem do líder) → `resources/vfx/transition_test/concept_b_scanline/variant_3.png` (removida do repositório em 27/12/2026 por ordem do líder) |
 
 **1263 de 1263 imagens olhadas. Zero pulos, zero amostragem por hipótese.**
 
@@ -80,15 +80,15 @@ documento pessoal ou nome próprio do líder/família legível em qualquer image
 jogo: sprites de personagem (paperdoll 2D, 4 direções), ícones de UI/HUD, concept art (retrato/frente com
 fundo branco, gerado ou ilustrado — sem indício de fotografia real: sem moiré, sem reflexo, sem borda de
 monitor), texturas de mundo (arquitetura, flora, fauna, veículos, props), e uma animação de boot de
-terminal **fictício e in-fiction** (240 frames em `resources/vfx/transition_test/boot/`, mais
-`resources/vfx/boot_pixel/` e `resources/vfx/boot_pixel_test/`) com texto tipo `LOADING SYSTEM...
+terminal **fictício e in-fiction** (240 frames em `resources/vfx/transition_test/boot/` (removida do repositório em 27/12/2026 por ordem do líder), mais
+`resources/vfx/boot_pixel/` e `resources/vfx/boot_pixel_test/` (removida do repositório em 27/12/2026 por ordem do líder)) com texto tipo `LOADING SYSTEM...
 MOUNTING DRIVES... OK INITIALIZING CORE... OK` e linhas de memória fabricadas/embaralhadas propositalmente
 (ex.: `*PMB:f413264002: 10079) { R5%f41.0B); OF 0.000.0 CED-r-obg; ...`) — flavor text de sci-fi retro para
 o próprio jogo, sem hostname real, sem caminho de usuário, sem valor financeiro real, sem nome de pessoa.
 
 ### Severidade BAIXA / informativa
 
-1. **`resources/vfx/boot_pixel_test/REJECTED_pro_hallucination_frame001.png`** — frame de teste de boot
+1. **`resources/vfx/boot_pixel_test/REJECTED_pro_hallucination_frame001.png` (removida do repositório em 27/12/2026 por ordem do líder)** — frame de teste de boot
    que renderiza o texto `CYBERDYNE SYSTEMS CORP. / MODEL 101A TERMINAL / (C) 1984-2029` — referência
    reconhecível à Cyberdyne Systems e ao "modelo 101" da franquia *Terminator*. Não é vazamento de dado
    pessoal (é conteúdo fictício gerado), mas é risco de IP/marca registrada num repositório público FOSS.

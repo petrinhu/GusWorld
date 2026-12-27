@@ -30,7 +30,7 @@ conceito** — distinto dos sprites de jogo direcionais (esses estão em
 | `vehicles/` | 5 | FIR truck, runner bike, Sterling van, toca-discos da Linda, underground wave |
 | `props/` | 10 | agulha da Linda, medalha do Vorto, caderno do Salviano, Tavus-Drive, óculos táticos, matriz ortodôntica, tomo pilha, scanner do Yakov, drone do Sterling, recursive order gear |
 | `ui_frames/` | 2 | runic UI frame, buymecoffe |
-| `card-frame-tests/` | vários | mockups de moldura de carta (alguns TRACKED no git) |
+| `card-frame-tests/` | vários | mockups de moldura de carta (alguns TRACKED no git; pasta removida em 27/12/2026 por ordem do líder) |
 
 ## Elementos velados embutidos (não rotular em doc público)
 

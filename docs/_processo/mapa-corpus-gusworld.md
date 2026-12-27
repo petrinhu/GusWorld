@@ -69,7 +69,7 @@ Só `playtest_plan_vs.md` ("Proposta para ratificação", não canônico).
 - **`dialogues/`** (4 arquivos `.dlg.txt`): roteiro de diálogo em formato-texto próprio (ver Seção 6).
 - **`translations/`** (3 arquivos): `pt_br.md` (locale primário, formato `## CHAVE_UPPER_SNAKE`), `en_intl.md`, `README.md`.
 - **`prompts_images/`** (204 arquivos `.md`): prompts de geração de imagem por categoria (arquitetura, consumíveis, ambientes, fauna/flora, feitos, hardware_triad, tableaus históricos, logos/glifos, props, cartas rúnicas, texturas, tradições, ui_frames, veículos, VFX de glitch). Ver Seção 5: são PROMPTS, não ativos prontos.
-- **`images/`** (79 PNGs em 11 subpastas + 1 solto): amostras de arte já geradas (arquitetura, consumíveis, fauna, flora, logos/glifos, props, cartas rúnicas, tradições, ui_frames, veículos) + `card-frame-tests/` (24 PNGs de teste de moldura de carta).
+- **`images/`** (79 PNGs em 11 subpastas + 1 solto): amostras de arte já geradas (arquitetura, consumíveis, fauna, flora, logos/glifos, props, cartas rúnicas, tradições, ui_frames, veículos) + `card-frame-tests/` (24 PNGs de teste de moldura de carta; pasta removida em 27/12/2026 por ordem do líder).
 - **`sprites/`** (893 PNGs em 88 pastas de 1º nível): ver Seção 5.
 - **`glb/`** (8 arquivos `.glb`, 402 MB): modelos 3D. Ver Seção 3 - contradiz a afirmação de que foram deletados.
 - **`vfx/`** (281 arquivos): boot pixel, testes de transição.
@@ -246,7 +246,7 @@ Juntando 3.0-3.5: o corpus **não é uniformemente 3D nem uniformemente 2D** - e
 
 ### Imagens de referência (`resources/images/`)
 
-**FATO**: 79 PNGs em 11 subpastas temáticas (arquitetura 9, card-frame-tests 24, consumíveis 7, fauna 6, flora 6, logos/glifos 7, props 10, cartas rúnicas 5, tradições 3, ui_frames 2, veículos 5) + 1 arquivo solto na raiz de `images/`. Estes **são ativos de imagem já gerados** (formato PNG pronto para uso), em contraste com a pasta seguinte.
+**FATO**: 79 PNGs em 11 subpastas temáticas (arquitetura 9, card-frame-tests 24 (removida em 27/12/2026 por ordem do líder), consumíveis 7, fauna 6, flora 6, logos/glifos 7, props 10, cartas rúnicas 5, tradições 3, ui_frames 2, veículos 5) + 1 arquivo solto na raiz de `images/`. Estes **são ativos de imagem já gerados** (formato PNG pronto para uso), em contraste com a pasta seguinte.
 
 ### Prompts de imagem (`resources/prompts_images/`)
 
@@ -254,11 +254,11 @@ Juntando 3.0-3.5: o corpus **não é uniformemente 3D nem uniformemente 2D** - e
 
 ### VFX (`resources/vfx/`)
 
-281 arquivos em `boot_pixel/`, `boot_pixel_test/`, `transition_test/` (com subpastas `boot`, `concept_a_iris_scan`, `concept_b_scanline`) - não abri arquivo a arquivo, mas os nomes indicam sequências de teste de transição/boot já renderizadas.
+281 arquivos em `boot_pixel/`, `boot_pixel_test/`, `transition_test/` (com subpastas `boot`, `concept_a_iris_scan`, `concept_b_scanline`; as pastas `boot_pixel_test/` e `transition_test/` saíram do repositório em 27/12/2026 por ordem do líder) - não abri arquivo a arquivo, mas os nomes indicam sequências de teste de transição/boot já renderizadas.
 
 ### Cartas / runas
 
-`resources/images/runic_cards/` (5 PNG prontos) + `resources/prompts_images/runic_cards/` (prompts, contagem incluída nos 204 acima) + `resources/images/card-frame-tests/` (24 PNG de teste de moldura, incluindo subpastas `cards/`, `lumkey/`, `recolor/`).
+`resources/images/runic_cards/` (5 PNG prontos) + `resources/prompts_images/runic_cards/` (prompts, contagem incluída nos 204 acima) + `resources/images/card-frame-tests/` (24 PNG de teste de moldura, incluindo subpastas `cards/`, `lumkey/`, `recolor/`; pasta removida em 27/12/2026 por ordem do líder).
 
 ### Áudio (`assets/`)
 
