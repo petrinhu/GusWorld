@@ -5848,3 +5848,14 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Texto da 1ª conversa (decisão do líder, como o orquestrador a registra):** na caixa de diálogo aparece "... (apenas faz saudação com 2 dedos na orelha)". Não há fala do morador nessa conversa.
 - **Enigma só na 2ª conversa (verbatim da resposta do líder):** "Só na 2ª vez". Nas palavras do líder: "na segunda vez, quando já conhece Gus, pode falar uma frase". A fala 3 ("Aqui a voz não vai longe...") é a que vem nessa 2ª conversa.
 - **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Saudações ao Gus" e a fala 3 da Zona do Silêncio.
+
+## 2026-12-28, fala 3 da Zona do Silêncio: sem enigma; gesto antes da visita, fala de pós-visita depois
+
+- **Substitui a entrada anterior de 28/12/2026 sobre o enigma só na 2ª conversa (e, em parte, a de "Só o gesto").** Essas entradas ficam como registro histórico, sem apagar. O que vale agora é esta.
+- **Decisão do líder (verbatim):** "1a vez: gesto escrito. 2a vez: fala de pós visita. Sem enigma! O jogador fica na dúvida sem tem algo ali, ou se torna dungeon escondida".
+- **Antes da visita do Gus à dungeon (resposta do líder, verbatim):** "Repete o gesto (Recomendado)". Toda conversa antes da visita repete o gesto escrito, sem fala do morador.
+- **Depois da visita:** a fala de pós-visita, que reage à coragem de quem entrou sem dizer o que havia lá. O texto dessa fala ainda não está escrito; ela entra na pendência de escrita e aprovação das falas de pós-visita (`TODO.md`, D147, acompanhamento (a)).
+- **Fala 3 do morador do jardim:** retirada como enigma. A numeração das outras falas não muda; a linha 3 fica marcada como retirada.
+- **Motivo (do líder):** sem enigma, o jogador fica na dúvida se há algo ali ou se a entrada se torna dungeon escondida.
+- **Contagem vigente de D147:** 53 falas de primeira visita mais o gesto.
+- **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Zona do Silêncio" (fala 3 retirada) e seção "Saudações ao Gus"; `TODO.md`, item D147.
