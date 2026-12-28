@@ -28,6 +28,7 @@ Do cânone: a voz não vai longe e se fala de perto; o cumprimento "Frequência 
 1. **Convite**, uma criança do bairro: "Psiu, chega perto. No Vetor do Cego, a regra é nunca mandar quem está vendado pro lado daquela entrada. Mas você não está vendado. Vai lá?"
 2. **Medo**, quem mexe com rádio: "Frequência boa. Meu rádio pega qualquer estação, mas é só pôr ele pra dentro daquela entrada que ele chia. Aqui ninguém vai aonde o rádio não vai."
 3. **Enigma**, quem cuida de um jardim: "Aqui a voz não vai longe. Quem pergunta 'tem alguém aí?' nunca chega a ser ouvido. Por isso ninguém sabe quem está ali dentro. Nem se tem alguém."
+   (Só na 2ª conversa, quando o morador já conhece o Gus. Na 1ª, a caixa mostra "... (apenas faz saudação com 2 dedos na orelha)".)
 
 ### Orla Recursiva
 
@@ -186,7 +187,7 @@ Decisão do líder de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de 28/12/
 - **Regra do nome:** na primeira conversa com cada morador, a saudação diz "estranho" no lugar de "Gus" (ex.: "Oi, estranho! Que alegria encontrar você."). Da segunda conversa em diante, diz "Gus".
 - **Escolha da saudação:** a cada conversa sai qualquer uma das 25 (resposta do líder de 28/12/2026, `docs/decisoes-do-lider.md`, entrada de 28/12/2026). Por isso o humor do morador muda de uma conversa para outra.
 - **Falas que já cumprimentam:** as falas 1, 2, 7, 11 e 17 já começam com cumprimento ("Psiu, chega perto", "Frequência boa", "Boa raiz", "A engrenagem te guie", "Boa raiz"). Nelas não sai saudação antes da fala (resposta do líder: "Sem saudação (Recomendado)"). As outras 49 falas recebem a saudação antes.
-- **Zona do Silêncio, fala 3:** o cumprimento do povo ali é só um gesto silencioso (dois dedos na orelha), sem palavras. A fala 3 não recebe saudação escrita; o morador faz o gesto e diz a fala (resposta do líder: "Só o gesto (Recomendado)").
+- **Zona do Silêncio, fala 3:** o cumprimento do povo ali é um gesto silencioso (dois dedos na orelha), sem palavras e sem animação no jogo nem no framework (decisão do líder de 28/12/2026, que substitui o registro anterior do gesto). Na 1ª conversa, a caixa de diálogo mostra só "... (apenas faz saudação com 2 dedos na orelha)". A fala 3 (enigma) só aparece na 2ª conversa, quando o morador já conhece o Gus; nas palavras do líder: "na segunda vez, quando já conhece Gus, pode falar uma frase". Onde fica: `docs/decisoes-do-lider.md`, entrada de 28/12/2026 (gesto por escrito).
 - **Animadas:** SAU-01 "Oi, Gus! Que alegria encontrar você."; SAU-02 "E aí, Gus! Que bom te ver!"; SAU-03 "Oi, Gus! Hoje eu acordei cantando."; SAU-04 "Olá, Gus! Fico feliz quando alguém vem falar comigo."; SAU-05 "Oi, Gus! Se eu soubesse que você vinha, tinha feito bolo."
 - **Neutras:** SAU-06 "Oi, Gus..."; SAU-07 "Oi, Gus. Fique à vontade."; SAU-08 "Oi, Gus. Tá de passagem, né?"; SAU-09 "Oi, Gus. Hum, por onde eu começo..."; SAU-10 "Ô, Gus, escuta só..."
 - **Desanimadas:** SAU-11 "Ah... oi, Gus."; SAU-12 "Olá, Gus. Ando meio sem ânimo..."; SAU-13 "Oi, Gus. Estou com preguiça até de dizer oi..."; SAU-14 "Ah, Gus. Nenhuma novidade, como sempre..."; SAU-15 "Oi, Gus. Hoje não é o meu dia..."

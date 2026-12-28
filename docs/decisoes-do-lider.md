@@ -5840,3 +5840,11 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Fala 3, Zona do Silêncio (verbatim da resposta do líder):** "Só o gesto (Recomendado)". O povo ali cumprimenta com gesto silencioso (dois dedos na orelha), sem palavras. A fala 3 (quem cuida do jardim) não recebe saudação escrita: o morador faz o gesto e diz a fala.
 - **Regra do nome:** não muda; continua a da entrada de 28/12/2026 acima (na primeira conversa, "estranho"; da segunda em diante, "Gus").
 - **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Saudações ao Gus"; `TODO.md`, item D147.
+
+## 2026-12-28, fala 3 da Zona do Silêncio: gesto escrito, sem animação; o enigma só na 2ª conversa
+
+- **Substitui, em parte, a entrada de 28/12/2026 "regras de uso das saudações ao Gus" (fala 3, "Só o gesto (Recomendado)").** Aquela entrada fica como registro histórico, sem apagar. O que vale agora é esta.
+- **Gesto sem animação (verbatim do líder):** "nao tem esse nivel de animação de colocar os dedos na orelha no jogo nem no framework". Por isso o gesto não vira animação: fica escrito na caixa de diálogo.
+- **Texto da 1ª conversa (decisão do líder, como o orquestrador a registra):** na caixa de diálogo aparece "... (apenas faz saudação com 2 dedos na orelha)". Não há fala do morador nessa conversa.
+- **Enigma só na 2ª conversa (verbatim da resposta do líder):** "Só na 2ª vez". Nas palavras do líder: "na segunda vez, quando já conhece Gus, pode falar uma frase". A fala 3 ("Aqui a voz não vai longe...") é a que vem nessa 2ª conversa.
+- **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Saudações ao Gus" e a fala 3 da Zona do Silêncio.
