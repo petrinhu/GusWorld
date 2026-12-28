@@ -1,6 +1,7 @@
 # Falas dos moradores perto das dungeons extras
 
-> **Status:** aprovado pelo líder em 28/12/2026, por pergunta: as falas 1 a 18 de 54, do texto da proposta de 26/12/2026, seção 3, sem alteração (`docs/decisoes-do-lider.md`, entrada de 28/12/2026). Seguem em aberto as falas 19 a 54, dos doze lugares que ainda não foram aprovados (`TODO.md`, D147).
+> **Status:** aprovado pelo líder em 28/12/2026, por pergunta: as falas 1 a 36 de 54, do texto da proposta de 26/12/2026, seção 3, sem alteração (`docs/decisoes-do-lider.md`, entradas de 28/12/2026). Seguem em aberto as falas 37 a 54, dos seis vilarejos que ainda não foram aprovados (`TODO.md`, D147).
+> **Saudações ao Gus:** o líder decidiu, em 28/12/2026, que os moradores cumprimentam o Gus com saudações variadas (animadas, menos animadas, irônicas, irritadas), e não sempre a mesma. A lista de saudações segue em proposta.
 > **Onde e quando:** cada fala é dita por um morador, em caixa de diálogo, quando o Gus conversa com ele perto da entrada de uma dungeon extra. Não é placa. O lugar de cada dungeon extra sai de sorteio entre as áreas não urbanas e os vilarejos; cada lugar do sorteio precisa das três falas, para o caso de a extra cair nele (decisão do líder de 26/12/2026, 14:45 a 14:55).
 > **Cross-refs:** `docs/decisoes-do-lider.md` (entradas de 26/12/2026, 14:45 a 14:55, e de 28/12/2026); `docs/design/mundo-topologia.md` §4 e §10, item 5; `docs/narrative/environments/07-zona-do-silencio.md`, `02-selve-sombria.md`, `03-catedrais-neo-sylvania.md` e `08-selve-profunda.md`; `docs/narrative/factions.md`; `docs/narrative/lore-bible.md`; `docs/narrative/tradicoes-cultura.md`; `PLACES.md` §4 e §5b.
 
@@ -70,6 +71,60 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 17. **Medo**, quem cuida da plantação: "Boa raiz. O medo daquela entrada passa de avó pra neto, igual semente. Por isso ninguém daqui entrou."
 18. **Enigma**, quem borda: "Cada espiral que a gente borda sai diferente. Com aquela entrada é igual: cada um imagina alguém lá dentro, e tem quem jure que não tem ninguém."
 
-## 3. Os doze vilarejos ainda não aprovados
+### Acaceiro Antigo
 
-As falas de Acaceiro Antigo, Vale Ferraz, Margem-do-Pelicano, Selve-do-Norte, Pedra-Cantante, Vale Boroshova, Garça-Preta-Nova, Caracará-Cinza, Sabiá-de-Bronze, Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal (falas 19 a 54) ficam na proposta de 26/12/2026 (rascunho fora do repositório, seção 3), e aguardam aprovação do líder. Até lá, não entram em documento de canon.
+- Do cânone: a madeira resistente do lugar (`PLACES.md` §4; `docs/narrative/deep/eras/era-1-pre-codigo/capitulo-09-02-vestigios-biologicos-sementes-fungos-flora.md`).
+- Meu: quem sabe de cor a história das famílias; a criança que pede uma história nova.
+
+19. **Convite**, uma criança: "Você vai entrar lá? Então me traz uma história de lá de dentro. Aqui todo mundo só conta as mesmas."
+20. **Medo**, quem trabalha a madeira: "A madeira daqui aguenta chuva, frio e cupim. A gente não aguenta nem chegar perto daquela entrada."
+21. **Enigma**, quem sabe de cor as histórias do vilarejo: "Eu sei de cor a história de cada família daqui. Daquela entrada, não sei nem o começo: se é história de alguém, de alguma coisa ou de ninguém."
+
+### Vale Ferraz
+
+- Do cânone: o milho ferraz (`PLACES.md` §4).
+- Meu: o recorde das crianças; a galinha da vizinha.
+
+22. **Convite**, quem planta milho: "Eu ia lá ver, mas o milho não se colhe sozinho. Você não tem milho pra colher, tem? Então vai."
+23. **Medo**, uma criança: "O recorde daqui é encostar a mão na beirada daquela entrada. Quem conseguiu voltou correndo e até hoje não sabe dizer por quê."
+24. **Enigma**, quem debulha milho na varanda: "A galinha da vizinha sumiu perto daquela entrada e voltou no outro dia, calminha. Quem será que ela encontrou lá dentro? Se é que encontrou alguém."
+
+### Margem-do-Pelicano
+
+- Do cânone: a batata-de-margem; o vilarejo sob proteção do Pelicano Branco (`PLACES.md` §4).
+- Meu: o resto.
+
+25. **Convite**, uma criança: "Você é de fora, né? Quem é de fora tem mais coragem. Entra lá e me diz se é tão escuro quanto parece."
+26. **Medo**, quem planta batata-de-margem: "Batata a gente arranca do escuro da terra sem medo nenhum. Agora, o escuro daquela entrada ninguém aqui encara."
+27. **Enigma**, quem sabe da vida de todo mundo: "Aqui todo mundo sabe da vida de todo mundo. Mas da vida de quem está lá dentro, ninguém sabe nada. Se é que tem alguém."
+
+### Selve-do-Norte
+
+- Do cânone: a raiz-amarga; o vilarejo fica no norte (`PLACES.md` §4).
+- Meu: o resto.
+
+28. **Convite**, quem racha lenha: "Você veio de longe até aqui no norte. Quem anda tanto assim não tem medo de entrar ali, tem?"
+29. **Medo**, quem colhe raiz-amarga: "Aqui a gente come raiz-amarga sem fazer careta. Perto daquela entrada, todo mundo faz. Por isso ninguém entrou."
+30. **Enigma**, uma criança: "A gente fala 'quem está lá dentro'. Mas ninguém sabe se é quem ou se é o quê."
+
+### Pedra-Cantante
+
+- Do cânone: a erva-de-pedra; a madeira resistente, a preferida para fazer instrumento (`PLACES.md` §4; `capitulo-09-02-vestigios-biologicos-sementes-fungos-flora.md`).
+- Meu: a erva teimosa que cresce até no meio da pedra.
+
+31. **Convite**, quem colhe erva-de-pedra: "A erva-de-pedra cresce até no meio da pedra, de tão teimosa. Pra entrar ali, tem que ser teimoso igual. Você é?"
+32. **Medo**, quem faz instrumento de madeira: "Eu faço instrumento, e nenhum sai bom sem paciência. Paciência eu tenho. Coragem pra entrar ali, não, e ninguém daqui teve."
+33. **Enigma**, uma criança: "Dizem que lá dentro mora uma resposta. Só que ninguém lembra mais qual era a pergunta."
+
+### Vale Boroshova
+
+- Do cânone: o vale é refúgio da família Boroshova-Vance. As falas não citam a família, por decisão do líder de 28/12/2026: falam só do vale. O vale entra no sorteio das dungeons extras com estas falas neutras.
+- Meu: nada além das falas.
+
+34. **Convite**, uma criança: "Todo dia alguém daqui diz 'amanhã eu entro ali'. O amanhã nunca chega. Que tal você ir hoje?"
+35. **Medo**, quem sobe o morro todo dia: "Aqui no vale a gente sobe e desce morro sem medo nenhum. Naquela entrada, ninguém teve coragem de entrar. Nem os mais valentes."
+36. **Enigma**, quem estende roupa no varal: "Os mais velhos dizem que lá dentro tem alguém. Os mais novos dizem que não tem ninguém. Cada um jura que tem razão."
+
+## 3. Os seis vilarejos ainda não aprovados
+
+As falas de Garça-Preta-Nova, Caracará-Cinza, Sabiá-de-Bronze, Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal (falas 37 a 54) ficam na proposta de 26/12/2026 (rascunho fora do repositório, seção 3), e aguardam aprovação do líder. Até lá, não entram em documento de canon.

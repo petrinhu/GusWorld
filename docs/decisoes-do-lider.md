@@ -5786,3 +5786,12 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Texto:** exatamente o da proposta de 26/12/2026, seção 3, sem alteração.
 - **Alcance:** 18 de 54 falas, nos lugares Zona do Silêncio, Orla Recursiva, Selve Sombria, Catedrais Neo-Sylvania, Selve Profunda e Pelicano Branco. As 36 falas dos outros doze lugares seguem pendentes.
 - **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`; `TODO.md`, item D147 (em andamento, 18 de 54).
+
+## 2026-12-28, falas dos moradores perto das dungeons extras: 36 de 54 aprovadas
+
+- **Aprovação (verbatim das respostas do líder):** falas 19 a 21 (Acaceiro Antigo), 22 a 24 (Vale Ferraz), 25 a 27 (Margem-do-Pelicano), 28 a 30 (Selve-do-Norte), 31 a 33 (Pedra-Cantante) e 34 a 36 (Vale Boroshova), "Aprovar as três" em cada caso, exceto o Vale Boroshova, "Sim, com as três".
+- **Vale Boroshova (verbatim da pergunta do líder):** o vale entra no sorteio das dungeons extras com essas falas neutras, sem citar a família. O cânone dá o vale como refúgio da família Boroshova-Vance; por isso as falas falam só do vale.
+- **Texto:** exatamente o da proposta de 26/12/2026, seção 3, sem alteração.
+- **Alcance:** 36 de 54 falas, nos lugares Zona do Silêncio, Orla Recursiva, Selve Sombria, Catedrais Neo-Sylvania, Selve Profunda, Pelicano Branco, Acaceiro Antigo, Vale Ferraz, Margem-do-Pelicano, Selve-do-Norte, Pedra-Cantante e Vale Boroshova. As 18 falas dos seis lugares restantes (Garça-Preta-Nova, Caracará-Cinza, Sabiá-de-Bronze, Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal) seguem pendentes.
+- **Saudações ao Gus (verbatim do pedido do líder):** "seria interessante se eles saudassem o Gus sempre com saudacoes varias, como: \"Oi, Gus...[]\" e outras mais animadas, menos animadas, ironicas, irritadas como \"nao sei por que desejam bom dia, ultimamente tudo está ruim. MAs com você eu falo... []\"". Decisão tomada: as falas dos moradores cumprimentam o Gus com saudações variadas, não sempre a mesma. A lista de saudações ainda está em proposta e não entra em documento de canon até aprovação.
+- **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`; `TODO.md`, item D147 (em andamento, 36 de 54).
