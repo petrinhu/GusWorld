@@ -5959,3 +5959,9 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Substitui:** as falas de chegada 1, 2 e 4 a 9 da versão anterior (sem sotaque), e a regra de sorteio entre as 25 saudações de qualquer lugar, para os três lugares escritos.
 - **Status:** falas de depois da visita: 9 de 54 escritas e aprovadas. Saudações: 15 novas (3 lugares com 5 cada); os 15 lugares ainda não feitos sorteiam entre as 25 antigas, como base.
 - **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seções "Falas de depois da visita" e "Saudações por lugar", e as falas 1, 2 e 4 a 9 das áreas.
+
+## 2026-12-28, roteiro das falas 10 a 18 aprovado; "mecê" no lugar de "você" nas falas caipiras
+
+- **(1) Roteiro das falas 10 a 18 (resposta do líder, 28/12/2026):** "Aprovar" nos três lugares: Catedrais Neo-Sylvania (caipira, falas 10 a 12), Selve Profunda (sotaque de Manaus, falas 13 a 15) e Pelicano Branco (caipira, falas 16 a 18). Ainda é roteiro: as falas 10 a 18 não estão escritas no documento de falas.
+- **(2) Pronome no sotaque caipira (resposta do líder, 28/12/2026):** "Usar \"mecê\" (Recomendado)". Nas falas caipiras, "mecê" troca "você" (ex.: "Mecê vai entrar ali?"). A regra vale também para as falas de chegada já aprovadas de Catedrais Neo-Sylvania e Pelicano Branco, que voltam para aprovação com "mecê".
+- **Onde vive:** `docs/narrative/guia-dialogos.md`, seção 13.5 (regra do "mecê").

@@ -329,6 +329,7 @@ Marcas da skill /humanizar que valem para diálogo. Os números são os da skill
 - **Escopo:** o sotaque vale para as falas dos moradores (as 54 falas de primeira visita e as 25 saudações, já aprovadas, ganham sotaque; o texto ajustado volta para aprovação do líder). O sotaque ligado ao lugar é o contexto declarado de 13.2.
 - **Como se aplica:** antes de escrever as falas, pesquisa-se o que muda na fala de cada sotaque e nos regionalismos (pesquisa em rascunho fora do repositório, seção 11, ainda sem commit), e só então se escrevem as falas.
 - **Pendente:** resolvido. A pesquisa dos sotaques e o sorteio estão feitos e aceitos; o que falta é o texto ajustado das falas, que volta para aprovação.
+- **Pronome no sotaque caipira (resposta do líder, 28/12/2026, "Usar \"mecê\" (Recomendado)"):** nas falas dos moradores de sotaque caipira (Catedrais Neo-Sylvania e Pelicano Branco), "mecê" troca "você", por exemplo "Mecê vai entrar ali?". Vale também para as falas de chegada já aprovadas desses dois lugares, que voltam para aprovação com "mecê" no lugar de "você". O Gus e os companheiros não usam "mecê".
 
 ---
 
