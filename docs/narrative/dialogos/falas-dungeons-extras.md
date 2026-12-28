@@ -49,17 +49,17 @@ Do cânone: o caçador-coletor do Pelicano Branco em trânsito, que leva cesto e
 
 Do cânone: o cumprimento "A engrenagem te guie."; o aprendiz que acerta os cronômetros; o monge quieto, que observa mais do que fala; o peregrino da cidade; o passo que se ouve de longe.
 
-10. **Convite**, um aprendiz: "Você vai entrar ali? Eu ia junto, mas tenho que acertar os cronômetros antes de anoitecer. Depois me conta tudo?"
-11. **Medo**, um monge da Ordem: "A engrenagem te guie. Que eu saiba, nenhum monge entrou ali. Não é proibido; só que ninguém quis ser o primeiro."
-12. **Enigma**, quem vem da cidade em peregrinação: "Na catedral, qualquer passo se ouve de longe. Daquela entrada eu nunca ouvi nada. Ou quem está lá sabe ficar bem quieto, ou não tem ninguém."
+10. **Convite**, um aprendiz: "Mecê vai entrar ali? Eu ia junto, mas tenho que acertar os cronômetros antes de anoitecer. Depois me conta tudo?"
+11. **Medo**, um monge da Ordem: "A engrenagem te guie. Que eu saiba, nenhum monge entrou ali. Não é proibido, mecê entende. Só que ninguém quis ser o primeiro."
+12. **Enigma**, quem vem da cidade em peregrinação: "Na catedral, qualquer passo que mecê dá se ouve de longe. Daquela entrada eu nunca ouvi nada. Ou quem está lá sabe ficar bem quieto, ou não tem ninguém."
 
 ### Selve Profunda
 
 Do cânone: a bio-hacker jovem, a caçadora do vilarejo e o guardião da Ordem que fica de guarda. Proposta: a floresta lida como livro; a coragem esquecida em casa.
 
 13. **Convite**, uma bio-hacker jovem: "Eu ia lá agora mesmo, mas esqueci minha coragem em casa. Vai você na frente, que eu vou logo atrás. Talvez."
-14. **Medo**, uma caçadora do vilarejo: "A gente lê esta floresta feito livro. Aquela entrada é a página que ninguém quis virar."
-15. **Enigma**, um guardião da Ordem: "Faz anos que eu fico de guarda aqui perto e nunca vi ninguém entrar ali, nem sair. Ou não tem ninguém, ou tem alguém com paciência de sobra."
+14. **Medo**, uma caçadora do vilarejo: "A gente lê esta floresta feito livro, de bubuia. Aquela entrada é a página que ninguém quis virar."
+15. **Enigma**, um guardião da Ordem: "Faz anos que eu fico de guarda aqui perto, apanhando de carapanã, e nunca vi ninguém entrar ali, nem sair. Ou não tem ninguém, ou tem alguém com paciência de sobra."
 
 ## 2. Os vilarejos
 
@@ -67,9 +67,9 @@ Do cânone: a bio-hacker jovem, a caçadora do vilarejo e o guardião da Ordem q
 
 Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as crianças aprendem; a semente que passa de família em família. Proposta: a aposta das crianças; cada espiral bordada sair diferente.
 
-16. **Convite**, uma criança do plantio: "A gente aposta quem chega mais perto daquela entrada. Até hoje, ninguém chegou até a boca. Aposto que você chega."
-17. **Medo**, quem cuida da plantação: "Boa raiz. O medo daquela entrada passa de avó pra neto, igual semente. Por isso ninguém daqui entrou."
-18. **Enigma**, quem borda: "Cada espiral que a gente borda sai diferente. Com aquela entrada é igual: cada um imagina alguém lá dentro, e tem quem jure que não tem ninguém."
+16. **Convite**, uma criança do plantio: "A gente aposta quem chega mais perto daquela entrada. Até hoje, ninguém chegou até a boca. Aposto que mecê chega."
+17. **Medo**, quem cuida da plantação: "Boa raiz. O medo daquela entrada, mecê sabe, passa de avó pra neto, igual semente. Por isso ninguém daqui entrou."
+18. **Enigma**, quem borda: "Cada espiral que a gente borda sai diferente, mecê já reparou? Com aquela entrada é igual: cada um imagina alguém lá dentro, e tem quem jure que não tem ninguém."
 
 ### Acaceiro Antigo
 
@@ -236,6 +236,24 @@ Aprovadas pelo líder em 28/12/2026 ("Aprovo as três" nos três lugares). Cada 
 - **Pós-visita 8**, mestre da Ordem com a caderneta: "Então você foi lá. Muito bem. Deixa eu só terminar aqui, um minutinho... 'cogumelo perto da trilha, cheiro de'... quebrou a pontinha. Você tem um lápis pra me emprestar?"
 - **Pós-visita 9**, quem volta da coleta com o cesto cheio: "Ai, ai... e eu achando que ninguém ia lá. Olha esse cesto, cheinho, tudo que eu... ufa... tudo que eu catei hoje."
 
+### Catedrais Neo-Sylvania (caipira)
+
+- **Pós-visita 10**, aprendiz dos cronômetros, agachado: "Desculpa, desculpa... caiu um parafuso. E nem dei os parabéns por mecê ter ido lá, desculpa. Me ajuda a procurar? É bem miúdo."
+- **Pós-visita 11**, monge da Ordem, num banco, tomando sopa: "Peraí... deixa eu engolir... pronto. Mecê entrou ali, gostei de ver. Agora me deixa acabar a sopa, que ela esfria, e aí a gente conversa."
+- **Pós-visita 12**, peregrino da cidade, de chapéu novo: "Mecê foi lá dentro! Opa, falei alto... mecê foi lá dentro, que coisa. E o chapéu, ficou bom? É novo."
+
+### Selve Profunda (manauara)
+
+- **Pós-visita 13**, bio-hacker jovem, com a planta que modificou: "Tipo, você foi mesmo, que doideira. Cheira isso aqui, tipo, eu mexi nessa planta pra espantar carapanã. Fede? Tipo, fede muito?"
+- **Pós-visita 14**, caçadora do vilarejo, deitada na rede: "Ah... senta aí, de bubuia. Já que você vai aonde ninguém vai, aprende também a chamar passarinho. Assobia baixo, bem comprido... assim. Agora escuta."
+- **Pós-visita 15**, guardião da Ordem, no posto: "Em serviço, eu não converso... tá bom, só um pouco. Entrar ali não é pra qualquer um, viu. Me faz um favor? Coça aqui nas costas pra mim, que tem uma picada maceta bem onde a mão não chega."
+
+### Pelicano Branco (caipira)
+
+- **Pós-visita 16**, criança do plantio, arrancando mato: "Vamos fazer um trato? Mecê arranca o mato dessa fileira e eu conto pra todo mundo que mecê entrou ali. Não? Então eu fico com esse lado, e o outro é seu. Fechado?"
+- **Pós-visita 17**, quem cuida da plantação, na sombra: "Coisa assim só em causo... e por falar em causo, teve um do plantio, de quando a chuva... não, foi a seca que... ih, perdi o fio."
+- **Pós-visita 18**, pessoa de idade, bordando: "Ai, meu bem, que coisa de gente grande, hein... mecê enfia essa linha na agulha pra mim? A vista não ajuda mais, meu bem."
+
 ## Saudações por lugar (aprovadas em 28/12/2026)
 
 Aprovadas pelo líder em 28/12/2026 ("Aprovo as cinco" nos três lugares). Cinco por lugar, uma por tom; cada uma parte de uma das 25 saudações da seção "Saudações ao Gus", indicada entre parênteses. Na primeira conversa, "Gus" vira "estranho" (regra do nome). O jogo sorteia só entre as do próprio lugar.
@@ -263,3 +281,27 @@ Aprovadas pelo líder em 28/12/2026 ("Aprovo as cinco" nos três lugares). Cinco
 - **Desanimada:** "Ah, oi, Gus... hoje tô devagar quase parando. Mas conta." (base: SAU-12)
 - **Irônica:** "Oi, Gus, pode chegar, hoje eu tô um amor de pessoa... acho. Fala aí." (base: SAU-19)
 - **Irritada:** "Hoje até mosquito me irrita, Gus. Você ainda não, então aproveita." (base: SAU-23)
+
+### Catedrais Neo-Sylvania (caipira; sem exclamação, porque ali o som vai longe)
+
+- **Animada:** "Que alegria encontrar mecê por estas bandas, Gus. Chega, chega." (base: SAU-01)
+- **Neutra:** "A engrenagem te guie, Gus. Que bons ventos te trazem?" (base: SAU-06)
+- **Desanimada:** "Hoje o dia tá arrastado que só vendo, Gus... mas vamos lá." (base: SAU-11)
+- **Irônica:** "Olá, Gus. Aqui é agito o dia inteiro, nem imagina. Diz aí." (base: SAU-17)
+- **Irritada:** "Tá tudo do avesso hoje, Gus, tudo. Mas com mecê eu falo." (base: SAU-21)
+
+### Selve Profunda (manauara)
+
+- **Animada:** "Hoje eu acordei cantando, Gus, sabe lá por quê! Conta, conta." (base: SAU-03)
+- **Neutra:** "Oi, Gus. Fica à vontade, vem pra sombra. E aí?" (base: SAU-07)
+- **Desanimada:** "Tá todo mundo brocado aqui, Gus, e a comida que não sai... fazer o quê. Fala." (base: SAU-15)
+- **Irônica:** "Quer alguém de bom papo, Gus? É comigo mesmo. Mais ou menos. Manda." (base: SAU-20)
+- **Irritada:** "Tô de mal com o mundo hoje, Gus. O que é?" (base: SAU-24)
+
+### Pelicano Branco (caipira; textos novos, porque as 25 saudações aprovadas já serviram todas de ponto de partida)
+
+- **Animada:** "Boa raiz, Gus! Que bom que mecê apareceu, vem cá!" (texto novo)
+- **Neutra:** "Oi, Gus. Tava aqui pensando na vida... e aí?" (texto novo)
+- **Desanimada:** "Que canseira, Gus... mas pode falar, que ouvir eu ainda aguento." (texto novo)
+- **Irônica:** "Oi, Gus. Veio dar uma mão? Brincadeira... ou não. Diz aí." (texto novo)
+- **Irritada:** "Hoje eu levantei com o pé esquerdo, Gus, e com o direito também. Mas vá dizendo." (texto novo)

@@ -5965,3 +5965,12 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **(1) Roteiro das falas 10 a 18 (resposta do líder, 28/12/2026):** "Aprovar" nos três lugares: Catedrais Neo-Sylvania (caipira, falas 10 a 12), Selve Profunda (sotaque de Manaus, falas 13 a 15) e Pelicano Branco (caipira, falas 16 a 18). Ainda é roteiro: as falas 10 a 18 não estão escritas no documento de falas.
 - **(2) Pronome no sotaque caipira (resposta do líder, 28/12/2026):** "Usar \"mecê\" (Recomendado)". Nas falas caipiras, "mecê" troca "você" (ex.: "Mecê vai entrar ali?"). A regra vale também para as falas de chegada já aprovadas de Catedrais Neo-Sylvania e Pelicano Branco, que voltam para aprovação com "mecê".
 - **Onde vive:** `docs/narrative/guia-dialogos.md`, seção 13.5 (regra do "mecê").
+
+## 2026-12-28, segundo lote: roteiro das falas 10 a 18 aprovado; falas de depois, de chegada e saudações aprovadas
+
+- **(1) Falas de depois da visita 10 a 18 (resposta do líder, 28/12/2026):** "Aprovo as três" nos três lugares: Catedrais Neo-Sylvania (caipira, 10 a 12), Selve Profunda (manauara, 13 a 15) e Pelicano Branco (caipira, 16 a 18). Cada uma vem depois do "Hmm, [nome]?".
+- **(2) Falas de chegada (resposta do líder, 28/12/2026):** "Aprovo as três" para as Catedrais (10 a 12) e o Pelicano Branco (16 a 18), e "Aprovo as duas" para a Selve Profunda (14 e 15). A fala 13 não muda. As versões anteriores das falas 10 a 12 e 14 a 18 saem do documento.
+- **(3) Saudações por lugar, 5 por lugar (resposta do líder, 28/12/2026):** "Aprovo as cinco" nos três lugares. "A engrenagem te guie" vale para todos nas Catedrais.
+- **Substitui:** nada além das falas de chegada 10 a 12 e 14 a 18 da versão anterior.
+- **Status:** falas de depois da visita: 18 de 54 escritas e aprovadas. Saudações: 30 novas, em seis lugares com cinco cada; os 12 lugares ainda não feitos sorteiam entre as 25 antigas, como base.
+- **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seções "Falas de depois da visita" e "Saudações por lugar", e as falas 10 a 12 e 14 a 18 das áreas. A regra do "mecê" está em `docs/narrative/guia-dialogos.md`, seção 13.5.
