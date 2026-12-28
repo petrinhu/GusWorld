@@ -295,9 +295,40 @@ Marcas da skill /humanizar que valem para diálogo. Os números são os da skill
 ### 13.5 Sotaque por lugar (decisão do líder, 2026-12-28)
 
 - **Verbatim do líder (28/12/2026):** *"vamos ligar cada lugar a um sotaque marcante brasileiro. Em inglês, a sotaques americanos. QUero escolher todos. Onde Gus mora usa nordestino brasileiro e texano americano. Pesquise na web os sotaques que existem e sorteie entre os outros locais. Depois pesquise o que muda nas falas nos sotaques e regionalismos para fazer as falas"*
-- **Regra:** cada lugar do GusWorld recebe um sotaque marcante: brasileiro nas falas em português, americano nas falas em inglês. Onde o Gus mora: nordestino brasileiro e texano americano. Os demais lugares recebem sorteio entre os sotaques pesquisados na web.
-- **Como se aplica:** o sotaque ligado ao lugar é o contexto declarado de 13.2. Antes de escrever as falas, pesquisa-se o que muda na fala de cada sotaque e nos regionalismos, e só então se escrevem as falas.
-- **Pendente:** a pesquisa dos sotaques, o sorteio e a lista de lugares ainda não foram feitos.
+- **Regra:** cada lugar do GusWorld recebe um sotaque marcante: brasileiro nas falas em português, americano nas falas em inglês. Só os moradores falam com sotaque; o Gus e os seis companheiros mantêm o jeito de falar já definido. Onde o Gus mora (Núcleo, Edifício Vance): nordestino brasileiro e texano americano, fixos.
+- **Sorteio aceito pelo líder ("Aceito o sorteio", 28/12/2026):** os demais lugares receberam sorteio entre os sotaques pesquisados na web. Esta é a tabela vigente:
+
+| Lugar | pt-BR | en-US |
+|---|---|---|
+| Núcleo Metropolitano | nordestino (fixo) | Texan (fixo) |
+| Distritos Inferiores | paulistano | Maine |
+| Dutos Infernais | paraense | New Orleans |
+| Setor Mirage | manauara | Southern (Deep South) |
+| Periferia | mineiro | New York City |
+| Ferrovelhos | gaúcho | Maine |
+| Zona do Silêncio | paraense | New Orleans |
+| Orla Recursiva | curitibano | Boston |
+| Selve Sombria | florianopolitano | Southern (Deep South) |
+| Catedrais Neo-Sylvania | caipira | Chicago (Inland North) |
+| Montadora Confluência | curitibano | Appalachian |
+| Selve Profunda | manauara | Minnesota (Upper Midwest) |
+| Pelicano Branco | caipira | Philadelphia |
+| Acaceiro Antigo | manauara | New York City |
+| Vale Ferraz | carioca | California |
+| Margem-do-Pelicano | paulistano | Boston |
+| Selve-do-Norte | brasiliense | Maine |
+| Pedra-Cantante | florianopolitano | Pittsburgh |
+| Vale Boroshova | baiano | California |
+| Garça-Preta-Nova | baiano | Pittsburgh |
+| Caracará-Cinza | brasiliense | Minnesota (Upper Midwest) |
+| Sabiá-de-Bronze | florianopolitano | Boston |
+| Tucano-Cinza | carioca | Philadelphia |
+| Pelicano Roxo | mineiro | Appalachian |
+| Tartaruga-Fractal | gaúcho | Chicago (Inland North) |
+
+- **Escopo:** o sotaque vale para as falas dos moradores (as 54 falas de primeira visita e as 25 saudações, já aprovadas, ganham sotaque; o texto ajustado volta para aprovação do líder). O sotaque ligado ao lugar é o contexto declarado de 13.2.
+- **Como se aplica:** antes de escrever as falas, pesquisa-se o que muda na fala de cada sotaque e nos regionalismos (pesquisa em rascunho fora do repositório, seção 11, ainda sem commit), e só então se escrevem as falas.
+- **Pendente:** resolvido. A pesquisa dos sotaques e o sorteio estão feitos e aceitos; o que falta é o texto ajustado das falas, que volta para aprovação.
 
 ---
 

@@ -5903,3 +5903,41 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
   - Orla Recursiva: quem vai pro trabalho (desabafa que a planta fechou a rua; não a versão de perder a hora); morador na janela (quer saber se a planta chegou no telhado; não a versão da roupa no varal).
   - Selve Sombria: mestre com caderneta (quer um lápis emprestado; não a versão de ajuda para ler a própria letra); quem volta da coleta (quer mostrar o cesto cheio; não a versão de uma mão para pôr o cesto nas costas).
 - **Status:** as falas ainda não estão escritas; o roteiro aprovado é a base. Nenhum sorteio de nomes foi feito.
+
+## 2026-12-28, sorteio de sotaques por lugar aceito; só moradores falam com sotaque; casa do Gus só no Núcleo
+
+- **(1) Sorteio (resposta do líder, 28/12/2026):** "Aceito o sorteio". Tabela vigente, lugar / pt-BR / en-US:
+
+| Lugar | pt-BR | en-US |
+|---|---|---|
+| Núcleo Metropolitano | nordestino (fixo) | Texan (fixo) |
+| Distritos Inferiores | paulistano | Maine |
+| Dutos Infernais | paraense | New Orleans |
+| Setor Mirage | manauara | Southern (Deep South) |
+| Periferia | mineiro | New York City |
+| Ferrovelhos | gaúcho | Maine |
+| Zona do Silêncio | paraense | New Orleans |
+| Orla Recursiva | curitibano | Boston |
+| Selve Sombria | florianopolitano | Southern (Deep South) |
+| Catedrais Neo-Sylvania | caipira | Chicago (Inland North) |
+| Montadora Confluência | curitibano | Appalachian |
+| Selve Profunda | manauara | Minnesota (Upper Midwest) |
+| Pelicano Branco | caipira | Philadelphia |
+| Acaceiro Antigo | manauara | New York City |
+| Vale Ferraz | carioca | California |
+| Margem-do-Pelicano | paulistano | Boston |
+| Selve-do-Norte | brasiliense | Maine |
+| Pedra-Cantante | florianopolitano | Pittsburgh |
+| Vale Boroshova | baiano | California |
+| Garça-Preta-Nova | baiano | Pittsburgh |
+| Caracará-Cinza | brasiliense | Minnesota (Upper Midwest) |
+| Sabiá-de-Bronze | florianopolitano | Boston |
+| Tucano-Cinza | carioca | Philadelphia |
+| Pelicano Roxo | mineiro | Appalachian |
+| Tartaruga-Fractal | gaúcho | Chicago (Inland North) |
+
+- **(2) Quem fala com sotaque (resposta do líder):** "Só os moradores (Recomendado)". O Gus e os seis companheiros mantêm o jeito de falar já definido.
+- **(3) Casa do Gus (resposta do líder):** "Só o Núcleo (Recomendado)". O sotaque nordestino e texano vale para o Núcleo Metropolitano, onde fica o Edifício Vance.
+- **(4) Falas e saudações (resposta do líder):** "Ganham (Recomendado)". As 54 falas de primeira visita e as 25 saudações já aprovadas ganham sotaque, com o texto ajustado voltando para aprovação do líder.
+- **Status:** o sorteio está feito e aceito; as falas com sotaque ainda não foram reescritas nem aprovadas. A pesquisa do que muda na fala de cada sotaque é feita antes de escrever as falas.
+- **Onde vive:** `docs/narrative/guia-dialogos.md`, seção 13.5, com a mesma tabela e o status "Pendente" resolvido.
