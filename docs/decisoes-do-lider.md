@@ -5778,3 +5778,11 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Verbatim:** "ratifico", em resposta à mensagem que citava as duas coisas marcadas "a ratificar".
 - **Alcance, na leitura do agente:** a entrada "2026-12-26 18:40" (G34 e D2 liberados) e a entrada "2026-12-26 13:35" do CTO (Caetano): selo CRC-32 sem pedido ao GlintFx, conserto de número de linha em relatório de auditoria sem nota do valor antigo, o portão RCSS fica no projeto antigo, e a política da aresta direta no portão de camadas.
 - **Fora do alcance:** decisões "a ratificar" de outros dias, e o que aquelas entradas deixam para o líder (item 6 da seção 17 da especificação do `.gw.schema`; instalação nova no CI).
+
+## 2026-12-28 12:06 -0300, falas dos moradores perto das dungeons extras: 18 de 54 aprovadas
+
+- **Aprovação (verbatim das respostas do líder):** falas 1 a 3, "Aprovo as 3. Elas ficam onde? Numa placa?"; falas 4 a 6, "Aprovo. QUem diz? Placa?"; falas 7 a 9, "Aprovo. QUem fala? Placa? Nao entendi"; falas 10 a 12, 13 a 15 e 16 a 18, "Aprovar as três" (uma vez por lugar).
+- **Resposta às dúvidas sobre placa:** cada fala é dita por um morador, de pé perto da entrada, quando o Gus conversa com ele; não é placa. Nos três papéis da Orla Recursiva, o cânone não põe morador ali; os papéis são proposta, aprovada pelo líder.
+- **Texto:** exatamente o da proposta de 26/12/2026, seção 3, sem alteração.
+- **Alcance:** 18 de 54 falas, nos lugares Zona do Silêncio, Orla Recursiva, Selve Sombria, Catedrais Neo-Sylvania, Selve Profunda e Pelicano Branco. As 36 falas dos outros doze lugares seguem pendentes.
+- **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`; `TODO.md`, item D147 (em andamento, 18 de 54).
