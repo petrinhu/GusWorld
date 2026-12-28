@@ -203,3 +203,11 @@ Decisões de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de 28/12/2026, aco
 - **Forma de abertura com o nome do lugar.** Quando o morador fala de uma dungeon extra, ele diz algo como "Hmm, [nome da dungeon]? [frase]". Conta como se o Gus tivesse falado ao personagem na hora que abriu o diálogo; o jogador vai entender (resposta do líder, verbatim em `docs/decisoes-do-lider.md`).
 - **Nomes das extras.** As dungeons extras ainda não têm nome. O líder pediu para escolher os nomes que faltam ("Vamos escolher os nomes que faltam"). Até a escolha, as falas não usam nome e nenhum nome entra em canon.
 - **Pelicano Branco e Selve Profunda (entendimento do orquestrador, marcado como tal).** Os dois ficam dentro da Selve Profunda e são mapas diferentes. Resposta do líder: "Um em cada mapa". Entendido como: se o sorteio puser uma extra em cada um, cada mapa tem a sua, e uma não substitui a outra.
+
+## Segundas falas pós-visita
+
+Decisões de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de mesma data, "segundas falas pós-visita"):
+
+- **Primeira proposta reprovada.** As falas 1 a 9 da primeira proposta de segundas falas foram reprovadas pelo líder: "Muito roboticas, todas reprovadas" (falas 1 a 3); "todas reprovadas, muito roboticas" (falas 4 a 6); "todas reprovadas, não parecem pessoas de verdade falando" (falas 7 a 9). Nenhuma delas entra no documento.
+- **Não volta.** Quando a segunda fala começa, a primeira não volta a aparecer com o morador (resposta do líder: "Não volta (Recomendado)").
+- **Pendente.** Nenhuma segunda fala está escrita ainda; a próxima proposta precisa seguir a crítica de falas coloquiais, sem tom de sistema.

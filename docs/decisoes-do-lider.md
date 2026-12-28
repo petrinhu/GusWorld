@@ -5859,3 +5859,14 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Motivo (do líder):** sem enigma, o jogador fica na dúvida se há algo ali ou se a entrada se torna dungeon escondida.
 - **Contagem vigente de D147:** 53 falas de primeira visita mais o gesto.
 - **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Zona do Silêncio" (fala 3 retirada) e seção "Saudações ao Gus"; `TODO.md`, item D147.
+
+## 2026-12-28, segundas falas pós-visita: primeira proposta reprovada; a primeira fala não volta
+
+- **Primeira proposta de segundas falas, falas 1 a 9: reprovadas.** O líder reprovou os três blocos da proposta, cada um com a sua resposta (verbatim):
+  - Falas 1 a 3: "Muito roboticas, todas reprovadas".
+  - Falas 4 a 6: "todas reprovadas, muito roboticas".
+  - Falas 7 a 9: "todas reprovadas, não parecem pessoas de verdade falando".
+- **Motivo (do líder):** as falas soam robóticas e não parecem pessoas de verdade falando. A próxima proposta de segunda fala parte dessa crítica: fala coloquial, de gente, sem tom de sistema.
+- **Primeira fala não volta depois da segunda (resposta do líder à pergunta "Depois que a segunda fala começa, a primeira volta a aparecer?"):** "Não volta (Recomendado)". Quando a segunda fala começa, a primeira não reaparece com o morador.
+- **Alcance:** a regra vale para os moradores dos dezoito lugares do sorteio. O texto das novas segundas falas ainda não está escrito nem aprovado.
+- **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Segundas falas pós-visita"; `TODO.md`, item D147, sem alteração nesta entrada.
