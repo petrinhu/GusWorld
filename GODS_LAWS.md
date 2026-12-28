@@ -77,6 +77,7 @@ Cite these laws as GW-NN and those of the global GODS_LAWS as L-NN. Read a proje
 | [GW-40](#gw-40) | design, change, cut or estimate a mechanic, challenge, dungeon, puzzle, encounter, difficulty or game length |
 | [GW-41](#gw-41) | write, approve or cut lore, a character, place, tale, card or world document, or decide what of it the game shows |
 | [GW-42](#gw-42) | read, search or review lore, story, characters, cards, timeline or game design, or dispatch an agent to do it |
+| [GW-43](#gw-43) | write, propose, review or commission a line of character dialogue |
 
 ---
 
@@ -345,3 +346,9 @@ Give every piece of lore a specific moment in the game. Do not leave lore only i
 **Data:** ordem do líder, 25/12/2026. **Verbatim:** *"crie lei de olhar também area cifrada quando for ler lore"*. A redação é do agente; o texto do líder é só o da citação.
 
 When you read lore, read the encrypted areas too: `docs/_secret/` and `docs/narrative/deep/stinger/`. When you dispatch an agent to read lore, order it to read them; never tell it to skip them. Do not copy, quote or summarize their content in an unencrypted file, a commit message or a bus message. Put what depends on it in a file inside the encrypted area.
+
+## GW-43
+
+**Data:** ordem do líder, 28/12/2026. **Verbatim:** *"crie lei apontando para essas regras"*. Texto aprovado pelo líder por AskUserQuestion, verbatim: *"Gravar assim"*. A redação é do agente, aprovada pelo líder com o texto mostrado.
+
+Before writing a line of dialogue, follow section 13 of docs/narrative/guia-dialogos.md: first a beat sheet (who wants what in the scene), shown to the leader; only then the lines, with speech constraints (short sentences, interruptions, self-corrections, moderate slang) anchored in who speaks and where. Check the lines against the machine-writing markers listed there, taken from the /humanizar skill. When you dispatch a writer, order it to do the same.

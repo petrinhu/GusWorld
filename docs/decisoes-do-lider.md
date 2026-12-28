@@ -5877,3 +5877,10 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **O que vale:** falas com frases curtas, interrupções, autocorreções e gíria moderada; regionalismo só com contexto declarado; beat sheet (quem quer o quê na cena) antes das falas. O beat sheet vai ao líder antes das falas, por ser proposta de cena.
 - **Alcance:** toda fala de personagem do projeto. Quem escreve ou revisa diálogo lê a regra antes de começar.
 - **Onde vive:** `docs/narrative/guia-dialogos.md`, seção 13, com referência visível no começo do guia.
+
+## 2026-12-28, lei GW-43: diálogo de personagem passa pelo beat sheet e pelas marcas de texto de máquina
+
+- **Ordem do líder (verbatim, 28/12/2026):** *"crie lei apontando para essas regras"*.
+- **Texto aprovado pelo líder por AskUserQuestion (verbatim):** *"Gravar assim"*. A redação é do agente, aprovada pelo líder com o texto mostrado.
+- **O que vale:** antes de escrever fala de personagem, segue-se a seção 13 de `docs/narrative/guia-dialogos.md`: primeiro o beat sheet (quem quer o quê na cena), mostrado ao líder; só depois as falas, com restrições de fala (frases curtas, interrupções, autocorreções, gíria moderada) ancoradas em quem fala e onde. As falas são conferidas contra as marcas de texto de máquina listadas no guia, tiradas da skill /humanizar. Quem despacha um redator manda-o fazer o mesmo.
+- **Onde vive:** `GODS_LAWS.md`, seção GW-43 e linha no índice de gatilhos; regra de base em `docs/narrative/guia-dialogos.md`, seção 13.
