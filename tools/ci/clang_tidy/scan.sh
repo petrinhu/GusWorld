@@ -32,20 +32,32 @@ log="${2:?log path missing}"
 here="$(cd "$(dirname "$0")" && pwd)"
 
 # The gate on the real tree: one clang-tidy process per file, each with its own exit code,
-# written to records. Warnings are promoted to errors on the command line only. The loop
-# keeps going after a failure, so the counts are complete (L-36).
+# written to records. Warnings are promoted to errors on the command line only. One process per
+# core at a time, each writing to files of its own, joined in the order of the list. The loop
+# keeps going after a failure, so the counts are complete (L-36). A lost process leaves no
+# record, and judge.sh rejects a count that differs from the list.
+run_one() {
+  local rc=0
+  clang-tidy -p "$1" --warnings-as-errors='*' "$2" > "$3.log" 2>&1 || rc=$?
+  echo "exit ${rc} $2" > "$3.record"
+}
+
 run_real() {
-  local records build sources src rc
+  local records build sources src parts cores n=0
   records="${3:?records path missing}"
   build="${4:?build directory missing}"
   sources="${5:?sources list missing}"
-  : > "$records"
-  : > "$log"
+  cores="$(nproc)"
+  parts="$(mktemp -d "${log}.XXXXXX")"
   while IFS= read -r src; do
-    rc=0
-    clang-tidy -p "$build" --warnings-as-errors='*' "$src" >> "$log" 2>&1 || rc=$?
-    echo "exit ${rc} ${src}" >> "$records"
+    while [ "$(jobs -rp | wc -l)" -ge "$cores" ]; do wait -n || true; done
+    n=$((n + 1))
+    run_one "$build" "$src" "${parts}/$(printf '%06d' "$n")" &
   done < "$sources"
+  wait
+  cat "$parts"/*.log > "$log"
+  cat "$parts"/*.record > "$records"
+  rm -r -- "$parts"
   cat "$log"
   bash "$here/judge.sh" real "$records" "$log" "$sources"
 }

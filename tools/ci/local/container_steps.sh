@@ -71,7 +71,7 @@ step gancho-commit sonda python3 -I tools/ci/commit_gate/probe.py "$RUNNER_TEMP/
 step gancho-commit prova-vermelha bash tools/ci/commit_gate/run_suite.sh "$RUNNER_TEMP/gate-copy/tools/security/test_commit_gate.py" "$RUNNER_TEMP/red.log" red:test_remove_acento_e_caixa
 step gancho-commit arquivos-intactos bash -c 'git status --porcelain -- tools/security/commit_gate.py tools/security/test_commit_gate.py && git diff --exit-code -- tools/security/commit_gate.py tools/security/test_commit_gate.py'
 
-# --- Layers, self-test of the gate: layers.yml (the --build half runs on the host) ---
+# --- Layers, self-test of the gate: portoes-codigo.yml (the --build half runs on the host) ---
 step camadas selftest python3 tools/ci/check_layers.py --selftest
 
 echo "CONTAINER STEPS DONE"

@@ -1,19 +1,26 @@
 # SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
-# Build and ctest for every target in the matrix (items C4a and C4b1 to C4b5).
-# Each target is supported only once its own entry has run green. Until then,
-# none is declared supported.
+# The code gates of one push. A build target is supported only once its own entry has run green.
+# Until then, none is declared supported.
+#
+# Job `fedora` (portoes-codigo.yml) comes first and decides how much runs (tools/ci/scope.py):
+# - Branch push, draft pull request, manual run by default: that job alone. Build and ctest on
+#   Fedora (GCC), the layer gate and the four gates, over what changed since the nearest green
+#   ancestor. Only text changed: it stops at the decision. One job, so nothing waits in a queue.
+# - Main, a tag, a pull request that is not a draft (its branch pushes included) and a manual run
+#   with modo=completo: the complete run, with the other eight entries and `CI final`, which is red
+#   when a job did not do what was decided. This closes a wave pushed without a pull request:
+#       gh workflow run build.yml --ref <branch> -f modo=completo
+#   Main and a tag then reuse that run when their tree is the same, whatever the commit.
+# On a branch, the CVE gate also runs when an image or the scan changes.
 #
 # Shell: every run step uses bash. On the Linux containers that adds pipefail
 # to each step. On Windows, bash is Git Bash.
 name: Build
 
-# L-35 and the leader's order of 23/12/2026 ("CI apenas para código, texto não"):
-# this workflow runs only when code, build or CI changes. A push of text only
-# (docs, Markdown, art) does not start it. The list is positive on purpose: a new
-# kind of file stays out until someone names it here. Tag pushes ignore paths.
-# No test reads a docs path as text (checked 23/12/2026), so no text path is listed.
+# No path filter here: the filter of GitHub compares a push only with the previous one, so a push of
+# text after a red one would hide the red. The list of text paths lives in tools/ci/scope.py.
 on:
   push:
     # Branch pushes of dependabot/** are covered by pull_request. tags stay on: declaring
@@ -22,81 +29,46 @@ on:
       - "dependabot/**"
     tags:
       - "**"
-    paths:
-      - "core/**"
-      - "content/**"
-      - "domain/**"
-      - "app/**"
-      - "present/**"
-      - "tests/**"
-      - "cmake/**"
-      - "CMakeLists.txt"
-      - ".clang-format"
-      - ".clang-tidy"
-      - "tools/ci/**"
-      - ".github/workflows/**"
-      - ".gitattributes"
   pull_request:
-    paths:
-      - "core/**"
-      - "content/**"
-      - "domain/**"
-      - "app/**"
-      - "present/**"
-      - "tests/**"
-      - "cmake/**"
-      - "CMakeLists.txt"
-      - ".clang-format"
-      - ".clang-tidy"
-      - "tools/ci/**"
-      - ".github/workflows/**"
-      - ".gitattributes"
+    types: [opened, reopened, synchronize, ready_for_review]
   workflow_dispatch:
+    inputs:
+      modo:
+        description: "parcial: only Fedora (GCC). completo: closes a wave, with the nine entries"
+        type: choice
+        options: [parcial, completo]
+        default: parcial
 
 permissions:
   contents: read
 
-# L-35: a new push on the same branch cancels the old run of THIS workflow, except on
-# main, where a run in progress is never cancelled. The group carries the workflow name,
-# so the workflows of one push never cancel each other. No deploy runs here.
+# L-35: a new push on the same branch cancels the old run of THIS workflow. On main and on a tag
+# each run has a group of its own, so none is cancelled and no queued run is replaced by a newer
+# one. The event is in the group so that a push of text does not cancel a manual complete run.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}-${{ (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/')) && github.run_id || 'branch' }}
+  cancel-in-progress: true
 
 jobs:
-  # L-35, reuse of the green run: on main and on a tag, looks for a green push run of this
-  # workflow on the same commit. Found: the job below is skipped and the notice of this job
-  # names the source run. Not found, or any error, this job red included: the job below runs.
-  # On a work branch, in a pull request and in a manual run this job is skipped, and
-  # everything runs.
-  reuso:
-    name: Reaproveitar a rodada verde do mesmo commit
-    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/'))
-    runs-on: ubuntu-latest
+  # A push to the branch of an open pull request of this repository starts two events. The push run
+  # proves the commit, at the level of the pull request, so the pull_request run skips every job.
+  fedora:
+    name: Fedora (GCC)
+    if: >-
+      github.event_name != 'pull_request' || github.event.action != 'synchronize' ||
+      github.event.pull_request.head.repo.full_name != github.repository ||
+      startsWith(github.head_ref, 'dependabot/')
     permissions:
       contents: read
       actions: read
-    outputs:
-      origem: ${{ steps.procurar.outputs.origem }}
-    steps:
-      - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
+      pull-requests: read
+    uses: ./.github/workflows/portoes-codigo.yml
 
-      - name: Self-test of the reuse, before trusting it
-        run: python3 -I tools/ci/test_reuso.py
-
-      - name: Look for a green run of this commit
-        id: procurar
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 -I tools/ci/reuso.py build.yml
-
+  # The other eight entries of the matrix, only in a complete run.
   build:
     name: ${{ matrix.name }}
-    needs: reuso
-    if: ${{ !cancelled() && needs.reuso.outputs.origem == '' }}
+    needs: fedora
+    if: needs.fedora.outputs.closing != 'false' && needs.fedora.outputs.code != 'false'
     runs-on: ${{ matrix.runner }}
     # The job runs inside the distro image. The runner is only the host.
     # The Windows entry has no image, so its job runs on the bare runner.
@@ -115,13 +87,6 @@ jobs:
       fail-fast: true
       matrix:
         include:
-          - name: Fedora (GCC)
-            slug: fedora
-            runner: ubuntu-latest
-            image: fedora:latest
-            cc: gcc
-            cxx: g++
-            git_install: "dnf -y install git"
           - name: Fedora (Clang)
             slug: fedora
             runner: ubuntu-latest
@@ -190,6 +155,8 @@ jobs:
       # Default depth: no test in the current suite reads history or tags.
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
 
       # Container jobs run as root, and root sees the workspace owned by the
       # runner user as "dubious ownership" (CVE-2022-24765). Set this before
@@ -203,8 +170,10 @@ jobs:
         run: bash tools/ci/env/${{ matrix.slug }}.sh
 
       # A tarball has no .git, so rev-parse fails under set -eu. Passing this
-      # step is the proof that the checkout was a real git clone at GITHUB_SHA.
-      - name: Prove the checkout is a git clone at GITHUB_SHA
+      # step is the proof that the checkout was a real git clone at the commit of this run.
+      - name: Prove the checkout is a git clone at the commit of this run
+        env:
+          EXPECTED: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
           set -eu
           inside="$(git rev-parse --is-inside-work-tree)"
@@ -215,9 +184,9 @@ jobs:
           fi
           head="$(git rev-parse HEAD)"
           echo "HEAD=${head}"
-          echo "GITHUB_SHA=${GITHUB_SHA}"
-          if [ "$head" != "$GITHUB_SHA" ]; then
-            echo "FAIL: HEAD differs from GITHUB_SHA"
+          echo "EXPECTED=${EXPECTED}"
+          if [ "$head" != "$EXPECTED" ]; then
+            echo "FAIL: HEAD differs from the commit of this run"
             exit 1
           fi
 
@@ -265,3 +234,32 @@ jobs:
 
       - name: Run tests (ctest)
         run: ctest --test-dir build ${CMAKE_CONFIG_TYPE:+-C "$CMAKE_CONFIG_TYPE"} --output-on-failure
+
+  # Leader, 28/12/2026: on a branch the CVE gate runs only when an image or the scan changes. Main,
+  # tags and the daily run start cve.yml by themselves.
+  cve:
+    name: CVE
+    needs: fedora
+    if: needs.fedora.outputs.cve != 'false'
+    uses: ./.github/workflows/cve.yml
+
+  # Closes a complete run. A small run needs no last job: its one job is the verdict. The name is
+  # `CI final` only in a complete run, and tools/ci/scope.py reads it.
+  final:
+    name: ${{ needs.fedora.outputs.closing == 'false' && 'CI parcial (falta o fechamento)' || 'CI final' }}
+    needs: [fedora, build, cve]
+    if: >-
+      always() && needs.fedora.result != 'skipped' && (needs.fedora.outputs.closing != 'false' ||
+      github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+
+      - name: Check every job against the decision
+        env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: python3 -I tools/ci/scope.py verify

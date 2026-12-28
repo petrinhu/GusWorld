@@ -1,17 +1,20 @@
 # SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
-# Code gates in ONE job (GW-19 portoes 2 and 3, and the formatting gate of TODO C11).
-# It replaces four workflows (clang-format.yml, clang-tidy.yml, cppcheck.yml and
-# sanitizers.yml) that each paid for their own container, checkout and toolchain install.
-# The four gates run in sequence in this job and the job stops at the first red step.
+# Every code gate of a push in ONE job, on Fedora (GCC): build and ctest with zero warnings (GW-19
+# portao 1), clang-format (TODO C11), clang-tidy and cppcheck (portao 3), the layer gate (GW-17) and
+# the sanitizers (portao 2). One container, one checkout, one toolchain install, and no queue between
+# jobs. The job stops at the first red step.
 #
-# Order: clang-format, clang-tidy, cppcheck, then sanitizers. The sanitizer build lives
-# in build-sanitizers/ inside the checkout, and the file enumerators use find, so the
-# sanitizer build runs LAST: no earlier enumeration can see its generated .cpp files.
+# The first steps decide how much runs (tools/ci/scope.py). When only text changed, every later step
+# is skipped. A lost decision reads as empty, and empty runs everything.
+#
+# Order: the build lives outside the checkout, and the sanitizer build, in build-sanitizers/ inside
+# it, runs LAST: the file enumerators use find, and must not see a generated .cpp file.
 #
 # This file is orchestration only. The logic lives in tools/ci/clang_format/,
-# tools/ci/clang_tidy/, tools/ci/cppcheck/ and tools/ci/sanitizers/, one responsibility each.
+# tools/ci/clang_tidy/, tools/ci/cppcheck/, tools/ci/check_layers.py and tools/ci/sanitizers/, one
+# responsibility each.
 #
 # Declared limit, accepted under the project's GW-09 (latest image, measure it): clang-tools-extra
 # and cppcheck come unpinned from the dnf of fedora:latest. A newer clang-format can change the
@@ -19,113 +22,75 @@
 # 23.1.5 (Fedora 23.1.5-2.fc45), run 44799179231.
 name: Portões de código
 
-# L-35 and the leader's order of 23/12/2026 ("CI apenas para código, texto não"):
-# this workflow runs only when code, build or CI changes. A push of text only
-# (docs, Markdown, art) does not start it. The list is positive on purpose: a new
-# kind of file stays out until someone names it here. Tag pushes ignore paths.
-# No test reads a docs path as text (checked 23/12/2026), so no text path is listed.
-# The list is the union of the four workflows this one replaces.
+# Called by build.yml, for every push and pull request.
 on:
-  push:
-    # Branch pushes of dependabot/** are covered by pull_request. tags stay on: declaring
-    # branches-ignore alone would stop tag pushes (GitHub rule), so tags is declared too.
-    branches-ignore:
-      - "dependabot/**"
-    tags:
-      - "**"
-    paths:
-      - "core/**"
-      - "content/**"
-      - "domain/**"
-      - "app/**"
-      - "present/**"
-      - "tests/**"
-      - "cmake/**"
-      - "CMakeLists.txt"
-      - ".clang-format"
-      - ".clang-tidy"
-      - "tools/ci/**"
-      - ".github/workflows/**"
-      - ".gitattributes"
-  pull_request:
-    paths:
-      - "core/**"
-      - "content/**"
-      - "domain/**"
-      - "app/**"
-      - "present/**"
-      - "tests/**"
-      - "cmake/**"
-      - "CMakeLists.txt"
-      - ".clang-format"
-      - ".clang-tidy"
-      - "tools/ci/**"
-      - ".github/workflows/**"
-      - ".gitattributes"
-  workflow_dispatch:
+  workflow_call:
+    outputs:
+      closing:
+        value: ${{ jobs.portoes.outputs.closing }}
+      code:
+        value: ${{ jobs.portoes.outputs.code }}
+      cve:
+        value: ${{ jobs.portoes.outputs.cve }}
 
 permissions:
   contents: read
-
-# L-35: a new push on the same branch cancels the old run of THIS workflow, except on
-# main, where a run in progress is never cancelled. The group carries the workflow name,
-# so the workflows of one push never cancel each other. No deploy runs here.
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+  actions: read
+  pull-requests: read
 
 jobs:
-  # L-35, reuse of the green run: on main and on a tag, looks for a green push run of this
-  # workflow on the same commit. Found: the job below is skipped and the notice of this job
-  # names the source run. Not found, or any error, this job red included: the job below runs.
-  # On a work branch, in a pull request and in a manual run this job is skipped, and
-  # everything runs.
-  reuso:
-    name: Reaproveitar a rodada verde do mesmo commit
-    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/'))
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      actions: read
-    outputs:
-      origem: ${{ steps.procurar.outputs.origem }}
-    steps:
-      - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-
-      - name: Self-test of the reuse, before trusting it
-        run: python3 -I tools/ci/test_reuso.py
-
-      - name: Look for a green run of this commit
-        id: procurar
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 -I tools/ci/reuso.py portoes-codigo.yml
-
   portoes:
-    name: Formatação, clang-tidy, cppcheck e sanitizadores na mesma imagem
-    needs: reuso
-    if: ${{ !cancelled() && needs.reuso.outputs.origem == '' }}
+    name: Decisão, build, testes e portões na mesma imagem
+    outputs:
+      closing: ${{ steps.scope.outputs.closing }}
+      code: ${{ steps.scope.outputs.code }}
+      cve: ${{ steps.scope.outputs.cve }}
     runs-on: ubuntu-latest
     # The job runs inside the distro image. The runner is only the host.
     container: fedora:latest
+    env:
+      CC: gcc
+      CXX: g++
     steps:
       # The image ships without git. Install it first, so the checkout is a real git
-      # clone (same reason as build.yml, runs 38196743681 and 74fc8eb).
-      - name: Install git (before the checkout)
-        run: dnf -y install git
+      # clone (same reason as build.yml, runs 38196743681 and 74fc8eb). python3 runs the decision.
+      # git-core and no weak dependencies, because a push of text pays for this step too.
+      - name: Install git and python3 (before the checkout)
+        # A silent mirror costs four timeouts before dnf changes it: 120 s with the default of 30
+        # (measured in run 52378517636). The file holds only [main], so the line joins that section.
+        run: |
+          echo "timeout=10" >> /etc/dnf/dnf.conf
+          dnf -y --setopt=install_weak_deps=False install git-core python3
 
+      # The head of the pull request, not the merge commit of GitHub: the tested tree is then the
+      # tree of a commit that git can compare later. Every branch comes, without old file contents.
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+          filter: blob:none
 
       # Container jobs run as root, and root sees the workspace as "dubious ownership".
       - name: Git safe.directory for the container
         run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
 
+      # Always, before the decision is trusted: a condition here would let the selector switch off
+      # its own test.
+      - name: Self-test of the decision
+        run: python3 -I tools/ci/test_scope.py
+
+      - name: Decide
+        id: scope
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRAFT: ${{ github.event.pull_request.draft }}
+          MODE: ${{ github.event.inputs.modo }}
+        run: python3 -I tools/ci/scope.py decide
+
       # Toolchain from the repository copy. It exports CC and CXX and installs cmake.
       - name: Install toolchain
+        if: steps.scope.outputs.code != 'false'
         run: bash tools/ci/env/fedora.sh
 
       # The one preparation of this job. Every package of the four gates is installed here,
@@ -134,6 +99,7 @@ jobs:
       # fedora.sh). libasan and libubsan are the sanitizer runtimes, subpackages of gcc source.
       # rpm -q exits non-zero for a missing package, which fails the step under set -e.
       - name: Install the tools of the four gates
+        if: steps.scope.outputs.code != 'false'
         run: |
           set -eu
           dnf -y install clang-tools-extra cppcheck libasan libubsan
@@ -144,34 +110,63 @@ jobs:
 
       # Floor from the project's cmake_minimum_required(4.1). Same check as build.yml.
       - name: Version floor (CMake 4.1)
+        if: steps.scope.outputs.code != 'false'
         run: bash tools/ci/cmake_floor.sh
+
+      # ---- build and tests (portao 1) ------------------------------------------------------
+
+      # -DGUSWORLD_WERROR=ON is the gate for GW-19 (portao 1): zero warnings. Outside the checkout,
+      # so that no enumeration below sees a generated .cpp file.
+      - name: build, configure and compile with zero warnings
+        if: steps.scope.outputs.code != 'false'
+        run: |
+          cmake -S . -B "$RUNNER_TEMP/build" -DGUSWORLD_WERROR=ON -DCMAKE_CXX_COMPILER="$CXX"
+          cmake --build "$RUNNER_TEMP/build"
+
+      # Zero registered tests is a failure: an empty scan is a broken scan (L-36).
+      - name: build, run tests (ctest)
+        if: steps.scope.outputs.code != 'false'
+        run: >-
+          ctest --test-dir "$RUNNER_TEMP/build" --output-on-failure --no-tests=error
+          ${{ steps.scope.outputs.closing == 'false' && '--stop-on-failure' || '' }}
 
       # ---- clang-format -------------------------------------------------------------------
 
       # Every C and C++ source of the tree, into the list file. Zero is a failure (L-36).
       - name: clang-format, enumerate the sources (zero is a failure)
+        if: steps.scope.outputs.code != 'false'
         run: bash tools/ci/clang_format/enumerate.sh "$RUNNER_TEMP/clang-format-sources.txt"
 
       # Red proof: a badly formatted file must be REJECTED (exit 1 and the id
       # clang-format-violations), and the output of clang-format must be ACCEPTED.
       - name: clang-format, red proof (a badly formatted file must be rejected)
+        if: steps.scope.outputs.selftest != 'false'
         run: bash tools/ci/clang_format/proof.sh "$RUNNER_TEMP/clang-format-proof"
+
+      - name: clang-format, keep only the touched files
+        id: touched-clang-format
+        if: steps.scope.outputs.code != 'false'
+        env:
+          LINT_BASE: ${{ steps.scope.outputs.lint_base }}
+        run: python3 -I tools/ci/scope.py touched "$RUNNER_TEMP/clang-format-sources.txt" "$LINT_BASE"
 
       # The gate on the real tree: one clang-format process per file. The verdict comes
       # from judge.sh, not from this file.
       - name: clang-format, gate on the real tree, one process per file
+        id: format
+        if: steps.scope.outputs.code != 'false' && steps.touched-clang-format.outputs.run != 'false'
         run: bash tools/ci/clang_format/judge.sh "$RUNNER_TEMP/clang-format-sources.txt" "$RUNNER_TEMP/clang-format-real.log"
 
-      # Runs even when the gate is red (always): the patch is the deliverable of a red
-      # gate. patch.sh rewrites the files in place and writes the diff; it never judges.
+      # Only when the gate is red: the patch is the deliverable of a red gate.
+      # patch.sh rewrites the files in place and writes the diff; it never judges.
       - name: clang-format, reformatting patch
-        if: always()
+        if: failure() && steps.format.outcome == 'failure'
         run: bash tools/ci/clang_format/patch.sh "$RUNNER_TEMP/clang-format-sources.txt" "$RUNNER_TEMP/clang-format.patch"
 
       # The patch is attached to the run as the artifact clang-format-patch. A missing
       # file is an error, not a silent empty upload.
       - name: clang-format, upload the patch as the clang-format-patch artifact
-        if: always()
+        if: failure() && steps.format.outcome == 'failure'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: clang-format-patch
@@ -189,6 +184,7 @@ jobs:
       # Module scanning OFF: Ninja would otherwise write GCC module-scan flags into the
       # database, which clang-tidy rejects. This project uses no C++ modules.
       - name: clang-tidy, configure only, with present/ in the database
+        if: steps.scope.outputs.code != 'false'
         run: |
           set -eu
           cmake -S . -B "$RUNNER_TEMP/clang-tidy-build" \
@@ -198,28 +194,41 @@ jobs:
 
       # Every .cpp of the tree, fixtures excluded. The script refuses an empty list (L-36).
       - name: clang-tidy, enumerate the sources (zero is a failure)
+        if: steps.scope.outputs.code != 'false'
         run: bash tools/ci/clang_tidy/enumerate.sh "$RUNNER_TEMP/tidy-sources.txt"
 
       # The compile database must match the tree in both directions, before the gate runs.
       - name: clang-tidy, compile database matches the tree exactly (both directions)
+        if: steps.scope.outputs.code != 'false'
         run: bash tools/ci/clang_tidy/check_db.sh "$RUNNER_TEMP/clang-tidy-build/compile_commands.json" "$RUNNER_TEMP/tidy-sources.txt" "$RUNNER_TEMP"
+
+      - name: clang-tidy, keep only the touched files
+        id: touched-clang-tidy
+        if: steps.scope.outputs.code != 'false'
+        env:
+          LINT_BASE: ${{ steps.scope.outputs.lint_base }}
+        run: python3 -I tools/ci/scope.py touched "$RUNNER_TEMP/tidy-sources.txt" "$LINT_BASE"
 
       # The gate on the real tree: one clang-tidy process per file. Verdict from judge.sh.
       - name: clang-tidy, gate on the real tree, one process per file
+        if: steps.scope.outputs.code != 'false' && steps.touched-clang-tidy.outputs.run != 'false'
         run: bash tools/ci/clang_tidy/scan.sh real "$RUNNER_TEMP/tidy-real.log" "$RUNNER_TEMP/tidy-records.txt" "$RUNNER_TEMP/clang-tidy-build" "$RUNNER_TEMP/tidy-sources.txt"
 
       # Red proof, case WITH the option. Must exit non-zero and print the check id.
       - name: clang-tidy, red proof, WITH --warnings-as-errors (must fail and name the check)
+        if: steps.scope.outputs.selftest != 'false'
         run: bash tools/ci/clang_tidy/scan.sh with "$RUNNER_TEMP/with.log" tests/fixtures/clang_tidy/clang_tidy_fixture.cpp
 
       # Red proof for a header: the defect sits in a header under <layer>/include/, reached
       # only by the fixture's #include. It shows the gate reaches a header; it does not by
       # itself prove the HeaderFilterRegex (see .clang-tidy).
       - name: clang-tidy, red proof, header under <layer>/include/ with WITH --warnings-as-errors
+        if: steps.scope.outputs.selftest != 'false'
         run: bash tools/ci/clang_tidy/scan.sh with "$RUNNER_TEMP/header-with.log" tests/fixtures/clang_tidy/header_fixture.cpp
 
       # Red proof, case WITHOUT the option: the trap. Must exit 0 with the finding in the log.
       - name: clang-tidy, red proof, WITHOUT --warnings-as-errors (the trap, must exit 0 with the finding)
+        if: steps.scope.outputs.selftest != 'false'
         run: bash tools/ci/clang_tidy/scan.sh without "$RUNNER_TEMP/without.log" tests/fixtures/clang_tidy/clang_tidy_fixture.cpp
 
       # ---- cppcheck -----------------------------------------------------------------------
@@ -227,6 +236,7 @@ jobs:
       # Configure only, no build. This proves the tree still configures and leaves the
       # compile database in a directory of its own, outside the checkout.
       - name: cppcheck, configure only, to generate compile_commands.json
+        if: steps.scope.outputs.code != 'false'
         run: |
           set -eu
           cmake -S . -B "$RUNNER_TEMP/cppcheck-build" -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
@@ -235,36 +245,62 @@ jobs:
       # Every .cpp and .hpp of the tree, fixtures excluded. Headers are input too. The script
       # refuses an empty list (zero is a failure, L-36).
       - name: cppcheck, enumerate the sources (zero is a failure)
+        if: steps.scope.outputs.code != 'false'
         run: bash tools/ci/cppcheck/enumerate.sh "$RUNNER_TEMP/cc-sources.txt"
+
+      - name: cppcheck, keep only the touched files
+        id: touched-cppcheck
+        if: steps.scope.outputs.code != 'false'
+        env:
+          LINT_BASE: ${{ steps.scope.outputs.lint_base }}
+        run: python3 -I tools/ci/scope.py touched "$RUNNER_TEMP/cc-sources.txt" "$LINT_BASE"
 
       # The gate on the real tree: one cppcheck process over the whole file list. Verdict
       # from scan.sh and judge.sh. Limit: cppcheck runs without --enable, so a clean result
       # covers only the default checks (error severity).
       - name: cppcheck, gate on the real tree
+        if: steps.scope.outputs.code != 'false' && steps.touched-cppcheck.outputs.run != 'false'
         run: bash tools/ci/cppcheck/scan.sh real "$RUNNER_TEMP/real.log" "$RUNNER_TEMP/cc-sources.txt"
 
       # Red proof, case WITH the option. The fixture has one deliberate defect, uninitvar.
       # judge.sh requires exit 1 AND the finding id in the log.
       - name: cppcheck, red proof, WITH --error-exitcode=1 (must exit 1 and name uninitvar)
+        if: steps.scope.outputs.selftest != 'false'
         run: bash tools/ci/cppcheck/scan.sh with "$RUNNER_TEMP/with.log" tests/fixtures/cppcheck/cppcheck_fixture.cpp
 
       # Red proof for a header under <layer>/include/: must exit 1 with the finding id.
       - name: cppcheck, red proof, header under <layer>/include/ with WITH --error-exitcode=1
+        if: steps.scope.outputs.selftest != 'false'
         run: bash tools/ci/cppcheck/scan.sh with "$RUNNER_TEMP/cc-header-with.log" tests/fixtures/cppcheck/core/include/gusworld/core/header_probe.hpp
 
       # Red proof, case WITHOUT the option: THE TRAP. Same fixture, same defect, no
       # --error-exitcode. judge.sh requires exit 0 WITH the finding in the log.
       - name: cppcheck, red proof, WITHOUT --error-exitcode (the trap, must exit 0 with the finding)
+        if: steps.scope.outputs.selftest != 'false'
         run: bash tools/ci/cppcheck/scan.sh without "$RUNNER_TEMP/without.log" tests/fixtures/cppcheck/cppcheck_fixture.cpp
+
+      # ---- layers (GW-17) -------------------------------------------------------------------
+
+      # One red case per form, before the gate is trusted.
+      - name: layers, self-test of the gate
+        if: steps.scope.outputs.selftest != 'false'
+        run: python3 tools/ci/check_layers.py --selftest
+
+      # Asks the compiler, in dependency mode (-M), once per unit and per header of the pure layers,
+      # with the build lines of the cppcheck configure above. Nothing is compiled.
+      - name: layers, containment and direction between the layers, whole tree
+        if: steps.scope.outputs.code != 'false'
+        run: python3 tools/ci/check_layers.py --build "$RUNNER_TEMP/cppcheck-build"
 
       # ---- sanitizers (LAST: its build directory lives inside the checkout) ----------------
 
-      # A separate build in build-sanitizers/, never in build/, so the platform build of
-      # build.yml stays free of instrumentation. Sanitizer flags go in CMAKE_CXX_FLAGS and
+      # A separate build in build-sanitizers/, apart from the build above, so that one
+      # stays free of instrumentation. Sanitizer flags go in CMAKE_CXX_FLAGS and
       # CMAKE_EXE_LINKER_FLAGS, so every target, the fixtures included, is instrumented.
-      # GUSWORLD_WERROR stays OFF on purpose: the warnings gate is build.yml (portao 1).
+      # GUSWORLD_WERROR stays OFF on purpose: the build above is the warnings gate (portao 1).
       # -fno-sanitize-recover=all: UBSan recovers by default and the process can exit 0.
       - name: sanitizers, configure with sanitizers
+        if: steps.scope.outputs.code != 'false'
         run: |
           cmake -S . -B build-sanitizers -G Ninja \
             -DCMAKE_CXX_COMPILER="$CXX" \
@@ -273,11 +309,13 @@ jobs:
             -DGUSWORLD_SANITIZER_FIXTURES=ON
 
       - name: sanitizers, build
+        if: steps.scope.outputs.code != 'false'
         run: cmake --build build-sanitizers
 
       # The verdict on the inventory is in tools/ci/sanitizers/judge_inventory.sh. This
       # step only writes the inventory and shows it.
       - name: sanitizers, count registered tests (zero is a failure)
+        if: steps.scope.outputs.code != 'false'
         run: |
           set -eu
           ctest --test-dir build-sanitizers -N > inventory.txt 2>&1 \
@@ -289,7 +327,8 @@ jobs:
       # (Fibonacci numbers, below 128 and outside the harness codes 0, 1 and 2) are set on
       # this step only, so no other gate of the job inherits them.
       - name: sanitizers, run tests (ctest)
+        if: steps.scope.outputs.code != 'false'
         env:
           ASAN_OPTIONS: exitcode=55
           UBSAN_OPTIONS: exitcode=89
-        run: ctest --test-dir build-sanitizers --output-on-failure
+        run: ctest --test-dir build-sanitizers --output-on-failure ${{ steps.scope.outputs.closing == 'false' && '--stop-on-failure' || '' }}

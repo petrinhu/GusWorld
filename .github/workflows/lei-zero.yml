@@ -25,14 +25,21 @@ permissions:
   contents: read
 
 # L-35: a new push on the same branch cancels the old run. The whole-tree step
-# below still covers what a cancelled run would have checked.
+# below still covers what a cancelled run would have checked. On main and on a tag each
+# run has a group of its own: none is cancelled and no queued run is replaced by a newer one.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/')) && github.run_id || 'latest' }}
   cancel-in-progress: true
 
 jobs:
   lei-zero:
     name: O GusWorld liga em GlintFx e no SO. Mais nada.
+    # The push of the same commit already ran this gate. A pull request event is the only run for
+    # a fork and for dependabot/**, whose branch pushes start nothing.
+    if: >-
+      github.event_name != 'pull_request' ||
+      github.event.pull_request.head.repo.full_name != github.repository ||
+      startsWith(github.head_ref, 'dependabot/')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
