@@ -5795,3 +5795,11 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Alcance:** 36 de 54 falas, nos lugares Zona do Silêncio, Orla Recursiva, Selve Sombria, Catedrais Neo-Sylvania, Selve Profunda, Pelicano Branco, Acaceiro Antigo, Vale Ferraz, Margem-do-Pelicano, Selve-do-Norte, Pedra-Cantante e Vale Boroshova. As 18 falas dos seis lugares restantes (Garça-Preta-Nova, Caracará-Cinza, Sabiá-de-Bronze, Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal) seguem pendentes.
 - **Saudações ao Gus (verbatim do pedido do líder):** "seria interessante se eles saudassem o Gus sempre com saudacoes varias, como: \"Oi, Gus...[]\" e outras mais animadas, menos animadas, ironicas, irritadas como \"nao sei por que desejam bom dia, ultimamente tudo está ruim. MAs com você eu falo... []\"". Decisão tomada: as falas dos moradores cumprimentam o Gus com saudações variadas, não sempre a mesma. A lista de saudações ainda está em proposta e não entra em documento de canon até aprovação.
 - **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`; `TODO.md`, item D147 (em andamento, 36 de 54).
+
+## 2026-12-28, falas dos moradores perto das dungeons extras: 54 de 54 aprovadas
+
+- **Aprovação (verbatim das respostas do líder):** falas 37 a 39 (Garça-Preta-Nova), 40 a 42 (Caracará-Cinza), 43 a 45 (Sabiá-de-Bronze), 46 a 48 (Tucano-Cinza), 49 a 51 (Pelicano Roxo) e 52 a 54 (Tartaruga-Fractal), "Aprovar as três" em cada caso.
+- **Clãs como vilarejos:** o líder decidiu que Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal são vilarejos com mapa e entram no sorteio das dungeons extras. O `PLACES.md` chama Tucano-Cinza de clã e outro documento o chama de vilarejo; com a aprovação ele vale como vilarejo. Pelicano Roxo e Tartaruga-Fractal entram como vilarejo.
+- **Texto:** exatamente o da proposta de 26/12/2026, seção 3, sem alteração.
+- **Alcance:** 54 de 54 falas, nos dezoito lugares do sorteio (as cinco áreas não urbanas e os treze vilarejos). Nenhuma fala pendente.
+- **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`; `TODO.md`, item D147 (pendente verificação, 54 de 54).

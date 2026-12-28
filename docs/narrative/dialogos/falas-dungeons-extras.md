@@ -1,6 +1,6 @@
 # Falas dos moradores perto das dungeons extras
 
-> **Status:** aprovado pelo líder em 28/12/2026, por pergunta: as falas 1 a 36 de 54, do texto da proposta de 26/12/2026, seção 3, sem alteração (`docs/decisoes-do-lider.md`, entradas de 28/12/2026). Seguem em aberto as falas 37 a 54, dos seis vilarejos que ainda não foram aprovados (`TODO.md`, D147).
+> **Status:** aprovado pelo líder em 28/12/2026, por pergunta: as 54 falas, do texto da proposta de 26/12/2026, seção 3, sem alteração (`docs/decisoes-do-lider.md`, entradas de 28/12/2026). Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal entram como vilarejos com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026). Verificação pendente (`TODO.md`, D147).
 > **Saudações ao Gus:** o líder decidiu, em 28/12/2026, que os moradores cumprimentam o Gus com saudações variadas (animadas, menos animadas, irônicas, irritadas), e não sempre a mesma. A lista de saudações segue em proposta.
 > **Onde e quando:** cada fala é dita por um morador, em caixa de diálogo, quando o Gus conversa com ele perto da entrada de uma dungeon extra. Não é placa. O lugar de cada dungeon extra sai de sorteio entre as áreas não urbanas e os vilarejos; cada lugar do sorteio precisa das três falas, para o caso de a extra cair nele (decisão do líder de 26/12/2026, 14:45 a 14:55).
 > **Cross-refs:** `docs/decisoes-do-lider.md` (entradas de 26/12/2026, 14:45 a 14:55, e de 28/12/2026); `docs/design/mundo-topologia.md` §4 e §10, item 5; `docs/narrative/environments/07-zona-do-silencio.md`, `02-selve-sombria.md`, `03-catedrais-neo-sylvania.md` e `08-selve-profunda.md`; `docs/narrative/factions.md`; `docs/narrative/lore-bible.md`; `docs/narrative/tradicoes-cultura.md`; `PLACES.md` §4 e §5b.
@@ -125,6 +125,56 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 35. **Medo**, quem sobe o morro todo dia: "Aqui no vale a gente sobe e desce morro sem medo nenhum. Naquela entrada, ninguém teve coragem de entrar. Nem os mais valentes."
 36. **Enigma**, quem estende roupa no varal: "Os mais velhos dizem que lá dentro tem alguém. Os mais novos dizem que não tem ninguém. Cada um jura que tem razão."
 
-## 3. Os seis vilarejos ainda não aprovados
+### Garça-Preta-Nova
 
-As falas de Garça-Preta-Nova, Caracará-Cinza, Sabiá-de-Bronze, Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal (falas 37 a 54) ficam na proposta de 26/12/2026 (rascunho fora do repositório, seção 3), e aguardam aprovação do líder. Até lá, não entram em documento de canon.
+- Do cânone: a borda da Selve Sombria (`PLACES.md` §5b). Fica de fora, de propósito, a agência do vilarejo (GW-11).
+- Meu: o resto.
+
+37. **Convite**, quem vende na praça: "Todo mundo que passa por aqui pergunta daquela entrada, e ninguém entra. Você vai entrar ou vai ser só mais um a perguntar?"
+38. **Medo**, quem mora na casa mais perto da floresta: "Aqui toda mãe diz: pode brincar onde quiser, menos perto daquela entrada. Até hoje, ninguém desobedeceu."
+39. **Enigma**, uma criança: "Dizem que quem chega lá no fundo encontra companhia. Nem que seja a própria sombra."
+
+### Caracará-Cinza
+
+- Do cânone: a borda da Selve Sombria (`PLACES.md` §5b).
+- Meu: o caracará que vê tudo de cima; o resto.
+
+40. **Convite**, quem cuida da roça: "O caracará vê tudo lá de cima, mas dentro daquela entrada ele não enxerga nada. Precisa de alguém que vá a pé. Você serve."
+41. **Medo**, uma criança: "De dia, a gente passa correndo na frente daquela entrada. De noite, nem passa. Entrar, ninguém entrou."
+42. **Enigma**, quem conserta cerca: "Se tem alguém lá dentro, nunca veio aqui pedir nada, nem sal, nem fogo, nem conversa. Ou se vira muito bem, ou nem existe."
+
+### Sabiá-de-Bronze
+
+- Do cânone: a borda da Selve Sombria (`PLACES.md` §5b).
+- Meu: tudo.
+
+43. **Convite**, uma criança: "Eu dou a ideia, você dá os passos. Combinado? Entra lá e volta pra me contar."
+44. **Medo**, quem cozinha para a casa toda: "Minha avó dizia pra ninguém ir lá, e ninguém foi. Ela nunca disse por quê. É isso que dá mais medo."
+45. **Enigma**, quem varre a frente de casa: "Uns dizem que lá dentro tem alguém fazendo companhia pro escuro. Outros dizem que o escuro está lá sozinho."
+
+### Tucano-Cinza
+
+- Do cânone: clã do norte da Selve oriental (`PLACES.md` §4b; `factions.md`, aldeias-fronteira). Entra como vilarejo com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026).
+- Meu: o tucano curioso; o resto.
+
+46. **Convite**, um jovem do clã: "O tucano enfia o bico em tudo. Naquela entrada, ninguém daqui enfiou nem a ponta do nariz. Que tal você?"
+47. **Medo**, quem cuida de quem fica doente: "Remédio pra medo a gente ainda não inventou. No dia que inventar, a gente entra ali."
+48. **Enigma**, quem conta história à noite: "Quem está lá dentro? Uns dizem que é gente, outros dizem que é ninguém. Eu é que não vou lá perguntar."
+
+### Pelicano Roxo
+
+- Do cânone: o mais isolado, a oeste (`factions.md`, aldeias-fronteira). Entra como vilarejo com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026).
+- Meu: o resto.
+
+49. **Convite**, quem recebe as visitas: "Aqui quase não vem visita. Já que você veio, faz o favor de entrar ali e acabar com a nossa curiosidade."
+50. **Medo**, uma criança: "Ninguém daqui nunca entrou. Não é falta de coragem, é sobra de juízo. Pelo menos é o que os grandes dizem."
+51. **Enigma**, quem fica na janela: "A gente mora longe de tudo e acha que é o vilarejo mais sozinho do mundo. Vai ver quem está lá dentro acha a mesma coisa. Se tiver alguém."
+
+### Tartaruga-Fractal
+
+- Do cânone: o mais distante, ao sul, visitado raramente (`factions.md`, aldeias-fronteira). Entra como vilarejo com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026).
+- Meu: o jeito devagar; o resto.
+
+52. **Convite**, quem descansa na porta de casa: "Aqui a gente faz tudo devagar, até criar coragem. A sua já chegou? Então entra lá."
+53. **Medo**, uma criança: "Meu avô diz que a coragem dele ficou no meio do caminho até aquela entrada. A gente nem chegou no meio."
+54. **Enigma**, quem senta na sombra da tarde: "Faz tempo que a gente pensa em quem estaria lá dentro. Devagar, como tudo aqui. Por enquanto, a resposta é: alguém. Ou ninguém."
