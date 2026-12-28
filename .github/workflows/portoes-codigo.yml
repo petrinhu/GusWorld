@@ -56,7 +56,11 @@ jobs:
       # clone (same reason as build.yml, runs 38196743681 and 74fc8eb). python3 runs the decision.
       # git-core and no weak dependencies, because a push of text pays for this step too.
       - name: Install git and python3 (before the checkout)
-        run: dnf -y --setopt=install_weak_deps=False install git-core python3
+        # A silent mirror costs four timeouts before dnf changes it: 120 s with the default of 30
+        # (measured in run 52378517636). The file holds only [main], so the line joins that section.
+        run: |
+          echo "timeout=10" >> /etc/dnf/dnf.conf
+          dnf -y --setopt=install_weak_deps=False install git-core python3
 
       # The head of the pull request, not the merge commit of GitHub: the tested tree is then the
       # tree of a commit that git can compare later. Every branch comes, without old file contents.
