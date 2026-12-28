@@ -2,7 +2,7 @@
 # SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
-# Text tests of the guard verdict: 18 fabricated logs, with no secret and no scan.
+# Text tests of the guard verdict: 19 fabricated logs, with no secret and no scan.
 # Single responsibility: assert each judge outcome. It calls the same guard.sh that expect.sh
 # calls for the red proofs and the real scan, found beside this file.
 # Usage: verdict_cases.sh   (reads RUNNER_TEMP, which the CI runner always sets)
@@ -19,6 +19,7 @@ printf 'INF commits scanned.\nINF no leaks found\n' > "$fx/garbled.log"
 printf 'INF 2 commits scanned.\n' > "$fx/no-verdict.log"
 printf 'INF 1 commits scanned.\nWRN leaks found: 1\n' > "$fx/leak.log"
 printf 'ERR stderr is not empty\nINF 1 commits scanned.\n' > "$fx/abort.log"
+printf 'ERR stderr is not empty\nINF 299 commits scanned.\nINF no leaks found\n' > "$fx/halfway.log"
 printf 'INF 3 commits scanned.\nINF no leaks found\nWRN leaks found: 2\n' > "$fx/leak-count.log"
 printf 'INF 0 commits scanned.\nWRN leaks found: 1\n' > "$fx/zero-leak.log"
 : > "$fx/empty.log"
@@ -46,6 +47,8 @@ check no-verdict-exit0 0 "$fx/no-verdict.log" 1 format-unknown
 check leak-exit1 1 "$fx/leak.log" 1 leak
 check error-exit1 1 "$fx/clean.log" 1 tool-error
 check abort-exit1 1 "$fx/abort.log" 1 escalate
+# What gitleaks 8.30.1 really does when git fails after most of the history was read.
+check halfway-exit0 0 "$fx/halfway.log" 1 escalate
 check flag-exit126 126 "$fx/clean.log" 1 tool-error
 check died-exit139 139 "$fx/clean.log" 1 tool-died
 check odd-exit2 2 "$fx/clean.log" 1 unknown-code

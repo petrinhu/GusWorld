@@ -58,7 +58,10 @@ judge() {
 scan() {
   local repo="$1" log="$2" rc=0
   # The one and only scan command. Every step reaches gitleaks through this file.
-  gitleaks git --redact "$repo" > "$log" 2>&1 || rc=$?
+  # The log options are the defaults of gitleaks plus remerge: without it, git shows nothing of a
+  # merge commit, and a secret written while resolving a conflict is never seen. remerge writes
+  # temporary objects, so the repository cannot be on a read-only mount.
+  gitleaks git --redact --log-opts="--full-history --all --diff-merges=remerge" "$repo" > "$log" 2>&1 || rc=$?
   judge "$rc" "$log"
 }
 
