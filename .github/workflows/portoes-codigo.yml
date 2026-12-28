@@ -67,16 +67,47 @@ on:
 permissions:
   contents: read
 
-# L-35: a new push on the same branch cancels the old run of THIS workflow.
-# The group carries the workflow name, so the workflows of one push never cancel
-# each other. No deploy runs here, so nothing in progress is lost.
+# L-35: a new push on the same branch cancels the old run of THIS workflow, except on
+# main, where a run in progress is never cancelled. The group carries the workflow name,
+# so the workflows of one push never cancel each other. No deploy runs here.
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
+  # L-35, reuse of the green run: on main and on a tag, looks for a green push run of this
+  # workflow on the same commit. Found: the job below is skipped and the notice of this job
+  # names the source run. Not found, or any error, this job red included: the job below runs.
+  # On a work branch, in a pull request and in a manual run this job is skipped, and
+  # everything runs.
+  reuso:
+    name: Reaproveitar a rodada verde do mesmo commit
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/'))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      origem: ${{ steps.procurar.outputs.origem }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Self-test of the reuse, before trusting it
+        run: python3 -I tools/ci/test_reuso.py
+
+      - name: Look for a green run of this commit
+        id: procurar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I tools/ci/reuso.py portoes-codigo.yml
+
   portoes:
     name: Formatação, clang-tidy, cppcheck e sanitizadores na mesma imagem
+    needs: reuso
+    if: ${{ !cancelled() && needs.reuso.outputs.origem == '' }}
     runs-on: ubuntu-latest
     # The job runs inside the distro image. The runner is only the host.
     container: fedora:latest
