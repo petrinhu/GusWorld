@@ -5803,3 +5803,11 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Texto:** exatamente o da proposta de 26/12/2026, seção 3, sem alteração.
 - **Alcance:** 54 de 54 falas, nos dezoito lugares do sorteio (as cinco áreas não urbanas e os treze vilarejos). Nenhuma fala pendente.
 - **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`; `TODO.md`, item D147 (pendente verificação, 54 de 54).
+
+## 2026-12-28, decisões de acompanhamento sobre as falas dos moradores
+
+- **Depois da visita (verbatim da resposta do líder):** "Segunda fala (Recomendado)" = cada morador ganha uma fala para depois, que reage à coragem sem dizer o que havia lá. Alcance: 54 falas novas a escrever e a aprovar; nenhuma está escrita ainda.
+- **Nome do lugar, forma da fala (verbatim da resposta do líder):** "Eles dizem algo como: “Hmm, [nome da dungeon]? [frase]” . Conta como se o Gus tivesse falado ao personagem na hora que abriu o diálogo. O jogador vai entender."
+- **Nome do lugar, nomes (verbatim da resposta do líder):** "Vamos escolher os nomes que faltam". As dungeons extras ainda não têm nome; o cânone só diz que o povo chama qualquer dungeon de "faraday". Os nomes estão em proposta e não entram em documento de canon até aprovação do líder.
+- **Pelicano Branco e Selve Profunda (verbatim da resposta do líder):** "Um em cada mapa". **Entendimento do orquestrador, não confirmado pelo líder com essa palavra:** os dois são mapas diferentes, e cada um pode ter a sua dungeon extra, sem que uma vire a outra.
+- **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Pós-visita e nomes"; `TODO.md`, item D147 (em andamento: 54 falas pós-visita a escrever e aprovar; nomes a escolher).

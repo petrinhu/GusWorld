@@ -1,6 +1,6 @@
 # Falas dos moradores perto das dungeons extras
 
-> **Status:** aprovado pelo líder em 28/12/2026, por pergunta: as 54 falas, do texto da proposta de 26/12/2026, seção 3, sem alteração (`docs/decisoes-do-lider.md`, entradas de 28/12/2026). Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal entram como vilarejos com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026). Verificação pendente (`TODO.md`, D147).
+> **Status:** aprovado pelo líder em 28/12/2026, por pergunta: as 54 falas, do texto da proposta de 26/12/2026, seção 3, sem alteração (`docs/decisoes-do-lider.md`, entradas de 28/12/2026). Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal entram como vilarejos com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026). Verificação pendente (`TODO.md`, D147). Acompanhamento de 28/12/2026 (seção "Pós-visita e nomes"): falas pós-visita e nomes ainda em proposta.
 > **Saudações ao Gus:** o líder decidiu, em 28/12/2026, que os moradores cumprimentam o Gus com saudações variadas (animadas, menos animadas, irônicas, irritadas), e não sempre a mesma. A lista de saudações segue em proposta.
 > **Onde e quando:** cada fala é dita por um morador, em caixa de diálogo, quando o Gus conversa com ele perto da entrada de uma dungeon extra. Não é placa. O lugar de cada dungeon extra sai de sorteio entre as áreas não urbanas e os vilarejos; cada lugar do sorteio precisa das três falas, para o caso de a extra cair nele (decisão do líder de 26/12/2026, 14:45 a 14:55).
 > **Cross-refs:** `docs/decisoes-do-lider.md` (entradas de 26/12/2026, 14:45 a 14:55, e de 28/12/2026); `docs/design/mundo-topologia.md` §4 e §10, item 5; `docs/narrative/environments/07-zona-do-silencio.md`, `02-selve-sombria.md`, `03-catedrais-neo-sylvania.md` e `08-selve-profunda.md`; `docs/narrative/factions.md`; `docs/narrative/lore-bible.md`; `docs/narrative/tradicoes-cultura.md`; `PLACES.md` §4 e §5b.
@@ -178,3 +178,12 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 52. **Convite**, quem descansa na porta de casa: "Aqui a gente faz tudo devagar, até criar coragem. A sua já chegou? Então entra lá."
 53. **Medo**, uma criança: "Meu avô diz que a coragem dele ficou no meio do caminho até aquela entrada. A gente nem chegou no meio."
 54. **Enigma**, quem senta na sombra da tarde: "Faz tempo que a gente pensa em quem estaria lá dentro. Devagar, como tudo aqui. Por enquanto, a resposta é: alguém. Ou ninguém."
+
+## Pós-visita e nomes (em proposta, não aprovado)
+
+Decisões de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de 28/12/2026, acompanhamento). Nada abaixo está escrito ainda; a seção registra só a regra.
+
+- **Segunda fala, depois da visita.** Cada morador ganha uma fala para depois, que reage à coragem de quem entrou, sem dizer o que havia lá (resposta do líder: "Segunda fala (Recomendado)"). São 54 falas a escrever e a aprovar, uma por morador, nos dezoito lugares do sorteio. A regra da trava de conteúdo continua valendo: sem revelar quem está dentro, sem falas do Gus.
+- **Forma de abertura com o nome do lugar.** Quando o morador fala de uma dungeon extra, ele diz algo como "Hmm, [nome da dungeon]? [frase]". Conta como se o Gus tivesse falado ao personagem na hora que abriu o diálogo; o jogador vai entender (resposta do líder, verbatim em `docs/decisoes-do-lider.md`).
+- **Nomes das extras.** As dungeons extras ainda não têm nome. O líder pediu para escolher os nomes que faltam ("Vamos escolher os nomes que faltam"). Até a escolha, as falas não usam nome e nenhum nome entra em canon.
+- **Pelicano Branco e Selve Profunda (entendimento do orquestrador, marcado como tal).** Os dois ficam dentro da Selve Profunda e são mapas diferentes. Resposta do líder: "Um em cada mapa". Entendido como: se o sorteio puser uma extra em cada um, cada mapa tem a sua, e uma não substitui a outra.
