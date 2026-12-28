@@ -179,7 +179,7 @@ endif()
 # sanitizers job turns it on, together with the sanitizer flags in CMAKE_CXX_FLAGS.
 #
 # Each red case names the exit code it expects and the text the sanitizer prints.
-# The codes come from sanitizers.yml: ASAN_OPTIONS exitcode=55 and UBSAN_OPTIONS
+# The codes come from portoes-codigo.yml: ASAN_OPTIONS exitcode=55 and UBSAN_OPTIONS
 # exitcode=89. Text is required too, because a crash by another cause must not pass.
 option(GUSWORLD_SANITIZER_FIXTURES "Build the deliberate-defect fixtures of the sanitizer gate" OFF)
 
