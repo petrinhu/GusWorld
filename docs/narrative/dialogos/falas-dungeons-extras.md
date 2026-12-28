@@ -1,7 +1,7 @@
 # Falas dos moradores perto das dungeons extras
 
 > **Status:** aprovado pelo líder em 28/12/2026, por pergunta: as 54 falas, do texto da proposta de 26/12/2026, seção 3, sem alteração (`docs/decisoes-do-lider.md`, entradas de 28/12/2026). Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal entram como vilarejos com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026). Verificação pendente (`TODO.md`, D147). Acompanhamento de 28/12/2026 (seção "Pós-visita e nomes"): falas pós-visita e nomes ainda em proposta.
-> **Saudações ao Gus:** o líder decidiu, em 28/12/2026, que os moradores cumprimentam o Gus com saudações variadas (animadas, menos animadas, irônicas, irritadas), e não sempre a mesma. A lista de saudações segue em proposta.
+> **Saudações ao Gus:** aprovadas pelo líder em 28/12/2026, 25 saudações em cinco tons, com a regra do nome (seção "Saudações ao Gus"; `docs/decisoes-do-lider.md`, entrada de 28/12/2026).
 > **Onde e quando:** cada fala é dita por um morador, em caixa de diálogo, quando o Gus conversa com ele perto da entrada de uma dungeon extra. Não é placa. O lugar de cada dungeon extra sai de sorteio entre as áreas não urbanas e os vilarejos; cada lugar do sorteio precisa das três falas, para o caso de a extra cair nele (decisão do líder de 26/12/2026, 14:45 a 14:55).
 > **Cross-refs:** `docs/decisoes-do-lider.md` (entradas de 26/12/2026, 14:45 a 14:55, e de 28/12/2026); `docs/design/mundo-topologia.md` §4 e §10, item 5; `docs/narrative/environments/07-zona-do-silencio.md`, `02-selve-sombria.md`, `03-catedrais-neo-sylvania.md` e `08-selve-profunda.md`; `docs/narrative/factions.md`; `docs/narrative/lore-bible.md`; `docs/narrative/tradicoes-cultura.md`; `PLACES.md` §4 e §5b.
 
@@ -178,6 +178,19 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 52. **Convite**, quem descansa na porta de casa: "Aqui a gente faz tudo devagar, até criar coragem. A sua já chegou? Então entra lá."
 53. **Medo**, uma criança: "Meu avô diz que a coragem dele ficou no meio do caminho até aquela entrada. A gente nem chegou no meio."
 54. **Enigma**, quem senta na sombra da tarde: "Faz tempo que a gente pensa em quem estaria lá dentro. Devagar, como tudo aqui. Por enquanto, a resposta é: alguém. Ou ninguém."
+
+## Saudações ao Gus (aprovadas em 28/12/2026)
+
+Decisão do líder de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de 28/12/2026). Cada saudação vem numa caixa própria, antes da fala do morador, e a fala aprovada não muda.
+
+- **Regra do nome:** na primeira conversa com cada morador, a saudação diz "estranho" no lugar de "Gus" (ex.: "Oi, estranho! Que alegria encontrar você."). Da segunda conversa em diante, diz "Gus".
+- **Animadas:** SAU-01 "Oi, Gus! Que alegria encontrar você."; SAU-02 "E aí, Gus! Que bom te ver!"; SAU-03 "Oi, Gus! Hoje eu acordei cantando."; SAU-04 "Olá, Gus! Fico feliz quando alguém vem falar comigo."; SAU-05 "Oi, Gus! Se eu soubesse que você vinha, tinha feito bolo."
+- **Neutras:** SAU-06 "Oi, Gus..."; SAU-07 "Oi, Gus. Fique à vontade."; SAU-08 "Oi, Gus. Tá de passagem, né?"; SAU-09 "Oi, Gus. Hum, por onde eu começo..."; SAU-10 "Ô, Gus, escuta só..."
+- **Desanimadas:** SAU-11 "Ah... oi, Gus."; SAU-12 "Olá, Gus. Ando meio sem ânimo..."; SAU-13 "Oi, Gus. Estou com preguiça até de dizer oi..."; SAU-14 "Ah, Gus. Nenhuma novidade, como sempre..."; SAU-15 "Oi, Gus. Hoje não é o meu dia..."
+- **Irônicas:** SAU-16 "Olha só, Gus. Pode chegar, que não tem fila pra conversar."; SAU-17 "Olá, Gus. Por aqui, a emoção não para..."; SAU-18 "Oi, Gus. Prometo não falar do tempo."; SAU-19 "Oi, Gus. Pode relaxar, hoje eu estou de bom humor. Acho."; SAU-20 "Oi, Gus. Se procura alguém de bom papo, achou. Mais ou menos."
+- **Irritadas:** SAU-21 "Não sei por que desejam bom dia, ultimamente tudo está ruim. Mas com você eu falo..."; SAU-22 "Grr... Desculpa, Gus, não é com você. É com o resto."; SAU-23 "Hoje tudo me irrita. Menos você, Gus. Por enquanto..."; SAU-24 "Não me pergunta como estou, Gus, que a resposta é feia."; SAU-25 "Oi, Gus. Reclamação eu tenho de sobra, mas vou falar de outra coisa."
+
+O pedido do líder, verbatim: "Seja mais coloquial, a intencao é de falas coloquiais e nao robóticas" (aplicado às neutras 7 a 10).
 
 ## Pós-visita e nomes (em proposta, não aprovado)
 

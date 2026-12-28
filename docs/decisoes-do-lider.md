@@ -5811,3 +5811,24 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Nome do lugar, nomes (verbatim da resposta do líder):** "Vamos escolher os nomes que faltam". As dungeons extras ainda não têm nome; o cânone só diz que o povo chama qualquer dungeon de "faraday". Os nomes estão em proposta e não entram em documento de canon até aprovação do líder.
 - **Pelicano Branco e Selve Profunda (verbatim da resposta do líder):** "Um em cada mapa". **Entendimento do orquestrador, não confirmado pelo líder com essa palavra:** os dois são mapas diferentes, e cada um pode ter a sua dungeon extra, sem que uma vire a outra.
 - **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Pós-visita e nomes"; `TODO.md`, item D147 (em andamento: 54 falas pós-visita a escrever e aprovar; nomes a escolher).
+
+## 2026-12-28, saudações dos moradores ao Gus: 25 aprovadas, com o nome na primeira conversa
+
+- **Pedido do líder (verbatim, como o orquestrador o repassou):** "seria interessante se eles saudassem o Gus sempre com saudacoes varias, como: \"Oi, Gus...[]\" e outras mais animadas, menos animadas, ironicas, irritadas como \"nao sei por que desejam bom dia, ultimamente tudo está ruim. MAs com você eu falo... []\"". O "[]" é onde entra a fala do morador.
+- **Forma:** cada saudação vem numa caixa própria, antes da fala do morador. Cada uma tem a forma com o nome do Gus e a forma sem ele (proposta de `narrative-writer`, 28/12/2026, rascunho `gusworld-saudacoes-moradores.md`, fora do repositório).
+- **Aprovação, por tom (verbatim das respostas do líder):**
+  - Animadas: "A 2 não é saudação comum no Brasil. As outras aprovadas". No lugar da 2, a resposta à pergunta "qual?" foi "E aí, Gus!", e o texto final entregue pelo líder é "E aí, Gus! Que bom te ver!".
+  - Neutras: "7. troque fica por fique. Seja mais coloquial, a intencao é de falas coloquiais e nao robóticas". Depois, "Aprovar as quatro" para as 7 a 10 com as trocas abaixo.
+  - Desanimadas: "Aprovar as cinco".
+  - Irônicas: "Aprovar as cinco".
+  - Irritadas: "Aprovar as cinco" (a 21 é do líder).
+- **Textos aprovados (SAU-01 a SAU-25):**
+  - Animadas: SAU-01 "Oi, Gus! Que alegria encontrar você."; SAU-02 "E aí, Gus! Que bom te ver!"; SAU-03 "Oi, Gus! Hoje eu acordei cantando."; SAU-04 "Olá, Gus! Fico feliz quando alguém vem falar comigo."; SAU-05 "Oi, Gus! Se eu soubesse que você vinha, tinha feito bolo."
+  - Neutras: SAU-06 "Oi, Gus..." (exemplo do líder); SAU-07 "Oi, Gus. Fique à vontade."; SAU-08 "Oi, Gus. Tá de passagem, né?"; SAU-09 "Oi, Gus. Hum, por onde eu começo..."; SAU-10 "Ô, Gus, escuta só..."
+  - Desanimadas: SAU-11 "Ah... oi, Gus."; SAU-12 "Olá, Gus. Ando meio sem ânimo..."; SAU-13 "Oi, Gus. Estou com preguiça até de dizer oi..."; SAU-14 "Ah, Gus. Nenhuma novidade, como sempre..."; SAU-15 "Oi, Gus. Hoje não é o meu dia..."
+  - Irônicas: SAU-16 "Olha só, Gus. Pode chegar, que não tem fila pra conversar."; SAU-17 "Olá, Gus. Por aqui, a emoção não para..."; SAU-18 "Oi, Gus. Prometo não falar do tempo."; SAU-19 "Oi, Gus. Pode relaxar, hoje eu estou de bom humor. Acho."; SAU-20 "Oi, Gus. Se procura alguém de bom papo, achou. Mais ou menos."
+  - Irritadas: SAU-21 "Não sei por que desejam bom dia, ultimamente tudo está ruim. Mas com você eu falo..." (exemplo do líder, com a grafia acertada); SAU-22 "Grr... Desculpa, Gus, não é com você. É com o resto."; SAU-23 "Hoje tudo me irrita. Menos você, Gus. Por enquanto..."; SAU-24 "Não me pergunta como estou, Gus, que a resposta é feia."; SAU-25 "Oi, Gus. Reclamação eu tenho de sobra, mas vou falar de outra coisa."
+- **Nome do Gus (verbatim das respostas do líder):** à pergunta sobre o nome, que os moradores não conhecem na primeira visita, "Coloque \"estranho\"". Depois, à pergunta de quando usar "estranho", "Só na 1ª conversa (Recomendado)".
+- **Regra do nome (decisão do líder):** na primeira conversa com cada morador, a saudação usa "estranho" no lugar de "Gus" (ex.: "Oi, estranho! Que alegria encontrar você."). Da segunda conversa em diante, a saudação usa "Gus".
+- **Alcance:** as 25 saudações valem para qualquer morador dos dezoito lugares do sorteio. A escolha de qual saudação sai em cada conversa não foi decidida nesta entrada; o líder não respondeu a esse ponto.
+- **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Saudações ao Gus"; `TODO.md`, item D147.
