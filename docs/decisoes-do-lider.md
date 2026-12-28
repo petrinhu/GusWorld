@@ -5832,3 +5832,11 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Regra do nome (decisão do líder):** na primeira conversa com cada morador, a saudação usa "estranho" no lugar de "Gus" (ex.: "Oi, estranho! Que alegria encontrar você."). Da segunda conversa em diante, a saudação usa "Gus".
 - **Alcance:** as 25 saudações valem para qualquer morador dos dezoito lugares do sorteio. A escolha de qual saudação sai em cada conversa não foi decidida nesta entrada; o líder não respondeu a esse ponto.
 - **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Saudações ao Gus"; `TODO.md`, item D147.
+
+## 2026-12-28, regras de uso das saudações ao Gus: falas 1, 2, 7, 11 e 17 sem saudação; a cada conversa sai qualquer das 25
+
+- **Falas que já cumprimentam (verbatim da resposta do líder à pergunta sobre elas):** "Sem saudação (Recomendado)". São as falas 1 ("Psiu, chega perto"), 2 ("Frequência boa"), 7 ("Boa raiz"), 11 ("A engrenagem te guie") e 17 ("Boa raiz") das 54 de `docs/narrative/dialogos/falas-dungeons-extras.md`. Nelas não sai caixa de saudação antes da fala, para não ficar cumprimento dobrado. As outras 49 falas recebem a saudação.
+- **Escolha da saudação (verbatim da resposta do líder à pergunta sobre como o jogo escolhe):** "Qualquer das 25". A cada conversa sai qualquer uma das 25 saudações, e por isso o humor do morador muda de uma conversa para outra.
+- **Fala 3, Zona do Silêncio (verbatim da resposta do líder):** "Só o gesto (Recomendado)". O povo ali cumprimenta com gesto silencioso (dois dedos na orelha), sem palavras. A fala 3 (quem cuida do jardim) não recebe saudação escrita: o morador faz o gesto e diz a fala.
+- **Regra do nome:** não muda; continua a da entrada de 28/12/2026 acima (na primeira conversa, "estranho"; da segunda em diante, "Gus").
+- **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Saudações ao Gus"; `TODO.md`, item D147.

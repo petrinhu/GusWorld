@@ -184,6 +184,9 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 Decisão do líder de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de 28/12/2026). Cada saudação vem numa caixa própria, antes da fala do morador, e a fala aprovada não muda.
 
 - **Regra do nome:** na primeira conversa com cada morador, a saudação diz "estranho" no lugar de "Gus" (ex.: "Oi, estranho! Que alegria encontrar você."). Da segunda conversa em diante, diz "Gus".
+- **Escolha da saudação:** a cada conversa sai qualquer uma das 25 (resposta do líder de 28/12/2026, `docs/decisoes-do-lider.md`, entrada de 28/12/2026). Por isso o humor do morador muda de uma conversa para outra.
+- **Falas que já cumprimentam:** as falas 1, 2, 7, 11 e 17 já começam com cumprimento ("Psiu, chega perto", "Frequência boa", "Boa raiz", "A engrenagem te guie", "Boa raiz"). Nelas não sai saudação antes da fala (resposta do líder: "Sem saudação (Recomendado)"). As outras 49 falas recebem a saudação antes.
+- **Zona do Silêncio, fala 3:** o cumprimento do povo ali é só um gesto silencioso (dois dedos na orelha), sem palavras. A fala 3 não recebe saudação escrita; o morador faz o gesto e diz a fala (resposta do líder: "Só o gesto (Recomendado)").
 - **Animadas:** SAU-01 "Oi, Gus! Que alegria encontrar você."; SAU-02 "E aí, Gus! Que bom te ver!"; SAU-03 "Oi, Gus! Hoje eu acordei cantando."; SAU-04 "Olá, Gus! Fico feliz quando alguém vem falar comigo."; SAU-05 "Oi, Gus! Se eu soubesse que você vinha, tinha feito bolo."
 - **Neutras:** SAU-06 "Oi, Gus..."; SAU-07 "Oi, Gus. Fique à vontade."; SAU-08 "Oi, Gus. Tá de passagem, né?"; SAU-09 "Oi, Gus. Hum, por onde eu começo..."; SAU-10 "Ô, Gus, escuta só..."
 - **Desanimadas:** SAU-11 "Ah... oi, Gus."; SAU-12 "Olá, Gus. Ando meio sem ânimo..."; SAU-13 "Oi, Gus. Estou com preguiça até de dizer oi..."; SAU-14 "Ah, Gus. Nenhuma novidade, como sempre..."; SAU-15 "Oi, Gus. Hoje não é o meu dia..."
