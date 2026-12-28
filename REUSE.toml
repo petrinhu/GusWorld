@@ -166,7 +166,7 @@ SPDX-License-Identifier = "LicenseRef-GusWorld-Assets-Reserved"
 # .gitleaksignore (allowlist do scanner de segredos), .clang-format (estilo) e
 # .claude/tdd-guard.json (configuracao do guard de TDD): mesma natureza,
 # infraestrutura tecnica do projeto, acompanham a licenca do codigo.
-path = [".gitignore", ".gitattributes", ".claude/settings.json", ".bigtech-porte", ".gitleaksignore", ".clang-format", ".claude/tdd-guard.json"]
+path = [".gitignore", ".gitattributes", ".claude/settings.json", ".bigtech-porte", ".gitleaksignore", ".clang-format", ".claude/tdd-guard.json", "tools/ci/build_entries.json"]
 SPDX-FileCopyrightText = "2026 Petrus Alves da Silva Costa"
 SPDX-License-Identifier = "AGPL-3.0-or-later"
 

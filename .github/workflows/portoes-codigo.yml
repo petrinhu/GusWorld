@@ -19,95 +19,29 @@
 # 23.1.5 (Fedora 23.1.5-2.fc45), run 44799179231.
 name: Portões de código
 
-# L-35 and the leader's order of 23/12/2026 ("CI apenas para código, texto não"):
-# this workflow runs only when code, build or CI changes. A push of text only
-# (docs, Markdown, art) does not start it. The list is positive on purpose: a new
-# kind of file stays out until someone names it here. Tag pushes ignore paths.
-# No test reads a docs path as text (checked 23/12/2026), so no text path is listed.
-# The list is the union of the four workflows this one replaces.
+# Called by build.yml, which decides when it runs and with which scope (tools/ci/scope.py).
 on:
-  push:
-    # Branch pushes of dependabot/** are covered by pull_request. tags stay on: declaring
-    # branches-ignore alone would stop tag pushes (GitHub rule), so tags is declared too.
-    branches-ignore:
-      - "dependabot/**"
-    tags:
-      - "**"
-    paths:
-      - "core/**"
-      - "content/**"
-      - "domain/**"
-      - "app/**"
-      - "present/**"
-      - "tests/**"
-      - "cmake/**"
-      - "CMakeLists.txt"
-      - ".clang-format"
-      - ".clang-tidy"
-      - "tools/ci/**"
-      - ".github/workflows/**"
-      - ".gitattributes"
-  pull_request:
-    paths:
-      - "core/**"
-      - "content/**"
-      - "domain/**"
-      - "app/**"
-      - "present/**"
-      - "tests/**"
-      - "cmake/**"
-      - "CMakeLists.txt"
-      - ".clang-format"
-      - ".clang-tidy"
-      - "tools/ci/**"
-      - ".github/workflows/**"
-      - ".gitattributes"
-  workflow_dispatch:
+  workflow_call:
+    inputs:
+      closing:
+        description: "'false' stops at the first failing test"
+        type: string
+        required: true
+      selftest:
+        description: "'false' skips the red proofs, because no CI tool changed"
+        type: string
+        required: true
+      lint_base:
+        description: Commit to compare with, to judge only the touched files. Empty for every file
+        type: string
+        required: true
 
 permissions:
   contents: read
 
-# L-35: a new push on the same branch cancels the old run of THIS workflow, except on
-# main, where a run in progress is never cancelled. The group carries the workflow name,
-# so the workflows of one push never cancel each other. No deploy runs here.
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
-
 jobs:
-  # L-35, reuse of the green run: on main and on a tag, looks for a green push run of this
-  # workflow on the same commit. Found: the job below is skipped and the notice of this job
-  # names the source run. Not found, or any error, this job red included: the job below runs.
-  # On a work branch, in a pull request and in a manual run this job is skipped, and
-  # everything runs.
-  reuso:
-    name: Reaproveitar a rodada verde do mesmo commit
-    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/'))
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      actions: read
-    outputs:
-      origem: ${{ steps.procurar.outputs.origem }}
-    steps:
-      - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-
-      - name: Self-test of the reuse, before trusting it
-        run: python3 -I tools/ci/test_reuso.py
-
-      - name: Look for a green run of this commit
-        id: procurar
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 -I tools/ci/reuso.py portoes-codigo.yml
-
   portoes:
     name: Formatação, clang-tidy, cppcheck e sanitizadores na mesma imagem
-    needs: reuso
-    if: ${{ !cancelled() && needs.reuso.outputs.origem == '' }}
     runs-on: ubuntu-latest
     # The job runs inside the distro image. The runner is only the host.
     container: fedora:latest
@@ -119,6 +53,8 @@ jobs:
 
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
 
       # Container jobs run as root, and root sees the workspace as "dubious ownership".
       - name: Git safe.directory for the container
@@ -155,23 +91,31 @@ jobs:
       # Red proof: a badly formatted file must be REJECTED (exit 1 and the id
       # clang-format-violations), and the output of clang-format must be ACCEPTED.
       - name: clang-format, red proof (a badly formatted file must be rejected)
+        if: inputs.selftest != 'false'
         run: bash tools/ci/clang_format/proof.sh "$RUNNER_TEMP/clang-format-proof"
+
+      - name: clang-format, keep only the touched files
+        id: touched-clang-format
+        env:
+          LINT_BASE: ${{ inputs.lint_base }}
+        run: bash tools/ci/touched.sh "$RUNNER_TEMP/clang-format-sources.txt" "$LINT_BASE"
 
       # The gate on the real tree: one clang-format process per file. The verdict comes
       # from judge.sh, not from this file.
       - name: clang-format, gate on the real tree, one process per file
+        if: steps.touched-clang-format.outputs.run != 'false'
         run: bash tools/ci/clang_format/judge.sh "$RUNNER_TEMP/clang-format-sources.txt" "$RUNNER_TEMP/clang-format-real.log"
 
       # Runs even when the gate is red (always): the patch is the deliverable of a red
       # gate. patch.sh rewrites the files in place and writes the diff; it never judges.
       - name: clang-format, reformatting patch
-        if: always()
+        if: always() && steps.touched-clang-format.outputs.run != 'false'
         run: bash tools/ci/clang_format/patch.sh "$RUNNER_TEMP/clang-format-sources.txt" "$RUNNER_TEMP/clang-format.patch"
 
       # The patch is attached to the run as the artifact clang-format-patch. A missing
       # file is an error, not a silent empty upload.
       - name: clang-format, upload the patch as the clang-format-patch artifact
-        if: always()
+        if: always() && steps.touched-clang-format.outputs.run != 'false'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: clang-format-patch
@@ -204,22 +148,32 @@ jobs:
       - name: clang-tidy, compile database matches the tree exactly (both directions)
         run: bash tools/ci/clang_tidy/check_db.sh "$RUNNER_TEMP/clang-tidy-build/compile_commands.json" "$RUNNER_TEMP/tidy-sources.txt" "$RUNNER_TEMP"
 
+      - name: clang-tidy, keep only the touched files
+        id: touched-clang-tidy
+        env:
+          LINT_BASE: ${{ inputs.lint_base }}
+        run: bash tools/ci/touched.sh "$RUNNER_TEMP/tidy-sources.txt" "$LINT_BASE"
+
       # The gate on the real tree: one clang-tidy process per file. Verdict from judge.sh.
       - name: clang-tidy, gate on the real tree, one process per file
+        if: steps.touched-clang-tidy.outputs.run != 'false'
         run: bash tools/ci/clang_tidy/scan.sh real "$RUNNER_TEMP/tidy-real.log" "$RUNNER_TEMP/tidy-records.txt" "$RUNNER_TEMP/clang-tidy-build" "$RUNNER_TEMP/tidy-sources.txt"
 
       # Red proof, case WITH the option. Must exit non-zero and print the check id.
       - name: clang-tidy, red proof, WITH --warnings-as-errors (must fail and name the check)
+        if: inputs.selftest != 'false'
         run: bash tools/ci/clang_tidy/scan.sh with "$RUNNER_TEMP/with.log" tests/fixtures/clang_tidy/clang_tidy_fixture.cpp
 
       # Red proof for a header: the defect sits in a header under <layer>/include/, reached
       # only by the fixture's #include. It shows the gate reaches a header; it does not by
       # itself prove the HeaderFilterRegex (see .clang-tidy).
       - name: clang-tidy, red proof, header under <layer>/include/ with WITH --warnings-as-errors
+        if: inputs.selftest != 'false'
         run: bash tools/ci/clang_tidy/scan.sh with "$RUNNER_TEMP/header-with.log" tests/fixtures/clang_tidy/header_fixture.cpp
 
       # Red proof, case WITHOUT the option: the trap. Must exit 0 with the finding in the log.
       - name: clang-tidy, red proof, WITHOUT --warnings-as-errors (the trap, must exit 0 with the finding)
+        if: inputs.selftest != 'false'
         run: bash tools/ci/clang_tidy/scan.sh without "$RUNNER_TEMP/without.log" tests/fixtures/clang_tidy/clang_tidy_fixture.cpp
 
       # ---- cppcheck -----------------------------------------------------------------------
@@ -237,24 +191,34 @@ jobs:
       - name: cppcheck, enumerate the sources (zero is a failure)
         run: bash tools/ci/cppcheck/enumerate.sh "$RUNNER_TEMP/cc-sources.txt"
 
+      - name: cppcheck, keep only the touched files
+        id: touched-cppcheck
+        env:
+          LINT_BASE: ${{ inputs.lint_base }}
+        run: bash tools/ci/touched.sh "$RUNNER_TEMP/cc-sources.txt" "$LINT_BASE"
+
       # The gate on the real tree: one cppcheck process over the whole file list. Verdict
       # from scan.sh and judge.sh. Limit: cppcheck runs without --enable, so a clean result
       # covers only the default checks (error severity).
       - name: cppcheck, gate on the real tree
+        if: steps.touched-cppcheck.outputs.run != 'false'
         run: bash tools/ci/cppcheck/scan.sh real "$RUNNER_TEMP/real.log" "$RUNNER_TEMP/cc-sources.txt"
 
       # Red proof, case WITH the option. The fixture has one deliberate defect, uninitvar.
       # judge.sh requires exit 1 AND the finding id in the log.
       - name: cppcheck, red proof, WITH --error-exitcode=1 (must exit 1 and name uninitvar)
+        if: inputs.selftest != 'false'
         run: bash tools/ci/cppcheck/scan.sh with "$RUNNER_TEMP/with.log" tests/fixtures/cppcheck/cppcheck_fixture.cpp
 
       # Red proof for a header under <layer>/include/: must exit 1 with the finding id.
       - name: cppcheck, red proof, header under <layer>/include/ with WITH --error-exitcode=1
+        if: inputs.selftest != 'false'
         run: bash tools/ci/cppcheck/scan.sh with "$RUNNER_TEMP/cc-header-with.log" tests/fixtures/cppcheck/core/include/gusworld/core/header_probe.hpp
 
       # Red proof, case WITHOUT the option: THE TRAP. Same fixture, same defect, no
       # --error-exitcode. judge.sh requires exit 0 WITH the finding in the log.
       - name: cppcheck, red proof, WITHOUT --error-exitcode (the trap, must exit 0 with the finding)
+        if: inputs.selftest != 'false'
         run: bash tools/ci/cppcheck/scan.sh without "$RUNNER_TEMP/without.log" tests/fixtures/cppcheck/cppcheck_fixture.cpp
 
       # ---- sanitizers (LAST: its build directory lives inside the checkout) ----------------
@@ -292,4 +256,4 @@ jobs:
         env:
           ASAN_OPTIONS: exitcode=55
           UBSAN_OPTIONS: exitcode=89
-        run: ctest --test-dir build-sanitizers --output-on-failure
+        run: ctest --test-dir build-sanitizers --output-on-failure ${{ inputs.closing == 'false' && '--stop-on-failure' || '' }}

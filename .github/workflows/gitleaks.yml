@@ -161,6 +161,12 @@ permissions:
 jobs:
   gitleaks:
     name: Varredura do histórico inteiro, com a guarda que reprova varredura vazia
+    # The push of the same commit already ran this gate. A pull request event is the only run for
+    # a fork and for dependabot/**, whose branch pushes start nothing.
+    if: >-
+      github.event_name != 'pull_request' ||
+      github.event.pull_request.head.repo.full_name != github.repository ||
+      startsWith(github.head_ref, 'dependabot/')
     runs-on: ubuntu-latest
     env:
       # Exact version, never a moving label. The hash of this version is in the install step.

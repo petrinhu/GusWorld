@@ -1,0 +1,11 @@
+[
+  {"name": "Fedora (GCC)", "slug": "fedora", "runner": "ubuntu-latest", "image": "fedora:latest", "cc": "gcc", "cxx": "g++", "git_install": "dnf -y install git"},
+  {"name": "Fedora (Clang)", "slug": "fedora", "runner": "ubuntu-latest", "image": "fedora:latest", "cc": "clang", "cxx": "clang++", "git_install": "dnf -y install git"},
+  {"name": "Ubuntu (GCC)", "slug": "ubuntu", "runner": "ubuntu-latest", "image": "ubuntu:latest", "cc": "gcc", "cxx": "g++", "git_install": "apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y git"},
+  {"name": "Ubuntu (Clang)", "slug": "ubuntu", "runner": "ubuntu-latest", "image": "ubuntu:latest", "cc": "clang", "cxx": "clang++", "git_install": "apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y git"},
+  {"name": "Arch (GCC)", "slug": "arch", "runner": "ubuntu-latest", "image": "archlinux:latest", "cc": "gcc", "cxx": "g++", "git_install": "pacman -Syu --noconfirm --needed git"},
+  {"name": "Arch (Clang)", "slug": "arch", "runner": "ubuntu-latest", "image": "archlinux:latest", "cc": "clang", "cxx": "clang++", "git_install": "pacman -Syu --noconfirm --needed git"},
+  {"name": "CachyOS (GCC)", "slug": "cachyos", "runner": "ubuntu-latest", "image": "cachyos/cachyos:latest", "cc": "gcc", "cxx": "g++", "git_install": "pacman -Syu --noconfirm --needed git"},
+  {"name": "CachyOS (Clang)", "slug": "cachyos", "runner": "ubuntu-latest", "image": "cachyos/cachyos:latest", "cc": "clang", "cxx": "clang++", "git_install": "pacman -Syu --noconfirm --needed git"},
+  {"name": "Windows (MSVC)", "slug": "windows", "runner": "windows-latest", "image": "", "cc": "", "cxx": "", "git_install": "git --version"}
+]

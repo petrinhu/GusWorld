@@ -124,8 +124,8 @@ name: Portão de CVE
 #   of file stays out until someone names it here.
 # - Every tag push: tag pushes ignore paths.
 # - Once a day, on the default branch: a CVE published after the last push shows up here.
-# - Work branches and pull requests: cve-ramo.yml calls this file, with its own short path
-#   list. One path filter holds for the whole push trigger, so it needs a file of its own.
+# - Work branches and pull requests: build.yml calls this file when an image or the scan changed
+#   since the nearest green ancestor (the CVE list of tools/ci/scope.py).
 # - By hand, on any ref.
 on:
   push:
@@ -156,7 +156,7 @@ permissions:
   contents: read
 
 # L-35: a new push on the same branch cancels the old run of THIS workflow. The group carries
-# the workflow name (the caller's name in a run of cve-ramo.yml), so the workflows of one push
+# the workflow name (the caller's name in a run of build.yml), so the workflows of one push
 # never cancel each other. On main each run has a group of its own: a push run and the daily
 # run never cancel each other, and no queued run is replaced by a newer one.
 concurrency:
