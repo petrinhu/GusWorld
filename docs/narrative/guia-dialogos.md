@@ -292,6 +292,13 @@ Marcas da skill /humanizar que valem para diálogo. Os números são os da skill
 - **Marca 26, fragmentos de efeito:** "Sem medo. Sem volta." Junte numa frase com afirmação concreta.
 - **Marca 27, verdade profunda de fachada:** "no fundo, a questão é..." Diga o fato específico da cena.
 
+### 13.5 Sotaque por lugar (decisão do líder, 2026-12-28)
+
+- **Verbatim do líder (28/12/2026):** *"vamos ligar cada lugar a um sotaque marcante brasileiro. Em inglês, a sotaques americanos. QUero escolher todos. Onde Gus mora usa nordestino brasileiro e texano americano. Pesquise na web os sotaques que existem e sorteie entre os outros locais. Depois pesquise o que muda nas falas nos sotaques e regionalismos para fazer as falas"*
+- **Regra:** cada lugar do GusWorld recebe um sotaque marcante: brasileiro nas falas em português, americano nas falas em inglês. Onde o Gus mora: nordestino brasileiro e texano americano. Os demais lugares recebem sorteio entre os sotaques pesquisados na web.
+- **Como se aplica:** o sotaque ligado ao lugar é o contexto declarado de 13.2. Antes de escrever as falas, pesquisa-se o que muda na fala de cada sotaque e nos regionalismos, e só então se escrevem as falas.
+- **Pendente:** a pesquisa dos sotaques, o sorteio e a lista de lugares ainda não foram feitos.
+
 ---
 
 ## Fontes consultadas
