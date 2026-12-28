@@ -7,8 +7,8 @@
 #
 # Measured 20/11/2026 in fedora:latest (Fedora 45, cmake 4.3.0 from dnf):
 # dnf provides cmake 4.3.0, above the 4.1 floor, so no SHA-pinned download
-# is needed here (that path exists in layers.yml only because the bare
-# ubuntu-latest runner ships cmake 3.31.6). The image ships WITHOUT git and
+# is needed here (a pinned one existed only while the bare
+# ubuntu-latest runner, cmake 3.31.6, ran the layer gate). The image ships WITHOUT git and
 # WITHOUT python3. The workflow installs git before its checkout, so the
 # checkout is a real git clone. Without git, actions/checkout downloads a
 # tarball through the REST API instead, and that path failed with 5xx from

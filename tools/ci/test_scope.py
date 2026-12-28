@@ -1,6 +1,6 @@
 # SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
 # SPDX-License-Identifier: AGPL-3.0-or-later
-"""Self-test of tools/ci/scope.py and touched.sh. No network: the API is faked, git is a real temporary repository.
+"""Self-test of tools/ci/scope.py. No network: the API is faked, git is a real temporary repository.
 
 Usage: python3 -I tools/ci/test_scope.py -v
 """
@@ -11,6 +11,7 @@ import contextlib
 import io
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -62,7 +63,7 @@ class Case(unittest.TestCase):
         self.git("commit", "-q", "--allow-empty", "-m", "c")
         return self.git("rev-parse", "HEAD")
 
-    def green(self, sha: str, full: bool = False, final: str | None = None, **changes: object) -> None:
+    def green(self, sha: str, full: bool = False, jobs: tuple[str, ...] = (), **changes: object) -> None:
         """Adds a green run on sha, newest first, with the jobs of a small or of a complete run."""
         number = len(self.runs) + 1
         run = {
@@ -74,8 +75,7 @@ class Case(unittest.TestCase):
             "head_repository": {"full_name": REPOSITORY},
         }
         self.runs.insert(0, run | changes)
-        names = [entry["name"] for entry in scope.entries(full)]
-        names.append(final or (scope.FINAL if full else scope.PARTIAL))
+        names = jobs or ((scope.FEDORA, scope.OTHERS, scope.FINAL) if full else (scope.FEDORA,))
         self.jobs[number] = [{"name": name, "conclusion": "success"} for name in names]
 
     def api(self, path: str) -> object:
@@ -102,9 +102,6 @@ class Case(unittest.TestCase):
         ):
             return scope.decide(base | env)
 
-    def names(self, answer: dict[str, str]) -> int:
-        return len(json.loads(answer["entries"]))
-
 
 class Base(Case):
     def test_text_after_red_still_runs_the_code(self) -> None:
@@ -123,8 +120,8 @@ class Base(Case):
     def test_no_green_run_runs_everything_at_the_small_level(self) -> None:
         answer = self.decide()
         self.assertEqual(
-            (answer["code"], answer["base"], answer["selftest"], answer["cve"], self.names(answer)),
-            ("true", "", "true", "true", 1),
+            (answer["code"], answer["base"], answer["selftest"], answer["cve"], answer["closing"]),
+            ("true", "", "true", "true", "false"),
         )
 
     def test_unreadable_api_runs_everything(self) -> None:
@@ -137,14 +134,14 @@ class Base(Case):
         other = self.git("commit-tree", "-m", "side", "HEAD^{tree}")
         for case, run in {
             "not an ancestor": {"sha": other},
-            "without the final job": {"sha": self.first, "final": "Fedora (GCC)"},
+            "without the job of the gates": {"sha": self.first, "jobs": ("Fedora (GCC)",)},
             "from a fork": {"sha": self.first, "head_repository": {"full_name": "fork/game"}},
             "of another workflow": {"sha": self.first, "path": ".github/workflows/cve.yml"},
             "not green": {"sha": self.first, "conclusion": "failure"},
             "own run": {"sha": self.first, "id": OWN_ID},
         }.items():
             with self.subTest(case):
-                self.runs, self.jobs = [], {OWN_ID: [{"name": scope.PARTIAL, "conclusion": "success"}]}
+                self.runs, self.jobs = [], {OWN_ID: [{"name": scope.FEDORA, "conclusion": "success"}]}
                 self.green(**run)
                 self.assertEqual(self.decide()["base"], "")
 
@@ -173,31 +170,48 @@ class Scope(Case):
         self.assertEqual(self.decide()["cve"], "true")
         self.assertEqual(self.decide(ref=MAIN)["cve"], "false")
 
-    def test_deleted_source_counts_as_code(self) -> None:
+    def test_source_moved_to_a_text_folder_counts_as_code(self) -> None:
         self.green(self.first)
-        self.git("mv", "core/a.cpp", "docs/a.cpp")
+        self.git("mv", "core/a.cpp", "docs/a.md.bak")
         self.commit("docs/a.md")
         self.assertEqual(self.decide()["code"], "true")
+
+
+    def test_only_the_listed_text_is_text(self) -> None:
+        text = ("docs/a.md", "docs/x/a.png", "resources/a.md", "assets/a.png", "LICENSES/a.txt", "LICENSE", "README.md")
+        code = (
+            "core/a.cpp", "engine/a.cpp", "third_party/a.txt", ".gitmodules", "CMakePresets.json", "vcpkg.json",
+            "CMakeLists.txt", "content/a.md", "docs/a.cpp", "docs/a.hpp", "core/a\nb.cpp", "docs\n/a", "new-file",
+            ".github/workflows/build.yml", ".github/actions/x/action.yml", "tools/ci/scope.py", ".gitattributes",
+        )  # fmt: skip
+        for path in text + code:
+            with self.subTest(path):
+                self.assertEqual(scope.is_code(path), path in code)
+
+    def test_odd_names_run_everything(self) -> None:
+        self.green(self.first)
+        self.commit("core/a\nb.cpp")
+        answer = self.decide()
+        self.assertEqual((answer["code"], answer["lint_base"]), ("true", ""))
 
 
 class Closing(Case):
     def test_level_by_event(self) -> None:
         ready = {"draft": False, "head": {"ref": "work", "repo": {"full_name": REPOSITORY}}}
         for case, pulls, env, expected in (
-            ("branch without a pull request", [], {}, 1),
-            ("branch with a draft", [ready | {"draft": True}], {}, 1),
-            ("branch with a ready pull request", [ready], {}, 9),
-            ("main", [], {"ref": MAIN}, 9),
-            ("tag", [], {"ref": "refs/tags/v1"}, 9),
-            ("draft event", [], {"event": "pull_request", "DRAFT": "true"}, 1),
-            ("ready event", [], {"event": "pull_request", "DRAFT": "false"}, 9),
-            ("manual, default", [], {"event": "workflow_dispatch", "MODE": "parcial"}, 1),
-            ("manual, complete", [], {"event": "workflow_dispatch", "MODE": "completo"}, 9),
+            ("branch without a pull request", [], {}, "false"),
+            ("branch with a draft", [ready | {"draft": True}], {}, "false"),
+            ("branch with a ready pull request", [ready], {}, "true"),
+            ("main", [], {"ref": MAIN}, "true"),
+            ("tag", [], {"ref": "refs/tags/v1"}, "true"),
+            ("draft event", [], {"event": "pull_request", "DRAFT": "true"}, "false"),
+            ("ready event", [], {"event": "pull_request", "DRAFT": "false"}, "true"),
+            ("manual, default", [], {"event": "workflow_dispatch", "MODE": "parcial"}, "false"),
+            ("manual, complete", [], {"event": "workflow_dispatch", "MODE": "completo"}, "true"),
         ):
             with self.subTest(case):
                 self.pulls = pulls
-                answer = self.decide(**env)
-                self.assertEqual((self.names(answer), answer["closing"]), (expected, str(expected == 9).lower()))
+                self.assertEqual(self.decide(**env)["closing"], expected)
 
     def test_unreadable_pull_requests_close(self) -> None:
         self.broken = {"pulls"}
@@ -206,7 +220,7 @@ class Closing(Case):
     def test_small_green_run_does_not_close(self) -> None:
         self.green(self.first)
         answer = self.decide(ref=MAIN)
-        self.assertEqual((answer["code"], answer["lint_base"], self.names(answer)), ("true", "", 9))
+        self.assertEqual((answer["code"], answer["lint_base"], answer["closing"]), ("true", "", "true"))
 
     def test_complete_run_of_the_same_tree_is_reused(self) -> None:
         self.green(self.first, full=True, event="workflow_dispatch")
@@ -227,46 +241,35 @@ class Closing(Case):
 
 
 class Touched(Case):
-    def narrow(self, base: str, *listed: str) -> tuple[str, list[str]]:
-        """Runs touched.sh over a list and returns the value of `run` and what is left of the list."""
-        script = Path(scope.__file__).with_name("touched.sh")
-        listing, output = self.root / ".git/list", self.root / ".git/output"
+    def narrow(self, base: str, *listed: str) -> tuple[bool, list[str]]:
+        """Narrows a list and returns the answer and what is left of the list."""
+        listing = self.root / ".git/list"
         listing.write_text("".join(f"{path}\n" for path in listed), encoding="utf-8")
-        output.write_text("", encoding="utf-8")
-        env = os.environ | GIT_ENV | {"GITHUB_OUTPUT": str(output)}
-        subprocess.run(["bash", script, listing, base], cwd=self.root, env=env, check=True, capture_output=True)
-        return output.read_text(encoding="utf-8").strip(), listing.read_text(encoding="utf-8").split()
+        with mock.patch.object(scope, "ROOT", self.root), contextlib.redirect_stdout(io.StringIO()):
+            answer = scope.touched(listing, base)
+        return answer, listing.read_text(encoding="utf-8").splitlines()
 
     def test_keeps_only_what_changed(self) -> None:
-        self.commit("core/b.cpp", "docs/a.md")
-        self.assertEqual(self.narrow(self.first, "./core/a.cpp", "./core/b.cpp"), ("run=true", ["./core/b.cpp"]))
-        self.assertEqual(self.narrow(self.first, "core/a.cpp", "core/b.cpp"), ("run=true", ["core/b.cpp"]))
+        self.commit("core/b ção.cpp", "docs/a.md")
+        self.assertEqual(self.narrow(self.first, "./core/a.cpp", "./core/b ção.cpp"), (True, ["./core/b ção.cpp"]))
+        self.assertEqual(self.narrow(self.first, "core/a.cpp", "core/b ção.cpp"), (True, ["core/b ção.cpp"]))
+        self.assertEqual(self.narrow(self.first, "core/a.cpp"), (False, []))
 
-    def test_nothing_listed_changed(self) -> None:
-        self.commit("docs/a.md")
-        self.assertEqual(self.narrow(self.first, "core/a.cpp")[0], "run=false")
-
-    def test_no_base_or_unreadable_base_keeps_the_list(self) -> None:
-        for base in ("", "f" * 40):
-            with self.subTest(base):
-                self.assertEqual(self.narrow(base, "core/a.cpp"), ("run=true", ["core/a.cpp"]))
+    def test_no_base_keeps_the_list(self) -> None:
+        self.assertEqual(self.narrow("", "core/a.cpp"), (True, ["core/a.cpp"]))
 
 
 class Verify(unittest.TestCase):
-    def reasons(self, ref: str = BRANCH, results: dict | None = None, **outputs: object) -> list[str]:
-        decided = {
-            "closing": "false",
-            "code": "true",
-            "cve": "false",
-            "entries": json.dumps(scope.entries(False)),
-        } | outputs
-        code = "success" if decided["code"] == "true" else "skipped"
-        found = {"decide": "success", "build": code, "portoes": code, "camadas": code}
-        found["cve"] = "success" if decided["cve"] == "true" else "skipped"
-        found |= results or {}
-        needs = {name: {"result": result, "outputs": {}} for name, result in found.items()}
-        needs["decide"]["outputs"] = {key: value for key, value in decided.items() if value is not None}
-        return scope.verify(needs, "push", ref)
+    def reasons(self, results: dict | None = None, **outputs: object) -> list[str]:
+        decided = {"closing": "true", "code": "true", "cve": "false"} | outputs
+        found = {
+            "fedora": "success",
+            "build": "success" if decided["code"] == "true" else "skipped",
+            "cve": "success" if decided["cve"] == "true" else "skipped",
+        } | (results or {})
+        needs = {name: {"result": result, "outputs": {}} for name, result in found.items() if result}
+        needs["fedora"]["outputs"] = {key: value for key, value in decided.items() if value is not None}
+        return scope.verify(needs)
 
     def test_green(self) -> None:
         self.assertEqual(self.reasons(), [])
@@ -276,18 +279,49 @@ class Verify(unittest.TestCase):
     def test_red(self) -> None:
         for case, kwargs in {
             "job failed": {"results": {"build": "failure"}},
-            "job cancelled": {"results": {"portoes": "cancelled"}},
-            "job skipped without the decision asking": {"results": {"camadas": "skipped"}},
+            "job cancelled": {"results": {"build": "cancelled"}},
+            "job skipped without the decision asking": {"results": {"build": "skipped"}},
             "scan skipped without the decision asking": {"cve": "true", "results": {"cve": "skipped"}},
             "job ran against the decision": {"code": "false", "results": {"build": "success"}},
-            "decision job failed": {"results": {"decide": "failure"}},
-            "lost decision": {"code": None},
-            "lost matrix": {"entries": None},
-            "closing with a short matrix": {"closing": "true"},
-            "main without closing": {"ref": MAIN},
+            "gates failed": {"results": {"fedora": "failure"}},
+            "lost code decision": {"code": None},
+            "lost cve decision": {"cve": None},
+            "lost closing decision": {"closing": None},
+            "main decided as a small run": {"closing": "false"},
+            "unknown job": {"results": {"new": "skipped"}},
+            "missing job": {"results": {"cve": None}},
         }.items():
             with self.subTest(case):
                 self.assertNotEqual(self.reasons(**kwargs), [])
+
+
+class Workflows(unittest.TestCase):
+    """What scope.py assumes about the workflows. Read as text: the runner needs no YAML library."""
+
+    def setUp(self) -> None:
+        folder = scope.ROOT / ".github/workflows"
+        self.files = {path.name: path.read_text(encoding="utf-8") for path in folder.glob("*.yml")}
+
+    def found(self, pattern: str, name: str) -> list[str]:
+        return re.findall(pattern, self.files[name], re.MULTILINE)
+
+    def test_the_last_job_needs_every_job(self) -> None:
+        jobs = re.findall(r"^  ([\w-]+):", self.files["build.yml"].split("\njobs:\n")[1], re.MULTILINE)
+        (needs,) = self.found(r"^    needs: \[(.+)\]$", "build.yml")
+        self.assertEqual(set(jobs), scope.JOBS | {"final"})
+        self.assertEqual(set(needs.split(", ")), scope.JOBS)
+
+    def test_names_of_the_jobs(self) -> None:
+        names = self.found(r"^  fedora:\n    name: (.+)$", "build.yml")
+        names += self.found(r"^  portoes:\n    name: (.+)$", "portoes-codigo.yml")
+        self.assertEqual(" / ".join(names), scope.FEDORA)
+        self.assertEqual(self.found(r"^          - name: (Windows .+)$", "build.yml"), [scope.OTHERS])
+        self.assertIn(f"|| '{scope.FINAL}' }}}}", self.files["build.yml"])
+
+    def test_every_image_is_scanned(self) -> None:
+        images = {name: set(self.found(r"^ +(?:image|container): ([\w./:@-]+)$", name)) for name in self.files}
+        scanned = images.pop("cve.yml")
+        self.assertEqual(set().union(*images.values()), scanned)
 
 
 if __name__ == "__main__":

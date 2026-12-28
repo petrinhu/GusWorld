@@ -22,8 +22,8 @@
 #   key it raises TermosIndisponiveis, which would reject every commit, and
 #   GW-19 (project GODS_LAWS) forbids approving in silence when the gate cannot
 #   read its list.
-# - The runner is the bare ubuntu-latest image, with no container. lei-zero.yml
-#   and layers.yml already run python3 there with no install step, so this job
+# - The runner is the bare ubuntu-latest image, with no container. lei-zero.yml already
+#   runs python3 there with no install step, so this job
 #   has none either. The job prints python3 --version, so the interpreter is
 #   proved in the log and not assumed.
 # - Red proof (global GODS_LAWS L-36 and L-27): commit_gate.py and its self-test are extracted from

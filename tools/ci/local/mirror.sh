@@ -98,7 +98,7 @@ title_of() {
     gancho-commit) echo "portão 5, mensagem de commit, suíte e gancho (commit-gate.yml)" ;;
     formatacao) echo "formatação clang-format (portoes-codigo.yml, job portoes)" ;;
     piso-cmake) echo "piso do CMake 4.1 (cmake_floor.sh, em cada job)" ;;
-    camadas) echo "camadas do código (layers.yml)" ;;
+    camadas) echo "camadas do código (portoes-codigo.yml, job portoes)" ;;
     lei-zero) echo "LEI ZERO (lei-zero.yml)" ;;
     versao-tag) echo "tag casa com a versão (version-tag.yml)" ;;
     cve) echo "portão de CVE (cve.yml)" ;;

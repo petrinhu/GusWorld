@@ -1,28 +1,26 @@
 # SPDX-FileCopyrightText: 2026 Petrus Alves da Silva Costa
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
-# The code gates of one push: build and ctest (items C4a and C4b1 to C4b5), the four gates of
-# portoes-codigo.yml, the layer gate of layers.yml and, on a branch, the CVE gate of cve.yml.
-# Each build target is supported only once its own entry has run green. Until then,
-# none is declared supported.
+# The code gates of one push. A build target is supported only once its own entry has run green.
+# Until then, none is declared supported.
 #
-# HOW MUCH RUNS is decided once, by tools/ci/scope.py, in the first job:
-# - Branch push, draft pull request, manual run by default: the smallest set. One build entry,
-#   Fedora (GCC), and the gates over what changed since the nearest green ancestor. Only text
-#   changed: no code job runs.
+# Job `fedora` (portoes-codigo.yml) comes first and decides how much runs (tools/ci/scope.py):
+# - Branch push, draft pull request, manual run by default: that job alone. Build and ctest on
+#   Fedora (GCC), the layer gate and the four gates, over what changed since the nearest green
+#   ancestor. Only text changed: it stops at the decision. One job, so nothing waits in a queue.
 # - Main, a tag, a pull request that is not a draft (its branch pushes included) and a manual run
-#   with modo=completo: the complete run, with the nine entries. This is what closes a wave that is
-#   pushed without a pull request:
+#   with modo=completo: the complete run, with the other eight entries and `CI final`, which is red
+#   when a job did not do what was decided. This closes a wave pushed without a pull request:
 #       gh workflow run build.yml --ref <branch> -f modo=completo
 #   Main and a tag then reuse that run when their tree is the same, whatever the commit.
-# The last job, "CI parcial" or "CI final", is red when any job did not do what was decided.
+# On a branch, the CVE gate also runs when an image or the scan changes.
 #
 # Shell: every run step uses bash. On the Linux containers that adds pipefail
 # to each step. On Windows, bash is Git Bash.
 name: Build
 
 # No path filter here: the filter of GitHub compares a push only with the previous one, so a push of
-# text after a red one would hide the red. The list of code paths lives in tools/ci/scope.py.
+# text after a red one would hide the red. The list of text paths lives in tools/ci/scope.py.
 on:
   push:
     # Branch pushes of dependabot/** are covered by pull_request. tags stay on: declaring
@@ -36,7 +34,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "parcial: Fedora (GCC). completo: closes a wave, with the nine entries"
+        description: "parcial: only Fedora (GCC). completo: closes a wave, with the nine entries"
         type: choice
         options: [parcial, completo]
         default: parcial
@@ -54,52 +52,23 @@ concurrency:
 jobs:
   # A push to the branch of an open pull request of this repository starts two events. The push run
   # proves the commit, at the level of the pull request, so the pull_request run skips every job.
-  decide:
-    name: Decidir o que rodar
+  fedora:
+    name: Fedora (GCC)
     if: >-
       github.event_name != 'pull_request' || github.event.action != 'synchronize' ||
       github.event.pull_request.head.repo.full_name != github.repository ||
       startsWith(github.head_ref, 'dependabot/')
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
     permissions:
       contents: read
       actions: read
       pull-requests: read
-    outputs:
-      closing: ${{ steps.scope.outputs.closing }}
-      code: ${{ steps.scope.outputs.code }}
-      selftest: ${{ steps.scope.outputs.selftest }}
-      cve: ${{ steps.scope.outputs.cve }}
-      lint_base: ${{ steps.scope.outputs.lint_base }}
-      entries: ${{ steps.scope.outputs.entries }}
-    steps:
-      # The head of the pull request, not the merge commit of GitHub: the tested tree is then the
-      # tree of a commit that git can compare later. Every branch is fetched, without file contents.
-      - name: Checkout with the history of every branch
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: ${{ github.event.pull_request.head.sha || github.sha }}
-          fetch-depth: 0
-          filter: blob:none
+    uses: ./.github/workflows/portoes-codigo.yml
 
-      - name: Decide
-        id: scope
-        env:
-          GH_TOKEN: ${{ github.token }}
-          DRAFT: ${{ github.event.pull_request.draft }}
-          MODE: ${{ inputs.modo }}
-        run: python3 -I tools/ci/scope.py decide
-
-      # Before any job trusts the decision. Red here: no code job runs, and the last job fails.
-      - name: Self-test of the decision
-        if: steps.scope.outputs.selftest != 'false'
-        run: python3 -I tools/ci/test_scope.py
-
+  # The other eight entries of the matrix, only in a complete run.
   build:
     name: ${{ matrix.name }}
-    needs: decide
-    if: needs.decide.outputs.code == 'true'
+    needs: fedora
+    if: needs.fedora.outputs.closing != 'false' && needs.fedora.outputs.code != 'false'
     runs-on: ${{ matrix.runner }}
     # The job runs inside the distro image. The runner is only the host.
     # The Windows entry has no image, so its job runs on the bare runner.
@@ -117,8 +86,63 @@ jobs:
       # environmental failure confirmed in the log.
       fail-fast: true
       matrix:
-        # The nine entries, or one, are in tools/ci/build_entries.json. Every image is :latest (GW-09).
-        include: ${{ fromJSON(needs.decide.outputs.entries) }}
+        include:
+          - name: Fedora (Clang)
+            slug: fedora
+            runner: ubuntu-latest
+            image: fedora:latest
+            cc: clang
+            cxx: clang++
+            git_install: "dnf -y install git"
+          - name: Ubuntu (GCC)
+            slug: ubuntu
+            runner: ubuntu-latest
+            image: ubuntu:latest
+            cc: gcc
+            cxx: g++
+            git_install: "apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y git"
+          - name: Ubuntu (Clang)
+            slug: ubuntu
+            runner: ubuntu-latest
+            image: ubuntu:latest
+            cc: clang
+            cxx: clang++
+            git_install: "apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y git"
+          - name: Arch (GCC)
+            slug: arch
+            runner: ubuntu-latest
+            image: archlinux:latest
+            cc: gcc
+            cxx: g++
+            git_install: "pacman -Syu --noconfirm --needed git"
+          - name: Arch (Clang)
+            slug: arch
+            runner: ubuntu-latest
+            image: archlinux:latest
+            cc: clang
+            cxx: clang++
+            git_install: "pacman -Syu --noconfirm --needed git"
+          - name: CachyOS (GCC)
+            slug: cachyos
+            runner: ubuntu-latest
+            image: cachyos/cachyos:latest
+            cc: gcc
+            cxx: g++
+            git_install: "pacman -Syu --noconfirm --needed git"
+          - name: CachyOS (Clang)
+            slug: cachyos
+            runner: ubuntu-latest
+            image: cachyos/cachyos:latest
+            cc: clang
+            cxx: clang++
+            git_install: "pacman -Syu --noconfirm --needed git"
+          - name: Windows (MSVC)
+            slug: windows
+            runner: windows-latest
+            image: ""
+            cc: ""
+            cxx: ""
+            git_install: "git --version"
     steps:
       # The image ships without git. Install it first, with no file from this
       # repository, so the checkout below is a real git clone. Without git,
@@ -208,43 +232,25 @@ jobs:
             exit 1
           fi
 
-      # Outside the complete run, stop at the first failing test.
       - name: Run tests (ctest)
-        run: >-
-          ctest --test-dir build ${CMAKE_CONFIG_TYPE:+-C "$CMAKE_CONFIG_TYPE"} --output-on-failure
-          ${{ needs.decide.outputs.closing == 'false' && '--stop-on-failure' || '' }}
-
-  portoes:
-    name: Portões de código
-    needs: decide
-    if: needs.decide.outputs.code == 'true'
-    uses: ./.github/workflows/portoes-codigo.yml
-    with:
-      closing: ${{ needs.decide.outputs.closing }}
-      selftest: ${{ needs.decide.outputs.selftest }}
-      lint_base: ${{ needs.decide.outputs.lint_base }}
-
-  camadas:
-    name: Camadas
-    needs: decide
-    if: needs.decide.outputs.code == 'true'
-    uses: ./.github/workflows/layers.yml
-    with:
-      selftest: ${{ needs.decide.outputs.selftest }}
+        run: ctest --test-dir build ${CMAKE_CONFIG_TYPE:+-C "$CMAKE_CONFIG_TYPE"} --output-on-failure
 
   # Leader, 28/12/2026: on a branch the CVE gate runs only when an image or the scan changes. Main,
   # tags and the daily run start cve.yml by themselves.
   cve:
     name: CVE
-    needs: decide
-    if: needs.decide.outputs.cve == 'true'
+    needs: fedora
+    if: needs.fedora.outputs.cve != 'false'
     uses: ./.github/workflows/cve.yml
 
-  # The name says whether the run closes anything. tools/ci/scope.py reads it: keep both in step.
+  # Closes a complete run. A small run needs no last job: its one job is the verdict. The name is
+  # `CI final` only in a complete run, and tools/ci/scope.py reads it.
   final:
-    name: ${{ needs.decide.outputs.closing == 'false' && 'CI parcial (falta o fechamento)' || 'CI final' }}
-    needs: [decide, build, portoes, camadas, cve]
-    if: ${{ always() && needs.decide.result != 'skipped' }}
+    name: ${{ needs.fedora.outputs.closing == 'false' && 'CI parcial (falta o fechamento)' || 'CI final' }}
+    needs: [fedora, build, cve]
+    if: >-
+      always() && needs.fedora.result != 'skipped' && (needs.fedora.outputs.closing != 'false' ||
+      github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
