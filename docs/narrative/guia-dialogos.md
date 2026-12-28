@@ -1,6 +1,8 @@
 # Guia prático: como escrever diálogos melhores
 
-> **Status:** guia de referência para o time narrativo do GusWorld (narrative-writer, narrative-designer, revisor-textual). Não é regra canônica de lore, é ferramenta de ofício. Aplica-se a toda prosa de diálogo do projeto: deep-lore, antologia, in-world-docs com fala, e futura implementação de diálogo interativo em jogo.
+> **Regra vigente (28/12/2026): leitura obrigatória para quem escreve fala. Ver a seção 13.**
+
+> **Status:** guia de referência para o time narrativo do GusWorld (narrative-writer, narrative-designer, revisor-textual). Não é regra canônica de lore, é ferramenta de ofício, com uma exceção: a seção 13 é regra vigente do líder e vale onde o resto do guia disser o contrário. Aplica-se a toda prosa de diálogo do projeto: deep-lore, antologia, in-world-docs com fala, e futura implementação de diálogo interativo em jogo.
 >
 > **Formato:** checklist acionável, não ensaio. Pensado pra consulta rápida durante escrita e revisão.
 
@@ -244,6 +246,51 @@ Fonte e detalhe completo (os 6 passos da cadeia, a leitura dinâmica em duas lí
 - ⛔ **Ele NÃO reclama de dever de casa como fardo.** Para ele é entediante e rápido, não pesado. Nada de "ele odeia a escola", nada de sofrimento.
 - ⛔ **Escola não é antagonista.** Ela é irrelevante e chata, o que é diferente de hostil. Escrever a escola como vilã cria um conflito que não existe no canon.
 - ⛔ **Nunca escrever "ele estuda muito" sozinho.** É a terceira porta acima: qualifique sempre qual regime está em jogo (o pouco obrigatório vs. o muito que ele escolhe).
+
+---
+
+## 13. Regra vigente do líder (2026-12-28): leitura obrigatória para quem escreve fala
+
+> **Regra vigente, não sugestão.** Quem escreve ou revisa fala lê esta seção antes de começar. Se algum trecho do guia contradisser esta regra, a regra vence e o trecho é ajustado.
+
+Verbatim do líder (28/12/2026):
+
+> "Como evitar que fique "cara de robo"
+> • Dê restrições de fala: peça frases curtas, interrupções, autocorreções e gírias moderadas em vez de "escreva informal".
+> • Ancore o regionalismo: especifique o contexto (ex.: papo de balcão no Nordeste, conversa de grupo de trabalho remoto, amigos de infância).
+> • Separe funções: peça primeiro um beat sheet (quem quer o quê na cena) e só depois as falas."
+
+### 13.1 Restrições de fala
+
+- Frases curtas. Interrupções e autocorreções (a fala se corrige, retoma ou se atropela) quando a cena pedir. Gíria moderada: uma ou duas por personagem, como já diz a seção 2.
+- Não se pede "escreva informal" como instrução de estilo. A informalidade vem das restrições acima, aplicadas à cena.
+
+### 13.2 Regionalismo ancorado
+
+- Regionalismo só com contexto declarado no beat sheet: o lugar e a situação (ex.: papo de balcão no Nordeste, conversa de grupo de trabalho remoto, amigos de infância). Sem contexto declarado, não entra sotaque nem gíria regional.
+
+### 13.3 Beat sheet antes das falas
+
+1. Primeiro, o beat sheet: para cada beat, quem quer o quê, o que atrapalha e o que muda.
+2. O beat sheet vai ao líder antes de qualquer fala, por ser proposta de cena.
+3. Só depois da aprovação se escrevem as falas, seguindo o beat sheet aprovado.
+
+### 13.4 O que denuncia texto de máquina numa fala
+
+Marcas da skill /humanizar que valem para diálogo. Os números são os da skill, e a lista completa de detecção e correção fica no arquivo `marcas.md` dela.
+
+- **Marca 1, ritmo uniforme:** falas de tamanho parecido, todas no mesmo compasso. Ex.: três falas seguidas de duas frases cada, com o mesmo corte. Corrija com uma fala de uma palavra.
+- **Marca 2, fecho moral:** fala que recapitula a lição da cena. Ex.: "Então a gente aprende a confiar." Corte.
+- **Marca 4, simetria artificial:** o paralelo "você fez X, eu não fiz". Ex.: "Você sumiu, eu fiquei." Quebre o paralelo, ou deixe a fala dizer o que o outro não disse.
+- **Marca 7, paralelismo negativo:** "não é X, é Y". Ex.: "Não é medo, é cansaço." Diga Y direto: "Estou cansada."
+- **Marca 8, agrupamento de três:** "rápido, barulhento e sem graça" sem ideias distintas. Mantenha só o que tem ideia própria.
+- **Marca 10, importância inflada, e marca 14, vocabulário típico de IA:** "crucial", "panorama", "nuance" na boca de um menino de 12 anos. Troque pela palavra que a personagem usaria.
+- **Marca 17, falta de variação brusca:** nenhuma fala curtíssima perto de fala longa. Ex.: um parágrafo de Iara seguido de outro parágrafo. Intercale um "Não." onde o sentido permitir.
+- **Marca 18, falta de expressão popular:** o erro oposto é forçar gíria. Só entra expressão que o contexto do beat sheet sustenta.
+- **Marca 19, falta de oralidade:** todas as falas em frase completa, como texto escrito. Deixe a fala soar falada, sem enfeite.
+- **Marca 21, eficiência sem redundância:** a gente repete palavra e se embola. Aceite a repetição natural.
+- **Marca 26, fragmentos de efeito:** "Sem medo. Sem volta." Junte numa frase com afirmação concreta.
+- **Marca 27, verdade profunda de fachada:** "no fundo, a questão é..." Diga o fato específico da cena.
 
 ---
 

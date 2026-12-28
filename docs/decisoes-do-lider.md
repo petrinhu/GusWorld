@@ -5870,3 +5870,10 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Primeira fala não volta depois da segunda (resposta do líder à pergunta "Depois que a segunda fala começa, a primeira volta a aparecer?"):** "Não volta (Recomendado)". Quando a segunda fala começa, a primeira não reaparece com o morador.
 - **Alcance:** a regra vale para os moradores dos dezoito lugares do sorteio. O texto das novas segundas falas ainda não está escrito nem aprovado.
 - **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Segundas falas pós-visita"; `TODO.md`, item D147, sem alteração nesta entrada.
+
+## 2026-12-28, regra de escrita de diálogo: restrições de fala, regionalismo ancorado e beat sheet antes das falas
+
+- **Decisão do líder (verbatim, 28/12/2026):** *"Como evitar que fique "cara de robo" • Dê restrições de fala: peça frases curtas, interrupções, autocorreções e gírias moderadas em vez de "escreva informal". • Ancore o regionalismo: especifique o contexto (ex.: papo de balcão no Nordeste, conversa de grupo de trabalho remoto, amigos de infância). • Separe funções: peça primeiro um beat sheet (quem quer o quê na cena) e só depois as falas."*
+- **O que vale:** falas com frases curtas, interrupções, autocorreções e gíria moderada; regionalismo só com contexto declarado; beat sheet (quem quer o quê na cena) antes das falas. O beat sheet vai ao líder antes das falas, por ser proposta de cena.
+- **Alcance:** toda fala de personagem do projeto. Quem escreve ou revisa diálogo lê a regra antes de começar.
+- **Onde vive:** `docs/narrative/guia-dialogos.md`, seção 13, com referência visível no começo do guia.
