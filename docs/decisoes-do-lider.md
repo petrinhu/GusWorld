@@ -5949,3 +5949,13 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Substitui:** a regra anterior de sortear "Qualquer das 25" entre todos os lugares (entrada de 28/12/2026, "Ganham", acima).
 - **Status:** a regra está no documento; a divisão das saudações entre os lugares e o texto por lugar ainda não foram feitos.
 - **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Saudações ao Gus", regra "Escolha da saudação (por lugar)". As falas não foram alteradas.
+
+## 2026-12-28, falas de depois da visita, falas de chegada com sotaque e saudações por lugar: aprovadas
+
+- **(1) Falas de depois da visita 1 a 9 (resposta do líder, 28/12/2026):** "Aprovo as três" nos três lugares: Zona do Silêncio (paraense), Orla Recursiva (curitibano) e Selve Sombria (florianopolitano). Cada uma vem depois do "Hmm, [nome]?".
+- **(2) Falas de chegada com sotaque (resposta do líder, 28/12/2026):** "Aprovo as duas" para a Zona (1 e 2) e "Aprovo as três" para a Orla (4 a 6) e a Selve (7 a 9). A fala 3, o gesto, não muda. As versões anteriores das falas 1, 2 e 4 a 9 saem do documento.
+- **(3) Saudações por lugar, 5 por lugar (resposta do líder, 28/12/2026):** "Aprovo as cinco" nos três lugares.
+- **(4) Regra da segunda conversa (resposta do líder, 28/12/2026):** "Sauda antes (Recomendado)": na segunda conversa o morador solta uma saudação sorteada do lugar antes da fala; quem cuida do jardim na Zona do Silêncio continua só com o gesto antes da fala. A pergunta citou a Zona; a regra foi escrita para os três lugares e fica para confirmação do líder quanto aos demais.
+- **Substitui:** as falas de chegada 1, 2 e 4 a 9 da versão anterior (sem sotaque), e a regra de sorteio entre as 25 saudações de qualquer lugar, para os três lugares escritos.
+- **Status:** falas de depois da visita: 9 de 54 escritas e aprovadas. Saudações: 15 novas (3 lugares com 5 cada); os 15 lugares ainda não feitos sorteiam entre as 25 antigas, como base.
+- **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seções "Falas de depois da visita" e "Saudações por lugar", e as falas 1, 2 e 4 a 9 das áreas.
