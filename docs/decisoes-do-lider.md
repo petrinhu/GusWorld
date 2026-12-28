@@ -5941,3 +5941,11 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **(4) Falas e saudações (resposta do líder):** "Ganham (Recomendado)". As 54 falas de primeira visita e as 25 saudações já aprovadas ganham sotaque, com o texto ajustado voltando para aprovação do líder.
 - **Status:** o sorteio está feito e aceito; as falas com sotaque ainda não foram reescritas nem aprovadas. A pesquisa do que muda na fala de cada sotaque é feita antes de escrever as falas.
 - **Onde vive:** `docs/narrative/guia-dialogos.md`, seção 13.5, com a mesma tabela e o status "Pendente" resolvido.
+
+## 2026-12-28, saudações por lugar: frases próprias de cada lugar; 5 por lugar
+
+- **(1) Frases por lugar (verbatim do líder, 28/12/2026):** "cada lugar tem as proprias frases a serem sorteadas". O sorteio de saudações passa a ser feito só entre as frases do próprio lugar, no sotaque dele.
+- **(2) Quantidade (resposta do líder, 28/12/2026):** "5 por lugar (Recomendado)", para os 18 lugares com moradores que saúdam.
+- **Substitui:** a regra anterior de sortear "Qualquer das 25" entre todos os lugares (entrada de 28/12/2026, "Ganham", acima).
+- **Status:** a regra está no documento; a divisão das saudações entre os lugares e o texto por lugar ainda não foram feitos.
+- **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Saudações ao Gus", regra "Escolha da saudação (por lugar)". As falas não foram alteradas.
