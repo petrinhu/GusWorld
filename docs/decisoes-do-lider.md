@@ -5892,3 +5892,14 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **O que vale:** cada lugar do GusWorld recebe um sotaque marcante: brasileiro nas falas em português e americano nas falas em inglês. Onde o Gus mora: nordestino brasileiro e texano americano. Os demais lugares recebem sorteio entre os sotaques pesquisados na web. Antes de escrever as falas, pesquisa-se o que muda na fala de cada sotaque e nos regionalismos.
 - **Pendente:** a pesquisa dos sotaques, o sorteio e a lista de lugares ainda não foram feitos. Este registro guarda só a decisão.
 - **Onde vive:** `docs/narrative/guia-dialogos.md`, seção 13.5, como regra vigente.
+
+## 2026-12-28, nomes em Sylvarin recusados; sentido do nome só no dicionário; roteiro das segundas falas: seis trocas, fica o aprovado
+
+- **(1) Nomes das dungeons extras recusados (verbatim do líder):** "Nao gostei, nao vi traducoes, apenas pessimas adaptacoes, crie palavras em Sylvarim para ter as traducoes de acordo com as regras de sylvarin". Os 18 nomes propostos saem: Zona do Silêncio: Ondhamma; Orla: Ondheryna; Selve Sombria: Caleryna; Catedrais: Anhondha; Selve Profunda: Lhineryna; Pelicano Branco: Erynanha; Acaceiro: Lhinanha; Vale Ferraz: Erynamma; Margem: Nenhi; Selve-do-Norte: Sylvondha; Pedra-Cantante: Erynondha; Boroshova: Anhamma; Garça-Preta: Nenheryna; Caracará: Vori; Sabiá: Lhinesse; Tucano: Sylvamma; Pelicano Roxo: Nenhondha; Tartaruga: Erynuva.
+- **Motivo (do líder):** não viu traduções, só adaptações ruins. O que vale agora: cada nome é uma palavra nova em Sylvarim, com tradução que segue as regras da língua. Nenhum dos 18 entra no jogo.
+- **(2) Onde o jogador descobre o sentido do nome (verbatim do líder, à pergunta sobre onde):** "Só no dicionário". O sentido fica no PDF do dicionário, fora do jogo. Dentro do jogo, o nome aparece sem tradução.
+- **(3) Roteiro revisado das segundas falas recusado nas seis trocas (verbatim do líder, em cada troca):** "Fica o aprovado". Ficam os roteiros já aprovados, e não as versões revisadas:
+  - Zona do Silêncio: rádio (quer uma mão segurando a antena; não a versão de pecinhas soltas na calçada); jardim (quer que o Gus tire o pé da muda; não a versão de contar que a muda pegou).
+  - Orla Recursiva: quem vai pro trabalho (desabafa que a planta fechou a rua; não a versão de perder a hora); morador na janela (quer saber se a planta chegou no telhado; não a versão da roupa no varal).
+  - Selve Sombria: mestre com caderneta (quer um lápis emprestado; não a versão de ajuda para ler a própria letra); quem volta da coleta (quer mostrar o cesto cheio; não a versão de uma mão para pôr o cesto nas costas).
+- **Status:** as falas ainda não estão escritas; o roteiro aprovado é a base. Nenhum sorteio de nomes foi feito.
