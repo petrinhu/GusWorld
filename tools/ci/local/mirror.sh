@@ -237,6 +237,7 @@ run_host_gates() {
     step segredo-autotestes bash tools/ci/gitleaks/verdict_cases.sh
     step segredo-autotestes prova-vermelha-1 sh -c 'set -e; repo="$RUNNER_TEMP/red-synthetic"; log="$RUNNER_TEMP/red-synthetic.log"; bash tools/ci/gitleaks/fixture_synthetic_repo.sh "$repo"; bash tools/ci/gitleaks/expect.sh leak 1 "$repo" "$log"'
     step segredo-autotestes prova-vermelha-2 sh -c 'set -e; repo="$RUNNER_TEMP/red-empty"; mkdir "$repo"; git init -q -b main "$repo"; bash tools/ci/gitleaks/expect.sh zero any "$repo" "$RUNNER_TEMP/red-empty.log"'
+    step segredo-autotestes prova-vermelha-3 sh -c 'set -e; repo="$RUNNER_TEMP/red-merge"; bash tools/ci/gitleaks/fixture_synthetic_repo.sh "$repo" merge; bash tools/ci/gitleaks/expect.sh leak any "$repo" "$RUNNER_TEMP/red-merge.log"'
     step segredo-autotestes prova-lista-vermelha sh -c 'set -e; fake="$RUNNER_TEMP/allowlist-fake"; printf "%s\n" "# fabricated for the red proof, no secret" "fake/one.txt:fake-rule:1" "fake/two.txt:fake-rule:2" > "$fake"; bash tools/ci/gitleaks/expect_allowlist_rejects.sh "$fake" "$ALLOW_N"'
     step segredo-autotestes lista-de-excecoes bash tools/ci/gitleaks/allowlist_gate.sh .gitleaksignore "$ALLOW_N"
   fi

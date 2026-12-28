@@ -50,7 +50,7 @@
 # The log prints "git rev-list --count --all" beside the scan count, so a later slice
 # can tighten the floor with a number in view. It is NOT a gate in this slice.
 #
-# THE RED PROOF, BOTH HALVES, in disposable repositories created in RUNNER_TEMP:
+# THE RED PROOF, IN THREE PARTS, in disposable repositories created in RUNNER_TEMP:
 # - Half 1: a SYNTHETIC key, generated at runtime, never written into this file or into
 #   the repository. The scan must exit 1, report "leaks found: 1", and count one commit.
 #   The key is never printed.
@@ -58,6 +58,8 @@
 #   is a broken sweep. The log shows whether the rejection came from the zero count or
 #   from the tool exit code. The zero-count branch is also proved on its own, by
 #   fabricated log text with no secret.
+# - Half 3: a SYNTHETIC key that only a merge commit has, as when it is written while
+#   resolving a conflict. Neither parent has it. The scan must exit 1 with "leaks found: 1".
 #
 # ONE SCAN COMMAND. tools/ci/gitleaks/guard.sh holds the only gitleaks invocation. The verdict
 # steps reach it through tools/ci/gitleaks/expect.sh. The allowlist red proof runs
@@ -121,7 +123,7 @@
 #   found" gives format-unknown and a reworded "leaks found: N" gives tool-error, all
 #   three rejects. A reworded "stderr is not empty" loses the escalate verdict: the log is
 #   then judged by the exit code and the count alone, and the reason printed no longer
-#   names the abort. That the verdict still rejects then is not measured. The 18 verdict
+#   names the abort. That the verdict still rejects then is not measured. The 19 verdict
 #   cases judge fabricated text and cannot catch a rewording; the red proofs and the real
 #   scan catch it on the first run with the new pin, which is always a visible diff of
 #   GITLEAKS_VERSION and of its SHA-256.
@@ -130,8 +132,9 @@
 # - No Windows, no macOS, no other platform.
 #
 # Lessons kept from the removed measurements (the numbers were recorded in the TODO table):
-# - The history scan misses merge commits, commits that touch only binary files, and a
-#   commit with a hunk not yet identified, so the sweep is not complete.
+# - The history scan misses commits that touch only binary files, and a commit with a hunk
+#   not yet identified, so the sweep is not complete. Of a merge commit it reads what the
+#   merge itself changed (half 3).
 # - In dir mode the path must be RELATIVE to the repository root: an absolute path makes
 #   gitleaks ignore the allowlist.
 # - Dir mode reads no allowlist entry. The entries take effect in git mode only, so the
@@ -235,6 +238,19 @@ jobs:
             exit 1
           fi
           echo "RED PROOF 2 PASSED: the guard rejected a repository with no commit"
+
+      - name: Red proof half 3, the guard must reject a key that only a merge commit has
+        run: |
+          set -eu
+          repo="$RUNNER_TEMP/red-merge"
+          log="$RUNNER_TEMP/red-merge.log"
+          bash "$GITHUB_WORKSPACE/tools/ci/gitleaks/fixture_synthetic_repo.sh" "$repo" merge
+          expect="$GITHUB_WORKSPACE/tools/ci/gitleaks/expect.sh"
+          if ! bash "$expect" leak any "$repo" "$log"; then
+            echo "RED PROOF 3 FAILED: the guard did not see the key in the merge commit"
+            exit 1
+          fi
+          echo "RED PROOF 3 PASSED: exit 1, verdict leak, key found in the merge commit"
 
       - name: Allowlist gate, the allowlist does not grow in silence
         run: |
