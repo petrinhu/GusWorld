@@ -77,7 +77,7 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 - Meu: quem sabe de cor a história das famílias; a criança que pede uma história nova.
 
 19. **Convite**, uma criança: "Você vai entrar lá? Então me traz uma história de lá de dentro. Aqui todo mundo só conta as mesmas."
-20. **Medo**, quem trabalha a madeira: "A madeira daqui aguenta chuva, frio e cupim. A gente não aguenta nem chegar perto daquela entrada."
+20. **Medo**, quem trabalha a madeira: "A madeira daqui aguenta chuva maceta, frio e cupim. A gente não aguenta nem chegar perto daquela entrada."
 21. **Enigma**, quem sabe de cor as histórias do vilarejo: "Eu sei de cor a história de cada família daqui. Daquela entrada, não sei nem o começo: se é história de alguém, de alguma coisa ou de ninguém."
 
 ### Vale Ferraz
@@ -253,6 +253,24 @@ Aprovadas pelo líder em 28/12/2026 ("Aprovo as três" nos três lugares). Cada 
 - **Pós-visita 16**, criança do plantio, arrancando mato: "Vamos fazer um trato? Mecê arranca o mato dessa fileira e eu conto pra todo mundo que mecê entrou ali. Não? Então eu fico com esse lado, e o outro é seu. Fechado?"
 - **Pós-visita 17**, quem cuida da plantação, na sombra: "Coisa assim só em causo... e por falar em causo, teve um do plantio, de quando a chuva... não, foi a seca que... ih, perdi o fio."
 - **Pós-visita 18**, pessoa de idade, bordando: "Ai, meu bem, que coisa de gente grande, hein... mecê enfia essa linha na agulha pra mim? A vista não ajuda mais, meu bem."
+
+### Acaceiro Antigo (manauara)
+
+- **Pós-visita 19**, criança, encostada na parede de madeira: "Ei, você foi lá! Encosta aqui na parede, que eu marco sua altura do lado da minha. A parede tá até o tucupi de marca, mas cabe. Pronto. Na ponta do pé? Eu? Juro que não."
+- **Pós-visita 20**, quem trabalha a madeira, lixando uma tábua: "Quem entra ali é madeira de lei. Sopra aqui pra mim? Tô com as mãos ocupadas nessa tábua maceta. Mais forte... isso. Agora aparece o veio."
+- **Pós-visita 21**, quem sabe de cor as histórias, numa cadeira de balanço: "No meu tempo, quem falava em entrar ali levava bronca... e você foi e entrou. Vê só. Me dá um empurrão nessa cadeira, pra eu balançar de bubuia? No meu tempo o pé dava conta."
+
+### Vale Ferraz (carioca)
+
+- **Pós-visita 22**, quem planta milho, de enxada no ombro: "Nunca vi coisa igual na vida, você indo lá. Agora olha essa parada, o maior truque do mundo: a espiga em pé na ponta do dedo... peraí... peraí... caiu. Mas foi quase. Quase mesmo."
+- **Pós-visita 23**, criança do recorde, com soluço: "Você bateu o recorde... hic... maneiro demais. Faz uma careta pra mim? Rindo passa. Mais feia... mais... hic. Não passou."
+- **Pós-visita 24**, quem debulha milho na varanda, com a bacia no colo: "Sabe quem foi lá? Você. E sabe onde foi parar o meu chinelo? No chão, claro. Pega pra mim? Se eu levanto, essa parada vira e é milho pra todo lado."
+
+### Margem-do-Pelicano (paulistano)
+
+- **Pós-visita 25**, criança: "Duvido... tá, foi. Então duvido você me pegar no pega-pega, e olha que eu tô com a mão cheia de mexerica. Duvido, duvido!"
+- **Pós-visita 26**, quem planta batata, de joelhos na terra: "Olha ele, que entrou ali. Agora me ajuda aqui, moleque: tem uma minhoca nessa batata... com licença, dona minhoca... põe ela de volta na terra pra mim? Com cuidado. Desculpa o incômodo, dona minhoca."
+- **Pós-visita 27**, quem sabe da vida de todo mundo: "Você não sabe da maior, moleque... você entrou ali! E eu, que sei da vida de todo mundo, fiquei sabendo agora. Isso não fica assim, viu."
 
 ## Saudações por lugar (aprovadas em 28/12/2026)
 

@@ -5974,3 +5974,11 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Substitui:** nada além das falas de chegada 10 a 12 e 14 a 18 da versão anterior.
 - **Status:** falas de depois da visita: 18 de 54 escritas e aprovadas. Saudações: 30 novas, em seis lugares com cinco cada; os 12 lugares ainda não feitos sorteiam entre as 25 antigas, como base.
 - **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seções "Falas de depois da visita" e "Saudações por lugar", e as falas 10 a 12 e 14 a 18 das áreas. A regra do "mecê" está em `docs/narrative/guia-dialogos.md`, seção 13.5.
+
+## 2026-12-28, terceiro lote: falas de depois da visita 19 a 27 aprovadas; "maceta" na chegada 20
+
+- **(1) Falas de depois da visita 19 a 27 (resposta do líder, 28/12/2026):** "Aprovo as três" nos três lugares: Acaceiro Antigo (manauara, 19 a 21), Vale Ferraz (carioca, 22 a 24) e Margem-do-Pelicano (paulistano, 25 a 27). Cada uma vem depois do "Hmm, [nome]?".
+- **(2) Palavra nova na chegada 20 (resposta do líder, 28/12/2026):** "Pôr \"maceta\" (Recomendado)": a fala passa a dizer "A madeira daqui aguenta chuva maceta, frio e cupim." no lugar do trecho correspondente; o resto da 20 fica como aprovado. As chegadas 19 e 21 não mudam.
+- **Pendente, não gravado:** as saudações de Acaceiro Antigo, Vale Ferraz e Margem-do-Pelicano, e as chegadas 22, 25, 26 e 27. Ainda não foram aprovadas. Rascunho fora do repositório: `gusworld-falas-19a27-sotaque.md`, na pasta de rascunhos do líder.
+- **Status:** falas de depois da visita: 27 de 54 escritas e aprovadas. Saudações: 30 novas, em seis lugares; os 12 lugares sem saudações próprias seguem com as 25 antigas, como base.
+- **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Falas de depois da visita" (19 a 27) e a fala 20 da área Acaceiro Antigo.
