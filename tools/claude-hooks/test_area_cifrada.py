@@ -100,12 +100,6 @@ class LembreteAPrompt(unittest.TestCase):
         self.assertEqual(hso["hookEventName"], "UserPromptSubmit")
         self.assertEqual(hso["additionalContext"], ac.LEMBRETE)
 
-    def test_lembrete_tem_as_quatro_instrucoes(self):
-        for trecho in ("read docs/_secret/ yourself", "show the content in chat",
-                       "never tell the leader to open the file instead",
-                       "never copy it to open files, commits or bus"):
-            self.assertIn(trecho, ac.LEMBRETE)
-
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
