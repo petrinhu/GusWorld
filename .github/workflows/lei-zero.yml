@@ -5,9 +5,10 @@
 # bites on the server, for whoever committed without the hook installed.
 #
 # NOTE, so nobody mixes them up: this is NOT the project's CI. The five platforms, with
-# nine entries, are all in the build CI matrix (items C4a and C4b1 to C4b5). This
-# workflow predates that matrix because LEI ZERO is checked on TEXT, without compiling
-# anything, so it was the only gate that could run before a build existed.
+# nine entries, are in build.yml: eight in its matrix, plus the Fedora (GCC) job (items
+# C4a and C4b1 to C4b5). This workflow predates that build because LEI ZERO is checked
+# on TEXT, without compiling anything, so it was the only gate that could run before a
+# build existed.
 name: LEI ZERO
 
 on:

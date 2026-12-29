@@ -5982,3 +5982,11 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Pendente, não gravado:** as saudações de Acaceiro Antigo, Vale Ferraz e Margem-do-Pelicano, e as chegadas 22, 25, 26 e 27. Ainda não foram aprovadas. Rascunho fora do repositório: `gusworld-falas-19a27-sotaque.md`, na pasta de rascunhos do líder.
 - **Status:** falas de depois da visita: 27 de 54 escritas e aprovadas. Saudações: 30 novas, em seis lugares; os 12 lugares sem saudações próprias seguem com as 25 antigas, como base.
 - **Onde vive:** `docs/narrative/dialogos/falas-dungeons-extras.md`, seção "Falas de depois da visita" (19 a 27) e a fala 20 da área Acaceiro Antigo.
+
+## 2026-12-28, testes da ferramenta de TDD que nada roda: retirados
+
+- **(1) Testes da ferramenta (resposta do líder, 28/12/2026, cerca de 22:34):** "Tirar (Recomendado)". Saem de `tools/tdd/test` os testes que conferem só a ferramenta de TDD e que nenhum envio nem o CI roda.
+- **(2) Teste de contrato do aviso, `test_notice_contract.sh` (resposta do líder, 28/12/2026, cerca de 22:40):** "Tirar também (Recomendado)". O contra mostrado a ele: se o plugin mudar o pedaço interno, o aviso pode falhar sem nenhum teste acusar.
+- **Substitui:** só o trecho "se o plugin mudar, o teste acusa" da entrada de 2026-12-24 18:05. O resto daquela entrada continua valendo: o aviso segue usando o pedaço interno do plugin.
+- **Fica:** `test_secret_paths.sh`, porque protege as áreas cifradas.
+- **Onde vive:** `docs/claude/estado-e-comandos.md`, seção "Resultado do guard de TDD e testes de `tools/tdd/`"; `docs/tech/adr/ADR-026-tdd-guard-em-conteiner.md`.
