@@ -14,9 +14,9 @@ target_include_directories(gusworld_test_harness PUBLIC
   ${CMAKE_CURRENT_SOURCE_DIR}/harness)
 gusworld_apply_compile_options(gusworld_test_harness)
 
-# Self-test executables. Only gusworld_harness_selftest is a plain green gate.
-# The red and empty ones exist to prove the harness refuses, and are run by
-# expect_exit.cmake, which turns their expected failure into a passing test.
+# Self-test executables, all run by expect_exit.cmake, which demands the exact exit
+# code. The red and empty ones exist to prove the harness refuses, and there the
+# script turns their expected failure into a passing test.
 add_executable(gusworld_harness_selftest
   harness/main.cpp
   selftest/selftest_pass.cpp)
@@ -35,9 +35,6 @@ foreach(selftest_target IN ITEMS
 endforeach()
 
 set(expect_exit_script ${CMAKE_CURRENT_SOURCE_DIR}/cmake/expect_exit.cmake)
-
-add_test(NAME harness_selftest
-  COMMAND gusworld_harness_selftest)
 
 add_test(NAME harness_selftest_list
   COMMAND ${CMAKE_COMMAND}

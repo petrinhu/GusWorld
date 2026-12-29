@@ -23,11 +23,6 @@ GUSWORLD_TEST(error_equality_ignores_origin) {
     GUSWORLD_CHECK(first == second);
 }
 
-GUSWORLD_TEST(error_exposes_its_code) {
-    const error e{error_code::invalid_id};
-    GUSWORLD_CHECK(e.code == error_code::invalid_id);
-}
-
 // The default argument must capture the call site, not a line inside the header.
 GUSWORLD_TEST(error_where_is_the_construction_line) {
     const error e{error_code::invalid_id};

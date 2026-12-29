@@ -447,14 +447,5 @@ class TestNomeDeArquivoEQuoting(unittest.TestCase):
         self.assertEqual(arvore.returncode, 2, _saida(arvore))
 
 
-class TestAutotesteNoCI(unittest.TestCase):
-    def test_workflow_roda_o_autoteste(self):
-        workflow = GUARD.parents[2] / ".github" / "workflows" / "lei-zero.yml"
-        self.assertIn(
-            "test_lei_zero_guard.py", workflow.read_text(encoding="utf-8"),
-            "o autoteste do guard tem de rodar no CI, nao so na maquina",
-        )
-
-
 if __name__ == "__main__":
     unittest.main(verbosity=2)

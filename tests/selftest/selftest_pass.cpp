@@ -11,8 +11,8 @@ volatile int selftest_two = 2;
 
 } // namespace
 
-// Self-tests of the harness itself, not game logic. Both must pass: they prove
-// the green path that the CTest gate depends on.
+// Cases for the self-tests of the harness itself, not game logic: --list must name
+// both, and --case must run only the one it names.
 
 GUSWORLD_TEST(selftest_pass_check) { GUSWORLD_CHECK(selftest_two + 2 == 4); }
 
