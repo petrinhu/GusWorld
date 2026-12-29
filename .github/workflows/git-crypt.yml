@@ -8,8 +8,8 @@
 #
 # L-35: this workflow has NO path filter and runs on every push, text included, because
 # a plaintext leak into an encrypted area is a text change. It used to be a step of
-# build.yml, which is now filtered to code, build and CI. No concurrency block on
-# purpose: a later push must never cancel a privacy run.
+# build.yml, whose jobs do not all run when only text changed (tools/ci/scope.py). No
+# concurrency block on purpose: a later push must never cancel a privacy run.
 #
 # The runner is bare ubuntu-latest: the check needs only bash and git, and
 # actions/checkout makes a real git clone there.

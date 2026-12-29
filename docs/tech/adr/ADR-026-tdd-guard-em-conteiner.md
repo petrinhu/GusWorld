@@ -79,8 +79,8 @@ passa a avisar o agente.
    trabalhos que passam do novo limite. Isso é fail-open por construção: o guard não
    libera produção por prazo apertado, e a falha aparece no motivo do `last-reason`.
    A fonte única dos valores do contêiner (memória, swap, pids, CPUs, usuário, rede)
-   é `tools/tdd/container_spec.sh`, lido por `prepare.sh`, `container_ready.sh` e pelos
-   testes. O `container_ready.sh` confere o HostConfig com esses valores exatos
+   é `tools/tdd/container_spec.sh`, lido por `prepare.sh` e `container_ready.sh`.
+   O `container_ready.sh` confere o HostConfig com esses valores exatos
    (incluindo CapAdd vazio e PidMode, IpcMode, UTSMode e UsernsMode vazios ou
    privados) antes de qualquer `docker start`.
 6. **Contêiner frio.** Quando o contêiner não existe, o guard devolve `126`, que
@@ -155,13 +155,11 @@ Decididas pelo orquestrador, sem ratificação registrada ainda:
   `tdd_guard.evaluate` e de `tdd_common` (`find_project_root`, `read_state`,
   `extract_file_path`) do plugin bigtech, nomes internos e não versionados. Um
   `evaluate` público e versionado foi pedido ao plugin, registrado na INBOX do
-  acoplamento (`TODO.md`, commit `d18a7b8`). Até lá, o teste de contrato
-  `tools/tdd/test/test_notice_contract.sh` roda o plugin real e falha se o nome mudar.
+  acoplamento (`TODO.md`, commit `d18a7b8`). Até lá, nenhum teste acusa a mudança do
+  nome: o teste de contrato saiu em 28/12/2026, com os outros testes da ferramenta.
 - **Checagem de dono só no código:** o `notice.py` confere `st_uid == os.getuid()`
-  no diretório e no arquivo do `last-reason`, e no diretório do plugin. Os testes do
-  contêiner cobrem só o modo gravável por grupo ou outros (0777 e 0666), porque o
-  contêiner roda como `builder` e não cria arquivo de outro dono. A checagem de dono
-  é garantia de código, sem teste de contêiner.
+  no diretório e no arquivo do `last-reason`, e no diretório do plugin. A checagem de
+  dono é garantia de código, sem teste.
 - **Dependências de outros itens:** o `D1` passa a depender de `C8` e `C10`.
   O `C8` depende do `C3`, o harness de teste próprio (`ADR-025`).
 
@@ -174,7 +172,7 @@ Medidas em 20/11/2026.
   com 7 de 7 testes verdes, em duas execuções (`ts` `1795219920` e `1795219944`, às
   21:12:00 e às 21:12:24 no horário de Recife). Em seguida, uma edição em `core/layer.cpp`
   foi bloqueada com a mensagem "TDD guard: a suite esta toda verde", e o diff final ficou
-  vazio. Isso prova no contêiner real o critério (a) do `tools/tdd/test/test_virada_chain.sh`:
+  vazio. Isso prova no contêiner real o critério (a) da virada:
   o runner chama o `run_suite.sh` e grava `ran: true` com o veredito da suíte.
 - **Preparo:** o `prepare.sh` levou 1,58 s e aproveitou o contêiner já criado.
 - **Recursos:** picos de 6 a 17 pids contra o teto de 233. Na prova real, o pico foi de
