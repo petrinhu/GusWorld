@@ -1,6 +1,6 @@
 # Falas dos moradores perto das dungeons extras
 
-> **Status:** aprovado pelo líder em 28/12/2026, por pergunta: as 54 falas, do texto da proposta de 26/12/2026, seção 3, sem alteração (`docs/decisoes-do-lider.md`, entradas de 28/12/2026). Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal entram como vilarejos com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026). Verificação pendente (`TODO.md`, D147). Sotaque e falas de 28/12/2026: as falas de chegada 1, 2 e 4 a 9 foram ajustadas com sotaque; as falas de depois da visita 1 a 9 foram aprovadas (seção "Falas de depois da visita"); nomes das extras ainda em proposta.
+> **Status:** aprovado pelo líder em 28/12/2026, por pergunta: as 54 falas, do texto da proposta de 26/12/2026, seção 3, sem alteração (`docs/decisoes-do-lider.md`, entradas de 28/12/2026). Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal entram como vilarejos com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026). Verificação pendente (`TODO.md`, D147). Sotaque e falas de 28/12/2026: as falas de chegada 1, 2 e 4 a 9 foram ajustadas com sotaque; as falas de depois da visita 1 a 9 foram aprovadas (seção "Falas de depois da visita"); os 18 nomes das extras foram aprovados pelo líder em 30/12/2026 (seção "Nomes das extras").
 > **Saudações ao Gus:** aprovadas pelo líder em 28/12/2026, 25 saudações em cinco tons, com a regra do nome; para Zona do Silêncio, Orla Recursiva e Selve Sombria, 15 saudações próprias, cinco por lugar (seção "Saudações por lugar") (seção "Saudações ao Gus"; `docs/decisoes-do-lider.md`, entrada de 28/12/2026).
 > **Onde e quando:** cada fala é dita por um morador, em caixa de diálogo, quando o Gus conversa com ele perto da entrada de uma dungeon extra. Não é placa. O lugar de cada dungeon extra sai de sorteio entre as áreas não urbanas e os vilarejos; cada lugar do sorteio precisa das três falas, para o caso de a extra cair nele (decisão do líder de 26/12/2026, 14:45 a 14:55).
 > **Cross-refs:** `docs/decisoes-do-lider.md` (entradas de 26/12/2026, 14:45 a 14:55, e de 28/12/2026); `docs/design/mundo-topologia.md` §4 e §10, item 5; `docs/narrative/environments/07-zona-do-silencio.md`, `02-selve-sombria.md`, `03-catedrais-neo-sylvania.md` e `08-selve-profunda.md`; `docs/narrative/factions.md`; `docs/narrative/lore-bible.md`; `docs/narrative/tradicoes-cultura.md`; `PLACES.md` §4 e §5b.
@@ -197,14 +197,37 @@ Decisão do líder de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de 28/12/
 
 O pedido do líder, verbatim: "Seja mais coloquial, a intencao é de falas coloquiais e nao robóticas" (aplicado às neutras 7 a 10).
 
-## Pós-visita e nomes (em proposta, não aprovado)
+## Pós-visita e nomes
 
 Decisões de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de 28/12/2026, acompanhamento). As falas de depois da visita aprovadas estão na seção "Falas de depois da visita"; as demais ainda não estão escritas, e esta seção registra só a regra.
 
 - **Segunda fala, depois da visita.** Cada morador ganha uma fala para depois, que reage à coragem de quem entrou, sem dizer o que havia lá (resposta do líder: "Segunda fala (Recomendado)"). São 54 falas, uma por morador, nos dezoito lugares do sorteio: 9 já escritas e aprovadas (Zona do Silêncio, Orla Recursiva e Selve Sombria), 45 ainda a escrever e a aprovar. A regra da trava de conteúdo continua valendo: sem revelar quem está dentro, sem falas do Gus.
-- **Forma de abertura com o nome do lugar.** Quando o morador fala de uma dungeon extra, ele diz algo como "Hmm, [nome da dungeon]? [frase]". Conta como se o Gus tivesse falado ao personagem na hora que abriu o diálogo; o jogador vai entender (resposta do líder, verbatim em `docs/decisoes-do-lider.md`).
-- **Nomes das extras.** As dungeons extras ainda não têm nome. O líder pediu para escolher os nomes que faltam ("Vamos escolher os nomes que faltam"). Até a escolha, as falas não usam nome e nenhum nome entra em canon.
+- **Forma de abertura com o nome do lugar.** Quando o morador fala de uma dungeon extra, ele diz algo como "Hmm, [nome da dungeon]? [frase]", com o nome da tabela abaixo. Conta como se o Gus tivesse falado ao personagem na hora que abriu o diálogo; o jogador vai entender (resposta do líder, verbatim em `docs/decisoes-do-lider.md`).
+- **Nomes das extras.** Cada lugar do sorteio tem um nome em Sylvarin para a dungeon extra que cair nele, aprovado pelo líder em 30/12/2026 (tabela abaixo). O morador diz só o nome, nunca a tradução: o sentido aparece "Só no dicionário" (resposta do líder de 28/12/2026). As raízes e a composição de cada nome estão em `docs/narrative/lingua/02-lexico-semente.md`.
 - **Pelicano Branco e Selve Profunda (entendimento do orquestrador, marcado como tal).** Os dois ficam dentro da Selve Profunda e são mapas diferentes. Resposta do líder: "Um em cada mapa". Entendido como: se o sorteio puser uma extra em cada um, cada mapa tem a sua, e uma não substitui a outra.
+
+### Nomes das extras (aprovados em 30/12/2026)
+
+| Lugar | Nome da dungeon extra | Abertura da fala |
+|---|---|---|
+| Zona do Silêncio | **Meunrenha** | "Hmm, Meunrenha?" |
+| Orla Recursiva | **Seilvesca** | "Hmm, Seilvesca?" |
+| Selve Sombria | **Gaunloiva** | "Hmm, Gaunloiva?" |
+| Catedrais Neo-Sylvania | **Fusrenha** | "Hmm, Fusrenha?" |
+| Selve Profunda | **Soinvaida** | "Hmm, Soinvaida?" |
+| Pelicano Branco | **Peusloiva** | "Hmm, Peusloiva?" |
+| Acaceiro Antigo | **Leurvauda** | "Hmm, Leurvauda?" |
+| Vale Ferraz | **Leurneiva** | "Hmm, Leurneiva?" |
+| Margem-do-Pelicano | **Launmeiva** | "Hmm, Launmeiva?" |
+| Selve-do-Norte | **Noilneuva** | "Hmm, Noilneuva?" |
+| Pedra-Cantante | **Lhinondha** | "Hmm, Lhinondha?" |
+| Vale Boroshova | **Feulmoiva** | "Hmm, Feulmoiva?" |
+| Garça-Preta-Nova | **Seurlonha** | "Hmm, Seurlonha?" |
+| Caracará-Cinza | **Veirfuna** | "Hmm, Veirfuna?" |
+| Sabiá-de-Bronze | **Aunvansa** | "Hmm, Aunvansa?" |
+| Tucano-Cinza | **Poinondha** | "Hmm, Poinondha?" |
+| Pelicano Roxo | **Deundilha** | "Hmm, Deundilha?" |
+| Tartaruga-Fractal | **Moindarba** | "Hmm, Moindarba?" |
 
 ## Segundas falas pós-visita
 
@@ -216,7 +239,7 @@ Decisões de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de mesma data, "se
 
 ## Falas de depois da visita (aprovadas em 28/12/2026)
 
-Aprovadas pelo líder em 28/12/2026 ("Aprovo as três" nos três lugares). Cada fala vem depois do "Hmm, [nome]?" (decisão do líder de 28/12/2026); como os nomes das extras ainda não existem, a abertura não aparece abaixo. A saudação sorteada do lugar sai antes da fala, pela regra da segunda conversa; quem cuida do jardim na Zona do Silêncio segue só com o gesto.
+Aprovadas pelo líder em 28/12/2026 ("Aprovo as três" nos três lugares). Cada fala vem depois do "Hmm, [nome]?" (decisão do líder de 28/12/2026), com o nome do lugar; a abertura de cada um está na tabela da seção "Nomes das extras" e não se repete abaixo. A saudação sorteada do lugar sai antes da fala, pela regra da segunda conversa; quem cuida do jardim na Zona do Silêncio segue só com o gesto.
 
 ### Zona do Silêncio (paraense)
 

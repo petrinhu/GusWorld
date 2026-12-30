@@ -1,8 +1,8 @@
-# Sylvarin - Lexico-semente (17 raizes-ancora)
+# Sylvarin - Lexico-semente (47 raizes)
 
 Status: as 3 raizes canon (sylva/vyr/tavus) e a abordagem APROVADAS pelo lider 2026-06-23. As 10 raizes seguintes e as derivacoes originais sao PROPOSTA aguardando validacao. As 4 raizes 14-17 (secao propria abaixo) sao PROPOSTA nova, cunhada para a inscricao da porta do `D23` (item da tabela de pendencias), mesmo status de pendencia das 10 anteriores ate o lider validar - `00-arquitetura.md:48` fixa que a lingua nao canoniza sem essa etapa ("Nada de narrative-writer autonomo"). Segue a fonologia de `01-fonologia.md` (equilibrio elfico + PT, silaba aberta, acento paroxitono); as 4 raizes novas foram checadas contra a regra de 01-fonologia.md:29 (alofone nunca inicia raiz nova) e contra gemeo em todo o corpus (`varen-`, `rodh-`, `fenh-`, `teir-` sem ocorrencia previa; um candidato descartado, `tess-`, colidia com o sobrenome canonico "Tessar" e com o motivo visual recorrente "tesselado").
 
-Total de raizes: **17** (13 originais + 4 do `D23`). Cada raiz gera familias de palavras por sufixo.
+Total de raizes: **47** (13 originais + 4 do `D23` + 30 dos nomes das entradas das dungeons extras, raizes 18-47, aprovadas pelo lider em 30/12/2026, secao propria abaixo). Cada raiz gera familias de palavras por sufixo.
 Desde 06/09/2026, a raiz 8 (`rime-`) tambem gera um pequeno sistema de numerais cardinais e
 potencias decimais por sufixo fechado (secao propria abaixo) - nenhuma raiz nova, so aplicacao
 nova de raiz ja existente.
@@ -135,6 +135,87 @@ Falharam (colidiram): 15. Aprovados sem colisao, inclusive como palavra composta
 
 Status: PROPOSTA aguardando validacao do lider, mesmo estatuto das raizes 14-17 e de `imen`
 (`00-arquitetura.md:48`).
+
+## Raízes 18-47 (nomes das entradas das dungeons extras, aprovadas em 30/12/2026)
+
+Status: APROVADAS pelo líder em 30/12/2026, por `AskUserQuestion`, junto com os 18 nomes que elas formam (`docs/decisoes-do-lider.md`, entrada de 30/12/2026 sobre os nomes em Sylvarin). Só entraram as raízes que um nome escolhido usa.
+
+**Onde o jogador lê o sentido:** só no dicionário (`TODO.md`, item `D24`; decisão do líder de 28/12/2026, verbatim: "Só no dicionário"). O morador diz o nome e nunca a tradução (`docs/narrative/dialogos/falas-dungeons-extras.md`).
+
+### Raízes que dizem como a coisa é (16)
+
+| # | Raiz | Significado |
+| :--- | :--- | :--- |
+| 18 | **meun-** | silêncio |
+| 19 | **seil-** | verde |
+| 20 | **gaun-** | raiz de planta |
+| 21 | **fus-** | musgo |
+| 22 | **soin-** | oco |
+| 23 | **peus-** | roça |
+| 24 | **leur-** | velho |
+| 25 | **laun-** | pelicano |
+| 26 | **noil-** | norte |
+| 27 | **feul-** | morro |
+| 28 | **seur-** | remanso |
+| 29 | **veir-** | fundo |
+| 30 | **aun-** | vento |
+| 31 | **poin-** | bico |
+| 32 | **deun-** | poente |
+| 33 | **moin-** | manso |
+
+### Raízes que dizem o que a coisa é (14)
+
+Com `-a`, viram substantivo concreto, pela regra de derivação abaixo.
+
+| # | Raiz | Substantivo | Significado |
+| :--- | :--- | :--- | :--- |
+| 34 | **renh-** | *renha* | porta |
+| 35 | **vesc-** | *vesca* | fenda |
+| 36 | **loiv-** | *loiva* | boca |
+| 37 | **vaid-** | *vaida* | tronco |
+| 38 | **vaud-** | *vauda* | acácia |
+| 39 | **neiv-** | *neiva* | paiol |
+| 40 | **meiv-** | *meiva* | casa |
+| 41 | **neuv-** | *neuva* | árvore |
+| 42 | **moiv-** | *moiva* | vale |
+| 43 | **lonh-** | *lonha* | gruta |
+| 44 | **fun-** | *funa* | grota |
+| 45 | **vans-** | *vansa* | buraco |
+| 46 | **tilh-** | *tilha* | janela |
+| 47 | **tarb-** | *tarba* | arroio |
+
+### Os 18 nomes
+
+| Lugar | Nome | Composição | Sentido |
+| :--- | :--- | :--- | :--- |
+| Zona do Silêncio | **Meunrenha** | *meun-* + *renha* | Porta do Silêncio |
+| Orla Recursiva | **Seilvesca** | *seil-* + *vesca* | Fenda Verde |
+| Selve Sombria | **Gaunloiva** | *gaun-* + *loiva* | Boca da Raiz |
+| Catedrais Neo-Sylvania | **Fusrenha** | *fus-* + *renha* | Porta do Musgo |
+| Selve Profunda | **Soinvaida** | *soin-* + *vaida* | Tronco Oco |
+| Pelicano Branco | **Peusloiva** | *peus-* + *loiva* | Boca da Roça |
+| Acaceiro Antigo | **Leurvauda** | *leur-* + *vauda* | Acácia Velha |
+| Vale Ferraz | **Leurneiva** | *leur-* + *neiva* | Paiol Velho |
+| Margem-do-Pelicano | **Launmeiva** | *laun-* + *meiva* | Casa do Pelicano |
+| Selve-do-Norte | **Noilneuva** | *noil-* + *neuva* | Árvore do Norte |
+| Pedra-Cantante | **Lhinondha** | *lhin-* (raiz 12) + *ondha* (raiz 5) | Pedra do Canto |
+| Vale Boroshova | **Feulmoiva** | *feul-* + *moiva* | Vale do Morro |
+| Garça-Preta-Nova | **Seurlonha** | *seur-* + *lonha* | Gruta do Remanso |
+| Caracará-Cinza | **Veirfuna** | *veir-* + *funa* | Grota Funda |
+| Sabiá-de-Bronze | **Aunvansa** | *aun-* + *vansa* | Buraco do Vento |
+| Tucano-Cinza | **Poinondha** | *poin-* + *ondha* (raiz 5) | Pedra do Bico |
+| Pelicano Roxo | **Deundilha** | *deun-* + *tilha* (t vira d) | Janela do Poente |
+| Tartaruga-Fractal | **Moindarba** | *moin-* + *tarba* (t vira d) | Arroio Manso |
+
+### Regras seguidas
+
+- **Uma palavra só.** A raiz que qualifica vem antes, e o núcleo vem no fim, sem a partícula *en*, como em *Sylvarin* e *morsylva*.
+- **Lenição no composto.** O 2º elemento sofre lenição (`03-gramatica-nucleo.md` §1). O líder aprovou o som amolecido em 30/12/2026 (verbatim: "Vale, som amolecido (Recomendado)"): t vira d, d vira dh. Entre os 18, ela aparece em *Deundilha* e *Moindarba*. Núcleo começado por l, r, n, v, f ou vogal não muda.
+- **Fonologia (`01-fonologia.md`).** Nenhuma raiz nova começa por h, th, dh, lh ou nh. Só l, r, n e s fecham sílaba. Os ditongos são os cinco do conjunto fechado. Todo nome termina em *-a* e tem o acento na penúltima sílaba.
+
+### Em aberto, aguarda o líder
+
+- **Launmeiva e Feulmoiva não seguem a tabela de lenição.** A tabela também manda m virar v no 2º elemento, e as formas regulares seriam *Launveiva* e *Feulvoiva*. A grafia aprovada fica como está; falta o líder dizer se as duas são exceção.
 
 ## Regras de derivacao (raiz + sufixo)
 - **-a** substantivo concreto: *sylva* (floresta), *nenha* (a agua), *glyfa* (o glifo).
