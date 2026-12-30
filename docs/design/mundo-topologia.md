@@ -405,7 +405,7 @@ Cada ato tem uma lista de encontros obrigatórios. Sem a lista do ato completa, 
 - **Calendário:** espera a trava (entrada das 17:53); como ele espera: em aberto, aguarda o líder.
 - **Consertos contra ficar preso, decididos caso a caso (entrada das 17:58):**
   - busca do Tusk: quem recusa volta ao caminho comum e pode retomar (`docs/design/roster-analogos/21-helion-tusk.md`);
-  - alavanca do Bastiat: o que ela sela se desfaz (`docs/design/roster-analogos/20-bastiat.md` §4);
+  - alavanca do Bastiat: se desfaz (`docs/design/roster-analogos/20-bastiat.md` §4);
   - pedágio do Anel Verde: sempre se paga, com um jeito de juntar o valor (`docs/design/mecanicas/proposta-tabela-de-ligacoes.md`, linha 10); o jeito: em aberto, aguarda o líder;
   - lacre da catedral do Bento: fecha, e uma missão intermediária leva à chave (`docs/narrative/characters/bento-requiem.md`);
   - áreas escuras do Maxwell: coisa obrigatória pode ficar no escuro, com um jeito garantido de iluminar (`docs/design/roster-analogos/_EFEITOS-ESCOLHIDOS.md`); o jeito: em aberto, aguarda o líder;

@@ -45,9 +45,9 @@ Carta-chave do cluster economia liberal/austríaca. Gancho: **sinergia de party 
 
 ## 4. Descoberta (missão/puzzle)
 
-Numa feira técnica abandonada da Era 2 (ecoada nos arquivos do presente), o tratado de Hayek está trancado atrás de uma câmara de autômatos-mercadores: pequenas engrenagens antropomórficas, cada uma "querendo" um recurso e "oferecendo" outro, sem se comunicar entre si. No centro da sala há uma alavanca grande e óbvia, tentação clássica de puzzle: o jogador que puxa a alavanca central tenta decidir a alocação por todos de uma vez, e o mecanismo trava, soa um alarme de erro (eco velado do padrão anti-Ordem Recursiva, sem citar a facção pelo nome) e reinicia.
+Numa feira técnica abandonada da Era 2 (ecoada nos arquivos do presente), o tratado de Hayek está trancado atrás de uma câmara de autômatos-mercadores: pequenas engrenagens antropomórficas, cada uma "querendo" um recurso e "oferecendo" outro, sem se comunicar entre si. No centro da sala há uma alavanca grande e óbvia.
 
-**Puzzle real, fiel ao método do próprio Hayek:** como ele defendia que o conhecimento está disperso e ninguém o vê inteiro, os óculos táticos do Gus só revelam, autômato por autômato, o que CADA UM quer e o que CADA UM oferece (nunca o quadro completo de uma vez). O jogador precisa circular entre os autômatos, anotar mentalmente (ou no diário) os pares complementares, e CONECTAR trocas voluntárias, autômato a autômato, sem nunca ver o sistema inteiro de cima. Só quando todas as trocas locais se encaixam a câmara se estabiliza sozinha e a passagem abre, sem que nenhum botão único tenha "decidido" nada. Ensina o princípio pela mesma via que o Hayek real usou pra defendê-lo: mostrando, na prática, que a solução centralizada falha e a solução distribuída funciona. Gate: cluster economia liberal/austríaca (recomendado meio-jogo, depois que o jogador já tiver ao menos uma carta de sinergia de outro cluster, pra sentir o contraste).
+**Puzzle:** o jogador precisa estabilizar a câmara para a passagem abrir. **A solução é área cifrada:** `docs/_secret/dungeons/mestre-hayek-camara-dos-automatos-solucao.md`. Gate: cluster economia liberal/austríaca (recomendado meio-jogo, depois que o jogador já tiver ao menos uma carta de sinergia de outro cluster, pra sentir o contraste).
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Hayek)
 
