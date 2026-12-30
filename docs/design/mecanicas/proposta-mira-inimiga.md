@@ -15,6 +15,10 @@
 > gravado, e o que a intenção mostra é exatamente o que acontece; firewall, provocação ou Gambito
 > usados depois de ver a intenção fazem o inimigo refazer a escolha na hora. A regra vive agora em
 > `combat.md` §13.2; o resto deste documento continua proposta onde não foi aprovado item a item.
+>
+> **Atualização de 30/12/2026 (`TODO.md` D158):** o líder decidiu que o inimigo que jura cumpre
+> sempre, e que as três cartas e jogadas de desvio funcionam contra ele enquanto o efeito dura
+> (§1, F7, e §3). Quem jura em cada luta ainda se aprova um a um.
 
 ---
 
@@ -89,7 +93,7 @@ puro (viraria ruído): é sorteio ponderado.
 | **F4** | **Defendendo / com Shield ativo** | ⏳ **em estudo** | a intuição diz "inimigo esperto não bate em parede", mas o líder recusou canonizar por intuição em 2026-08-01: *"não quero opinião, quero dados internos da nossa engine de luta"*. A pergunta real é **"é melhor derrubar a parede logo enquanto tenho força, ou deixar a parede para depois comigo já enfraquecido?"**, e o sinal deste fator (sobe ou desce) sai do estudo estatístico, ver `proposta-protocolo-simulacao-mira.md`. |
 | **F5** | **Provocação ativa (carta, §2)** | sobe muito | escolha deliberada do jogador. |
 | **F6** | **Firewall ativo (carta, §2)** | desce muito ou zera | escolha deliberada do jogador. |
-| **F7** | **Vendeta declarada (§3)** | sobe muito | contexto narrativo pré-batalha. |
+| **F7** | **Vendeta declarada (§3)** | trava no jurado, enquanto ele está de pé | contexto narrativo pré-batalha: quem jura cumpre (decisão do líder de 30/12/2026). |
 | **F8** | **Fraqueza elemental do alvo** | sobe | ✅ **aprovado 2026-08-01, só do Mini-boss para cima; o Elite fica de fora** (`proposta-economia-comedimento.md` §5, pergunta 4). Capanga bate meio no escuro; chefe mira a fraqueza. Cria progressão de esperteza e faz o chefe parecer chefe. |
 
 ### Estado das aprovações (2026-08-01)
@@ -102,7 +106,7 @@ puro (viraria ruído): é sorteio ponderado.
 | F4 defendendo | ⏳ **sinal indefinido, depende do estudo estatístico** |
 | F5 provocação | ✅ aprovado (§2.A) |
 | F6 firewall | ✅ aprovado (§2.B) |
-| F7 vendeta declarada | ✅ aprovado em conceito (§3); momentos e frases pendentes |
+| F7 vendeta declarada | ✅ aprovado, com a regra da jura (§3; decisões do líder de 30/12/2026); momentos e frases pendentes |
 | F8 fraqueza elemental | ✅ aprovado, do Mini-boss para cima |
 
 ### Diegese (Pillar 1: magia é software)
@@ -191,6 +195,18 @@ poupar! Espero que seus amigos te ajudem, mas meu alvo hoje é você."*
 O diálogo pré-batalha marca um alvo. A marca entra na batalha como o fator **F7** e o telegrafar
 **confirma na tela** que ele está cumprindo o que prometeu. É a combinação que resolve a queixa
 de origem: o jogador ouve a promessa, vê a intenção, e entende a IA sem precisar auditar código.
+
+**A regra da jura (decisões do líder de 30/12/2026):**
+
+- Ele declara antes da luta, com motivo, declaração e brecha (abaixo), e só contra quem está presente.
+- Todo golpe de alvo único vai em quem ele jurou, enquanto essa pessoa estiver de pé.
+- **Dá para desviar, enquanto o efeito dura** ("Sim, enquanto o efeito dura (Recomendado)"):
+  - **Firewall (§2.B):** tira o jurado da lista, e ele escolhe entre os outros.
+  - **Provocação (§2.A):** abre o sorteio entre o jurado e quem provoca, porque provocação não é trava.
+  - **Gambito que força a troca de alvo** (`combat.md` §12): tira o jurado só daquele golpe.
+- Acabou o efeito, ele volta ao jurado na intenção seguinte. É a brecha que ele mesmo anunciou.
+- Se o jurado cai, vale o sorteio comum; se levanta, a jura volta.
+- O Patch-Zero não jura (M6), e nenhum inimigo é jurado e trapaceiro na mesma luta (`combat.md` §13.3).
 
 ### Momentos propostos (aprovar um a um)
 

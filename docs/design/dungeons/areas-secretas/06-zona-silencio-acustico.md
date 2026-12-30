@@ -2,7 +2,7 @@
 
 > Tipo: **puzzle puro** (acústica/silêncio) · Áreas secretas: **3** · Nível: conceito (ver `_INDEX.md`).
 >
-> **Momento no jogo (decisão do líder de 26/12/2026, 14:01):** o jogador entra nesta dungeon em busca de uma peça do rádio.
+> **Momento no jogo (decisão do líder de 26/12/2026, 14:01):** o jogador entra nesta dungeon em busca de uma peça do rádio. A peça é a bobina de Ruhmkorff, e, como o rádio abre o Ato 2, esta primeira visita à Zona fica mais fácil que o resto da área (decisão do líder de 30/12/2026; `docs/design/mecanicas/radio-padre-landell.md` §6). As patrulhas mais fortes da Zona só chegam no arco da Linda, e os enigmas ficam iguais. A bobina está no fim da dungeon, como prêmio (decisões do líder de 30/12/2026).
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 6 (câmaras ressonantes; Matriz Ortodôntica
 > UHF/vibração). Sub-locais canônicos (`PLACES.md`): **Câmara do Equinócio Acústico**, **Praça Sem
@@ -78,7 +78,7 @@ vez de deixar um bilhete.
 
 ---
 
-**Última revisão:** 26/12/2026: momento no jogo, em busca de uma peça do rádio (decisão do líder de 26/12/2026, 14:01); no cabeçalho, a exceção da carta Gaiola de Faraday equipada e da
+**Última revisão:** 30/12/2026: a peça do rádio desta dungeon é a bobina, no fim dela, e a primeira visita fica mais fácil, porque as patrulhas mais fortes só chegam no arco da Linda, pela decisão do líder de 30/12/2026. Revisão anterior: 26/12/2026: momento no jogo, em busca de uma peça do rádio (decisão do líder de 26/12/2026, 14:01); no cabeçalho, a exceção da carta Gaiola de Faraday equipada e da
 fonte da interferência destruída, que devolvem o save e o mini-mapa, pelas decisões do líder de
 25/12/2026 sobre a interferência nas dungeons. Revisão anterior: 25/12/2026: interferência no
 cabeçalho, sem save nem mini-mapa lá dentro, pelas decisões do líder de 25/12/2026 sobre a

@@ -156,11 +156,12 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 - Polis-Vermelha em recuperação acelerada (foreshadow F113 totalmente contido).
 - Vilarejo do Pelicano Branco recupera 100% das sementes-relíquia.
 
-**Bonus epilogue (4 cenas adicionais):**
+**Bonus epilogue (5 cenas adicionais):**
 1. Vilarejo do Pelicano Branco em festival. Jaci com avó Mariana. Pena de pelicano branco (F101) recontextualizada. A Jaci, já com o cordão de 89 nós no pulso, dá o primeiro nó num cordão novo de cipó e o entrega à criança mais nova do vilarejo, contando a mesma história ("cada nó é um inverno"); a Mariana olha e não diz nada: a tradição passou de mão (F102).
 2. Bento em outra catedral, aberta ao público. Primeira lição de Asmódico a uma criança. Engrenagem-mestre de dentes em razão recorrente girando de fundo.
-3. Cauã + Linda fundando oficina mista nos Dutos Infernais (Subestação 7 reconvertida como hub seguro juvenil pós-jogo). Mara Bento ouve vinil Última Frequência reconstituído, com o pedaço que o Gus devolve, se ela lhe deu (eco F088).
+3. Cauã + Linda fundando oficina mista nos Dutos Infernais (Subestação 7 reconvertida como hub seguro juvenil pós-jogo).
 4. **Cena Beatriz Pólvora** (F128). Beatriz aos 17 (+1 ano timeskip) abre Escola de Asmódico aberta a não-membros da Ordem Recursiva, na Praça do Compilador da Periferia (escolha simbólica: tradição catedral encontra território cooperativo Era 2). Crianças da Periferia se inscrevem. O Padim Tércio Almagre passa, faz sinal de aprovação com a cabeça (não fala; se o Gus contou a traição, recuperou em parte da quebra moral pós-reveal Dante; se o Gus calou, o aceno é só um cumprimento). Bento aparece 1 segundo no fundo, segurando escudo-catedral, sorri pequeno. Duração 8-12 segundos sem diálogo. Tradição flexível continua viva, não dogma.
+5. Mara Bento ouve vinil Última Frequência reconstituído, com o pedaço que o Gus devolve, se ela lhe deu (eco F088). Última cena; a ordem das cenas é leitura da equipe.
 
 **F104 ainda toca em pulsação leve.** Patch-Zero **nunca** destruído (coerência Pillar 2). A ameaça persiste mesmo em Ouro. O sequel hook é canônico e universal.
 
@@ -300,7 +301,7 @@ Estimativas por perfil de player observado em playtests internos hipotéticos (c
 - Joga no ritmo mais longo dos quatro perfis. Decifra cripto-glifos. Completa sub-quests opcionais. Cruza documentos. Lê tudo. Conversa com NPCs ambient (Mateus Penkin, Almagre, Murch, Mara Bento, Mariana, Velhusto). Completa "Auditoria Cruzada" (F125) antes do climax.
 - **Knowledge total final:** 75% ou mais.
 - **Categorias plenas:** 5 no agrupamento operacional (Companions agregado, 2 eras, Sterling/PZ e Magia).
-- **Endings disponíveis:** Ouro destravado. Bonus epilogue 4 cenas. Sub-quests pós-jogo limpas.
+- **Endings disponíveis:** Ouro destravado. Bonus epilogue 5 cenas. Sub-quests pós-jogo limpas.
 - **Sentimento esperado:** "Eu vi como o mundo se compila. Sterling foi uma página, não a história inteira. A Selve respira. O Gus aprendeu."
 
 ### 7.4 Player que farma Bestiary sem ler

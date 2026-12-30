@@ -127,7 +127,7 @@ quase.
 sinal anômalo detectado em ▓▓▓▓▓▓▓.
 ```
 
-**Funcionamento mecânico:** entries piscam no Diário. Player precisa clicar em segundos pra ler antes de "expirarem" (efeito visual). Algumas re-aparecem; outras não. Diário registra "entries fantasma" numa subseção própria (Knowledge Progression: catalogar todas conta como bonus para ending Ouro).
+**Funcionamento mecânico:** entries piscam no Diário. Player precisa clicar em segundos pra ler antes de "expirarem" (efeito visual). Com o modo sem pressa ligado, elas esperam o jogador e só somem depois de lidas (decisão do líder de 30/12/2026). Algumas re-aparecem; outras não. Diário registra "entries fantasma" numa subseção própria (Knowledge Progression: catalogar todas conta como bonus para ending Ouro).
 
 ### Canal 2: Áudio ambient
 
@@ -148,6 +148,8 @@ Zonas infectadas têm, misturado ao soundscape diegético, um **ruído baixo que
 **Três encontros obrigatórios** trazem Patch-Zero **falando diretamente com Gus** via terminal projetado, espelho rachado, ou superfície reflexiva qualquer. O gatilho é a ordem, não o arco: o 1º encontro cai no primeiro arco que o jogador fizer entre Bento e Jaci, o 2º no outro, e o 3º na luta do Sterling na Cúpula, no fim da Rede Distribuída, logo antes do apagão.
 
 Não é cutscene linear. É **escolha interativa**. Patch-Zero oferece propostas; Gus pode aceitar, recusar, negociar.
+
+**O que ele propõe não merece confiança** (decisão do líder de 30/12/2026, "Pode; a regra vale só para a luta (Recomendado)"). A regra de que o Patch-Zero não promete nada vale só para a luta. Nas conversas ele propõe tréguas e acordos, há sempre um sinal antes que o jogador atento percebe, e o prejuízo de quem aceita dá para recuperar (`docs/design/pillars.md`, Pilar 1, "Quem pode mentir").
 
 **Exemplos de proposta (esquemáticos):**
 
@@ -296,7 +298,7 @@ em gusworld decidimos.
 
 - Subseção própria: "Anomalias registradas".
 - Conta para Knowledge Progression, na categoria Sterling/Patch-Zero; não há cota própria de anomalias para o Ouro, que segue a tabela de `diary/knowledge-gates.md` §4.
-- Algumas expiram se não lidas em segundos; jogador atento captura.
+- Algumas expiram se não lidas em segundos; jogador atento captura. Com o modo sem pressa ligado, esperam e só somem depois de lidas.
 
 ### Diálogo boss canal 3
 
@@ -427,4 +429,4 @@ verificar amanhã.
 
 ---
 
-**Última revisão:** 2026-12-25: aceitar a provocação ao Gus custa outra coisa, ainda a definir, e a Knowledge nunca cai, pela decisão do líder de 25/12/2026 sobre o conhecimento (Proposta 2); a provocação ao Gus vem num segundo momento do próprio arco Jaci, pela decisão do líder de 25/12/2026 sobre a provocação (Proposta 2); a trégua falsa e a janela aberta ganham um eco pequeno, sem ramo novo, pela decisão do líder de 25/12/2026 sobre as escolhas sem leitura (Propostas 1 e 3). Revisão anterior: 2026-12-24: a Knowledge abre as saídas da arena (leste sempre, norte com 50%, oeste com 75%), e a saída escolhida decide o final, com a selagem acompanhando, pelas decisões do líder de 24/12/2026; só a porcentagem abre as saídas, e o Ouro pede também o padrão, pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída (Resultado por saída). Revisão anterior: 2026-12-23: o Patch-Zero como quem restaurou o Sterling e a última luta do jogo, contra ele, na arena que vira floresta, pelas decisões de história do líder de 23/12/2026; e os canais 2 e 3 soam sem voz humana, com a fala em texto, o ruído que lembra sussurro e o toque de fala digital corrompido, pela decisão de som do líder de 23/12/2026; o ruído do canal 2 ganha par visual tão discreto quanto o som, pela decisão do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-30: o que ele propõe nas conversas não merece confiança (Canal 3), e as anotações que somem esperam o jogador no modo sem pressa (Canal 1), pela decisão do líder de 30/12/2026. Revisão anterior: 2026-12-25: aceitar a provocação ao Gus custa outra coisa, ainda a definir, e a Knowledge nunca cai, pela decisão do líder de 25/12/2026 sobre o conhecimento (Proposta 2); a provocação ao Gus vem num segundo momento do próprio arco Jaci, pela decisão do líder de 25/12/2026 sobre a provocação (Proposta 2); a trégua falsa e a janela aberta ganham um eco pequeno, sem ramo novo, pela decisão do líder de 25/12/2026 sobre as escolhas sem leitura (Propostas 1 e 3). Revisão anterior: 2026-12-24: a Knowledge abre as saídas da arena (leste sempre, norte com 50%, oeste com 75%), e a saída escolhida decide o final, com a selagem acompanhando, pelas decisões do líder de 24/12/2026; só a porcentagem abre as saídas, e o Ouro pede também o padrão, pela decisão do líder de 24/12/2026 sobre os finais e a trava de saída (Resultado por saída). Revisão anterior: 2026-12-23: o Patch-Zero como quem restaurou o Sterling e a última luta do jogo, contra ele, na arena que vira floresta, pelas decisões de história do líder de 23/12/2026; e os canais 2 e 3 soam sem voz humana, com a fala em texto, o ruído que lembra sussurro e o toque de fala digital corrompido, pela decisão de som do líder de 23/12/2026; o ruído do canal 2 ganha par visual tão discreto quanto o som, pela decisão do líder de 23/12/2026. Revisão anterior: 2026-05-15. Canônico. Atualizações exigem aprovação do criador supremo.

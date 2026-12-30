@@ -25,7 +25,7 @@
 > `docs/_secret/dungeons/pesquisa-profundidade-temperatura.md` (Kola real, gradiente geotérmico,
 > limite humano).
 >
-> **Cross-refs:** `docs/design/mundo-topologia.md` (orçamento de 21 dungeons),
+> **Cross-refs:** `docs/design/mundo-topologia.md` (orçamento das dungeons),
 > `docs/design/roster-analogos/15-john-dee.md` (a carta Espelho Negro, já pública),
 > `docs/design/mecanicas/cartas/dee.md` (implementação da carta), `docs/design/technomagik.md`
 > (metafísica de 3 camadas, alvo da propagação do `D30`), `docs/design/mecanicas/save-por-local.md`
@@ -63,14 +63,14 @@ que ele entra, mas o texto final de cada peça é responsabilidade do item corre
 
 ## 1. Identidade e orçamento
 
-**A Kola-SG3-12262 É a única dungeon orçada para a Selve Profunda.** `docs/design/mundo-topologia.md:65`
-já reservava, na tabela de distribuição de dungeons (13 no total, padrão numérico velado), **exatamente
-uma** dungeon para a Selve Profunda, rotulada "a dungeon final". Esta decisão (líder, 29/08/2026,
-registrada em `docs/_secret/dungeons/CAPTURA-BRUTA-kola-espelho-obsidiana.md`, secão "Decisões do
-líder, 29/08/2026, após a conferência de canon", item 1) preenche esse slot com a Kola-SG3-12262: não
-se cria dungeon nova, não se altera o total de dungeons (21, `mundo-topologia.md` §4), e a cerca do `mundo-topologia.md` fica intacta (triagem D66 de 22/12/2026, a ratificar).
+**A Kola-SG3-12262 é a dungeon principal da Selve Profunda.** `docs/design/mundo-topologia.md` §4
+reserva para a região, entre as 13 principais, uma dungeon, rotulada "a dungeon final". A decisão do
+líder de 29/08/2026 (registrada em `docs/_secret/dungeons/CAPTURA-BRUTA-kola-espelho-obsidiana.md`, secão
+"Decisões do líder, 29/08/2026, após a conferência de canon", item 1) preenche esse slot com a
+Kola-SG3-12262. A região tem também uma dungeon opcional do Ato 3, fora das 13 principais e fora da
+cadeia desta missão (decisão do líder de 30/12/2026; o detalhe está na área cifrada). A conta das dungeons está em `mundo-topologia.md` §4.
 
-O conceito já registrado em `docs/design/mundo-topologia.md:130` para essa dungeon única ("mista
+O conceito já registrado em `docs/design/mundo-topologia.md:130` para esta dungeon ("mista
 (clímax): culminante longa; gimmick = tudo junto (puzzle + labirinto + batalha)... rumo ao confronto
 final. O ápice") descreve exatamente a estrutura da Kola-SG3-12262 (secão 3 abaixo): dois retornos à
 caverna, dois puzzles de porta/fechadura, combate opcional no retorno, e o caminho aberto para as duas
@@ -84,8 +84,8 @@ este documento é edição pontual de outro arquivo, fora do escopo desta fatia 
 é uma estrutura **separada** desta, geograficamente no Núcleo Metropolitano, área para a qual
 `docs/design/mundo-topologia.md:55` orça **uma** dungeon, a própria `D27`, com uma segunda entrada
 pelos Dutos Infernais por uma porta de três estados (`docs/design/mundo-topologia.md:69`).
-Ela conta dentro do total de 21, na linha do Núcleo, e não toca o orçamento de 1 dungeon da
-Selve Profunda, que segue sendo a Kola-SG3-12262. A câmara do Faraday também está dentro
+Ela conta dentro do total de 21, na linha do Núcleo, e não toca a conta da Selve Profunda,
+cuja dungeon principal segue sendo a Kola-SG3-12262. A câmara do Faraday também está dentro
 do total de 21, no fim da primeira dungeon, a dos Dutos, e a Área faraday é a entrada dela
 (decisões do líder de 26/12/2026, 14:04 e 14:20; `docs/design/mundo-topologia.md` §2 e §4). O único precedente real de algo fora do cômputo
 das 21 é o repositório leve do mini-mapa que a filial da Montadora Confluência ganha
@@ -254,8 +254,8 @@ com a decisão de ending tomada em uma de três rotas (Bronze/Prata/Ouro; ver ta
 qualquer elemento desta dungeon. Nenhum dos dois documentos de apuração de 29/08/2026
 (captura-bruta ou conferência de canon) cita `08-selve-profunda.md` ou o Núcleo Kernbrot em
 nenhum momento — a conferência de canon checou orçamento de dungeons, geografia, personagens e
-cortes, mas não cruzou com o clímax já canonizado desta mesma área. `mundo-topologia.md:65` (triagem D66 de 22/12/2026, a ratificar) orça
-exatamente **uma** dungeon para a Selve Profunda, e este documento a preenche com a Kola-SG3-12262;
+cortes, mas não cruzou com o clímax já canonizado desta mesma área. `mundo-topologia.md:67` (triagem D66 de 22/12/2026, a ratificar) orça
+**uma** dungeon principal para a Selve Profunda, e este documento a preenche com a Kola-SG3-12262;
 `08-selve-profunda.md` registra, como canon fechado desde maio, um clímax diferente, na mesma área,
 com outro elenco e outro mecanismo.
 
@@ -271,8 +271,8 @@ Kernbrot **não conta contra o total de dungeons** (21, `docs/design/mundo-topol
 documento) e que agora tem critério explícito e um segundo membro (secão 4.2 daquele documento): o
 jogador vive um evento central, o ritual, não navega uma sequência de salas com desafios em série,
 como uma dungeon exige; os finais se escolhem na arena da Cúpula Sterling, depois da última luta
-(decisão do líder de 23/12/2026). O orçamento de 1 dungeon para a Selve Profunda
-(a Kola-SG3-12262) fica intacto, e o total de 21 não muda.
+(decisão do líder de 23/12/2026). O ritual não muda a conta de dungeons da Selve
+Profunda nem o total de 21.
 
 **A dungeon de 8 níveis do Vance (`D27`, secão 1) não usa esta saída:** é dungeon de exploração de
 verdade (level design sala-a-sala), não cena de clímax, e por isso fica fora da secão 4.2 de

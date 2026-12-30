@@ -5,7 +5,8 @@
 `GODS_LAWS.md`: economia de crédito muda quando preço, fonte e sumidouro mudam; comida muda
 quando o catálogo e o craft mudam. As duas viviam juntas em `economia.md` só porque foi ali que a
 conversa começou, não porque compartilham razão de mudar.
-**Escopo:** doze comidas, oito ingredientes de craft, a
+**Escopo:** vinte e uma comidas (doze de 2026-07-17 e 2026-08-25, nove de 2026-12-30), oito
+ingredientes de craft, a
 cozinha do apartamento Vance como local de craft (caderneta de Gargi Vance, `in-world-docs.md`
 Documento 19), e as duas decisões novas de 25/08/2026 sobre como cozinhar se amarra a essa
 caderneta.
@@ -27,16 +28,20 @@ partir de duas destas comidas continua em
 > pelo líder no mesmo dia, por ditado direto**, de quatro
 > para **doze comidas** mais **oito ingredientes de
 > craft** (ditado preservado em `DITADO-COMIDAS.md`,
-> scratchpad de trabalho).
+> scratchpad de trabalho). Em 2026-12-30 o líder escolheu
+> mais nove, uma a uma, e o catálogo passou a
+> **vinte e uma comidas**.
 
-### 5.5.1 Comidas (12)
+### 5.5.1 Comidas (21)
 
-Doze consumíveis. Todos os doze têm efeito fechado pelo líder ao fim desta rodada (2026-08-25:
-pizza de atum e macarrão ao molho pesto, as duas últimas, fecharam agora, ver §5.5.1e e §5.5.1f).
-A única nuance que resta é o item 6 (tirinhas de frango): a CATEGORIA do buff ("buff ofensivo
-temporário") está fechada, só a estatística exata (Ataque ou Força) não foi escolhida; por isso
-não carrega marcador de pendência, é uma escolha binária dentro de efeito já fechado, não um
-efeito em aberto (GW-11: quem decide é o líder, não o agente).
+Vinte e um consumíveis, todos com efeito fechado pelo líder: os doze primeiros em 2026-07-17 e
+2026-08-25, e os nove das linhas 13 a 21 em 2026-12-30. O que falta decidir nas nove está no
+§5.5.1g.
+
+Nos doze primeiros, a única nuance que resta é o item 6 (tirinhas de frango): a CATEGORIA do buff
+("buff ofensivo temporário") está fechada, só a estatística exata (Ataque ou Força) não foi
+escolhida; por isso não carrega marcador de pendência, é uma escolha binária dentro de efeito já
+fechado, não um efeito em aberto (GW-11: quem decide é o líder, não o agente).
 
 | # | Item | Efeito | Craft / refino | Decisão |
 |---|---|---|---|---|
@@ -52,6 +57,15 @@ efeito em aberto (GW-11: quem decide é o líder, não o agente).
 | 10 | **Pão de alho** | **escudo temporário**: absorve dano antes de o HP cair (ver amarra §5.5.1d) | nome e composição óbvia citam **Alho** e **Manteiga** (§5.5.2) | líder, 2026-08-25 |
 | 11 | Pizza de atum | **buff pequeno em toda a party, dura até o próximo descanso** (ver amarra §5.5.1e) | nome e composição óbvia citam **Atum em lata** e **Orégano** (§5.5.2) | líder, 2026-08-25 |
 | 12 | Macarrão ao molho pesto | **limpa veneno e corrosão, especificamente** (ver amarra §5.5.1f; par com macarrão ao alho e óleo) | nenhuma ligação óbvia (pesto tradicional leva parmesão, mas o NOME do item não cita o ingrediente, não presumido aqui) | líder, 2026-08-25 |
+| 13 | **Cuscuz de milho** | **cura aos poucos, por 3 rodadas** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
+| 14 | **Batata assada com ervas** | **aumenta a defesa por 3 rodadas** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
+| 15 | **Sopa de três raízes doces** | **cura leve em uma pessoa e tira a lentidão** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
+| 16 | **Refresco de hortelã com limão** | **aumenta a velocidade por 3 rodadas** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
+| 17 | **Mingau doce** | **cura leve, e dá para comer duas vezes** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
+| 18 | **Patê de atum com cenoura** | **aumenta a precisão por 3 rodadas** (ver §5.5.1g) | nome cita **Atum em lata** (§5.5.2) | líder, 2026-12-30 |
+| 19 | **Salada de frutas** | **recupera o fôlego do grupo todo** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
+| 20 | **Salada de maçã com passas** | **comida antes da luta, faz agir primeiro na próxima** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
+| 21 | **Pipoca de panela** | **só fora da luta: o barulho atrai a patrulha** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
 
 #### 5.5.1a Churrasco: amarra de preço (`economy-designer`)
 
@@ -66,7 +80,7 @@ balanceamento; esta seção só fixa que a escala existe.
 restrição de transporte. O relatório anterior levantava que ele não caberia numa mochila
 (sugerindo virar bônus de descanso em vez de consumível). O líder corrigiu isso, verbatim:
 "Churrasco é apenas um pedaço de carne, não precisa estar no espeto para transporte."
-Churrasco entra no inventário como qualquer um dos outros onze itens desta lista, sem
+Churrasco entra no inventário como qualquer outro item desta lista, sem
 nenhuma mecânica de porte ou de preparo prévio.
 
 #### 5.5.1b Pastilha de menta: amarra de escopo (`economy-designer`)
@@ -145,6 +159,54 @@ ingrediente e craft daquela poção, o mesmo risco de dominância que o §5.5.1c
 óleo, agora incidindo sobre o par pesto/P2 em vez de alho e óleo/P2. O `economy-designer` calibra
 o número (magnitude, se dispensa 1 ou os 2 efeitos de uma vez) dentro deste teto, não fora dele.
 
+#### 5.5.1g As nove comidas novas: onde cada efeito encosta e o que falta
+
+O líder escolheu as nove uma a uma e aprovou os efeitos em 30/12/2026: "Valem as quatro
+(Recomendado)" para as do vilarejo (linhas 13 a 16), "Valem as quatro (Recomendado)" para as da
+merenda (linhas 17 a 20) e "O barulho atrai os guardas (Recomendado)" para a pipoca. A receita de
+verdade das oito primeiras está em `docs/narrative/biblioteca-cintilante.md` §8.
+
+**Onde o efeito encosta no que já existe** (leitura do `narrative-designer`, a conferir com o
+`lead-game-designer`):
+
+| Comida | Encosta em | O que falta decidir |
+|---|---|---|
+| Cuscuz de milho | `Regen` (`combat.md` §9) | quanto cura de cada vez |
+| Batata assada com ervas | em nada ainda: a lista de status tem o `Break`, que baixa a defesa, e nenhum que suba | se nasce um status novo, e quanto a defesa sobe |
+| Sopa de três raízes doces | cura, e retirada do `Slow` (`combat.md` §9) | quanto cura |
+| Refresco de hortelã com limão | `Haste` (`combat.md` §9) | quanto a velocidade sobe |
+| Mingau doce | cura, em duas porções do mesmo item | quanto cura cada porção |
+| Patê de atum com cenoura | em nada ainda: precisão não é um atributo do jogo | o que ela melhora: a chance de falha, que começa em 5% e some com 5 abates do mesmo inimigo, ou a variação do dano (`combat.md` §11) |
+| Salada de frutas | fôlego do corpo (§5.5.3), que hoje só o Gus tem (`stamina.md`) | o que "o grupo todo" recupera |
+| Salada de maçã com passas | o instante inicial do relógio de ação (`combat.md` §3 e §4) | quem age primeiro: o grupo todo ou só quem comeu |
+| Pipoca de panela | a patrulha no mapa (`core-loop-exploracao.md` §4) | de que distância ela ouve, e por quanto tempo procura |
+
+**O que já se tira da decisão:**
+
+- **As 3 rodadas** são a palavra do líder, e rodada tem definição dele: a volta completa de todos
+  (`combat.md` §4.2, 05/09/2026). Os status contam a duração de outro jeito, em turnos de quem os
+  tem (`combat.md` §9). Até ele confirmar, vale a palavra dele, rodada (item 5 abaixo).
+- **O mingau** é um item só, com duas porções, como o pote do conto que não acaba.
+- **A salada de maçã** se come fora da luta, e o efeito espera a próxima. Não é a vantagem por Scan,
+  que continua proibida (`core-loop-exploracao.md` §10, DA-2).
+- **A pipoca** só se come fora da luta.
+
+**Pendente do líder:**
+
+1. **Todos os números:** quanto cura, quanto sobe, quanto custa e onde se compra. O
+   `economy-designer` propõe, passando cada um pela régua do comedimento (`economia.md` §0.1).
+2. **Os ingredientes.** A lista de oito (§5.5.2) só cobre o atum. Falta dizer se entram ingredientes
+   novos ou se estas comidas se fazem sem eles.
+3. **Como as oito receitas dos livros chegam à caderneta.** Ler o livro não ensina o prato ao Gus:
+   isso só acontece na caderneta da mãe, como diz o §5.5.6 (decisão do líder de 30/12/2026, sobre o
+   livro 5 da Biblioteca). Falta dizer como e quando a página entra. Proposta do agente: ele leva a
+   receita para casa, e a Gargi a copia; assim, toda receita continua com a letra dela.
+4. **A pipoca dentro do quebra-cabeça da patrulha** (`puzzle-gambito.md`). Proposta do agente: ali
+   ela não funciona, porque mudaria o caminho do guarda, que é o próprio enigma.
+5. **Como se contam as 3 rodadas** do cuscuz, da batata, do refresco e do patê: pela volta completa
+   de todos (`combat.md` §4.2) ou pelos turnos de quem comeu, como os outros efeitos da luta
+   (`combat.md` §9).
+
 ### 5.5.2 Ingredientes de craft (8)
 
 Catálogo à parte, ditado no mesmo dia. São insumos de craft, não consumíveis de cura (não
@@ -161,9 +223,9 @@ decididos**: ver §5.5.2c e "Não decidido" ao fim de cada subseção.
 | Alho | **Cozinhar** | loja/conhecimento/exploração (§5.5.2a) | Macarrão ao alho e óleo; Pão de alho | líder, 2026-08-25 (papel cozinhar); ver nota abaixo sobre 2º papel |
 | Manteiga | **Cozinhar** | loja/conhecimento/exploração (§5.5.2a) | Pão de alho | líder, 2026-08-25 |
 | Páprica | **Temperar** | loja/conhecimento/exploração (§5.5.2a) | nenhuma ligação óbvia | líder, 2026-08-25 |
-| Atum em lata | **Cozinhar** | loja/conhecimento/exploração (§5.5.2a) | Pizza de atum | líder, 2026-08-25 |
-| Tempero composto seco (cebola, alho, salsa) | **Temperar** | loja/conhecimento/exploração (§5.5.2a) | nenhuma das doze comidas cita o tempero composto pelo nome (evidência vem do próprio nome do ingrediente) | líder, 2026-08-25 |
-| Camarões sem casca | **EM ABERTO** | loja/conhecimento/exploração (§5.5.2a) | nenhuma das doze comidas cita camarão | papel não decidido; origem líder, 2026-08-25 |
+| Atum em lata | **Cozinhar** | loja/conhecimento/exploração (§5.5.2a) | Pizza de atum; Patê de atum com cenoura | líder, 2026-08-25 |
+| Tempero composto seco (cebola, alho, salsa) | **Temperar** | loja/conhecimento/exploração (§5.5.2a) | nenhuma das vinte e uma comidas cita o tempero composto pelo nome (evidência vem do próprio nome do ingrediente) | líder, 2026-08-25 |
+| Camarões sem casca | **EM ABERTO** | loja/conhecimento/exploração (§5.5.2a) | nenhuma das vinte e uma comidas cita camarão | papel não decidido; origem líder, 2026-08-25 |
 
 #### 5.5.2a Origem dos oito (decisão do líder, 2026-08-25)
 
@@ -203,30 +265,31 @@ falam. Onde não é evidente, o papel fica **EM ABERTO**, não distribuído por 
 - **Cozinhar** (vira comida, base/fundação do prato, não aditivo de prato pronto): **Alho**
   (Macarrão ao alho e óleo: o prato É alho refogado no óleo. Pão de alho: alho+manteiga viram
   estrutura do pão assado), **Manteiga** (Pão de alho, funde e vira estrutura do pão), **Atum em
-  lata** (Pizza de atum, é a proteína que dá identidade ao prato, não algo polvilhado por cima).
+  lata** (Pizza de atum e patê de atum com cenoura, é a proteína que dá identidade aos dois pratos,
+  não algo polvilhado por cima).
 - **Temperar** (não cria prato, melhora um que já existe): **Orégano** e **Páprica**. Nenhuma das
-  doze comidas cita a páprica pelo nome, e o orégano só aparece ligado à Pizza de atum; a evidência
+  vinte e uma comidas cita a páprica pelo nome, e o orégano só aparece ligado à Pizza de atum; a evidência
   aqui não é nome de prato, é a natureza do próprio ingrediente: as duas são especiarias clássicas,
   sempre usadas em pequena quantidade pra realçar sabor de um prato já pronto, nunca como
   base/corpo dele (diferente do Alho, que É a base do prato nas duas citações que tem). **Tempero
   composto seco (cebola, alho, salsa)**: mesma lógica de evidência-pelo-nome-do-ingrediente, mais
-  direta ainda. Nenhuma das doze comidas o cita pelo nome, mas o PRÓPRIO NOME do ingrediente já
+  direta ainda. Nenhuma das vinte e uma comidas o cita pelo nome, mas o PRÓPRIO NOME do ingrediente já
   declara a natureza ("Tempero composto").
 - **Insumo técnico** (vai para craft de bateria): **nenhum dos oito.** Essa família já está
   representada no catálogo por **suco puro de limão** e **água destilada**, refinados das comidas
   #3 e #4 (`cartas-hardware-pirataria-energia.md` §5), que não fazem parte deste catálogo de oito.
   Não forçado aqui por não haver evidência.
-- **EM ABERTO** (nome não diz): **Queijo parmesão ralado**. Nenhuma das doze comidas o cita pelo
+- **EM ABERTO** (nome não diz): **Queijo parmesão ralado**. Nenhuma das vinte e uma comidas o cita pelo
   nome (nem a #12, Macarrão ao molho pesto: pesto tradicional leva parmesão, mas o NOME do prato
   não cita o ingrediente, e o §5.5.1 já registrou "não presumido aqui"; a mesma cautela se aplica
   de novo, agora ao papel). Natureza (queijo ralado) não decide sozinha entre temperar e cozinhar.
-  **Camarões sem casca**: nenhuma das doze comidas cita camarão pelo nome; natureza (proteína) não
+  **Camarões sem casca**: nenhuma das vinte e uma comidas cita camarão pelo nome; natureza (proteína) não
   decide sozinha entre cozinhar e insumo técnico.
 
 **Alho: papel duplo sinalizado, não confirmado.** Alho está confirmado como **Cozinhar** por
 citação de nome em dois pratos, nos dois como base do prato, nunca como tempero de prato pronto. A
 convenção culinária brasileira comum trata alho como base de "tempero" (refogado de alho e cebola),
-mas essa é convenção cultural geral, não evidência textual deste corpus: nenhuma das doze comidas
+mas essa é convenção cultural geral, não evidência textual deste corpus: nenhuma das vinte e uma comidas
 usa alho no sentido de "tempera um prato já pronto". Fica sinalizado, não decidido: se o líder
 quiser um segundo papel pro alho (temperar, além de cozinhar), é decisão dele, não inferência deste
 documento.
@@ -257,10 +320,10 @@ Os dois recursos seguem distintos, como já eram:
 
 1. **Fôlego do corpo** (`core::player::WindedTimer`, `stamina.md`) — a inércia da respiração
    ofegante do Gus no overworld, agora com fonte de recuperação por item (água com gás, sanduíche
-   de queijo).
+   de queijo e salada de frutas, esta com o alcance no grupo ainda a decidir, §5.5.1g).
 2. **Energia de ação (AP)** de combate — usada pela Bio-Ampola (`economia.md` §4) e pelo custo de
    troca de bateria em batalha (`cartas-hardware-pirataria-energia.md` §5, "In-battle (arena)").
-   **Nenhuma** das doze comidas restaura AP; se o líder quiser um item de cura que reponha AP, é
+   **Nenhuma** das vinte e uma comidas restaura AP; se o líder quiser um item de cura que reponha AP, é
    decisão nova, não coberta por este ditado.
 
 Números finais (magnitude de cura, quantidade de debuff limpo, valor de fôlego restaurado, preço,
@@ -270,7 +333,7 @@ para Bio-Ampola (`economia.md` §4) e Life Ampola (`economia.md` §5): nenhum de
 **O refino e o destino do que sai das comidas 3 e 4 são canon de carta, não de crédito, e vivem em
 `cartas-hardware-pirataria-energia.md` §5** ("Bateria de baixa qualidade craftada"), porque o
 consumo final é energia de carta, o mesmo domínio que já governa bateria, pirataria e RSB. Este
-documento é o dono do CATÁLOGO das doze comidas, dos oito ingredientes de craft e da curva de
+documento é o dono do CATÁLOGO das vinte e uma comidas, dos oito ingredientes de craft e da curva de
 crédito deles; o outro é o dono do que acontece quando suco de limão e água com gás viram insumo
 de hardware, inclusive o trade-off entre consumir agora e guardar para refinar, e agora também da
 herança de risco da bateria craftada (mesma subseção).
@@ -339,7 +402,7 @@ craft de prato. Depois dos 3 retornos, os dois destravam no mesmo instante, pelo
 save. Não há uma segunda contagem, um segundo Knowledge gate, nem uma segunda condição narrativa
 específica para o craft de comida em si.
 
-**Não decidido:** se, depois da trava geral destravar, cada COMIDA individual (das doze do §5.5.1)
+**Não decidido:** se, depois da trava geral destravar, cada COMIDA individual (das vinte e uma do §5.5.1)
 tem seu próprio requisito de desbloqueio (ver §5.5.6, que nomeia isso como lacuna própria, porque
 depende de como a caderneta distribui as receitas, não de quando a interação abre).
 
@@ -359,37 +422,37 @@ silencioso para o Pyotor: a "Função" do documento registra que os bilhetes "hu
 (presente em ausência via cartas raras)" sem precisar de uma fala explicando o vazio que ele
 deixa. A decisão de hoje estende a MESMA técnica (presença por artefato, não por exposição) ao
 lado da Gargi: cada página de receita nova é, para ela, o que cada bilhete já era para o Pyotor.
-Repetir a ação de cozinhar, a cada prato novo do catálogo de doze, é repetir o contato com a
+Repetir a ação de cozinhar, a cada prato novo da caderneta, é repetir o contato com a
 letra da mãe, de novo e de novo, ao longo do jogo inteiro, não uma única vez num flashback.
 
 **O que este documento NÃO inventa (GW-11: decisão é do líder, não do agente):**
 
 - **Nenhum conteúdo de receita.** O Documento 19 mostra três receitas de exemplo (Pão-de-bit com
-  canela, Café-de-neurônio, Caldo-de-folha-fractal) e nenhuma delas é uma das doze comidas deste
-  catálogo (§5.5.1). Não presumido aqui que as doze comidas SÃO essas três, nem que substituem
-  elas: é uma lacuna, ver abaixo.
+  canela, Café-de-neurônio, Caldo-de-folha-fractal) e nenhuma delas é uma das vinte e uma comidas
+  deste catálogo (§5.5.1). Não presumido aqui que alguma das comidas SEJA uma dessas três, nem que
+  as substitua: é uma lacuna, ver abaixo.
 - **Nenhum bilhete novo do Pyotor.** Os quatro bilhetes já são canon fechado do Documento 19,
   datados (-7, -4, -2, -0.5) e com conteúdo próprio; este documento não acrescenta um quinto nem
   reescreve os quatro existentes.
 - **Nenhuma contagem de páginas por comida, nem ordem de aprendizado.** A caderneta tem ~50
-  páginas no total (Documento 19); quantas dessas páginas mapeiam para as doze comidas, se é uma
+  páginas no total (Documento 19); quantas dessas páginas mapeiam para as comidas do catálogo, se é uma
   página por comida ou mais, e em que ordem elas se tornam legíveis (pela ordem da tabela §5.5.1,
   por narrativa, por Knowledge, livre) não está decidido em canon nenhum.
 
 **Lacunas nomeadas, para o líder decidir quando quiser (não preenchidas aqui):**
 
-1. Qual das doze comidas corresponde a qual página/receita da caderneta, se a correspondência é
+1. Qual das vinte e uma comidas corresponde a qual página/receita da caderneta, se a correspondência é
    1-para-1, ou se algumas comidas não têm página própria (aprendidas de outro jeito) e outras
-   páginas da caderneta não correspondem a nenhuma das doze (só lore, sem craft).
+   páginas da caderneta não correspondem a nenhuma comida (só lore, sem craft).
 2. Quantas páginas por receita, e se isso varia por prato.
-3. A ordem em que as doze são desbloqueadas: linear pela ordem da tabela §5.5.1, por escolha livre
+3. A ordem em que as comidas são desbloqueadas: linear pela ordem da tabela §5.5.1, por escolha livre
    do jogador, ou amarrada a outro marco narrativo.
 4. Se os quatro bilhetes do Pyotor interferem no ritmo de aprendizado: o Documento 19 já descreve
    um bilhete encartado "no meio do caderno, receita interrompida pela metade": se isso significa
    que uma receita específica fica mecanicamente bloqueada até certo ponto da história por causa
    do bilhete, ou se é só ambientação de texto sem efeito de craft, não foi perguntado ao líder.
 5. Se, além da trava geral de três retornos (§5.5.5), cada receita individual tem um segundo gate
-   de Knowledge próprio, ou se todas as doze ficam disponíveis de uma vez assim que a trava geral
+   de Knowledge próprio, ou se todas ficam disponíveis de uma vez assim que a trava geral
    abre.
 
 **Quem cruza o quê:** o mapeamento página↔receita, se e quando o líder decidir, cruza
@@ -399,7 +462,13 @@ não inventa efeito mecânico de prato, mecânica não inventa conteúdo de pág
 
 ---
 
-**Última revisão:** 2026-08-25, extração de `economia.md` §5.5 (GW-33: comida e economia de
+**Última revisão:** 2026-12-30: as 3 rodadas das comidas novas seguem a definição de rodada do líder
+(`combat.md` §4.2), e a forma de contar vai a ele (§5.5.1g, item 5). Revisão anterior: 2026-12-30: ler
+a receita num livro não ensina o prato ao Gus (§5.5.1g, item 3),
+pela resposta do líder sobre o livro 5 da Biblioteca. Revisão anterior: 2026-12-30: nove comidas novas
+com efeito aprovado (linhas 13 a 21 e §5.5.1g), e
+o catálogo passa a vinte e uma, pela quinta leva de decisões do líder de 30/12/2026 (`TODO.md`, item
+D169). Revisão anterior: 2026-08-25, extração de `economia.md` §5.5 (GW-33: comida e economia de
 crédito mudam por razão diferente), mais as duas decisões novas da mesma rodada: cozinhar herda a
 trava de três retornos da caderneta (§5.5.5) e a caderneta entra na mecânica, cada receita nova
 sendo uma página escrita à mão pela mãe (§5.5.6). Nenhum número novo introduzido nesta revisão.

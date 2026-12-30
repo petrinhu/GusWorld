@@ -6326,7 +6326,7 @@ O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. Entre aspas
 - **`docs/design/mecanicas/cronovisor.md` §12:** fecham as pontas 1, 2, 3, 4 e 6. A 3 fecha porque a pergunta avisava que as vielas já guardam uma peça do rádio.
 - **`docs/design/mecanicas/mini-mapa.md` §8, item 10:** o Módulo de Rastro não se vende.
 
-**Segue em aberto, com o líder:** os nomes dos adultos da arena, e se o Pyotor ainda aparece na Cúpula; quem tem rotina na cidade; os nós e os dois enigmas do capítulo da escola; se a Inácia cobra ou pede missão; a cena do adaptador Pythia (CJ-AB33); a cena e a fala do reencontro com o Faraday; por quanto tempo o caminhão do Dante muda de hora, e o que ele comenta; o momento em que o jogador vê os outros nomes da família de placas; o nome técnico de Lente, Antena, Co-processador e Amplificador; a lista de cenas do Cronovisor; e, caso a caso, a razão de cada chefe pulado continuar ali e o segundo caminho do que a história deixa para trás.
+**Segue em aberto, com o líder:** os nomes dos adultos da arena, e se o Pyotor ainda aparece na Cúpula; quem tem rotina na cidade; os nós e os dois enigmas do capítulo da escola; se a Inácia cobra ou pede missão; a cena do adaptador Pythia (CJ-AB33); a cena e a fala do reencontro com o Faraday; o que o Dante comenta depois de ver o jogador espionando; o momento em que o jogador vê os outros nomes da família de placas; o nome técnico de Lente, Antena, Co-processador e Amplificador; a lista de cenas do Cronovisor; e, caso a caso, a razão de cada chefe pulado continuar ali e o segundo caminho do que a história deixa para trás.
 
 **Da primeira entrada de 30/12/2026:** as cinco partes do dia já estão em `missoes-cronometradas.md`. Falta aplicar as 21 conversas do grupo.
 
@@ -6355,9 +6355,239 @@ O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. Entre aspas
 **O que isto muda em decisões anteriores:**
 
 - **CJ-CO16 de `docs/narrative/caminho-do-jogador.md`:** fechada. A visita discreta do Pyotor (25/12/2026, 06:39) e a resposta sobre os adultos (30/12/2026) valem juntas.
-- **Quantas dungeons principais:** são 13, e não 14, como dizem uma entrada de 25/12/2026 ("Desafio extra") e uma de 30/12/2026 ("As conversas do grupo"). O 13 vem da decisão de 26/12/2026, 14:04, que juntou a câmara do Faraday à primeira dungeon. São 21 dungeons ao todo: 13 principais, 7 extras e 1 do Novo Jogo+; a dungeon nova da Biblioteca ainda não entra nessa conta. As conversas do grupo também são 21, por outra conta, a da decisão 17 da revisão do ciclo de jogo: uma depois de cada uma das 13 dungeons principais, uma no fim de cada um dos seis arcos, uma quando o rádio liga e uma na última preparação.
+- **Quantas dungeons principais:** são 13, e não 14, como dizem uma entrada de 25/12/2026 ("Desafio extra") e uma de 30/12/2026 ("As conversas do grupo"). O 13 vem da decisão de 26/12/2026, 14:04, que juntou a câmara do Faraday à primeira dungeon. A conta do total de dungeons está na quinta leva, abaixo. As conversas do grupo também são 21, por outra conta, a da decisão 17 da revisão do ciclo de jogo: uma depois de cada uma das 13 dungeons principais, uma no fim de cada um dos seis arcos, uma quando o rádio liga e uma na última preparação.
 - **Soluções de enigma só na área cifrada (30/12/2026):** saíram dos textos públicos as pistas que ainda entregavam resposta, e o original está em `docs/_secret/dungeons/`.
 
 **Segue em aberto, com o líder:** como fica a conta das conversas do grupo com as duas dungeons dos Ferrovelhos, que dividem uma conversa só pela primeira entrada de 30/12/2026, quando a decisão 17 conta uma por dungeon principal; o ponto exato da volta ao reduto do Dante (CJ-AB34); o roteiro e as falas dessa volta, da escolha do arco do Cauã, da cena dos robôs "Mãos" e da cena do Pyotor na Cúpula (GW-43); e os nomes dos adultos da arena (CJ-AB26).
 
 **Onde se aplica:** `mundo-topologia.md`, `orcamento-de-conteudo.md`, `gdd.md`, `pillars.md`, `levels/folha-distritos-inferiores.md`, `levels/folha-dutos-infernais.md`, `mecanicas/proposta-economia-comedimento.md`, `dungeons/kola-sg3-12262-espelho-obsidiana.md`, `dungeons/subsolo-vance-disco-de-ouro.md` e `dungeons/areas-secretas/03-mirage-festival.md`, em `docs/design/`; `arco-principal.md`, `caminho-do-jogador.md`, `misterios.md`, `foreshadowing.md`, `INCOHERENCES.md`, `characters/caua-volt.md`, `characters/dante-grid.md`, `characters/bfp/respostas/patch-zero-respostas.md`, `diary/foreshadow-links.md`, `deep/settings/07-silencio.md` e, em `environments/`, `02-selve-sombria.md`, `05-setor-mirage.md`, `07-zona-do-silencio.md` e `08-selve-profunda.md`, em `docs/narrative/`; e a área cifrada.
+
+## 2026-12-30, hora do registro não medida, quinta leva: a Biblioteca, os contos antigos, as comidas novas, a trava dos pais, a classificação 16 e a conta das dungeons
+
+O líder respondeu a perguntas por `AskUserQuestion` e por mensagens, em 30/12/2026. Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz. Parte das respostas toca conteúdo cifrado, e aqui entra só o que pode ser público.
+
+**Biblioteca Cintilante**
+
+- **Como os livros se dividem pelos três andares:** "Do conhecido ao secreto (Recomendado)".
+- **Livros 1 a 21, do primeiro andar:** "aceito todos, mas quero decidir os detalhes de cada um".
+- **Livros 22 a 34, do segundo e do terceiro andar:** "Valem os 13 (Recomendado)".
+- **O texto dos livros:** "O conteúdo de todos os livros será feito aqui depois, com detalhes. Depois vão para os livros do jogo, no outro projeto, integralmente, como apêndices."
+- **Outros pontos da Biblioteca:** respondidos. O detalhe está na área cifrada, em `docs/_secret/livros.md`.
+
+**Os livros do primeiro andar, um por um, no mesmo dia, mais tarde**
+
+Os 21 têm os detalhes decididos, e falta escrever os textos. O que cada opção propunha está em `docs/narrative/biblioteca-cintilante.md` §4.1.
+
+- **1, Regimento da Sala de Consulta:** "Assina só "A Zeladoria" (Recomendado)".
+- **2, Livro de Visitas:** o jogador lê e também pode assinar, com o nome do Gus, a data e um recado só. "1+2. Ele coloca somente um recado. "Estive aqui hoje. Achei intesserante" [com a palavra alterada de propósito, Gus gosta de fazer isso de vez em quando]."
+- **3, Almanaque da Contagem:** a folha seguinte está em branco, com palpites de leitores à margem, todos errados. "Folha em branco com anotações de leitores".
+- **4, Contos da Beira da Selve:** "Os três contos (Recomendado)".
+- **5, Cozinha de Raiz:** um recado curto junto de cada prato. "opcao um, com disclaimer que as receitas sao reais para o jogador fazer em casa se qusier experimentar".
+- **6, Guia de Bichos da Selve; 7, Anais da Praça; 8, A Outra Crônica; e 11, Herbário da Trilha:** a mesma resposta para cada um. "Vale assim (Recomendado)".
+- **9, O Relojoeiro de Duas Faces, a página que falta:** "Nunca aparece (Recomendado)".
+- **10, Cancioneiro das Praças, quantas canções completas:** "Três, uma de cada tipo (Recomendado)".
+- **13, Guia dos Ofícios da Cidade, a oficina com o sobrenome Vance:** "Entra, sem comentário (Recomendado)".
+- **14, Guia da Cidade, edição antiga:** "Mapa desenhado, sem marca nenhuma (Recomendado)".
+- **15, Merenda sem Fogo:** "Ela fala direto com as crianças (Recomendado)".
+- **16, O Livro do Remendo:** "Três consertos de verdade (Recomendado)".
+- **17, Vocabulário da Beira da Selve:** "Palavras dos vilarejos e um pouco de Sylvarim (Recomendado)".
+- **18 e 19:** decididos junto com os contos, abaixo.
+- **20, Atlas das Trilhas Antigas:** "Copia à mão no mapa dele (Recomendado)".
+- **21, A Casa das Vinte e Uma Famílias:** "21 páginas curtas (Recomendado)".
+- **Por que a Lia, mãe da Jaci, resistiu mais tempo no surto:** respondido. O motivo está na área cifrada, em `docs/_secret/misterios.md`. **Onde o jogador lê:** na última página do diário dela, a 156, com a permissão da Jaci. "No diário da própria Lia (Recomendado)". Com isso, o livro **12, Antídotos de Respiro**, fica só com fórmulas e casos atendidos, com número e sem nome.
+
+**Contos antigos, na Biblioteca**
+
+- **Quem lê o quê:** depende da trava dos pais. "1+2 a depender da trava dos pais nas configuracoes" (1 são os originais menos cruéis, em tradução nossa; 2, os originais sem filtro).
+- **Os contos fortes, sem autorização:** "abrem na versao leve contemporanea. QUais sao os outros?" Com autorização, abre o original inteiro; sem ela, uma versão leve de hoje, escrita por nós.
+- **Os abertos a todos:** oito contos dos irmãos Grimm. Com autorização, Chapeuzinho ganha também o final francês, sem resgate e sem a parte da cama. "Os oito, e o final de Perrault". A Chapeuzinho dos Grimm (1812) "Continua aberta a todos (Recomendado)".
+- **Cinderela:** "a pesada para os autorizados, a original francesa para os leves".
+- **A menina de vermelho, de cerca de 1023:** "a cruel para o modo pesado e a original no modo leve. Ponha o ano ao lado dos títulos entre parênteses, para a pessoa saber qual história está lendo e o tanto que ela é antiga".
+- **Outras versões antigas e cruéis:** "todas, cada uma com um ano diferente no título". Entram só com autorização: "Cinderela da China (cerca de 850) (Recomendado), O rei Herla (século 12) (Recomendado), O Pequeno Polegar (1697), João e Maria de Nápoles (1634)", além da Cinderela de Nápoles (1634) e de As Fadas (1697).
+- **Os três contos mais difíceis:** o que ataca os judeus fica fora; os outros dois entram, só com autorização. "Opção 2. Mas coloque uma página com o titulo ano e autor e logo abaixo um disclaimer: "Preferimos deixar de fora do jogo essa versão pois envolve antissemitismo. Caso deseje ler realemnte isso, busque na web por [palavras chave]"." Na página, a palavra sai como "realmente".
+- **As palavras da busca:** "use as tags Der "Jude im Dorn" Grimm tale version". **Onde a página aparece:** "Nos dois modos, mas a busca só no pesado".
+- **Autor:** "além do ano, ponha o autor abaixo do título".
+- **Desenhos:** os 14 do modo aberto estão aprovados e ficam na área cifrada, porque o repositório é público: "Sim, na área cifrada (Recomendado)". Os do modo protegido vêm com os livros: "As leves serão geradas no momento da criação dos livros enquanto o jogo estiver sendo produzido".
+
+**Comidas novas**
+
+- **Do vilarejo:** cuscuz de milho cura aos poucos por 3 rodadas; batata assada com ervas aumenta a defesa por 3 rodadas; sopa de três raízes doces dá cura leve em uma pessoa e tira a lentidão; refresco de hortelã com limão aumenta a velocidade por 3 rodadas. "Valem as quatro (Recomendado)".
+- **Da merenda:** mingau doce dá cura leve e se come duas vezes; patê de atum com cenoura aumenta a precisão por 3 rodadas; salada de frutas recupera o fôlego do grupo todo; salada de maçã com passas, comida antes da luta, faz agir primeiro na próxima. "Valem as quatro (Recomendado)".
+- **Pipoca de panela:** o barulho atrai a patrulha, e isso só acontece fora da luta. "O barulho atrai os guardas (Recomendado)".
+
+**Trava dos pais**
+
+- **O nome dos dois modos, na tela:** "Modo protegido e modo aberto". Nas respostas dele que falam do modo, aqui e nos contos, "leve" é o protegido e "pesado" é o aberto.
+- **Onde aparece:** na criação de um jogo novo e nas configurações. "A trava deve aparecer já quando é criado um novo jogo também: "se você tem menos de [] anos, chame seu reponsável para configurar essa opcao" e entao se pede a data de nascimento e autorizacao ou nao para conteúdo para pessoas acima de [] anos. Explica sobre mortes na tela ou apenas sugeridas, textos crus ou aliviados etc."
+- **O número dos colchetes:** 16. "Sim, a trava passa para 16 (Recomendado)".
+- **Data de nascimento e senha:** "pede, faz a senha para autorizar e nao pede mais para continuar o jogo no memso save. Somente pede a senha de novo para alterar coisas sensiveis do jogo nas configs, numa aba específica de controle parental."
+- **O que acontece com a data de nascimento depois da conta:** o jogo guarda só a faixa de idade (menos de 16, 16 ou 17, ou adulto) e apaga a data, e a tela avisa que a data não é gravada. "opcao um com aviso de data nao gravada. Se fizer aniversário, mudar na aba dos pais do painel de configs".
+- **Como o jogo começa:** "Na leve, para todos (Recomendado)".
+- **O que o responsável libera:** três partes separadas, que são mortes e sangue, textos e contos, e sustos. "Três botões".
+- **Perfis:** "cada perfil com uma senha dos pais. Eles escolhem se usam a mesma senha ou não".
+- **Perfil novo com data de nascimento mentida:** fica como está, sem trava extra. "Opcao 3. A lei diz que cabe a todos fazer a observacao, inclusive vigilancia dos pais, entao."
+- **O que o modo protegido muda:** "Só o jeito de contar (Recomendado)".
+- **Quais cenas ganham versão suave:** das 23 cenas e textos delicados, as 8 fortes e as 11 médias; as 4 leves ficam iguais. "As 19 fortes e médias (Recomendado)".
+- **A morte do Dante no modo protegido:** "A mesma cena, sem sangue (Recomendado)".
+- **Senha esquecida:** "Manter a pergunta secreta". **Senha e resposta esquecidas:** o jogo volta para o modo protegido. "Não recomeça; o site ensina a apagar o arquivo".
+
+**Os textos das telas da trava, em três rodadas, no mesmo dia, mais tarde**
+
+Os textos aprovados estão inteiros em `docs/design/mecanicas/trava-dos-pais.md` §14.
+
+- **Tela 1, o aviso de abertura:** aprovada com o botão "Prefiro não dizer", em que quem não quer informar a data segue no modo protegido, e com a frase trocada. "2+ "...chame seu responsável para ligar o modo protegido para menores de 16 anos"". A frase nova toma o lugar de "para configurar essa opcao".
+- **Tela 2, a escolha dos modos:** o líder trocou "de traição e de crianças exploradas" por "de quebra de confiança e crianças [amenize o termo exploraadas]". A frase escolhida depois: "de luto, de quebra de confiança e de crianças postas para trabalhar".
+- **Tela 3, a senha e a pergunta secreta:** sem a frase que dizia que quem entende de computador passa pela trava, e com as perguntas prontas. "opcao 2, mas as perguntas já vem prontas, pesquise as top 10". As dez perguntas: "Valem as dez (Recomendado)".
+- **Senha errada e esquecimento:** o texto foi aprovado, com um menu a mais na tela de criar a senha. "aprovo, mas na tela de criar senha, deve aparecer um menu de confirmação com aviso sobre se errar, o menor vai [consequencia]". As 5 tentativas e os 55 segundos de espera são números a testar.
+- **O menu de confirmação, com a consequência:** "Aprovo (Recomendado)".
+- **O tempo do dia:** "Aprovo, com o aviso de 5 minutos maior". O aviso de 5 minutos aparece no meio da tela, fora das lutas.
+- **Controle dos pais, nas configurações:** "Aprovo. No modo em inglês, avalie leis americanas para colocar no lugar de eca digital".
+- **Mudança de modo no meio do jogo e perfil trazido de outro computador:** "Aprovo as duas (Recomendado)".
+- **A pergunta da Steam, para criança:** "Aprovo (Recomendado)".
+- **O lembrete de pausa:** quem fala são os companheiros do grupo. "crie frases com falas da party, 10 frases. se sobrar slot, faça frase do gus". As dez foram aprovadas depois, no bloco abaixo.
+
+**As falas do lembrete de pausa e os últimos pontos da trava, no mesmo dia, mais tarde**
+
+- **As dez falas do lembrete de pausa:** aprovadas, com as mudanças do líder. O texto final está em `docs/narrative/dialogos/lembrete-de-pausa.md`. As respostas dele, letra por letra:
+  - Falas 1 a 4: "1-ok, 2- "...vai. Hora do intervalo!", 3- "...bebeu? Ah, foi você...", 4- "Hora do intervalo, seu olho tá..."".
+  - Falas 5 a 7: "7- "Tá ouvindo esse ronco? É a..."". Ele só mexeu na 7; a 5 e a 6 ficam como foram mostradas.
+  - Fala 8, do Dante: ""...bem, Gus. Você também, amigo jogador."".
+  - Falas 9 e 10, do Gus: "9-"...piore. Hora do nosso intervalo.", 10-...de novo. Hora do intervalo."".
+- **Duas regras do sorteio, mostradas junto com a fala 8:** a fala do Dante some quando ele sai do grupo; e, no trecho sem humor depois da traição, só saem a 1 e a 4. O líder não respondeu sobre elas, e valem como leitura até ele confirmar.
+- **Os choques da noite do circuito (cena 19):** quem os libera é o botão do que machuca o corpo. "Mortes e sangue (Recomendado)".
+- **O tempo do dia acaba no meio de uma cena, de uma conversa ou de uma missão com relógio:** nada se perde, e a missão continua no dia seguinte com o mesmo tempo que faltava. "Termina a cena ou a conversa; o relógio da missão congela (Recomendado)".
+- **O tempo do dia, se o arquivo da trava for apagado:** não some junto. "fica no save e entra no calculo do hash". Ponto técnico, do CTO: carregar um jogo salvo antigo não pode devolver tempo.
+
+**Classificação, lei e tempo de jogo**
+
+- **Classificação:** "subir para 16. Se houver demo, sai sem partes crueis ou inadequadas".
+- **Quem dá a nota de idade:** nós, pelo guia oficial do Ministério da Justiça, na demonstração e na versão completa. A primeira resposta foi "Nós mesmos, seguindo o guia oficial"; depois, com o parecer exposto na pergunta, "Nós mesmos nas duas". **O risco apontado pelo parecer:** para a versão completa, a Portaria 1.048/2025 (arts. 44 e 45) manda pedir a análise do Ministério, gratuita e de 30 a 120 dias; se valer essa regra, e não a página do próprio Ministério que deixa o jogo só digital dar a própria nota, a nota nossa não conta, e a loja pode cobrar.
+- **Dificuldade das lutas e dos enigmas:** "Não, continua para 14 (Recomendado)".
+- **Quem tem 16 ou 17 anos:** fica protegido sem precisar de senha, com o lembrete de pausa ligado e as conquistas desligadas até a própria pessoa mudar. "opcao 1, com justificativa escrita simples em todos os menus de verificação". Por isso, de 16 anos em diante, a própria pessoa abre o modo aberto, sem senha.
+- **A justificativa, em todos os menus de verificação:** "Proteção exigida pelo ECA Digital (Lei Felca)" (Recomendado).
+- **Conquistas na Steam:** "se for criança pergunta na primeira vez depois da senha dos pais". Para adulto: "Ligado, e dá para desligar (Recomendado)".
+- **Lembrete de pausa, a cada 55 minutos:** "ligado default para crianças e desligado para adultos".
+- **O limite de tempo por dia, posto pelos pais:** é de cada perfil, e o tempo de um não gasta o do outro. "Para cada perfil (Recomendado)".
+- **Quando o tempo do dia acaba dentro de uma dungeon:** "começa a avisar 60, 30, 15, 5 minutos antes, depois opcao 2". A opção 2 termina a luta que está acontecendo e leva o grupo para a porta da dungeon.
+- **Site:** a frase "verifique a classificação indicativa" entra já; a página para os pais, junto com a demonstração. "Frase já, página depois (Recomendado)".
+- **Um advogado humano revisa o jogo antes de publicar?** "Não".
+
+**A conta das dungeons**
+
+- "21 e mais 1 no Novo Jogo+ (Recomendado)". Na primeira partida são 21: 13 principais, 7 extras e 1 opcional do Ato 3, na Selve Profunda, com o detalhe na área cifrada. A do Novo Jogo+ vem por cima.
+
+**O que isto muda em decisões anteriores:**
+
+- **Vaga 21 (26/12/2026, 14:01):** a dungeon do Novo Jogo+ continua como é, e deixa de contar nas 21.
+- **Classificação 14 (23/12/2026, 14:42):** passa a 16. O público e a dificuldade continuam em 14.
+- **As duas listas do que o jogo mostra (23/12/2026, 15:15):** a lista do mundo segue a classificação 16, e os contos antigos do modo aberto são a exceção dela, porque antes dos 16 anos só abrem com autorização.
+- **Chave que desliga o envio de conquistas (23/12/2026, 14:42):** continua, e a posição em que ela começa depende da idade.
+- **Limite de tempo por dia (25/12/2026, 20:27 e 21:10):** continua, de cada perfil, com os quatro avisos e a saída da dungeon.
+- **Por que a Lia durou (25/12/2026, 22:18, "livro"):** o livro é o diário dela.
+
+**Segue em aberto, com o líder:** qual botão libera cada uma das outras 18 cenas com versão suave; se, com a fonte destruída ou com a Gaiola equipada, o jogo salva no lugar quando o tempo do dia acaba; onde aparece o aviso de 5 minutos durante uma luta; as duas regras do sorteio das falas de pausa; a linha da lei em inglês, com leis americanas em estudo; se essa linha entra também na tela que pede a senha; o botão que fecha a tela da escolha dos modos, que o texto aprovado não traz; se o modo aberto mostra também as versões leves; o título em português dos versos de cerca de 1023; em que livro ficam os contos somados à lista; em que livro fica a receita do mingau doce; quem é a pessoa da "Zeladoria"; os números das nove comidas, os ingredientes e como as oito receitas chegam ao caderno da mãe do Gus; se as 3 rodadas das comidas se contam pela volta completa de todos ou pelos turnos de quem comeu; até onde vai o barulho da pipoca; os detalhes dos livros 22 a 34; e o texto de todos os livros.
+
+**Falta aplicar:** o que depende de texto novo, de tela ou da GlintFx, em `TODO.md`, itens `D163` a `D169` e `D174`.
+
+**Onde se aplica:** `docs/narrative/biblioteca-cintilante.md`, `docs/narrative/dialogos/lembrete-de-pausa.md` e `docs/design/mecanicas/trava-dos-pais.md`, criados nesta leva; `caminho-do-jogador.md`, `misterios.md`, `arco-principal.md`, `environments/08-selve-profunda.md`, `characters/bfp/respostas/jaci-proxy-respostas.md`, `deep/antagonists/arcontes.md`, `deep/settings/08-selve-profunda.md` e `diary/entries-fichas-bestiary.md`, em `docs/narrative/`; `docs/mapa-do-lore.md`; `pillars.md`, `mundo-topologia.md`, `orcamento-de-conteudo.md`, `dungeons/kola-sg3-12262-espelho-obsidiana.md`, `dungeons/areas-secretas/_INDEX.md` e `dungeons/areas-secretas/02-dutos-laboratorio-fir.md`, em `docs/design/`; `comidas-ingredientes-craft.md`, `save-por-local.md`, `missoes-cronometradas.md`, `filmadora-espectral.md`, `mini-mapa.md`, `proposta-tabela-de-ligacoes.md` e `conquistas.md`, em `docs/design/mecanicas/`; `pipeline_release_1.0.md`; `docs/tech/ai-assets-provenance.md`; e a área cifrada.
+
+## 2026-12-30, hora do registro não medida, sexta leva: pessoas que lembram, quem pode mentir, os avisos do Gus, o palco do Festival, as conversas do grupo, o Diário e a tela de derrota
+
+O líder respondeu a 19 perguntas por `AskUserQuestion`, em 30/12/2026. Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz. Esta entrada aplica as decisões 12 a 19 e 22 da revisão do ciclo de jogo, do mesmo dia, e as mecânicas de 04/08/2026 que faltava desenhar (Q5, Q6 e Q7 de `docs/narrative/PERGUNTAS-CANON-GUS-AHSD-2026-08-01.md`). Os números marcados "a testar" continuam assim.
+
+**Pessoas que lembram**
+
+- **Como uma pessoa lembra:** cada morador com nome guarda até três fatos (a testar) e fica fechado, normal ou amigo. Nenhuma tela mostra isso, toda mágoa tem um gesto que conserta, e a história, as lojas, o hospital e as pistas importantes continuam abertos. Os companheiros ficam fora da regra. "Vale assim (Recomendado)".
+- **Quem são:** 21 pessoas que já existem no jogo, e o Vlado Caspar entra em `CHARS.md`. "Os 21 (Recomendado)".
+- **As áreas com pouca gente:** só os Distritos Inferiores ganham reforço. O morador que conta a lenda do rádio ganha nome e passa a lembrar. "Reforçar só os Distritos (Recomendado)".
+- **Quem insiste num assunto que o Gus não escolheu:** três saídas; na terceira insistência (a testar) a conversa encerra; volta ao normal com um assunto que o Gus escolhe. "Vale assim (Recomendado)".
+
+**Quem pode mentir**
+
+- **Quem engana e o que fica de fora:** pessoas, coisas e aparelhos dos outros, com sinal antes da escolha e prejuízo recuperável. Palpite errado do Gus aparece no Diário escrito como palpite. As perdas que a história já decidiu ficam fora da regra, porque acontecem com todo jogador. "Vale assim (Recomendado)".
+- **O inimigo trapaceiro:** mente em duas de cada três vezes, com um costume que dá para aprender. Pego na mentira, recebe 13% a mais de dano de carta por um turno (os dois números a testar). "Às vezes, com o prêmio (Recomendado)".
+- **Quem é trapaceiro:** o Cleomir, a versão forte do adepto do Cult Mirage e a do Coletor de Cota da FIR. "Três (Recomendado)".
+- **Desviar o golpe do inimigo jurado:** dá, e depois ele volta a quem jurou. "Sim, enquanto o efeito dura (Recomendado)".
+- **A anotação do Dante no Diário:** traz desde o primeiro dia um sinal que só faz sentido na releitura. "Com um sinal pequeno desde o início (Recomendado)".
+- **Os acordos do Patch-Zero:** nas conversas ele continua propondo coisas em que não dá para confiar. "Pode; a regra vale só para a luta (Recomendado)".
+
+**O Gus em cena**
+
+- **Os avisos:** o cabo errado, nos Dutos; a trilha que perde o som, na Selve Profunda; a guarita vazia, na torre. "As três (Recomendado)".
+- **A cena em que um sim resolveria:** a Adila chama o Gus ao palco, na segunda noite do festival. "No palco do Festival (Recomendado)".
+- **Como se joga:** oito perguntas (a testar), e o jogador escolhe só o tamanho da resposta. O corpo do Gus segue a escada, e o tamanho fica livre até a quarta pergunta. Sem barra de paciência nem derrota; os dois últimos degraus são falas do líder. "Vale assim (Recomendado)".
+
+**O grupo**
+
+- **O companheiro vai embora no fim do arco dele?** Não: dois lutam com o Gus, e os outros continuam por perto. "Ninguém sai, fora o Dante (Recomendado)".
+- **As 21 conversas do grupo:** os assuntos de 1 a 13: "Valem as 13, com reserva (Recomendado)". Os de 14 a 21: "Valem as 8, com reserva (Recomendado)".
+
+**Diário, derrota e rádio**
+
+- **As perguntas em aberto no Diário:** seis entram já, e sete esperam um pedaço da história. "As seis já, as sete depois (Recomendado)".
+- **A volta ao jogo e a tela de derrota:** "Valem as duas (Recomendado)".
+- **O que sobra de uma luta perdida no Fácil:** o que se aprendeu do inimigo, como única exceção; todo o resto volta. "O aprendizado fica (Recomendado)".
+- **A peça do rádio na Zona do Silêncio:** é a bobina, e a primeira visita à Zona fica mais fácil. "A bobina vai para a Zona (Recomendado)".
+
+**O que faltava, respondido no mesmo dia, mais tarde**
+
+- **O morador da lenda do rádio:** "Zaqueu Candeia (Recomendado)".
+- **O que ele guarda do jogador:** ouvir a lenda até o fim aproxima; rir dela na frente dos vizinhos machuca; voltar e contar o que ouviu no rádio conserta. "A lenda dele (Recomendado)".
+- **O que o jogador ganha na hora ao rir da lenda:** os vizinhos riem junto, e um deles solta uma informação pequena. "Um vizinho conta um detalhe do bairro (Recomendado)".
+- **O que deixa a primeira visita à Zona do Silêncio mais fácil:** as patrulhas mais fortes só chegam no arco da Linda, e os enigmas ficam iguais. "Patrulhas fortes só depois (Recomendado)".
+- **Onde está a bobina:** no fim da primeira dungeon da Zona. "No fim, como prêmio (Recomendado)".
+- **O sinal da anotação do Dante no Diário:** escolhido. O detalhe está onde a cena mora, em `docs/narrative/arco-principal.md` ("Fios que atravessam o Ato 2").
+- **As três saídas de quem ouve um assunto insistente, na tela:** "Responder o mínimo, Mudar de assunto, Continuar ouvindo (Recomendado)".
+- **A linha da Penha Lirio em `CHARS.md`:** a condição passa a ser "quando a Inácia é amiga". "Sim, só esse trecho (Recomendado)".
+- **Um traço do Gus:** de vez em quando ele altera uma palavra de propósito, por gosto. Dito pelo líder ao responder sobre o Livro de Visitas da Biblioteca: "[com a palavra alterada de propósito, Gus gosta de fazer isso de vez em quando]". O exemplo é "intesserante", e a grafia é proposital: nenhuma revisão corrige.
+- **O caminhão da FIR, se o Dante vê o jogador espionando:** muda de hora por duas semanas do jogo (a testar) e volta. "Muda por duas semanas do jogo e volta (Recomendado)".
+- **O enigma "Auditoria Cruzada", da Periferia, se um dos registros dele mudar durante o jogo:** aceita o que estiver valendo, e o jogador observa de novo. A resposta do líder, palavra por palavra, está com a solução, em `docs/_secret/dungeons/ambientes-enigmas-solucao.md`.
+- **Quando a luta se perde:** quando o Gus chega a 0 de HP, mesmo com companheiro de pé. "Quando o Gus chega a zero (Recomendado)".
+- **As anotações do Patch-Zero que somem em segundos:** no modo sem pressa, esperam o jogador e só somem depois de lidas; nos outros, nada muda. "No modo sem pressa, elas esperam (Recomendado)".
+- **O alçapão da masmorra de oito níveis:** "ja respondi". Valem as respostas de 23, 24 e 25/12/2026: fica no subsolo do Edifício Vance, sob o tapete da bancada pesada herdada do pai.
+- **O Gus na oficina do Dante, no Ato 1:** "ja respondi". Valem as respostas de 22 e 26/12/2026: o Dante é colega de escola, sem arco e sem amizade anterior, e a parceria nasce no arco dele, no Ato 2. A tarde na oficina é visita de colega, com distância.
+- **O portão sul dos Distritos Inferiores:** leva direto à Periferia. O Mercado da Sucata Honesta fica em outro caminho, que sai do Núcleo; são duas rotas para a Periferia. "Direto para a Periferia (Recomendado)".
+- **A recusa do chamado, na abertura:** o Gus sai para procurar o Brunus sem hesitar, e não entra cena de dúvida. "aceito sua sugestao  da etapa mais fraca de recusa". A conversa opcional com a mãe continua como está.
+
+**Os arcontes, respondidos em duas levas no mesmo dia (a primeira por volta das 22:15, a segunda por volta das 22:25; horas aproximadas)**
+
+Oito respostas a mais, fora das 19 acima. Mesma regra: entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz.
+
+- **Os seis arcontes que lutam** (Iao, Sabaoth, Adonai, Astaphaeus, Ailoaeus e Horaeus, cada um numa área e com um truque só dele): "Aprovo os seis (Recomendado)".
+- **Os sete arcontes de presença** (Athoth, Eloaiou, Astaphaios, Yao, Sabaoth, Adonin e Sabbede, cada um com um rosto, sem luta e sem fala): os rostos são conferidos num livro de estudo antes de o líder desenhar. "Aprovo os sete lugares (Recomendado)".
+- **Os nomes que se repetem** (dois Sabaoth, um Astaphaeus e um Astaphaios, um Iao e um Yao): "Mesmo nome, e o Bestiário diz de que texto veio (Recomendado)".
+- **A força dos seis que lutam:** "Opcao 1. Tente usar mais os modelos sonnet e haiku onde couber". A opção 1 é a de inimigos fortes, abaixo do Demiurgo (Elite, abaixo do Yaldabaoth, que é mini-boss). A segunda frase é ordem sobre quais modelos os agentes usam, e não conteúdo do jogo.
+- **Os seis falam?** "2+3. As falas tem a ver com os originais". A opção 2: uma frase curta cada ao aparecer, que o líder aprova antes; a 3: um som próprio de cada um, com legenda que descreve o som. O texto das seis frases e das seis legendas está por aprovar.
+- **Os dez nomes da lista das doze autoridades** que vinham de um trecho que só dá a lista (Athoth, Harmas, Kalila-Oumbri, Yabel, Adonaios, Abrisene, Yobel, Armoupiéel, Melcheir-Adonein e Belias): "sao seres gnósticos, opcao 2, todos semelhantes aos gnosticos, mas bem suaves". A opção 2: cada um ganha lugar e tarefa. A proposta está em preparo por outro agente.
+- **Leviatã e Behemoth:** "Como as bordas do mundo, num texto e num desenho antigo (Recomendado)".
+- **Os três tipos do Demiurgo** (a classificação que ele faz do grupo e o ataque de cada um conforme o tipo): "Descobre lutando, e o Bestiário confirma depois (Recomendado)". A classificação é erro dele, não verdade do mundo.
+
+Não foram levadas ao líder nesta leva as pontas P20 (sequência da escada) e P22 (ajuste em `demiurgo.md` §8) de `docs/narrative/deep/antagonists/arcontes.md`, e a exceção de contagem do par Caim e Abel segue como leitura da equipe: a aprovação dos sete lugares não tratou do par em palavras.
+
+**Três respostas de 22:45, no mesmo dia, depois dos arcontes (hora aproximada)**
+
+Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz.
+
+- **John Dee, na lista de personagens:** a linha de `CHARS.md` dizia que ele "ouviu vozes", e a história longa dele dizia que ele "dizia ouvir vozes". Qual vale? "dizia ouvir vozes (Recomendado)". A linha passa a dizer "dizia ouvir vozes".
+- **Maxwell, na lista de personagens:** a linha dizia que ele "unificou o campo elétrico e magnético numa só equação". Na vida real foram várias equações, que hoje se escrevem em quatro linhas. Como fica? "num só conjunto de equações (Recomendado)". A linha passa a dizer "num só conjunto de equações".
+- **Final Ouro, epílogo bônus:** os textos discordavam entre três e quatro cenas. O que vale? "Cinco cenas: as quatro e a do disco (Recomendado)". As cinco, na ordem: o vilarejo com a Jaci e a avó; o Bento na catedral aberta; o Cauã e a Linda na oficina; a Beatriz e a escola na Periferia; por último, a Mara ouvindo o vinil reconstituído, com o pedaço que o Gus devolve. A ordem é leitura da equipe. Aplicado em `docs/narrative/arco-principal.md` (seção Ouro), `docs/narrative/caminho-do-jogador.md` (CJF.OU, V-VINIL e a tabela de finais) e `docs/narrative/diary/knowledge-gates.md` (§4.3). A cena da Mara, que estava dentro da cena 3 do diário, virou a cena 5.
+
+**Onde se aplica (três respostas de 22:45):** `CHARS.md` (duas linhas), `docs/narrative/arco-principal.md`, `docs/narrative/caminho-do-jogador.md` e `docs/narrative/diary/knowledge-gates.md`.
+
+**Alinhamento pela fonte que manda, sem decisão nova**
+
+- **O destino de quem perde a luta:** vale `docs/design/mecanicas/modos-morte.md`, com um destino para cada dificuldade. `battle-screen.md`, `combat.md` e `economia.md` dizem o mesmo. O gatilho é decisão do líder, acima.
+- **Idade do Hosvaldo Pinhão:** 43 anos, de `CHARS.md`.
+- **Mercado da Sucata Honesta:** entre o Núcleo e a Periferia, de `PLACES.md`.
+
+**O que isto muda em decisões anteriores:**
+
+- **A bobina na sucata do reduto do Dante (26/12/2026, 08:38):** passa para a primeira dungeon da Zona do Silêncio. É a peça de rádio que o grupo vai buscar lá, pela decisão de 26/12/2026, 14:01.
+- **A luta não entra no jogo salvo (07/12/2026):** continua. No Fácil, a derrota ganha uma exceção, a do aprendizado.
+- **A escada de oito degraus (01/08/2026):** continua inteira. Só na cena do palco o tamanho da resposta fica livre até a quarta pergunta.
+- **O Patch-Zero não promete nada (30/12/2026):** vale para a luta.
+- **A conta das conversas do grupo (quarta leva, acima):** fechada. As duas dungeons dos Ferrovelhos dividem uma, e o total é 21.
+
+**Segue em aberto, com o líder:** a entrada do Zaqueu Candeia em `CHARS.md`; o texto da anotação do Dante; a ficha das duas versões fortes de trapaceiro, que a equipe propõe depois; a frase das seis perguntas do Diário; e todas as falas das cenas e das conversas (GW-37 e GW-43). Em `TODO.md`, itens `D157`, `D159` a `D162`, `D170`, `D171` e `D173`. Dos arcontes: o texto das seis frases e das seis legendas dos sons; a proposta de lugar e tarefa dos dez nomes; a conferência dos sete rostos em edição crítica; o texto e o desenho antigo das bordas do mundo; as pontas P20 e P22; e a exceção de contagem do par Caim e Abel. Em `TODO.md`, item `D128`.
+
+**Onde se aplica:** `pessoas-que-lembram.md`, `aviso-do-gus.md` e `cena-do-palco-do-festival.md`, criados nesta leva, e `faro-de-inacia.md`, `combat.md`, `proposta-mira-inimiga.md`, `cartas-hardware-pirataria-energia.md`, `modos-morte.md`, `save-por-local.md`, `battle-screen.md`, `radio-padre-landell.md`, `filmadora-espectral.md`, `cronovisor.md`, `arvores-de-habilidade.md` e `proposta-economia-comedimento.md`, em `docs/design/mecanicas/`; `pillars.md`, `gdd.md`, `mundo-topologia.md` e, em `dungeons/areas-secretas/`, `05-ferrovelhos-reduto-dante.md` e `06-zona-silencio-acustico.md`, em `docs/design/`; `arco-principal.md`, `caminho-do-jogador.md`, `vozes-party.md`, `guia-dialogos.md`, `diary/ui-spec.md`, `dialogos/chiado-e-fala-do-faraday.md`, `deep/antagonists/npcs-antagonistas.md`, `deep/antagonists/arcontes.md` e `deep/antagonists/demiurgo.md` (as respostas sobre os arcontes), as fichas do Gus, da Iara, do Patch-Zero, da Edilma e da Inácia em `characters/` e, em `environments/`, `04-dutos-infernais.md`, `06-periferia.md`, `07-zona-do-silencio.md` e `08-selve-profunda.md`, em `docs/narrative/`; e `CHARS.md`.

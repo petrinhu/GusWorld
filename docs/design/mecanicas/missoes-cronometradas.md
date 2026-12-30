@@ -26,6 +26,7 @@ Uma missão de **aventura/exploração** (fora do core de combate): o player tem
 - **Modo sem pressa** (decisões do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 33, e de 23/12/2026, "Acessibilidade, itens 1 a 4" e "Mini-mapa, id no mapa, parede falsa e modo sem pressa"; regra geral em `docs/design/pillars.md`, Pilar 1): com o modo ligado, o relógio de missão na batalha espera o jogador em qualquer dificuldade. Na tabela acima, isso só muda o Difícil e o Hardcore, porque o Fácil e o Médio já congelam o relógio na batalha. Fora da batalha o relógio continua correndo nos quatro modos, mas, com o modo ligado, estourar o tempo só perde o bônus, em qualquer dificuldade, como no Médio: nenhuma pressa reprova a missão. O prazo de cada dificuldade não muda, e o desafio de rota continua para quem quer o bônus.
 
   **Custo assumido:** no Difícil e no Hardcore com o modo ligado, "encarar um inimigo custa tempo real" deixa de valer, como já acontece no Fácil e no Médio; o desafio de rota continua pela distância e pelos atalhos.
+- **Quando o limite de tempo por dia, posto pelos pais, acaba no meio da missão** (decisão do líder de 30/12/2026, verbatim: "Termina a cena ou a conversa; o relógio da missão congela (Recomendado)"; `docs/design/mecanicas/trava-dos-pais.md` §8): o relógio congela, e nada se perde. A missão continua no dia seguinte com o mesmo tempo que faltava, em qualquer dificuldade.
 - **Desafio central = planejar a ROTA** (não reflexo). Há atalhos e caminhos a descobrir; o mérito é **achar a rota eficiente** (e talvez usar itens/cartas de mobilidade), não ter só dedo rápido. **Alinha o Pillar 4** (o Gus vence pensando). O relógio-corre-sempre reforça isso: a rota ótima desvia das lutas.
 - **Consequência de falhar (tempo esgotado) por dificuldade:**
   - **Fácil:** igual ao Médio (só perde o bônus, completa).
@@ -43,7 +44,9 @@ Ponteiro (GW-30): `TODO.md` item `F4` (o item que governa este documento inteiro
 
 ---
 
-**Última revisão:** 30/12/2026: as cinco partes do dia, a hora parada dentro da dungeon, os inimigos que mudam com a hora e as rotinas do Gus, da família dele e do Dante (seção do relógio, no fim), pelas decisões do líder de 30/12/2026.
+**Última revisão:** 30/12/2026: o relógio da missão que congela quando o limite de tempo por dia, posto pelos pais, acaba (Decisões fechadas), pela decisão do líder de 30/12/2026.
+
+**Revisão anterior:** 30/12/2026: as cinco partes do dia, a hora parada dentro da dungeon, os inimigos que mudam com a hora e as rotinas do Gus, da família dele e do Dante (seção do relógio, no fim), pelas decisões do líder de 30/12/2026.
 
 **Revisão anterior:** 23/12/2026: com o modo sem pressa ligado, estourar o tempo fora da batalha só perde o bônus, em qualquer dificuldade, pelas decisões do líder de 23/12/2026 (`docs/decisoes-do-lider.md`, "Acessibilidade, itens 1 a 4" e "Mini-mapa, id no mapa, parede falsa e modo sem pressa").
 
@@ -58,6 +61,6 @@ Ponteiro (GW-30): `TODO.md` item `F4` (o item que governa este documento inteiro
 - **Avanço do dia:** o dia do calendário avança com a história; a duração do ato é o limite.
 - **Rotinas dos moradores:** a rotina anda com a hora fora da luta, como a hora em si. Quem tem rotina está em aberto, com o líder.
 - **Inimigos que mudam com a hora** (30/12/2026): quatro grupos, só fora das dungeons: os guardas da cidade, os trabalhadores noturnos dos Dutos, os bichos da floresta e os drones de madrugada. O que muda em cada parte do dia está por definir.
-- **As tardes do Ato 1** (30/12/2026): depois da aula, o jogador escolhe uma entre três: a oficina com o Dante, o xadrez na praça ou a missão do bairro. A escola nos três atos está em `docs/design/mundo-topologia.md` §2.
+- **As tardes do Ato 1** (30/12/2026): depois da aula, o jogador escolhe uma entre três: a oficina com o Dante, o xadrez na praça ou a missão do bairro. A ida à oficina é visita de colega, com distância, porque a parceria com o Dante só nasce no Ato 2. A escola nos três atos está em `docs/design/mundo-topologia.md` §2.
 - **A rotina da família do Gus** (30/12/2026): as visitas do Pyotor, o rádio das terças e as consultas no vilarejo só aparecem pelos sinais que deixam em casa: uma xícara a mais, o rádio ainda quente, uma cadeira fora do lugar. Nenhuma cena explica, e nenhum texto, marca ou entrada do Diário chama a atenção para o sinal (GW-38).
 - **Espionar o Dante de madrugada** (30/12/2026): tem preço se o jogador for visto (`docs/narrative/characters/dante-grid.md`, "Espionar o Dante de madrugada").

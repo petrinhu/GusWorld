@@ -103,7 +103,7 @@
 | Otelo Pancha | — | 55 anos, sub-diretor FIR Distrito 4, veterano cínico sem ideologia, 3 décadas aparato segurança, modelo exaustão moral funcional | `docs/narrative/deep/antagonists/npcs-antagonistas.md` R5 | 🔴 antagonista lateral |
 | Floriana Etti | — | 38 anos, sub-diretora FIR Distrito 5 promovida -1, ambiciosa, único sub-diretor <40, arco lateral Iara força adversária Setor Mirage Festival | `docs/narrative/deep/antagonists/npcs-antagonistas.md` R5 | 🔴 antagonista lateral |
 | Bruno Caval | — | 32 anos, soldado-técnico FIR patrulha Dutos Infernais, medalha esquadro-cortado herdada bisavô (motivo cerimonial fundador inconsciente, par invertido com Vorto) | `docs/narrative/deep/antagonists/npcs-antagonistas.md` R5 | 🔴 antagonista lateral |
-| Penha Lirio | — | 29 anos, soldado-técnica FIR ex-Apex-Data, vínculo informal Inácia Berenger, sub-quest opcional Mercado Sucata Honesta (Friendly Inácia alto) | `docs/narrative/deep/antagonists/npcs-antagonistas.md` R5 | 🟡 ambíguo (info Sterling vs proteção) |
+| Penha Lirio | — | 29 anos, soldado-técnica FIR ex-Apex-Data, vínculo informal Inácia Berenger, sub-quest opcional Mercado Sucata Honesta (quando a Inácia é amiga) | `docs/narrative/deep/antagonists/npcs-antagonistas.md` R5 | 🟡 ambíguo (info Sterling vs proteção) |
 | Tâmela Brida | — | 44 anos, hierofante Cult Mirage ressonância sensorial, extração biométrica via frequências sub-perceptíveis (canon R4) | `docs/narrative/deep/antagonists/npcs-antagonistas.md` R5 | 🔴 antagonista lateral |
 | Otoniel Rens | — | 50 anos, veterano financeiro Sterling em rotação Cult, negociador cínico contratos cruzados Mirage ↔ Aquisições Calveri | `docs/narrative/deep/antagonists/npcs-antagonistas.md` R5 | 🔴 antagonista lateral |
 | Florín Estopa | — | 38 anos, hierofante-artista Cult Mirage resistência passiva interna, aliado canon party pós-arco Iara se sabotagem Festival preservar facção artista | `docs/narrative/deep/antagonists/npcs-antagonistas.md` R5 | ✅ canônico (aliado condicional) |
@@ -148,6 +148,7 @@
 | Bel Galvão | — | **14 anos**, runner Dutos Infernais, mais velha do grupo ativo. Treina os menores em combate básico, voz mais firme do grupo após Cauã. Compasso de bronze quebrado herdado do bisavô, usado como instrumento de medida | `deep/settings/04-dutos.md:23` + `factions.md` §7 | ⚪ ambient (criança canon Era 3) |
 | Pirilampo | "Pirilampo" | **13 anos**, runner Dutos Infernais, sem nome formal registrado (órfão de procedência incerta). Especialista em improvisar fontes de luz a partir de baterias descartadas; lanterna hexagonal própria | `deep/settings/04-dutos.md:23` + `factions.md` §7 | ⚪ ambient (criança canon Era 3) |
 | Tata Bruno | — | **10 anos**, runner Dutos Infernais, caçula do grupo. Ainda em rotação de treinamento, não autorizado a missões externas sem escolta dupla. Cauã o protege | `deep/settings/04-dutos.md:23` + `factions.md` §7 | ⚪ ambient (criança canon Era 3) |
+| Técnico Vlado Caspar | — | 34 anos, Sterling Corp Departamento de Aquisições, extrator em campo na borda de anomalia GRE, na Selve Sombria. Não-violento em interação casual: cumpre cota, não procura confronto. Ambíguo do regime, sinaliza que nem todo funcionário Sterling é convertido ideológico | `environments/02-selve-sombria.md` | ⚪ ambient |
 
 ## 8a. Ordem Recursiva Era 1 (Pré-Código Neo-Sylvania, deep-lore §6)
 
@@ -261,7 +262,7 @@ Os 20 análogos históricos cujas descobertas viraram as cartas do Codex (deep-l
 | Menger | — | Economia — carta "Valor Marginal" (ECO-03-R_v1.0); viu nos pátios de sucata o valor marginal nascer da escassez, disputou o tratado de método e descreveu a moeda que ninguém cunhou | `deep/characters/mestre-eco-03-menger.md` | 💀 histórico Era 2 |
 | Bastiat | — | Economia — carta "O Que Não Se Vê" (ECO-04-R_v1.0); com a cena da vidraça quebrada, expôs o custo invisível por trás de toda lei que "protege" tirando | `deep/characters/mestre-eco-04-bastiat.md` | 💀 histórico Era 2 |
 | Faraday | — | Eletromag — carta "Gaiola de Faraday" (ELM-01-C_v1.0); domou o campo e recusou honra/arma, aprendiz que virou mestre de ninguém | `deep/characters/mestre-elm-01-faraday.md` | 💀 histórico Era 2 |
-| Maxwell | — | Eletromag — carta "Onda Unificada" (ELM-02-R_v1.0); unificou o campo elétrico e magnético numa só equação, piloto de prosa que travou o formato da subsérie | `deep/characters/mestre-elm-02-maxwell.md` | 💀 histórico Era 2 |
+| Maxwell | — | Eletromag — carta "Onda Unificada" (ELM-02-R_v1.0); unificou o campo elétrico e magnético num só conjunto de equações, piloto de prosa que travou o formato da subsérie | `deep/characters/mestre-elm-02-maxwell.md` | 💀 histórico Era 2 |
 | Tesla | — | Eletromag — carta "Ressonância de Tesla" (ELM-03-R_v1.0); sonhou força sem fio pra todos, alcance longo demais (mau-trágico, AMB-10) | `deep/characters/mestre-elm-03-tesla.md` | 💀 histórico Era 2 |
 | Volta | — | Eletromag — carta "Suga-Volt" (Volt-Leech em inglês; ELM-04-C_v1.0); o mais velho dos três pilotos eletromag, guardou a centelha que não vinha da carne, leal ao selo e não à mão que o segura | `deep/characters/mestre-elm-04-volta.md` | 💀 histórico Era 2 |
 | Zweistein | — | Física — carta "Dilatação Temporal" (FIS-01-R_v1.0); reescreveu a geometria do tempo e espaço, o teórico do tempo relativo, sábio humanista cuja falha o levou à queda (mau-trágico, AMB-11) | `deep/characters/mestre-fis-01-einstein.md` | 💀 histórico Era 2 |
@@ -271,7 +272,7 @@ Os 20 análogos históricos cujas descobertas viraram as cartas do Codex (deep-l
 | Euler | — | Matemática — carta "Ponte de Euler" (MAT-02-R_v1.0); resolveu as sete passarelas do distrito alagado fundando a topologia, cego mas não parado | `deep/characters/mestre-mat-02-euler.md` | 💀 histórico Era 2 |
 | Gödel | — | Matemática — carta "Sentença Indecidível" (MAT-03-R_v1.0); provou a sentença indecidível que encerrou a busca por completude, o menino do porquê que declinou depois | `deep/characters/mestre-mat-03-godel.md` | 💀 histórico Era 2 |
 | Giordano Bruno | — | Oculto — carta "Cantar pra Outra Pedra" (OCU-01-R_v1.0); Cantor-Lector que cantou a heresia das rodas, julgado e queimado pelas fontes rachadas | `deep/characters/mestre-ocu-01-giordano-bruno.md` | 💀 histórico Era 1 |
-| John Dee | — | Oculto — carta "Espelho Negro" (OCU-02-R_v1.0); peregrino dos destroços que decifrou a gramática dos glifos no espelho da Selve, ouviu vozes | `deep/characters/mestre-ocu-02-john-dee.md` | 💀 histórico Era 1 |
+| John Dee | — | Oculto — carta "Espelho Negro" (OCU-02-R_v1.0); peregrino dos destroços que decifrou a gramática dos glifos no espelho da Selve, dizia ouvir vozes | `deep/characters/mestre-ocu-02-john-dee.md` | 💀 histórico Era 1 |
 | Pythagoras | — | Oculto — carta "Harmonia das Esferas" (OCU-03-R_v1.0); esticou a corda e fundou a irmandade da harmonia das esferas, que terminou em levante e fim | `deep/characters/mestre-ocu-03-pythagoras.md` | 💀 histórico Era 1 |
 
 ## 8e. Figura lendária viva (capstone)

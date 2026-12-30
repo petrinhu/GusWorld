@@ -93,9 +93,10 @@ Os números canônicos da Profunda, levantados sem cerimônia em ordem de citaç
 
 > **Nota de orçamento (decisão do líder, 05/09/2026, por `AskUserQuestion`):** o ritual do Núcleo
 > Kernbrot descrito acima não consome slot de dungeon do orçamento fechado de
-> `docs/design/mundo-topologia.md` (13 dungeons no total, 1 orçada para a Selve Profunda, a
-> Kola-SG3-12262). Ele é **cena de clímax de área**, categoria distinta de dungeon de exploração,
-> com critério completo em `docs/design/mundo-topologia.md` §4.2. O orçamento de 1 dungeon para a
-> Selve Profunda e o total de 13 áreas ficam intactos.
+> `docs/design/mundo-topologia.md`. Ele é **cena de clímax de área**, categoria distinta de dungeon
+> de exploração, com critério completo em `docs/design/mundo-topologia.md` §4.2. O total de 13 áreas
+> fica intacto. A conta das dungeons está no §4 daquele documento: na Selve Profunda são duas, a
+> Kola-SG3-12262 e uma opcional do Ato 3, com o detalhe na área cifrada (decisão do líder de
+> 30/12/2026).
 
-**Última revisão:** 2026-12-24: o final se escolhe na arena da Cúpula, depois da última luta, pela decisão do líder de 23/12/2026, e quantas sementes-relíquia voltam depende do final, como em `docs/narrative/diary/knowledge-gates.md` §4 (§4, §7); o ritual do Núcleo Kernbrot como clímax do arco Jaci, no Ato 3, que cura a Selve sem decidir o final, pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo (§4). Revisão anterior: 2026-05-19. Canônico deep-lore. Não modificar sem aprovação criador supremo.
+**Última revisão:** 2026-12-30: a conta das dungeons da Selve Profunda, na nota de orçamento, pela quinta leva de decisões do líder de 30/12/2026. Revisão anterior: 2026-12-24: o final se escolhe na arena da Cúpula, depois da última luta, pela decisão do líder de 23/12/2026, e quantas sementes-relíquia voltam depende do final, como em `docs/narrative/diary/knowledge-gates.md` §4 (§4, §7); o ritual do Núcleo Kernbrot como clímax do arco Jaci, no Ato 3, que cura a Selve sem decidir o final, pela decisão do líder de 24/12/2026 sobre os pontos em aberto do enredo (§4). Revisão anterior: 2026-05-19. Canônico deep-lore. Não modificar sem aprovação criador supremo.

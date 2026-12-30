@@ -33,7 +33,7 @@ Cada saída é sinalizada no próprio cenário, sempre do mesmo jeito (decisão 
 | Porta da rua do Vance | a escada do prédio, em uma tela, e o quarto do Gus, no Núcleo | aberta sempre, com volta (decisão do líder de 23/12/2026) |
 | Boca dos Dutos, no Pátio de Sucata, na metade norte | os níveis de cima dos Dutos Infernais | aberta desde o início, com volta (decisão do líder de 23/12/2026) |
 | Escadaria da Praça | a Praça da Compilação, no Núcleo | proposta; na fatia, **a decidir** na pendência 7 da primeira fatia |
-| Portão sul, pela metade sul (arena e corredor) | a Periferia | depois da primeira missão; se passa pelo Mercado, **a decidir** |
+| Portão sul, pela metade sul (arena e corredor) | a Periferia | depois da primeira missão, direto (decisão do líder de 30/12/2026). O Mercado da Sucata Honesta fica em outro caminho, que sai do Núcleo |
 
 ## Caminho principal da primeira missão
 
@@ -76,11 +76,9 @@ quarto do Gus → escada do Vance → porta da rua
 1. O que muda para quem desce aos Dutos antes de terminar a investigação, já que a descida não tranca (narrativa).
 2. Se o holograma mostra a Cúpula já no primeiro ato, e com que nome, já que o foreshadow da Sterling fica para o segundo ato (`gus-abertura.md` §13.9).
 3. As bordas da fatia: a escadaria da Praça e o portão sul (pendência 7 da primeira fatia).
-4. De que área é o Mercado, que fica entre o Núcleo e a Periferia.
-5. O sinal das saídas, igual no jogo inteiro (direção de arte), e o som como guia de caminho (frente de som).
-
+4. O sinal das saídas, igual no jogo inteiro (direção de arte), e o som como guia de caminho (frente de som).
 ## No teste
 
 A pergunta "você soube para onde ir?" (decisão do líder de 23/12/2026) vale aqui duas vezes: depois da rua e depois dos Dutos. O que mais o teste mede é área cifrada, `docs/_secret/investigacao-da-abertura-solucao.md`. O plano de teste é do `qa-engineer`.
 
-**Última revisão:** 30/12/2026: a coisa nova da área e a cerca do Pátio de Sucata, à vista já na ida, pelas decisões do líder de 30/12/2026.
+**Última revisão:** 30/12/2026: o portão sul leva direto à Periferia (Saídas), pela decisão do líder de 30/12/2026. Revisão anterior: 30/12/2026: o Mercado da Sucata Honesta entre o Núcleo e a Periferia, como no `PLACES.md` (Saídas). Revisão anterior: 30/12/2026: a coisa nova da área e a cerca do Pátio de Sucata, à vista já na ida, pelas decisões do líder de 30/12/2026.

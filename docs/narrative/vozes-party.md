@@ -1219,6 +1219,57 @@ Redação completa em `arco-principal.md` (Etapa 1 do climax); aqui só o guia d
 
 ---
 
+## AS 21 CONVERSAS DO GRUPO (assuntos aprovados pelo líder em 30/12/2026; falas por escrever)
+
+O líder aprovou o número, o aviso discreto com botão e os assuntos (`docs/decisoes-do-lider.md`: "Valem as 13, com reserva (Recomendado)" e "Valem as 8, com reserva (Recomendado)"). Nenhuma fala está escrita. As do Gus são só do líder (GW-37); as dos outros passam antes por roteiro de cena aprovado (GW-43).
+
+### 1. Regras de uso
+
+- De 4 a 8 falas, o tamanho das conversas deste arquivo.
+- Tocam no ponto de save seguinte ao gatilho, uma por ponto. Se há duas à espera, toca a mais antiga, e a outra fica para o ponto seguinte.
+- Quem não abre também recebe a conversa no Diário, marcada como não lida.
+- Fala só quem está no grupo. Ninguém sai do grupo, fora o Dante (decisão do líder de 30/12/2026): dois lutam com o Gus, e os outros continuam por perto. O Cauã é a voz de reserva, porque está presente da abertura ao fim.
+- Na maioria delas, o Gus ouve.
+- Nunca citam lugar, dica ou enigma aberto. Qualquer solução em que o jogo aponte a resposta contradiz esta decisão (GW-38).
+- A cena do perdão (seção do Gus, "Arco de falibilidade") fica fora das 21.
+- Depois da traição há um trecho sem humor (`caminho-do-jogador.md`), e as conversas dele seguem a regra.
+- Assuntos que este arquivo já usou e que não se repetem: o relógio, a "peça velha", o "meio-tom" e o "opaco".
+
+### 2. A lista
+
+| # | Gatilho | Quem fala | Sobre o quê | Versão reserva |
+|---|---|---|---|---|
+| 1 | Dutos, depois do aparato | Cauã e Gus | a primeira coisa que consertaram juntos | |
+| 2 | Câmara do Faraday | Cauã e Gus | o que o Cauã viu de fora enquanto o Gus ouvia | |
+| 3 | Zona do Silêncio, primeira dungeon | Cauã; o Gus ouve | quem não aguenta ficar sem ouvir os próprios passos | com a Linda |
+| 4 | Zona do Silêncio, segunda dungeon | os mesmos | o que cada um levaria se tivesse de sair de casa | com a Linda |
+| 5 | Vielas da Periferia | Cauã e Dante | crescer num lugar em que todo beco tem apelido | sem o Dante |
+| 6 | Festival, no Setor Mirage | Iara e Cauã | o aplauso gravado e a falta que o palco faz a ela | |
+| 7 | Selve Sombria | Cauã e Iara | gente de cidade na floresta e o susto com um bicho pequeno | sem a Iara |
+| 8 | Orla Recursiva | Jaci e Cauã | quem fingiu que não estava perdido | |
+| 9 | Catedrais, primeira dungeon | Bento e Cauã | o eco que entrega quem faz barulho; sem tocar nos mortos do Bento | |
+| 10 | Catedrais, segunda dungeon | Bento e Cauã | o baú quase vazio | sem o Bento |
+| 11 | Subsolo do Edifício Vance | Cauã; o Gus ouve | o que havia embaixo da casa o tempo todo | |
+| 12 | Ferrovelhos, depois da segunda das duas dungeons | todos | o que cada um guarda do Dante; sem humor | |
+| 13 | Selve Profunda | a Jaci puxa, e todos respondem | o que cada um faz na primeira manhã depois de tudo | |
+| 14 | Fim do arco do Cauã | Cauã e quem estiver | a prateleira de carregadores que ninguém cobra | |
+| 15 | Fim do arco da Iara | Iara e Linda | o Sérgio voltou diferente | com o Cauã |
+| 16 | Fim do arco do Bento | Bento e Cauã | a chave de uma porta lacrada | |
+| 17 | Fim do arco da Linda | Linda e Cauã | lembrar de ouvido depois que a fita se apagou | |
+| 18 | Fim do arco do Dante | Dante e Bento | o conserto de graça; a fala dele nunca entrega nada sozinha | com o Cauã |
+| 19 | Fim do arco da Jaci | Jaci e Iara | o ancião a quem o remédio chegou tarde | com o Cauã |
+| 20 | Quando o rádio liga | Cauã e Gus | uma voz de verdade no meio do chiado | |
+| 21 | Última preparação | todos os que estão no grupo | o que cada um quer deixar dito antes de subir | |
+
+- **Contas:** 13 de dungeon, 6 de fim de arco, 1 do rádio e 1 da última preparação. As versões reserva são oito, então são 29 textos curtos ao todo.
+- **Conversa 12:** quem não fizer o labirinto dos Ferrovelhos a ouve antes da última preparação.
+- **Conversas 3 e 4:** a primeira visita à Zona do Silêncio pode vir antes dos recrutamentos, e aí só o Cauã está com o Gus.
+- **Como medir:** mais da metade das conversas abertas pelo botão, e nenhuma aberta por menos de 34% dos jogadores (a testar).
+
+**Última revisão desta seção:** 30/12/2026: primeira versão, pelas decisões do líder de 30/12/2026 sobre as conversas do grupo.
+
+---
+
 **Fontes da pesquisa (traços de crianças superdotadas):**
 - [Davidson Academy, Gifted Student Characteristics](https://www.davidsonacademy.unr.edu/blog/gifted-student-characteristics/)
 - [Perfectionism and Anxiety: A Paradox in Intellectual Giftedness (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3408483/)

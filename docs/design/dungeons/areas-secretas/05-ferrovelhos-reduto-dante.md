@@ -11,9 +11,6 @@
 > §1.2: interferência, sem save nem mini-mapa lá dentro; com a carta Gaiola de Faraday equipada ou com a
 > fonte da interferência destruída, há save e mini-mapa (§2).
 
-> **Cross-ref:** uma das cinco peças do Rádio do Padre Landell, a bobina de Ruhmkorff, é achada
-> entre a sucata dos Ferrovelhos (`docs/design/mecanicas/radio-padre-landell.md` §6).
-
 ## Por que só 1, e por que ela não é puzzle
 
 Verbo da dungeon: onda de combate em arena de sucata até o núcleo. A área secreta não pede
@@ -40,4 +37,4 @@ Dante, um canto que ele mesmo não deixa os próprios aprendizes verem. O jogo n
 Dante guarda segredos; o próprio reduto dele já mostra, antes de qualquer cena, que uma parte
 dele é reservada e trancada mesmo dos seus.
 
-**Última revisão:** 26/12/2026: momento no jogo, depois da traição (decisão do líder de 26/12/2026, 13:54); o porquê do Dante fica fora desta dungeon (decisão do líder de 26/12/2026, 14:04: o esconderijo mostra só o que ele fez).
+**Última revisão:** 30/12/2026: o reduto não guarda peça do rádio, pela decisão do líder de 30/12/2026. Revisão anterior: 26/12/2026: momento no jogo, depois da traição (decisão do líder de 26/12/2026, 13:54); o porquê do Dante fica fora desta dungeon (decisão do líder de 26/12/2026, 14:04: o esconderijo mostra só o que ele fez).

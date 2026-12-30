@@ -214,7 +214,7 @@ A matriz conta os nós do catálogo, que são também o lado da força de cada d
 | XP acumulada, em unidades U | 1 //PLAYTEST | 2 //PLAYTEST | 3 //PLAYTEST | 5 //PLAYTEST | 8 //PLAYTEST | 13 //PLAYTEST | 21 //PLAYTEST | 34 //PLAYTEST |
 
 - **U** sai da folha de orçamento da campanha (`economia.md` §2.3), antes do código da economia, com o alvo de que quem enfrenta cada tipo até o teto feche a árvore ao entrar na última área; o `base_xp` da fórmula segue sem valor no canon. A XP só adianta os pontos da árvore e some da tela quando a árvore fecha (decisões do líder de 23/12/2026).
-- **Piso por marco.** Em cada marco designado da história, o piso dos sete sobe 1 //PLAYTEST ponto, fora da party inclusive, até chegar aos 8 no último marco designado, antes da luta final. Os pontos de cada personagem são o maior valor entre o piso e os pontos por XP. É o "boost narrativo offscreen" do Pillar 3 ("não defasa"), entregue em pontos e não em XP: a XP só compra a árvore, porque o jogo não tem nível (`combat.md`, linha 838).
+- **Piso por marco.** Em cada marco designado da história, o piso dos sete sobe 1 //PLAYTEST ponto, inclusive para quem não está na dupla da luta, até chegar aos 8 no último marco designado, antes da luta final. Os pontos de cada personagem são o maior valor entre o piso e os pontos por XP. É o "boost narrativo offscreen" do Pillar 3 ("não defasa"), entregue em pontos e não em XP: a XP só compra a árvore, porque o jogo não tem nível (`combat.md`, linha 838).
 - **Garantia:** o piso entrega os 8 pontos em qualquer dificuldade, inclusive no Hardcore, que tem o menor teto por tipo (`economia.md` §2.2). A XP adianta, mas nunca é a única porta.
 - **Sem crédito:** o ponto nunca se compra com crédito (renda fixa por luta, `economia.md` §2.2, e a doutrina do comedimento). O que custa crédito é trocar de lado, por divisão trocada (§1).
 - Os marcos designados são escolha do `narrative-designer` com o `game-producer`, a ratificar pelo líder; os candidatos naturais são os marcos de capítulo de `economia.md` §2.
@@ -278,7 +278,7 @@ A matriz conta os nós do catálogo, que são também o lado da força de cada d
    o teto da mão, o toolkit menos 1, é 5, igual à base da linha 128: nos companheiros, só o Bento tem espaço para crescer.
 5. **Resolvido pela decisão do líder de 30/12/2026:** a mão do Gus cresce uma carta com o último ponto da árvore e uma com o Realocador, peça do Tavus-Drive (§1; `economia.md` §7.3). A da árvore vem junto com o oitavo ponto, seja qual for o lado escolhido.
 6. `docs/design/pillars.md`, linha 101 ("conforme arquétipo"), contra `docs/decisoes-do-lider.md`, linha 39 ("pelo perfil").
-7. `docs/design/pillars.md`, linha 103 (fora da party, XP automático), contra `economia.md` §2 (o marco rende só crédito); a seção 7 concilia pelo piso.
+7. `docs/design/pillars.md`, linha 103 (fora da dupla da luta, XP automático), contra `economia.md` §2 (o marco rende só crédito); a seção 7 concilia pelo piso.
 8. `combat.md`, linha 934 (a árvore cresce AP e Scan passivo) é mais estreita que as quatro alavancas da decisão.
 9. `docs/decisoes-do-lider.md`, linha 39: a coluna de onde a decisão vive aponta só para `docs/design/pillars.md`.
 10. `knowledge-progression.md`, linha 149 (o Scan passivo custa 0 AP), contra as três ações: não está escrito se o Scan de 0 AP ocupa uma delas.

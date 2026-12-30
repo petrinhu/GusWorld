@@ -844,6 +844,35 @@ Duas camadas que se combinam:
 - **Sinais/preço (micro, o item):** mesmo num vendedor de boa fama, *aquele item* pode ter preço bom demais / sinal sutil de pirata. Caveat emptor — "o que não se vê" mora no bom-demais-pra-ser-verdade.
 - As **ferramentas (multímetro/Turing) NÃO revelam antes de comprar** (senão matariam o risco): são diagnóstico/cura **depois** (§11).
 
+### Gente e coisas que enganam (decisão do líder de 30/12/2026)
+
+A regra é do Pilar 1 (`docs/design/pillars.md`, "Quem pode mentir"): o sinal vem antes da escolha, e o prejuízo dá para recuperar. O que está marcado (ex.) é exemplo da equipe, e não canon fechado.
+
+**Com escolha do jogador (8):**
+
+| Quem ou o quê | O engano | O sinal, antes da escolha | O prejuízo |
+|---|---|---|---|
+| Vendedora das Memórias Engarrafadas (Setor Mirage) | vende lembrança que ninguém teve; prefere não vender ao Gus, e só vende se o jogador insistir | ela mesma diz que inventa na hora | 12 créditos |
+| Falsificadores (Setor Mirage) | holografia caseira vendida como boa | a imagem falha na borda, e o preço é baixo demais (ex.) | o item vale por uma luta (ex.) |
+| Informante disfarçado de adepto (Setor Mirage) | puxa conversa para saber o caminho do grupo | jaqueta cara demais, sapato da Sterling sob calça do Cult | uma patrulha a mais na rua seguinte |
+| Galpão "manutenção elétrica" (Periferia) | é um bunker da FIR | o piso xadrez aparece pela fresta | a luta começa em desvantagem |
+| Pedra falsa da Sterling (Selve Profunda) | é uma estação de drone | a pedra não tem musgo; o Cauã sente o pulso | um drone marca o grupo, e vem uma luta a mais |
+| Sensor da Sterling (Dutos Infernais) | dá leitura falsa | o painel da turbina, ao lado, mostra outro número (ex.) | o calor sobe, e a volta fica mais longa (ex.) |
+| Cartaz sobre o cripto-glifo (Núcleo Metropolitano) | a coordenada não leva a nada | ela cai num lugar já visitado (ex.) | uma caminhada |
+| Vendedor suspeito do Mercado | número inventado | é enigma: `faro-de-inacia.md`, com a solução na área cifrada | créditos |
+
+**De cenário (5), em que acreditar só atrasa uma pista que continua disponível:**
+
+| Quem ou o quê | O sinal |
+|---|---|
+| Holograma da Adila (Setor Mirage) | nunca pisca e repete a cada 11 segundos |
+| Placa da "Catedral do Vento Sereno" (Catedrais) | nenhum outro registro cita essa catedral |
+| Segunda antena do quintal do Mateus (Periferia) | é mais nova e fica escondida atrás da primeira; ele repete o que lhe disseram |
+| Terminal extra da oficina do Dante (Periferia) | o cabo sobe pelo teto |
+| Holograma da "relocação subsidiada" (Selve Profunda) | a mesma frase, em repetição |
+
+O orador Vitório Cardoso também engana (`docs/design/roster-analogos/21-helion-tusk.md`); o sinal dele é área cifrada, `docs/_secret/dicas-helion-tusk.md`.
+
 ---
 
 ## 15. Pirataria alcança ESPECIAL e SUPER (decisão do líder, 25/08/2026)
@@ -904,4 +933,4 @@ A bancada onde a cópia é gravada é a mesma do §4 (terminal de bancada fixo, 
 - **Camada pirata de ESPECIAL/SUPER (§15, decisão do líder 25/08/2026):** canon fechado, números em aberto → `economy-designer` (probabilidade de cada um dos 3 graus de falha, custo em crédito/material do craft, preço da cópia comprada pronta no mercado negro) — item `D42` do `TODO.md`. O mecanismo de entrega da SUPER original ao fim da missão-capstone foi fechado em 03/09/2026 (§15.6): as vinte peças são a chave, a carta está inteira.
 - **Bateria de baixa qualidade craftada a partir de lanches refinados e materiais sólidos (§5, decisão do líder 25/08/2026, ampliada em 05/09/2026 e 06/09/2026; herança de risco FECHADA em 25/08/2026):** canon fechado no mecanismo (refino gated, bancada compartilhada com reparo/pirataria, trade-off consumir×refinar, rede de segurança, terceira rota de compra, herança dos três riscos da bateria pirata comprada, exigência dos dois insumos líquidos juntos, os três materiais sólidos da receita — zinco, cobre e grafite —, mentor que entrega o conhecimento de filtrar — Brunus "Vetorial" Solveckt) → `economy-designer` (capacidade/usos, preço de compra do suco puro/água destilada, taxa de sucesso do refino, probabilidade numérica de cada risco herdado, quantidade de grafite por fonte e taxa de refino do carvão) — item `D43` do `TODO.md`. **Não sobrou lacuna de desenho sobre o mentor, sobre a fonte de zinco/cobre nem sobre a fonte de grafite:** o momento narrativo em que o personagem "aprende a filtrar" já está fechado acima (§5, mentor Brunus "Vetorial" Solveckt), a fonte de obtenção do zinco e do cobre também já está fechada acima (§5, ferro-velho como fonte principal, loja e negociação como rota alternativa, decisão do líder de 05/09/2026) — item `G32` do `TODO.md` —, e a fonte do grafite tem quatro vias abertas e não fechadas (carvão refinado, bateria velha reciclada, lápis, traje da Kola-SG3-12262), lista propositalmente não fechada pelo líder. O item `G12` cobre só a origem dos insumos alimentares (suco de limão e água com gás), não estes números de craft nem os materiais sólidos.
 
-**Última revisão:** 2026-12-30: o preço da comum pirata em token e a carta pirata que ninguém compra de volta (§14, Moeda), pelas decisões do líder de 30/12/2026. Revisão anterior: 2026-12-26: o saldo de token-rádio aparece com o Seu Bertoldo no primeiro encontro, antes das cartas piratas (§14, Moeda; decisão do líder de 26/12/2026, 12:29), o mercado negro aceita só token-rádio, sem crédito Sterling (§14, Moeda; decisão do líder de 26/12/2026, 10:16), e a compra pronta da cópia pirata custa token-rádio (§15.4). Revisão anterior: tudo no jogo usa bateria, inclusive as cartas, com arte na frente e no verso e blueprint do módulo atrás (decisão do líder de 08:35, ver `docs/design/mecanicas/filmadora-espectral.md` §4).
+**Última revisão:** 2026-12-30: a gente e as coisas que enganam (§14), pela decisão do líder de 30/12/2026. Revisão anterior: 2026-12-30: o preço da comum pirata em token e a carta pirata que ninguém compra de volta (§14, Moeda), pelas decisões do líder de 30/12/2026. Revisão anterior: 2026-12-26: o saldo de token-rádio aparece com o Seu Bertoldo no primeiro encontro, antes das cartas piratas (§14, Moeda; decisão do líder de 26/12/2026, 12:29), o mercado negro aceita só token-rádio, sem crédito Sterling (§14, Moeda; decisão do líder de 26/12/2026, 10:16), e a compra pronta da cópia pirata custa token-rádio (§15.4). Revisão anterior: tudo no jogo usa bateria, inclusive as cartas, com arte na frente e no verso e blueprint do módulo atrás (decisão do líder de 08:35, ver `docs/design/mecanicas/filmadora-espectral.md` §4).

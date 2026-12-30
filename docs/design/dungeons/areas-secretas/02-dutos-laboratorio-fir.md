@@ -5,8 +5,8 @@
 >
 > **Correção de 12/09/2026:** esta dungeon é o subsolo do Edifício Vance (`D27`), a mesma
 > estrutura subterrânea dos Dutos Infernais, vista aqui pela entrada do lado dos Dutos (o
-> laboratório FIR); ela não é uma dungeon separada de tipo "só batalhas". É a maior das 21
-> dungeons, tem duas entradas e segue o padrão da mista de `mundo-topologia.md` §4.1: 2 áreas
+> laboratório FIR); ela não é uma dungeon separada de tipo "só batalhas". É a maior das 13
+> principais, tem duas entradas e segue o padrão da mista de `mundo-topologia.md` §4.1: 2 áreas
 > secretas (decisão do líder de 30/12/2026).
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 2 (conceito da dungeon: hub com celas,

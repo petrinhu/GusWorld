@@ -1,12 +1,12 @@
 # Arcontes: três tradições, um mundo
 
-> **Status:** PROPOSTA. Não é canon até o líder decidir as pontas da seção 13.
+> **Status:** PROPOSTA, em parte decidida. O líder decidiu em 30/12/2026, por `AskUserQuestion`, as pontas P19, P23, P24, P25, P26, P27 e P28 (a P21, de Caim e Abel, já vinha decidida de 24/12/2026, salvo a contagem do par): seis inimigos aprovados; sete lugares aprovados, com os rostos conferidos em edição crítica antes do desenho; mesmo nome com a tradição dita no Bestiário; força Elite, abaixo do Demiurgo; os seis falam uma frase curta cada ao aparecer e têm um som próprio com legenda; Leviatã e Behemoth como as bordas do mundo; e os dez nomes da lista das doze ganham lugar e tarefa. **Falta:** as pontas P20 e P22, que não foram levadas ao líder; a exceção de contagem do par Caim e Abel, que segue como leitura da equipe; o texto das seis frases e das seis legendas dos sons, por aprovar; e a proposta de lugar e tarefa dos dez nomes, em preparo por outro agente. As decisões estão em `docs/decisoes-do-lider.md`, sexta leva de 30/12/2026.
 > **Data:** 11/10/2026.
 > **Origem:** decisão do líder de 11/10/2026, verbatim: *"acrescente os outros arcontes além de yaldabaoth (demiurgo)"*. A lista que ele mandou: *"behemoth, horaeus, ailoaeus, astaphaeus, adonai, sabaoth, iao, ialdabaoth, leviathan"*. Três escolhas por `AskUserQuestion`: **"quero tudo"** (entram os sete do Apócrifo de João e as doze autoridades); os nomeados **vivem no mundo por conta própria**, e a magia do Yaldabaoth invoca servos anônimos que não são estes; os rostos entram como **descrição escrita**, e a arte fica inteiramente com o líder.
 > **Companheiros:** `docs/narrative/deep/antagonists/demiurgo.md` (Yaldabaoth) e `docs/narrative/deep/antagonists/pleroma-setiano.md` (os seres acima dele). Este arquivo não redefine nenhum dos dois. Usa como base de geografia `docs/design/mundo-topologia.md` §2.
 > **Camada de rigor:** N4 (documento).
 > **Leis que governam este texto:** GW-02 (sem arte nem pipeline visual: os rostos são descrição de forma), GW-13 (canon desatualizado bloqueia), GW-14 (nada declarado morto por agente), GW-16 (sem homenagem a pessoa real), GW-29 (cortes; C-15 manda orçar conteúdo por área), GW-33 (atomização: o documento agrega porque a ordem de leitura é o próprio conteúdo), L-34, GW-38 (nenhum arconte resolve enigma pelo jogador). Do GODS_LAWS global, L-76 (falas em intent, nunca prosa final) e L-22 (pesquisa antes do planejamento).
-> **Tema proposto:** Fronteira. Confirmado ou não pelo líder na ponta P19.
+> **Tema proposto:** Fronteira. Segue sem confirmação do líder: a ponta P19, que este texto citava, tratou só dos homônimos.
 
 ---
 
@@ -26,7 +26,7 @@ Três tradições num documento só, porque a sobreposição entre elas é o pr�
 | **A. Setiana, os sete com rosto** | Apócrifo de João, passagem dos sete arcontes com forma animal (a conferir) | sete seres, cada um com forma de animal ou de fogo | 4 |
 | **B. Setiana, as doze autoridades** | Apócrifo de João, passagem separada das doze (a conferir) | doze nomes, sem forma descrita | 5 |
 
-**Regra de convivência.** Cada tradição tem IDs próprios: `OF-` para a ofita, `SE-` para os sete com rosto, `DZ-` para as doze. Nome igual em tradições diferentes gera **duas entradas**, nunca uma fusão. Dizer que dois nomes coincidem é fato sobre o texto, não prova que se trata do mesmo ser. Em jogo, a colisão de nome se resolve pelo rótulo de tradição no bestiário (ponta P19), não apagando uma das entradas.
+**Regra de convivência.** Cada tradição tem IDs próprios: `OF-` para a ofita, `SE-` para os sete com rosto, `DZ-` para as doze. Nome igual em tradições diferentes gera **duas entradas**, nunca uma fusão. Dizer que dois nomes coincidem é fato sobre o texto, não prova que se trata do mesmo ser. Em jogo, a colisão de nome se resolve assim, por decisão do líder de 30/12/2026 (ponta P19): o jogador vê o mesmo nome, e o Bestiário diz de que texto veio. Nenhuma das entradas é apagada.
 
 **Ialdabaoth não é entrada nova.** Ele aparece nas três tradições como nome do demiurgo (ou como figura ligada a ele), e a entrada canônica é `demiurgo.md`. A grafia `Ialdabaoth` é a da lista ofita; a grafia `Yaldabaoth` é a do documento que o líder já fechou. Os dois são o mesmo, e a mudança é só de grafia por tradição.
 
@@ -80,7 +80,7 @@ Sete seres, cada um com forma de animal ou de fogo, descritos no Apócrifo de Jo
 
 **Sobre Eloaiou e Ailoaios.** Os dois nomes são diferentes, de tradições diferentes: Eloaiou (SE-2, asno) e Ailoaios (OF-6, Mercúrio). A proximidade de grafia não é prova de identidade, e este documento não funde os dois.
 
-**Sobre a fonte.** A descrição dos rostos vem de tradução e de divulgação, não de edição crítica. Antes de virar canon de forma, a passagem tem de ser conferida (ponta P25).
+**Sobre a fonte.** A descrição dos rostos vem de tradução e de divulgação, não de edição crítica. Antes de virar canon de forma, a passagem tem de ser conferida em edição crítica, e a conferência vem antes do desenho: decisão do líder de 30/12/2026 (ponta P25).
 
 ---
 
@@ -103,7 +103,7 @@ Doze nomes, em passagem separada da dos sete. Uma fonte diz que são doze ao tod
 | DZ-11 | Melcheir-Adonein | raiz Adonein, próxima de Adonai, a conferir | lore |
 | DZ-12 | Belias | sem par | lore |
 
-**Por que as doze ficam como lore nesta proposta.** As fontes consultadas nomeiam as doze e não descrevem a função de cada uma. Encaixar uma em área, sem função confirmada, seria inventar canon. A ordem de trabalho é pesquisar primeiro e planejar depois (L-22 do GODS_LAWS global): o encaixe das doze espera a edição crítica (ponta P26).
+**Os dez nomes deixam de ser só lore (decisão do líder, 30/12/2026, ponta P26).** A coluna "Lugar no jogo" da tabela acima guarda o que a proposta de 11/10/2026 dizia ("lore"), e a decisão a substitui para os dez nomes das doze que não são Caim nem Abel: Athoth, Harmas, Kalila-Oumbri, Yabel, Adonaios, Abrisene, Yobel, Armoupiéel, Melcheir-Adonein e Belias. Cada um ganha lugar e tarefa no jogo, e o líder pediu que sejam "bem suaves". A proposta de lugar e tarefa está em preparo por outro agente e não entra neste documento antes de o líder aprová-la. As fontes consultadas nomeiam as doze e não descrevem a função de cada uma, e continuam sem descrever: a tarefa de jogo é desenho, não doutrina (seção 12). Athoth e Adonaios já têm também a presença SE-1 e o combate OF-4 (mesmo nome, outra tradição); como isso se encaixa fica para a proposta em preparo.
 
 **Caim e Abel: decisões do líder de 24/12/2026** (`docs/decisoes-do-lider.md`, entradas de 24/12/2026 às 15:52 e às 16:22; a morte do Dante sem discurso, entrada de 25/12/2026 às 08:01). A história de origem entra com a morte, contada sem discurso, como a do Dante.
 
@@ -163,7 +163,7 @@ No bairro em que a sucata some de um dia para o outro, ninguém tira nada da ban
 - **Fala:** a bancada não é ponto marcado de fala dos companheiros (decisão do líder de 07/12/2026 sobre frases curtas em pontos marcados do mapa). Ninguém comenta, nem durante nem depois da cena.
 - **Arte (GW-02):** a descrição é escrita; a forma visual é do líder. As fontes não dão forma às doze, e a dos dois irmãos na cena é a figura humana comum decidida acima.
 - **Orçamento de conteúdo por área (GW-29, corte C-15, seção 6.3):** a bancada e o terreno baldio cabem no encaixe de ambiente único do par; a cena é o custo a mais.
-- **Classificação:** a partir de 14 anos, sem ferida à mostra, pouco sangue, e o corpo não aparece depois da cena.
+- **Classificação:** a partir de 16 anos, sem ferida à mostra, pouco sangue, e o corpo não aparece depois da cena. No modo protegido, a cena tem versão suave: a imagem volta direto para Caim, sozinho, e para a lâmpada apagada do irmão (proposta; `docs/design/mecanicas/trava-dos-pais.md` §5, cena 2).
 - **Bestiário:** se Caim e Abel tiverem entrada no Bestiário (ponta P19), o texto é da voz do Gus e fica fora deste documento; ele não pode desmentir a morte.
 
 ---
@@ -189,7 +189,7 @@ O que o Yaldabaoth invoca em combate, como magia, são **servos anônimos e desc
 
 Cada nomeado consome conteúdo da área onde vive (GW-29, corte C-15: orçamento de conteúdo por área); os de combate consomem também 1 encontro da linha da área no D66; o limite de 2 encaixes é regra de desenho deste documento, sem coluna no D66. A seção 8 respeita esse limite. A Catedrais Neo-Sylvania, por exemplo, tem o Yaldabaoth (que já vaga lá por `demiurgo.md` §4) e um segundo nomeado (SE-6). A área faraday fica sem nomeado, por desenho (seção 8).
 
-**Exceção de contagem para o par de irmãos.** Caim e Abel são dois seres, mas um único conjunto de ambiente (seção 8.1). O limite conta **encaixes de ambiente**, e o par ocupa um. Em Distritos Inferiores ficam então dois encaixes: o par de irmãos e SE-3. Esta exceção é de desenho e vai à ratificação do líder junto com a seção 8.1.
+**Exceção de contagem para o par de irmãos.** Caim e Abel são dois seres, mas um único conjunto de ambiente (seção 8.1). O limite conta **encaixes de ambiente**, e o par ocupa um. Em Distritos Inferiores ficam então dois encaixes: o par de irmãos e SE-3. Esta exceção é de desenho e vai à ratificação do líder junto com a seção 8.1. Em 30/12/2026 o líder aprovou os sete lugares dos arcontes de presença, e Astaphaios em Distritos Inferiores é um deles, mas a pergunta não tratou do par de irmãos em palavras. A exceção de contagem segue, por isso, como leitura da equipe.
 
 ---
 
@@ -197,10 +197,10 @@ Cada nomeado consome conteúdo da área onde vive (GW-29, corte C-15: orçamento
 
 | Categoria | Quantos | Quais | Consequência em jogo |
 |---|---|---|---|
-| **Combate nomeado** | 6 | OF-2 a OF-7 | inimigo em área, com intent de combate (seção 9) |
-| **Presença nomeada** | 9 | SE-1 a SE-7, DZ-6 (Caim) e DZ-7 (Abel) | sem combate, sem fala; sinal de ambiente (seção 8); Caim e Abel têm também uma cena curta e muda (seção 5.1) |
-| **Lore** | 10 | DZ-1 a DZ-5 e DZ-8 a DZ-12 | só em texto de bestiário e de cosmologia; DZ-1 e DZ-5 remetem ao que o jogo já tem |
-| **Moldura** | 2 | FR-1 e FR-2 | não são entidade nem inimigo (seção 8.2) |
+| **Combate nomeado** | 6, aprovados em 30/12/2026 | OF-2 a OF-7 | inimigo em área, com intent de combate (seção 9), uma frase curta ao aparecer e um som próprio com legenda |
+| **Presença nomeada** | 9, os sete lugares aprovados em 30/12/2026 | SE-1 a SE-7, DZ-6 (Caim) e DZ-7 (Abel) | sem combate, sem fala; sinal de ambiente (seção 8); Caim e Abel têm também uma cena curta e muda (seção 5.1) |
+| **Os dez nomes das doze** | 10, com lugar e tarefa por decisão de 30/12/2026 | DZ-1 a DZ-5 e DZ-8 a DZ-12 | lugar e tarefa "bem suaves", em proposta por outro agente (seção 5); DZ-1 e DZ-5 remetem ao que o jogo já tem |
+| **Moldura** | 2 | FR-1 e FR-2 | não são entidade nem inimigo: as bordas do mundo, num texto e num desenho antigo (seção 8.2) |
 
 **Por que os seis da ofita são os inimigos:**
 - É a **única tradição com uma escada legível** (planetária, de Saturno à Lua), e cada um tem uma posição que o jogador pode ler sem enciclopédia.
@@ -209,9 +209,9 @@ Cada nomeado consome conteúdo da área onde vive (GW-29, corte C-15: orçamento
 
 **Por que os sete setianos são presença:** os rostos são descrição de forma, sem mecânica doutrinal definida. Viram sinal de ambiente, o que é mais barato em orçamento e não exige função que as fontes não confirmam.
 
-**Por que as dez restantes das doze são lore:** sem função confirmada (seção 5). Caim e Abel saem dessa conta por decisão do líder, e entram como presença conjunta.
+**Os dez restantes das doze:** a proposta de 11/10/2026 os deixava como lore, por falta de função confirmada nas fontes (seção 5). Em 30/12/2026 o líder decidiu que cada um ganha lugar e tarefa, "bem suaves". Caim e Abel saem dessa conta por decisão anterior do líder, e entram como presença conjunta.
 
-**Relação com o Yaldabaoth:** ele continua sendo o mini-boss de `demiurgo.md` §6. Os seis da ofita ficam abaixo dele na escada doutrinal. O tier absoluto de cada um (Elite ou Mini-boss) é do `lead-game-designer`, por `docs/design/mecanicas/combat.md` §13, e não entra aqui com número (ponta P28).
+**Relação com o Yaldabaoth:** ele continua sendo o mini-boss de `demiurgo.md` §6. Os seis da ofita ficam abaixo dele na escada doutrinal. Decisão do líder de 30/12/2026 (ponta P28): os seis são Elite, abaixo do Yaldabaoth. HP, AP e dano de cada um seguem com o `lead-game-designer`, por `docs/design/mecanicas/combat.md` §13, e não entram aqui com número.
 
 ---
 
@@ -243,11 +243,11 @@ Os tiers são os de `docs/design/mundo-topologia.md` §2 (tabela, linhas 19 a 26
 
 ### 8.2 Moldura: Leviatã e Behemoth
 
-Leviatã e Behemoth não são áreas, nem entidades, nem inimigos. São os **limites** do conjunto dos sete (seção 3.1). Nesta proposta, aparecem como **moldura da cosmologia**: texto de bestiário e de cosmologia, e nenhum encontro. Se o líder quiser que apareçam no mapa-mundo como fronteira visível, é uma decisão à parte (ponta P24), e não entra como entidade.
+Leviatã e Behemoth não são áreas, nem entidades, nem inimigos. São os **limites** do conjunto dos sete (seção 3.1). Decisão do líder de 30/12/2026 (ponta P24): aparecem como **as bordas do mundo, num texto e num desenho antigo**. Nenhum encontro, nenhuma entidade e nenhum inimigo. O texto e o desenho antigos ainda não existem: o momento exato em que o jogo os mostra (GW-41) e o desenho são tarefa à parte, e a forma visual é do líder (GW-02). Se o líder quiser, além disso, uma fronteira visível no mapa-mundo, é decisão nova.
 
 ---
 
-## 9. Intents de combate (stub, sem número, sem fala)
+## 9. Intents de combate (stub, sem número; falas por aprovar)
 
 Cada um dos seis tem **um intent próprio**, que não se repete. São stubs de desenho, para o `lead-game-designer` calibrar.
 
@@ -263,7 +263,7 @@ Cada um dos seis tem **um intent próprio**, que não se repete. São stubs de d
 **Restrições:**
 - Nenhum intent reordena a fila de iniciativa. Essa é a mecânica característica do Yaldabaoth (`demiurgo.md` §6), e não é repetida.
 - Nenhum intent toca portão, passagem ou engrenagem de enigma (GW-38). O intent de Iao não toca os portões das Sete Pontes, e o de Astaphaeus não puxa o jogador para fora da rota de nenhum puzzle.
-- Sem fala. Ponta P27 trata das falas, se o líder quiser alguma.
+- Fala e som (decisão do líder de 30/12/2026, ponta P27, resposta "2+3. As falas tem a ver com os originais"): cada um dos seis diz **uma frase curta ao aparecer** e tem **um som próprio, com legenda que descreve o som**. O texto das seis frases e das seis legendas **ainda não foi aprovado** pelo líder e não entra neste documento; a redação segue a GW-37 e a GW-43 (roteiro da cena antes da fala), e este documento não escreve fala final (L-76). A frase não resolve enigma nem aponta caminho (GW-38).
 
 ---
 
@@ -291,13 +291,13 @@ Qualquer solução em que o jogo aponte a resposta contradiz esta decisão. Deci
 - Não especifica arte, modelo, animação ou pipeline (GW-02). Os rostos são descrição de forma, e a arte é do líder.
 - Não dá tier numérico, nem AP, nem HP, nem dano.
 - Não funde tradições e não trata nome igual como o mesmo ser.
-- Não atribui função doutrinal às doze.
+- Não atribui função doutrinal às doze. A tarefa de jogo dos dez nomes, decidida em 30/12/2026, é desenho e vem em proposta à parte.
 - Não altera arquivo existente: `demiurgo.md`, `pleroma-setiano.md`, `mundo-topologia.md`, `CHARS.md`, `PLACES.md`, `TODO.md` e o `combat.md` ficam como estão.
 - Não cita nem sugere conteúdo de `docs/_secret/`.
 - Não conta a morte de Abel fora do modo da seção 5, sem discurso, numa cena curta e muda, e não mostra ferida nem o instante da morte.
 - Não cita o filho do líder (GW-16).
 - Não descreve os seres do Pleroma: eles estão em `pleroma-setiano.md`.
-- Não escreve fala final: nenhum nomeado tem fala nesta proposta (L-76 global).
+- Não escreve fala final (L-76 global): os seis de combate falam uma frase curta cada, por decisão de 30/12/2026, mas o texto está por aprovar e fica fora deste documento. Os de presença seguem sem fala.
 
 ---
 
@@ -305,17 +305,17 @@ Qualquer solução em que o jogo aponte a resposta contradiz esta decisão. Deci
 
 Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção recomendada primeiro.
 
-- **P19. Homônimos em jogo.** Recomendado: nome único em jogo, com o rótulo de tradição no bestiário (ex.: "Sabaoth (tradição A)"), e as duas entradas nunca são fundidas. Alternativa: nome de jogo com a tradição no próprio nome.
-- **P20. Sequência da escada.** Recomendado: periferia para o interior, leitura de Orígenes e Welburn (seção 3.2). Alternativa: ordem ascendente, leitura do estudo australiano, que inverte a escada.
-- **P21. Caim e Abel.** Decidido pelo líder em 24/12/2026: a história de origem entra com a morte, contada sem discurso, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum; depois da cena, a presença dos dois é só pelos postos da bancada (seção 5). Fica pendente a exceção de contagem da seção 6.3, para ratificação junto com a seção 8.1.
-- **P22. Ajuste em `demiurgo.md` §8.** Recomendado: uma linha dizendo que os arcontes invocados pelo Yaldabaoth são os servos anônimos deste documento (seção 6.2). Este documento não edita `demiurgo.md`.
-- **P23. Os seis inimigos.** Recomendado: aprovar a lista OF-2 a OF-7 como combate nomeado. Alternativa: reduzir para menos inimigos e passar os demais para presença.
-- **P24. Leviatã e Behemoth.** Recomendado: moldura da cosmologia, sem entidade no jogo (seção 8.2). Alternativa: presença de fronteira visível no mapa-mundo.
-- **P25. Encaixe dos sete setianos.** Recomendado: aprovar o encaixe da seção 8.1 para SE-1 a SE-7, com a passagem dos rostos conferida em edição crítica antes de virar canon de forma. Alternativa: ajustar área por área.
-- **P26. As doze.** Recomendado: lore apenas até a pesquisa em edição crítica (seção 5). Alternativa: encaixe por tema agora, o que exige aceitar a função inventada.
-- **P27. Falas.** Recomendado: nenhum nomeado fala nesta proposta (seção 9). Alternativa: intents de fala para o `narrative-writer`.
-- **P28. Tier absoluto dos seis.** Recomendado: Elite, abaixo do Yaldabaoth, que é Mini-boss. Alternativa: Mini-boss para algum deles. A decisão é do `lead-game-designer` e do líder, por `docs/design/mecanicas/combat.md` §13.
+- **P19. Homônimos em jogo.** DECIDIDA em 30/12/2026: "Mesmo nome, e o Bestiário diz de que texto veio (Recomendado)". O jogador vê o mesmo nome, e o Bestiário diz de que tradição veio cada um. As duas entradas nunca são fundidas.
+- **P20. Sequência da escada.** ABERTA (não foi levada ao líder). Recomendado: periferia para o interior, leitura de Orígenes e Welburn (seção 3.2). Alternativa: ordem ascendente, leitura do estudo australiano, que inverte a escada.
+- **P21. Caim e Abel.** Decidido pelo líder em 24/12/2026: a história de origem entra com a morte, contada sem discurso, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum; depois da cena, a presença dos dois é só pelos postos da bancada (seção 5). Segue pendente a exceção de contagem da seção 6.3, para ratificação junto com a seção 8.1: em 30/12/2026 o líder aprovou os sete lugares dos arcontes de presença, mas a pergunta não tratou do par em palavras, e a exceção continua marcada como leitura da equipe.
+- **P22. Ajuste em `demiurgo.md` §8.** ABERTA (não foi levada ao líder). Recomendado: uma linha dizendo que os arcontes invocados pelo Yaldabaoth são os servos anônimos deste documento (seção 6.2). Este documento não edita `demiurgo.md`.
+- **P23. Os seis inimigos.** DECIDIDA em 30/12/2026: "Aprovo os seis (Recomendado)". A lista OF-2 a OF-7 é combate nomeado, cada um com o truque da seção 9.
+- **P24. Leviatã e Behemoth.** DECIDIDA em 30/12/2026: "Como as bordas do mundo, num texto e num desenho antigo (Recomendado)" (seção 8.2). Falta o texto, o desenho e o momento em que o jogo os mostra.
+- **P25. Encaixe dos sete setianos.** DECIDIDA em 30/12/2026: "Aprovo os sete lugares (Recomendado)", com os rostos conferidos em edição crítica (livro de estudo) antes do desenho. A conferência ainda não foi feita.
+- **P26. As doze.** DECIDIDA em 30/12/2026: "sao seres gnósticos, opcao 2, todos semelhantes aos gnosticos, mas bem suaves" (opção 2: cada um dos dez nomes ganha lugar e tarefa; Caim e Abel seguem a decisão de 24/12/2026). Falta a proposta de lugar e tarefa, em preparo por outro agente, e a aprovação do líder sobre ela.
+- **P27. Falas.** DECIDIDA em 30/12/2026: "2+3. As falas tem a ver com os originais". Cada um dos seis diz uma frase curta ao aparecer e tem um som próprio, com legenda que descreve o som (seção 9). Falta o texto das seis frases e das seis legendas, que o líder ainda tem de aprovar.
+- **P28. Tier absoluto dos seis.** DECIDIDA em 30/12/2026: "Opcao 1" (inimigos fortes, abaixo do Demiurgo), isto é, Elite, abaixo do Yaldabaoth, que é Mini-boss. Os números seguem com o `lead-game-designer` (`docs/design/mecanicas/combat.md` §13).
 
 ---
 
-**Última revisão:** 2026-12-25. Caim e Abel: a morte do Abel sem discurso, numa cena curta e muda, e, com a do Dante, em comum só o que as duas têm: nenhum discurso, a imagem que sai no instante e volta com quem morre já no chão, e nenhuma ferida à mostra, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e seção 12). Caim e Abel: a história de origem contada sem discurso, como a morte do Dante, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e ponta P21). Revisão anterior: 2026-12-24. Caim e Abel: a história de origem entra com a morte, contada de forma calada, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum, e depois da cena a presença dos dois é só pelos postos da bancada, pelas decisões do líder de 24/12/2026 (seção 5). Aguarda o líder nas pontas P19, P20 e P22 a P28 e na ratificação da exceção de contagem (seção 6.3, ponta P21). Revisão anterior: 2026-10-11. Proposta N4.
+**Última revisão:** 2026-12-30. As oito respostas do líder sobre os arcontes, de 30/12/2026 (pontas P19, P23, P24, P25, P26, P27 e P28, e a nota da P21): seis inimigos, sete lugares, mesmo nome com o Bestiário dizendo o texto, força Elite, frase curta e som com legenda, bordas do mundo e lugar e tarefa para os dez nomes; P20 e P22 seguem abertas. Revisão anterior do mesmo dia: a cena da morte de Abel com a classificação em 16 anos e uma versão suave para o modo protegido (seção 5.4), pelas decisões do líder de 30/12/2026. Revisão anterior: 2026-12-25. Caim e Abel: a morte do Abel sem discurso, numa cena curta e muda, e, com a do Dante, em comum só o que as duas têm: nenhum discurso, a imagem que sai no instante e volta com quem morre já no chão, e nenhuma ferida à mostra, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e seção 12). Caim e Abel: a história de origem contada sem discurso, como a morte do Dante, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e ponta P21). Revisão anterior: 2026-12-24. Caim e Abel: a história de origem entra com a morte, contada de forma calada, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum, e depois da cena a presença dos dois é só pelos postos da bancada, pelas decisões do líder de 24/12/2026 (seção 5). Aguarda o líder nas pontas P20 e P22 e na ratificação da exceção de contagem (seção 6.3, ponta P21). Revisão anterior: 2026-10-11. Proposta N4.

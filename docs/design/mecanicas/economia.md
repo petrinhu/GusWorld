@@ -178,7 +178,7 @@ A derrota NÃO é game-over e NÃO perde progresso: é um **custo econômico** (
 - Revive a party a **13% do HP-máximo por ator** (sequência numérica recorrente; arredonda pra baixo; **piso 1 HP**). Ex: HP-max 34 → 4 HP, HP-max 55 → 7 HP.
 - Como o HP de Gus é o menor da party (combat.md §2.1), o % incide sobre statlines desiguais e **preserva a hierarquia de fragilidade** (companion tanky revive com mais HP absoluto; Gus segue o mais frágil).
 - Sai capenga, mas SEM death-loop: a **Análise Preditiva** (combat.md §2.1, recarrega por batalha) cobre o próximo golpe fatal, garantindo um colchão.
-- **Só ofertado em wipe REAL** (party toda incapacitada). Nunca acionável voluntariamente estando vivo.
+- **Só ofertado em derrota REAL**, com o Gus a 0 de HP (`modos-morte.md` §1). Nunca acionável voluntariamente estando vivo.
 - **Conta para o comedimento** (decisão do líder de 23/12/2026): o safe mode segue grátis e não deixa saldo negativo, mas acordar por ele por falta de crédito conta, no contador da doutrina do comedimento (§0; `proposta-economia-comedimento.md` §6.1), igual a contrair dívida.
 - **Anti-abuso (net-negativo sempre):** perder rende ~6 cr de "HP de mercado" (13% da party, ~18 HP, ~6 cr a 1 cr / 3 HP), mas custa o crédito do encontro (8 cr, §2.2) mais XP, loot e Knowledge, que NÃO são recebidos na derrota. Perder de propósito pra curar é sempre pior que curar pagando.
 

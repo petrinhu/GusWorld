@@ -9,7 +9,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Proveniência de assets gerados por IA
 
-> **Owner:** petrinhu. **Last-reviewed:** 2026-07-12. **Tipo Diátaxis:** reference.
+> **Owner:** petrinhu. **Last-reviewed:** 2026-12-30 (entrou o lote das 14 ilustrações dos contos; os outros lotes seguem como em 2026-07-12). **Tipo Diátaxis:** reference.
 
 Os assets próprios do GusWorld (arte, música, texto in-game) estão sob todos os direitos reservados (ver [ASSETS-LICENSE.md](../../ASSETS-LICENSE.md)). Para o criador poder reservar os direitos sobre um asset, ele precisa primeiro ter o direito de fazê-lo, isto é, ser o titular do copyright daquele asset. Quando o asset nasce de uma ferramenta de IA generativa de terceiro, esse direito depende dos Termos de Serviço daquela ferramenta (planos gratuitos costumam reter direitos de uso comercial ou de titularidade; planos pagos costumam ceder a titularidade ao usuário). Este documento rastreia, por asset ou lote, qual ferramenta gerou o conteúdo, quando, sob qual tier/plano, e qual é a base legal que sustenta o CC-BY-SA sobre aquele asset.
 
@@ -27,6 +27,7 @@ A tabela deste doc cobre apenas conteúdo **gerado por IA de terceiro**; a ficha
 | `resources/images/architecture/catedral_mae.png` (establishing shot da Catedral-Mãe, 2816x1536, ~6,6 MB; prompt em [`resources/prompts_images/feitos/CATEDRAL_MAE_IMAGEPROMPT.md`](../../resources/prompts_images/feitos/CATEDRAL_MAE_IMAGEPROMPT.md), que abre com "image prompt (nano banana)") | **Gemini 2.5 Flash Image ("nano banana")** — identificado por **C2PA assinado pelo Google embutido no PNG** (`Claim Generator Info Name: Google C2PA Core Generator Library`; `Actions Description: "Created by Google Generative AI. Applied imperceptible SynthID watermark."`), com **watermark SynthID** e um ingredient `parentOf` (fluxo gerar→editar do próprio Gemini). Sem qualquer marcador de xAI/Grok. | 2026-05-25 (mtime do arquivo) | **plano pago, confirmado pelo criador em 2026-07-12** (mesma ferramenta/conta da linha do Gemini acima; herda aquela confirmação, não é declaração nova) | ToS do provedor (Google Gemini): uso comercial do conteúdo gerado incluso no plano pago da conta do criador. Mesma base legal da linha `gus_vector.png`/`vance_dragon_glyph.png`. |
 | `resources/images/card-reference/clean-eletromag.png` e `resources/images/card-reference/faraday-cage-t.png` (restaurados de `resources/images/card-frame-tests/cards/` em 27/12/2026 por ordem do líder; a pasta `card-frame-tests/` foi removida, e os outros arquivos dela seguem removidos: `pixellab-frame-clean-v1.png`, `cards/CARTA-gaiola-faraday-amostra.png`; moldura base + figura interior da carta, `docs/design/card-frame-spec.md`) | PixelLab (`create_ui_asset` / geração de figura) | 2026-07-09 | **PRO Tier 1, confirmado pelo criador em 2026-07-12** | Mesma base do lote de sprites acima (PixelLab ToS, titularidade do usuário no plano pago). |
 | `assets/music/Arena_GusWorld.mp3` (tema de batalha/arena, único trecho musical gerado por IA no kit de áudio atual) | Suno | 2026-07-03 | **plano pago (Pro/Premier), confirmado pelo criador em 2026-07-12** | Suno ToS: no plano pago há atribuição (assignment) da titularidade do áudio gerado ao usuário. |
+| `docs/_secret/images/book_illustrations/tales/original/*.jpg` (14 ilustrações dos contos antigos que só abrem no modo aberto, com prompt nosso; ficam na área cifrada porque o repositório é público, decisão do líder de 30/12/2026; os contos estão em [`biblioteca-cintilante.md`](../narrative/biblioteca-cintilante.md) §9.4) | Grok (xAI), geradas pelo líder | 2026-12-30 | **a confirmar com o líder:** o plano da conta no dia da geração | ToS do provedor (xAI Grok): uso comercial do conteúdo gerado incluso no plano pago. Vale se o plano daquele dia for confirmado. Falta a ficha de origem de cada arquivo (seção seguinte). |
 
 ## Modelo da ficha de origem (uma por arquivo que vai ao jogo)
 
@@ -74,6 +75,6 @@ Os 3 arquivos SFX de menu (`menu_hover_provisorio.wav`, `menu_click_provisorio.w
 
 ## Nota de fecho
 
-A proveniência acima (ferramenta, tier, plano pago) foi **confirmada verbalmente pelo criador em 2026-07-12**, não por documento de billing anexado. O detalhamento de cobrança/plano por asset individual fica no histórico de conta de cada serviço (PixelLab, Tripo3D, Suno, Gemini, Grok), fora deste repositório.
+A proveniência acima (ferramenta, tier, plano pago) foi **confirmada verbalmente pelo criador em 2026-07-12**, não por documento de billing anexado. A linha das 14 ilustrações dos contos, de 2026-12-30, ainda espera a confirmação do plano. O detalhamento de cobrança/plano por asset individual fica no histórico de conta de cada serviço (PixelLab, Tripo3D, Suno, Gemini, Grok), fora deste repositório.
 
 *Recomendação técnica de rastreabilidade; validação jurídica formal cabe ao titular.*

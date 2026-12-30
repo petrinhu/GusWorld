@@ -35,7 +35,7 @@ O Diário é um **caderno escolar** do Gus, 11 anos, de papel, escrito à mão. 
 
 ### 1.2 Abertura e virada de página
 
-- **Abertura:** o caderno aparece sobre a tela de jogo, que fica em pausa (§8), com blur leve do mundo de fundo, e o Diário reabre na última aba e na última entry abertas (`current_tab` e `last_entry_open`, §9.2).
+- **Abertura:** o caderno aparece sobre a tela de jogo, que fica em pausa (§8), com blur leve do mundo de fundo, e o Diário reabre na última aba e na última entry abertas (`current_tab` e `last_entry_open`, §9.2). A única abertura diferente é a da volta ao jogo pelo menu inicial (§1.4).
 - **Virada de página:** o caderno tem as páginas para tocar e virar para a frente ou para trás, sem animação (decisão do líder de 26/12/2026).
 - **Em aberto, aguarda o líder:**
   - como o toque na página chega pelo teclado, pelo controle e pelo mouse, já que o toque na tela não é suportado (§4.1, §10), e que comando vira a página (§4.2);
@@ -50,6 +50,20 @@ Quando aberto, o caderno ocupa ~80% da tela. Os 20% periféricos mostram:
 - **Borda direita:** lombada, sticky notes coloridos pendurados (saem pra fora do livro).
 - **Topo:** tira de papel com o título "**DIÁRIO DO GUS**" escrito a mão por Gus, levemente torto.
 - **Rodapé:** rodapé funcional com hint de input (texto cursivo curto) + número de página relativo à aba.
+
+### 1.4 O Diário que abre sozinho na volta
+
+Decisão do líder de 30/12/2026 (`docs/decisoes-do-lider.md`, "Valem as duas (Recomendado)"): ao abrir um jogo salvo pelo menu inicial, o Diário abre sozinho, depois de carregar o jogo.
+
+1. Só acontece ao carregar pelo menu inicial. Nunca depois de uma derrota.
+2. Ordem na tela: as três últimas anotações da aba 1 (a testar), da mais nova para a mais velha, e depois as perguntas em aberto (§2.1.2).
+3. Espera o jogador, sem relógio. Uma tecla fecha.
+4. Com menos de três anotações, mostra as que existem. Sem nada escrito, não abre.
+5. Se o quebra-cabeça do Hardcore ficou no meio, ele abre primeiro, e o Diário não aparece (`docs/design/mecanicas/modos-morte.md` §2.3a).
+6. Não muda a página em que o Diário reabre com a tecla dele (§1.2).
+7. Anotação do Patch-Zero aparece com o sinal dela.
+
+**Como medir:** depois de uma semana longe, o jogador diz o que estava fazendo em até 34 segundos (a testar).
 
 ---
 
@@ -150,6 +164,39 @@ Wireframe (só estrutura, com marcador no lugar de todo texto):
 | [J] fechar    [Tab] mudar aba    [↑↓] navegar    [Enter] abrir |
 +----------------------------------------------------------------+
 ```
+
+### 2.1.2 Página de perguntas em aberto
+
+Decisões do líder de 30/12/2026 (`docs/decisoes-do-lider.md`): a página mostra a pergunta e o que o jogador já viu, sem lugar, sem dica e sem contagem, e só traz pergunta que este jogo responde. Esta subseção fixa a estrutura. A frase de cada pergunta, na voz do Gus, é do líder (GW-37) e ainda não está escrita.
+
+- **Onde aparece:** na aba 1, no molde da página de combo (§2.1.1).
+- **Entra** quando o jogador vê a pergunta nascer. **Sai** quando a resposta chega; o que aconteceu continua nas anotações comuns.
+- **O que a página não mostra:** lacuna com "??", contador ou aviso de fim. Sem pergunta em aberto, a página não existe.
+- **Fim de capítulo:** segue a regra de fechar uma pergunta e abrir outra (`docs/design/gdd.md` §7.2).
+- **Guarda do enigma (GW-38):** qualquer solução em que o jogo aponte a resposta contradiz esta decisão.
+
+**Prontas (6), entram já.** Os códigos CJ são os nós de `docs/narrative/caminho-do-jogador.md`, e os códigos MI, as linhas de `docs/narrative/misterios.md`.
+
+| # | Assunto | O que o jogador já viu | Entra | Sai | Mistério |
+|---|---|---|---|---|---|
+| 1 | o Cauã e a Subestação 7 | ele reage mal aos destroços | CJ1.09 | CJ2.CAU | MI-10 |
+| 2 | os dois aparelhos antigos que não conversam | um fala e não ouve, o outro fica mudo | fim do Ato 1 | CJ2.00a, quando o rádio liga | MI-11 |
+| 3 | a cadeira vazia na sala do Faraday | a luz mostra a mesa, sem ninguém | Ato 1 | Ato 2 | MI-75 |
+| 4 | os números que mudam sozinhos nos aparelhos | a oscilação no Diagnóstico de Hardware; a página nunca sugere que alguém causa isso | CJX.02 | CJ3.01 | MI-18 |
+| 5 | a última página do caderno do Kernbrot | área cifrada, `docs/_secret/misterios.md` | Ato 2 | CJ3.07 | MI-82 |
+| 6 | a visita à casa dos Vance | nada quebrado e três suspeitos | CJX.04 | CJX.08 | MI-19; falta marcar quando as duas cenas acontecem |
+
+**À espera de um pedaço (7).** Cada uma entra quando o que falta for escrito.
+
+| # | Assunto | O que falta | Mistério |
+|---|---|---|---|
+| 7 | o sumiço do Brunus | o motivo. É a primeira a resolver, porque é a pergunta que abre o jogo | MI-05 |
+| 8 | o vilarejo que não lembra de ter se mudado | a cena em que a pergunta nasce e a resposta escrita | MI-43 |
+| 9 | o médico que operou o olho da Jaci | a cena em que a pergunta nasce | MI-41 |
+| 10 | o ruído que escreve no Diário | a cena em que o Patch-Zero ganha nome | MI-09 e MI-15 |
+| 11 | as placas arrancadas da trilha | o lugar onde o jogador as reencontra | MI-90 |
+| 12 | as três pessoas que sumiram | o texto do livro da Biblioteca | MI-31 |
+| 13 | o que o Davi escondeu | hoje a pergunta e a resposta chegam no mesmo papel; só entra se a Inácia falar disso antes | MI-48 |
 
 ### 2.2 Aba 2: Docs Descobríveis
 
@@ -533,4 +580,4 @@ Resolução suportada: 1280×720 mínimo (o caderno renderiza ok em 720p), 1920�
 
 ---
 
-**Última revisão:** 26/12/2026: o Diário volta a ser de papel, um caderno escolar desenhado, com capa, etiqueta, mancha de café, adesivos e fita, sobre a tela de jogo em pausa, com páginas para tocar e virar sem animação e a arte do caderno gerada pelo líder (§1, §1.2, §1.3 e §9.1; a linha de virar a página em §4.2; o nome do objeto em §2, §3, §4.1, §4.2, §5, §6, §9.3 e §10; a luta em pausa em §11), pela decisão do líder de 26/12/2026; a capa (§1.1), o comando de virar a página, o som de abrir e de virar a página, a transição do caderno, o acabamento da arte e as bordas em 21:9 ficam em aberto, aguardando o líder. Revisão anterior: 23/12/2026: página de combo (§2.1.1) pelas decisões do líder de 23/12/2026; tamanho de letra, com o tamanho base no dobro do natural na tela-base de 1920x1080 (§3, §3.1 e §8), e par na tela do som do popup (§5) pelas decisões de acessibilidade e de letra do líder de 23/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H, UI/UX Spec do Diário. Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 30/12/2026: o Diário que abre sozinho na volta (§1.2, §1.4) e a página de perguntas em aberto (§2.1.2), pelas decisões do líder de 30/12/2026. Revisão anterior: 26/12/2026: o Diário volta a ser de papel, um caderno escolar desenhado, com capa, etiqueta, mancha de café, adesivos e fita, sobre a tela de jogo em pausa, com páginas para tocar e virar sem animação e a arte do caderno gerada pelo líder (§1, §1.2, §1.3 e §9.1; a linha de virar a página em §4.2; o nome do objeto em §2, §3, §4.1, §4.2, §5, §6, §9.3 e §10; a luta em pausa em §11), pela decisão do líder de 26/12/2026; a capa (§1.1), o comando de virar a página, o som de abrir e de virar a página, a transição do caderno, o acabamento da arte e as bordas em 21:9 ficam em aberto, aguardando o líder. Revisão anterior: 23/12/2026: página de combo (§2.1.1) pelas decisões do líder de 23/12/2026; tamanho de letra, com o tamanho base no dobro do natural na tela-base de 1920x1080 (§3, §3.1 e §8), e par na tela do som do popup (§5) pelas decisões de acessibilidade e de letra do líder de 23/12/2026. Revisão anterior: 2026-05-16. Canônico Bloco H, UI/UX Spec do Diário. Atualizações exigem aprovação do criador supremo.

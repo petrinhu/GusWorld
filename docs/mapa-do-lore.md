@@ -39,6 +39,7 @@ As treze áreas do mundo, cidades, dungeons, áreas secretas e interiores.
 - `docs/narrative/deep/settings/` (8 arquivos, dentro de `docs/narrative/deep/`) - a mesma lista de 8 biomas, em versão deep-lore expandida.
 - `docs/design/dungeons/` (23 arquivos) - dungeons e seus enigmas centrais: 8 dungeons na raiz da pasta (ex.: `catedrais-cordas-emaranhadas.md`, `periferia-pontes-de-konigsberg.md`, `subsolo-vance-disco-de-ouro.md`) mais a subpasta `areas-secretas/` (15 arquivos, índice em `_INDEX.md`) com as áreas secretas numeradas 01 a 13.
 - `docs/design/levels/blockout-distritos-inferiores.md` - o grafo de nós do primeiro distrito jogável (blockout).
+- `docs/narrative/biblioteca-cintilante.md` - a Biblioteca Cintilante por dentro: o que há nas estantes de cada andar e os contos antigos.
 - As **soluções** dos enigmas de dungeon vivem cifradas em `docs/_secret/dungeons/` (ver eixo 12, "A fronteira do cifrado").
 
 ## 3. Tempo
@@ -99,6 +100,7 @@ Magia, tecnologia, economia, energia - as regras que fazem o mundo funcionar.
 - **Puzzle:** `puzzle-gambito.md`, `terminal-estetica.md`.
 - **Economia:** `economia.md`, `proposta-economia-comedimento.md`.
 - **Save e energia:** `save-por-local.md`, `proposta-intensidade-campo-save.md`, `stamina.md` (a mecânica de Estamina).
+- **O que cada idade vê e o tempo de jogo por dia:** `trava-dos-pais.md`.
 - (todos os arquivos acima sem caminho completo estão em `docs/design/mecanicas/`.)
 - `docs/design/propostas/copy-stubs-combate.md` - stubs de texto de sabor para combate (não-canônico).
 
@@ -123,6 +125,7 @@ Diário, glossário, bestiário, documentos in-world que o jogador lê dentro do
 
 - **Soberano: `docs/narrative/in-world-docs.md`** - os 23 documentos descobríveis pelo Gus durante o jogo.
 - **Soberano da sub-camada "Diário do Gus": `docs/narrative/diary/_INDEX.md`** - o Diário do Gus (Bloco H), com 8 arquivos: `entries-docs-descobriveis.md`, `entries-fichas-bestiary.md` (eixo 5), `entries-manuscrito-glossario.md`, `entries-mapas-timeline.md`, `foreshadow-links.md`, `knowledge-gates.md` (inclui o schema de save), `ui-spec.md`.
+- `docs/narrative/dialogos/` (4 arquivos) - falas escritas para o jogo, por cena ou por uso; o `**Status:**` de cada arquivo diz o que está aprovado.
 - Trechos in-character de cronista (excertos de texto de dentro do mundo) aparecem também em `docs/narrative/deep/eras/era-1-pre-codigo/capitulo-09-08-...` e `capitulo-10-trecho-in-character-cronista-era-3.md` (eixo 3).
 - Os dois volumes que consolidarão a lore em livro (worldbuilding + antologia) são só blueprint editorial, cifrados: `docs/book/` (ver eixo 12).
 - Fora de `docs/`: `resources/dialogues/` (roteiro de diálogo em formato-texto próprio) e `resources/translations/` (locale pt-br/en) guardam texto in-game pronto para consumo; não foram contados na varredura deste mapa (escopo era `docs/`).

@@ -59,6 +59,8 @@ Iara já é desertora. Disputa de facção: ala pró-Sterling (Adila) vs ala art
 
 **O festival tem duas noites** (decisão do líder de 25/12/2026, entrada das 18:18): a empresa cancela a primeira, e a segunda, a desta resolução, termina com a Adila silenciada. Quando cai a primeira noite em relação ao recrutamento: em aberto, aguarda o líder.
 
+**O Gus no palco** (decisão do líder de 30/12/2026): na segunda noite, a Adila chama o Gus ao palco e pergunta pelo aparelho dele, e o tempo que ele ganha falando é o que a Iara usa nos bastidores (`docs/design/mecanicas/cena-do-palco-do-festival.md`).
+
 Destrava: **upgrade capa de refração** (clone holográfico permanente: Iara mantém um decoy passivo durante combate gratuito).
 
 ---
@@ -112,4 +114,4 @@ Iara estava em sub-quest opaca: ajudar Adila com "monitoramento de adeptos sens�
 
 ---
 
-**Última revisão:** 2026-12-26. As decisões do líder de 25/12/2026, entradas das 18:10, 18:13 e 18:18, sobre a Iara: a pasta do "bebê", o nome e o registro, quem a achou, o treino escondido aos 9, a pasta deixada aberta de propósito, os artistas que a esconderam e a reorientação do Sérgio, as cartas e o corredor, arte ou vingança, os clones de luz, a cena da galeria e a da Cena 5, a fala com e sem plateia, as duas noites do festival e o destino da Adila. Revisão de 2026-12-25: na Prova, a fala do Sterling à Iara é a versão longa, pela decisão do líder de 25/12/2026 sobre a fala do vilão para a Iara (Hero's Journey mini). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-30: o Gus no palco, na segunda noite do festival (Mini-quest pós-recrutamento), pela decisão do líder de 30/12/2026. Revisão anterior: 2026-12-26. As decisões do líder de 25/12/2026, entradas das 18:10, 18:13 e 18:18, sobre a Iara: a pasta do "bebê", o nome e o registro, quem a achou, o treino escondido aos 9, a pasta deixada aberta de propósito, os artistas que a esconderam e a reorientação do Sérgio, as cartas e o corredor, arte ou vingança, os clones de luz, a cena da galeria e a da Cena 5, a fala com e sem plateia, as duas noites do festival e o destino da Adila. Revisão de 2026-12-25: na Prova, a fala do Sterling à Iara é a versão longa, pela decisão do líder de 25/12/2026 sobre a fala do vilão para a Iara (Hero's Journey mini). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).

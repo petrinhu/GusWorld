@@ -237,6 +237,8 @@ O líder decidiu: **a tríade afeta como Yaldabaoth ataca cada membro da party.*
 - **Psíquico:** alvo secundário. O ataque é de contenção.
 - **Pneumático:** não é atacado diretamente. Ele reordena a posição desse membro, porque não o entende.
 
+**Como o jogador fica sabendo (decisão do líder, 30/12/2026):** "Descobre lutando, e o Bestiário confirma depois (Recomendado)". Nenhum texto antes da luta avisa que ele separa as pessoas em três tipos: o jogador percebe pelo jeito como ele ataca cada membro da party. Depois, o Bestiário confirma o comportamento. A classificação é **erro dele, não verdade do mundo**: o Bestiário a registra como o que o Yaldabaoth faz e crê, e não como o que cada membro é (seção 9.1, ponto 2, e seção 9.6).
+
 ### 9.5 Como o mundo desmente o Yaldabaoth, sem narrador
 
 A refutação não pode ser uma frase do narrador ("ele estava errado"): isso seria veredito sobre a ontologia, e o mundo não dá veredito. A refutação é **cena**, que o jogador lê:
@@ -250,7 +252,7 @@ A refutação não pode ser uma frase do narrador ("ele estava errado"): isso se
 ### 9.6 Limites da tríade no texto
 
 - **Ele não classifica o jogador como "pneumático" nem como "hílico" em definitivo.** Psíquico é a categoria intermediária, que é a do esforço; é a única que a fala dele usa para o jogador.
-- **O Bestiário não usa a tríade como categoria.** Os cinco estágios de documentação valem igual por tier (`docs/decisoes-do-lider.md`, linha de 05/09/2026), e a tríade não é tier.
+- **O Bestiário não usa a tríade como categoria do mundo.** A confirmação posterior da seção 9.4 descreve o comportamento do Yaldabaoth (ele ataca cada membro conforme o tipo que supõe), não a natureza de ninguém. Os cinco estágios de documentação valem igual por tier (`docs/decisoes-do-lider.md`, linha de 05/09/2026), e a tríade não é tier.
 - **O narrador não usa os termos.** Só o Yaldabaoth fala a tríade.
 
 ### 9.7 Ganchos do corpus
@@ -287,7 +289,7 @@ A refutação não pode ser uma frase do narrador ("ele estava errado"): isso se
 
 Garantias de texto, para o `narrative-writer` e para a revisão:
 
-1. **Reivindicação e classificação só em fala dele.** O narrador, o Diário e o Bestiário não afirmam nem negam a autoria, e não dizem qual natureza alguém tem.
+1. **Reivindicação e classificação só em fala dele.** O narrador, o Diário e o Bestiário não afirmam nem negam a autoria, e não dizem qual natureza alguém tem. A confirmação do Bestiário sobre a tríade (seção 9.4) registra só o comportamento dele, nunca a natureza de um membro.
 2. **Nenhum nó de diálogo dá veredito.** Se uma resposta afirma ou nega "ele fez o mundo", ou afirma ou nega que a tríade vale, a fala é reprovada.
 3. **Bestiário em cinco estágios** (`docs/decisoes-do-lider.md`, linha de 05/09/2026). O estágio máximo descreve comportamento e presença, nunca origem nem classificação.
 4. **Nenhum item, enigma ou cena de catedral confirma ou nega** a reivindicação. A refutação da tríade é cena, nunca frase (seção 9.5).
@@ -322,7 +324,7 @@ Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção re
 - **P3. Itens da recompensa.** Confirmar a leitura de que os itens valem só na primeira vitória e que, da segunda em diante, sai no máximo uma moeda (seção 7). Definir nomes e quantidade por dificuldade. Parcial (revisão 22/12/2026): `docs/decisoes-do-lider.md:159` registra que da segunda vitória em diante ele solta no máximo uma moeda; nomes e quantidades seguem abertos.
 - **P5. Relação com o Patch-Zero, lado dele.** Recomendado: o Patch-Zero não reage à negação (seção 10). Alternativa: ele reage, o que exige texto novo no `patch-zero.md`, que não posso alterar sem decisão.
 - **P7. Colisão de "psíquico".** Fechada em 11/10/2026: "psíquico" se mantém nos dois sentidos (`docs/decisoes-do-lider.md:160`; revisão 22/12/2026).
-- **P9. Alcance da tríade.** A decisão do líder põe a tríade no ataque dele. Pergunta: o alcance é só o ataque (recomendado, seção 9.4), ou ela também altera a fala ou o que o jogo mostra ao jogador? Parcial (revisão 22/12/2026): `docs/decisoes-do-lider.md:160` confirma que a tríade afeta como ele ataca cada membro da party; o resto do alcance segue aberto.
+- **P9. Alcance da tríade.** Fechada em parte em 30/12/2026: o jogador descobre a tríade lutando, e o Bestiário confirma depois (seção 9.4). A decisão do líder põe a tríade no ataque dele. Pergunta: o alcance é só o ataque (recomendado, seção 9.4), ou ela também altera a fala ou o que o jogo mostra ao jogador? Parcial (revisão 22/12/2026): `docs/decisoes-do-lider.md:160` confirma que a tríade afeta como ele ataca cada membro da party; o resto do alcance segue aberto.
 - **P11. Forma da fala "Eu sou Deus e não há outro Deus além de mim" em jogo.** Recomendado: usar a ideia, não a citação literal, porque a redação exata das fontes ainda não foi conferida (seção 14). Nota (revisão 22/12/2026): `docs/decisoes-do-lider.md:156` registra a decisão do líder de usar a vanglória na "forma literal"; a ponta segue aqui para o líder.
 - **P12. Tier dos seres do Pleroma.** Pergunta de tier, tratada em `pleroma-setiano.md`, seção 2.1.
 
@@ -338,4 +340,4 @@ Iconografia de cabeça de leão e corpo de serpente, se houver, é referência d
 
 ---
 
-**Última revisão:** 2026-10-11. Proposta N4, com decisões do líder de 11/10/2026 incorporadas. Aguarda o líder nas pontas P1a, P2b, P3 (parcial), P5, P9 (parcial), P11 e P12, e na divergência da Atelaiá (seção 4). Revisão 22/12/2026: P1b fechada em 11/10/2026: vence o combat.md; a correção do gdd.md §98 segue pendente (`docs/decisoes-do-lider.md:161`). P7 fechada em 11/10/2026: "psíquico" se mantém nos dois sentidos (`docs/decisoes-do-lider.md:160`).
+**Última revisão:** 2026-10-11. Proposta N4, com decisões do líder de 11/10/2026 incorporadas. Aguarda o líder nas pontas P1a, P2b, P3 (parcial), P5, P9 (parcial), P11 e P12, e na divergência da Atelaiá (seção 4). Revisão 22/12/2026: P1b fechada em 11/10/2026: vence o combat.md; a correção do gdd.md §98 segue pendente (`docs/decisoes-do-lider.md:161`). P7 fechada em 11/10/2026: "psíquico" se mantém nos dois sentidos (`docs/decisoes-do-lider.md:160`). Revisão 30/12/2026: a tríade se descobre lutando e o Bestiário a confirma depois, como erro dele (seção 9.4; `docs/decisoes-do-lider.md`, sexta leva de 30/12/2026).

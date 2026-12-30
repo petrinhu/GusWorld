@@ -88,9 +88,17 @@ Decidido no brainstorm 2026-06-23. O fim do combate e um LOG DE BUILD que imprim
 
 - **Formato:** o terminal imprime as etapas e os ganhos linha a linha (build rodando), nao um painel estatico. A satisfacao esta no scroll de sucesso.
 - **Vitoria:** imprime `BUILD SUCCEEDED` / `exit 0` + ganhos: XP, loot, Knowledge (o selo do bestiario sobe), mestria de carta (so o primeiro uso de cada carta por luta, por qualquer um do grupo, Pillar 1; maximo em 13 lutas, a testar, decisao do lider de 30/12/2026). **Metrica de build:** os turnos viram "compile time"; build rapido ganha rotulo de elogio (blazing fast / clean build) + BONUS de loot/XP por eficiencia; build lento recebe rotulo NEUTRO (nunca xinga). Liga com Knowledge (dominar = build mais rapido) e com o bonus de "lutar de verdade" do auto-kill.
-- **Derrota (party wipe):** imprime `BUILD FAILED` / `core dumped`, corta pro HOSPITAL (canon Pillar 4 + economia: `ActorIncapacitated` -> hospital). NAO e game-over, NAO perde progresso: a derrota e um CUSTO (cura proporcional ao dano, ~1cr/3HP). Hospital tematizado como "restaurando do snapshot".
-- **Sem creditos pro hospital (anti-softlock; parametros do economy-designer + criador 2026-06-23):** o jogador ESCOLHE, nunca trava:
-  - **Safe mode (gratis):** revive a party a **13% do HP max** (sequência numérica recorrente; piso 1 HP), "no optimizations". So ofertado em wipe REAL (nunca voluntario). Capenga sem death-loop (a Analise Preditiva cobre o golpe fatal seguinte). Anti-abuso: o HP ganho vale menos que o XP/loot/credito perdido ao morrer (perder e sempre net-negativo).
+- **Derrota:** a luta se perde quando o Gus chega a 0 de HP, e cada dificuldade tem o seu destino (`modos-morte.md` §1). O terminal imprime `BUILD FAILED` / `core dumped`. No Médio, corta para o HOSPITAL: não é game over e não perde progresso, porque a derrota é um CUSTO (cura proporcional ao dano, ~1cr/3HP), com o Hospital tematizado como "restaurando do snapshot".
+- **O que a tela de derrota mostra, nesta ordem (decisão do líder de 30/12/2026, "Valem as duas (Recomendado)"):**
+  1. a linha de falha, acima;
+  2. os três últimos golpes que derrubaram o grupo (a testar): quem bateu, em quem e quanto. Saem do registro da luta. Os drones do Sterling aparecem como bateria perdida;
+  3. o que já se sabe do inimigo: a ficha até onde o jogador chegou. O que falta fica em branco, sem contagem e sem dica;
+  4. o que acontece agora, conforme a dificuldade (`modos-morte.md` §1 e §3.3): no Fácil, volta ao último save, e o que se aprendeu do inimigo fica; no Médio, acorda no hospital; no Difícil, acorda longe, com as amarras do despertar; no Hardcore, a tela só aparece para quem falhou o quebra-cabeça, antes de voltar ao título;
+  5. um botão. No Fácil, na terceira derrota da mesma luta, aparece junto a oferta já aprovada de seguir a história sem prêmio, menos nas duas lutas finais.
+  - A tela espera o jogador e não dá conselho: nada de "faltou pouco" nem nota. Ela mostra fatos, e quem tira a conclusão é o jogador. Qualquer solução em que o jogo aponte a resposta contradiz esta decisão (GW-38).
+  - **Como medir:** 8 de 13 pessoas mudam alguma coisa na tentativa seguinte por causa do que leram (a testar).
+- **Sem creditos pro hospital, no Médio (anti-softlock; parametros do economy-designer + criador 2026-06-23):** o jogador ESCOLHE, nunca trava:
+  - **Safe mode (gratis):** revive a party a **13% do HP max** (sequência numérica recorrente; piso 1 HP), "no optimizations". So ofertado em derrota REAL, com o Gus a 0 de HP (nunca voluntario). Capenga sem death-loop (a Analise Preditiva cobre o golpe fatal seguinte). Anti-abuso: o HP ganho vale menos que o XP/loot/credito perdido ao morrer (perder e sempre net-negativo).
   - **OU cura completa a credito (divida = "taxa de recompilacao do snapshot"):** sai inteiro, devendo. Termos TRANSPARENTES no terminal antes de aceitar (Pillar 2, anti-Sterling: sem letra miuda):
     - **Principal:** 1 cura completa da party (~48cr no VS, escala sozinho).
     - **Juros:** 5% SIMPLES (nunca composto) sobre o principal, 1x por NOVA ZONA cruzada, teto 21% do principal (~11cr). Param de crescer no teto.
@@ -101,7 +109,7 @@ Decidido no brainstorm 2026-06-23. O fim do combate e um LOG DE BUILD que imprim
   - Tematizacao terminal: `insufficient funds` -> `[1] safe mode (13% HP, gratis)` / `[2] recompilar a credito (ver termos)`.
 - **Build NAO-otimizado (combate RESOLVIDO sem encarar; canon 2026-06-25, combat.md §19):** quando o jogador escolhe `Resolver sem encarar` (auto-resolve opt-in), o motor roda headless com a IA sub-otima (`AutoResolveBrain`) e o terminal de resultado imprime um build `-O0`, distinto do build a mao:
   - **Pulou e sobreviveu:** `building (no optimizations, -O0)...` -> `warning: combat resolved unattended` -> `BUILD SUCCEEDED` com loot REDUZIDO (sem rotulo de elogio de eficiencia; o `-O0` ja comunica "lento/sujo"). Penalidade de loot/dano por selo (x/y) = economia.md (economy-designer).
-  - **Pulou e deu wipe:** `building (no optimizations, -O0)...` -> `BUILD FAILED` / `core dumped` -> HOSPITAL (mesmo fluxo acima: safe mode gratis OU credito).
+  - **Pulou e perdeu:** `building (no optimizations, -O0)...` -> `BUILD FAILED` / `core dumped` -> o destino da dificuldade (`modos-morte.md` §1); no Médio, HOSPITAL (mesmo fluxo acima: safe mode gratis OU credito).
   - Contraste `-O0` (pulou, sem otimizar) vs `-O2` (encarou e otimizou, blazing fast + bonus) = feedback diegetico da escolha (Pillar 2: magia=software; encarar = compilar a mao otimizando).
 
 A economia do hospital (estes parametros) deve ser integrada formalmente em [`economia.md`](economia.md) via economy-designer.
@@ -298,6 +306,6 @@ A regra canonica: o motor (`domain/`, `core/`) permanece POCO puro; a BattleScre
 
 ---
 
-**Última revisão:** 30/12/2026, 09:40: a carta chega ao máximo de mestria em 13 lutas, a testar (§3.1), pela decisão do líder de 30/12/2026. Revisão anterior: 30/12/2026: a mestria conta só o primeiro uso de cada carta por luta, por qualquer um do grupo (§3.1), pela decisão do líder de 30/12/2026 (07:58). Revisão anterior: 24/12/2026: monitor menor que a tela-base e lista de resoluções do menu de configurações (D1 da §5), pelas decisões do líder de 24/12/2026, 07:58 e 09:00.
+**Última revisão:** 30/12/2026: o que a tela de derrota mostra, e em que ordem (§3.1), pela decisão do líder de 30/12/2026; o gatilho da derrota, pela decisão do líder de 30/12/2026, e o destino dela, como em `modos-morte.md` (§3.1). Revisão anterior: 30/12/2026, 09:40: a carta chega ao máximo de mestria em 13 lutas, a testar (§3.1), pela decisão do líder de 30/12/2026. Revisão anterior: 30/12/2026: a mestria conta só o primeiro uso de cada carta por luta, por qualquer um do grupo (§3.1), pela decisão do líder de 30/12/2026 (07:58). Revisão anterior: 24/12/2026: monitor menor que a tela-base e lista de resoluções do menu de configurações (D1 da §5), pelas decisões do líder de 24/12/2026, 07:58 e 09:00.
 
 **Revisão anterior:** 23/12/2026: tela-base de 1920x1080 e regra dos outros monitores (§2, D1 e D5 da §5, arena x painel da §5.2), pelas decisões do líder de 23/12/2026; selo de domínio com o nome Visto no D13, pela decisão do líder de 23/12/2026 sobre os níveis das conquistas (`conquistas.md`); opção "reduzir clarões" na entrada da luta (§3.3) e registro da luta que só avança quando o jogador aperta, com o modo sem pressa ligado (D8, §5.2), pelas decisões de acessibilidade do líder de 23/12/2026.

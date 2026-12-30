@@ -20,8 +20,8 @@ Toda ligação tem volta, salvo quando a coluna diz outra coisa.
 | 1 | Distritos Inferiores | Núcleo Metropolitano (Edifício Vance) | a porta da rua e a escada do prédio, em uma tela | aberta | sempre aberta | decisão de 23/12/2026 |
 | 2 | Distritos Inferiores | Núcleo Metropolitano | a escadaria da Praça da Compilação, que é do Núcleo, acima do bairro baixo | aberta | sim | proposta sobre a decisão de 23/12/2026 |
 | 3 | Distritos Inferiores | Dutos Infernais | a boca do Pátio de Sucata, na metade norte do bairro | aberta | sim | decisão de 23/12/2026 |
-| 4 | Distritos Inferiores | Periferia | o portão sul, pela metade sul do bairro (arena e corredor do Gambito) | aberta | sim | canon (`PLACES.md`; rascunho dos Distritos, referência de intenção); se passa pelo Mercado, a decidir |
-| 5 | Núcleo Metropolitano | Periferia | o Mercado da Sucata Honesta, a charneira | aberta | sim | canon (`01-cidade-cyber-gotica.md` §9); de que área é o Mercado, a decidir |
+| 4 | Distritos Inferiores | Periferia | o portão sul, pela metade sul do bairro (arena e corredor do Gambito) | aberta | sim | canon (`PLACES.md`; rascunho dos Distritos, referência de intenção); direto, sem passar pelo Mercado, que é a outra rota (linha 5; decisão do líder de 30/12/2026) |
+| 5 | Núcleo Metropolitano | Periferia | o Mercado da Sucata Honesta, a charneira | aberta | sim | canon (`PLACES.md`; `01-cidade-cyber-gotica.md` §9) |
 | 6 | Núcleo Metropolitano | Dutos Infernais | o Posto FIR, na entrada do nível 1 | credencial, painel hackeado (sub-quest de Knowledge Bronze) ou a Brecha do Setor 4-Norte, que o Cauã ensina e que vira atalho permanente depois do arco dele | sim | canon (`04-dutos-infernais.md` §2.2, §2.4, §7) |
 | 7 | Dutos Infernais | Núcleo Metropolitano (masmorra sob o Edifício Vance) | a porta soterrada; lugar proposto: os destroços da Subestação 7, onde o laboratório FIR ficou sob os escombros | visível do lado dos Dutos desde o início, soterrada; abre quando o Cauã termina o arco dele. Tranca só este atalho: a masmorra se entra pelo alçapão sob o tapete do Gus, no subsolo do Edifício Vance | depois de aberta, dos dois lados para sempre; do lado do Vance, invisível até abrir | decisões de 06/09/2026 e de 23/12/2026; lugar: proposta |
 | 8 | Núcleo Metropolitano | Zona do Silêncio | a Avenida Ressoante, com postes cromados do lado da cidade e de ferro escuro do lado do distrito | aberta | sim | canon (`07-zona-do-silencio.md` §9) |
@@ -65,10 +65,11 @@ Os três tipos são decisão do líder de 23/12/2026, com a regra em `docs/desig
 
 | Interior ou lugar | Tipo |
 |---|---|
-| As 21 masmorras | masmorra: todas com interferência, sem save nem mini-mapa lá dentro, a não ser com a carta Gaiola de Faraday equipada ou com a fonte destruída (`save-por-local.md` §1.2 e §2) |
+| Todas as masmorras | masmorra: todas com interferência, sem save nem mini-mapa lá dentro, a não ser com a carta Gaiola de Faraday equipada ou com a fonte destruída (`save-por-local.md` §1.2 e §2) |
 | A casa do Gus, no Edifício Vance | lugar seguro |
 | Os 20 interiores dos mestres | lugar seguro |
 | O QG dos Runners, o vilarejo do Pelicano Branco e as catedrais em uso | lugar seguro |
+| Os três andares da Biblioteca Cintilante (`docs/narrative/biblioteca-cintilante.md`) | lugar seguro (proposta de 30/12/2026) |
 | Lugar secreto de superfície | o tipo da área onde fica |
 | Área secreta dentro de masmorra | a regra da masmorra que a contém |
 | Cena de clímax de área (`mundo-topologia.md` §4.2) | sem save durante a cena, com ponto fixo antes dela |
@@ -91,9 +92,9 @@ A cadeia está em `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` §3
 1. Aprovar ou mudar cada linha marcada "proposta", e o tipo de lugar de cada área e interior.
 2. As portas a decidir: Núcleo e Mirage; a ponta da rota dos caminhões; a porta entre a Área faraday e os Dutos, que o líder ligou em 26/12/2026, 14:20, e que abre sem carta (decisão do líder de 26/12/2026, 15:11).
 3. O jeito de juntar o valor do pedágio do Anel Verde, que sempre se paga (decisão do líder de 25/12/2026, entrada das 17:58).
-4. De que área é o Mercado, e se o portão sul dos Distritos passa por ele.
+4. Fechado em 30/12/2026: o Mercado fica entre o Núcleo e a Periferia, como no `PLACES.md`, e o portão sul dos Distritos Inferiores leva direto à Periferia (decisão do líder de 30/12/2026). São duas rotas para a Periferia (linhas 4 e 5).
 5. O lugar da porta soterrada e da Subestação 7, que dois textos põem em lugares diferentes (`04-dutos-infernais.md` §9; `PLACES.md`).
 6. Se o jogador pode achar o alçapão sob o tapete do Gus, que o próprio Gus nunca notou, antes de a missão da Kola-SG3-12262 apontar para ele, no Ato 3 (`subsolo-vance-disco-de-ouro.md` §1 e §4). A porta soterrada tranca só o atalho da linha 7, e a cadeia da última masmorra é a única trava de acesso (decisão do líder de 23/12/2026).
 7. Se a ligação por baixo entre a face de cada catedral menor na cidade e a raiz dela na floresta (decisão do líder de 23/12/2026; `sinopse.md`, Catedrais Neo-Sylvania) é uma passagem que o jogador anda, entre quais áreas, e se entra nesta tabela como ligação ou como atalho.
 
-**Última revisão:** 26/12/2026, 15:11: a entrada da Área faraday livre, sem carta, e a carta da gaiola só para o lugar secreto dela, numa volta depois (linha 23 e seção 4, item 2), pela decisão do líder de 26/12/2026, 15:11.
+**Última revisão:** 30/12/2026: as duas rotas para a Periferia (linha 4 e seção 4, item 4), pela decisão do líder de 30/12/2026. Revisão anterior: 30/12/2026: a regra das masmorras sem número, porque a conta mudou, e o tipo de lugar proposto para a Biblioteca Cintilante (seção 2), pela quinta leva de decisões do líder de 30/12/2026. Revisão anterior: 26/12/2026, 15:11: a entrada da Área faraday livre, sem carta, e a carta da gaiola só para o lugar secreto dela, numa volta depois (linha 23 e seção 4, item 2), pela decisão do líder de 26/12/2026, 15:11.

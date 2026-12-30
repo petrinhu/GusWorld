@@ -33,7 +33,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 ## 3. Momento 1: o mercado (EE-23)
 
-**Onde:** Mercado da Sucata Honesta, gate de relacionamento **Friendly Inácia alto** (reaproveita o padrão de gate já usado em `CHARS.md`, na linha da Penha Lirio, para a sub-quest dela: mesmo NPC, mesmo tipo de gate, sub-quest distinta).
+**Onde:** Mercado da Sucata Honesta, com a **Inácia amiga** do jogador, pela regra das pessoas que lembram (`pessoas-que-lembram.md`; decisão do líder de 30/12/2026). Ela fica amiga de quem ajudou na banca dela ou trouxe notícia do Cauã, se não há mágoa aberta. O que machuca é acusar de mentir um vendedor honesto, à espera de prêmio; o que conserta é retirar a acusação na frente dele. Amiga, ela ensina o faro e passa o recado da Penha Lirio, que é outra sub-quest. **O sinal antes da escolha** (exemplo da equipe): ela avisa que acusar gente à toa custa caro naquele mercado. O aviso fala do risco e nunca diz quem mente. Qualquer solução em que o jogo aponte a resposta contradiz esta decisão (GW-38).
 
 **Loop de coleta:** ao interagir com vendedores do Mercado (Inácia incluída, e outros vendedores do mercado negro de `cartas-hardware...md` §14), o jogador pode **registrar** uma quantidade declarada (peças em estoque, unidades vendidas, lote recebido) no Diário: evento de domínio no mesmo espírito de `BestiaryEntryDocumented` (`docs/design/mecanicas/conquistas.md` §2.9), com o nome provisório `MarketNumberObserved(vendor_id, value)`. Nenhuma interface nova: o registro é uma linha de Diário, texto, não gráfico (§6).
 
@@ -101,4 +101,4 @@ Aplicado nesta mesma fatia (canon do líder, não invenção de agente): `CHARS.
 
 ---
 
-**Última revisão:** 23/12/2026. Canon do mecanismo, decisão do líder; a conquista entra no catálogo no nível ouro, escondida, e vai também à Steam, pelas decisões do líder de 23/12/2026 sobre conquistas (§8 e linha do C-08); margem de suspeito e prosa final continuam pendentes (§10.2, §10.3).
+**Última revisão:** 30/12/2026: a condição do Momento 1 é a Inácia amiga, sem número (§3), pela decisão do líder de 30/12/2026. Revisão anterior: 23/12/2026. Canon do mecanismo, decisão do líder; a conquista entra no catálogo no nível ouro, escondida, e vai também à Steam, pelas decisões do líder de 23/12/2026 sobre conquistas (§8 e linha do C-08); margem de suspeito e prosa final continuam pendentes (§10.2, §10.3).

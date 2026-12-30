@@ -24,10 +24,10 @@
 
 A tabela de tipos (`mundo-topologia.md` §4, "Tipos de dungeon") diz: tutorial 1, com o fim em puzzle
 puro · puzzle puro 3 · só batalhas 2 · labirinto 3 · mista 4, nas 13 dungeons principais; as sete
-dungeons extras ficam sem tipo até o líder decidir (`mundo-topologia.md` §10, item 5), e o tipo da do
-Novo Jogo+ também fica a decidir: 21 dungeons ao todo. A dungeon 14, o labirinto dos Ferrovelhos, não
+dungeons extras ficam sem tipo até o líder decidir (`mundo-topologia.md` §10, item 5). Com a opcional do Ato 3, de detalhe na área cifrada,
+são 21 na primeira partida, e a do Novo Jogo+ vem por cima (decisão do líder de 30/12/2026). A dungeon 14, o labirinto dos Ferrovelhos, não
 tem área secreta, e as sete extras também não (decisões do líder de 25/12/2026; `mundo-topologia.md`
-§4.1); a do Novo Jogo+ fica fora da conta. Por isso as 34 áreas secretas ficam todas nos 13 arquivos
+§4.1); a opcional e a do Novo Jogo+ ficam fora da conta. Por isso as 34 áreas secretas ficam todas nos 13 arquivos
 desta pasta, um por dungeon ou câmara: a primeira dungeon tem dois, o do tutorial (arquivo 1) e o da
 câmara do Faraday, que fecha essa dungeon (arquivo 13; decisões do líder de
 26/12/2026, 14:04 e 14:20). A dungeon do Núcleo Metropolitano (subsolo do Edifício
@@ -44,8 +44,8 @@ Infernais (laboratório FIR):
 | só batalhas | 2 | 1 | 2 |
 | tutorial, com a câmara do Faraday, puzzle puro, no fim | 1 | 5: a do tutorial, as 3 da câmara e a quinta (decisões do líder de 26/12/2026, 15:11, e de 30/12/2026) | 5 |
 | sem tipo (as sete extras) | 7 | 0 (decisão do líder de 25/12/2026) | 0 |
-| Novo Jogo+, tipo a decidir | 1 | fora da conta | 0 |
-| **Total** | **21** | | **34** |
+| opcional do Ato 3, na Selve Profunda (decisão do líder de 30/12/2026) | 1 | fora da conta | 0 |
+| **Total da primeira partida** | **21** | | **34** |
 
 ## A régua aplicada (por que cada área é área secreta, não sala extra)
 
@@ -92,4 +92,4 @@ a 2 áreas secretas, e só 1 (a "Área secreta A: A cela armada") está escrita.
 aqui: fica para o líder decidir, junto do `level-designer`, quando este arquivo voltar a ser
 trabalhado.
 
-**Última revisão:** 30/12/2026: a quinta área secreta da primeira dungeon aprovada, o subsolo do Edifício Vance com 2, o total de 34 com 33 escritas, e parte das pistas e dos títulos na área cifrada (decisões do líder de 30/12/2026).
+**Última revisão:** 30/12/2026: a opcional do Ato 3 na conta de 21 da primeira partida, e a do Novo Jogo+ por cima, pela quinta leva de decisões do líder de 30/12/2026. Revisão anterior: 30/12/2026: a quinta área secreta da primeira dungeon aprovada, o subsolo do Edifício Vance com 2, o total de 34 com 33 escritas, e parte das pistas e dos títulos na área cifrada (decisões do líder de 30/12/2026).

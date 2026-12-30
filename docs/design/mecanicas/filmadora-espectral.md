@@ -12,7 +12,7 @@ A filmadora espectral é um aparelho que o Gus inventa a partir do rádio do pad
 
 Decidido:
 
-- A base de madeira da bobina de Ruhmkorff, achada na sucata do reduto do Dante, tem um fundo falso. Dentro dele há notas de Landell de 1907 sobre o efeito que o Gus chama de Kirlian (decisão de 08:38). O detalhe da bobina está em `docs/design/mecanicas/radio-padre-landell.md` §6.
+- A base de madeira da bobina de Ruhmkorff, achada na Zona do Silêncio, tem um fundo falso. Dentro dele há notas de Landell de 1907 sobre o efeito que o Gus chama de Kirlian (decisão de 08:38). O detalhe da bobina está em `docs/design/mecanicas/radio-padre-landell.md` §6.
 - A filmadora mostra fantasmas e ecos que existem agora (decisão de 08:35).
 
 ## 2. O que a filmadora mostra e o que o Cronovisor mostra
@@ -57,13 +57,13 @@ Decidido (decisão do líder de 26/12/2026, 08:52):
 
 ## 6. Fundo falso
 
-- **Onde fica:** na base de madeira da bobina de Ruhmkorff que o Gus acha na sucata do reduto do Dante (decisão de 08:38, verbatim: "Opcao 1. É uma base de madeira").
+- **Onde fica:** na base de madeira da bobina de Ruhmkorff (decisão de 08:38, verbatim: "Opcao 1. É uma base de madeira"), que o Gus acha na primeira dungeon da Zona do Silêncio (decisão do líder de 30/12/2026).
 - **O que guarda:** notas de Landell de 1907, sobre o efeito que o Gus chama de Kirlian (decisão de 08:38).
 - **Nome:** o nome Kirlian é do Gus, para o efeito que as notas descrevem. Landell não usa esse nome nas notas.
 
 ## 7. Sustos
 
-- **Na noite em que o Gus entende o circuito:** faísca na ferramenta e mini-choques no corpo, só de susto (decisão de 08:38, verbatim: "1+2").
+- **Na noite em que o Gus entende o circuito:** faísca na ferramenta e mini-choques no corpo, só de susto (decisão de 08:38, verbatim: "1+2"). No modo protegido aparece só a faísca, porque criança imita. No modo aberto, quem libera os choques é o botão "Mortes e sangue" (decisão do líder de 30/12/2026, verbatim: "Mortes e sangue (Recomendado)"; `docs/design/mecanicas/trava-dos-pais.md` §4 e §5).
 
 ## 8. Fim do Ato 1: Faraday e Volta
 
@@ -93,4 +93,4 @@ Cada item diz o que falta decidir. Nada abaixo é canon.
 
 ---
 
-**Última revisão:** 2026-12-26: primeira versão, com as decisões das 08:35 e 08:38; depois, ajudante (Yakov), nomes (Fantascópio, Cauã), Faraday na primeira dungeon (só o Gus ouve) botão walkie-talkie como decisão final; depois, usos, cortes de 8% a 13%, sorteio na criação do save, aperfeiçoamento com o Yakov e mochila (08:52); usos por dificuldade (8, 5, 3 e 2), a Gaiola que cobre só a placa, o clímax e o eco que rende um plano (08:54); por fim, a reposição da bateria por craft ou compra, com bateria comum para um único uso, e os cortes somados (08:55); por fim, a vaga da filmadora como módulo do Tavus-Drive, que ocupa uma das vagas 2, 3, 5 e 8 (10:30).
+**Última revisão:** 2026-12-30: os choques da noite do circuito nos dois modos da trava dos pais (§7), pela decisão do líder de 30/12/2026. Revisão anterior: 2026-12-30: a bobina, com o fundo falso, fica na Zona do Silêncio (§1, §6), pela decisão do líder de 30/12/2026. Revisão anterior: 2026-12-26: primeira versão, com as decisões das 08:35 e 08:38; depois, ajudante (Yakov), nomes (Fantascópio, Cauã), Faraday na primeira dungeon (só o Gus ouve) botão walkie-talkie como decisão final; depois, usos, cortes de 8% a 13%, sorteio na criação do save, aperfeiçoamento com o Yakov e mochila (08:52); usos por dificuldade (8, 5, 3 e 2), a Gaiola que cobre só a placa, o clímax e o eco que rende um plano (08:54); por fim, a reposição da bateria por craft ou compra, com bateria comum para um único uso, e os cortes somados (08:55); por fim, a vaga da filmadora como módulo do Tavus-Drive, que ocupa uma das vagas 2, 3, 5 e 8 (10:30).
