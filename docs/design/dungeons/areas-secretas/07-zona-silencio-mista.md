@@ -29,11 +29,11 @@ espaço parece precisar defender, sinal de que estão guardando algo, não só p
 **O que conta:** ensina a diferença entre inimigo posicionado por rota e inimigo posicionado por
 valor, uma lição de leitura de encontro que serve o jogador pelo resto do jogo.
 
-## Área secreta B: A porta que só o barulho abre
+## Área secreta B: A porta frouxa
 
 **Pista:** uma porta trava visivelmente frouxa, balançando um pouco sozinha; ela não abre por
-força bruta, mas racha visivelmente mais a cada vibração forte próxima (efeito colateral de
-combate abafado nas redondezas).
+força bruta. O resto da pista, e o título original, são área cifrada, no arquivo indicado
+abaixo.
 
 **Como se entra:** área cifrada, em
 `docs/_secret/dungeons/areas-secretas-07-zona-silencio-mista-solucao.md`.
@@ -41,5 +41,5 @@ combate abafado nas redondezas).
 **O que guarda:** categoria: pequeno puzzle acústico interno + recompensa de resolução (crafting
 ou lore leve). Conteúdo exato: produção.
 
-**O que conta:** reforça, no nível da área secreta, o mesmo ensinamento da dungeon inteira: som
-e combate não são sistemas separados aqui, um afeta o outro.
+**O que conta:** reforça, no nível da área secreta, o mesmo ensinamento da dungeon inteira. O resto é área
+cifrada, no mesmo arquivo.

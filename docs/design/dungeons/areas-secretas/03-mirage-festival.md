@@ -34,14 +34,14 @@ tem.
 que a missão de Iara existe para desligar não é um evento pontual, é a textura permanente do
 lugar.
 
-## Área secreta B: O eco que não bate
+## Área secreta B: A sala espelhada
 
 **Onde vive:** uma sala com uma superfície espelhada de cenário, próxima à entrada superior das
 Catacumbas Cult (nível -1).
 
-**Pista:** o reflexo no espelho de cenário não acompanha o som dos passos do jogador: o eco
-vem de um lugar levemente diferente de onde o reflexo mostra o personagem, uma dissonância
-audiovisual perceptível parando e ouvindo.
+**Pista:** uma dissonância audiovisual na sala, perceptível parando e prestando
+atenção. O que ela é, e o título original, são área cifrada, no arquivo indicado
+abaixo.
 
 **Como se entra:** área cifrada, em
 `docs/_secret/dungeons/areas-secretas-03-mirage-festival-solucao.md`.
@@ -53,13 +53,13 @@ audiovisual perceptível parando e ouvindo.
 Mirage): o jogador sente o mesmo tipo de dissonância sensorial que fez dela desconfiar do Cult,
 sem que ninguém precise dizer isso em voz alta.
 
-## Área secreta C: O ciclo completo do Caleidoscópio
+## Área secreta C: O segredo do Caleidoscópio
 
 **Onde vive:** dentro do próprio Caleidoscópio (Mirage), sub-local já canônico.
 
-**Pista:** o padrão de luzes rotativas do Caleidoscópio se repete num ciclo fixo; numa fração
-específica do ciclo, e só nela, um vão no chão fica visível por baixo do padrão de luz, visível
-só para quem observa o ciclo inteiro sem se mexer, não para quem passa correndo.
+**Pista:** está no padrão de luzes rotativas do Caleidoscópio, que se repete num ciclo
+fixo. O resto da pista, e o título original, são área cifrada, no arquivo indicado
+abaixo.
 
 **Como se entra:** área cifrada, em
 `docs/_secret/dungeons/areas-secretas-03-mirage-festival-solucao.md`.

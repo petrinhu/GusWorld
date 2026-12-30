@@ -32,17 +32,17 @@ produção.
 **O que conta:** a Periferia é remendada por quem vive nela; um ralo fora do padrão é sinal de
 mão humana recente, não de acidente.
 
-## Área secreta B: O varal que aguenta peso
+## Área secreta B: O vão interno do quarteirão
 
-**Pista:** um varal de roupas entre dois prédios está esticado ao ponto de balançar quase reto,
-mais tenso do que qualquer outro varal do bairro, afordância honesta de que aguenta peso.
+**Pista:** um detalhe do bairro, entre dois prédios, que destoa dos outros iguais a ele. Qual é, e o título
+original, são área cifrada, no arquivo indicado abaixo.
 
 **Como se entra:** área cifrada, em
 `docs/_secret/dungeons/areas-secretas-04-periferia-vielas-solucao.md`.
 
 **O que guarda:** categoria: célula de leitura espacial. A célula alcançada é um vão interno do
-quarteirão, cercado de prédios e sem entrada pela rua (só o varal liga as duas bordas). Geometricamente,
-esse ponto fica mais perto de várias bocas de viela ao mesmo tempo do que qualquer célula acessível
+quarteirão, cercado de prédios e sem entrada pela rua (o acesso é área cifrada). Geometricamente, ele fica mais
+perto de várias bocas de viela ao mesmo tempo do que qualquer célula acessível
 pela rua, que ficam espalhadas cada uma numa esquina diferente do quarteirão. Quando a party chega a
 essa célula, várias bocas entram de uma vez só no alcance de Scan que ela já tem (Óculos Táticos
 captando, Matriz Ortodôntica amplificando, o mesmo raio de sempre, upgradável como em qualquer outro
@@ -51,9 +51,9 @@ sem câmera elevada e sem sistema novo. A recompensa é essa revelação simult�
 (reorientação, não item). Conteúdo material: produção. Se essa revelação no HUD conta como mapa, e some
 com o mini-mapa quando o sinal da dungeon está ligado (`save-por-local.md` §1.2): em aberto, aguarda o líder.
 
-**O que conta:** ao ver várias bocas de viela acenderem juntas no HUD, de um ponto que só o varal
-alcança, o jogador enxerga que o labirinto de vielas tem uma lógica de bairro remendado que
-nenhuma rota no chão revela de uma vez só: o padrão só se lê inteiro de um centro que a rua não
+**O que conta:** ao ver várias bocas de viela acenderem juntas no HUD, de um ponto só, o
+jogador enxerga que o labirinto de vielas tem uma lógica de bairro remendado que nenhuma
+rota no chão revela de uma vez só: o padrão só se lê inteiro de um centro que a rua não
 alcança.
 
 ## Área secreta C: O sigilo na porta

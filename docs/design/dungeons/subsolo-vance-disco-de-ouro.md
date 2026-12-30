@@ -42,7 +42,7 @@ computável, não decreto de lore) que só cede a um pequeno teste de lógica/se
 ali a mesma leitura de padrão que a porta em forma de LP da Kola-SG3-12262 vai cobrar depois
 (`D21` beat 3). Combate é raro e concentrado perto do fim, não distribuído em toda a extensão.
 
-**Forma:** trilha curta e linear, com desvios opcionais de retorno garantido que levam às 3 áreas secretas da exceção de `mundo-topologia.md` §4.1 (2 pendentes, D61), não a caminho alternativo
+**Forma:** trilha curta e linear, com desvios opcionais de retorno garantido que levam às 2 áreas secretas de `mundo-topologia.md` §4.1 (1 pendente, D61), não a caminho alternativo
 (triagem D66 de 22/12/2026, a ratificar), mais uma **segunda entrada**, pelos Dutos Infernais (seção 4).
 
 **Parada obrigatória na Biblioteca Cintilante** (`PLACES.md:127`, acervo do auge cooperativo da Era
@@ -135,6 +135,6 @@ pelo Edifício Vance sempre funciona sozinha (decisão do líder de 23/12/2026).
 - **Propagado:** `docs/design/mundo-topologia.md` §4, §4.1, §4.2 e a lista de conceitos já refletem
   esta dungeon, a fusão com o slot dos Dutos Infernais e a porta de três estados.
 - **Produção (fora deste documento, só quando a engine de mapa existir):** layout sala-a-sala, com
-  `level-designer` (`mundo-topologia.md` §10 item 1); conteúdo das três áreas secretas (item 3 do
+  `level-designer` (`mundo-topologia.md` §10 item 1); conteúdo das duas áreas secretas (item 3 do
   mesmo §10); redação em prosa da entrega do disco e da cena na Biblioteca Cintilante, por
   `narrative-writer`, só depois de aprovação deste conceito.

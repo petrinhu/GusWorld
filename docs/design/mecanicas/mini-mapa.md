@@ -43,7 +43,7 @@ Por cima do módulo, são **3 missões paralelas**, e cada uma destrava uma cama
 
 Baús/tesouros clássicos não existem. Detalhamento canônico (nesta seção, §0.1):
 - **TODAS as dungeons SÃO repositórios perdidos / corrompidos** (as 21 de `mundo-topologia.md` §4).
-- **O loot nunca é dinheiro/joia.** É **peça de hardware**, **código compilável** (mais barato) ou **algoritmo** (mais caro), **gravado no SSD da party** até ser **vendido** (vira Crédito) ou **usado**. Preço de venda (decisão do líder de 23/12/2026): o achado pequeno vale **13 a 34 cr**; o objeto grande de masmorra, **55, 89 ou 144 cr**; o preço é o mesmo em qualquer loja (`economia.md` §2).
+- **O loot nunca é dinheiro/joia, com uma exceção só:** o bilhete do baú do altar da Catedrais #2 traz um código que o Tavus-Drive lê, e de 0 a 5 cr caem na conta (decisão do líder de 30/12/2026; `economia.md` §2). Fora ele, o loot é **peça de hardware**, **código compilável** (mais barato) ou **algoritmo** (mais caro), **gravado no SSD da party** até ser **vendido** (vira Crédito) ou **usado**. Preço de venda (decisão do líder de 23/12/2026): o achado pequeno vale **13 a 34 cr**; o objeto grande de masmorra, **55, 89 ou 144 cr**; o preço é o mesmo em qualquer loja (`economia.md` §2).
 - **O baú da única dungeon extra que tem baú dá uma peça de valor, não créditos** (decisões do líder de 25/12/2026). O preço de venda dela segue as faixas que o líder aprovou para o baú, pela dificuldade: **21 a 55 cr no Fácil, 13 a 34 no Médio, 8 a 21 no Difícil**; o Hardcore não está nas faixas (§8).
 - **Dois pools distintos de drop (decisão do criador 2026-07-14, achado PS-R3):** não confundir os dois sistemas canônicos:
   - **Pool A — loot de repositório/dungeon:** hardware/código/algoritmo grande, **só-pra-vender** (Pillar "faz-se dinheiro com trabalho"), exceto os 3 do mini-mapa. É o que este doc descreve.
@@ -51,7 +51,7 @@ Baús/tesouros clássicos não existem. Detalhamento canônico (nesta seção, �
   - Regra prática: se um drop **entra numa receita**, é Pool B (craft); senão, é Pool A (vender). Os 3 do mini-mapa são a exceção nomeada do Pool A (usáveis, não vendáveis por padrão).
 - **Quase tudo do Pool A é pra vender.** Os **ÚNICOS itens do Pool A usáveis pela party** são os **3 componentes do mini-mapa: o implante, a VRAM e a skill de marcadores**. Todo o resto do Pool A (demais hardware/código/algoritmo) é ativo só-pra-vender.
 - **Vender/recomprar vale pra implantes E skills.**
-- **Axiologia econômica canon:** *"não se acha dinheiro, se faz dinheiro com esforço e trabalho duro"* — o jogador acha ATIVOS e os converte em Crédito por trabalho (explorar/decifrar/vender). Reforça `ESCOPO.md`, princípio 1.
+- **Axiologia econômica canon:** *"não se acha dinheiro, se faz dinheiro com esforço e trabalho duro"* — o jogador acha ATIVOS e os converte em Crédito por trabalho (explorar/decifrar/vender); a única exceção é o bilhete do baú do altar da Catedrais #2 (acima). Reforça `ESCOPO.md`, princípio 1.
 
 Casa com Pillar 2 (magia = software) e a compilação-no-cast das cartas.
 
@@ -166,4 +166,4 @@ Abertos pelas decisões do líder de 25/12/2026 e 26/12/2026, cada um uma decis�
 
 ---
 
-**Última revisão:** 26/12/2026: o lugar do Módulo de Rastro, na sucata do Pátio, e a cidade inicial, o Núcleo Metropolitano e os Distritos Inferiores (§0); o mapa grande com ruído visual dentro das dungeons com o sinal ligado e os gastos de bateria lá dentro (§6); e a lista de fios abertos da §8, com a VRAM e os marcadores dentro das dungeons e o Emissor do Tesla diante da fonte em aberto (§6, §8), pelas decisões do líder de 26/12/2026.
+**Última revisão:** 30/12/2026: a única exceção à regra do achado, o bilhete do baú do altar da Catedrais #2 (§0.1), pela decisão do líder de 30/12/2026. Revisão anterior: 26/12/2026: o lugar do Módulo de Rastro, na sucata do Pátio, e a cidade inicial, o Núcleo Metropolitano e os Distritos Inferiores (§0); o mapa grande com ruído visual dentro das dungeons com o sinal ligado e os gastos de bateria lá dentro (§6); e a lista de fios abertos da §8, com a VRAM e os marcadores dentro das dungeons e o Emissor do Tesla diante da fonte em aberto (§6, §8), pelas decisões do líder de 26/12/2026.

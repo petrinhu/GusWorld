@@ -35,13 +35,13 @@ Para visitas posteriores: o QG dos Runners, no nível 3, e o pilar grande, no n�
 | 1 | A descida | média | Da luz da rua para a luz fluorescente fria do acesso de cima. |
 | 2 | A porta da masmorra de abertura | baixa, respiro | O ponto de save, antes do primeiro trecho tenso (pendência 4 da primeira fatia). Na primeira passagem, a música do Gus vira chiado (`docs/narrative/dialogos/chiado-e-fala-do-faraday.md`, decisão do líder de 26/12/2026, 15:09). |
 | 3 | A busca da fonte | média, subindo | A turbina se ouve antes de se ver, e o brilho do pilar menor puxa o olho. De longe, do outro lado de um vão, os destroços e o batente da porta soterrada aparecem antes de se chegar a eles. |
-| 4 | O aparato e o Cauã | alta | O Cauã aparece hostil. Os três circuitos (ordem, evitar o nó corrompido, redirecionar) são o primeiro enigma que tranca o caminho, já com o Cauã (revisão do desenho do jogo, item 5). |
-| 5 | A volta pelo laço | baixa, com peso | O caminho de volta passa rente aos destroços, e o Cauã reage mal ao lugar, sem explicação. A porta soterrada se vê de perto: a fechadura antes da chave. Desvio opcional: a sala escondida do quarto cano, com a pista de que existe um pilar maior lá embaixo (revisão do mundo, item 12). |
+| 4 | O aparato e o Cauã | alta | O Cauã aparece hostil. Os três circuitos são o primeiro enigma que tranca o caminho, já com o Cauã (revisão do desenho do jogo, item 5). |
+| 5 | A volta pelo laço | baixa, com peso | O caminho de volta passa rente aos destroços, e o Cauã reage mal ao lugar, sem explicação. A porta soterrada se vê de perto: a fechadura antes da chave. Desvio opcional: a área secreta A da sala principal (`docs/design/dungeons/areas-secretas/01-dutos-aparato-abertura.md`), com a pista de que existe um pilar maior lá embaixo (revisão do mundo, item 12). |
 | 6 | O corredor de saída | alta | O autômato corrompido bloqueia o corredor à vista, a poucos passos do ponto de retomada, porque a saída do laço desemboca ao lado da entrada (decisão do líder de 23/12/2026). |
 | 7 | As lutas livres | média, em ondas | De três a cinco lutas livres no fim da fatia (revisão do desenho do jogo, item 3), com inimigo visível que se pode evitar (item 7). |
 | 8 | A boca do Pátio | baixa, resolução | De volta à luz da rua. A fatia termina aqui. |
 
-Enigma (GW-38): *"qualquer solução em que o jogo aponte a resposta contradiz esta decisão"*. O scan mostra a topologia do circuito, nunca a ordem.
+Enigma (GW-38): *"qualquer solução em que o jogo aponte a resposta contradiz esta decisão"*. O scan mostra a topologia do circuito, nunca a resposta.
 
 ## Encontros fixos
 

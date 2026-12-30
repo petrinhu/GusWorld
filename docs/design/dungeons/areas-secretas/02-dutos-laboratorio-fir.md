@@ -1,16 +1,16 @@
 # Áreas secretas · Núcleo Metropolitano: subsolo do Edifício Vance (`D27`), entrada dos Dutos Infernais/laboratório FIR (Ato 2)
 
-> Tipo: **mista (`D27`, exceção do Núcleo Metropolitano)** · Áreas secretas: **3** (1 escrita, 2
-> pendentes, ver `_INDEX.md`) · Nível: conceito (ver `_INDEX.md`).
+> Tipo: **mista** (`D27`, Núcleo Metropolitano) · Áreas secretas: **2** (1 escrita, 1 pendente, ver `_INDEX.md`) ·
+> Nível: conceito (ver `_INDEX.md`).
 >
 > **Correção de 12/09/2026:** esta dungeon é o subsolo do Edifício Vance (`D27`), a mesma
 > estrutura subterrânea dos Dutos Infernais, vista aqui pela entrada do lado dos Dutos (o
-> laboratório FIR); ela não é uma dungeon separada de tipo "só batalhas". Por ser a maior das
-> 21 dungeons e ter duas entradas, `mundo-topologia.md` §4.1 dá a ela uma área secreta a mais
-> que o padrão da mista (3, não 2).
+> laboratório FIR); ela não é uma dungeon separada de tipo "só batalhas". É a maior das 21
+> dungeons, tem duas entradas e segue o padrão da mista de `mundo-topologia.md` §4.1: 2 áreas
+> secretas (decisão do líder de 30/12/2026).
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 2 (conceito da dungeon: hub com celas,
-> ondas de guardas FIR, terminais que Gus hackeia) e `mundo-topologia.md` §4.1 (a exceção do `D27`);
+> ondas de guardas FIR, terminais que Gus hackeia) e `mundo-topologia.md` §4.1 (a conta das áreas secretas);
 > `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` §4 (a dungeon completa, com as duas
 > entradas); `docs/design/mecanicas/save-por-local.md` §1.2 (interferência: só se salva na
 > porta, e não há mini-mapa lá dentro) e §2 (com a carta Gaiola de Faraday equipada ou com a fonte

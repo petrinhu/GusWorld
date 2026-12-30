@@ -53,9 +53,9 @@ fragmentos de vidro-tech tratado (material de crafting), as duas metades do mesm
 detalhes no documento do vitral, §8.
 
 **O que conta:** o pátio onde Bento foi ferido guarda, literalmente sob os pés de quem passa, uma
-falha que ninguém consertou. E a falha, resolvida, não é sobre castigo: a "conta" do piso e a
-"conta" das quatro cores são a mesma ideia dita de dois jeitos: um padrão que só parece não
-fechar até alguém ler a fronteira com cuidado.
+falha que ninguém consertou. A relação entre essa falha e o vitral é área
+cifrada:
+`docs/_secret/dungeons/areas-secretas-10-catedrais-liturgico-solucao.md`.
 
 ## Área secreta C: A alvenaria nova demais
 

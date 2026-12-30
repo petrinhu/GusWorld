@@ -23,13 +23,13 @@ não ajuda. As 3 áreas secretas exploram essa ausência ao pé da letra: cada u
 justamente PORQUE o scan está desligado, não apesar disso, o oposto de todo outro lugar do
 jogo, coerente com o peso 3 de puzzle puro e com a identidade única desta câmara.
 
-## Área secreta A: O oco que só se ouve chegando perto
+## Área secreta A: O piso da câmara
 
-**Pista:** sem scan, nenhuma sobreposição de HUD
-indica piso oco. O sinal é sonoro, e se percebe a alguns passos de distância, não só debaixo do
-próprio pé: cada passo do jogador na câmara ecoa cheio contra o piso maciço, mas ao se aproximar
-daquela seção específica, o eco muda de timbre, mais oco, já alguns passos antes de pisar nela,
-perceptível prestando atenção ao próprio corpo e ao próprio ouvido, não à tela.
+**Pista:** sem scan, nenhuma sobreposição de HUD indica nada
+no piso. O sinal existe, tem par na tela e se percebe a
+alguns passos de distância, prestando atenção. Qual é ele, e
+o título original, são área cifrada, no arquivo indicado
+abaixo.
 
 **Como se entra:** área cifrada, em
 `docs/_secret/dungeons/areas-secretas-13-area-faraday-solucao.md`.
@@ -37,8 +37,8 @@ perceptível prestando atenção ao próprio corpo e ao próprio ouvido, não à
 **O que guarda:** categoria: material de crafting ligado a EM/Faraday. Conteúdo exato: produção.
 
 **O que conta:** ensina, na prática, a única lição que esta câmara existe para ensinar: aqui,
-confiar no próprio corpo vale mais que confiar no equipamento, inversão deliberada de tudo que o
-resto do jogo ensinou sobre o scan.
+confiar em si vale mais que confiar no equipamento, inversão deliberada de tudo que o resto do jogo ensinou
+sobre o scan.
 
 ## Área secreta B: A marca feita à mão
 
@@ -57,12 +57,12 @@ Conteúdo exato: produção.
 eletrônico, e por isso deixou a única mensagem possível do jeito mais antigo que existe, talhada
 na mão. A blindagem protege o segredo até de quem a construiu.
 
-## Área secreta C: A regra que não se aplica duas vezes
+## Área secreta C: O segredo da câmara
 
-**Pista:** o puzzle principal da câmara ensina uma "regra
-de leitura" própria do espaço (a lógica geométrica que
-resolve a fechadura/porta principal). O resto da pista é
-área cifrada, no arquivo indicado abaixo.
+**Pista:** área cifrada, no arquivo indicado abaixo,
+junto do título original. Ela só aparece para quem já
+resolveu o puzzle principal da câmara (a fechadura/porta
+principal).
 
 Vale aqui a mesma trava do puzzle principal (`mundo-topologia.md` §4,
 nota "a espiral de Ulam"): quem resolve é o jogador, sem anúncio do
