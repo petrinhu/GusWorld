@@ -6574,6 +6574,20 @@ Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opçã
 
 **Onde se aplica (três respostas de 22:45):** `CHARS.md` (duas linhas), `docs/narrative/arco-principal.md`, `docs/narrative/caminho-do-jogador.md` e `docs/narrative/diary/knowledge-gates.md`.
 
+**A 22ª comida e a lei da Califórnia, respondidas no mesmo dia (a receita por volta das 22:45, o resto por volta das 23:00; horas aproximadas)**
+
+Entre aspas, a resposta dele, letra por letra, com a grafia dele; o que vem antes é o que a opção escolhida diz.
+
+- **Queijo ralado e camarão, que não tinham papel (22:45):** a pergunta era para que serviam, já que nenhuma das comidas os usava. "uma receita a mais: espaguete passado no alho refogado na manteiga e azeite com camaroes sem casca nem cabeça servido com queijo parmesao ralado, um raminho de majericao, orégano, pimenta preta moide na hora e um fio de azeite". Vira a 22ª comida, e o catálogo passa de vinte e uma para vinte e duas. O nome no jogo ele ainda não deu: "Espaguete com camarão" é provisório. O camarão passa a **Cozinhar** e o queijo a **Temperar**, leitura da equipe que ele pode corrigir.
+- **O efeito do espaguete com camarão (23:00):** "Dobra a duração do próximo efeito bom que o grupo receber (Recomendado)". O que conta como efeito bom e o que "dobrar" quer dizer para as durações que não se contam em rodadas ficam abertos.
+- **Como se aprende o espaguete (23:00):** "Um morador da Orla Recursiva ensina". A cena e as falas estão por propor (GW-43), e o morador ainda não tem nome nem ficha.
+- **A lei da Califórnia sobre o sinal de idade (23:00):** a lei, em vigor a partir de 01/01/2027, deve pedir que programas de loja consultem a faixa de idade que o sistema ou a loja informa, e pode alcançar a Steam. "Anotar e conferir antes de publicar na Steam (Recomendado)".
+- **A linha da lei no jogo em inglês (23:00, mesma leva):** "veja também leis da uniao europeia". A linha segue em estudo, agora com as leis americanas e as da União Europeia.
+
+**Onde se aplica (a 22ª comida e a lei da Califórnia):** `docs/design/mecanicas/comidas-ingredientes-craft.md` (linha 22, §5.5.1h, §5.5.2b e §5.5.2d) e `docs/design/mecanicas/trava-dos-pais.md` (§10 e §13, item 3). Em `TODO.md`, o item `D133` avança, e entram `D175` (a conferência das leis antes da Steam) e `D176` (a cena do morador da Orla Recursiva).
+
+**Segue em aberto, com o líder:** o nome da 22ª comida no jogo; o papel do queijo, que é leitura da equipe; os números e o preço da comida; o papel, a origem e o preço dos quatro ingredientes novos (espaguete, azeite, manjericão e pimenta-do-reino); o que conta como "efeito bom"; o morador e as falas da cena; e como um morador que ensina convive com a regra de que só a caderneta da mãe do Gus ensina os pratos.
+
 **Alinhamento pela fonte que manda, sem decisão nova**
 
 - **O destino de quem perde a luta:** vale `docs/design/mecanicas/modos-morte.md`, com um destino para cada dificuldade. `battle-screen.md`, `combat.md` e `economia.md` dizem o mesmo. O gatilho é decisão do líder, acima.

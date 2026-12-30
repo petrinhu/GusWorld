@@ -5,8 +5,8 @@
 `GODS_LAWS.md`: economia de crédito muda quando preço, fonte e sumidouro mudam; comida muda
 quando o catálogo e o craft mudam. As duas viviam juntas em `economia.md` só porque foi ali que a
 conversa começou, não porque compartilham razão de mudar.
-**Escopo:** vinte e uma comidas (doze de 2026-07-17 e 2026-08-25, nove de 2026-12-30), oito
-ingredientes de craft, a
+**Escopo:** vinte e duas comidas (doze de 2026-07-17 e 2026-08-25, dez de 2026-12-30), oito
+ingredientes de craft (mais quatro que a 22ª comida pede, §5.5.2d), a
 cozinha do apartamento Vance como local de craft (caderneta de Gargi Vance, `in-world-docs.md`
 Documento 19), e as duas decisões novas de 25/08/2026 sobre como cozinhar se amarra a essa
 caderneta.
@@ -30,13 +30,14 @@ partir de duas destas comidas continua em
 > craft** (ditado preservado em `DITADO-COMIDAS.md`,
 > scratchpad de trabalho). Em 2026-12-30 o líder escolheu
 > mais nove, uma a uma, e o catálogo passou a
-> **vinte e uma comidas**.
+> vinte e uma comidas. Mais tarde no mesmo dia ele ditou uma 22ª, o espaguete com camarão, e o
+> catálogo passou a **vinte e duas comidas**.
 
-### 5.5.1 Comidas (21)
+### 5.5.1 Comidas (22)
 
-Vinte e um consumíveis, todos com efeito fechado pelo líder: os doze primeiros em 2026-07-17 e
-2026-08-25, e os nove das linhas 13 a 21 em 2026-12-30. O que falta decidir nas nove está no
-§5.5.1g.
+Vinte e dois consumíveis, todos com efeito fechado pelo líder: os doze primeiros em 2026-07-17 e
+2026-08-25, os nove das linhas 13 a 21 e o da linha 22 em 2026-12-30. O que falta decidir nas nove
+está no §5.5.1g, e o que falta na 22ª, no §5.5.1h.
 
 Nos doze primeiros, a única nuance que resta é o item 6 (tirinhas de frango): a CATEGORIA do buff
 ("buff ofensivo temporário") está fechada, só a estatística exata (Ataque ou Força) não foi
@@ -66,6 +67,7 @@ fechado, não um efeito em aberto (GW-11: quem decide é o líder, não o agente
 | 19 | **Salada de frutas** | **recupera o fôlego do grupo todo** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
 | 20 | **Salada de maçã com passas** | **comida antes da luta, faz agir primeiro na próxima** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
 | 21 | **Pipoca de panela** | **só fora da luta: o barulho atrai a patrulha** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
+| 22 | **Espaguete com camarão** (nome provisório, o líder ainda não deu o do jogo) | **dobra a duração do próximo efeito bom que o grupo receber** (ver §5.5.1h) | receita ditada pelo líder; cita **Alho**, **Manteiga**, **Orégano**, **Queijo parmesão ralado** e **Camarões sem casca** (§5.5.2) e pede quatro ingredientes novos (§5.5.2d) | líder, 2026-12-30 |
 
 #### 5.5.1a Churrasco: amarra de preço (`economy-designer`)
 
@@ -207,25 +209,63 @@ verdade das oito primeiras está em `docs/narrative/biblioteca-cintilante.md` §
    de todos (`combat.md` §4.2) ou pelos turnos de quem comeu, como os outros efeitos da luta
    (`combat.md` §9).
 
+### 5.5.1h A 22ª comida: o espaguete com camarão
+
+**Nome:** "Espaguete com camarão" é **nome provisório**, escrito pela equipe. O líder ainda não deu o
+nome do jogo.
+
+**A receita, ditada pelo líder em 2026-12-30** (letra por letra, com a grafia dele): "espaguete passado
+no alho refogado na manteiga e azeite com camaroes sem casca nem cabeça servido com queijo parmesao
+ralado, um raminho de majericao, orégano, pimenta preta moide na hora e um fio de azeite". Ele disse
+então que o efeito e a forma de descobrir estavam por decidir, e decidiu em seguida.
+
+**O efeito:** "Dobra a duração do próximo efeito bom que o grupo receber (Recomendado)". O líder
+escolheu a opção que a equipe recomendou, e a equipe a recomendou porque o prato pede muitos
+ingredientes e por isso merece ser forte.
+
+**Como se aprende:** "Um morador da Orla Recursiva ensina". A cena e as falas estão **por propor**
+(GW-43), e o morador ainda não tem nome nem ficha: uma entrada nova em `CHARS.md` precisa do sim do
+líder (`TODO.md`, item `D176`).
+
+**Pendente do líder:**
+
+1. **Os números e o preço.** O `economy-designer` propõe, pela régua do comedimento (`economia.md`
+   §0.1). Um efeito que dobra o seguinte só vale o prato se o seguinte também for caro ou raro,
+   senão o par vira ritual obrigatório antes de toda luta (a mesma amarra do §5.5.1e).
+2. **O que conta como "efeito bom".** Falta a lista: a cura aos poucos, os aumentos de defesa, de
+   velocidade e de precisão, o escudo do pão de alho, a imunidade do macarrão ao alho e óleo? E uma
+   cura de uma vez só, que não dura nada, fica fora?
+3. **O que "dobrar a duração" quer dizer** quando a duração não é contada em rodadas: a pizza de atum
+   dura "até o próximo descanso" (§5.5.1e), e a imunidade e o escudo têm duração própria
+   (§5.5.1c e §5.5.1d). E quando a duração é contada, a conta é em rodadas ou em turnos de quem tem o
+   efeito (§5.5.1g, item 5).
+4. **Se o dobro se perde sem uso:** se o grupo come o espaguete e não recebe nenhum efeito bom antes de
+   dormir ou de a luta acabar, o efeito some ou espera?
+5. **O encontro com a caderneta.** O §5.5.6 diz que aprender um prato é ler uma página escrita pela
+   mãe do Gus, e o §5.5.1g, item 3, diz que só a caderneta ensina. Esta receita vem de um morador,
+   por decisão do líder. Falta dizer se o morador ensina e a página entra na caderneta, ou se este é
+   o único prato que não passa por ela. Não se decide por simetria.
+
 ### 5.5.2 Ingredientes de craft (8)
 
 Catálogo à parte, ditado no mesmo dia. São insumos de craft, não consumíveis de cura (não
 confundir com os 18 ingredientes já canônicos do sistema de Poções/Implantes, `economia.md` §7.8,
 que são de outra família temática: hardware/Selve/cripto). **Origem (§5.5.2a) e papel (§5.5.2b)
-fechados nesta rodada (2026-08-25, ditado direto do líder).** Quantidade por receita, se pertencem
+fechados nesta rodada (2026-08-25, ditado direto do líder).** Em 2026-12-30 a 22ª comida deu papel ao
+queijo e ao camarão, que estavam em aberto (§5.5.2b). Quantidade por receita, se pertencem
 a uma bancada nova ou já existente, e todo número (preço, taxa de sucesso) continuam **não
 decididos**: ver §5.5.2c e "Não decidido" ao fim de cada subseção.
 
 | Ingrediente | Papel | Origem | Comida onde a ligação é óbvia pelo nome | Decisão |
 |---|---|---|---|---|
-| Queijo parmesão ralado | **EM ABERTO** | loja/conhecimento/exploração (§5.5.2a) | nenhuma ligação óbvia | papel não decidido; origem líder, 2026-08-25 |
-| Orégano | **Temperar** | loja/conhecimento/exploração (§5.5.2a) | Pizza de atum | líder, 2026-08-25 |
-| Alho | **Cozinhar** | loja/conhecimento/exploração (§5.5.2a) | Macarrão ao alho e óleo; Pão de alho | líder, 2026-08-25 (papel cozinhar); ver nota abaixo sobre 2º papel |
-| Manteiga | **Cozinhar** | loja/conhecimento/exploração (§5.5.2a) | Pão de alho | líder, 2026-08-25 |
+| Queijo parmesão ralado | **Temperar** (leitura da equipe, a confirmar com o líder) | loja/conhecimento/exploração (§5.5.2a) | Espaguete com camarão (pela receita ditada, não pelo nome do prato) | origem líder, 2026-08-25; papel pela receita de 2026-12-30 |
+| Orégano | **Temperar** | loja/conhecimento/exploração (§5.5.2a) | Pizza de atum; Espaguete com camarão (pela receita) | líder, 2026-08-25 |
+| Alho | **Cozinhar** | loja/conhecimento/exploração (§5.5.2a) | Macarrão ao alho e óleo; Pão de alho; Espaguete com camarão (pela receita) | líder, 2026-08-25 (papel cozinhar); ver nota abaixo sobre 2º papel |
+| Manteiga | **Cozinhar** | loja/conhecimento/exploração (§5.5.2a) | Pão de alho; Espaguete com camarão (pela receita) | líder, 2026-08-25 |
 | Páprica | **Temperar** | loja/conhecimento/exploração (§5.5.2a) | nenhuma ligação óbvia | líder, 2026-08-25 |
 | Atum em lata | **Cozinhar** | loja/conhecimento/exploração (§5.5.2a) | Pizza de atum; Patê de atum com cenoura | líder, 2026-08-25 |
-| Tempero composto seco (cebola, alho, salsa) | **Temperar** | loja/conhecimento/exploração (§5.5.2a) | nenhuma das vinte e uma comidas cita o tempero composto pelo nome (evidência vem do próprio nome do ingrediente) | líder, 2026-08-25 |
-| Camarões sem casca | **EM ABERTO** | loja/conhecimento/exploração (§5.5.2a) | nenhuma das vinte e uma comidas cita camarão | papel não decidido; origem líder, 2026-08-25 |
+| Tempero composto seco (cebola, alho, salsa) | **Temperar** | loja/conhecimento/exploração (§5.5.2a) | nenhuma das vinte e duas comidas cita o tempero composto pelo nome (evidência vem do próprio nome do ingrediente) | líder, 2026-08-25 |
+| Camarões sem casca | **Cozinhar** | loja/conhecimento/exploração (§5.5.2a) | Espaguete com camarão | origem líder, 2026-08-25; papel pela receita de 2026-12-30 |
 
 #### 5.5.2a Origem dos oito (decisão do líder, 2026-08-25)
 
@@ -266,36 +306,40 @@ falam. Onde não é evidente, o papel fica **EM ABERTO**, não distribuído por 
   (Macarrão ao alho e óleo: o prato É alho refogado no óleo. Pão de alho: alho+manteiga viram
   estrutura do pão assado), **Manteiga** (Pão de alho, funde e vira estrutura do pão), **Atum em
   lata** (Pizza de atum e patê de atum com cenoura, é a proteína que dá identidade aos dois pratos,
-  não algo polvilhado por cima).
+  não algo polvilhado por cima) e **Camarões sem casca** (Espaguete com camarão: é a proteína do
+  prato, que dá o nome a ele; papel dado pela receita ditada em 2026-12-30).
 - **Temperar** (não cria prato, melhora um que já existe): **Orégano** e **Páprica**. Nenhuma das
-  vinte e uma comidas cita a páprica pelo nome, e o orégano só aparece ligado à Pizza de atum; a evidência
+  vinte e duas comidas cita a páprica pelo nome, e o orégano aparece ligado à Pizza de atum e, pela receita ditada, ao Espaguete com camarão; a evidência
   aqui não é nome de prato, é a natureza do próprio ingrediente: as duas são especiarias clássicas,
   sempre usadas em pequena quantidade pra realçar sabor de um prato já pronto, nunca como
   base/corpo dele (diferente do Alho, que É a base do prato nas duas citações que tem). **Tempero
   composto seco (cebola, alho, salsa)**: mesma lógica de evidência-pelo-nome-do-ingrediente, mais
-  direta ainda. Nenhuma das vinte e uma comidas o cita pelo nome, mas o PRÓPRIO NOME do ingrediente já
-  declara a natureza ("Tempero composto").
+  direta ainda. Nenhuma das vinte e duas comidas o cita pelo nome, mas o PRÓPRIO NOME do ingrediente já
+  declara a natureza ("Tempero composto"). **Queijo parmesão ralado:** a receita do Espaguete com
+  camarão o põe por cima do prato já servido ("servido com queijo parmesão ralado"), o que o
+  coloca em **Temperar**. É **leitura da equipe**: o líder não disse o papel do queijo, e ele pode
+  corrigir.
 - **Insumo técnico** (vai para craft de bateria): **nenhum dos oito.** Essa família já está
   representada no catálogo por **suco puro de limão** e **água destilada**, refinados das comidas
   #3 e #4 (`cartas-hardware-pirataria-energia.md` §5), que não fazem parte deste catálogo de oito.
   Não forçado aqui por não haver evidência.
-- **EM ABERTO** (nome não diz): **Queijo parmesão ralado**. Nenhuma das vinte e uma comidas o cita pelo
-  nome (nem a #12, Macarrão ao molho pesto: pesto tradicional leva parmesão, mas o NOME do prato
-  não cita o ingrediente, e o §5.5.1 já registrou "não presumido aqui"; a mesma cautela se aplica
-  de novo, agora ao papel). Natureza (queijo ralado) não decide sozinha entre temperar e cozinhar.
-  **Camarões sem casca**: nenhuma das vinte e uma comidas cita camarão pelo nome; natureza (proteína) não
-  decide sozinha entre cozinhar e insumo técnico.
+- **Nenhum ingrediente segue EM ABERTO.** Até 2026-12-30 estavam em aberto o queijo parmesão ralado e
+  os camarões sem casca, porque nenhuma comida os citava (nem a #12, Macarrão ao molho pesto: pesto
+  tradicional leva parmesão, mas o NOME do prato não cita o ingrediente, e o §5.5.1 registrou "não
+  presumido aqui"; essa cautela continua valendo para o pesto). A 22ª comida, ditada pelo líder
+  naquele dia, usa os dois: o camarão é a proteína do prato (**Cozinhar**) e o queijo vai por cima
+  (**Temperar**, leitura da equipe).
 
 **Alho: papel duplo sinalizado, não confirmado.** Alho está confirmado como **Cozinhar** por
 citação de nome em dois pratos, nos dois como base do prato, nunca como tempero de prato pronto. A
 convenção culinária brasileira comum trata alho como base de "tempero" (refogado de alho e cebola),
-mas essa é convenção cultural geral, não evidência textual deste corpus: nenhuma das vinte e uma comidas
+mas essa é convenção cultural geral, não evidência textual deste corpus: nenhuma das vinte e duas comidas
 usa alho no sentido de "tempera um prato já pronto". Fica sinalizado, não decidido: se o líder
 quiser um segundo papel pro alho (temperar, além de cozinhar), é decisão dele, não inferência deste
 documento.
 
-**Não decidido:** quantidade por receita, se um ingrediente EM ABERTO acaba tendo papel único ou
-duplo quando o líder decidir, e todo número de balanceamento (`economy-designer`, quando a onda
+**Não decidido:** quantidade por receita, se o queijo, por confirmação do líder, acaba tendo papel
+único ou duplo, e todo número de balanceamento (`economy-designer`, quando a onda
 chegar lá).
 
 #### 5.5.2c Bancada de cozinha: achado de investigação, metodologia movida para `docs/_processo/`
@@ -310,6 +354,24 @@ em §5.5.4, logo abaixo.
 [`docs/_processo/investigacao-bancada-cozinha.md`](../../_processo/investigacao-bancada-cozinha.md),
 **por ser processo de investigação, não spec de design (GW-33).**
 
+#### 5.5.2d Os quatro ingredientes novos que o espaguete com camarão pede
+
+O líder dita em 2026-12-30 uma receita (§5.5.1h) que usa, além de ingredientes já do catálogo (alho,
+manteiga, orégano, queijo parmesão ralado e camarões sem casca), quatro que a lista de oito não tem.
+Eles ficam **fora da tabela dos oito**, para não mexer na conta "oito" que `economia.md` §5.5 e o
+cabeçalho deste documento citam. Se o líder quiser a lista de doze, é decisão dele.
+
+| Ingrediente | Na receita do líder | Papel | Origem | Preço |
+|---|---|---|---|---|
+| Espaguete | "espaguete passado no alho" | por decidir (a equipe lê **Cozinhar**: é a base do prato) | por decidir (§5.5.2a vale como proposta) | por decidir |
+| Azeite | "refogado na manteiga e azeite" e "um fio de azeite" | por decidir (a equipe lê **Cozinhar**; o fio no fim é de tempero, o que sugere papel duplo) | por decidir | por decidir |
+| Manjericão | "um raminho de majericao" | por decidir (a equipe lê **Temperar**) | por decidir; a Periferia tem uma horta com manjericão (`docs/narrative/environments/06-periferia.md`), que pode ser uma fonte | por decidir |
+| Pimenta-do-reino | "pimenta preta moide na hora" | por decidir (a equipe lê **Temperar**) | por decidir | por decidir |
+
+Conferido em 2026-12-30: nenhum dos quatro está no catálogo deste documento, nem no das comidas, nem
+no dos 18 ingredientes de Poções e Implantes (`economia.md` §7.8). A leitura de papel é da equipe, e
+o `economy-designer` decide o número do preço.
+
 ### 5.5.3 Fôlego do corpo × energia de ação (LACUNA FECHADA, 2026-08-25)
 
 Água com gás restaura **fôlego do corpo** (`core::player::WindedTimer`, `stamina.md`), não a
@@ -323,7 +385,7 @@ Os dois recursos seguem distintos, como já eram:
    de queijo e salada de frutas, esta com o alcance no grupo ainda a decidir, §5.5.1g).
 2. **Energia de ação (AP)** de combate — usada pela Bio-Ampola (`economia.md` §4) e pelo custo de
    troca de bateria em batalha (`cartas-hardware-pirataria-energia.md` §5, "In-battle (arena)").
-   **Nenhuma** das vinte e uma comidas restaura AP; se o líder quiser um item de cura que reponha AP, é
+   **Nenhuma** das vinte e duas comidas restaura AP; se o líder quiser um item de cura que reponha AP, é
    decisão nova, não coberta por este ditado.
 
 Números finais (magnitude de cura, quantidade de debuff limpo, valor de fôlego restaurado, preço,
@@ -333,7 +395,7 @@ para Bio-Ampola (`economia.md` §4) e Life Ampola (`economia.md` §5): nenhum de
 **O refino e o destino do que sai das comidas 3 e 4 são canon de carta, não de crédito, e vivem em
 `cartas-hardware-pirataria-energia.md` §5** ("Bateria de baixa qualidade craftada"), porque o
 consumo final é energia de carta, o mesmo domínio que já governa bateria, pirataria e RSB. Este
-documento é o dono do CATÁLOGO das vinte e uma comidas, dos oito ingredientes de craft e da curva de
+documento é o dono do CATÁLOGO das vinte e duas comidas, dos oito ingredientes de craft (mais os quatro do §5.5.2d) e da curva de
 crédito deles; o outro é o dono do que acontece quando suco de limão e água com gás viram insumo
 de hardware, inclusive o trade-off entre consumir agora e guardar para refinar, e agora também da
 herança de risco da bateria craftada (mesma subseção).
@@ -402,7 +464,7 @@ craft de prato. Depois dos 3 retornos, os dois destravam no mesmo instante, pelo
 save. Não há uma segunda contagem, um segundo Knowledge gate, nem uma segunda condição narrativa
 específica para o craft de comida em si.
 
-**Não decidido:** se, depois da trava geral destravar, cada COMIDA individual (das vinte e uma do §5.5.1)
+**Não decidido:** se, depois da trava geral destravar, cada COMIDA individual (das vinte e duas do §5.5.1)
 tem seu próprio requisito de desbloqueio (ver §5.5.6, que nomeia isso como lacuna própria, porque
 depende de como a caderneta distribui as receitas, não de quando a interação abre).
 
@@ -428,7 +490,7 @@ letra da mãe, de novo e de novo, ao longo do jogo inteiro, não uma única vez 
 **O que este documento NÃO inventa (GW-11: decisão é do líder, não do agente):**
 
 - **Nenhum conteúdo de receita.** O Documento 19 mostra três receitas de exemplo (Pão-de-bit com
-  canela, Café-de-neurônio, Caldo-de-folha-fractal) e nenhuma delas é uma das vinte e uma comidas
+  canela, Café-de-neurônio, Caldo-de-folha-fractal) e nenhuma delas é uma das vinte e duas comidas
   deste catálogo (§5.5.1). Não presumido aqui que alguma das comidas SEJA uma dessas três, nem que
   as substitua: é uma lacuna, ver abaixo.
 - **Nenhum bilhete novo do Pyotor.** Os quatro bilhetes já são canon fechado do Documento 19,
@@ -441,7 +503,7 @@ letra da mãe, de novo e de novo, ao longo do jogo inteiro, não uma única vez 
 
 **Lacunas nomeadas, para o líder decidir quando quiser (não preenchidas aqui):**
 
-1. Qual das vinte e uma comidas corresponde a qual página/receita da caderneta, se a correspondência é
+1. Qual das vinte e duas comidas corresponde a qual página/receita da caderneta, se a correspondência é
    1-para-1, ou se algumas comidas não têm página própria (aprendidas de outro jeito) e outras
    páginas da caderneta não correspondem a nenhuma comida (só lore, sem craft).
 2. Quantas páginas por receita, e se isso varia por prato.
@@ -462,7 +524,7 @@ não inventa efeito mecânico de prato, mecânica não inventa conteúdo de pág
 
 ---
 
-**Última revisão:** 2026-12-30: as 3 rodadas das comidas novas seguem a definição de rodada do líder
+**Última revisão:** 2026-12-30: a 22ª comida, o espaguete com camarão (linha 22 e §5.5.1h), com o efeito de dobrar a duração do próximo efeito bom e o morador da Orla Recursiva que ensina; os quatro ingredientes novos que ela pede (§5.5.2d); o camarão passa a **Cozinhar** e o queijo a **Temperar** (leitura da equipe) no §5.5.2b; o catálogo passa a vinte e duas comidas, pela sexta leva de decisões do líder de 30/12/2026 (`TODO.md`, itens `D133` e `D176`). Revisão anterior: 2026-12-30: as 3 rodadas das comidas novas seguem a definição de rodada do líder
 (`combat.md` §4.2), e a forma de contar vai a ele (§5.5.1g, item 5). Revisão anterior: 2026-12-30: ler
 a receita num livro não ensina o prato ao Gus (§5.5.1g, item 3),
 pela resposta do líder sobre o livro 5 da Biblioteca. Revisão anterior: 2026-12-30: nove comidas novas

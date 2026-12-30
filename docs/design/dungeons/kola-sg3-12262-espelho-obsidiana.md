@@ -177,8 +177,7 @@ causal circular entre carta e espelho.
    party se aproxima. Gus usa um aplicativo de escuta de frequências no computador de braço; a ligação com a
    carta é o jogador quem deduz, e a dedução e a pista são área cifrada
    (`docs/_secret/dungeons/espelho-obsidiana-mecanica.md`). Base técnica de plausibilidade (RFID passivo por indução, alcance limitado a
-   o espelho físico. Base técnica de plausibilidade (RFID passivo por indução, alcance limitado a
-   poucos centímetros/um metro, ver `docs/_secret/dungeons/pesquisa-espelho-obsidiana.md` secão 5):
+   poucos centímetros/um metro, ver `docs/_secret/dungeons/pesquisa-espelho-obsidiana.md` seção 5):
    o desenho apoiado em indução de curto alcance é fisicamente consistente; alcance maior exigiria
    backscatter UHF ou bateria própria no espelho, o que a cena não descreve precisar. Especificação
    mecânica completa do artefato (a forma física e o pareamento; o efeito é área cifrada):
