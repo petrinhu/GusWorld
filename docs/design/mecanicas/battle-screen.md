@@ -97,7 +97,7 @@ Decidido no brainstorm 2026-06-23. O fim do combate e um LOG DE BUILD que imprim
     - **Multa:** so por REINCIDENCIA (wipe enquanto ainda devendo). Escada curta: 8cr na 1a, 13cr da 2a em diante, TRAVA em 13cr. Evento pontual, nunca relogio.
     - **Cap total fixo ~72cr** (principal + encargos com tetos proprios). Encargos nunca compram mais cura nem movem o cap.
     - **Quitacao automatica:** o JOGADOR escolhe o PLANO ao sair do hospital (pode reajustar): agressivo (62% do credito recebido pra divida) / medio (50%) / suave (38%); o resto fica livre. Ordem de abate: multa -> juros -> principal. Pior caso (~72cr) quita em ~18 vitorias de 8cr no plano medio, sempre jogando normal.
-    - Bloqueia SO compras/craft, NUNCA o hospital (curar sempre disponivel = anti-softlock).
+    - Bloqueia SO compras/craft em credito, e a compra de token da Gargi com credito (economia.md §3.3.2; decisao do lider de 30/12/2026), NUNCA o hospital (curar sempre disponivel = anti-softlock).
   - Tematizacao terminal: `insufficient funds` -> `[1] safe mode (13% HP, gratis)` / `[2] recompilar a credito (ver termos)`.
 - **Build NAO-otimizado (combate RESOLVIDO sem encarar; canon 2026-06-25, combat.md §19):** quando o jogador escolhe `Resolver sem encarar` (auto-resolve opt-in), o motor roda headless com a IA sub-otima (`AutoResolveBrain`) e o terminal de resultado imprime um build `-O0`, distinto do build a mao:
   - **Pulou e sobreviveu:** `building (no optimizations, -O0)...` -> `warning: combat resolved unattended` -> `BUILD SUCCEEDED` com loot REDUZIDO (sem rotulo de elogio de eficiencia; o `-O0` ja comunica "lento/sujo"). Penalidade de loot/dano por selo (x/y) = economia.md (economy-designer).

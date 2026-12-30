@@ -2,7 +2,7 @@
 
 Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para nada ficar sem lógica. Pedido do líder em 25/12/2026, 20:27 (verbatim): "sim e aponte pra ela pra nao esquecer". A ordem dele que vale para tudo aqui: "tudo entra na linha do tempo do jogo e temos de discutir momento e local, nao pode ficar nada de fora e sem lógica na historia".
 
-- **Revisão de 30/12/2026 (cartas do pai):** a MI-04 diz por onde as cartas do pai chegam ao Gus, pela decisão do líder de 30/12/2026. O estado dela continua "falta momento".
+- **Revisão de 30/12/2026 (cartas do pai e força antiga):** pelas decisões do líder de 30/12/2026, a MI-04 ganha momento, no Ato 1, e passa de "falta momento" para "fechado"; e a força antiga da MI-06 ganha nome, Orvela, com o estado ainda em "falta resposta".
 - **Revisão de 30/12/2026 (entrega da carta do Faraday):** a MI-11 deixa de ter choque com o canon do rádio. No fim da primeira dungeon, o artefato do Faraday se abre sozinho e solta a carta, ninguém aparece, e essa é a única exceção à regra do rádio (decisão do líder de 30/12/2026). A linha MI-103 e o apontador da MI-11 seguem esse texto, e nenhum estado mudou.
 - **Revisão de 26/12/2026, 15:09 (fala do Faraday e moradores das extras):** a fala do Faraday na entrega da carta está aprovada (decisão do líder de 26/12/2026, 15:09; `docs/narrative/dialogos/chiado-e-fala-do-faraday.md`). A linha MI-103 e os dois apontadores para a proposta fora do repositório seguem esse texto, e o estado da MI-103 continua "falta resposta". A MI-93 ganha a pista das falas dos moradores perto da entrada das dungeons extras (decisão do líder de 26/12/2026, 14:55), e o estado dela continua "falta momento". Nenhuma outra linha mudou.
 - **Revisão de 26/12/2026, 12:29 (token-rádio):** a MI-93 deixa de dizer que a moeda só existe depois das cartas piratas. O Seu Bertoldo explica o token-rádio no primeiro encontro, e o saldo aparece daí; se o jogador ainda não o conhece, o eremita explica em uma frase e manda voltar depois. "Moeda" é gíria para token-rádio. Nenhuma outra linha mudou.
@@ -13,7 +13,7 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 - **Revisão de 26/12/2026:** entraram nas linhas as entradas de 25/12 das 22:32 e das 22:44 e a pergunta do líder de 26/12 01:32 sobre o lore antigo, e as linhas MI-11, MI-47, MI-60, MI-89, MI-91, MI-105 e MI-107 foram conferidas com as fontes. Fora desta metade da tabela, nada mudou, e não houve commit.
 - **Revisão de 26/12/2026, 10:30:** a MI-106 fechada pela decisão do líder de 26/12/2026 (10:16): aos 9 anos o Gus ganha só a placa-base e monta o Tavus-Drive em cima dela. O status da linha passa de "contradição" para "fechado".
 - **Revisão de 26/12/2026, 08:35:** a MI-11 fechada: o artefato do Faraday funciona pela metade, num sentido só, e o do Volta fica mudo (decisão do líder em `docs/decisoes-do-lider.md`). A carta Gaiola de Faraday segue em aberto, ver `docs/design/mecanicas/filmadora-espectral.md` §9.
-- **Parte cifrada:** existe uma segunda metade em `docs/_secret/misterios.md` (GW-42). Ela guarda os mistérios que dependem de área cifrada e as perguntas ligadas a eles. Este arquivo não diz o que ela contém. Ela foi revista em 30/12/2026, e nenhum estado daqui mudou com isso.
+- **Parte cifrada:** existe uma segunda metade em `docs/_secret/misterios.md` (GW-42). Ela guarda os mistérios que dependem de área cifrada e as perguntas ligadas a eles. Este arquivo não diz o que ela contém. Ela foi revista em 30/12/2026.
 - **O que este arquivo não traz:** nenhuma fala nova do Gus (GW-37) e nenhuma solução de enigma (GW-38). Onde falta resposta, a linha diz que falta: nada foi inventado.
 
 ## Como ler
@@ -55,14 +55,14 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 | MI-01 | O "silêncio": o calendário da cidade conta até ele, e o jogo se passa quando a conta acaba | Ato 1, o calendário da cidade; sem nó (`timeline.md:204`; o plantio do silêncio em `foreshadowing.md`) | o manual de menos 1 | em parte no Ato 3, com texto do líder (22:14); o texto não está escrito, e o momento no Ato 3 não tem nó | não | falta resposta |
 | MI-02 | A irmandade mais velha | pista sem nó (F138; sinopse §10) | nenhuma com lugar | continuação; pela decisão das 19:15, a pista aparece no jogo com momento | não | falta momento |
 | MI-03 | Os objetos em volta do Gus | pista sem nó (F139) | nenhuma com lugar | continuação (19:15) | não | falta momento |
-| MI-04 | A carta ao tio | pista sem nó (F139) | as cartas do pai ao Gus, três ou quatro por ano, chegam pelo tio Yakov (30/12/2026); nenhuma pista com lugar | continuação (19:15); envolve o Yakov | não | falta momento |
+| MI-04 | A carta ao tio | Ato 1, numa visita ao tio Yakov (CJ1.05a; F139; 30/12/2026) | as cartas do pai ao Gus, três ou quatro por ano, chegam pelo tio Yakov (30/12/2026); o detalhe fica na parte cifrada | aberto de propósito neste jogo, com a resposta na continuação (19:15); envolve o Yakov | não | fechado |
 
 ## 2. Ato 1 e a abertura
 
 | ID | Mistério | Onde nasce | Pistas no caminho | Onde se responde | Escolha do jogador | Estado |
 |---|---|---|---|---|---|---|
 | MI-05 | Por que o Brunus sumiu | CJ1.02, o sumiço; CJ1.03, o recado | rastros dele no Ato 2, em cada região (`characters/brunus-vetorial.md:89`) | na masmorra final (CJ3.06); o texto aberto fixa só o momento, e o motivo não está escrito | não | falta resposta |
-| MI-06 | A força antiga que persegue quem sabe demais | CJ1.04 | nenhuma | o nome é dito neste jogo, numa fala que um ataque corta quando quem fala vai dizer o motivo, e ele não fala mais (22:18 e 22:35); o nome sai de três propostas a apresentar (22:35), e quem fala, onde e quando não estão decididos | não | falta resposta |
+| MI-06 | A força antiga que persegue quem sabe demais | CJ1.04 | o nome, Orvela (30/12/2026), dito neste jogo numa fala que é cortada antes do motivo (22:18 e 22:35); o momento não está escolhido (CJ-AB31) | a identidade e o motivo seguem velados; o detalhe fica na parte cifrada | não | falta resposta |
 | MI-07 | O pai sabe mais do que diz | Ato 1; o texto aberto não dá nó | a ampola do Dragon Victory responde uma parte | o resto não está escrito; envolve o Pyotor | V-PERDAO | falta resposta |
 | MI-08 | O objeto antigo do Brunus no quarto do Gus | CJ1.01 | nenhuma | "a determinar" (ABERTURA-3); a pergunta B2 da busca de caminhos está pendente | não | falta resposta |
 | MI-09 | O ruído sem nome | CJ1.07 | a primeira entrada do Patch-Zero (CJX.01) | quando o Patch-Zero ganha nome; esse momento não tem nó no texto lido | V-ORDEM | falta momento |
@@ -242,7 +242,6 @@ Não é contradição em aberto: o líder já decidiu, e falta só corrigir o te
 
 - Os docs 1, 14 e 21 ficam no clímax do Ato 3 em `in-world-docs.md:1049`; a decisão das 19:54 passou a invasão da Cúpula para o fim do Ato 2.
 - `06-newton.md:42` põe o Newton num observatório sobre ruína sem nome; as 19:27 o põem na Atelaiá, e as 21:40 juntam a luta dos ecos e o Newton na mesma sala, em momentos diferentes.
-- `arco-principal.md:145` diz que a força antiga é "segredo de origem, nunca nomeado"; as 22:18 dão nome a ela neste jogo.
 - `lore-bible.md:530` diz que o motivo do Seu Bertoldo "é mistério"; as 22:07 o resolvem neste jogo, na revelação do banco.
 - As perguntas 1 a 7 do documento das missões foram respondidas às 19:27 (todas na opção 1), e as perguntas B1, B3, B4 e B6 da busca de caminhos às 21:24, 21:28 e 21:32.
 
@@ -271,7 +270,7 @@ Uma decisão cada, a recomendada primeiro. As que envolvem o Gus, o Pyotor ou o 
 - A pergunta 8 do documento das missões: os consertos caso a caso.
 - O Faraday antes do rádio (MI-11): a fala aprovada (26/12 15:09; `docs/narrative/dialogos/chiado-e-fala-do-faraday.md`) mostra o Faraday falando pelo chiado do app de rádio do Tavus-Drive, num sentido só; o artefato solta a carta sem o rádio do padre Landell, como única exceção à regra (decisão do líder de 30/12/2026).
 - Os gadgets, em `~/gusworld-gadgets.md`, a proposta de 26/12, sem aprovação: o "detesta" e o "orgulho" (MI-105), pergunta 2, e as ideias do desgosto, pergunta 8; o presente dos 9 anos (MI-106), pergunta 3, e a resposta à pergunta do líder sobre o lore antigo, §2; a função da antena (MI-107), pergunta 1.
-- O nome da força antiga e a cena da fala cortada (MI-06): os pontos de decisão estão na proposta da parte cifrada, sem aprovação.
+- A cena da fala cortada sobre a Orvela (MI-06): o nome está decidido (30/12/2026); o que falta da cena está na parte cifrada, e o momento, na CJ-AB31 de `caminho-do-jogador.md`.
 - Os sumidos e a Lia (MI-31 e MI-37): perguntas 1 a 7 de `~/gusworld-livros-da-biblioteca.md`, a proposta de 25/12 sobre os livros, sem aprovação.
 
 ## Respostas que faltam escrever, sem pergunta de estrutura
@@ -289,7 +288,7 @@ O lugar já existe ou não depende de escolha: falta o texto, do líder ou de pr
 
 ## Momentos a propor
 
-As linhas em "falta momento" pedem lugar e gatilho. A proposta é levá-las ao líder em lote, por área, cada uma com o lugar, o gatilho e o nó do caminho do jogador: MI-02, 03, 04, 09, 14, 15, 19, 20, 21, 24, 26, 27, 29, 32, 33, 36, 38, 44, 45, 47, 50, 51, 52, 54, 57, 58, 59, 61, 62, 63, 64, 71, 74, 90, 92, 93, 94, 95, 96, 97, 98 e 101. As da família do Gus (a 19 e as de 50 a 61) vão direto ao líder.
+As linhas em "falta momento" pedem lugar e gatilho. A proposta é levá-las ao líder em lote, por área, cada uma com o lugar, o gatilho e o nó do caminho do jogador: MI-02, 03, 09, 14, 15, 19, 20, 21, 24, 26, 27, 29, 32, 33, 36, 38, 44, 45, 47, 50, 51, 52, 54, 57, 58, 59, 61, 62, 63, 64, 71, 74, 90, 92, 93, 94, 95, 96, 97, 98 e 101. As da família do Gus (a 19 e as de 50 a 61) vão direto ao líder.
 
 ## O que este levantamento não cobriu
 
@@ -301,8 +300,8 @@ As linhas em "falta momento" pedem lugar e gatilho. A proposta é levá-las ao l
 
 | Estado | Linhas |
 |---|---|
-| fechado | 23 |
-| falta momento | 42 |
+| fechado, com a MI-104 ("respondido") | 27 |
+| falta momento | 41 |
 | falta resposta | 37 |
-| contradição | 5 |
-| **Total** | **107** |
+| contradição | 3 |
+| **Total** | **108** |

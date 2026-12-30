@@ -257,6 +257,7 @@ Nota: a raiz *eryn-* cobre os dois lados da vida vegetal, *Erynin* (decomposicao
 - Emprestimos modernos (Neo, Drive) marcam a camada Era 3 (a lingua viva absorveu termos tecnicos), exatamente como o portugues real absorve o ingles.
 - 13 raizes e ponto de partida; o lexico cresce sob demanda da narrativa, sempre derivando por estas regras. As raizes 14-17 sao o primeiro caso real desse crescimento sob demanda (`D23`).
 - A inscricao completa que usa as raizes 14-17 e os numerais, com a traducao linha a linha e os numeros exatos (ano de lancamento, janela de queda, e o valor de `anhesse` nesse uso), e conteudo cifrado (`docs/_secret/dungeons/d23-inscricao-porta.md`, GW-25 do projeto) por revelar pista de enigma jogavel da dungeon final (`D21`).
+- **Guarda do léxico:** nenhuma raiz *orvel-* entra no Sylvarin, hoje nem depois (decisão do líder de 30/12/2026).
 
 ## Pendente
 - Tabela completa de mutacao consonantal.

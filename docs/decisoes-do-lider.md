@@ -6218,3 +6218,26 @@ O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. A hora do t
 **Segue em aberto, com o CTO:** o piso de 1 na velocidade.
 
 **Onde se aplica:** `combat.md` (§15.1), `arvores-de-habilidade.md`, `deck-mao-sistema.md`, `cartas-technomagik.md`, `cartas-comuns-statlines.md`, `economia.md`, `cartas-numeros-proposta.md` e `cartas-hardware-pirataria-energia.md`, todos em `docs/design/mecanicas/`; `docs/design/pillars.md` e `docs/design/roster-analogos/06-newton.md`.
+
+## 2026-12-30, hora do registro não medida, história e dinheiro: a força antiga, a carta do pai, os drones, a dívida, o dia e as conversas
+
+O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz. As três primeiras respostas tocam conteúdo cifrado, e aqui entra só o que pode ser público.
+
+- **A força antiga tem nome:** Orvela. O jogador ouve o nome numa fala que é cortada antes do motivo; a identidade e o motivo seguem velados. As respostas estão na área cifrada, em `docs/_secret/proposta-nome-forca-antiga.md`.
+- **A primeira carta do pai:** o jogador a vê numa visita ao tio Yakov, no Ato 1. O detalhe está na área cifrada, em `docs/_secret/misterios.md`.
+- **Um ponto do Diário no Retorno:** respondido, sem mudar nenhuma frase. A resposta está na área cifrada, em `docs/_secret/misterios.md`.
+- **Os drones do Sterling na penúltima luta:** se ninguém os desliga, eles drenam a bateria dos aparelhos do grupo. "Bateria dos aparelhos (Recomendado)".
+- **Quem deve ao hospital e o token da Gargi:** até pagar, pode vender token a ela, mas não pode comprar token dela com crédito. "Não, só vender (Recomendado)".
+- **As partes do dia:** aurora, manhã, tarde, noite e madrugada. "Cinco (Recomendado)".
+- **As conversas do grupo:** seguem 21, com 14 dungeons principais. As duas dungeons dos Ferrovelhos dividem uma conversa, que vem depois da segunda. "21, dividindo uma (Recomendado)".
+
+**O que isto muda em decisões anteriores:**
+
+- **CJ-AB22 de `docs/narrative/caminho-do-jogador.md`:** o custo dos drones fica respondido, e a Knowledge continua sem cair nunca. O preço de aceitar a provocação do Patch-Zero não foi perguntado e segue aberto.
+- **Dívida do hospital:** a compra paga em token-rádio continua aberta a quem deve, como na entrada das 11:50; o que fecha é virar crédito em token na Gargi.
+
+**Segue em aberto, com o líder:** o momento e as falas da cena em que se ouve o nome Orvela (CJ-AB31); o ponto do Ato 1 em que cai a visita ao tio Yakov (CJ-AB32); o preço da provocação do Patch-Zero (CJ-AB22); e quanto da bateria os drones drenam.
+
+**Falta aplicar:** as cinco partes do dia e as 21 conversas do grupo, que por ora estão só nesta entrada.
+
+**Onde se aplica:** `docs/narrative/arco-principal.md`, `docs/narrative/caminho-do-jogador.md`, `docs/narrative/misterios.md`, `docs/narrative/foreshadowing.md`, `docs/narrative/lingua/02-lexico-semente.md` e `docs/narrative/characters/sterling-locke.md`; `economia.md` (§2.4 e §3.3.2), `cartas-numeros-proposta.md` (§10) e `battle-screen.md`, em `docs/design/mecanicas/`; e a área cifrada.
