@@ -193,7 +193,7 @@ Decisão do líder de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de 28/12/
 - **Irônicas:** SAU-16 "Olha só, Gus. Pode chegar, que não tem fila pra conversar."; SAU-17 "Olá, Gus. Por aqui, a emoção não para..."; SAU-18 "Oi, Gus. Prometo não falar do tempo."; SAU-19 "Oi, Gus. Pode relaxar, hoje eu estou de bom humor. Acho."; SAU-20 "Oi, Gus. Se procura alguém de bom papo, achou. Mais ou menos."
 - **Irritadas:** SAU-21 "Não sei por que desejam bom dia, ultimamente tudo está ruim. Mas com você eu falo..."; SAU-22 "Grr... Desculpa, Gus, não é com você. É com o resto."; SAU-23 "Hoje tudo me irrita. Menos você, Gus. Por enquanto..."; SAU-24 "Não me pergunta como estou, Gus, que a resposta é feia."; SAU-25 "Oi, Gus. Reclamação eu tenho de sobra, mas vou falar de outra coisa."
 
-- **Segunda conversa, depois da visita:** o morador solta uma saudação sorteada do lugar antes da fala (resposta do líder: "Sauda antes (Recomendado)"). Quem cuida do jardim na Zona do Silêncio continua só com o gesto antes da fala.
+- **Segunda conversa, depois da visita:** o morador solta uma saudação sorteada do lugar antes da fala (resposta do líder: "Sauda antes (Recomendado)"). A regra vale para os 18 lugares do sorteio (decisão do líder de 30/12/2026, verbatim: "Vale para os 18 (Recomendado)"). Quem cuida do jardim na Zona do Silêncio continua só com o gesto antes da fala.
 
 O pedido do líder, verbatim: "Seja mais coloquial, a intencao é de falas coloquiais e nao robóticas" (aplicado às neutras 7 a 10).
 
@@ -239,7 +239,7 @@ Decisões de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de mesma data, "se
 
 ## Falas de depois da visita (aprovadas em 28 e 30/12/2026)
 
-Aprovadas pelo líder: 1 a 27 em 28/12/2026 ("Aprovo as três" em cada lugar) e 28 a 54 em 30/12/2026 ("Aprovar as três (Recomendado)" em cada lugar). Cada fala vem depois do "Hmm, [nome]?" (decisão do líder de 28/12/2026), com o nome do lugar; a abertura de cada um está na tabela da seção "Nomes das extras" e não se repete abaixo. A saudação sorteada do lugar sai antes da fala, pela regra da segunda conversa; quem cuida do jardim na Zona do Silêncio segue só com o gesto.
+Aprovadas pelo líder: 1 a 27 em 28/12/2026 ("Aprovo as três" em cada lugar) e 28 a 54 em 30/12/2026 ("Aprovar as três (Recomendado)" em cada lugar). Cada fala vem depois do "Hmm, [nome]?" (decisão do líder de 28/12/2026), com o nome do lugar; a abertura de cada um está na tabela da seção "Nomes das extras" e não se repete abaixo. A saudação sorteada do lugar sai antes da fala nos 18 lugares, pela regra da segunda conversa; quem cuida do jardim na Zona do Silêncio segue só com o gesto.
 
 ### Zona do Silêncio (paraense)
 

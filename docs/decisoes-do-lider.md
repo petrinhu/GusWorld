@@ -6241,3 +6241,31 @@ O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. Entre aspas
 **Falta aplicar:** as cinco partes do dia e as 21 conversas do grupo, que por ora estão só nesta entrada.
 
 **Onde se aplica:** `docs/narrative/arco-principal.md`, `docs/narrative/caminho-do-jogador.md`, `docs/narrative/misterios.md`, `docs/narrative/foreshadowing.md`, `docs/narrative/lingua/02-lexico-semente.md` e `docs/narrative/characters/sterling-locke.md`; `economia.md` (§2.4 e §3.3.2), `cartas-numeros-proposta.md` (§10) e `battle-screen.md`, em `docs/design/mecanicas/`; e a área cifrada.
+
+## 2026-12-30, hora do registro não medida, segunda leva: a cena do Faraday, a escola, a carta do Dee, as saudações e a bancada de arte
+
+O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz. Duas respostas tocam conteúdo cifrado, e aqui entra só o que pode ser público.
+
+- **Quem conta antes a lenda do rádio que pega voz de fantasma:** um morador dos Distritos Inferiores, numa conversa de rua no caminho da primeira dungeon. "Um morador do bairro (Recomendado)".
+- **O que o Cauã faz enquanto só o Gus ouve o Faraday:** vê o Gus parado, estranha e espera. "Estranha e espera, calado (Recomendado)".
+- **A ordem no fim da primeira dungeon:** a fala do Gus vem antes dos golpes na fonte da interferência. "A fala, depois os golpes (Recomendado)".
+- **As palavras que o chiado come, da caixa 1 à 9:** "Olá!", "esta", "nele", "dele", "o", "a", "uma", "Eu", "daqui". A caixa 6 inteira diz "e um tanto a mais quando você salva". O jogador nunca vê estas palavras: elas são para quem traduz. "Aprovar as nove (Recomendado)".
+- **A escola do Gus e do Dante:** fica nos Distritos Inferiores, entre a casa do Gus e a do Dante. "Distritos Inferiores (Recomendado)".
+- **A carta do John Dee:** sai o efeito antigo que melhorava o exame de inimigos. "Sai (Recomendado)".
+- **A saudação sorteada antes da segunda fala do morador:** "Vale para os 18 (Recomendado)".
+- **A bancada de arte (`ART-4`):** só nasce depois de a primeira luta passar nos testes. "Depois da primeira luta (Recomendado)".
+- **A masmorra final e as duas lutas da Cúpula:** respondido. As duas lutas finais do jogo são as da Cúpula, e a resposta está na área cifrada, em `docs/_secret/misterios.md`.
+- **Um ponto da cena do nome Orvela:** respondido. A resposta está na área cifrada, em `docs/_secret/proposta-nome-forca-antiga.md`.
+
+**O que isto muda em decisões anteriores:**
+
+- **`docs/narrative/dialogos/chiado-e-fala-do-faraday.md` §6:** fecham os itens 1, 4, 6 e 7.
+- **CJ-AB5 de `docs/narrative/caminho-do-jogador.md`:** fecha e sai da lista de abertos.
+- **CJ-AB30:** a área da escola fica respondida; os nós do capítulo seguem por escrever.
+- **Carta do John Dee:** a face de exame das decisões de 15/07/2026 (D1, item ii, em `_EFEITOS-ESCOLHIDOS.md`) deixa de valer.
+
+**Segue em aberto, com o líder:** a fala do morador que conta a lenda, com o roteiro da cena antes (GW-43); o que falta para conversar com o Faraday (§6, item 2, do mesmo documento); e os nós do capítulo da escola.
+
+**Falta aplicar:** o dado e o código da carta do John Dee, na rodada de dados (`TODO.md`, item `D146`).
+
+**Onde se aplica:** `chiado-e-fala-do-faraday.md` e `falas-dungeons-extras.md`, em `docs/narrative/dialogos/`; `docs/narrative/arco-principal.md`, `docs/narrative/caminho-do-jogador.md` e `docs/narrative/characters/dante-grid.md`; `docs/design/mundo-topologia.md`, `docs/design/levels/folha-dutos-infernais.md`, `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md`, `docs/design/dungeons/areas-secretas/12-selve-profunda-kola.md` e `docs/design/roster-analogos/_EFEITOS-ESCOLHIDOS.md`; `save-por-local.md`, `cartas-technomagik.md` e `cartas/dee.md`, em `docs/design/mecanicas/`; e a área cifrada.

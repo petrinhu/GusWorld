@@ -1,6 +1,6 @@
 # A cena do chiado e a fala do Faraday
 
-> **Status:** aprovado pelo líder em 26/12/2026, 15:09: as nove caixas da fala do Faraday, como o Gus as ouve, e as duas falas do Gus na cena (`docs/decisoes-do-lider.md`, entrada de 26/12/2026 15:09). A cena segue a ideia do líder de 26/12/2026, 07:44. O que segue em aberto está na seção 6.
+> **Status:** aprovado pelo líder em 26/12/2026, 15:09: as nove caixas da fala do Faraday, como o Gus as ouve, e as duas falas do Gus na cena (`docs/decisoes-do-lider.md`, entrada de 26/12/2026 15:09). A cena segue a ideia do líder de 26/12/2026, 07:44. Em 30/12/2026 o líder aprovou também as nove palavras que o chiado come, a ordem da fala do Gus e dos golpes, o que o Cauã faz e quem conta antes a história do rádio. O que segue em aberto está na seção 6.
 > **Onde e quando:** na primeira dungeon, a dos Dutos, que é obrigatória (decisão do líder de 26/12/2026, 14:04). O chiado começa na porta dela, onde fica o save (momento 2 de `docs/design/levels/folha-dutos-infernais.md`), na primeira vez que o Gus passa por ela; a porta fica na Área faraday (decisão do líder de 26/12/2026, 14:20). A fala vem no fim da dungeon, na câmara do Faraday, onde todo jogador ganha a carta Gaiola de Faraday (decisões do líder de 25/12/2026, 21:53, e de 26/12/2026, 14:04).
 > **Cross-refs:** `docs/design/mecanicas/save-por-local.md` §1.2, §2.2 e §2.3 (a interferência, a carta e a bateria); `docs/design/mecanicas/filmadora-espectral.md` §8 (só o Gus ouve o Faraday, num sentido só); `docs/design/mecanicas/radio-padre-landell.md`; `docs/design/dungeons/areas-secretas/13-area-faraday.md`; `docs/narrative/characters/bfp/faraday.md`; `docs/narrative/misterios.md` (MI-103).
 
@@ -11,19 +11,21 @@
 
 ## 1. A cena
 
+**Antes da dungeon** (decisão do líder de 30/12/2026, verbatim: "Um morador do bairro (Recomendado)"): nos Distritos Inferiores, no caminho da primeira dungeon, um morador conta numa conversa de rua a lenda do rádio que pega voz de fantasma. É dela que a fala do Gus do passo 7 se lembra (GW-41). A fala do morador não está escrita (seção 6, item 4).
+
 1. **A música.** Na descida, o Gus ouve música no app de rádio do Tavus-Drive, pela antena do lado esquerdo da cabeça. O jogador ouve a mesma música, e a tela do Tavus-Drive, no antebraço, mostra o app ligado.
 2. **O chiado.** No primeiro passo depois da porta, a música engasga, volta por um instante e vira só chiado. A tela do Tavus-Drive pisca. Se o jogador já tem o Módulo de Rastro, o mini-mapa se enche de ruído e apaga.
 3. **O Gus para** e diz: "Ei! Cadê meu refrão? Isso não é bug da playlist... é o lugar."
 4. **O app esquecido.** Ele segue sem desligar o app. O ícone do rádio fica aceso na tela do Tavus-Drive, à vista do jogador.
 5. **O chiado de fundo.** O jogador volta a andar. O chiado fica baixinho a dungeon inteira, mais forte ou mais fraco conforme a direção da fonte da interferência (decisão do líder de 26/12/2026, 12:54). É um som só dele: não é o vapor das válvulas dos Dutos, nem o ruído sem nome do aparato, que é o Patch-Zero antes de ganhar nome.
-6. **A voz.** No fim da dungeon, o chiado muda de jeito e dele saem as palavras do Faraday, na caixa de texto (seção 2). Só o Gus ouve, e o Cauã não ouve nada (`filmadora-espectral.md` §8).
+6. **A voz.** No fim da dungeon, o chiado muda de jeito e dele saem as palavras do Faraday, na caixa de texto (seção 2). Só o Gus ouve, e o Cauã não ouve nada (`filmadora-espectral.md` §8). O Cauã vê o Gus parado, estranha e espera, calado (decisão do líder de 30/12/2026, verbatim: "Estranha e espera, calado (Recomendado)").
 7. **Depois da fala**, o Gus diz: "Então era meio verdade: rádio fora de sintonia pega voz de fantasma. Meio verdade não compila, é como declarar header que não existe. Preciso descobrir essa peça de um jeito melhor."
 
 **A entrega da carta** (decisão do líder de 30/12/2026, verbatim: "O artefato solta a carta (Recomendado)"): o artefato do Faraday se abre sozinho e solta a carta, e ninguém aparece. É a única exceção à regra do rádio do padre Landell. É para essa carta que a caixa 2 manda olhar.
 
 **As velas** (decisão do líder de 30/12/2026, verbatim: "Da câmara do Faraday (Recomendado)"): na câmara do Faraday há velas na mesa dele, à vista do jogador. A vela que o jogador acende na primeira dungeon sai dali (seção 4).
 
-**Os golpes na fonte** também vêm depois da fala do Faraday (decisão do líder de 26/12/2026, 15:03): o grupo golpeia a fonte da interferência e gasta todas as baterias, o que se mostra pouco eficaz e perigoso (decisão do líder de 26/12/2026, 08:14; `save-por-local.md` §1.2). Com a bateria zerada, todos os aparelhos se desligam, e valem a bateria reserva e a vela (`save-por-local.md` §2.3), que a caixa 7 acaba de ensinar.
+**Os golpes na fonte** vêm depois da fala do Faraday (decisão do líder de 26/12/2026, 15:03) e depois da fala do Gus do passo 7 (decisão do líder de 30/12/2026, verbatim: "A fala, depois os golpes (Recomendado)"): o grupo golpeia a fonte da interferência e gasta todas as baterias, o que se mostra pouco eficaz e perigoso (decisão do líder de 26/12/2026, 08:14; `save-por-local.md` §1.2). Com a bateria zerada, todos os aparelhos se desligam, e valem a bateria reserva e a vela (`save-por-local.md` §2.3), que a caixa 7 acaba de ensinar.
 
 O som da cena sai pelo áudio do GlintFx; o que ele ainda não tiver vai como pedido pelo bus (LEI ZERO).
 
@@ -62,15 +64,29 @@ A vela da caixa 7 é fato novo: o canon ainda não ligava o Faraday a velas. A m
 
 Cada caixa ouvida é um texto inteiro no catálogo de cada língua. Quem traduz parte da fala inteira e escolhe as palavras que o chiado come na língua dele. O código nunca apaga palavra por posição.
 
+A palavra que o chiado come em cada caixa, em português (decisão do líder de 30/12/2026, verbatim: "Aprovar as nove (Recomendado)"). Esta tabela é só para quem traduz: o jogador nunca vê estas palavras.
+
+| Caixa | Palavra comida |
+|---|---|
+| 1 | "Olá!" |
+| 2 | "esta" |
+| 3 | "nele" |
+| 4 | "dele" |
+| 5 | "o" |
+| 6 | "a" (inteira: "e um tanto a mais quando você salva") |
+| 7 | "uma" |
+| 8 | "Eu" |
+| 9 | "daqui" |
+
 ## 6. Em aberto, aguarda o líder
 
-1. **A fala inteira.** O líder aprovou o texto que o Gus ouve. A palavra que o chiado come em cada caixa, que dá a fala inteira de onde parte quem traduz (seção 5), não está aprovada, e a da caixa 6 não existe ainda.
+1. **A fala inteira: fechado em 30/12/2026.** As nove palavras que o chiado come estão na seção 5.
 2. **O que falta para conversar (caixa 9).** A equipe propõe o rádio do padre Landell, no Ato 2, com o botão de walkie-talkie, que deixa o Gus falar (`radio-padre-landell.md`; `misterios.md`, MI-103).
 3. **O canon do rádio na entrega: fechado em 30/12/2026.** Os outros Mestres só entregam a carta com o rádio do padre Landell já sintonizado no artefato. A carta Gaiola de Faraday é a única exceção: o artefato a solta sozinho (seção 1).
-4. **A história dos rádios que pegam voz de fantasma.** A fala do Gus do passo 7 depende dela, e o jogo ainda não a conta antes (GW-41). Sugestão da equipe: um morador dos Distritos Inferiores ou um trabalhador perto da boca do Pátio de Sucata.
+4. **A história dos rádios que pegam voz de fantasma: fechado em 30/12/2026.** Quem conta é um morador dos Distritos Inferiores, na rua, antes da primeira dungeon (seção 1). Falta escrever a fala dele, com o roteiro da cena aprovado antes (GW-43).
 5. **A vela: fechado em 30/12/2026.** A que o jogador acende na primeira dungeon vem da mesa do Faraday, na câmara (seção 1).
-6. **O que o Cauã percebe** enquanto o Gus escuta. O resto deste item fechou em 30/12/2026: ninguém aparece, e a carta sai do artefato, que se abre sozinho (seção 1).
-7. **Em que ponto do fim da dungeon a fala entra:** `folha-dutos-infernais.md`, "A decidir", item 6. Em que ordem ficam a fala do Gus do passo 7 e os golpes na fonte, que vêm os dois depois da fala do Faraday, também.
+6. **O que o Cauã percebe: fechado em 30/12/2026.** Ele estranha o Gus parado e espera, calado (seção 1, passo 6).
+7. **A ordem no fim da dungeon: fechado em 30/12/2026.** Primeiro a fala do Faraday, depois a do Gus do passo 7, depois os golpes na fonte (seção 1). Onde a câmara fica no caminho é pergunta da folha do lugar (`folha-dutos-infernais.md`, "A decidir", item 6).
 8. **A marca do chiado na caixa:** com o diretor de arte, dentro das regras da seção 2.
 
-**Última revisão:** 30/12/2026: a carta que o artefato solta sozinho, sem ninguém aparecer, e as velas na mesa do Faraday (§1, §4; §6, itens 3, 5 e 6), pelas decisões do líder de 30/12/2026. Revisão anterior: 26/12/2026, 15:09: primeira versão, com a cena do chiado, as nove caixas da fala do Faraday como o Gus as ouve, as duas falas do Gus e os golpes na fonte depois da fala (decisões do líder de 26/12/2026, 15:03 e 15:09).
+**Última revisão:** 30/12/2026: a carta que o artefato solta sozinho, sem ninguém aparecer, e as velas na mesa do Faraday (§1, §4; §6, itens 3 e 5); o morador que conta a lenda, o Cauã que espera calado, a fala do Gus antes dos golpes e as nove palavras comidas (§1, §5; §6, itens 1, 4, 6 e 7), pelas decisões do líder de 30/12/2026. Revisão anterior: 26/12/2026, 15:09: primeira versão, com a cena do chiado, as nove caixas da fala do Faraday como o Gus as ouve, as duas falas do Gus e os golpes na fonte depois da fala (decisões do líder de 26/12/2026, 15:03 e 15:09).

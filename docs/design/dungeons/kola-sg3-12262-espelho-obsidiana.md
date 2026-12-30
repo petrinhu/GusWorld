@@ -10,7 +10,7 @@
 > `narrative-designer`): esta metade é PÚBLICA — estrutura, cadeia de missão até a party entrar na
 > sala do espelho (beats 1-8), lore de setup e handoff. O nome da Era Lendária é público desde
 > hoje (decisão do líder); o que ficou cifrado é a revelação central (o que aconteceu no fim dela,
-> o sistema de datação, e o que o espelho é) e o confronto final (beats 9-12), movidos para
+> o sistema de datação, e o que o espelho é) e o fecho da cadeia (beats 9-12), movidos para
 > `docs/_secret/dungeons/kola-sg3-12262-desfecho.md`, área cifrada, por revelarem o desfecho da
 > dungeon a quem ainda não jogou. Este documento aponta pra lá pelo caminho, sem citar conteúdo.**
 >
@@ -73,8 +73,9 @@ se cria dungeon nova, não se altera o total de dungeons (21, `mundo-topologia.m
 O conceito já registrado em `docs/design/mundo-topologia.md:130` para essa dungeon única ("mista
 (clímax): culminante longa; gimmick = tudo junto (puzzle + labirinto + batalha)... rumo ao confronto
 final. O ápice") descreve exatamente a estrutura da Kola-SG3-12262 (secão 3 abaixo): dois retornos à
-caverna, dois puzzles de porta/fechadura, combate opcional no retorno, e desembocadura direta no
-confronto final. **Seguimento sugerido, não executado aqui:** o `mundo-topologia.md:130` continua
+caverna, dois puzzles de porta/fechadura, combate opcional no retorno, e o caminho aberto para as duas
+lutas finais do jogo, que são na Cúpula Sterling (`docs/narrative/arco-principal.md`, Etapas 5 e 7; decisão do líder de
+30/12/2026). **Seguimento sugerido, não executado aqui:** o `mundo-topologia.md:130` continua
 descrevendo o conceito de forma genérica, sem nomear a Kola-SG3-12262; nomeá-la ali e apontar para
 este documento é edição pontual de outro arquivo, fora do escopo desta fatia (`D21`) (triagem D66 de 22/12/2026, a ratificar).
 
@@ -182,10 +183,11 @@ causal circular entre carta e espelho.
    backscatter UHF ou bateria própria no espelho, o que a cena não descreve precisar. Especificação
    mecânica completa do artefato (a forma física e o pareamento; o efeito é área cifrada):
    `D28`.
-9-12. **O desfecho da dungeon (revelação central e confronto final) é área cifrada.** Continuação
-   direta do beat 8, incluindo o que o espelho revela sobre a natureza do mundo, o efeito de equipar
-   o espelho e o confronto que fecha a cadeia: `docs/_secret/dungeons/kola-sg3-12262-desfecho.md`
-   secão 1. Não reproduzido aqui por revelar o desfecho a quem ainda não jogou (critério do líder,
+9-12. **O desfecho da dungeon (revelação central e fecho da cadeia) é área cifrada.** Continuação
+   direta do beat 8, incluindo o que o espelho revela sobre a natureza do mundo e o efeito de equipar
+   o espelho: `docs/_secret/dungeons/kola-sg3-12262-desfecho.md`
+   secão 1. As duas lutas finais do jogo são na Cúpula Sterling (`docs/narrative/arco-principal.md`,
+   Etapas 5 e 7). Não reproduzido aqui por revelar o desfecho a quem ainda não jogou (critério do líder,
    05/09/2026).
 
 ---
@@ -225,9 +227,9 @@ líder já registradas, e a 1 fechou em 06/09 (triagem D66 de 22/12/2026, a rati
 4. **Nome in-world em Sylvarin do conceito TechnoMagik.** Segue "A DEFINIR"
    (`docs/design/technomagik.md:18,73`); só relevante se a inscrição da porta (`D23`) precisar do
    termo em Sylvarin, não em português/meta.
-5. **Calibração/simulação do confronto final.** Detalhe completo em área
-   cifrada (`docs/_secret/dungeons/kola-sg3-12262-desfecho.md` secão 4), por nomear o alvo do
-   confronto final e o mecanismo exato da revelação. Resumo sem spoiler: nenhum número de
+5. **Calibração/simulação das lutas finais.** Detalhe completo em área
+   cifrada (`docs/_secret/dungeons/kola-sg3-12262-desfecho.md` secão 4), por nomear
+   o mecanismo exato da revelação. Resumo sem spoiler: nenhum número de
    calibração existe ainda; a disciplina de simulação já praticada no projeto (critério
    pré-registrado antes do dado existir) se aplica quando esse trabalho for aberto.
 6. **Motivo de Helion Tusk esconder a própria carta-capstone**, distinto do motivo (já fechado) de
@@ -315,5 +317,5 @@ Este documento fecha o `D21`. Trabalho seguinte, cada um seu próprio átomo:
   resolvida (secão 7), o orçamento de dungeons da Selve Profunda fechou em 05/09 (secão 7;
   `mundo-topologia.md` §4.2), e a `D27` está orçada no Núcleo desde 06/09 (`mundo-topologia.md` §4), sem
   bloqueio de orçamento sobre a redação (triagem D66 de 22/12/2026, a ratificar).
-- Redação da metade cifrada (revelação central, confronto final): mesma regra, além de exigir
+- Redação da metade cifrada (revelação central, fecho da cadeia): mesma regra, além de exigir
   acesso à área cifrada `docs/_secret/dungeons/kola-sg3-12262-desfecho.md`.

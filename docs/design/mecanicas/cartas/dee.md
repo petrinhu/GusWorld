@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Black-Mirror (`dee`)
 
-**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 26/12/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
+**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 30/12/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
 
 Dado completo em [`resources/cards/dee.gw.card`](../../../../resources/cards/dee.gw.card).
 
@@ -19,9 +19,10 @@ Decisão do líder de 29/08/2026, confirmada em 26/12/2026, 14:06 e 14:20 (`docs
 
 1. **Cifra Arcana (ativa, decidida, NÃO implementada):** decifra temporariamente um Conjuro ou carta ainda selada, bloqueada por nível ou gate, do próprio Codex, e libera o uso uma única vez fora de sequência, a troco de custo alto. O custo e o número de usos ficam para o balanceamento.
 2. **Espelho Negro (passiva de exploração, decidida, NÃO implementada):** na varredura dos óculos táticos, revela só portas, objetos e passagens ocultas dentro do raio de exploração (decisão do líder de 26/12/2026, 14:20). Depende do sistema de ocultos, que ainda não existe em nenhum projeto.
-3. **Scan aprimorado (passiva de combate, implementada hoje):** enquanto a carta está equipada, a ação de Scan revela também status ativos e posição na fila do alvo. O registro de 29/08 não o menciona: fica até o líder decidir se permanece.
 
-**Divergência de código, não tratada aqui:** a implementação atual ainda aplica o buff `Scrying` (3 turnos) e revela a intenção dos inimigos (`docs/design/mecanicas/cartas-technomagik.md` §2.3, ENTREGUE). A decisão de 26/12/2026 põe a Cifra Arcana no lugar dele; o motor fica para o desenvolvimento.
+A carta não muda o que o exame de um inimigo mostra (decisão do líder de 30/12/2026, verbatim: "Sai (Recomendado)").
+
+**Divergência de código, não tratada aqui:** a implementação atual ainda aplica o buff `Scrying` (3 turnos), revela a intenção dos inimigos e melhora o Scan com a carta equipada (`docs/design/mecanicas/cartas-technomagik.md` §2.3, ENTREGUE). A decisão de 26/12/2026 põe a Cifra Arcana no lugar do `Scrying`, e a de 30/12/2026 tira o Scan aprimorado; o dado (`resources/cards/dee.gw.card`) fica para a rodada de dados (`TODO.md`, item `D146`), e o motor, para o desenvolvimento.
 
 ## Por que é assim
 
