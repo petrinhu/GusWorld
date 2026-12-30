@@ -19,6 +19,10 @@
 6. **A voz.** No fim da dungeon, o chiado muda de jeito e dele saem as palavras do Faraday, na caixa de texto (seção 2). Só o Gus ouve, e o Cauã não ouve nada (`filmadora-espectral.md` §8).
 7. **Depois da fala**, o Gus diz: "Então era meio verdade: rádio fora de sintonia pega voz de fantasma. Meio verdade não compila, é como declarar header que não existe. Preciso descobrir essa peça de um jeito melhor."
 
+**A entrega da carta** (decisão do líder de 30/12/2026, verbatim: "O artefato solta a carta (Recomendado)"): o artefato do Faraday se abre sozinho e solta a carta, e ninguém aparece. É a única exceção à regra do rádio do padre Landell. É para essa carta que a caixa 2 manda olhar.
+
+**As velas** (decisão do líder de 30/12/2026, verbatim: "Da câmara do Faraday (Recomendado)"): na câmara do Faraday há velas na mesa dele, à vista do jogador. A vela que o jogador acende na primeira dungeon sai dali (seção 4).
+
 **Os golpes na fonte** também vêm depois da fala do Faraday (decisão do líder de 26/12/2026, 15:03): o grupo golpeia a fonte da interferência e gasta todas as baterias, o que se mostra pouco eficaz e perigoso (decisão do líder de 26/12/2026, 08:14; `save-por-local.md` §1.2). Com a bateria zerada, todos os aparelhos se desligam, e valem a bateria reserva e a vela (`save-por-local.md` §2.3), que a caixa 7 acaba de ensinar.
 
 O som da cena sai pelo áudio do GlintFx; o que ele ainda não tiver vai como pedido pelo bus (LEI ZERO).
@@ -52,7 +56,7 @@ Regras da caixa:
 
 ## 4. A vela (GW-41)
 
-A vela da caixa 7 é fato novo: o canon ainda não ligava o Faraday a velas. A marca vem das palestras de Natal dele, "A História Química de uma Vela" (domínio público: https://www.gutenberg.org/ebooks/14474), e o gosto por velas o deixa mais gente. O momento no jogo é esta fala e o uso do item vela (`save-por-local.md` §2.3).
+A vela da caixa 7 é fato novo: o canon ainda não ligava o Faraday a velas. A marca vem das palestras de Natal dele, "A História Química de uma Vela" (domínio público: https://www.gutenberg.org/ebooks/14474), e o gosto por velas o deixa mais gente. O momento no jogo é esta fala, as velas à vista na mesa do Faraday, na câmara (decisão do líder de 30/12/2026), e o uso do item vela (`save-por-local.md` §2.3).
 
 ## 5. Para quem implementar (GW-39)
 
@@ -62,11 +66,11 @@ Cada caixa ouvida é um texto inteiro no catálogo de cada língua. Quem traduz 
 
 1. **A fala inteira.** O líder aprovou o texto que o Gus ouve. A palavra que o chiado come em cada caixa, que dá a fala inteira de onde parte quem traduz (seção 5), não está aprovada, e a da caixa 6 não existe ainda.
 2. **O que falta para conversar (caixa 9).** A equipe propõe o rádio do padre Landell, no Ato 2, com o botão de walkie-talkie, que deixa o Gus falar (`radio-padre-landell.md`; `misterios.md`, MI-103).
-3. **O canon do rádio na entrega.** O canon diz que o Mestre só entrega a carta com o rádio do padre Landell já sintonizado no artefato (`save-por-local.md` §6, item 12). Nesta cena, a fala sai do chiado do app de rádio do Tavus-Drive, sem o rádio do padre Landell. Como fica o canon antigo é decisão do líder.
+3. **O canon do rádio na entrega: fechado em 30/12/2026.** Os outros Mestres só entregam a carta com o rádio do padre Landell já sintonizado no artefato. A carta Gaiola de Faraday é a única exceção: o artefato a solta sozinho (seção 1).
 4. **A história dos rádios que pegam voz de fantasma.** A fala do Gus do passo 7 depende dela, e o jogo ainda não a conta antes (GW-41). Sugestão da equipe: um morador dos Distritos Inferiores ou um trabalhador perto da boca do Pátio de Sucata.
-5. **A vela:** de onde vem a que o jogador acende na primeira dungeon (caixa 7).
-6. **O que o jogador vê na entrega:** se o Faraday aparece de algum jeito, já que só o Gus o ouve; o que o Cauã percebe enquanto o Gus escuta; e como a carta chega à mão do Gus, já que a caixa 2 manda olhar para ela.
+5. **A vela: fechado em 30/12/2026.** A que o jogador acende na primeira dungeon vem da mesa do Faraday, na câmara (seção 1).
+6. **O que o Cauã percebe** enquanto o Gus escuta. O resto deste item fechou em 30/12/2026: ninguém aparece, e a carta sai do artefato, que se abre sozinho (seção 1).
 7. **Em que ponto do fim da dungeon a fala entra:** `folha-dutos-infernais.md`, "A decidir", item 6. Em que ordem ficam a fala do Gus do passo 7 e os golpes na fonte, que vêm os dois depois da fala do Faraday, também.
 8. **A marca do chiado na caixa:** com o diretor de arte, dentro das regras da seção 2.
 
-**Última revisão:** 26/12/2026, 15:09: primeira versão, com a cena do chiado, as nove caixas da fala do Faraday como o Gus as ouve, as duas falas do Gus e os golpes na fonte depois da fala (decisões do líder de 26/12/2026, 15:03 e 15:09).
+**Última revisão:** 30/12/2026: a carta que o artefato solta sozinho, sem ninguém aparecer, e as velas na mesa do Faraday (§1, §4; §6, itens 3, 5 e 6), pelas decisões do líder de 30/12/2026. Revisão anterior: 26/12/2026, 15:09: primeira versão, com a cena do chiado, as nove caixas da fala do Faraday como o Gus as ouve, as duas falas do Gus e os golpes na fonte depois da fala (decisões do líder de 26/12/2026, 15:03 e 15:09).
