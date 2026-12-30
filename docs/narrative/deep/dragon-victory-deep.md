@@ -1,6 +1,6 @@
 # Dragon Victory
 
-> **Status canônico, deep-lore R8 (Stinger/Climax).** Evento central canonizado em 2026-05-19; arco de Brunus na arena canonizado em 2026-07-03. Cross-ref imutável: `sinopse.md` (Pillar 3 e §12), `docs/narrative/deep/antagonists/sterling-locke-deep.md` §6, `docs/narrative/deep/stinger/sequel-hooks-deep.md` §6, `docs/narrative/deep/ontologia/leitmotivs-deep.md` §5, `docs/narrative/deep/magic/glyph-token-conjuro-codex-deep.md` §6, `docs/narrative/characters/brunus-vetorial.md` (seção "Arco no clímax"), `docs/narrative/deep/characters/dante-grid.md`, `docs/narrative/deep/antagonists/patch-zero-deep.md`, `docs/narrative/deep/antagonists/npcs-antagonistas.md`, `docs/design/mecanicas/animation-plan.md`.
+> **Status canônico, deep-lore R8 (Stinger/Climax).** Evento central canonizado em 2026-05-19; arco de Brunus na arena canonizado em 2026-07-03. Cross-ref imutável: `sinopse.md` (Pillar 3 e §12), `docs/narrative/deep/antagonists/sterling-locke-deep.md` §6, `docs/narrative/deep/ontologia/leitmotivs-deep.md` §5, `docs/narrative/deep/magic/glyph-token-conjuro-codex-deep.md` §6, `docs/narrative/characters/brunus-vetorial.md` (seção "Arco no clímax"), `docs/narrative/deep/characters/dante-grid.md`, `docs/narrative/deep/antagonists/patch-zero-deep.md`, `docs/narrative/deep/antagonists/npcs-antagonistas.md`, `docs/design/mecanicas/animation-plan.md`.
 >
 > **Este documento existe para acabar com uma duplicação.** O mesmo evento estava contado, com variações de detalhe, em seis documentos diferentes. Este é o destino único; os outros passam a apontar para cá.
 
@@ -30,9 +30,9 @@ Dragon Victory canon condicional. Se Gus perdoou Dante na cena pós-Caverna dos 
 
 *(Mesmo texto em `docs/narrative/deep/antagonists/sterling-locke-deep.md` §6. O detalhe que este parágrafo acrescenta aos §1-§2 é o cordão de oitenta e nove nós no pulso esquerdo de Gus como parte física da pré-condição; a origem do cordão, entregue por Dante moribundo, está em `docs/narrative/deep/characters/dante-grid.md`, apontado no §5 abaixo.)*
 
-## §4. Manifestação do codinome e matriz de reativação pós-jogo
+## §4. Depois do jogo
 
-Conteúdo cifrado, não reproduzido aqui: a origem do codinome do dragão herdado pela linhagem Vance, e a matriz de condições que reativaria o resíduo ancestral depois do jogo. Fonte: `docs/narrative/deep/stinger/sequel-hooks-deep.md` §6 (área cifrada, GODS_LAWS.md GW-25).
+Este documento não define nada para depois do jogo, e a origem do codinome é a do §1. As ideias para uma continuação ficam em área cifrada (GODS_LAWS.md GW-25), e nada delas vale neste jogo (decisão do líder de 30/12/2026).
 
 ## §5. Fronteira das camadas: a cutscene e a arena ao redor dela
 
@@ -53,11 +53,11 @@ Estas seções não têm o texto copiado para cá; a fatia de cada uma pertence 
 - **A trilha musical do Dragon Victory** (as quatro camadas, o crossfade cyan-para-vermelho, o sino cerimonial de oitenta e nove golpes): `docs/narrative/deep/ontologia/leitmotivs-deep.md` §5 e `docs/narrative/deep/ontologia/leitmotivs-musicais-detalhados.md`.
 - **O destino de Patch-Zero** (selado, não destruído, no mesmo horizonte de jogo): `docs/narrative/deep/antagonists/patch-zero-deep.md`.
 - **As duas variantes de Vorto na Caverna dos Perdidos**, o beat que precede a escolha de perdão: `docs/narrative/deep/antagonists/npcs-antagonistas.md:17`.
-- **As consequências pós-jogo do perdão a Dante** (destino de Edilma Alencar): `docs/narrative/deep/stinger/sequel-hooks-deep.md:71`.
+- **As consequências pós-jogo do perdão a Dante** (destino de Edilma Alencar): `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico".
 - **A animação de assinatura de Gus** (aura cyan-para-vermelho + Vyrdragon): `docs/design/mecanicas/animation-plan.md`.
 
 ---
 
 **Nota de proveniência.** Duas datas de canonização compõem este evento: **19/05/2026**, o Dragon Victory em si (linhagem, pré-condições, cutscene, cordão de oitenta e nove nós); **03/07/2026**, o arco de Brunus na arena, acrescentado depois. Este documento passa a ser o destino de duas citações órfãs que o corpus fazia a fontes inexistentes ou ainda não escritas: a referência em `docs/narrative/deep/magic/glyph-token-conjuro-codex-deep.md:96` (que já dizia "ver `dragon-victory-deep.md` para detalhes" antes de este arquivo existir) e as referências espalhadas pelo corpus a `memory/project_dragon_victory_canon`, memória que nunca existiu neste projeto.
 
-**Última revisão:** 2026-12-25. Os adultos chegam à arena por cima, pela cidade, e ficam na borda segurando a porta, sem tocar nos vilões, pela decisão do líder de 25/12/2026 sobre os adultos na arena (§5). Na arena, o Pyotor Vance está em visita discreta, que só o grupo vê, pela decisão do líder de 25/12/2026 sobre o Pyotor na Cúpula (§5). Sem o perdão, o dragão olha e não vem, como no `docs/narrative/arco-principal.md` (Etapa 5), e só a redenção com sucesso tem a escolha, pela aceitação antecipada do líder de 25/12/2026 (§1). Revisão anterior: 2026-12-24. O ponteiro da cena de perdão a Dante (§6) cobre as linhas 119-133 da ficha funda, onde fica a escolha, logo depois da Caverna, pela decisão do líder de 24/12/2026 sobre a noite do Gus e a escolha de perdão. Revisão anterior: 2026-12-23. Gatilho na fechadura do Locke Core, grupo em cena, expressão de decisão e o eco nos outros caminhos, pelas decisões do líder de 23/12/2026. Canônico. Não modificar sem aprovação do criador supremo.
+**Última revisão:** 2026-12-30. O §4 e os ponteiros para o que vem depois do jogo seguem a decisão do líder de 30/12/2026. Revisão anterior: 2026-12-25. Os adultos chegam à arena por cima, pela cidade, e ficam na borda segurando a porta, sem tocar nos vilões, pela decisão do líder de 25/12/2026 sobre os adultos na arena (§5). Na arena, o Pyotor Vance está em visita discreta, que só o grupo vê, pela decisão do líder de 25/12/2026 sobre o Pyotor na Cúpula (§5). Sem o perdão, o dragão olha e não vem, como no `docs/narrative/arco-principal.md` (Etapa 5), e só a redenção com sucesso tem a escolha, pela aceitação antecipada do líder de 25/12/2026 (§1). Revisão anterior: 2026-12-24. O ponteiro da cena de perdão a Dante (§6) cobre as linhas 119-133 da ficha funda, onde fica a escolha, logo depois da Caverna, pela decisão do líder de 24/12/2026 sobre a noite do Gus e a escolha de perdão. Revisão anterior: 2026-12-23. Gatilho na fechadura do Locke Core, grupo em cena, expressão de decisão e o eco nos outros caminhos, pelas decisões do líder de 23/12/2026. Canônico. Não modificar sem aprovação do criador supremo.

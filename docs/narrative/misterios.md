@@ -12,7 +12,7 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 - **Revisão de 26/12/2026:** entraram nas linhas as entradas de 25/12 das 22:32 e das 22:44 e a pergunta do líder de 26/12 01:32 sobre o lore antigo, e as linhas MI-11, MI-47, MI-60, MI-89, MI-91, MI-105 e MI-107 foram conferidas com as fontes. Fora desta metade da tabela, nada mudou, e não houve commit.
 - **Revisão de 26/12/2026, 10:30:** a MI-106 fechada pela decisão do líder de 26/12/2026 (10:16): aos 9 anos o Gus ganha só a placa-base e monta o Tavus-Drive em cima dela. O status da linha passa de "contradição" para "fechado".
 - **Revisão de 26/12/2026, 08:35:** a MI-11 fechada: o artefato do Faraday funciona pela metade, num sentido só, e o do Volta fica mudo (decisão do líder em `docs/decisoes-do-lider.md`). A carta Gaiola de Faraday segue em aberto, ver `docs/design/mecanicas/filmadora-espectral.md` §9.
-- **Parte cifrada:** existe uma segunda metade em `docs/_secret/misterios.md` (GW-42). Ela guarda os mistérios que dependem de área cifrada e as perguntas ligadas a eles. Este arquivo não diz o que ela contém.
+- **Parte cifrada:** existe uma segunda metade em `docs/_secret/misterios.md` (GW-42). Ela guarda os mistérios que dependem de área cifrada e as perguntas ligadas a eles. Este arquivo não diz o que ela contém. Ela foi revista em 30/12/2026, e nenhum estado daqui mudou com isso.
 - **O que este arquivo não traz:** nenhuma fala nova do Gus (GW-37) e nenhuma solução de enigma (GW-38). Onde falta resposta, a linha diz que falta: nada foi inventado.
 
 ## Como ler
@@ -252,7 +252,7 @@ Não é contradição em aberto: o líder já decidiu, e falta só corrigir o te
 Uma decisão cada, a recomendada primeiro. As que envolvem o Gus, o Pyotor ou o Yakov vão direto ao líder (GW-11). Nas contradições, só recomendo.
 
 **P12. O apelido Dragon do personagem (MI-54). Direto ao líder.**
-- Esta pergunta depende de uma da parte cifrada, que se responde antes.
+- A pergunta da parte cifrada que vinha antes desta já foi respondida, em 30/12/2026. Esta já pode ir ao líder.
 1. (Recomendada) A pista nas genealogias do arquivo, no Ato 2, e o Dragon Victory confirma. Prós: dois momentos, pista e pagamento. Contras: depende de V-PERDAO para a confirmação. Impacto: médio. Esforço: baixo.
 2. Só no Dragon Victory. Prós: um momento só. Contras: sem pista antes. Impacto: baixo. Esforço: baixo.
 3. Na continuação. Prós: gancho. Contras: o apelido Dragon (F142) fica sem lugar. Impacto: baixo. Esforço: nenhum.

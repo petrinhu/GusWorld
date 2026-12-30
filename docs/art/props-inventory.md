@@ -40,6 +40,11 @@ conceito** — distinto dos sprites de jogo direcionais (esses estão em
   bruto/polido, pavimento tesselado, colunas, esquadro+compasso, cordão de 89 nós,
   avental).
 
+## Arte de conteúdo cifrado (ainda não existe)
+
+A lista fica na área cifrada (GW-25 e GW-42), e aqui vai só o caminho:
+`docs/narrative/deep/stinger/post-credits-deep.md`, §8.
+
 ## Conceitos de personagem (na raiz, NÃO são prop)
 
 **MOVIDOS 2026-07-23** pras pastas dos personagens (`sprites/<slug>/_concept_front.png`),

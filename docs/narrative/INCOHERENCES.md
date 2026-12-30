@@ -16,7 +16,7 @@ Mapeamento sistemático de conflitos canon detectados via cross-validation deep-
 - `timeline.md:115`: "Gargi Vance + **Patrício Vance** (pai, engenheiro de manutenção)."
 - `in-world-docs.md` DD-019:797: "**Patrício Vance** (pai ausente)."
 - `CHARS.md:47`: "**Pyotor Vance**, pai do Gus, **médico-cyber itinerante**."
-- `deep/antologia/10-pyotor-vance-pai.md` + `deep/stinger/post-credits-deep.md`: **Pyotor Vance**.
+- `deep/antologia/10-pyotor-vance-pai.md` e um arquivo da área cifrada: **Pyotor Vance**.
 - Memos: `project_familia_vance_canonica` + `project_nome_gus_canon`: **Pyotor**.
 
 **Decisão canon CHARS/deep-lore/memo é Pyotor + médico-cyber + separação amigável -5.**

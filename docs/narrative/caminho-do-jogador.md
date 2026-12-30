@@ -4,7 +4,7 @@
 > **O que é:** índice denso do percurso do jogador, sem canon novo. Não substitui `docs/narrative/timeline.md` (cronologia do mundo) nem `docs/narrative/arco-principal.md` (espinha da história) e não repete a prosa deles.
 > **Precedência:** `docs/decisoes-do-lider.md` vence tudo; o documento de referência citado em cada nó vence este índice. Onde fontes divergem, o caso fica em §7, sem resolução.
 > **Quando atualizar:** a cada entrada nova de `docs/decisoes-do-lider.md` ou edição de documento de referência que mude ordem, condição de entrada, ramo ou final; ao fechar um item de §6 ou de §7, retire-o daqui e aponte a decisão. Os IDs são estáveis: não renumere; nó novo entre dois existentes ganha sufixo de letra.
-> **Estado:** conferido contra as fontes em 25/12/2026, com as entradas de 24 e 25/12/2026 de `docs/decisoes-do-lider.md`, inclusive as recomendações de história aplicadas pela aceitação antecipada da entrada de 25/12/2026 01:01; conferido também com as entradas de 25/12/2026 15:36, 15:41, 15:50 e 15:52, menos a ordem de trabalho do confronto final da masmorra, da entrada de 15:50 (CJ-AB5 segue aberto); conferido também com as entradas de 25/12/2026 17:53 e 17:58 (travas por ato e consertos) e 18:27 (como achar os Mestres), com as partes delas que as entradas de 19:27 e 19:41 retomam: os encontros obrigatórios têm os nós CJ2.00a, CJX.13 e CJX.14 e as entradas de CJ2.00, CJ2.99 e CJ3.11; e com a entrada de 26/12/2026 15:09 (a fala do Faraday aprovada) na CJ-CO15 e nos dois nós que apontam para ela.
+> **Estado:** conferido contra as fontes em 25/12/2026, com as entradas de 24 e 25/12/2026 de `docs/decisoes-do-lider.md`, inclusive as recomendações de história aplicadas pela aceitação antecipada da entrada de 25/12/2026 01:01; conferido também com as entradas de 25/12/2026 15:36, 15:41, 15:50 e 15:52, menos a ordem de trabalho do confronto final da masmorra, da entrada de 15:50 (CJ-AB5 segue aberto); conferido também com as entradas de 25/12/2026 17:53 e 17:58 (travas por ato e consertos) e 18:27 (como achar os Mestres), com as partes delas que as entradas de 19:27 e 19:41 retomam: os encontros obrigatórios têm os nós CJ2.00a, CJX.13 e CJX.14 e as entradas de CJ2.00, CJ2.99 e CJ3.11; e com a entrada de 26/12/2026 15:09 (a fala do Faraday aprovada) na CJ-CO15 e nos dois nós que apontam para ela; e, em 30/12/2026, com o Velhusto no epílogo do Ouro (CJF.OU) e o nó CJP.0, que só aponta para conteúdo cifrado.
 > **Uso:** fonte da página HTML da linha do tempo que o líder guarda fora do repositório (`docs/decisoes-do-lider.md`, entrada de 25/12/2026 01:15).
 > **Fontes conferidas:** `docs/narrative/arco-principal.md`, `docs/narrative/timeline.md`, `docs/narrative/diary/knowledge-gates.md`, `docs/design/gus-abertura.md`, as fichas de `docs/narrative/characters/` (Cauã, Iara, Bento, Linda, Dante, Jaci, Patch-Zero, Sterling, Brunus, Bertoldo), `docs/narrative/deep/characters/dante-grid.md`, `docs/narrative/deep/dragon-victory-deep.md`, `docs/narrative/environments/` (06, 07, 08 e o índice), `docs/narrative/factions.md`, `sinopse.md`, `docs/narrative/foreshadowing.md`, `docs/design/mecanicas/modos-morte.md`, `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md`, `docs/design/dungeons/subsolo-vance-disco-de-ouro.md`, `docs/design/mundo-topologia.md`, `docs/design/mecanicas/radio-padre-landell.md`, `docs/design/mecanicas/cronovisor.md`, `docs/design/roster-analogos/21-helion-tusk.md`.
 > **Leis que governam este texto:** GW-13 (contradição se registra, não se resolve), GW-24, GW-29, GW-37 (nenhuma fala nova do Gus), GW-38, L-32, L-76.
@@ -17,7 +17,7 @@
 - **Campos de cada nó, nesta ordem:** Entrada; Posição (só quando a ordem não está decidida); Acontece; Variáveis (só quando o nó lê ou grava uma); Próximos; Ref.
 - **Ponteiro:** caminho a partir da raiz do repositório, `§` e o título exato da seção entre aspas. Título com travessão, crase ou negrito é citado pelo número. Decisão do líder é citada como "entrada de DD/MM/AAAA HH:MM" de `docs/decisoes-do-lider.md`.
 - **Sem fala:** diálogo, bilhete e frases internas ficam só nos documentos de referência.
-- **Tronco, em ordem:** CJ1.01 a CJ1.09; CJ2.00; CJ2.00a; CJ2.HUB com os seis slots; CJ2.99; CJ3.01; um entre CJ3.02a, CJ3.02b e CJ3.02c; CJ3.03; CJ3.04 e CJ3.05 só com V-ALMAGRE = contar; CJ3.06; CJ3.07; CJ3.08 e CJ3.09 só na redenção com sucesso; CJ3.10 a CJ3.15; CJ3.16 só na captura e na redenção com falha; um entre CJF.BR, CJF.PR e CJF.OU; CJF.00 em todos; o epílogo bônus só no Ouro (CJF.OU); CJP.1 a CJP.3 (entradas de 25/12/2026 01:01 e 05:56).
+- **Tronco, em ordem:** CJ1.01 a CJ1.09; CJ2.00; CJ2.00a; CJ2.HUB com os seis slots; CJ2.99; CJ3.01; um entre CJ3.02a, CJ3.02b e CJ3.02c; CJ3.03; CJ3.04 e CJ3.05 só com V-ALMAGRE = contar; CJ3.06; CJ3.07; CJ3.08 e CJ3.09 só na redenção com sucesso; CJ3.10 a CJ3.15; CJ3.16 só na captura e na redenção com falha; um entre CJF.BR, CJF.PR e CJF.OU; CJF.00 em todos; o epílogo bônus só no Ouro (CJF.OU); CJP.0 a CJP.3 (entradas de 25/12/2026 01:01 e 05:56).
 
 ---
 
@@ -439,7 +439,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 - **Entrada:** depois da cena do final (CJF.BR, CJF.PR ou CJF.OU), em todos os finais (entrada de 25/12/2026 01:01).
 - **Acontece:** o Gus acompanha a Jaci ao vilarejo do Pelicano Branco, a Mariana ata o cordão de 89 nós no pulso da Jaci, e uma foto antiga mostra que a conta era carinho; depois o Gus volta para casa. A volta do Pyotor às claras, em outubro, é mostrada só aqui (entrada de 25/12/2026 06:39). Com V-ALMAGRE = contar, a volta do Almagre aparece aqui.
 - **Variáveis:** V-ALMAGRE.
-- **Próximos:** no Ouro, o epílogo bônus de CJF.OU; em todos os finais, CJP.1.
+- **Próximos:** no Ouro, o epílogo bônus de CJF.OU; em todos os finais, CJP.0.
 - **Ref:** `docs/narrative/arco-principal.md` § "Endings: três variações knowledge-gated".
 
 #### CJF.BR Bronze (saída leste)
@@ -459,14 +459,21 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 #### CJF.OU Ouro (saída oeste)
 
 - **Entrada:** V-SAIDA = oeste, que abre com 75% e V-PADRAO = resolvido.
-- **Acontece:** vitória plena: selagem reforçada, cidades-irmãs libertas em cascata e todas as sementes de volta. Depois do Retorno (CJF.00) vem o epílogo bônus em quatro cenas: a Jaci passa a tradição do cordão à criança mais nova; o Bento ensina em outra catedral, e a lacrada continua fechada; o Cauã e a Linda abrem uma oficina mista nos Dutos; a Beatriz Pólvora abre a escola de Asmódico na Praça do Compilador, com o aceno do Almagre (F128).
+- **Acontece:** vitória plena: selagem reforçada, cidades-irmãs libertas em cascata e todas as sementes de volta. Depois do Retorno (CJF.00) vem o epílogo bônus em quatro cenas: a Jaci passa a tradição do cordão à criança mais nova; o Bento ensina em outra catedral, com o Mestre-Hierofante Velhusto ao fundo (decisão do líder de 30/12/2026), e a lacrada continua fechada; o Cauã e a Linda abrem uma oficina mista nos Dutos; a Beatriz Pólvora abre a escola de Asmódico na Praça do Compilador, com o aceno do Almagre (F128).
 - **Variáveis:** V-PERDAO (perdoar, com V-ALMAGRE = contar: o epílogo ganha a Oficina Alencar reaberta com o Almagre); V-VINIL (na cena 3, o Gus devolve o pedaço do vinil à Mara); V-ALMAGRE (calar: na redenção com sucesso e na que falha, a Edilma reabre a Oficina Alencar sozinha, com a placa e o nome da cooperativa de volta, e a placa repintada em parte, a mesma repintura do caminho em que o Gus conta; o Almagre aparece no epílogo normalmente, sem a ideia de retorno, e o aceno dele na cena 4 é só um cumprimento).
-- **Próximos:** CJF.00, depois o epílogo bônus e CJP.1.
+- **Próximos:** CJF.00, depois o epílogo bônus e CJP.0.
 - **Ref:** `docs/narrative/arco-principal.md` § "Ouro (saída oeste, que abre com 75% e o padrão resolvido pelo jogador)"; `docs/narrative/diary/knowledge-gates.md` § "4.3 Ouro (rota de compilação reversa, high-knowledge)"; entradas de 25/12/2026 00:05, 07:04, 08:01, 12:20 e 14:26.
+
+#### CJP.0 Conteúdo cifrado
+
+- **Entrada:** depois dos créditos.
+- **Acontece:** conteúdo cifrado (GW-25 e GW-42); aqui fica só o caminho.
+- **Próximos:** CJP.1.
+- **Ref:** `docs/narrative/deep/stinger/post-credits-deep.md`.
 
 #### CJP.1 Hook 1: stinger visual
 
-- **Entrada:** depois dos créditos, em todos os finais.
+- **Entrada:** CJP.0, em todos os finais.
 - **Acontece:** stinger visual de 10 segundos; a intensidade do sinal varia por final (§5.1).
 - **Próximos:** CJP.2.
 - **Ref:** `docs/narrative/arco-principal.md` § "Hook 1: Stinger visual (10 segundos)"; `docs/narrative/characters/patch-zero.md` § "Resultado por saída".
@@ -529,7 +536,7 @@ flowchart TD
   CJF_PR --> CJF_00
   CJF_OU --> CJF_00
   CJF_00 -->|só no Ouro| EPI["Epílogo bônus do Ouro"]
-  CJF_00 --> CJP["CJP.1 a CJP.3 Pós-créditos"]
+  CJF_00 --> CJP["CJP.0 a CJP.3 Pós-créditos"]
   EPI --> CJP
 ```
 

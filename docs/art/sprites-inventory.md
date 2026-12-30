@@ -540,3 +540,6 @@ geração da party (limite de taxa):
 `anaximandro_vyrcatrix`, `anhuera_vanderbist`, `cassiano_vorto`, `yara_ducourt`,
 `anselmo_boroshova_vance`, `mariana_vanderbist`, `heliaco_vyr` — cada um com
 `_concept_front.png`, zero sprite ainda.
+
+**Conteúdo cifrado (GW-25 e GW-42):** a lista de arte dele fica na área cifrada, e
+aqui vai só o caminho: `docs/narrative/deep/stinger/post-credits-deep.md`, §8.
