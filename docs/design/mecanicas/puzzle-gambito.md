@@ -74,9 +74,9 @@ row3  #   .   .   .   .  P2↑  #
 row4  #   #   #   #   #   #   #
 ```
 
-Rota elegante (proposta do C-level de 22/12/2026, a ratificar pelo líder): esperar dois passos em (1,1) e então andar sem parar pela row1 até X, em cinco passos, chegando no 8º passo. A janela é uma só: Gus pisa em (4,1) quando P1 está logo abaixo, em (4,2), entra em (5,1) no passo em que P2 acaba de descer dela para (5,2) e pisa em X quando P2 chega a (5,3). Correr direto, sem esperar, é visto em (5,1) no 5º passo. Rota alternativa, pela row3: (1,1), (1,2), (1,3), (2,3), (3,3), (4,3), (4,2), (4,1), recuar a (3,1), voltar a (4,1), (5,1) e X, chegando no 12º passo. Level-designer pode reusar a grade trocando ciclos/janela para escalar (§5).
+Rotas (proposta do C-level de 22/12/2026, a ratificar pelo líder): **A solução é área cifrada:** `docs/_secret/dungeons/puzzle-gambito-rotas-solucao.md`. Level-designer pode reusar a grade trocando ciclos/janela para escalar (§5).
 
-Conferência de 24/12/2026, à mão, com o leque de alcance 1 (casa à frente e as duas diagonais à frente) e a convenção de passo acima: a rota elegante continua válida (nenhuma casa dela cai no leque do guarda no passo em que Gus está nela, e não há troca de casas), a rota pela row3 também continua válida, e a corrida direta continua sendo vista em (5,1) no 5º passo. O tabuleiro segue com solução. Não foi conferido alcance maior: se o playtest aumentar a largura do leque, esta conferência precisa ser refeita antes de o layout ser dado como resolvível.
+Conferência de 24/12/2026, à mão, com o leque de alcance 1 (casa à frente e as duas diagonais à frente) e a convenção de passo acima: o tabuleiro segue com solução, e o passo a passo está no mesmo arquivo cifrado. Não foi conferido alcance maior: se o playtest aumentar a largura do leque, esta conferência precisa ser refeita antes de o layout ser dado como resolvível.
 
 ## 9. Integração com o triângulo de hardware (Pillar 3)
 

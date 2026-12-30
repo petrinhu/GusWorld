@@ -301,7 +301,7 @@ Onde cada padrão se aplica:
 - **E-EL1 (`09-euler.md` L34):** troque `Alimenta direto a topologia de mundo aberto do jogo (áreas atalho-por-conquista).` por `Alimenta direto a topologia de atalhos entre áreas do jogo (áreas atalho-por-conquista), sem mundo aberto (corte C-02 do GW-29).`.
 - **E-BS1 (`20-bastiat.md` L52):** troque `uma vela pequena com a chama tremulando ao lado de uma vidraça rachada com um raio de luz passando por ela, dois detalhes discretos, sem texto nem legenda, referência à sátira das velas e à janela quebrada` por `um balde de aguadeiro ao pé de uma calha tapada com breu, ao lado de uma vidraça rachada com um raio de luz passando por ela, dois detalhes discretos, sem texto nem legenda, referência à petição dos aguadeiros contra a chuva e à janela quebrada`.
 - **E-HY1 (`17-hayek.md` L33):** troque `por que a Ordem Recursiva é a má evolução: ela substitui bilhões de pequenas decisões certas por uma única decisão grande e cega.` por `por que uma ordem que decide de cima para baixo, como a Ordem Recursiva às vezes decide, corre o risco da má evolução: ela substituiria bilhões de pequenas decisões certas por uma única decisão grande e cega.`.
-- **E-TK1 (`21-helion-tusk.md` L63):** troque `a estação Bastiat só revela a armadilha escondida (que desativa a estação se não for vista antes de ativar)` por `a estação Bastiat só revela o custo escondido de ativá-la (a consequência adiada que desativa a estação se não for vista antes)`.
+- **E-TK1 (`21-helion-tusk.md` L63):** o texto do item da estação Bastiat foi trocado (área cifrada, `docs/_secret/dungeons/tusk-estacoes-do-encaixe-solucao.md`).
 
 ### R13-6, mundo e eras
 
@@ -402,7 +402,7 @@ Cada contradição de canon que mudou, de onde saiu e como foi resolvida.
 | "Quem resolve é o Einstein" | `OBRA:448` contra `mestre-fis-01-einstein.md:37` | Ele chega mais perto, sem nome nem data. |
 | "Mundo aberto" | `09-euler.md:34` contra o corte C-02 | Atalhos entre áreas, sem mundo aberto. |
 | A vela na arte do Bastiat | `20-bastiat.md:52` contra o AMB-21 (aguadeiros contra a chuva) | Balde de aguadeiro e calha tapada. |
-| A armadilha da estação Bastiat | `21-helion-tusk.md:63` contra `_EFEITOS:50` (custo, nunca objeto) | É o custo escondido de ativar a estação. |
+| A armadilha da estação Bastiat | `21-helion-tusk.md:63` contra `_EFEITOS:50` (custo, nunca objeto) | Área cifrada, `docs/_secret/dungeons/tusk-estacoes-do-encaixe-solucao.md`. |
 | A Ordem como "má evolução" | `17-hayek.md:33` contra o factions (a Ordem não é inimiga) | É o risco de quem decide de cima, e não um rótulo da Ordem. |
 
 Mistérios deliberados, sem edição, para o livro contar como escolha: a narradora do cap-10 e a "tradição comparativa" de nomes e títulos do nosso mundo (X-25, X-26); o enclave do Einstein, a geração dura da Ordem do Turing e a potência que ocupou o entreposto do Mises (X-24); o Volta que hesitou uma primeira vez, sem que se saiba a segunda (VO7); o garoto de onze anos que herda o alcance do Tesla (TE5); o eco que a Ada compilou sem máquina (AL3); o nome dela, que a carta devolve (AL9); o caderno original do Mandelbrot e a coruja que já tinha o nome dele (MB5, MB6); os dois espelhos de obsidiana (JD4); o teorema que leva o nome do Pythagoras sem prova de autoria (PY3); e se o Pythagoras conheceu o Vyr (PY7).
