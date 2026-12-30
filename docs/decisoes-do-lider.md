@@ -6050,3 +6050,14 @@ As respostas foram dadas na madrugada de 30/12/2026; a hora do título é a do r
 - **Uma peça por aparelho:** deixa de valer para o Tavus-Drive (3); segue valendo para Óculos e Matriz.
 
 **Onde se aplica:** `TODO.md`, itens `D151` a `D162`. Os documentos de design ainda não mudaram.
+
+## 2026-12-30 08:18 -0300, áreas secretas, baú do claustro e pistas em texto público
+
+O líder respondeu a quatro perguntas por `AskUserQuestion`, em 30/12/2026. Entre aspas, a resposta dele, letra por letra.
+
+- **Conta das áreas secretas:** a primeira dungeon fica com cinco, e o subsolo do Edifício Vance fica com duas. São 34 nas dungeons e 21 nas áreas do mundo, 55 ao todo. "Tirar uma do subsolo (Recomendado)".
+- **Quinta área secreta da primeira dungeon:** aprovada, com uma bateria reserva e um item barato dentro. "Aprovar (Recomendado)".
+- **Baú do claustro das Catedrais:** o bilhete traz um código que o Tavus-Drive lê, e os 0 a 5 créditos caem na conta. É a única exceção à regra de que o achado é sempre objeto para vender, nunca crédito direto. "O bilhete transfere (Recomendado)".
+- **Pistas em texto público:** vão todas para a área cifrada. O texto público conta o fato sem dizer nem insinuar como se resolve. Os nomes que o líder fixou para enigmas ficam. "Mover todas".
+
+**Onde se aplica:** `docs/design/mundo-topologia.md`, `docs/design/orcamento-de-conteudo.md`, `docs/design/mecanicas/economia.md`, `docs/design/mecanicas/mini-mapa.md`, `docs/design/dungeons/` (com `areas-secretas/`), `docs/design/gus-abertura.md`, `docs/design/roster-analogos/21-helion-tusk.md`, `docs/narrative/environments/`, `docs/narrative/deep/characters/`, `docs/narrative/characters/bfp/`, `docs/narrative/misterios.md`, `docs/narrative/foreshadowing.md`; o texto original vive em `docs/_secret/`.
