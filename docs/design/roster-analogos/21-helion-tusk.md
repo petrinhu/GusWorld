@@ -69,32 +69,32 @@ Todas as 20 precisam estar simultaneamente resolvidas, não em sequência. É o 
 
 ## 5. Como as 20 dicas convergem
 
-Cada uma das 20 entradas de diário já grava, em vocabulário do próprio domínio daquele análogo, a mesma ideia: um ponto único onde tudo o que os mestres descobriram, cada um do seu jeito, aponta junto. A tabela abaixo sintetiza a imagem-chave de cada dica e o tipo de convergência que ela descreve; nenhuma dica nomeia o local, mas as 20 imagens sobrepostas desenham um único referente.
+Cada uma das 20 entradas de diário já grava, em vocabulário do próprio domínio daquele análogo, a mesma ideia: um ponto único onde tudo o que os mestres descobriram, cada um do seu jeito, aponta junto. A tabela abaixo sintetiza a imagem-chave de cada dica; nenhuma dica nomeia o local.
 
-| # | Figura | Imagem-chave da dica | Tipo de convergência |
-|---|---|---|---|
-| 1 | Faraday | linhas de força de todos os mestres convergindo num só ponto | convergência de campo |
-| 2 | Maxwell | a luz é só mais uma frequência do mesmo campo | unificação de domínios |
-| 3 | Tesla | sintonia à distância, só responde a quem escuta | ressonância |
-| 4 | Volta | carga acumulada em silêncio até o circuito fechar inteiro | circuito que só fecha completo |
-| 5 | Einstein | todos os relógios de todos os mestres finalmente concordando | convergência temporal |
-| 6 | Newton | todo corpo cai pro mesmo centro, onde o peso de todos repousa | convergência gravitacional |
-| 7 | Planck | contar os degraus exatos até a porta certa | quantização, caminho discreto |
-| 8 | Mandelbrot | o menor recorte já contém o mapa inteiro | auto-semelhança fractal |
-| 9 | Euler | contar toda travessia até o nó onde nenhuma sobra | nó de grafo de conectividade máxima |
-| 10 | Gödel | a peça que só existe fora da sala | algo fora do sistema, inalcançável de dentro |
-| 11 | Ada Lovelace | escreve o passo, repete o passo, o resto o mundo alcança depois | algoritmo/loop que antecipa o resultado |
-| 12 | Turing | a chave na fronteira entre o que se resolve e o que roda pra sempre | fronteira de decidibilidade |
-| 13 | von Neumann | a peça que só encontra quem já calculou o pior lance do adversário | ponto ótimo sob adversidade |
-| 14 | Giordano Bruno | a nota que não muda de ramo em ramo | invariante entre ramos paralelos |
-| 15 | John Dee | a chave que só se lê ao contrário, atrás do espelho | algo oculto atrás da superfície |
-| 16 | Pythagoras | as vinte notas soando juntas em razão perfeita | acorde/harmonia de conjunto completo |
-| 17 | Hayek | onde o mercado, sozinho, já ergueu a primeira parede | ordem que se constrói sem arquiteto central |
-| 18 | Mises | a conta que o construtor também precisou aprender antes de erguer o que ergueu | cálculo prévio ao ato de construir |
-| 19 | Menger | onde o valor de tudo, enfim, se soma | soma de valor marginal completo |
-| 20 | Bastiat | onde os vinte preços forem finalmente somados, mostrará a conta inteira | soma do custo total, visível e oculto |
+| # | Figura | Imagem-chave da dica |
+|---|---|---|
+| 1 | Faraday | linhas de força de todos os mestres convergindo num só ponto |
+| 2 | Maxwell | a luz é só mais uma frequência do mesmo campo |
+| 3 | Tesla | sintonia à distância, só responde a quem escuta |
+| 4 | Volta | carga acumulada em silêncio até o circuito fechar inteiro |
+| 5 | Einstein | todos os relógios de todos os mestres finalmente concordando |
+| 6 | Newton | todo corpo cai pro mesmo centro, onde o peso de todos repousa |
+| 7 | Planck | contar os degraus exatos até a porta certa |
+| 8 | Mandelbrot | o menor recorte já contém o mapa inteiro |
+| 9 | Euler | contar toda travessia até o nó onde nenhuma sobra |
+| 10 | Gödel | a peça que só existe fora da sala |
+| 11 | Ada Lovelace | escreve o passo, repete o passo, o resto o mundo alcança depois |
+| 12 | Turing | a chave na fronteira entre o que se resolve e o que roda pra sempre |
+| 13 | von Neumann | a peça que só encontra quem já calculou o pior lance do adversário |
+| 14 | Giordano Bruno | a nota que não muda de ramo em ramo |
+| 15 | John Dee | a chave que só se lê ao contrário, atrás do espelho |
+| 16 | Pythagoras | as vinte notas soando juntas em razão perfeita |
+| 17 | Hayek | onde o mercado, sozinho, já ergueu a primeira parede |
+| 18 | Mises | a conta que o construtor também precisou aprender antes de erguer o que ergueu |
+| 19 | Menger | onde o valor de tudo, enfim, se soma |
+| 20 | Bastiat | onde os vinte preços forem finalmente somados, mostrará a conta inteira |
 
-**A leitura de conjunto:** tirando cada dica isolada, elas dividem-se em três famílias de imagem que descrevem a mesma coisa de três ângulos: (1) **convergência física** (Faraday, Maxwell, Tesla, Einstein, Newton, Planck, "tudo aponta pro mesmo ponto/centro/frequência"); (2) **convergência estrutural** (Mandelbrot, Euler, Gödel, Ada, Turing, von Neumann, Bruno, Dee, Pythagoras, "o nó, o grafo, o acorde, o padrão que se repete em qualquer escala e não muda entre ramos"); (3) **convergência de conta fechada** (Hayek, Mises, Menger, Bastiat, "a soma, o cálculo, o valor total só aparecem quando os vinte pedaços entram na conta"). As três famílias descrevem, sem nomear, exatamente o mesmo referente do item 2: o nó de conectividade máxima do grafo do mundo, fisicamente o epicentro do Transbordamento, hoje disfarçado sob os alicerces da Forja do Vértice. Gus, com os óculos táticos e o mesmo raciocínio analítico que resolve xadrez e TCG (Pillar 4), é quem sobrepõe as 20 imagens e lê, nelas, um mapa que nenhuma delas sozinha revela.
+**A leitura de conjunto:** é área cifrada, `docs/_secret/dungeons/tusk-estacoes-do-encaixe-solucao.md`. Quem sobrepõe as 20 imagens é o jogador (GW-38).
 
 ## 6. Referência de sprite (Wikimedia; nota sobre arte da carta)
 
@@ -157,8 +157,8 @@ Helion Tusk é **imigrante da mesma Polis-Vermelha**. É o espelho estrutural de
 
 ### Puzzles do arco
 
-- **"Melhora da inteligência":** versão escalada do **Vetor do Gambito** (mecânica-âncora já canônica, `gdd.md` §6.3): coordenar as rotas dos robôs "Mãos" pela Montadora Confluência sem colisão, num local próximo à revelação.
-- **"Romper a barreira intransponível":** **Gambito invertido**: ler o padrão de trás pra frente, mesmo princípio de engenharia do foguete que pousa de ré sozinho (arquétipo real do item 1 deste doc: pouso vertical reutilizável), reaproveitar em vez de descartar.
+- **"Melhora da inteligência":** versão escalada do **Vetor do Gambito** (mecânica-âncora já canônica, `gdd.md` §6.3): um desafio com os robôs "Mãos" na Montadora Confluência, num local próximo à revelação (a descrição é área cifrada, `docs/_secret/dungeons/tusk-estacoes-do-encaixe-solucao.md`).
+- **"Romper a barreira intransponível":** variação do Gambito; a descrição é área cifrada, `docs/_secret/dungeons/tusk-estacoes-do-encaixe-solucao.md`.
 
 ### O clímax: a chegada até a Carta 21
 
@@ -198,7 +198,7 @@ Ver seção dedicada mais abaixo neste documento ("Nomes propostos: Vitório Car
 
 ### Reconciliação com o canon de 2026-07-09 (3 pontas soltas)
 
-**(a) As 20 "dicas" de diário do design antigo.** No design 2026-07-09, cada uma das 20 cartas gravava, ao ser descoberta, uma dica de diário que **destravava** o local de início da missão do Tusk (ver item 5 deste documento, tabela das 20 imagens-chave). No fluxo novo essa função de "destravar o começo" desaparece: a missão já começa cedo, via Vitório Cardoso, sem depender de nenhuma dica. **Resolução proposta:** as 20 dicas mudam de papel, não de conteúdo. Elas deixam de ser um GATILHO de acesso e passam a ser **payoff retroativo**: o jogador que já resolveu as 20 missões dos análogos, ao chegar no encaixe que destrava o acesso à Carta 21, reconhece nas 20 imagens-chave da tabela (item 5) o mesmo padrão que agora viu na revelação da Montadora Confluência: a "convergência" que as dicas descreviam sempre apontou pro mesmo tipo de figura de conectividade máxima, e Tusk acaba de se revelar como um exemplo vivo dele. Mecanicamente, as 20 cartas continuam sendo o requisito literal de acesso (item "Gating do arco" acima): são os 20 "nós" físicos que a bancada pede para o encaixe que destrava o caminho até a carta. Ou seja: **de gatilho narrativo viraram ingrediente mecânico de acesso + confirmação temática tardia** (não mais "ingrediente de ritual"). Bônus de coerência: 21 (as 20 cartas + a achada) é ele mesmo parte da escada numérica canônica, reforçando o padrão pervasivo sem precisar nomeá-lo.
+**(a) As 20 "dicas" de diário do design antigo.** No design 2026-07-09, cada uma das 20 cartas gravava, ao ser descoberta, uma dica de diário que **destravava** o local de início da missão do Tusk (ver item 5 deste documento, tabela das 20 imagens-chave). No fluxo novo essa função de "destravar o começo" desaparece: a missão já começa cedo, via Vitório Cardoso, sem depender de nenhuma dica. **Resolução proposta:** as 20 dicas mudam de papel, não de conteúdo. Elas deixam de ser um GATILHO de acesso e passam a ser **payoff retroativo**: o jogador que já resolveu as 20 missões dos análogos, ao chegar no encaixe que destrava o acesso à Carta 21, reconhece nas 20 imagens-chave da tabela (item 5) o que agora viu na revelação da Montadora Confluência. Mecanicamente, as 20 cartas continuam sendo o requisito literal de acesso (item "Gating do arco" acima): são os 20 "nós" físicos que a bancada pede para o encaixe que destrava o caminho até a carta. Ou seja: **de gatilho narrativo viraram ingrediente mecânico de acesso + confirmação temática tardia** (não mais "ingrediente de ritual"). Bônus de coerência: 21 (as 20 cartas + a achada) é ele mesmo parte da escada numérica canônica, reforçando o padrão pervasivo sem precisar nomeá-lo.
 
 **(b) O "primeiro encontro breve com o Tusk" do canon antigo.** No design 2026-07-09 havia DOIS contatos: um encontro breve de conversa antes de achar a carta, e um reencontro depois, com Tusk sumido e achado dormindo. No fluxo novo, o brief do criador só descreve UM encontro: o beat "Tusk achado dormindo" na Montadora Confluência, com os 8 sub-beats de revelação. **Resolução proposta:** o encontro breve antigo é **absorvido** pelo beat "achado dormindo": ele passa a ser o ÚNICO encontro pessoal com Tusk nesta missão. Isso reforça o tom de figura quase-lendária e ocupada (item 2 deste documento: "não é arqueologia, é rastrear alguém que pode ainda estar lá") e evita gastar dois beats de conteúdo pra dizer a mesma coisa duas vezes. Fica registrado como proposta para confirmação do criador (não é one-way door grande, mas muda o ritmo de um arco já aprovado em parte, então sinalizado explicitamente aqui em vez de assumido em silêncio).
 

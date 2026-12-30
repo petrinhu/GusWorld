@@ -24,7 +24,7 @@ Cinquenta metros de pé direito, doze pilares de pedra escura cravejados de crip
 
 **Função narrativa:** primeira impressão da escala Neo-Sylvania para o jogador. Ato 2, arco Bento, entrada inicial.
 **Primeira impressão:** câmera abre em low-angle. Trilha cai pra silêncio. O jogador escuta o tique-taque antes de ver. Vitral de fundo está vermelho profundo, fim de tarde.
-**Gancho exploratório:** três engrenagens-mestre giram em proporções diferentes. Jogador atento percebe sequência recorrente truncada (1, 1, 2, 3, 5, 8). Puzzle opcional Knowledge Bronze: sincronizar uma quarta engrenagem manualmente.
+**Gancho exploratório:** três engrenagens-mestre giram em proporções diferentes. Puzzle opcional Knowledge Bronze: sincronizar uma quarta engrenagem manualmente.
 
 ### 2.2 Biblioteca Privada do Mestre-Hierofante Velhusto
 
@@ -123,7 +123,7 @@ A mistura fina (Hz exatos, camadas, mixagem) se fecha de ouvido (`docs/narrative
 
 ## 7. Ganchos mecânicos
 
-- **Puzzle, Sincronização da quarta engrenagem (Knowledge Bronze):** três engrenagens-mestre do altar giram em proporções recorrentes truncadas (1, 1, 2, 3, 5, 8). Mecanismo defeituoso na lateral da nave esconde quarta engrenagem desconectada. Player deve ajustar a quarta engrenagem manualmente via interface diegética. **A solução é área cifrada:** `docs/_secret/dungeons/catedrais-quarta-engrenagem-solucao.md`. Recompensa: Token-de-Continuidade + Diário entry sobre Pillar 2 em substrato analógico. Bento elogia em sintaxe formal: "vossa mercê leu o que estava na frente." Cauã, se presente: "é, fez conta. legal. dá pra ir agora?"
+- **Puzzle, Sincronização da quarta engrenagem (Knowledge Bronze):** três engrenagens-mestre do altar giram em proporções diferentes. Mecanismo defeituoso na lateral da nave esconde quarta engrenagem desconectada. Player deve ajustar a quarta engrenagem manualmente via interface diegética. **A solução é área cifrada:** `docs/_secret/dungeons/catedrais-quarta-engrenagem-solucao.md`. Recompensa: Token-de-Continuidade + Diário entry sobre Pillar 2 em substrato analógico. Bento elogia em sintaxe formal: "vossa mercê leu o que estava na frente." Cauã, se presente: "é, fez conta. legal. dá pra ir agora?"
 
 - **Puzzle, Cordas emaranhadas do campanário:** entre a nave e a base do campanário, um nó de treze cordas de sino, inquebráveis, bloqueia a passagem. Concepção completa (a pedra com a pista, a corda certa, a punição por erro) em `docs/design/dungeons/catedrais-cordas-emaranhadas.md`; cross-ref `docs/design/mundo-topologia.md` §4 item 10.
 

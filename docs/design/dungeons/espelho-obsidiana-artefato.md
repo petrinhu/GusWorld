@@ -82,9 +82,9 @@ público). Ele não cobre, porque pertence à metade cifrada:
   2. **A carta precisa estar com bateria carregada** para o espelho reagir (regra já canônica da
      cadeia de missão, hub público beat 8): sem carga, a carta é hardware inerte, e RFID passivo
      não tem nada para "responder" com um par igualmente inerte do outro lado.
-- **Pista jogável:** a arte da carta e a face do espelho físico são **idênticas** — é essa
-  identidade visual, não um texto explicativo, que leva o jogador a deduzir a ligação (hub
-  público, beat 8: "a pista visual é a face idêntica entre a arte da carta e o espelho físico").
+- **Pista jogável:** existe uma, visual, sem texto explicativo; a ligação entre a carta e o espelho é o jogador
+  quem deduz (GW-38). A pista é área cifrada, `docs/_secret/dungeons/espelho-obsidiana-mecanica.md` (hub
+  público, beat 8).
 - **Estado antes da revelação (o que este documento cobre):**
   - **Dormente:** antes de a party se aproximar com a carta carregada, o espelho não reage.
   - **Brilhando:** ao se aproximar com a carta (bateria carregada), o espelho brilha (hub público,

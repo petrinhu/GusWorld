@@ -172,10 +172,10 @@ causal circular entre carta e espelho.
    não reabre nada, só usa um lugar já vivo.
 7. **Terceira descida: a porta se abre.** De volta à Kola-SG3-12262, a party usa o disco de ouro para
    destrancar a porta em forma de LP e entra na sala do espelho.
-8. **A sala do Espelho de Obsidiana.** O espelho (22 × 18,4 cm, item 13 da captura-bruta) brilha
-   quando a party se aproxima. Gus usa um aplicativo de escuta de frequências no computador de braço
-   e deduz que carta e espelho se "percebem" por indução/RF, e que a carta precisa estar com
-   bateria carregada para o espelho reagir; a pista visual é a face idêntica entre a arte da carta e
+8. **A sala do Espelho de Obsidiana.** O espelho (22 × 18,4 cm, item 13 da captura-bruta) brilha quando a
+   party se aproxima. Gus usa um aplicativo de escuta de frequências no computador de braço; a ligação com a
+   carta é o jogador quem deduz, e a dedução e a pista são área cifrada
+   (`docs/_secret/dungeons/espelho-obsidiana-mecanica.md`). Base técnica de plausibilidade (RFID passivo por indução, alcance limitado a
    o espelho físico. Base técnica de plausibilidade (RFID passivo por indução, alcance limitado a
    poucos centímetros/um metro, ver `docs/_secret/dungeons/pesquisa-espelho-obsidiana.md` secão 5):
    o desenho apoiado em indução de curto alcance é fisicamente consistente; alcance maior exigiria

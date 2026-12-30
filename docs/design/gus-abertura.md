@@ -315,13 +315,13 @@ Encaixa **imediatamente após o Beat 5** (§6): o Gus sai do apartamento Vance, 
 - **Premissa diegética:** o aparato da Era 1 transmite porque a energia flui por um **caminho corrompido** dentro dele.
 - **Loop cooperativo:** o **Gus LÊ** (scan) a topologia do circuito e **deduz a sequência de nós** correta; o **Cauã é a corrente** — redireciona a energia pelos nós na ordem que o Gus dita. Complementaridade literal: um pensa, o outro executa a descarga.
 - **Formato: cadeia de 3 sub-circuitos (escalada tutorial).** Três mini-circuitos em sequência, cada um introduzindo UMA regra nova:
-  1. **Ordem**: o scan revela a topologia do circuito, quais nós existem e como estão ligados; no primeiro sub-circuito essa cadeia é curta e linear a ponto de a sequência de ligação saltar aos olhos assim que a topologia aparece, sem o jogo apontá-la.
-  2. **Evitar o nó corrompido** — o scan marca um nó "doente"; a solução tem que contorná-lo.
-  3. **Redirecionar** — reencaminhar a corrente por um caminho alternativo pra fechar o circuito são.
+  1. **Ordem**: o scan revela a topologia do circuito, quais nós existem e como estão ligados; a sequência é o jogador quem acha, sem o jogo apontá-la.
+  2. **Evitar o nó corrompido**: a regra nova é um nó corrompido no circuito; a solução é área cifrada, `docs/_secret/dungeons/dutos-aparato-tres-circuitos-solucao.md`.
+  3. **Redirecionar**: a regra nova é redirecionar a corrente; a solução é área cifrada, no mesmo arquivo.
   A escalada ensina por fazer e culmina no desligamento do aparato.
 - **Encaixe de pilares:** puro Pillar 1/2 (magia = circuito/script compilado); ensina, na prática, a fantasia de party (lógica + força/energia) no primeiro grande momento de gameplay cooperativo.
 - **Custo:** **BARATO-MÉDIO** — 3 telas pequenas de nós/switches com estados on/off + som; o "raio" do Cauã pode ser um **highlight/linha simples**, sem partícula nem shader. Sem combate.
-- **Gancho de conteúdo velado (opcional, barato):** a sequência correta de nós pode ser um número da escada numérica canônica do projeto, sem narrar.
+- **Gancho de conteúdo velado (opcional, barato):** área cifrada, `docs/_secret/dungeons/dutos-aparato-tres-circuitos-solucao.md`.
 - **[A BRAINSTORMAR]:** layout exato de cada sub-circuito, número de nós por tela.
 
 ### 13.5b. Aparência do fragmento e do aparato (spec de arte barata)
