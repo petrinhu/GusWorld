@@ -1,7 +1,7 @@
 # Falas dos moradores perto das dungeons extras
 
-> **Status:** aprovado pelo líder em 28/12/2026, por pergunta: as 54 falas, do texto da proposta de 26/12/2026, seção 3, sem alteração (`docs/decisoes-do-lider.md`, entradas de 28/12/2026). Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal entram como vilarejos com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026). Verificação pendente (`TODO.md`, D147). Falas de chegada com sotaque: aprovadas em 28/12/2026 as falas 1, 2, 4 a 12, 14 a 18 e 20, e em 30/12/2026 as falas 22, 25, 26 e 27; as falas 13, 19, 21, 23 e 24 seguem sem mudança, e as falas 28 a 54 ainda não têm sotaque aprovado. Falas de depois da visita: 1 a 27 aprovadas em 28/12/2026 (seção "Falas de depois da visita"); faltam as falas 28 a 54. Os 18 nomes das extras foram aprovados pelo líder em 30/12/2026 (seção "Nomes das extras").
-> **Saudações ao Gus:** aprovadas pelo líder em 28/12/2026, 25 saudações em cinco tons, com a regra do nome (seção "Saudações ao Gus"; `docs/decisoes-do-lider.md`, entrada de 28/12/2026). Saudações próprias de cada lugar: 45, cinco por lugar, em nove lugares (seção "Saudações por lugar"): 30 aprovadas em 28/12/2026 (Zona do Silêncio, Orla Recursiva, Selve Sombria, Catedrais Neo-Sylvania, Selve Profunda e Pelicano Branco) e 15 em 30/12/2026 (Acaceiro Antigo, Vale Ferraz e Margem-do-Pelicano). Faltam as dos outros nove lugares.
+> **Status:** aprovado pelo líder em 28/12/2026, por pergunta: as 54 falas, do texto da proposta de 26/12/2026, seção 3, sem alteração (`docs/decisoes-do-lider.md`, entradas de 28/12/2026). Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal entram como vilarejos com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026). Verificação pendente (`TODO.md`, D147). Falas de chegada com sotaque: aprovadas em 28/12/2026 as falas 1, 2, 4 a 12, 14 a 18 e 20, e em 30/12/2026 as falas 22, 25, 26 e 27; as falas 13, 19, 21, 23 e 24 seguem sem mudança, e as falas 28 a 54 ainda não têm sotaque aprovado. Falas de depois da visita: as 54 aprovadas, 1 a 27 em 28/12/2026 e 28 a 54 em 30/12/2026 (seção "Falas de depois da visita"). Os 18 nomes das extras foram aprovados pelo líder em 30/12/2026 (seção "Nomes das extras").
+> **Saudações ao Gus:** aprovadas pelo líder em 28/12/2026, 25 saudações em cinco tons, com a regra do nome (seção "Saudações ao Gus"; `docs/decisoes-do-lider.md`, entrada de 28/12/2026). Saudações próprias de cada lugar: 90, cinco por lugar, nos 18 lugares (seção "Saudações por lugar"): 30 aprovadas em 28/12/2026 (Zona do Silêncio, Orla Recursiva, Selve Sombria, Catedrais Neo-Sylvania, Selve Profunda e Pelicano Branco) e 60 em 30/12/2026 (os outros 12 vilarejos).
 > **Onde e quando:** cada fala é dita por um morador, em caixa de diálogo, quando o Gus conversa com ele perto da entrada de uma dungeon extra. Não é placa. O lugar de cada dungeon extra sai de sorteio entre as áreas não urbanas e os vilarejos; cada lugar do sorteio precisa das três falas, para o caso de a extra cair nele (decisão do líder de 26/12/2026, 14:45 a 14:55).
 > **Cross-refs:** `docs/decisoes-do-lider.md` (entradas de 26/12/2026, 14:45 a 14:55, e de 28/12/2026); `docs/design/mundo-topologia.md` §4 e §10, item 5; `docs/narrative/environments/07-zona-do-silencio.md`, `02-selve-sombria.md`, `03-catedrais-neo-sylvania.md` e `08-selve-profunda.md`; `docs/narrative/factions.md`; `docs/narrative/lore-bible.md`; `docs/narrative/tradicoes-cultura.md`; `PLACES.md` §4 e §5b.
 
@@ -184,9 +184,9 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 Decisão do líder de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de 28/12/2026). Cada saudação vem numa caixa própria, antes da fala do morador, e a fala aprovada não muda.
 
 - **Regra do nome:** na primeira conversa com cada morador, a saudação diz "estranho" no lugar de "Gus" (ex.: "Oi, estranho! Que alegria encontrar você."). Da segunda conversa em diante, diz "Gus".
-- **Escolha da saudação (por lugar):** cada lugar tem as próprias saudações, no sotaque dele, e o jogo sorteia só entre as do lugar. São 5 por lugar, para os 18 lugares com moradores que saúdam (decisões do líder de 28/12/2026, `docs/decisoes-do-lider.md`, entrada de mesma data). Esta regra substitui a anterior de sortear entre as 25 de qualquer lugar. Por isso o humor do morador muda de uma conversa para outra. Nove lugares já têm as suas (seção "Saudações por lugar"). Os outros nove sorteiam entre as 25 desta seção, como base, até ter as próprias.
+- **Escolha da saudação (por lugar):** cada lugar tem as próprias saudações, no sotaque dele, e o jogo sorteia só entre as do lugar. São 5 por lugar, para os 18 lugares com moradores que saúdam (decisões do líder de 28/12/2026, `docs/decisoes-do-lider.md`, entrada de mesma data). Esta regra substitui a anterior de sortear entre as 25 de qualquer lugar. Por isso o humor do morador muda de uma conversa para outra. Os 18 lugares já têm as suas (seção "Saudações por lugar"), e as 25 desta seção, que serviam de base até lá, saem do sorteio.
 - **Falas que já cumprimentam:** as falas 1, 2, 7, 11 e 17 já começam com cumprimento ("Psiu, chega perto", "Frequência boa", "Boa raiz", "A engrenagem te guie", "Boa raiz"). Nelas não sai saudação antes da fala (resposta do líder: "Sem saudação (Recomendado)"). As outras 49 falas recebem a saudação antes.
-- **Zona do Silêncio, fala 3:** o cumprimento do povo ali é um gesto silencioso (dois dedos na orelha), sem palavras e sem animação no jogo nem no framework (decisão do líder de 28/12/2026, que substitui o registro anterior do gesto). Na 1ª conversa, a caixa de diálogo mostra só "... (apenas faz saudação com 2 dedos na orelha)". A fala 3 foi retirada como enigma (decisão do líder de 28/12/2026, `docs/decisoes-do-lider.md`, entrada de mesma data, "Sem enigma!"). Antes de o Gus visitar a dungeon, toda conversa com esse morador repete o gesto (resposta do líder: "Repete o gesto (Recomendado)"). Depois da visita, a fala é de pós-visita (ainda não escrita).
+- **Zona do Silêncio, fala 3:** o cumprimento do povo ali é um gesto silencioso (dois dedos na orelha), sem palavras e sem animação no jogo nem no framework (decisão do líder de 28/12/2026, que substitui o registro anterior do gesto). Na 1ª conversa, a caixa de diálogo mostra só "... (apenas faz saudação com 2 dedos na orelha)". A fala 3 foi retirada como enigma (decisão do líder de 28/12/2026, `docs/decisoes-do-lider.md`, entrada de mesma data, "Sem enigma!"). Antes de o Gus visitar a dungeon, toda conversa com esse morador repete o gesto (resposta do líder: "Repete o gesto (Recomendado)"). Depois da visita, a fala é a de pós-visita 3 (seção "Falas de depois da visita").
 - **Animadas:** SAU-01 "Oi, Gus! Que alegria encontrar você."; SAU-02 "E aí, Gus! Que bom te ver!"; SAU-03 "Oi, Gus! Hoje eu acordei cantando."; SAU-04 "Olá, Gus! Fico feliz quando alguém vem falar comigo."; SAU-05 "Oi, Gus! Se eu soubesse que você vinha, tinha feito bolo."
 - **Neutras:** SAU-06 "Oi, Gus..."; SAU-07 "Oi, Gus. Fique à vontade."; SAU-08 "Oi, Gus. Tá de passagem, né?"; SAU-09 "Oi, Gus. Hum, por onde eu começo..."; SAU-10 "Ô, Gus, escuta só..."
 - **Desanimadas:** SAU-11 "Ah... oi, Gus."; SAU-12 "Olá, Gus. Ando meio sem ânimo..."; SAU-13 "Oi, Gus. Estou com preguiça até de dizer oi..."; SAU-14 "Ah, Gus. Nenhuma novidade, como sempre..."; SAU-15 "Oi, Gus. Hoje não é o meu dia..."
@@ -199,9 +199,9 @@ O pedido do líder, verbatim: "Seja mais coloquial, a intencao é de falas coloq
 
 ## Pós-visita e nomes
 
-Decisões de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de 28/12/2026, acompanhamento). As falas de depois da visita aprovadas estão na seção "Falas de depois da visita"; as demais ainda não estão escritas, e esta seção registra só a regra.
+Decisões de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de 28/12/2026, acompanhamento). As 54 falas de depois da visita estão na seção "Falas de depois da visita"; esta seção registra só a regra.
 
-- **Segunda fala, depois da visita.** Cada morador ganha uma fala para depois, que reage à coragem de quem entrou, sem dizer o que havia lá (resposta do líder: "Segunda fala (Recomendado)"). São 54 falas, uma por morador, nos dezoito lugares do sorteio: 9 já escritas e aprovadas (Zona do Silêncio, Orla Recursiva e Selve Sombria), 45 ainda a escrever e a aprovar. A regra da trava de conteúdo continua valendo: sem revelar quem está dentro, sem falas do Gus.
+- **Segunda fala, depois da visita.** Cada morador ganha uma fala para depois, que reage à coragem de quem entrou, sem dizer o que havia lá (resposta do líder: "Segunda fala (Recomendado)"). São 54 falas, uma por morador, nos dezoito lugares do sorteio, todas escritas e aprovadas (1 a 27 em 28/12/2026, 28 a 54 em 30/12/2026). A regra da trava de conteúdo continua valendo: sem revelar quem está dentro, sem falas do Gus.
 - **Forma de abertura com o nome do lugar.** Quando o morador fala de uma dungeon extra, ele diz algo como "Hmm, [nome da dungeon]? [frase]", com o nome da tabela abaixo. Conta como se o Gus tivesse falado ao personagem na hora que abriu o diálogo; o jogador vai entender (resposta do líder, verbatim em `docs/decisoes-do-lider.md`).
 - **Nomes das extras.** Cada lugar do sorteio tem um nome em Sylvarin para a dungeon extra que cair nele, aprovado pelo líder em 30/12/2026 (tabela abaixo). O morador diz só o nome, nunca a tradução: o sentido aparece "Só no dicionário" (resposta do líder de 28/12/2026). As raízes e a composição de cada nome estão em `docs/narrative/lingua/02-lexico-semente.md`.
 - **Pelicano Branco e Selve Profunda (entendimento do orquestrador, marcado como tal).** Os dois ficam dentro da Selve Profunda e são mapas diferentes. Resposta do líder: "Um em cada mapa". Entendido como: se o sorteio puser uma extra em cada um, cada mapa tem a sua, e uma não substitui a outra.
@@ -235,11 +235,11 @@ Decisões de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de mesma data, "se
 
 - **Primeira proposta reprovada.** As falas 1 a 9 da primeira proposta de segundas falas foram reprovadas pelo líder: "Muito roboticas, todas reprovadas" (falas 1 a 3); "todas reprovadas, muito roboticas" (falas 4 a 6); "todas reprovadas, não parecem pessoas de verdade falando" (falas 7 a 9). Nenhuma delas entra no documento.
 - **Não volta.** Quando a segunda fala começa, a primeira não volta a aparecer com o morador (resposta do líder: "Não volta (Recomendado)").
-- **Pendente.** As 9 segundas falas aprovadas estão na seção "Falas de depois da visita"; as 45 restantes ainda não foram escritas, e a próxima proposta precisa seguir a crítica de falas coloquiais, sem tom de sistema.
+- **Aprovadas.** As 54 segundas falas estão na seção "Falas de depois da visita", coloquiais e sem tom de sistema, como pede a crítica do líder.
 
-## Falas de depois da visita (aprovadas em 28/12/2026)
+## Falas de depois da visita (aprovadas em 28 e 30/12/2026)
 
-Aprovadas pelo líder em 28/12/2026 ("Aprovo as três" nos três lugares). Cada fala vem depois do "Hmm, [nome]?" (decisão do líder de 28/12/2026), com o nome do lugar; a abertura de cada um está na tabela da seção "Nomes das extras" e não se repete abaixo. A saudação sorteada do lugar sai antes da fala, pela regra da segunda conversa; quem cuida do jardim na Zona do Silêncio segue só com o gesto.
+Aprovadas pelo líder: 1 a 27 em 28/12/2026 ("Aprovo as três" em cada lugar) e 28 a 54 em 30/12/2026 ("Aprovar as três (Recomendado)" em cada lugar). Cada fala vem depois do "Hmm, [nome]?" (decisão do líder de 28/12/2026), com o nome do lugar; a abertura de cada um está na tabela da seção "Nomes das extras" e não se repete abaixo. A saudação sorteada do lugar sai antes da fala, pela regra da segunda conversa; quem cuida do jardim na Zona do Silêncio segue só com o gesto.
 
 ### Zona do Silêncio (paraense)
 
@@ -295,9 +295,63 @@ Aprovadas pelo líder em 28/12/2026 ("Aprovo as três" nos três lugares). Cada 
 - **Pós-visita 26**, quem planta batata, de joelhos na terra: "Olha ele, que entrou ali. Agora me ajuda aqui, moleque: tem uma minhoca nessa batata... com licença, dona minhoca... põe ela de volta na terra pra mim? Com cuidado. Desculpa o incômodo, dona minhoca."
 - **Pós-visita 27**, quem sabe da vida de todo mundo: "Você não sabe da maior, moleque... você entrou ali! E eu, que sei da vida de todo mundo, fiquei sabendo agora. Isso não fica assim, viu."
 
+### Selve-do-Norte (brasiliense)
+
+- **Pós-visita 28**, quem racha lenha, sentado no toco: "Véi, você foi mesmo? Então senta e puxa um assunto, bem comprido. Enquanto eu tô ouvindo, ninguém me manda rachar lenha."
+- **Pós-visita 29**, quem colhe raiz-amarga, com um pedaço de raiz na mão: "Prova essa raiz aqui. É doce, de rocha. Não? Tá... amarga um pouco. Pensei que quem entra lá nem ia notar."
+- **Pós-visita 30**, criança, com o dedo no dente mole: "Boto fé que você foi. Então puxa meu dente, que tá mole, ó. Vai... não, não, não puxa! Era só pra olhar."
+
+### Pedra-Cantante (florianopolitano)
+
+- **Pós-visita 31**, quem colhe erva-de-pedra, puxando um pé de erva preso na pedra: "Você deu conta de entrar lá, e eu não dou conta dessa ervinha. Puxo, puxo, e ela nem se mexe. Deixa que eu tiro, hein? Agora virou pessoal."
+- **Pós-visita 32**, quem faz instrumento de madeira, com a mão grudada numa viola: "Quem entra lá merece um aperto de mão. Só que a minha tá coladinha na viola, ó. Cola boa, essa. Boa até demais."
+- **Pós-visita 33**, criança que pergunta tudo: "Só uma perguntinha: por que peixe não pisca? E por que cachorro roda antes de deitar? E por que você foi lá? Mas responde a do peixe primeiro."
+
+### Vale Boroshova (baiano)
+
+- **Pós-visita 34**, criança, sentada ao lado de uma pedra: "Que barril, você foi! Eu não posso, eu tenho responsabilidade. Tá vendo essa pedra? Se eu saio de perto, ela apronta."
+- **Pós-visita 35**, quem sobe o morro todo dia, chegando no alto com um saco nas costas: "Meu rei, você... calma, que o meu fôlego ficou lá embaixo. Ele vem vindo. Quando chegar, eu te dou os parabéns por ter entrado lá."
+- **Pós-visita 36**, quem estende roupa no varal, com a última meia na mão: "Ó paí, ó. Foi eu pendurar a última meia e a nuvem apareceu. Olha feio pra ela, vai. Quem entra lá deve botar medo até em nuvem."
+
+### Garça-Preta-Nova (baiano)
+
+- **Pós-visita 37**, quem vende bolo na praça, gritando para a freguesia: "Olha o bolo, olha o bolo! O menino que entrou lá só come do meu! Meu rei, finge que tá mastigando."
+- **Pós-visita 38**, quem mora na casa mais perto da floresta, com as crianças em volta: "Que coisa feia, entrar lá! Que mau exemplo! ... As crianças já foram? Já? Então parabéns, meu rei. Mas eu nunca disse isso, viu?"
+- **Pós-visita 39**, criança, pulando atrás da própria sombra: "Tô tentando pisar na cabeça da minha sombra, e é barril, viu? Eu pulo, ela pula. Já que você foi até lá, segura ela pra mim."
+
+### Caracará-Cinza (brasiliense)
+
+- **Pós-visita 40**, quem cuida da roça, de mão vazia, olhando para cima: "Parabéns, véi, você entrou lá e tudo... e aquele caracará ali levou o pão da minha mão. Da minha mão! Agora tá comendo e olhando pra mim."
+- **Pós-visita 41**, criança que passa correndo na frente da entrada: "Hoje eu passei ali na frente andando. Andando rápido. Tá, correndo. Mas de olho aberto! Você entrou, né? De rocha? É quase a mesma coisa."
+- **Pós-visita 42**, quem conserta cerca, com o martelo na mão: "Você entrando lá, e eu aqui, pregando cerca. Olha daí, véi: tá torta? Hein? Deixa. Melhor eu não saber, já preguei tudo."
+
+### Sabiá-de-Bronze (florianopolitano)
+
+- **Pós-visita 43**, criança das ideias, com uma toalha na mão: "Se você entrou lá, então serve pra minha ideia. É bem simplesinha: dar banho no gato. Eu seguro a toalhinha. Você segura o gato."
+- **Pós-visita 44**, quem cozinha para a casa toda, mexendo a panela: "Entrar lá, você entra. Quero ver entrar nessa cozinha. Pra comer, aqui em casa, são nove. Pra lavar a louça, não aparece unzinho."
+- **Pós-visita 45**, quem varre a frente de casa, sempre o mesmo pedaço: "Disfarça. Eu já varri esse pedacinho cinco vezes, só pra ouvir a vizinha. Ela tá contando que você entrou lá. Shh... ih, agora ela cochichou."
+
+### Tucano-Cinza (carioca)
+
+- **Pós-visita 46**, jovem do clã, olhando para os lados: "Maneiro, você entrou lá. Escuta: se a minha tia perguntar, eu tava com você a manhã toda. Lá dentro, não. Na porta. Lá dentro ela não ia acreditar."
+- **Pós-visita 47**, quem cuida de quem fica doente, longe do pote de xarope: "Eu curo febre, tosse, dor de barriga. Aranha, não. Tem uma no meu pote de xarope, e você, que entrou lá, bem podia tirar. Ai, a parada andou. Andou!"
+- **Pós-visita 48**, quem conta história à noite, ensaiando a de hoje: "Você agora tá na minha história, porque entrou lá. Só mudei umas paradas: você tem bigode e chega montado num tucano. Fora isso, é tudo verdade."
+
+### Pelicano Roxo (mineiro)
+
+- **Pós-visita 49**, quem recebe as visitas, com a broa pronta: "Uai, foi lá e já quer ir embora? De jeito nenhum, sô. Eu fiz broa pra dez, e visita só tem você. Come."
+- **Pós-visita 50**, criança que ouve a conversa dos grandes: "Os grandes dizem que quem entra lá não tem juízo. Eu te defendi, uai. Falei que você tem, só não usa."
+- **Pós-visita 51**, quem fica na janela, com os cotovelos no peitoril: "Arreda um pouco, que você tá tampando a janela. Eu vi você indo lá, coisa mais linda, mas agora é a hora da vaca passar. Essa eu não perco."
+
+### Tartaruga-Fractal (gaúcho)
+
+- **Pós-visita 52**, quem descansa na porta de casa, diante de um tabuleiro: "Bah, você já foi e já voltou? O vizinho aqui ainda tá pensando na jogada. Desde terça. Não apressa ele, tchê, que ele esquece e começa de novo."
+- **Pós-visita 53**, criança que conhece bem o avô: "Que tri, você foi! Quando eu contar pro meu avô, ele vai dizer que no tempo dele era mais longe. E de subida. E chovendo."
+- **Pós-visita 54**, quem senta na sombra da tarde, olhando uma tartaruga: "Olha a tartaruga, guri. De manhã ela tava atrás da pedra, agora já tá do lado. Bah, que correria hoje. Ela passeando, você entrando lá..."
+
 ## Saudações por lugar (aprovadas em 28 e 30/12/2026)
 
-Aprovadas pelo líder em 28/12/2026 ("Aprovo as cinco" nos três lugares). Cinco por lugar, uma por tom; cada uma parte de uma das 25 saudações da seção "Saudações ao Gus", indicada entre parênteses. Na primeira conversa, "Gus" vira "estranho" (regra do nome). O jogo sorteia só entre as do próprio lugar.
+São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28/12/2026 (de Zona do Silêncio a Pelicano Branco) e 60 em 30/12/2026 (de Acaceiro Antigo a Tartaruga-Fractal). Entre parênteses, a saudação da seção "Saudações ao Gus" de onde cada uma partiu, ou "texto novo". Na primeira conversa, "Gus" vira "estranho" (regra do nome). O jogo sorteia só entre as do próprio lugar.
 
 ### Zona do Silêncio (paraense; sem exclamação, porque ali a voz não vai longe)
 
@@ -370,3 +424,75 @@ Aprovadas pelo líder em 28/12/2026 ("Aprovo as cinco" nos três lugares). Cinco
 - **Desanimada:** "Oi, Gus. Hoje eu tô um bagaço. Fala devagar, tá?" (texto novo)
 - **Irônica:** "Oi, Gus. Se for pedir favor, hoje é feriado. Se for conversa, pode vir." (texto novo)
 - **Irritada:** "Logo agora, Gus, que eu tô com a cabeça quente? Tá, fala." (texto novo)
+
+### Selve-do-Norte (brasiliense; textos novos, aprovados em 30/12/2026)
+
+- **Animada:** "Olha o Gus aí! Já deu até pra aquecer. Fala!" (texto novo)
+- **Neutra:** "Fala, véi. Frio, né? Aqui é sempre frio. Pode dizer." (texto novo)
+- **Desanimada:** "Dormi mal, Gus. A coruja cantou a noite inteira, e olha que ela canta mal. Diz aí." (texto novo)
+- **Irônica:** "Por aqui, Gus, todo mundo é simpático quando esquenta. Só que não esquenta. Mas fala." (texto novo)
+- **Irritada:** "Meu pé tá gelado desde ontem, Gus, e a meia sumiu. Resume." (texto novo)
+
+### Pedra-Cantante (florianopolitano; textos novos, aprovados em 30/12/2026)
+
+- **Animada:** "Ó lhó lhó, Gus! Que bom ver gente. Chega pertinho!" (texto novo)
+- **Neutra:** "Oi, Gus. Peraí, deixa eu sacudir a poeira da roupa. Pronto, diz." (texto novo)
+- **Desanimada:** "Subi a ladeira duas vezes hoje, Gus, e nas duas esqueci por quê. Fala." (texto novo)
+- **Irônica:** "Eu até cantava pra te receber, Gus, mas fiquei com peninha. Fala." (texto novo)
+- **Irritada:** "O vizinho martelou a manhã inteirinha, Gus. Um prego só! O que foi?" (texto novo)
+
+### Vale Boroshova (baiano; textos novos, aprovados em 30/12/2026)
+
+- **Animada:** "Ô, Gus! Hoje tudo que eu fiz deu certo, até o que eu fiz errado. Diga!" (texto novo)
+- **Neutra:** "Diga aí, meu rei. Tô ouvindo." (texto novo)
+- **Desanimada:** "Já trabalhei por três hoje, Gus, e ainda sobrou serviço. Mas diga." (texto novo)
+- **Irônica:** "Eu tenho opinião sobre tudo, Gus, e nunca errei uma. Pergunte." (texto novo)
+- **Irritada:** "Queimei a língua, Gus, e a comida nem tava boa. Fale." (texto novo)
+
+### Garça-Preta-Nova (baiano; textos novos, aprovados em 30/12/2026)
+
+- **Animada:** "Ficou massa o meu feijão hoje, Gus! Ninguém me segura. Fale!" (texto novo)
+- **Neutra:** "Opa, Gus. Olhe a lama aí no pé. Diga." (texto novo)
+- **Desanimada:** "Hoje o pano caiu no chão e eu deixei lá, Gus. É esse o ânimo. Diga." (texto novo)
+- **Irônica:** "Chegou gente importante, Gus. Eu, no caso: cheguei agora. Fale." (texto novo)
+- **Irritada:** "Choveu dentro do meu prato, Gus. Só do meu! Diga logo." (texto novo)
+
+### Caracará-Cinza (brasiliense; textos novos, aprovados em 30/12/2026)
+
+- **Animada:** "Sonhei que eu voava, Gus, acredita? Tô feliz até agora. Fala!" (texto novo)
+- **Neutra:** "Eu já ia pegar o beco, Gus, ia embora mesmo. Mas fala." (texto novo)
+- **Desanimada:** "Se eu bocejar, Gus, não é de você. É que eu comecei e não consigo parar. Fala." (texto novo)
+- **Irônica:** "Grande dia, Gus: a cabra olhou pra mim. Foi isso, o dia. E você?" (texto novo)
+- **Irritada:** "Bati o dedinho do pé, Gus. O mesmo de ontem! Fala, fala." (texto novo)
+
+### Sabiá-de-Bronze (florianopolitano; textos novos, aprovados em 30/12/2026)
+
+- **Animada:** "Cantou um sabiá na minha janelinha, Gus! Só pode ser coisa boa. Conta!" (texto novo)
+- **Neutra:** "Oi, Gus. Se tá perdido, é reto toda vida. Se não tá, fala." (texto novo)
+- **Desanimada:** "Ai, Gus... hoje nem o cafezinho me acordou. Tenta você." (texto novo)
+- **Irônica:** "Eu não sou de falar, Gus. Uma horinha, duas, no máximo. Começa você." (texto novo)
+- **Irritada:** "Quebrou o meu pratinho bonito, Gus. O feio não quebra nunca. O que foi?" (texto novo)
+
+### Tucano-Cinza (carioca; textos novos, aprovados em 30/12/2026)
+
+- **Animada:** "Meu cabelo hoje resolveu ajudar, Gus! Dia perfeito. Fala aí." (texto novo)
+- **Neutra:** "E aí, Gus, qual é a boa? Encosta aí." (texto novo)
+- **Desanimada:** "Mal levantei, Gus, e já tô com saudade da cama. Vai, conta." (texto novo)
+- **Irônica:** "Pode elogiar, Gus, que eu finjo que fico sem graça. Vai, fala." (texto novo)
+- **Irritada:** "Perdi no dominó, Gus. Pra minha avó. De novo. O que é?" (texto novo)
+
+### Pelicano Roxo (mineiro; textos novos, aprovados em 30/12/2026)
+
+- **Animada:** "Trem bom é gente chegando, Gus! Puxa um banco e conta!" (texto novo)
+- **Neutra:** "Ô, Gus. Vai falando, que eu vou ouvindo." (texto novo)
+- **Desanimada:** "Tô numa moleza, Gus... comecei a reclamar e larguei no meio. Fala você." (texto novo)
+- **Irônica:** "Daqui até qualquer lugar é longe, Gus. Perto, só os parentes. Fala." (texto novo)
+- **Irritada:** "Sumiu o meu trem de abrir pote, Gus, e ninguém viu. Ninguém nunca vê. O que é?" (texto novo)
+
+### Tartaruga-Fractal (gaúcho; textos novos, aprovados em 30/12/2026)
+
+- **Animada:** "Colhi a primeira bergamota do pé, Gus, tá um mel! Fala!" (texto novo)
+- **Neutra:** "Oi, guri. Te acomoda aí e fala com calma." (texto novo)
+- **Desanimada:** "Eu comecei o dia cedo, Gus, mas o dia não começou comigo. Fala." (texto novo)
+- **Irônica:** "Já te dou atenção, Gus. Já, já. Quase... pronto. Fala." (texto novo)
+- **Irritada:** "Hoje já me apressaram, Gus. Antes do almoço! Fala, mas sem me apressar." (texto novo)
