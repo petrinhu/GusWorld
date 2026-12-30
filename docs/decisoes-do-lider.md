@@ -5990,3 +5990,63 @@ Decisões puramente técnicas do C-level, pela GW-11, registradas para a ratific
 - **Substitui:** só o trecho "se o plugin mudar, o teste acusa" da entrada de 2026-12-24 18:05. O resto daquela entrada continua valendo: o aviso segue usando o pedaço interno do plugin.
 - **Fica:** `test_secret_paths.sh`, porque protege as áreas cifradas.
 - **Onde vive:** `docs/claude/estado-e-comandos.md`, seção "Resultado do guard de TDD e testes de `tools/tdd/`"; `docs/tech/adr/ADR-026-tdd-guard-em-conteiner.md`.
+
+## 2026-12-30 07:58 -0300, revisão do ciclo de jogo: 22 decisões e como aplicar
+
+As respostas foram dadas na madrugada de 30/12/2026; a hora do título é a do registro. O texto das perguntas fica fora do repositório. O que segue é o que cada opção escolhida diz, com a resposta do líder entre aspas. Número marcado "a testar" sai do teste com jogadores.
+
+### Luta e melhorias
+
+- **(1) Testar o decifrar sozinho:** fica o teste de hoje, que mede o tempo até a primeira dedução. Não há teste em papel. "Ficar com o teste de hoje".
+- **(3) O que ocupa vaga no Tavus-Drive:** função e ajuste disputam as mesmas vagas. Além de lanterna, Rastro e filmadora, ocupam vaga o Cache de Pulso, os três cartuchos e as cinco peças de mestria. Óculos e Matriz seguem com uma peça cada. "Função e ajuste juntos (Recomendado)".
+- **(4) Quando as vagas abrem:** a história abre: 2 no começo; 3 quando o rádio liga; 5 depois de três arcos de companheiro, quaisquer que sejam; 8 no começo do Ato 3 (a testar). Verbatim: "opcao um. Se abrem com Gus fazendo ajustes para caber mais. Ou sugere outra maneira?".
+- **(4b) Como o jogador vê a vaga abrir:** o Gus ajusta o aparelho numa cena curta na bancada. As falas são com o líder. "Cena curta na bancada (Recomendado)".
+- **(5) Árvore de habilidades:** quando o caminho se divide, o jogador pode trocar de lado, pagando, na Recompilação e fora da luta. O preço de 13 créditos fica a testar. Verbatim: "Opcao um, testar depois o preço".
+- **(6) Mestria das cartas:** quando três cartas da mesma família chegam ao máximo (a testar), a família dá uma peça de encaixe do Tavus-Drive com um efeito pequeno e sempre ligado. São cinco peças, uma por família. Conta o uso de qualquer um do grupo, só o primeiro uso de cada carta por luta. "Uma peça por família (Recomendado)".
+- **(7) Nível das peças:** os dois saltos dão força, e o último, pago com componente raro, também deixa escolher 1 de 2 jeitos. "Escolha no último nível (Recomendado)".
+
+### Dinheiro
+
+- **(8) De onde vem o token-rádio:** da venda do achado. O mesmo achado vai para a loja, que paga em crédito, ou para o Mercado da Sucata Honesta, que paga 1 token para cada 3 créditos de valor, arredondado para baixo. Somam-se a patrulha da FIR e prêmios de missão. Não há troca direta entre as duas moedas. "Da venda do achado (Recomendado)".
+- **(9) Sessão rápida do hospital:** é um atendimento fora do hospital, chamado na porta da dungeon ou no ponto de save, por preço fechado: cura todos e levanta quem caiu. Custa 89 créditos no Fácil e no Médio e 144 no Difícil e no Hardcore (a testar). No hospital nada muda. "Atendimento fora do hospital (Recomendado)".
+
+### Mundo
+
+- **(2) Três atos:** cada ato tem uma pergunta. Ato 1: "o que é isto?". Ato 2: "qual eu escolho?". Ato 3: "e sem aquilo em que eu confiava?". Ela serve de régua para a tabela "uma coisa nova por área". "Uma pergunta por ato (Recomendado)".
+- **(10) Lugares secretos que se abrem por entender:** cinco (a testar). O lugar está à vista e aberto desde o começo, e só faz sentido para quem aprendeu uma regra em outra parte do jogo. O jogo não avisa que é hora de voltar. Verbatim: "opcao um, mas precisa ser algo muito discreto, como uma casa qualquer, uma prédio abandonado etc.".
+- **(11) Lugar que muda de sentido:** cada área tem um. A folha da área diz o que ele parece na primeira visita e o que passa a ser depois; o mapa é o mesmo. "Um por área (Recomendado)".
+- **(16) Enigma em que o outro lado responde:** na Zona do Silêncio, máquinas antigas respondem ao que o jogador faz, cada uma do seu jeito fixo, e o resultado depende dos dois lados. A solução vive só na área cifrada. "Máquinas que respondem (Recomendado)".
+- **(16b) De quem são as máquinas:** de engenheiros da Era 2, sem autor famoso. "Engenheiros da Era 2 (Recomendado)".
+- **(20) Fim de capítulo:** responde uma pergunta e abre outra, sempre num ponto de save, com "salvar e sair" à mostra. "Fecha uma e abre outra (Recomendado)".
+- **(21) Desafio extra das dungeons principais:** antes de entrar, o jogador vê só o perigo. O prêmio fica surpresa. "Só o perigo".
+
+### Pessoas e telas
+
+- **(12) Como um personagem lembra do jogador:** por fatos, sem número. Cada personagem com nome guarda poucos fatos e fica em um de três jeitos: fechado, normal ou amigo. O jeito muda as falas e abre ou fecha pedidos. Começa com 2 ou 3 personagens por área (a testar). "Por fatos, sem número (Recomendado)".
+- **(13) Perdão:** a amizade volta com um gesto do jogador ligado ao que aconteceu, nunca por esperar dias. Nenhuma falta fecha uma área nem a história principal. "Volta com um gesto (Recomendado)".
+- **(14) Quando o jogador ignora um aviso do Gus:** muda a situação. Quem ouve vai por um caminho com vantagem, e alguém reconhece o mérito do aviso; quem ignora encontra o perigo de verdade, mais difícil e sempre com saída. O aviso fala do perigo, nunca da resposta de um enigma. As falas do Gus são só com o líder. "Muda a situação (Recomendado)".
+- **(15) Quem pode mentir para o jogador:** os aparelhos, o Diário e a tela de luta nunca mentem. Gente e coisas podem enganar, com sinal visível antes da escolha e prejuízo que dá para recuperar. O inimigo também pode blefar, falando. "Também o inimigo, falando".
+- **(15b) Qual inimigo blefa:** só o de personalidade trapaceira. Ele diz um alvo, e a tela mostra o verdadeiro. O inimigo jurado, que declara o alvo antes da luta, sempre cumpre. O Patch-Zero não promete nada. "Só os trapaceiros (Recomendado)".
+- **(17) Conversas do grupo sobre o que acabou de acontecer:** 21 conversas (a testar), com o aviso discreto e o botão já aprovados, no ponto de save seguinte e nunca sobre enigma aberto: uma depois de cada dungeon principal, contadas como 13, uma no fim de cada um dos seis arcos, uma quando o rádio liga e uma na última preparação. Todas passam pelo líder. "Sim, 21 conversas (Recomendado)".
+- **(18) Página de perguntas em aberto no Diário:** mostra a pergunta e o que o jogador já viu sobre ela, sem lugar, sem dica e sem contagem. Só entram as perguntas que este jogo responde. O texto na voz do Gus é só com o líder. "Só as que este jogo responde (Recomendado)".
+- **(19) Volta ao jogo:** ao abrir um jogo salvo pelo menu inicial, o Diário abre sozinho, com as três últimas anotações (a testar) e as perguntas em aberto, e fecha com uma tecla. "O Diário abre sozinho (Recomendado)".
+- **(22) Tela de derrota:** mostra o que já se sabe do inimigo e os golpes que derrubaram o grupo. "O que se sabe e o que derrubou (Recomendado)".
+
+### Soluções de enigma
+
+- **Onde vivem:** só na área cifrada, nunca em documento aberto. "Mover já (Recomendado)" e "Mover todas já (Recomendado)".
+
+### Como aplicar
+
+- **Até onde ir agora:** registrar aqui e no `TODO.md`, e depois mudar os documentos por blocos, nesta ordem: luta e melhorias; dinheiro; mundo; pessoas e telas. "Registrar e mudar por blocos (Recomendado)".
+- **O que volta ao líder:** número novo, história nova e fala do Gus vêm antes a ele; do resto, um resumo por bloco. "Só o que for novo (Recomendado)".
+- **Perguntas antigas que faltam:** seguem na ordem já aprovada. "Junto, enquanto os agentes escrevem (Recomendado)".
+- **Aviso ao Gus Dragon:** o texto é mostrado ao líder antes de publicar. "Depois do registro (Recomendado)".
+
+### O que isto muda em decisões anteriores
+
+- **Árvore de habilidades:** a troca paga (5) substitui "sem troca de pontos", de 22/12/2026, e completa o pedido de bifurcações de 23/12/2026.
+- **Hospital:** a sessão rápida (9) dá o número que faltava à decisão de 26/12/2026, 13:29. Os 89 créditos ficam um abaixo da faixa de 90 a 180.
+- **Uma peça por aparelho:** deixa de valer para o Tavus-Drive (3); segue valendo para Óculos e Matriz.
+
+**Onde se aplica:** `TODO.md`, itens `D151` a `D162`. Os documentos de design ainda não mudaram.
