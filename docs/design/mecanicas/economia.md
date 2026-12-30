@@ -69,12 +69,12 @@ tier de periculosidade, e seeds de entrega narrativa: ver `proposta-economia-com
 ## §1. Moeda
 
 **Moeda única no VS:** `crédito` (digital, rastreável, canon lore-bible §11.4).  
-**Token-rádio** (moeda paralela livre, sem lastro e sem controle, aos moldes do bitcoin, criada para contrapor a moeda controlada pelo governo). Não existe dinheiro físico: o governo o proibiu para ter mais controle sobre as movimentações financeiras, apesar de negar. Em gusworld o token-rádio circula mais que a moeda oficial e é tão fácil de usar quanto ela. O jogador o conhece cedo: o Seu Bertoldo explica o que é no primeiro encontro com ele, e o saldo de token-rádio aparece a partir dali. As cartas piratas vêm depois, e a compra delas usa esse saldo. "Moeda" é gíria para token-rádio (ver o glossário do Diário). Sem dual-currency prematura.
+**Token-rádio** (moeda paralela livre, sem lastro e sem controle, aos moldes do bitcoin, criada para contrapor a moeda controlada pelo governo). Não existe dinheiro físico: o governo o proibiu para ter mais controle sobre as movimentações financeiras, apesar de negar. Em gusworld o token-rádio circula mais que a moeda oficial e é tão fácil de usar quanto ela. O jogador o conhece cedo: o Seu Bertoldo explica o que é no primeiro encontro com ele, e o saldo de token-rádio aparece a partir dali. As cartas piratas vêm depois, e a compra delas usa esse saldo. "Moeda" é gíria para token-rádio (ver o glossário do Diário). **De onde vem:** da venda do achado, da patrulha da FIR e de prêmios de missão (§2.4); não há troca direta entre as duas moedas (decisão do líder de 30/12/2026).
 
 **Âncora de preço (decisões do líder de 26/12/2026, 12:29 e 13:29):**
 - **Crédito = 1 dólar, só como âncora de bens e serviços comuns** (café, pão, manutenção de computador, carregadores, multímetro, pedágio de makerspace, aluguel). Cada item usa o número da sequência de Fibonacci mais próximo do preço de um análogo nos EUA. A lista inteira vale pela pesquisa de 26/12/2026; uma nova pesquisa refaz a lista toda de uma vez, nunca item a item.
-- **Fora da âncora:** hospital, cartas, melhorias de tier e os demais itens de jogo seguem o equilíbrio do jogo (§2 a §7). O hospital varia com a dificuldade dentro da escala americana de 90 a 180 créditos (§3.1), sem número fixo por nível (por decidir).
-- **Token-rádio = 3 créditos.** A tabela de token-rádio (cartas piratas, taxa de bancada e reparo no mercado negro) está em `cartas-numeros-proposta.md` §10, provisória e a recalcular se preciso.
+- **Fora da âncora:** hospital, cartas, melhorias de tier e os demais itens de jogo seguem o equilíbrio do jogo (§2 a §7). O atendimento fora do hospital tem preço fechado por dificuldade, 89 ou 144 créditos `//PLAYTEST` (§3.1).
+- **Token-rádio = 3 créditos.** A razão serve para pôr preço e para a venda do achado (§2.4), nunca para trocar uma moeda pela outra. A tabela de token-rádio (cartas piratas, taxa de bancada e reparo no mercado negro) está em `cartas-numeros-proposta.md` §10, provisória e a recalcular se preciso.
 - **Dólar fora do jogo:** o dólar é régua de design. Nenhum texto do jogo (diálogo, menu, Diário, tela) cita dólar ou a regra de conversão.
 
 ---
@@ -84,7 +84,7 @@ tier de periculosidade, e seeds de entrega narrativa: ver `proposta-economia-com
 | Source | Valor | Anti-grind |
 |---|---|---|
 | Encontro vencido (inimigo comum) | **8 cr fixos por luta**, do começo ao fim do jogo (renda fixa, §2.2; sem `mult(zona)`) | no encontro repetível, teto de vitórias por tipo e dificuldade (§2.2); depois do teto o encontro se resolve sozinho e paga zero, e só abate 3 cr da dívida do Hospital, se houver (decisões do líder de 23/12/2026) |
-| Achado (objeto para vender) | achado pequeno: **13 a 34 cr** de preço de venda; objeto grande de masmorra: **55 / 89 / 144 cr**; preço igual em qualquer loja (decisão do líder de 23/12/2026) | o achado é sempre objeto para vender, nunca crédito direto (`mini-mapa.md` §0.1), com uma exceção só, o bilhete do baú do altar da Catedrais #2, linha abaixo; curatorado, não farmável |
+| Achado (objeto para vender) | achado pequeno: **13 a 34 cr** de preço de venda; objeto grande de masmorra: **55 / 89 / 144 cr**; preço igual em qualquer loja (decisão do líder de 23/12/2026); o mesmo achado pode ir para o Mercado da Sucata Honesta, que paga em token-rádio (§2.4) | o achado é sempre objeto para vender, nunca crédito direto (`mini-mapa.md` §0.1), com uma exceção só, o bilhete do baú do altar da Catedrais #2, linha abaixo; curatorado, não farmável |
 | Marco narrativo (beat de capítulo) | **55 / 89 / 144 cr** | sequência recorrente; determinístico; não repetível |
 | Luta marcada no mapa (história, masmorra) | inimigo comum **8 cr**; elite **34 cr**; mini-chefe **55 cr**; chefe pelo marco da história, linha acima (decisões do líder de 23/12/2026) | paga uma vez só, fora do teto por tipo (§2.2) |
 | Baú do altar da Catedrais #2, com o bilhete do mestre que espera do lado de fora | **0 a 5 cr**, por sorteio (decisões do líder de 26/12/2026, 14:16 e 14:20; `mundo-topologia.md` §4, item 11): o bilhete traz um código que o Tavus-Drive lê, e os créditos caem na conta, sem dinheiro físico (§1; decisão do líder de 30/12/2026) | abre uma vez só por partida (decisão do líder de 26/12/2026, 15:11); única exceção ao "nunca crédito direto" da linha "Achado" (`mini-mapa.md` §0.1) |
@@ -121,6 +121,24 @@ A missão-capstone do Helion Tusk (a carta 21, "A Carta Perdida de Tusk") paga u
 - **Tipos de inimigo:** no máximo 8 por área (`orcamento-de-conteudo.md`, seção 1.3), porque a renda das lutas cresce com o número de tipos.
 - **Número em tabela, regra congelada:** todo número da economia mora em tabela que se troca sem mexer nas regras; o que se congela agora são as regras, não os números.
 - **Entram pela folha:** a unidade de experiência (`arvores-de-habilidade.md` §7), a recarga de bateria de base 8 (`cartas-numeros-proposta.md` §1b) e o acerto entre as vitórias que dominar um tipo pede e o teto do Hardcore (`knowledge-progression.md` §2): a folha decide esse acerto antes do código (decisão do líder de 23/12/2026).
+- **A folha confere também o token-rádio (§2.4):** se os preços em token são alcançáveis e se nada comprado em token se vende em crédito com lucro.
+
+### §2.4 Token-rádio: de onde vem (decisão do líder de 30/12/2026)
+
+O jogador escolhe para onde vai cada achado (§2). As duas moedas não se trocam uma pela outra.
+
+- **A loja** paga em crédito, pelo preço do achado.
+- **O Mercado da Sucata Honesta** paga em token-rádio: **1 token para cada 3 créditos de valor, arredondado para baixo**.
+- Somam-se a **patrulha da FIR** (`docs/narrative/environments/01-cidade-cyber-gotica.md`) e **prêmios de missão**. Quanto cada um paga: por decidir pelo líder.
+
+| Valor do achado | Na loja | No Mercado da Sucata Honesta |
+|---|---|---|
+| pequeno | 13 / 21 / 34 cr | 4 / 7 / 11 tokens |
+| grande, de masmorra | 55 / 89 / 144 cr | 18 / 29 / 48 tokens |
+
+- **Quem gasta em token abre mão do crédito:** o achado vendido por token não paga cura, melhoria de tier nem loja, e é essa a escolha (§0). O arredondamento nunca favorece o token: 48 tokens equivalem a 144 cr, e 4 tokens, a 12 dos 13 cr.
+- **Trava:** nada comprado em token se vende em crédito com lucro (conferência na folha, §2.3).
+- **O que se compra com token:** `cartas-numeros-proposta.md` §10 e `cartas-hardware-pirataria-energia.md` §14.
 
 ---
 
@@ -128,7 +146,7 @@ A missão-capstone do Helion Tusk (a carta 21, "A Carta Perdida de Tusk") paga u
 
 ### 3.1 Cura paga (instantânea)
 - HP faltando: **1 cr por 3 HP** (arredonda pra cima). Quem apanhou pouco paga pouco.
-- **Sessão rápida:** o preço da cura paga por sessão varia com a dificuldade dentro da escala americana de 90 a 180 créditos (decisão do líder de 26/12/2026, 13:29). O número por nível está por decidir; ele não entra na âncora de bens comuns (§1).
+- **Sessão rápida, o atendimento fora do hospital** (decisões do líder de 26/12/2026, 13:29, e de 30/12/2026): o jogador a chama na porta da dungeon ou no ponto de save, por preço fechado, e ela cura todos e levanta quem caiu. Custa **89 cr** no Fácil e no Médio e **144 cr** no Difícil e no Hardcore `//PLAYTEST`. No hospital nada muda: a conta segue por HP faltando, e quem anda até lá paga menos (a cura completa do grupo sai por ~48 cr nas statlines do VS), como pede o comedimento (§0). A dívida (§3.3.2) também não muda. O preço não entra na âncora de bens comuns (§1).
 - Reativar incapacitado: **21 cr** por companheiro e **13 cr** para o Gus (decisão do líder de 23/12/2026). Consequência real, reversível.
 - **A queda de um nunca custa mais que a queda de todos** (decisões do líder de 23/12/2026): a soma das contas dos companheiros que caíram tem teto no preço da derrota total (§3.3) e nunca passa dele.
 
@@ -238,7 +256,7 @@ Simulação sobre as statlines do VS (party HP-total 144; trash; dano real por t
 
 Reforço do contrato de incentivo (canon em battle-screen.md §3.1):
 
-- **Lutar** entrega **loot / XP / Knowledge CHEIOS** (o auto corta `x%`) MAIS o **bônus de eficiência por build rápido** (`blazing fast` / `clean build`), que o auto-resolve **nunca** recebe; MAIS mestria de carta (+1 por uso) e contagem `KnowledgeKills` subindo mais rápido.
+- **Lutar** entrega **loot / XP / Knowledge CHEIOS** (o auto corta `x%`) MAIS o **bônus de eficiência por build rápido** (`blazing fast` / `clean build`), que o auto-resolve **nunca** recebe; MAIS mestria de carta (só o primeiro uso de cada carta por luta, por qualquer um do grupo; §3.5) e contagem `KnowledgeKills` subindo mais rápido.
 - **Auto-resolver** dá loot / Knowledge **básicos** (consistente com o auto-kill canon: "auto dá o básico; batalha real dá bônus").
 - Gradiente contínuo Visto → Conhecido → Dominado: conforme você domina, lutar fica mais limpo (menos dano sofrido) E o auto fica mais brando, até o Dominado assumir de graça. O jogador que otimiza sempre luta; o auto-resolve é uma válvula de conforto pro trash dominado, não um caminho de progressão.
 
@@ -251,7 +269,7 @@ Reforço do contrato de incentivo (canon em battle-screen.md §3.1):
 Todo faucet/sink deste documento tem sua contraparte: o Hospital (§3.3) é o **sink** da derrota; a vitória em combate é o **faucet** equivalente. A tela de resultado imprime `BUILD SUCCEEDED` / `exit 0` (frases do acervo em combat-flavor.md §3b) e concede:
 
 - **Crédito do encontro:** já quantificado em §2 e §2.2 (8 cr fixos por luta, até o teto por tipo no encontro repetível; prêmios das lutas marcadas no mapa em §2).
-- **XP, loot e Knowledge** (o selo do bestiário sobe — ver [`knowledge-progression.md`](knowledge-progression.md)) mais **mestria de carta** (+1 por uso, Pillar 1). Sistema de progressão paralelo à economia de crédito; não duplicado aqui.
+- **XP, loot e Knowledge** (o selo do bestiário sobe — ver [`knowledge-progression.md`](knowledge-progression.md)) mais **mestria de carta** (Pillar 1): conta só o primeiro uso de cada carta por luta, por qualquer um do grupo, e a carta chega ao máximo em **13 lutas** `//PLAYTEST`. Para a peça de mestria da família (§7.3) contam só as cartas comuns (decisões do líder de 30/12/2026; regra em `deck-mao-sistema.md` §5). Sistema de progressão paralelo à economia de crédito; não duplicado aqui.
 - **Métrica de build (turnos = "compile time"):** build **rápido** ganha rótulo de elogio (`blazing fast` / `clean build`, acervo em combat-flavor.md §3b) **mais bônus de eficiência de loot/XP**; build **lento** recebe rótulo **NEUTRO** (`Build complete` / `Compiled` / `Done` / `Finished`) — **nunca xinga o jogador**, só constata.
 - Este bônus de eficiência é o mesmo referenciado em §3.4.5 como o que o auto-resolve **nunca** alcança (reforça: lutar de verdade > pular > perder).
 
@@ -325,7 +343,7 @@ Craft = **compilação de componentes via hardware de Gus** (Pillar 2: magia=sis
 **3 estações:**
 1. **Bancada de Compilação** (Jaci, laboratório bio) → Poções
 2. **Forja de Firmware** (Gus, terminal DRE hackeado) → Implantes + upgrades de stat ("armas"). O nome da categoria "Implantes" fica por escolha do Gus, que acha mais legal chamar assim; nada no Gus é implantado, são módulos vestíveis (§7.4). Decisão do líder de 26/12/2026.
-3. **Patch/Recompilação** (Gus, save-point) → Consertos narrativos + melhorias de tier
+3. **Patch/Recompilação** (Gus, save-point) → Consertos narrativos + melhorias de tier + troca de lado na árvore de habilidades, fora da luta, a **13 cr por divisão trocada** `//PLAYTEST` (decisões do líder de 30/12/2026; `arvores-de-habilidade.md` §1)
 
 **Nenhuma estação do grupo fabrica carta** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 42): as estações fazem só poções, cartuchos, calibrações e implantes; carta vem de loja, saque e achado (`deck-mao-sistema.md` §6.1), e a cópia caseira ou pirata continua na bancada do mercado negro, com os riscos dela (`cartas-hardware-pirataria-energia.md` §15). A Patch/Recompilação continua com os consertos e as melhorias de tier, que não fabricam carta (decisão do líder de 23/12/2026).
 
@@ -357,15 +375,19 @@ Craft = **compilação de componentes via hardware de Gus** (Pillar 2: magia=sis
 | Calibração de Def | +Def flat |
 | Sincronização de SPD | +Spd (afeta o relógio de ação, `combat.md` §4) |
 
+**O que ocupa vaga no Tavus-Drive** (decisões do líder de 30/12/2026): os três cartuchos, o Cache de Pulso (§7.4) e as cinco **peças de mestria**, uma por família de carta (`deck-mao-sistema.md` §5), disputam as mesmas vagas com a lanterna, o Módulo de Rastro e a filmadora. São 12 peças para 2, 3, 5 e 8 vagas, que a história abre (`../pillars.md`, Pillar 3). O Emissor do Tesla vai na placa do rádio do padre Landell e não ocupa vaga.
+
 ### 7.4 Módulos vestíveis (5, ancorados no triângulo Pillar 3: NUNCA cria 4º vértice)
 
 > Categoria que o jogador vê: **módulos vestíveis ligados por fio ou sem fio por pink-thumb** (decisão do líder de 26/12/2026, 08:14; nome da tecnologia de 26/12/2026, 08:23). Nada no Gus é implantado.
+>
+> **Encaixe (decisão do líder de 30/12/2026):** Óculos e Matriz Ortodôntica levam **uma peça cada**; no Tavus-Drive, o Cache de Pulso ocupa uma vaga (§7.3).
 
 | # | Implante | Vértice | Efeito |
 |---|---|---|---|
 | I1 | Lente de Varredura Profunda | Óculos | Scan revela buffs/debuffs + quando o alvo volta a agir no relógio de ação |
 | I2 | Antena de Longo Alcance | Matriz Ortodôntica | Gambito-Prever +1 turno à frente |
-| I3 | Cache de Pulso | Tavus-Drive | cartas Elétrico -1 AP (mín 1) |
+| I3 | Cache de Pulso | Tavus-Drive | guarda até 1 de mana não usada no turno e a passa ao turno seguinte (decisão do líder de 30/12/2026); a mana guardada é vazão, não carga da bateria (`combat.md` §5) |
 | I4 | Co-processador de Gambito | Óculos | Gambito-Reordenar custa 1 AP (era 2) |
 | I5 | Amplificador Ortodôntico | Matriz Ortodôntica | Scan vira passivo (0 AP) contra 1 tipo extra |
 
@@ -387,7 +409,23 @@ T1 → T2:  item T1 + 1 componente-upgrade + ~150 cr
 T2 → T3:  item T2 + 1 componente raro/boss + ~400 cr
 ```
 
-Curva **sigmoid** (GDD §5.4): efeito ×1.6 por salto, platô em T3 — sem power-creep exponencial.
+Curva **sigmoid** (`../gdd.md` §7): platô em T3, sem power-creep exponencial. Os dois saltos dão força, a ×1,6 por salto `//PLAYTEST`; nas peças em que o efeito é um passo inteiro (Cadência, Lente, Antena, Cache de Pulso, Co-processador e Amplificador), o ×1,6 não cabe, e o que cada nível dá está por decidir pelo líder.
+
+**O último nível também dá uma escolha** (decisões do líder de 30/12/2026): o salto T2 → T3, pago com componente raro ou de chefe, deixa escolher 1 de 2 jeitos, nas onze peças. As peças de mestria não têm nível.
+
+| Peça | Um jeito | O outro jeito |
+|---|---|---|
+| Cartucho de Foco | uma família de cartas bem mais forte | duas famílias um pouco mais fortes |
+| Cartucho de Cadência | desconto maior na primeira carta do turno | desconto também na segunda |
+| Cartucho de Eco | combo de três cartas mais forte | o combo devolve 1 de mana |
+| Calibração de Atk | bônus nas cartas | bônus no golpe básico |
+| Calibração de Def | bônus sempre | bônus maior, só quando se defende |
+| Sincronização de SPD | mais rápido sempre | começa a luta na frente |
+| Lente de Varredura Profunda | detalhes de mais de um inimigo por vez | o básico de todos do mesmo tipo |
+| Antena de Longo Alcance | prevê um inimigo mais longe | prevê dois inimigos |
+| Cache de Pulso | guarda 2 de mana | devolve em dobro na primeira vez |
+| Co-processador de Gambito | empurra o inimigo mais para o fim da fila | a primeira troca de ordem é de graça |
+| Amplificador Ortodôntico | examina de graça mais um tipo comum | examina de graça um tipo de elite |
 
 ### 7.7 Custo de craft
 
@@ -453,7 +491,7 @@ Anti-grind: ingredientes raros/épicos vêm de Knowledge-gated drops (inimigos-m
 
 ---
 
-**Última revisão:** 30/12/2026: o bilhete do baú do altar da Catedrais #2 transfere os créditos por um código, única exceção à regra do achado (§2), pela decisão do líder de 30/12/2026. Revisão anterior: 26/12/2026, 15:11: o baú do altar da Catedrais #2 nas fontes de crédito, de 0 a 5 cr por sorteio, uma vez só por partida (§2), pelas decisões do líder de 26/12/2026, 14:16, 14:20 e 15:11. Revisão anterior: 26/12/2026 (preços): a âncora de 1 crédito = 1 dólar para bens e serviços comuns, com a pesquisa de 26/12/2026 para a lista inteira, e o token-rádio = 3 créditos (§1); o hospital varia com a dificuldade na escala de 90 a 180, número por nível por decidir (§3.1); a taxa de bancada do mercado negro em token-rádio (§7.9), pelas decisões do líder de 26/12/2026 (10:16, 10:51, 12:29 e 13:29). Revisão anterior, mesmo dia: o nome da categoria "Implantes" registrado na Forja de Firmware (§7.1, item 2), que fica por escolha do Gus, pela decisão do líder de 26/12/2026; o token-rádio é explicado pelo Seu Bertoldo no primeiro encontro, e o saldo aparece daí, antes das cartas piratas (§1), pela decisão do líder de 26/12/2026 (12:29, e 11:35 para quem explica); "moeda" é gíria para token-rádio. Revisão anterior: 23/12/2026: selos de domínio do Bestiário com os nomes Visto, Conhecido e Dominado, no §2.2 e no §3.4, pela decisão do líder de 23/12/2026 que deu os cinco metais aos níveis das conquistas (`conquistas.md`); §2, §2.2, §2.3 e §3.1 pelas decisões do líder de 23/12/2026 sobre as contradições achadas na aplicação (a luta marcada no mapa paga uma vez só; o desconto da carta pirata segue por modo, exceção ao botão único da dificuldade; a folha decide o acerto entre dominar um tipo e o teto do Hardcore; a queda dos companheiros tem teto na soma); antes, no mesmo dia, §0.5, §2, §2.1, §2.2, §2.3, §3.1, §3.3 e §3.5 pelas decisões do líder de 23/12/2026 sobre a revisão da economia; pela mesma revisão, a dívida máxima de ~72 cr quitada em ~18 vitórias (§3.3.2) e o preço maior em crédito (§5, §7.7); e, mais cedo, §2, §2.2 e §7.1. Revisão anterior: 2026-08-25, mesma data, mais uma rodada (§5.5 extraída inteira para
+**Última revisão:** 30/12/2026 (dinheiro e peças): o token-rádio vem da venda do achado, sem troca direta entre as moedas (§1, §2, §2.4); a sessão rápida é o atendimento fora do hospital, a 89 e 144 cr (§3.1); a mestria conta só o primeiro uso de cada carta por luta (§3.4.5, §3.5); a troca de lado na árvore (§7.1); o que ocupa vaga no Tavus-Drive (§7.3, §7.4), o efeito do Cache de Pulso (§7.4) e a escolha de 1 de 2 jeitos no último nível das onze peças (§7.6), pelas decisões do líder de 30/12/2026. Revisão anterior: 30/12/2026: o bilhete do baú do altar da Catedrais #2 transfere os créditos por um código, única exceção à regra do achado (§2), pela decisão do líder de 30/12/2026. Revisão anterior: 26/12/2026, 15:11: o baú do altar da Catedrais #2 nas fontes de crédito, de 0 a 5 cr por sorteio, uma vez só por partida (§2), pelas decisões do líder de 26/12/2026, 14:16, 14:20 e 15:11. Revisão anterior: 26/12/2026 (preços): a âncora de 1 crédito = 1 dólar para bens e serviços comuns, com a pesquisa de 26/12/2026 para a lista inteira, e o token-rádio = 3 créditos (§1); o hospital varia com a dificuldade na escala de 90 a 180, número por nível por decidir (§3.1); a taxa de bancada do mercado negro em token-rádio (§7.9), pelas decisões do líder de 26/12/2026 (10:16, 10:51, 12:29 e 13:29). Revisão anterior, mesmo dia: o nome da categoria "Implantes" registrado na Forja de Firmware (§7.1, item 2), que fica por escolha do Gus, pela decisão do líder de 26/12/2026; o token-rádio é explicado pelo Seu Bertoldo no primeiro encontro, e o saldo aparece daí, antes das cartas piratas (§1), pela decisão do líder de 26/12/2026 (12:29, e 11:35 para quem explica); "moeda" é gíria para token-rádio. Revisão anterior: 23/12/2026: selos de domínio do Bestiário com os nomes Visto, Conhecido e Dominado, no §2.2 e no §3.4, pela decisão do líder de 23/12/2026 que deu os cinco metais aos níveis das conquistas (`conquistas.md`); §2, §2.2, §2.3 e §3.1 pelas decisões do líder de 23/12/2026 sobre as contradições achadas na aplicação (a luta marcada no mapa paga uma vez só; o desconto da carta pirata segue por modo, exceção ao botão único da dificuldade; a folha decide o acerto entre dominar um tipo e o teto do Hardcore; a queda dos companheiros tem teto na soma); antes, no mesmo dia, §0.5, §2, §2.1, §2.2, §2.3, §3.1, §3.3 e §3.5 pelas decisões do líder de 23/12/2026 sobre a revisão da economia; pela mesma revisão, a dívida máxima de ~72 cr quitada em ~18 vitórias (§3.3.2) e o preço maior em crédito (§5, §7.7); e, mais cedo, §2, §2.2 e §7.1. Revisão anterior: 2026-08-25, mesma data, mais uma rodada (§5.5 extraída inteira para
 `comidas-ingredientes-craft.md`, GW-33: economia de crédito e sistema de comida mudam por razão
 diferente; decisão do líder sobre a forma da extração, verbatim: "opcao um e deixe o ponteiro no
 economia.md para o novo arquivo". Nenhuma outra seção deste documento foi renumerada ou tocada;

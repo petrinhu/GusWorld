@@ -188,7 +188,7 @@ O alinhamento de cada documento é trabalho do `TODO.md`; esta tabela só regist
 
 | Onde | O que diz | Contra |
 |---|---|---|
-| `docs/design/mecanicas/modos-morte.md:22` (§1), `docs/design/pillars.md:141` | a morte do Médio dispara com o Gus a 0 de HP | `docs/design/mecanicas/economia.md:144`: o modo seguro só em wipe real, com a party toda incapacitada (pendência 2) |
+| `docs/design/mecanicas/modos-morte.md:22` (§1), `docs/design/pillars.md:141` | a morte do Médio dispara com o Gus a 0 de HP | `docs/design/mecanicas/economia.md` §3.3.1: o modo seguro só em wipe real, com a party toda incapacitada (pendência 2) |
 | `PLACES.md` | não tem entrada para o Hospital | `docs/design/mecanicas/modos-morte.md:22` e `docs/design/mecanicas/economia.md` §3.3 acordam o Gus no Hospital (pendência 3) |
 | `docs/design/mecanicas/combat.md:968` | o slice leva o catálogo inteiro de ambientes, por decisão do criador | a decisão de 07/12 não traz ambientes (pendência 6) |
 | `PLACES.md:79` | os Distritos Inferiores englobam a Praça da Compilação, e a descida sul vai ao portão da Periferia | a decisão do líder de 23/12/2026: a Praça é do Núcleo, e a boca dos Dutos fica no Pátio de Sucata, na metade norte dos Distritos |

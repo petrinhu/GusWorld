@@ -25,9 +25,9 @@ O efeito de cada carta é ortogonal a este sistema: o motor techMagic (ADR-016) 
 
 ---
 
-## 3. Tamanho da mão (decisão: base-por-personagem + stat)
+## 3. Tamanho da mão (decisão: base por personagem, que cresce)
 
-Limite de mão = **base por personagem** (identidade; ex.: Gus prodígio segura mais, um tanque menos) **que cresce com progressão/upgrade de hardware** (óculos, Tavus-Drive, matriz — casa com o pillar "loop acoplado ao hardware") **+ um componente de STAT mental/foco**. Piso por personagem, modulado por stat, subindo com o rig. Números = `//PLAYTEST`. As cinco comuns do Gus, da decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 41), são o ponto de partida dessa base, que cresce pela árvore de habilidade e pelo equipamento, como os óculos e o Tavus-Drive (decisão do líder de 23/12/2026).
+Limite de mão = **base por personagem** (identidade; o tanque segura menos), que cresce. Números = `//PLAYTEST`. No Gus, as cinco comuns da decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 41) são o ponto de partida, e a mão **cresce pela árvore de habilidade e pelo equipamento**, como os óculos e o Tavus-Drive (decisão do líder de 23/12/2026, 11:09). Entre os companheiros, só o Bento ganha uma carta a mais, por um nó da árvore dele (decisão do líder de 22/12/2026; `arvores-de-habilidade.md` §11, item 6). Que nó e que equipamento aumentam a mão do Gus, e em quanto, é decisão do líder, ainda não tomada.
 
 ---
 
@@ -42,7 +42,7 @@ Limite de mão = **base por personagem** (identidade; ex.: Gus prodígio segura 
 
 ## 5. Montagem da mão — quando (decisão: bancada + swap de emergência)
 
-- **Default: na BANCADA, fora do combate** (menu de deck em pontos seguros: cidade, save points, entre batalhas). O combate SEMPRE abre com a mão pronta → **zero tela no meio do fluxo** (preserva o ritmo). Como equipar antes de sair. **A coleção e a mestria das cartas também vivem na bancada** (decisão do líder de 07/12/2026). **Mestria (decisão do líder de 30/12/2026):** conta o uso de qualquer um do grupo, e só o primeiro uso de cada carta por luta; quando três cartas da mesma família chegam ao máximo `//PLAYTEST`, a família dá uma **peça de mestria**, um encaixe do Tavus-Drive com um efeito pequeno e sempre ligado. São cinco peças, uma por família (as cartas `Universal` do Dante não são de nenhuma das cinco e ficam fora da conta), e cada uma ocupa uma vaga do Tavus-Drive (`../pillars.md`, Pillar 3). O máximo de cada carta e o efeito de cada peça são decisão do líder, ainda não tomada.
+- **Default: na BANCADA, fora do combate** (menu de deck em pontos seguros: cidade, save points, entre batalhas). O combate SEMPRE abre com a mão pronta → **zero tela no meio do fluxo** (preserva o ritmo). Como equipar antes de sair. **A coleção e a mestria das cartas também vivem na bancada** (decisão do líder de 07/12/2026). **Mestria (decisão do líder de 30/12/2026):** conta o uso de qualquer um do grupo, e só o primeiro uso de cada carta por luta; uma carta chega ao máximo em 13 lutas `//PLAYTEST`; quando três cartas comuns da mesma família chegam ao máximo, a família dá uma **peça de mestria**, um encaixe do Tavus-Drive com um efeito pequeno e sempre ligado. São cinco peças, uma por família (as cartas `Universal` do Dante não são de nenhuma das cinco e ficam fora da conta, como as especiais dos cientistas), e cada uma ocupa uma vaga do Tavus-Drive (`../pillars.md`, Pillar 3). **O que cada peça faz** (decisões do líder de 30/12/2026; números `//PLAYTEST`): **Elétrica**, a primeira carta elétrica da luta custa 1 de mana a menos; **Bioquímica**, o primeiro veneno da luta dura 1 turno a mais; **Sônica**, a interferência dura mais; **Cinética**, o empurrão atrasa mais; **Criptográfica**, o primeiro exame é de graça. Quanto a Sônica e a Cinética somam sai da folha de números.
 - **Válvula tática:** dá pra reconfigurar a mão **no meio da batalha gastando 1 ação/turno** (raro, para emergências). A troca mexe só nas comuns: o espaço de especial fica com a mesma especial a luta inteira, porque a especial é uma por luta (`docs/decisoes-do-lider.md`, linha 41).
 
 ---
@@ -111,7 +111,7 @@ Ancorado no canon (`combat.md §6`): as 5 famílias = especialidades dos compani
   5. **Utilidade de classe** (o não-dano da cor: Bio=cura leve/regen, Cripto=scan+, Sônico=silence, Cinético=escudo/reposição, Elétrico=recarga/overclock).
   6. **Finalizador-sinérgico** (mana 3, bônus se o alvo JÁ tem o status da família — sinergia intra-família).
   7. (opcional por família.) Total = 5×6 = **30 comuns** de família, com um sétimo arquétipo opcional por família, mais as **6 do Dante** (`Universal`).
-- **Gus (universal):** a coleção dele pode cruzar famílias (companions ficam travados na sua), adquirida como todos (compra/loot/acha, compete por crédito); a MÃO é do mesmo tamanho (5 comuns + 1 espaço único de especial, este só do Gus) → **vantagem = versatilidade de coleção, não mais slots**. Flag `IsUniversalCompiler` (canon F2-E.10, `combat.md §6`).
+- **Gus (universal):** a coleção dele pode cruzar famílias (companions ficam travados na sua), adquirida como todos (compra/loot/acha, compete por crédito); a MÃO começa do mesmo tamanho (5 comuns + 1 espaço único de especial, este só do Gus) e cresce pela árvore e pelo equipamento (§3) → **a vantagem dele no começo = versatilidade de coleção, não mais slots**. Flag `IsUniversalCompiler` (canon F2-E.10, `combat.md §6`).
 - **Dante (`Universal`):** as seis comuns dele seguem o mesmo molde, com os mesmos custos; como ele não tem status de família, o Golpe+status vira "a torre é o golpe" e o Finalizador cobra a sinergia com a torre do próprio Dante. O conteúdo das seis é **proposta, a ratificar pelo líder** (`cartas-comuns-statlines.md`, seção do Dante, item `D80`). O Gus não usa as cartas do Dante.
 
 RESTA: **números `//PLAYTEST`** (em parecer com o `economy-designer`, 2026-07-16) + o **conteúdo real** de cada arquétipo × família (statlines) + playtest N=3.
@@ -127,7 +127,7 @@ Todos afináveis no playtest N=3. O parecer completo (faucets×sinks, riscos-mes
 | Curva mana→power | 1→3, 2→5, 3→8 | canon §2.2 (combat.md), mantido |
 | Mão comum (base) | **5** | 83% do toolkit de 6 comuns da família = escolha real de loadout |
 | Delta Bento (tanque) | **−1 (mão 4)** | trava de identidade; compensar em Def/HP (medir TTK com/sem Bento no N=3) |
-| Stat mental | +1 por patamar de foco/INT, **COM TETO** (mão máx ≤ toolkit−1, **5** com as 6 comuns da família, igual à base) | sem cap a mão iguala o toolkit e mata a escolha no late-game (anti-snowball) |
+| Crescimento da mão | no Gus, pela árvore e pelo equipamento; no Bento, por um nó da árvore (§3). **COM TETO** (mão máx ≤ toolkit−1: **5** para quem tem só as 6 comuns da família, igual à base) | sem cap a mão iguala o toolkit e mata a escolha no late-game (anti-snowball) |
 | Slots especiais do Gus | **1** dedicado | decisão do líder (conservador; não competir com comuns, não abrir com 2 especiais fortes); aceita ativa, passiva ou híbrida, uma por luta (decisão do líder de 07/12/2026) |
 | Deck/bolsa (capacidade) | **34 → 55 → 89** (progressão explícita, upgradável) | comporta 20 especiais + comuns no late-game |
 | Deck morto (limite) | **8** + **auto-upload FIFO** ao encher | one-way; ESPECIAL/SUPER nunca entram (§7 inv. 9) |
@@ -138,7 +138,7 @@ Todos afináveis no playtest N=3. O parecer completo (faucets×sinks, riscos-mes
 
 A estrutura bolsa→mão (§4) define o deck em campo: a **mão-loadout (~5)** é o que fica "em campo" por batalha.
 
-**Riscos-mestres a vigiar no N=3 (do parecer):** (1) perda permanente de especial por bolsa cheia — RESOLVIDO por §7 inv.9; (2) reconciliação comum/especial — RESOLVIDA pela evolução de pillar 2026-07-16; (3) mão que cresce sem teto — RESOLVIDA pelo cap do stat mental acima.
+**Riscos-mestres a vigiar no N=3 (do parecer):** (1) perda permanente de especial por bolsa cheia — RESOLVIDO por §7 inv.9; (2) reconciliação comum/especial — RESOLVIDA pela evolução de pillar 2026-07-16; (3) mão que cresce sem teto — RESOLVIDA pelo teto da mão, na tabela acima.
 
 ---
 
@@ -150,7 +150,7 @@ A estrutura bolsa→mão (§4) define o deck em campo: a **mão-loadout (~5)** �
 
 **Frentes abertas (decisão/execução futura):**
 - **TELA de montar a mão (bancada)** — brainstorm próprio, via **mockup HTML** (regra de UI); reflete o cockpit "Tático" + estética terminal. (`docs/design/mockups/`)
-- **Números** (`//PLAYTEST`): base de mão por personagem + curva por hardware + peso da stat; capacidade do deck ativo; limite do deck morto; taxa-base de upload (1cr) e preço de NPC/loja; taxa/pity dos achados de grama.
+- **Números** (`//PLAYTEST`): base de mão por personagem + quanto a árvore e o equipamento somam à mão do Gus; capacidade do deck ativo; limite do deck morto; taxa-base de upload (1cr) e preço de NPC/loja; taxa/pity dos achados de grama.
 - **Catálogo das comuns** — o conjunto real de "apps" por personagem, como se relaciona com as 5 famílias (frente de design + `economy-designer`/`lead-game-designer`).
 - **NPC-trade:** menu de diálogo extra + fluxo de venda de carta (encosta → {Conversar, Comerciar, ...}).
 

@@ -6099,3 +6099,51 @@ O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. A hora do t
 **O que isto muda em decisões anteriores:** a exceção da carta fecha a pergunta sobre o rádio na entrega, aberta pelas entradas de 25/12/2026 (17:53 e 21:53) e de 26/12/2026 (01:39 e 15:09). Os nomes fecham "Vamos escolher os nomes que faltam", de 28/12/2026.
 
 **Onde se aplica:** `docs/narrative/lingua/02-lexico-semente.md`, `docs/narrative/dialogos/falas-dungeons-extras.md`, `docs/narrative/dialogos/chiado-e-fala-do-faraday.md`, `docs/narrative/deep/characters/mestre-elm-01-faraday.md`, `docs/narrative/characters/bfp/faraday.md`, `docs/narrative/misterios.md` (MI-11 e MI-103), `docs/narrative/arco-principal.md`, `docs/narrative/caminho-do-jogador.md`, `docs/design/mundo-topologia.md`, `docs/design/technomagik.md`, `docs/design/levels/folha-dutos-infernais.md`, `docs/design/dungeons/areas-secretas/13-area-faraday.md` e `TODO.md` (`D24` e `D147`). Os documentos de `docs/design/mecanicas/` ainda não mudaram.
+
+## 2026-12-30 09:40 -0300, luta e melhorias: escala do dano, Newton, mestria, peças e árvores
+
+O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. A hora do título é a do registro. Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz. Todo número de jogo sai do teste com jogadores.
+
+### Dano e cartas
+
+- **Escala do dano da carta:** a força da carta multiplica o ataque de quem joga e é dividida por 5. Num inimigo comum, o Gus tira 4, 7 e 12 com cartas de custo 1, 2 e 3. "A mais calma (Recomendado)".
+- **Carta do Newton:** "Aumenta a gravidade e causa lentidao. É possivel?". Depois: todos os inimigos ficam lentos por 3 turnos, sem prender e sem dano; a lentidão troca o atordoamento do Poço Gravitacional. "Só lentidão (Recomendado)".
+- **Mestria, o máximo:** a carta chega ao máximo em 13 lutas, contando só o primeiro uso em cada luta. "13 lutas (Recomendado)".
+- **Mestria, o que conta para a peça:** só as cartas comuns; as especiais, dos cientistas, não contam. "Só as comuns (Recomendado)".
+
+### Peças do Tavus-Drive
+
+- **Peça de mestria Elétrica:** a primeira carta elétrica da luta custa 1 de mana a menos. "Primeira mais barata (Recomendado)".
+- **Peça de mestria Bioquímica:** o primeiro veneno da luta dura 1 turno a mais. "Veneno dura mais (Recomendado)".
+- **Peça de mestria Sônica:** "Interferência dura mais (Recomendado)".
+- **Peça de mestria Cinética:** "Empurrão atrasa mais (Recomendado)".
+- **Peça de mestria Criptográfica:** "Primeiro exame de graça (Recomendado)".
+- **Dois jeitos no último nível:** valem para as onze peças (três cartuchos, três calibragens, quatro módulos e o Cache de Pulso). "Todas as onze (Recomendado)".
+- **Cartuchos:** Foco, uma família de cartas bem mais forte, ou duas um pouco mais fortes; Cadência, desconto maior na primeira carta do turno, ou desconto também na segunda; Eco, combo de três cartas mais forte, ou combo que devolve 1 de mana. "Aprovar os três (Recomendado)".
+- **Calibragens:** ataque, bônus nas cartas, ou no golpe básico; defesa, bônus sempre, ou maior só quando se defende; velocidade, mais rápido sempre, ou começa a luta na frente. "Aprovar os três (Recomendado)".
+- **Módulos:** Lente, os detalhes de mais de um inimigo por vez, ou o básico de todos do mesmo tipo; Antena, prevê um inimigo mais longe, ou dois inimigos; Co-processador, empurra o inimigo mais para o fim da fila, ou a primeira troca de ordem é de graça; Amplificador, examina de graça mais um tipo comum, ou um tipo de elite. "Aprovar os quatro (Recomendado)".
+- **Cache de Pulso:** até 1 de mana não usada passa ao turno seguinte; no último nível, guarda 2, ou devolve em dobro a primeira vez. "Guarda a mana que sobrou (Recomendado)".
+- **Emissor do Tesla:** não ocupa vaga; vai com o rádio, na mesma placa. "Não, vai com o rádio (Recomendado)".
+- **Cena curta na bancada:** aparece nas aberturas de 3, 5 e 8 vagas. As falas vão antes ao líder. "Nas três aberturas (Recomendado)".
+
+### Árvores de habilidade
+
+- **Divisões:** uma em cada ramo, duas por personagem. "Uma em cada ramo (Recomendado)".
+- **O lado que muda o jeito de jogar:** Gus, examinar um inimigo vale para todos do mesmo tipo; Cauã, o choque pula para um segundo inimigo; Jaci, a cura também tira veneno; Linda, calar o inimigo também o atrasa. "Aprovar os quatro (Recomendado)". Bento, quem ele provoca e bate nele perde defesa; Iara, explorar um inimigo exposto gasta só parte da exposição; Dante, a explosão da torre não machuca o grupo. "Aprovar os três (Recomendado)".
+- **Modo automático na divisão:** quem escolhe o lado é a personalidade do personagem. "A personalidade (Recomendado)".
+- **Preço da troca de lado:** 13 créditos por divisão trocada. "Por divisão (Recomendado)".
+- **Conquista "Árvore Completa":** fechar é gastar os 8 pontos. "Gastar os 8 pontos (Recomendado)".
+
+### Língua
+
+- **Launmeiva e Feulmoiva:** ficam como estão. Em nomes de lugar antigos, o M resiste depois de N e de L, e o léxico explica. "Ficam assim (Recomendado)".
+
+### O que isto muda em decisões anteriores
+
+- **Cache de Pulso:** deixa de tirar 1 do gasto de ação das cartas elétricas.
+- **Newton:** a lentidão substitui o turno preso, de 15/07/2026.
+- **Explosão da torre:** segue atingindo os dois lados (Gus Dragon, 23/12/2026), menos com o nó da árvore do Dante.
+
+**Segue em aberto, com o líder:** quanto de velocidade a lentidão do Newton tira; o ajuste do veneno, da torre e dos outros danos fixos à escala nova; os sete nós do outro ramo e o ponto do ramo em que cada divisão fica; que traço da personalidade decide o lado, e o lado do Gus; e que nó e que equipamento aumentam a mão do Gus.
+
+**Onde se aplica:** `docs/design/mecanicas/combat.md`, `arvores-de-habilidade.md`, `deck-mao-sistema.md`, `cartas-technomagik.md` (§7.3 nova), `battle-screen.md`, `conquistas.md` (nº 77), `cartas/newton.md`, `cartas/maxwell.md`, `cartas-comuns-statlines.md` e `save-por-local.md`, todos em `docs/design/mecanicas/`; `docs/design/pillars.md`, `docs/design/roster-analogos/_EFEITOS-ESCOLHIDOS.md` e `docs/narrative/lingua/02-lexico-semente.md`. O `docs/design/mecanicas/economia.md` (§3.5, §7.1, §7.3, §7.4 e §7.6) e o `mini-mapa.md` (§0) também mudaram.

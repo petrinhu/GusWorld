@@ -16,7 +16,7 @@
 
 ## Fundamentos (do canon)
 - **Comuns NÃO passam pelo executor techMagic (ADR-016)**, isso é exclusivo de ESPECIAL/SUPER. Comuns usam o record-base de carta (`combat.md §7`, `StatusApplied`) + a fórmula divisiva §11 + `StatusId` já existentes. **Zero EffectKind novo.**
-- Curva **mana→power: 1→3, 2→5, 3→8** (canon §2.2/§11). O Power multiplica o Atk de quem joga a carta, e a de custo 3 rende perto de três de custo 1 (`combat.md` §11; decisão do líder de 23/12/2026).
+- Curva **mana→power: 1→3, 2→5, 3→8** (canon §2.2/§11). O Power multiplica o Atk de quem joga a carta, e a de custo 3 rende perto de três de custo 1 (`combat.md` §11; decisão do líder de 23/12/2026). A conta divide a força por 5 (a testar; decisão do líder de 30/12/2026): contra a Def 8, o Gus (Atk 8) tira 4, 7 e 12.
 - Status por família só os 2 canônicos de `combat.md §6`. Identidade não-sobreposta (anti feature-creep).
 - Template de 6 arquétipos por família (30 comuns). As cinco comuns da primeira fatia (`cartas/_INDEX.md`) entram nas trinta, na mesma curva, e não são cartas a mais (decisão do líder de 23/12/2026); as quatro de dano ocupam a vaga de Golpe+status da família, com força 5.
 
@@ -88,7 +88,7 @@ _(Cripto usa o `multExpose` global que já existe, não precisa do SynergyStatus
 - **Por que mudou:** o risco antigo da carta era a **espera** (ela era LENTA via `async`). O `async` morreu (Iara é Óxido, Óxido compila, o cast é rápido). Um finalizador rápido que aproveita Expose de graça e **deixa o Expose de pé** não paga nada. O consumo é o **risco novo que substitui o risco da espera**: mesma tensão, honestidade técnica preservada.
 - **Consequência de jogo:** o time tem que **escolher a hora**. Expose é buff de time (amplifica o dano de todos, §9). Queimar o Expose com o Exploit é ganho imediato × dano coletivo dos outros. Decisão real, não automática.
 - **Interação:** Exploit continua **zero-engine** no lado do dano (usa o `multExpose` global), mas a remoção do status **é engine nova** (limpar um `StatusId` do alvo pós-resolve). Verificar se o `resolve_use_card` já tem primitiva de remoção (o `Decrypt` dispela buffs, mas Expose é debuff no alvo, canal diferente). Se não tiver: **item novo pro `backend-engineer`** (`consume_status` no record da comum), escopo pequeno, mesmo padrão data-driven do `SynergyStatus`. Vira pré-requisito de CARTAS-PRODUCAO.
-- **Ordem obrigatória:** consumir **DEPOIS** de aplicar o multiplicador. Se consumir antes, a carta perde o próprio bônus (bug de ordem). Caso de teste explícito pro `qa-engineer`.
+- **Ordem obrigatória:** consumir **DEPOIS** de aplicar o multiplicador. Se consumir antes, a carta perde o próprio bônus (bug de ordem). Caso de teste explícito pro `qa-engineer`. Com o nó da árvore da Iara que muda o jeito de jogar, o Exploit gasta só parte da exposição (`arvores-de-habilidade.md` §1; decisão do líder de 30/12/2026).
 
 ---
 
@@ -142,8 +142,8 @@ A outra linguagem da ficha (`CHARS.md`, linha 32) também compila rápido, entã
 2. **Torre mais Firewall no Gus:** a torre bate sozinha enquanto o Gus some da mira. Medir se a dupla vira jogada automática; o remédio é a bateria e a duração do Firewall, já previstas no teto aprovado.
 3. **Cobertura mais Blindagem:** dois Shields no mesmo aliado, que somam (decisão do líder de 23/12/2026, `combat.md` §9). O estudo da mira mostrou que a defesa total trava a luta (`analise-mira-resultados.md`, Colateral 1). Medir a duração das lutas com as duas na mão.
 4. **Desmonte:** medir se "desmonto agora ou deixo atirar" acontece de verdade ou se o jogador faz sempre o mesmo (o mesmo teste do Rimin-Exploit, watchlist 5). Plantar e desmontar no mesmo turno cabe nas três ações por vez (`combat.md` §3) quando a bateria paga as duas cartas, e entrega a torre inteira de uma vez: medir se essa sequência vira a jogada fixa.
-5. **Torre contra o elite:** a torre passa pela Def 14, mas não ganha a fraqueza (família `Universal`). Contra o Daemon-Guard, uma carta elétrica de mana 2 do Gus ou do Cauã rende, em média, mais numa vez só do que a torre em três tiros. O elite cair só por carta é de propósito (decisão do líder de 23/12/2026).
-6. **Explosão contra o elite:** o Daemon-Guard (Atk 21) tira 16 da torre (Def 5, vida 21, decisão do Gus Dragon de 23/12/2026, `combat.md` §21); ela aguenta um golpe e cai no segundo. Se a pesada atirou uma vez antes de cair, explode com força 8 em cada vivo dos dois lados: 24 na party de três contra 8 no elite; se não atirou, explode com força 13: 39 contra 13, se a explosão não passar pela Def. Medir quanto isso pesa contra o Gus.
+5. **Torre contra o elite:** a torre passa pela Def 14, mas não ganha a fraqueza (família `Universal`). Contra o Daemon-Guard, com a escala 5 (a testar), uma carta elétrica de mana 2 do Cauã tira perto de 18 numa vez só, mais do que os 15 da torre em três tiros; a do Gus tira perto de 10. O elite cair só por carta é de propósito (decisão do líder de 23/12/2026).
+6. **Explosão contra o elite:** o Daemon-Guard (Atk 21) tira 16 da torre (Def 5, vida 21, decisão do Gus Dragon de 23/12/2026, `combat.md` §21); ela aguenta um golpe e cai no segundo. Se a pesada atirou uma vez antes de cair, explode com força 8 em cada vivo dos dois lados: 24 na party de três contra 8 no elite; se não atirou, explode com força 13: 39 contra 13, se a explosão não passar pela Def. Medir quanto isso pesa contra o Gus, com e sem o nó da árvore do Dante em que a explosão não machuca o grupo (`arvores-de-habilidade.md` §1; decisão do líder de 30/12/2026).
 
 ### A torre na luta
 

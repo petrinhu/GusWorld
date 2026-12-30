@@ -17,7 +17,7 @@ Família **Universal** · categoria **Híbrida** · especial · mana 5 (decisão
 
 A carta tem **duas leis reais do Newton**, cada uma virando uma face mecânica distinta, roteada pelo lado do alvo:
 
-- **Contra um inimigo** ("Poço Gravitacional"): imobiliza (`Stun`, 1 turno) **todos** os inimigos vivos do grupo adversário. A carta não carrega força própria (`power = 0`), e a força da carta multiplica o ataque do conjurador (`combat.md` §11): com força zero, o Poço prende e não causa dano. Se a carta ganha força própria é decisão do líder, ainda não tomada.
+- **Contra um inimigo** ("Poço Gravitacional"): aumenta a gravidade e deixa lentos (`Slow`, 3 turnos, a testar) **todos** os inimigos vivos do grupo adversário. O Poço não prende ninguém e não causa dano: a carta não carrega força própria (`power = 0`), e a força da carta multiplica o ataque do conjurador (`combat.md` §11). Decisão do líder de 30/12/2026. O `Slow` tira velocidade e alonga a espera do inimigo até a próxima vez (`combat.md` §4 e §9).
 - **A favor de um aliado** ("Ação e Reação", modo-benefício): não ataca ninguém, concede `Reflect` (30%, 3 turnos) ao aliado alvo.
 - **Passiva própria, sempre ligada** (`OnDamageReceived → Reflect`): o dono da carta reflete uma fração do dano que recebe, independente das duas faces acima. Se o dono também estiver com o status `Reflect` da segunda face (por exemplo, um auto-cast), **as duas fontes somam** — não há dedup, cada uma dispara no seu próprio ponto do motor.
 
@@ -31,6 +31,7 @@ Este é o exemplo mais completo, no catálogo, do princípio "toda carta com dua
 
 ## Pontas soltas
 
+- Quanto de velocidade o `Slow` do Poço tira (a magnitude) é decisão do líder, ainda não tomada.
 - A fração exata do Reflect (30%) e a duração (3 turnos) estão marcadas `//PLAYTEST` — não é número fechado pelo líder, é o valor que o código usava.
 - A chave `CARD_EXEC_NEWTON_NAME` resolve para **"Force-Law"**.
 - Detalhe completo da decisão N-1..N-4 e do achado do fogo amigo: `docs/design/roster-analogos/_EFEITOS-ESCOLHIDOS.md`, AMB-04 (não duplicado aqui).

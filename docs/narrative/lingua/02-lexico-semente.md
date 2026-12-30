@@ -211,11 +211,8 @@ Com `-a`, viram substantivo concreto, pela regra de derivação abaixo.
 
 - **Uma palavra só.** A raiz que qualifica vem antes, e o núcleo vem no fim, sem a partícula *en*, como em *Sylvarin* e *morsylva*.
 - **Lenição no composto.** O 2º elemento sofre lenição (`03-gramatica-nucleo.md` §1). O líder aprovou o som amolecido em 30/12/2026 (verbatim: "Vale, som amolecido (Recomendado)"): t vira d, d vira dh. Entre os 18, ela aparece em *Deundilha* e *Moindarba*. Núcleo começado por l, r, n, v, f ou vogal não muda.
+- **Exceção: o M que resiste.** Pela tabela, m vira v no 2º elemento. Em nomes de lugar antigos, o M resiste depois de N e de L: *Launmeiva* e *Feulmoiva* ficam assim. Decisão do líder de 30/12/2026 (verbatim: "Ficam assim (Recomendado)").
 - **Fonologia (`01-fonologia.md`).** Nenhuma raiz nova começa por h, th, dh, lh ou nh. Só l, r, n e s fecham sílaba. Os ditongos são os cinco do conjunto fechado. Todo nome termina em *-a* e tem o acento na penúltima sílaba.
-
-### Em aberto, aguarda o líder
-
-- **Launmeiva e Feulmoiva não seguem a tabela de lenição.** A tabela também manda m virar v no 2º elemento, e as formas regulares seriam *Launveiva* e *Feulvoiva*. A grafia aprovada fica como está; falta o líder dizer se as duas são exceção.
 
 ## Regras de derivacao (raiz + sufixo)
 - **-a** substantivo concreto: *sylva* (floresta), *nenha* (a agua), *glyfa* (o glifo).

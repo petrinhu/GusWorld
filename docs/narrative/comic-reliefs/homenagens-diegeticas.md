@@ -46,7 +46,7 @@ Item raro: chocolate 80% cacau em formato de cogumelo, embrulhado em papel alum�
 **Canon mecânico, decidido pelo líder em 30/08/2026 (`G12` do `TODO.md`, Eixo 1 de `docs/_secret/proposta-balanceamento-easter-eggs.md`):**
 
 - **Forma física do item, verbatim do líder:** "O cogumelo é um chocolate 80% de cacau, no FORMATO de cogumelo, embalado com papel aluminio colorido, no padrao de um cogumelo natural." O papel alumínio que embala o chocolate **se torna ingrediente para craft** (fonte de material, não só embalagem descartável).
-- **Fonte do drop:** cai de um inimigo-mestre nomeado do bioma misto (mesma convenção de drop knowledge-gated já usada em `docs/design/mecanicas/economia.md`, linha 382: "Esporo-Mestre"). **O inimigo-mestre não respawna** depois de derrotado: voltando ao local, ele não está mais lá. ⚠️ **Nome específico do inimigo-mestre do bioma misto ainda não está definido no corpus** (busca não encontrou nenhum inimigo-mestre nomeado fora da Selve): fica para quem desenhar o encontro do Ato 2.
+- **Fonte do drop:** cai de um inimigo-mestre nomeado do bioma misto (mesma convenção de drop knowledge-gated já usada em `docs/design/mecanicas/economia.md` §7.8: "Esporo-Mestre"). **O inimigo-mestre não respawna** depois de derrotado: voltando ao local, ele não está mais lá. ⚠️ **Nome específico do inimigo-mestre do bioma misto ainda não está definido no corpus** (busca não encontrou nenhum inimigo-mestre nomeado fora da Selve): fica para quem desenhar o encontro do Ato 2.
 - **Taxa de drop, escalada por dificuldade:**
 
 | Dificuldade | Taxa de drop |

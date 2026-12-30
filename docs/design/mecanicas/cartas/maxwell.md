@@ -15,7 +15,7 @@ Família **Elétrico** · categoria **Híbrida** · especial · mana 5 (decisão
 
 ## Como funciona
 
-Causa dano a **todos** os inimigos vivos do lado oposto — a força da carta (5) multiplica o ataque do conjurador, a mesma fórmula de qualquer carta (`combat.md` §11), sem nenhuma instrução declarativa extra: o dano-base **é** o efeito inteiro. Não existe nenhum bloco de efeito nesta carta porque não faz falta nenhum. Mirar um aliado é um no-op completo (a regra "fogo amigo desligado" já zera o dano, e sem instrução declarativa não sobra nada mais para acontecer).
+Causa dano a **todos** os inimigos vivos do lado oposto — a força da carta (5) multiplica o ataque do conjurador, a mesma fórmula de qualquer carta (`combat.md` §11; com a escala 5, a testar, da decisão do líder de 30/12/2026, cada inimigo recebe uma vez o ataque de quem joga, antes da defesa), sem nenhuma instrução declarativa extra: o dano-base **é** o efeito inteiro. Não existe nenhum bloco de efeito nesta carta porque não faz falta nenhum. Mirar um aliado é um no-op completo (a regra "fogo amigo desligado" já zera o dano, e sem instrução declarativa não sobra nada mais para acontecer).
 
 ## Por que é assim
 
