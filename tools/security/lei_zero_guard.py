@@ -255,6 +255,50 @@ def conteudo_novo(caminho: str, intervalo: str | None) -> str:
     return out.stdout
 
 
+def conteudo_bruto(caminho: str, intervalo: str | None) -> bytes:
+    """Bytes do arquivo como fica depois do commit, pelo MESMO textconv que o diff usa.
+
+    --textconv e obrigatorio: sem ele o git devolve o blob cru, que no docs/_secret
+    e o cifrado do git-crypt, e a deteccao de imagem nunca acertaria. Falha vira
+    GitDiffError (fail-secure), como nas outras leituras do diff.
+    """
+    spec = f":{caminho}" if intervalo is None else f"{intervalo.split()[-1]}:{caminho}"
+    cmd = ["git", "show", "--textconv", spec]
+    try:
+        out = subprocess.run(cmd, capture_output=True)
+    except OSError as e:
+        raise GitDiffError(f"nao consegui executar `{' '.join(cmd)}`: {e}") from e
+    if out.returncode != 0:
+        erro = out.stderr.decode("utf-8", errors="replace").strip()
+        raise GitDiffError(
+            f"`{' '.join(cmd)}` saiu com codigo {out.returncode}: "
+            f"{erro or '(git nao explicou o erro no stderr)'}"
+        )
+    return out.stdout
+
+
+# Assinaturas de imagem, pelo CONTEUDO e nunca pela extensao. Casam no comeco dos bytes.
+_ASSINATURAS_IMAGEM = (b"\xff\xd8\xff", b"\x89PNG\r\n\x1a\n", b"GIF87a", b"GIF89a")
+
+
+def eh_imagem(dados: bytes) -> bool:
+    """Imagem de verdade: assinatura no comeco E bytes que NAO sao UTF-8 valido.
+
+    O segundo teste e o mesmo que o modo de arvore usa para pular binario. Sem ele,
+    um texto ASCII com cabecalho GIF ou WebP viraria "imagem" e escaparia da varredura.
+    """
+    cabecalho = dados.startswith(_ASSINATURAS_IMAGEM) or (
+        dados[:4] == b"RIFF" and dados[8:12] == b"WEBP"
+    )
+    if not cabecalho:
+        return False
+    try:
+        dados.decode("utf-8")
+    except UnicodeDecodeError:
+        return True
+    return False
+
+
 def linhas_adicionadas(intervalo: str | None = None) -> list[tuple[str, int, str]]:
     """Modo GATE: so o que este commit ACRESCENTA.
 
@@ -588,9 +632,23 @@ def gate(intervalo: str | None = None, quiet: bool = False) -> int:
     for caminho, linha, _texto in adicionadas:
         por_arquivo.setdefault(caminho, set()).add(linha)
 
+    # Imagem de verdade nao e varrida como texto: o diff so a mostra como texto por
+    # causa do textconv do git-crypt. Decidido pelo conteudo novo, so nos arquivos
+    # com linha acrescentada. O NOME continua sendo checado (achados_de_nome, abaixo).
+    imagens: set[str] = set()
+    for caminho in por_arquivo:
+        if isento(caminho) or eh_cmake(caminho):
+            continue
+        try:
+            dados = conteudo_bruto(caminho, intervalo)
+        except GitDiffError as e:
+            return _bloqueio_de_diff(e)
+        if eh_imagem(dados):
+            imagens.add(caminho)
+
     violacoes: list[tuple[str, int, str, str]] = []
     for caminho, linha, texto in adicionadas:
-        if isento(caminho):
+        if isento(caminho) or caminho in imagens:
             continue
         for nome, padrao in _PADROES.items():
             if padrao.search(texto):
@@ -612,6 +670,9 @@ def gate(intervalo: str | None = None, quiet: bool = False) -> int:
     if not quiet:
         print(f"lei-zero-guard: {len(varridos)} arquivo(s) do diff "
               f"varrido(s), {len(violacoes)} violacao(oes).")
+        if imagens:
+            print(f"lei-zero-guard: {len(imagens)} imagem(ns) pulada(s) pelo conteudo "
+                  "(assinatura de imagem); o nome foi checado.")
 
     if not violacoes:
         return 0

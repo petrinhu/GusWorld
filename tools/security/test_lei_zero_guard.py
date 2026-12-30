@@ -447,5 +447,85 @@ class TestNomeDeArquivoEQuoting(unittest.TestCase):
         self.assertEqual(arvore.returncode, 2, _saida(arvore))
 
 
+# JPEG de verdade com o texto "Qt" plantado nos bytes. "Qt6" fica como palavra solta
+# (espaco antes e depois), que e o que o casamento do guard pega.
+JPEG_COM_QT = (
+    b"\xff\xd8\xff\xe0\x00\x10JFIF\x00\x01\x01\x00\x00\x01\x00\x01\x00\x00"
+    + bytes(range(256)) + b"\n Qt6 \n" + bytes(range(255, -1, -1)) + b"\xff\xd9"
+)
+
+
+def _repo_com_textconv(tmp: Path) -> None:
+    """Repositorio como o do lider: docs/_secret/** com driver de diff de textconv,
+    que e o que o git-crypt faz. O diff devolve o conteudo decifrado (bytes de
+    imagem) e o git trata a saida como texto."""
+    repo_git_novo(tmp)
+    git(tmp, "config", "diff.fakecrypt.textconv", "cat")
+    (tmp / ".gitattributes").write_bytes(b"docs/_secret/** diff=fakecrypt\n")
+    git(tmp, "add", "--", ".gitattributes")
+    git(tmp, "commit", "-q", "-m", "fixture: atributos")
+    commitar(tmp, "base.txt", "arquivo base\n")
+
+
+def _gate_com_textconv(arquivos: list[tuple[str, bytes]]):
+    """Planta os arquivos (bytes) e devolve (gate --staged, gate --range) do mesmo commit."""
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp)
+        _repo_com_textconv(repo)
+        base = git(repo, "rev-parse", "HEAD").stdout.strip()
+        for caminho, conteudo in arquivos:
+            alvo = repo / caminho
+            alvo.parent.mkdir(parents=True, exist_ok=True)
+            alvo.write_bytes(conteudo)
+            git(repo, "add", "--", caminho)
+        staged = rodar_guard(repo, "--staged")
+        git(repo, "commit", "-q", "-m", "c")
+        head = git(repo, "rev-parse", "HEAD").stdout.strip()
+        rng = rodar_guard(repo, "--range", f"{base} {head}")
+        return staged, rng
+
+
+class TestImagemDeVerdadeNaoEhVarridaComoTexto(unittest.TestCase):
+    """Imagem binaria de verdade nao e texto: os bytes dela nao sao varridos
+    (o diff com textconv entregava os bytes como linhas e gerava "Qt" falso).
+    Texto com cara de imagem, e o nome de arquivo, continuam barrados."""
+
+    def test_jpeg_real_com_bytes_qt_passa_nos_dois_modos(self):
+        staged, rng = _gate_com_textconv([("docs/_secret/images/cena.jpg", JPEG_COM_QT)])
+        self.assertEqual(staged.returncode, 0, _saida(staged))
+        self.assertEqual(rng.returncode, 0, _saida(rng))
+
+    def test_texto_com_extensao_jpg_continua_barrado(self):
+        gate, arvore = _gate_com_textconv([
+            ("docs/_secret/images/nota.jpg", b"find_package(Qt6)\nlinkamos contra a Qt\n"),
+        ])
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_texto_com_cabecalho_gif_continua_barrado(self):
+        gate, arvore = _gate_com_textconv([
+            ("docs/_secret/images/nota.gif", b"GIF89a\nlinkamos contra a Qt para abrir\n"),
+        ])
+        self.assertEqual(gate.returncode, 2, _saida(gate))
+        self.assertEqual(arvore.returncode, 2, _saida(arvore))
+
+    def test_md_com_qt_no_mesmo_diff_do_jpeg_continua_barrado(self):
+        staged, rng = _gate_com_textconv([
+            ("docs/_secret/images/cena.jpg", JPEG_COM_QT),
+            ("docs/_secret/nota.md", b"linkamos contra a Qt\n"),
+        ])
+        for r in (staged, rng):
+            self.assertEqual(r.returncode, 2, _saida(r))
+            self.assertIn("nota.md", r.stdout + r.stderr, _saida(r))
+
+    def test_imagem_com_nome_proibido_continua_barrada(self):
+        staged, rng = _gate_com_textconv([
+            ("docs/_secret/images/SDL_cena.jpg", JPEG_COM_QT),
+        ])
+        for r in (staged, rng):
+            self.assertEqual(r.returncode, 2, _saida(r))
+            self.assertIn("SDL", r.stdout + r.stderr, _saida(r))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
