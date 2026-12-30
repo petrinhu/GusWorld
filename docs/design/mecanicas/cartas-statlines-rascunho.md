@@ -2,7 +2,7 @@
 
 > **AVISO (atualizado 2026-07-14, achado PS-Y3):** este rascunho está **SUPERADO LINHA-A-LINHA por `../roster-analogos/_EFEITOS-ESCOLHIDOS.md`** — os 20 efeitos JÁ foram escolhidos pelo criador (2026-07-12/13), e várias linhas abaixo divergem do efeito real (ex.: Pythagoras aqui = "8/13/21% Sônico", mas o escolhido é "Hipotenusa √(a²+b²)"; Maxwell aqui = só ativa de área, mas o escolhido tem passiva "iluminar áreas escuras"; Volta aqui = passiva de carga, mas o escolhido é leech termodinâmico). **Use este arquivo só como REFERÊNCIA DE FORMATO DE TABELA, nunca de conteúdo.** A fonte de verdade dos efeitos é `../roster-analogos/_EFEITOS-ESCOLHIDOS.md`; os statlines numéricos finais fecham no playtest, em cima dos efeitos de lá (não daqui).
 >
-> **Arcabouço canônico** (esse sim fechado, ver `cartas-technomagik.md` §2.2/§2.3/§5): baseline comum ChargeCost 1/2/3 → Power 3/5/8; especiais em 4 sub-categorias (ATIVA mana 5, decisão do líder de 23/12/2026 / PASSIVA dois gastos, standby + disparo, equip-only (decisão do líder, 02/09/2026) / HÍBRIDA Faraday+Maxwell+Newton+von Neumann+John Dee, face passiva com os dois gastos (decisão do líder, 03/09/2026) / FORA-DE-COMBATE Euler+Menger+Turing, mana 0 (decisão do líder, 03/09/2026)); os status novos de §5 (Sobrecarga 8/5/2, Resfriamento card 4, BlindagemEM, SigKill) e o NullProof (§9).
+> **Arcabouço canônico** (esse sim fechado, ver `cartas-technomagik.md` §2.2/§2.3/§5): baseline comum ChargeCost 1/2/3 → Power 3/5/8; especiais em 4 sub-categorias (ATIVA mana 5, decisão do líder de 23/12/2026 / PASSIVA dois gastos, standby + disparo, equip-only (decisão do líder, 02/09/2026) / HÍBRIDA Faraday+Maxwell+Newton+von Neumann+John Dee, face passiva com os dois gastos (decisão do líder, 03/09/2026) / FORA-DE-COMBATE Euler+Menger+Turing, mana 0 (decisão do líder, 03/09/2026)); os status novos de §5 (Sobrecarga 5/3/1, Resfriamento card 4, BlindagemEM, SigKill) e o NullProof (§9).
 
 | # | cardExec- | Família (proposta) | ChargeCost | Power / efeito-status | Ignora roda? | Sub-cat | Rationale |
 |---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@
 | 3 | Tesla | Elétrico | 5 | Power 21 no 1º alvo, decai ~66%/44% nos 2 saltos | Não | ativa | corrente que perde amplitude |
 | 4 | Volta | Utilitário | 0 | **A REESCREVER** (não tocar carry-over): mana não-gasta → Shield/carga | Não | passiva | pilha guarda energia |
 | 5 | Zweistein | Cinético | 5 | ReorderActor empurra 1 inimigo | N/A | ativa | reusa fila, zero sistema novo |
-| 6 | Newton | Cinético | 5 | CC área (imobiliza 1 turno) + passiva reflete 20% dano físico | N/A | ativa | as 2 leis do Newton |
+| 6 | Newton | Cinético | 5 | CC área (deixa todos lentos, 3 de SPD a menos por 3 turnos, a testar) + passiva reflete 20% dano físico | N/A | ativa | as 2 leis do Newton |
 | 7 | Planck | Utilitário (meta) | 0 | variância contínua → degraus discretos (decisão de engenharia) | Não | passiva | quantização |
 | 8 | Kernbrot | Utilitário | 5 | repete última ação da party a 50% | herda | ativa | auto-similaridade decrescente |
 | 9 | Euler | — | N/A | revela grafo/mapa da sala | N/A | **fora-de-combate** | grafos, não arma |

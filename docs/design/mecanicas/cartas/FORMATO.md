@@ -130,6 +130,8 @@ Nenhuma dessas falhas é ambígua o bastante para "melhor esforço": um catálog
 
 ## 8. Exemplo completo, anotado
 
+O exemplo segue as decisões do líder de 23/12/2026 (custo 5) e de 30/12/2026 (lentidão no lugar do inimigo preso). O arquivo de dado em `resources/cards/` ainda não as traz: ele muda junto com o código.
+
 ```
 // newton.gw.card
 //
@@ -144,17 +146,18 @@ Nenhuma dessas falhas é ambígua o bastante para "melhor esforço": um catálog
 #meta family universal
 #meta base_type glifo
 #meta target_shape grupo
-#meta charge_cost 6   // kActiveChargeCost, //PLAYTEST: mana das ativas/hibridas
+#meta charge_cost 5   // kActiveChargeCost, //PLAYTEST: mana das ativas/hibridas
 #meta ap_cost 1
 #meta power 0
 #meta ignores_weakness_wheel false
 
-// Face ofensiva: imobiliza o grupo inimigo. Dissipa se o alvo for aliado.
+// Face ofensiva: deixa lento o grupo inimigo. Dissipa se o alvo for aliado.
 @effect
 trigger: OnCast
 kind: ApplyStatus
-duration: 1   // //PLAYTEST: 1 turno de Stun
-status: Stun
+magnitude: 3    // //PLAYTEST: 3 de SPD a menos
+duration: 3     // //PLAYTEST: 3 turnos de Slow
+status: Slow
 stack_rule: Replace
 side_filter: EnemyOnly
 

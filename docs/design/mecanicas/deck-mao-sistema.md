@@ -27,7 +27,7 @@ O efeito de cada carta é ortogonal a este sistema: o motor techMagic (ADR-016) 
 
 ## 3. Tamanho da mão (decisão: base por personagem, que cresce)
 
-Limite de mão = **base por personagem** (identidade; o tanque segura menos), que cresce. Números = `//PLAYTEST`. No Gus, as cinco comuns da decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 41) são o ponto de partida, e a mão **cresce pela árvore de habilidade e pelo equipamento**, como os óculos e o Tavus-Drive (decisão do líder de 23/12/2026, 11:09). Entre os companheiros, só o Bento ganha uma carta a mais, por um nó da árvore dele (decisão do líder de 22/12/2026; `arvores-de-habilidade.md` §11, item 6). Que nó e que equipamento aumentam a mão do Gus, e em quanto, é decisão do líder, ainda não tomada.
+Limite de mão = **base por personagem** (identidade; o tanque segura menos), que cresce. Números = `//PLAYTEST`. No Gus, as cinco comuns da decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 41) são o ponto de partida, e a mão **cresce pela árvore de habilidade e pelo equipamento**, como os óculos e o Tavus-Drive (decisão do líder de 23/12/2026, 11:09). Entre os companheiros, só o Bento ganha uma carta a mais, por um nó da árvore dele (decisão do líder de 22/12/2026; `arvores-de-habilidade.md` §11, item 6). **A mão do Gus vai de cinco a sete comuns** (decisão do líder de 30/12/2026, a testar): uma a mais com o último ponto da árvore dele (`arvores-de-habilidade.md` §1) e uma a mais com uma peça do Tavus-Drive, que ocupa vaga (`economia.md` §7.3).
 
 ---
 
@@ -42,7 +42,7 @@ Limite de mão = **base por personagem** (identidade; o tanque segura menos), qu
 
 ## 5. Montagem da mão — quando (decisão: bancada + swap de emergência)
 
-- **Default: na BANCADA, fora do combate** (menu de deck em pontos seguros: cidade, save points, entre batalhas). O combate SEMPRE abre com a mão pronta → **zero tela no meio do fluxo** (preserva o ritmo). Como equipar antes de sair. **A coleção e a mestria das cartas também vivem na bancada** (decisão do líder de 07/12/2026). **Mestria (decisão do líder de 30/12/2026):** conta o uso de qualquer um do grupo, e só o primeiro uso de cada carta por luta; uma carta chega ao máximo em 13 lutas `//PLAYTEST`; quando três cartas comuns da mesma família chegam ao máximo, a família dá uma **peça de mestria**, um encaixe do Tavus-Drive com um efeito pequeno e sempre ligado. São cinco peças, uma por família (as cartas `Universal` do Dante não são de nenhuma das cinco e ficam fora da conta, como as especiais dos cientistas), e cada uma ocupa uma vaga do Tavus-Drive (`../pillars.md`, Pillar 3). **O que cada peça faz** (decisões do líder de 30/12/2026; números `//PLAYTEST`): **Elétrica**, a primeira carta elétrica da luta custa 1 de mana a menos; **Bioquímica**, o primeiro veneno da luta dura 1 turno a mais; **Sônica**, a interferência dura mais; **Cinética**, o empurrão atrasa mais; **Criptográfica**, o primeiro exame é de graça. Quanto a Sônica e a Cinética somam sai da folha de números.
+- **Default: na BANCADA, fora do combate** (menu de deck em pontos seguros: cidade, save points, entre batalhas). O combate SEMPRE abre com a mão pronta → **zero tela no meio do fluxo** (preserva o ritmo). Como equipar antes de sair. **A coleção e a mestria das cartas também vivem na bancada** (decisão do líder de 07/12/2026). **Mestria (decisão do líder de 30/12/2026):** conta o uso de qualquer um do grupo, e só o primeiro uso de cada carta por luta; uma carta chega ao máximo em 13 lutas `//PLAYTEST`; quando três cartas comuns da mesma família chegam ao máximo, a família dá uma **peça de mestria**, um encaixe do Tavus-Drive com um efeito pequeno e sempre ligado. São cinco peças, uma por família (as cartas `Universal` do Dante não são de nenhuma das cinco e ficam fora da conta, como as especiais dos cientistas), e cada uma ocupa uma vaga do Tavus-Drive (`../pillars.md`, Pillar 3). **O que cada peça faz** (decisões do líder de 30/12/2026; números `//PLAYTEST`): **Elétrica**, a primeira carta elétrica da luta custa 1 de mana a menos; **Bioquímica**, o primeiro veneno da luta dura 1 turno a mais; **Sônica**, a primeira interferência da luta dura 1 turno a mais; **Cinética**, o primeiro empurrão da luta atrasa 8 em vez de 5, na medida do relógio de ação; **Criptográfica**, o primeiro exame é de graça.
 - **Válvula tática:** dá pra reconfigurar a mão **no meio da batalha gastando 1 ação/turno** (raro, para emergências). A troca mexe só nas comuns: o espaço de especial fica com a mesma especial a luta inteira, porque a especial é uma por luta (`docs/decisoes-do-lider.md`, linha 41).
 
 ---
@@ -127,7 +127,7 @@ Todos afináveis no playtest N=3. O parecer completo (faucets×sinks, riscos-mes
 | Curva mana→power | 1→3, 2→5, 3→8 | canon §2.2 (combat.md), mantido |
 | Mão comum (base) | **5** | 83% do toolkit de 6 comuns da família = escolha real de loadout |
 | Delta Bento (tanque) | **−1 (mão 4)** | trava de identidade; compensar em Def/HP (medir TTK com/sem Bento no N=3) |
-| Crescimento da mão | no Gus, pela árvore e pelo equipamento; no Bento, por um nó da árvore (§3). **COM TETO** (mão máx ≤ toolkit−1: **5** para quem tem só as 6 comuns da família, igual à base) | sem cap a mão iguala o toolkit e mata a escolha no late-game (anti-snowball) |
+| Crescimento da mão | no Gus, uma carta com o último ponto da árvore e uma com a peça do Tavus-Drive, de **5 a 7**; no Bento, por um nó da árvore (§3). **COM TETO** (mão máx ≤ toolkit−1): **5** para quem tem só as 6 comuns da família, igual à base; no Gus, que junta cartas das cinco famílias (30 comuns), o teto da conta é 29, e a mão de 7 cabe com folga | sem cap a mão iguala o toolkit e mata a escolha no late-game (anti-snowball) |
 | Slots especiais do Gus | **1** dedicado | decisão do líder (conservador; não competir com comuns, não abrir com 2 especiais fortes); aceita ativa, passiva ou híbrida, uma por luta (decisão do líder de 07/12/2026) |
 | Deck/bolsa (capacidade) | **34 → 55 → 89** (progressão explícita, upgradável) | comporta 20 especiais + comuns no late-game |
 | Deck morto (limite) | **8** + **auto-upload FIFO** ao encher | one-way; ESPECIAL/SUPER nunca entram (§7 inv. 9) |
@@ -136,7 +136,7 @@ Todos afináveis no playtest N=3. O parecer completo (faucets×sinks, riscos-mes
 | Venda de comum | NPC **3-5** / loja **4-6 cr** | |
 | Achado na grama (pity) | teto **13** encontros + **taxa-base ~10-15%/encontro** | pity = rede de segurança, não relógio |
 
-A estrutura bolsa→mão (§4) define o deck em campo: a **mão-loadout (~5)** é o que fica "em campo" por batalha.
+A estrutura bolsa→mão (§4) define o deck em campo: a **mão-loadout (~5, até 7 no Gus)** é o que fica "em campo" por batalha.
 
 **Riscos-mestres a vigiar no N=3 (do parecer):** (1) perda permanente de especial por bolsa cheia — RESOLVIDO por §7 inv.9; (2) reconciliação comum/especial — RESOLVIDA pela evolução de pillar 2026-07-16; (3) mão que cresce sem teto — RESOLVIDA pelo teto da mão, na tabela acima.
 
@@ -150,7 +150,7 @@ A estrutura bolsa→mão (§4) define o deck em campo: a **mão-loadout (~5)** �
 
 **Frentes abertas (decisão/execução futura):**
 - **TELA de montar a mão (bancada)** — brainstorm próprio, via **mockup HTML** (regra de UI); reflete o cockpit "Tático" + estética terminal. (`docs/design/mockups/`)
-- **Números** (`//PLAYTEST`): base de mão por personagem + quanto a árvore e o equipamento somam à mão do Gus; capacidade do deck ativo; limite do deck morto; taxa-base de upload (1cr) e preço de NPC/loja; taxa/pity dos achados de grama.
+- **Números** (`//PLAYTEST`): base de mão por personagem e a mão do Gus de 5 a 7 (§3); capacidade do deck ativo; limite do deck morto; taxa-base de upload (1cr) e preço de NPC/loja; taxa/pity dos achados de grama.
 - **Catálogo das comuns** — o conjunto real de "apps" por personagem, como se relaciona com as 5 famílias (frente de design + `economy-designer`/`lead-game-designer`).
 - **NPC-trade:** menu de diálogo extra + fluxo de venda de carta (encosta → {Conversar, Comerciar, ...}).
 

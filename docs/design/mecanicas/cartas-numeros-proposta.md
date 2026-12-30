@@ -221,29 +221,33 @@ Os quatro itens são bens comuns com análogo nos EUA, e entram na âncora de 1 
 
 ### 7.2 Pirata × original (preço direto) — desconto FECHADO PELO LÍDER (2026-07-18): ESCALA POR DIFICULDADE
 
-**Decisão do líder (§8.4):** ao contrário da minha proposta original (50% flat em todo modo), o desconto **escala por dificuldade, na direção "mais difícil = MAIOR desconto"**, o oposto do que se faria "pra facilitar o modo fácil": aqui é o **modo difícil que fica mais tentador**, de propósito. **Exceção declarada (decisão do líder de 23/12/2026):** o desconto continua por modo, a única exceção à regra de que a dificuldade mexe num botão de dinheiro só, o teto de vitórias pagas (`economia.md` §2.2). **Regra (decisão do líder de 23/12/2026):** em qualquer modo, a carta pirata sai **em média mais cara** que a original, somado o custo do vírus; os números do vírus são acertados à mão para cumprir a regra, antes do código da economia. No modo de desconto maior, a pirata comum poupa uns 10 cr e vem contaminada 21% das vezes (§3), então cada infecção tem de custar mais de ~48 cr (10 ÷ 0,21).
+**Decisão do líder (§8.4):** ao contrário da minha proposta original (50% flat em todo modo), o desconto **escala por dificuldade, na direção "mais difícil = MAIOR desconto"**, o oposto do que se faria "pra facilitar o modo fácil": aqui é o **modo difícil que fica mais tentador**, de propósito. **Exceção declarada (decisão do líder de 23/12/2026):** o desconto continua por modo, a única exceção à regra de que a dificuldade mexe num botão de dinheiro só, o teto de vitórias pagas (`economia.md` §2.2). **Regra (decisão do líder de 23/12/2026):** em qualquer modo, a carta pirata sai **em média mais cara** que a original, somado o custo do vírus; os números do vírus são acertados à mão para cumprir a regra, antes do código da economia. No modo de desconto maior, a pirata comum poupa uns 9 cr (15 menos 6, o valor de 2 tokens) e vem contaminada 21% das vezes (§3), então cada infecção tem de custar mais de ~43 cr (9 ÷ 0,21).
 
-| Dificuldade | Desconto | Comum original | **Comum pirata** |
-|---|---|---|---|
-| Fácil | **30%** | 12-18 cr (canon, não escala) | **~8-13 cr** (70% do original) |
-| Médio | **50%** | 12-18 cr | **6-9 cr** (50% do original) |
-| Difícil | **70%** | 12-18 cr | **~4-5 cr** (30% do original) |
-| Hardcore | **70%** (igual ao Difícil) | 12-18 cr | **~4-5 cr** |
+O mercado negro só aceita token-rádio, e o preço da comum pirata é em token (decisão do líder de 30/12/2026, a testar). A 3 cr por token e contra uma original de 15 cr na média, o desconto que sai dele é:
+
+| Dificuldade | Desconto de partida (18/07/2026) | Comum original | **Comum pirata** | Desconto que sai do preço em token |
+|---|---|---|---|---|
+| Fácil | 30% | 12-18 cr (canon, não escala) | **3 tokens** (vale 9 cr) | cerca de 40% |
+| Médio | 50% | 12-18 cr | **3 tokens** (vale 9 cr) | cerca de 40% |
+| Difícil | 70% | 12-18 cr | **2 tokens** (vale 6 cr) | cerca de 60% |
+| Hardcore | 70% (igual ao Difícil) | 12-18 cr | **2 tokens** (vale 6 cr) | cerca de 60% |
+
+**Sem revenda:** a loja não compra carta pirata (decisão do líder de 30/12/2026). Assim, ninguém compra em token e vende em crédito.
 
 ### 7.3 A curva ao longo do arco (Bastiat) — DOIS EIXOS agora, ambos sem sistema novo de preço dinâmico
 
 Com a decisão do líder, o arco Bastiat passa a ter **dois eixos independentes**, nenhum deles exigindo um sistema de preço dinâmico caro de manter (dev solo, escopo barato):
 
-1. **Eixo INTER-dificuldade (novo, fixo por modo, decisão do líder §8.4):** o desconto-base do modo escolhido no início da campanha (30/50/70%, tabela acima) — reflete "em qual dificuldade o jogador está jogando" e fica constante a campanha inteira naquele modo.
-2. **Eixo INTRA-campanha (CAIU com a renda fixa, decisão do líder de 07/12/2026, `economia.md` §2.2):** a renda por luta deixou de crescer com a zona (era `8cr × mult(zona)`), então o desconto ABSOLUTO em crédito (ex.: ~4-5cr no Difícil) não encolhe frente à renda sozinho. A tentação deixa de se dissolver de graça ao longo do arco e fica constante: o eixo INTER segura o ensino sozinho, sem regra nova (decisão do líder de 23/12/2026).
+1. **Eixo INTER-dificuldade (novo, fixo por modo, decisão do líder §8.4):** o desconto-base do modo escolhido no início da campanha (tabela do §7.2) — reflete "em qual dificuldade o jogador está jogando" e fica constante a campanha inteira naquele modo.
+2. **Eixo INTRA-campanha (CAIU com a renda fixa, decisão do líder de 07/12/2026, `economia.md` §2.2):** a renda por luta deixou de crescer com a zona (era `8cr × mult(zona)`), então o desconto ABSOLUTO em crédito (ex.: ~9 cr no Difícil) não encolhe frente à renda sozinho. A tentação deixa de se dissolver de graça ao longo do arco e fica constante: o eixo INTER segura o ensino sozinho, sem regra nova (decisão do líder de 23/12/2026).
 
 **Por que "mais difícil = desconto maior" reforça o Bastiat em vez de quebrá-lo (racional do líder, registrado):** no Difícil/Hardcore, três coisas acontecem ao MESMO TEMPO, todas apontando pra mesma lição:
 
 - A renda é mais magra: o teto de vitórias pagas é menor (`economia.md` §2.2), e o jogador tem menos crédito sobrando.
-- O desconto pirata é o MAIOR de todos os modos (70%) — a tentação de comprar pirata é a mais forte justamente quando o jogador está mais apertado.
+- O desconto pirata é o MAIOR de todos os modos (cerca de 60%) — a tentação de comprar pirata é a mais forte justamente quando o jogador está mais apertado.
 - O vírus da homebrew **morde igual em todo modo** (55% fixo, §3/§8.2) — **não afrouxa** pra compensar o aperto.
 
-A combinação é deliberadamente dura: é precisamente no modo onde o jogador MAIS precisa economizar que a pirataria fica MAIS tentadora e o risco continua o MESMO, o que reforça o ensino Bastiat com mais força justamente pro público que já busca desafio (Difícil/Hardcore), sem punir o público casual do modo Fácil (desconto menor, 30%).
+A combinação é deliberadamente dura: é precisamente no modo onde o jogador MAIS precisa economizar que a pirataria fica MAIS tentadora e o risco continua o MESMO, o que reforça o ensino Bastiat com mais força justamente pro público que já busca desafio (Difícil/Hardcore), sem punir o público casual do modo Fácil (desconto menor, cerca de 40%).
 
 ---
 
@@ -327,9 +331,9 @@ Cobre `cartas-hardware-pirataria-energia.md` §15 (craft de cópia pirata de ESP
 | Taxa de bancada do mercado negro, por uso | 5 token-rádio | 5 token-rádio |
 | Reparo no mercado negro | 3 token-rádio | 3 token-rádio |
 
-**De onde vem o token-rádio** (decisão do líder de 30/12/2026): da venda do achado no Mercado da Sucata Honesta, a 1 token para cada 3 créditos de valor, arredondado para baixo, da patrulha da FIR e de prêmios de missão, sem troca direta entre as moedas (`economia.md` §2.4). A folha de orçamento confere se estes preços são alcançáveis (`economia.md` §2.3).
+**De onde vem o token-rádio** (decisão do líder de 30/12/2026): da venda do achado no Mercado da Sucata Honesta, a 1 token para cada 3 créditos de valor, arredondado para baixo, da patrulha da FIR (3 tokens) e do prêmio de missão (13 tokens). As moedas não se trocam direto, a não ser com a Gargi, que vende 1 token por 5 cr e compra 1 token por 2 cr, até 13 tokens por dia (`economia.md` §2.4; decisões do líder de 30/12/2026, a testar). A folha de orçamento confere se estes preços são alcançáveis (`economia.md` §2.3).
 
-**Em aberto (GW-13):** a carta comum pirata tem preço só em crédito (§7.2), e o mercado negro só aceita token-rádio; o preço dela em token é decisão do líder.
+**Carta comum pirata:** 3 tokens no Fácil e no Médio, 2 no Difícil e no Hardcore, e a loja não a compra (§7.2; decisão do líder de 30/12/2026, a testar).
 
 **Moeda:** as cartas piratas, a taxa de bancada e o reparo do mercado negro são pagos em token-rádio, 1 token-rádio = 3 créditos (decisões do líder de 26/12/2026, 10:16 e 10:51). Os preços de crédito anteriores (craft 150 e 400 cr; compra pronta 233 e 610 cr) saem desta tabela.
 
@@ -399,4 +403,4 @@ Cobre `cartas-technomagik.md` §5.7 (o efeito `SigKill`, carta comum "Eco de Enc
 
 **Rodada 3, 2026-09-05: três propostas novas registradas (§9 gastos de standby/disparo das dez passivas, §10 craft e mercado negro da pirataria de ESPECIAL/SUPER, §11 bateria caseira), a revisão adversarial que auditou as três e achou nove defeitos (§12), e a decisão do líder de adiar todo o balanceamento numérico deste documento para depois de existir combate jogável para medir.** Os itens `D41`, `D42` e `D43` do `TODO.md` seguem bloqueados por essa decisão, apontando para cá. Nenhum número desta rodada, nem os das rodadas anteriores, vira canon nem é copiado para o jogo antes da medição. Próximo passo: nenhum, até existir combate jogável; quando existir, a calibração parte do dado medido, usando §1-§11 como hipótese de forma, nunca como valor pronto.
 
-**Última revisão:** 2026-12-30: de onde vem o token-rádio e o preço em token da comum pirata em aberto (§10), pela decisão do líder de 30/12/2026. Revisão anterior: 2026-12-26 (preços): §10 em token-rádio (cópia especial 55 e super 144; compra pronta 89 e 233; taxa de bancada 5; reparo 3), com 1 token-rádio = 3 créditos, pelas decisões do líder de 26/12/2026 (10:16, 10:51, 12:29 e 13:29); tabela provisória, a recalcular se preciso; §7.1 ancorado na pesquisa de 26/12/2026, sem mudança de valor. Revisão anterior: 2026-12-23: capacidade da bateria igual em todos os modos (§1a, §8.1, §11), recarga de base 8 cr (§1b, com o sink e o payback do §1a e do §7.1), carta especial a 5 de carga (§1a), a carta pirata em média mais cara que a original em qualquer modo e o desconto por modo como exceção declarada ao botão único da dificuldade (§7.2), pelas decisões do líder de 23/12/2026; derivação dos preços de mercado negro (§10, §12, achado 1); a nota do topo cobre também o §13; ponteiros do §12 realinhados; explicações da escada de contaminação, do payback e da vida da bateria corrigidas, sem mudar valor.
+**Última revisão:** 2026-12-30, 11:00: a comum pirata a 3 e 2 tokens, sem revenda na loja, com o desconto e a conta do vírus refeitos (§7.2, §7.3), e a patrulha, a missão e o câmbio da Gargi (§10), pelas decisões do líder de 30/12/2026. Revisão anterior: 2026-12-30: de onde vem o token-rádio e o preço em token da comum pirata em aberto (§10), pela decisão do líder de 30/12/2026. Revisão anterior: 2026-12-26 (preços): §10 em token-rádio (cópia especial 55 e super 144; compra pronta 89 e 233; taxa de bancada 5; reparo 3), com 1 token-rádio = 3 créditos, pelas decisões do líder de 26/12/2026 (10:16, 10:51, 12:29 e 13:29); tabela provisória, a recalcular se preciso; §7.1 ancorado na pesquisa de 26/12/2026, sem mudança de valor. Revisão anterior: 2026-12-23: capacidade da bateria igual em todos os modos (§1a, §8.1, §11), recarga de base 8 cr (§1b, com o sink e o payback do §1a e do §7.1), carta especial a 5 de carga (§1a), a carta pirata em média mais cara que a original em qualquer modo e o desconto por modo como exceção declarada ao botão único da dificuldade (§7.2), pelas decisões do líder de 23/12/2026; derivação dos preços de mercado negro (§10, §12, achado 1); a nota do topo cobre também o §13; ponteiros do §12 realinhados; explicações da escada de contaminação, do payback e da vida da bateria corrigidas, sem mudar valor.
