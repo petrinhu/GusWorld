@@ -123,7 +123,7 @@ A mistura fina (Hz exatos, camadas, mixagem) se fecha de ouvido (`docs/narrative
 
 ## 7. Ganchos mecânicos
 
-- **Puzzle, Sincronização da quarta engrenagem (Knowledge Bronze):** três engrenagens-mestre do altar giram em proporções recorrentes truncadas (1, 1, 2, 3, 5, 8). Mecanismo defeituoso na lateral da nave esconde quarta engrenagem desconectada. Player deve identificar próxima razão na sequência (13) e ajustar manualmente via interface diegética. Recompensa: Token-de-Continuidade + Diário entry sobre Pillar 2 em substrato analógico. Bento elogia em sintaxe formal: "vossa mercê leu o que estava na frente." Cauã, se presente: "é, fez conta. legal. dá pra ir agora?"
+- **Puzzle, Sincronização da quarta engrenagem (Knowledge Bronze):** três engrenagens-mestre do altar giram em proporções recorrentes truncadas (1, 1, 2, 3, 5, 8). Mecanismo defeituoso na lateral da nave esconde quarta engrenagem desconectada. Player deve ajustar a quarta engrenagem manualmente via interface diegética. **A solução é área cifrada:** `docs/_secret/dungeons/catedrais-quarta-engrenagem-solucao.md`. Recompensa: Token-de-Continuidade + Diário entry sobre Pillar 2 em substrato analógico. Bento elogia em sintaxe formal: "vossa mercê leu o que estava na frente." Cauã, se presente: "é, fez conta. legal. dá pra ir agora?"
 
 - **Puzzle, Cordas emaranhadas do campanário:** entre a nave e a base do campanário, um nó de treze cordas de sino, inquebráveis, bloqueia a passagem. Concepção completa (a pedra com a pista, a corda certa, a punição por erro) em `docs/design/dungeons/catedrais-cordas-emaranhadas.md`; cross-ref `docs/design/mundo-topologia.md` §4 item 10.
 

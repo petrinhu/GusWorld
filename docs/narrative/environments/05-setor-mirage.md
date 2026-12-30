@@ -190,7 +190,7 @@ Vendedora dos perfumes-memória.
 - **Revisita, telhados:** numa revisita ao Setor com a Iara na party, os óculos táticos do Gus captam sobre os telhados o clone holográfico de uma menina de nove anos ainda aceso; a Iara não comenta.
 - **Stealth ambient:** distrito tem patrulhas Cult contratadas + drones Sterling de baixa altitude. Gus pode atravessar sem combate usando **cifragem Iara** (token criptográfico + bool aliado). Falha em ato 2 = encontro forçado; sucesso = bypass + bonus Knowledge entry sobre rotas Cult.
 - **Hub social:** Praça do Olho Refratado funciona como hub menor durante ato 2; Gus volta entre arcos pra ouvir ambient mudar (NPCs comentam progresso da resistência artista, fofocas Cult, descontentamento crescente pós-festival sabotado).
-- **Salão do Tapete Perfeito** (Catacumbas do Cult, nível -1): câmara-armadilha com o piso mutilado e a prova por paridade de cor, decisão do líder 12/09/2026. Especificação completa: `docs/design/dungeons/mirage-piso-mutilado.md`.
+- **Salão do Tapete Perfeito** (Catacumbas do Cult, nível -1): câmara-armadilha com o piso mutilado, decisão do líder 12/09/2026. Especificação completa: `docs/design/dungeons/mirage-piso-mutilado.md`.
 
 ---
 

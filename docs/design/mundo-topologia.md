@@ -122,7 +122,7 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
 
 1. **Dutos — aparato (abertura):** laço curto nos níveis de cima dos Dutos, com a saída desembocando ao lado da entrada e a primeira luta a poucos passos do ponto de retomada; o pilar grande da Era 1, no quinto nível, fica para depois (decisões do líder de 23/12/2026); gimmick = roteamento de energia cooperativo (Gus lê o circuito, Cauã é a corrente), cadeia de 3 sub-circuitos; ensina o loop e apresenta a party. A câmara do Faraday (item 13) fecha esta dungeon no fim (decisão do líder de 26/12/2026, 14:04), e a entrada dela fica na Área faraday, área própria ligada aos Dutos (decisão do líder de 26/12/2026, 14:20). O 1º grande momento de gameplay.
 2. **Núcleo Metropolitano — subsolo do Edifício Vance (`D27`):** instalação de guarda esquecida sob a fundação do prédio; gimmick = selos formais (TechnoMagik camada 1) resolvidos por lógica/sequência, combate concentrado perto do fim; 8 espaços em trilha curta e linear e desvios opcionais com as 3 áreas secretas da exceção §4.1 (2 pendentes, D61) (triagem D66 de 22/12/2026, a ratificar); segunda entrada pelos Dutos Infernais, pela porta de três estados (§4 acima) — do lado dos Dutos, essa entrada É o laboratório FIR (ondas de guardas, terminais hackeáveis, payoff da Subestação 7 do arco do Cauã, que continua intacto); a porta se vê do lado dos Dutos desde o início, soterrada, e é o próprio Cauã quem a abre ao terminar aquele arco. A party sai da dungeon com o disco de ouro. Especificação completa: `docs/design/dungeons/subsolo-vance-disco-de-ouro.md`.
-3. **Setor Mirage — Festival:** labirinto-de-ilusões curto; gimmick = o scan distingue real × holográfico (parede/inimigo falso vs real); decifrar o padrão do Festival pra desligar a extração sensorial. Arco Iara. **Mecanismo de resolução de uma câmara-armadilha do Festival (decisão do líder, 12/09/2026): o piso mutilado** (ver nota abaixo). O gimmick de scan real×holográfico não é tocado por esta câmara: a saída verdadeira dela usa o mesmo verbo, só que sobre outra parede. **O Festival é também a Casa do Gambito** (`docs/design/mecanicas/puzzle-gambito.md`): o verbo prever patrulha, que o corredor dos Distritos Inferiores só ensaia, aqui se cobra por inteiro. Gancho de produção: se o tabuleiro dos Óculos passar a mostrar também patrulhas holográficas, separar a falsa da real é raciocínio do jogador, vira enigma do Festival e conta na coluna de enigmas dele (`docs/design/orcamento-de-conteudo.md`, seção 3, linha 3).
+3. **Setor Mirage — Festival:** labirinto-de-ilusões curto; gimmick = o scan distingue real × holográfico (parede/inimigo falso vs real); decifrar o padrão do Festival pra desligar a extração sensorial. Arco Iara. **Mecanismo de resolução de uma câmara-armadilha do Festival (decisão do líder, 12/09/2026): o piso mutilado** (ver nota abaixo). O gimmick de scan real×holográfico não é tocado por esta câmara. **O Festival é também a Casa do Gambito** (`docs/design/mecanicas/puzzle-gambito.md`): o verbo prever patrulha, que o corredor dos Distritos Inferiores só ensaia, aqui se cobra por inteiro. Gancho de produção: se o tabuleiro dos Óculos passar a mostrar também patrulhas holográficas, separar a falsa da real é raciocínio do jogador, vira enigma do Festival e conta na coluna de enigmas dele (`docs/design/orcamento-de-conteudo.md`, seção 3, linha 3).
 4. **Periferia (residencial) — labirinto de vielas:** o bairro apertado da Praça do Compilador; gimmick = becos/portões/escadas que reconfiguram a rota; refugiados Tesla/Zweistein nos cantos. **Mecanismo de resolução (decisão do líder, 12/09/2026): as Sete Pontes de Königsberg** (ver nota abaixo). O gimmick já existente é o próprio grafo que o puzzle resolve, não uma camada nova por cima dele.
 5. **Ferrovelhos (Periferia Industrial) — reduto do Dante (só batalhas):** arena em camadas de sucata (cobertura/armadilha), ondas até o núcleo; lar do Dante (tensão velada), FIR presente, e o mercado espontâneo dos economistas nos cantos. Momento no jogo (decisão do líder de 26/12/2026, 13:54): depois da traição, o grupo vai a este esconderijo e acha as provas do que o Dante fazia. O porquê não entra aqui, porque a ameaça à mãe só se revela na Caverna dos Perdidos (`docs/narrative/arco-principal.md`, Dante, terceira camada).
 6. **Zona do Silêncio #1 — puzzle acústico:** câmaras ressonantes; gimmick = som não se propaga (silêncio mecânico); o Gus usa vibração/UHF (Matriz Ortodôntica) pra "ver" o que não ouve; puzzle de ressonância. Lar da Linda. Momento no jogo (decisão do líder de 26/12/2026, 14:01): o jogador entra em busca de uma peça do rádio.
@@ -173,13 +173,13 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
 
 **Nota de resolução (o jardim, decisão do líder, 12/09/2026):**
 
-- **O padrão, em termos de jogo:** os canteiros da trilha da Selve Sombria formam uma grade viva: cada canteiro está vivo ou morto, e a cada rega a grade inteira se recalcula pelas mesmas regras de vizinhança, sempre as mesmas. Um arranjo específico de canteiros, plantado certo, avança pela grade sozinho a cada rega.
+- **O padrão, em termos de jogo:** os canteiros da trilha da Selve Sombria formam uma grade viva: cada canteiro está vivo ou morto, e a cada rega a grade inteira se recalcula pelas mesmas regras de vizinhança, sempre as mesmas. **A solução é área cifrada:** `docs/_secret/dungeons/selve-sombria-jardim-de-conway-solucao.md`.
 - **Por que esta dungeon, e não outra:** o gimmick da Selve Sombria já dizia, antes desta decisão, "flora matemática, plantas em sequência, abrir caminho lendo o padrão de crescimento" (item 9 acima). O jardim dá músculo mecânico a uma frase que o canon já escrevia sozinha.
 - **Como o jogo ensina antes de cobrar:** uma antecâmara pequena, sem risco de falha, treina a mesma leitura em escala reduzida antes de a câmara cheia cobrar em escala real.
 - **Grade e câmera:** o jardim vive todo no piso, em grade quadrada 2D, sem eixo de altura e sem câmera que gire (GW-26); cabe direto na perspectiva 3/4 top-down fixa do jogo.
 - **O que perde quem desiste:** a trilha é ramificada por nome; o jardim abre o ramal mais curto, quem não resolve segue pelo ramal mais longo, com mais fauna-bug, sem ficar trancado.
 - **Quem resolve é o jogador que segura o controle, não o personagem nem o jogo (decisão do líder, 12/09/2026, verbatim: "o jogador resolve, nao é pra ser automatico"), mesma trava das cordas emaranhadas e da espiral de Ulam.** O Gus não nomeia o arranjo nem conta vizinhas; nenhuma marcação de interface aponta o próximo passo ou destaca o canteiro certo; a passagem não cede por insistência nem por plantio exaustivo.
-- **O que o jogo confere:** só o acerto, os canteiros-alvo vivos por terem sido cruzados pelo arranjo certo, nunca o vocabulário.
+- **O que o jogo confere:** só o acerto, os canteiros-alvo vivos, nunca o vocabulário.
 - **Ao errar:** uma semente que seca não mata ninguém, não tira item e não escala castigo; o jogador limpa e replanta, mas replantar custa caminhar até reabastecer as sementes gastas, o mesmo padrão de custo de tempo e caminho das outras duas câmaras desta decisão.
 - **Frase-guarda:** qualquer solução em que o jogo aponte a resposta contradiz esta decisão.
 - **Âncora de lore, não encontro novo:** John Horton Conway não está no roster de análogos (`docs/design/roster-analogos/`); fica só como eco, mesmo tratamento que von Neumann recebe na nota acima.
@@ -225,40 +225,40 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
 **Nota de resolução (o piso mutilado, decisão do líder, 12/09/2026):**
 
 - **O padrão, em termos de jogo:** um salão do Festival (o Salão do Tapete Perfeito, Catacumbas do
-  Cult nível -1) tem um piso quadriculado oito por oito, tesselado em duas cores por arte, faltando
-  os dois cantos diagonalmente opostos. As peças rituais cobrem sempre duas casas adjacentes; por
-  desenho, nenhuma disposição cobre o piso por completo. O jogo nunca precisa simular a tentativa:
-  a impossibilidade é estrutural, não de sorte.
-- **Por que esta dungeon, e não outra:** o gimmick do Setor Mirage já é decifrar real de falso
-  (item 3 acima); o piso mutilado estende esse tema para dentro da própria matemática: um problema
-  que PARECE ter solução e não tem, a mesma ilusão que a dungeon já cobra do jogador em toda outra
-  parede e inimigo. A câmara não substitui o gimmick de scan: ela usa o mesmo verbo para revelar a
-  saída real, nunca para revelar a impossibilidade do piso.
-- **Como o jogo ensina antes de cobrar:** uma antecâmara pequena e sem risco de falha mostra um
-  tabuleiro quatro por quatro faltando dois cantos, num arranjo que o jogador consegue cobrir por
-  completo; a experiência de sucesso ali é o que arma a generalização errada que o salão principal
-  desarma.
+  Cult nível -1) tem um piso quadriculado oito por oito, tesselado em duas cores por arte,
+  faltando os dois cantos diagonalmente opostos. As peças rituais cobrem sempre duas casas
+  adjacentes. **A solução é área cifrada:**
+  `docs/_secret/dungeons/mirage-piso-mutilado-solucao.md`.
+- **Por que esta dungeon, e não outra:** o gimmick do
+  Setor Mirage já é decifrar real de falso (item 3
+  acima); o piso mutilado estende esse tema para dentro
+  da própria matemática. A câmara não substitui o gimmick
+  de scan.
+- **Como o jogo ensina antes de cobrar:** uma antecâmara pequena e
+  sem risco de falha mostra um tabuleiro quatro por quatro faltando
+  dois cantos, num arranjo que o jogador consegue cobrir por
+  completo.
 - **Grade e câmera:** o piso vive todo num único plano, em grade quadrada 2D, sem eixo de altura e
   sem câmera que gire (GW-26); cabe direto na perspectiva 3/4 top-down fixa do jogo.
-- **O que perde quem desiste (de cobrir o piso, não da dungeon):** nada. A saída real é um painel
-  holográfico de cenário numa das paredes do salão, que pisca por glitch desde o instante em que a
-  party entra, escaneável e atravessável a qualquer momento, sem depender de nenhuma tentativa
-  prévia no piso. Quem nunca toca nas peças rituais encontra a saída na mesma hora que encontraria
-  depois de uma hora tentando.
-- **Quem resolve é o jogador que segura o controle, não o personagem nem o jogo (decisão do líder,
-  12/09/2026, verbatim: "o jogador resolve, nao é pra ser automatico"), mesma trava das cordas
-  emaranhadas, da espiral de Ulam, do jardim de Conway e das Sete Pontes de Königsberg.** O Gus não
-  entrega o motivo da impossibilidade nem diz que o piso é impossível; o scan não emite veredito
-  sobre a cobertura (só distingue real de holográfico, e o piso é real); nenhuma marcação de
-  interface conta casas, colore por fora, recusa a peça errada antes do encaixe ou aponta o painel
-  da saída; e nada cede por insistência, porque aqui insistir sem nunca reconsiderar é literalmente
-  a armadilha.
-- **O que o jogo confere:** só o acerto, a party do outro lado do painel, nunca o vocabulário. Quem
-  para de tentar por sentir que "isso nunca vai fechar" chega ao mesmo lugar que quem provou a
-  impossibilidade por conta própria antes de desistir.
-- **Ao errar (aqui, "errar" é continuar tentando):** mover uma peça que não fecha o quebra-cabeça
-  simplesmente falha em encaixar, sem dano, sem perda de item, sem teleporte, sem qualquer escalada
-  de castigo entre uma tentativa e a próxima; o único custo de insistir é o tempo do próprio
+- **O que perde quem desiste (de cobrir o piso, não da dungeon):**
+  nada. A saída não depende de nenhuma tentativa prévia no piso, e o
+  mecanismo dela é área cifrada. Quem nunca toca nas peças rituais
+  encontra a saída na mesma hora que encontraria depois de uma hora
+  tentando.
+- **Quem resolve é o jogador que segura o controle, não o personagem nem o jogo
+  (decisão do líder, 12/09/2026, verbatim: "o jogador resolve, nao é pra ser
+  automatico"), mesma trava das cordas emaranhadas, da espiral de Ulam, do jardim
+  de Conway e das Sete Pontes de Königsberg.** O Gus não entrega a conclusão; o
+  scan não emite veredito sobre a cobertura (só distingue real de holográfico, e
+  o piso é real); nenhuma marcação de interface conta casas, colore por fora,
+  recusa a peça errada antes do encaixe ou aponta a saída; e nada cede por
+  insistência.
+- **O que o jogo confere:** só o acerto, a
+  party do outro lado, nunca o
+  vocabulário.
+- **Ao errar:** mover uma peça que não fecha o quebra-cabeça simplesmente falha em
+  encaixar, sem dano, sem perda de item, sem teleporte, sem qualquer escalada de castigo
+  entre uma tentativa e a próxima; o único custo de insistir é o tempo do próprio
   jogador.
 - **Frase-guarda:** qualquer solução em que o jogo aponte a resposta contradiz esta decisão.
 - **Âncora de lore, não encontro novo:** o Salão do Tapete Perfeito ecoa a Wound e a Belief já
@@ -269,8 +269,8 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
   Teatro Holográfico Maior (`docs/narrative/environments/05-setor-mirage.md` §2.2). Isto não cria
   personagem novo, não acrescenta hierofante nomeado ao elenco já fechado daquele documento, e não
   toca o molde dos 20 mestres do Codex (§4.2).
-- **Especificação completa (o tabuleiro, a antecâmara, a armadilha honesta e a prova matemática
-  real):** `docs/design/dungeons/mirage-piso-mutilado.md`.
+- **Especificação completa (o tabuleiro e a antecâmara; a solução é área
+  cifrada):** `docs/design/dungeons/mirage-piso-mutilado.md`.
 
 ## 4.1 Áreas secretas dentro das dungeons — por tipo (decisão do líder, 31/08/2026)
 
