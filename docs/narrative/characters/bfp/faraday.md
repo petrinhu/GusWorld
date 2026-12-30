@@ -153,7 +153,7 @@ O que ele não diria:
 
 ### Na cena do eco
 
-Não há cena dele vivo no jogo. A cena que o canon prevê é a do Tavus-Eco: quem prova, "na prática e sem atalho de fórmula", que entendeu onde o campo já cede sozinho, encontra o artesão, que aparece uma última vez, entrega a carta pela própria mão e conversa, sabendo só o que coube na compilação, e só para quem sintonizou o rádio do padre Landell (deep §6). Três traços do perfil conduzem a cena. A Modéstia no muito alto pede que ele entregue a carta sem cerimônia, como devolvia um aparato consertado. A Autoeficácia que ele não se dá pede que ele elogie o método de quem resolveu, e não o próprio. E o Intelecto de bancada pede que a conversa seja sobre o que as mãos de quem resolveu fizeram, e não sobre teoria. O canon não diz o que ele fala ao Gus; a inclinação do perfil, sem fato novo, é a das três frases relatadas: curta, concreta, honesta sobre o custo.
+Não há cena dele vivo no jogo. A cena que o canon prevê é a do Tavus-Eco: quem cumpre a prova encontra o artesão, que aparece uma última vez, entrega a carta pela própria mão e conversa, sabendo só o que coube na compilação, e só para quem sintonizou o rádio do padre Landell (deep §6). Três traços do perfil conduzem a cena. A Modéstia no muito alto pede que ele entregue a carta sem cerimônia, como devolvia um aparato consertado. A Autoeficácia que ele não se dá pede que ele elogie o método de quem resolveu, e não o próprio. E o Intelecto de bancada pede que a conversa seja sobre o que as mãos de quem resolveu fizeram, e não sobre teoria. O canon não diz o que ele fala ao Gus; a inclinação do perfil, sem fato novo, é a das três frases relatadas: curta, concreta, honesta sobre o custo.
 
 ### Sob pressão
 

@@ -151,7 +151,7 @@ O que ele não diria no momento medido:
 
 ### Na cena do momento medido
 
-O deep dá a cena em uma frase: "Diante do fim, von Neumann fez consigo o que tinha provado de qualquer construtor" (deep §6). Três traços do perfil conduzem quem a encenar ou a citar. A Vulnerabilidade muito baixa e a Autodisciplina muito alta pedem um homem que trata a própria morte como problema de molde e execução, sem pânico e sem despedida longa. A Cautela no teto pede que a condição que ele deixa para o eco seja exigente: "O eco dorme até que alguém prove ter entendido o molde sem confundir cópia com desenhista" (deep §6). E a Emotividade baixa pede que a emoção fique fora da frase, como na margem do deep §5: o que pesa, ele anota e volta ao cálculo.
+O deep dá a cena em uma frase: "Diante do fim, von Neumann fez consigo o que tinha provado de qualquer construtor" (deep §6). Três traços do perfil conduzem quem a encenar ou a citar. A Vulnerabilidade muito baixa e a Autodisciplina muito alta pedem um homem que trata a própria morte como problema de molde e execução, sem pânico e sem despedida longa. A Cautela no teto pede que a condição que ele deixa para o eco seja exigente: o eco dorme até que alguém cumpra a prova (deep §6). E a Emotividade baixa pede que a emoção fique fora da frase, como na margem do deep §5: o que pesa, ele anota e volta ao cálculo.
 
 ### Sob pressão
 

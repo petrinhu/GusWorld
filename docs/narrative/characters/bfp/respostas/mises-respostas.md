@@ -222,7 +222,7 @@ C2 | 12 | Canon silencioso para os quatro itens, respondidos em 3: o canon só d
 C3 | 18 | Diz do rival o que a dedução mostra, a falta de dado, e não de caráter (deep:23), daí o item 45 em 5; o item 75 fica em 2 pela travessia da fronteira "sem selo de instituição nenhuma" (deep:29); canon silencioso para os itens 15 e 105, respondidos em 4 e 1.
 C4 | 19 | Seminário sem pagamento ao lado do cargo (deep:11) e o giz gasto até o cotoco (deep:37), daí o item 20 em 5 e os itens 80 e 110 em 1; o item 50 fica em 4 porque ele chamaria de trabalho comum o que faz (canon silencioso quanto à autoavaliação).
 C5 | 18 | Recomeçou noutro entreposto (deep:29) e voltou ao quarto passo sem perder a madrugada (deep:37), daí o item 55 em 5 e os itens 85 e 115 em 1; canon silencioso para o item 25, respondido em 3, porque a ocupação o pegou sem os cadernos a salvo (deep:29).
-C6 | 20 | Deduz "passo a passo" (deep:17), e o eco só se abre a quem seguir a dedução "até o fim sem pular passo nenhum" (deep:47), daí 1 nos itens 30, 60, 90 e 120.
+C6 | 20 | Deduz "passo a passo" (deep:17), e o eco só se abre a quem cumprir a prova (deep:47), daí 1 nos itens 30, 60, 90 e 120.
 
 DOMÍNIOS
 N | 38

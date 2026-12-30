@@ -153,7 +153,7 @@ O que ele não diria no momento medido:
 
 ### Na cena do Tavus-Eco
 
-A party fere a corda na razão certa, e Pythagoras "aparece uma última vez, confirma a razão em voz própria e entrega a carta pela própria mão"; sem o rádio do padre Landell sintonizado, "a corda vibra, mas ninguém do outro lado escuta" (deep §6; `CHARS.md` §8d). Três traços do perfil conduzem a cena. A Cautela e a Autodisciplina no muito alto pedem que ele confirme a razão antes de qualquer outra coisa, como quem confere o resultado antes de confiar nele. A Assertividade do comportamento pede que ele conduza a cena sem dar ordem: quem chega ouve primeiro. E a Modéstia que desce entre as leituras pede que ele fale da corda, e não de si, mas que seja dele a mão que entrega. O canon não diz o que ele fala ao Gus nem à party; a inclinação do perfil, sem fato novo, é a frase curta sobre a razão que qualquer corda repete.
+A party cumpre a prova, e Pythagoras "aparece uma última vez, confirma a razão em voz própria e entrega a carta pela própria mão"; sem o rádio do padre Landell sintonizado, "a corda vibra, mas ninguém do outro lado escuta" (deep §6; `CHARS.md` §8d). Três traços do perfil conduzem a cena. A Cautela e a Autodisciplina no muito alto pedem que ele confirme a razão antes de qualquer outra coisa, como quem confere o resultado antes de confiar nele. A Assertividade do comportamento pede que ele conduza a cena sem dar ordem: quem chega ouve primeiro. E a Modéstia que desce entre as leituras pede que ele fale da corda, e não de si, mas que seja dele a mão que entrega. O canon não diz o que ele fala ao Gus nem à party; a inclinação do perfil, sem fato novo, é a frase curta sobre a razão que qualquer corda repete.
 
 ### Sob pressão
 

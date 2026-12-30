@@ -153,7 +153,7 @@ O que ele não diria:
 
 ### Na cena do encontro
 
-A cena é do eco, e não dele, e segue o molde de cinco beats do technomagik: ativação, aparição, lição, entrega e dissipação. Na Era 1 o instrumento que "roda" é a própria roda de memória, girada na combinação certa (deep §6). Três traços do perfil conduzem a parte que cabe a ele. A Assertividade alta pede que ele cante a nota antes de explicar qualquer coisa, como quem prega (deep §6). O Intelecto e o Gosto pela variedade pedem que a lição mostre o método, a roda girada em combinação que ninguém pediu. E a Modéstia baixa pede que a entrega da carta venha com a segurança de quem "ainda canta como quem jura" (deep §6), sem pedir que acreditem nele. O canon não diz como ele trata o Gus nem o resto da party; a inclinação do perfil, sem fato novo, é a do pregador que fala a quem aparecer.
+A cena é do eco, e não dele, e segue o molde de cinco beats do technomagik: ativação, aparição, lição, entrega e dissipação. Na Era 1 o instrumento que "roda" é a própria roda de memória (deep §6). Três traços do perfil conduzem a parte que cabe a ele. A Assertividade alta pede que ele cante a nota antes de explicar qualquer coisa, como quem prega (deep §6). O Intelecto e o Gosto pela variedade pedem que a lição mostre o método. E a Modéstia baixa pede que a entrega da carta venha com a segurança de quem "ainda canta como quem jura" (deep §6), sem pedir que acreditem nele. O canon não diz como ele trata o Gus nem o resto da party; a inclinação do perfil, sem fato novo, é a do pregador que fala a quem aparecer.
 
 ### Sob pressão
 
