@@ -31,8 +31,8 @@ próprio pé: cada passo do jogador na câmara ecoa cheio contra o piso maciço,
 daquela seção específica, o eco muda de timbre, mais oco, já alguns passos antes de pisar nela,
 perceptível prestando atenção ao próprio corpo e ao próprio ouvido, não à tela.
 
-**Como se entra:** seguir a mudança de timbre do eco dos próprios passos até a seção que soa oca,
-e então forçar o peso ali.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-13-area-faraday-solucao.md`.
 
 **O que guarda:** categoria: material de crafting ligado a EM/Faraday. Conteúdo exato: produção.
 
@@ -47,8 +47,8 @@ legível na câmara inteira é uma marca gravada manualmente a talho num painel 
 ausência total de informação digital torna essa única marca física impossível de ignorar, por
 contraste absoluto.
 
-**Como se entra:** seguir/tocar a marca gravada, que indica (por desenho, não por texto) o ponto
-certo de um painel destrancável.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-13-area-faraday-solucao.md`.
 
 **O que guarda:** categoria: item-chave secundário ou lore sobre quem construiu a câmara.
 Conteúdo exato: produção.
@@ -59,25 +59,24 @@ na mão. A blindagem protege o segredo até de quem a construiu.
 
 ## Área secreta C: A regra que não se aplica duas vezes
 
-**Pista:** o puzzle principal da câmara ensina uma "regra de leitura" própria do espaço (a lógica
-geométrica que resolve a fechadura/porta principal). Depois de resolvido, aplicar essa MESMA
-regra numa parede lateral, ainda não testada, revela que ela não se encaixa: uma exceção à regra
-que só é perceptível depois de já ter aprendido a regra.
+**Pista:** o puzzle principal da câmara ensina uma "regra
+de leitura" própria do espaço (a lógica geométrica que
+resolve a fechadura/porta principal). O resto da pista é
+área cifrada, no arquivo indicado abaixo.
 
-Vale aqui a mesma trava do puzzle principal (`mundo-topologia.md` §4, nota "a espiral de Ulam"):
-quem resolve é o jogador, sem anúncio do personagem, sem marcação de interface, e sem a exceção
-cedendo por insistência — o jogo confere só o acerto ao reaplicar a regra na parede lateral, nunca
-se o jogador sabe explicar por que ela falha ali.
+Vale aqui a mesma trava do puzzle principal (`mundo-topologia.md` §4,
+nota "a espiral de Ulam"): quem resolve é o jogador, sem anúncio do
+personagem, sem marcação de interface e sem ceder por insistência; o
+jogo confere só o acerto, nunca se o jogador sabe explicar o porquê.
 
-**Como se entra:** reaplicar a lógica do puzzle principal, já resolvido, a uma segunda superfície
-da câmara, e notar que ali ela falha; o próprio fracasso é a pista.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-13-area-faraday-solucao.md`.
 
 **O que guarda:** categoria: a recompensa mais rara das 3 (meta-secreto, exige ter terminado o
 puzzle principal primeiro), possivelmente ligada ao item-chave central da dungeon. Conteúdo
 exato: produção.
 
-**O que conta:** fecha o tema da câmara: nem toda regra vale duas vezes, e a única forma de
-descobrir isso é confiar no raciocínio próprio até o ponto de testá-lo contra o espaço de novo,
+**O que conta:** fecha o tema da câmara,
 sem apoio de tecnologia nenhuma.
 
 **Última revisão:** 26/12/2026, 15:11: a fala do Faraday na entrega, aprovada (decisão do líder de 26/12/2026, 15:09), e a entrada livre da Área faraday, com a carta da gaiola só para o lugar secreto da área, numa volta depois (decisão do líder de 26/12/2026, 15:11). Revisão anterior: 26/12/2026, 14:20: a Área faraday segue área própria, a entrada da primeira dungeon, ligada aos Dutos, e esta câmara fecha essa dungeon (decisões do líder de 26/12/2026, 14:04 e 14:20). Revisão anterior: 26/12/2026: fundida no fim da primeira dungeon, a dos Dutos, obrigatória (decisão do líder de 26/12/2026, 14:04); sai a vaga a decidir na contagem de 21, que fecha com o Novo Jogo+.

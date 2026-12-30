@@ -25,8 +25,8 @@ paredes usadas como cenário de fundo holográfico.
 um glitch visual sutil, presente mesmo sem o scan ativo, que nenhuma outra parede do corredor
 tem.
 
-**Como se entra:** escanear a parede exatamente durante o instante do glitch (não antes, não
-depois) revela que ela é holograma, não concreto: atravessável.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-03-mirage-festival-solucao.md`.
 
 **O que guarda:** categoria: material de crafting holo-tech. Conteúdo exato: produção.
 
@@ -43,8 +43,8 @@ Catacumbas Cult (nível -1).
 vem de um lugar levemente diferente de onde o reflexo mostra o personagem, uma dissonância
 audiovisual perceptível parando e ouvindo.
 
-**Como se entra:** seguir o eco, não o reflexo: andar na direção de onde o som realmente vem
-revela uma passagem lateral que o espelho escondia.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-03-mirage-festival-solucao.md`.
 
 **O que guarda:** categoria: item ligado à trilha de Iara/Cult (lore), sem descer além do nível
 -1 já canônico. Conteúdo exato: produção.
@@ -61,12 +61,12 @@ sem que ninguém precise dizer isso em voz alta.
 específica do ciclo, e só nela, um vão no chão fica visível por baixo do padrão de luz, visível
 só para quem observa o ciclo inteiro sem se mexer, não para quem passa correndo.
 
-**Como se entra:** esperar o ciclo completo (paciência/leitura, não ação), depois atravessar no
-instante certo.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-03-mirage-festival-solucao.md`.
 
 **O que guarda:** categoria: recompensa cosmética/lore ligada ao próprio Caleidoscópio. Conteúdo
 exato: produção.
 
-**O que conta:** ensina, na prática, que nem todo puzzle do Mirage se resolve com o scan ligado:
-às vezes a resposta certa é parar de agir e só observar o padrão, contraste que prepara o jogador
-para desafios de leitura pura mais adiante no jogo (ex.: Zona do Silêncio, Orla Recursiva).
+**O que conta:** prepara o jogador para
+desafios de leitura pura mais adiante no jogo
+(ex.: Zona do Silêncio, Orla Recursiva).

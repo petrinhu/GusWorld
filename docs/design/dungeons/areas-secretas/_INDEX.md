@@ -11,7 +11,7 @@
 > deferido, porque a engine de mapa não existe. O que ela entrega é o mesmo nível de detalhe que
 > `mundo-topologia.md` §4 já usa para as 13 dungeons principais, das 21 ("só conceito": tema + gimmick +
 > forma); aqui, aplicado a cada área secreta: a **pista** que a torna encontrável, o **verbo**
-> que abre ela, a **categoria** de recompensa (não o item exato) e o **beat** de storytelling
+> que abre ela (área cifrada: `docs/_secret/dungeons/areas-secretas-*-solucao.md`), a **categoria** de recompensa (não o item exato) e o **beat** de storytelling
 > ambiental que ela carrega. Quando a engine de mapa e o `level-designer` de produção chegarem à
 > fase de layout fino, este documento é o ponto de partida, não o substituto dele.
 >

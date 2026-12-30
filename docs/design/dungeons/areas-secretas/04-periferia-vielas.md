@@ -22,8 +22,8 @@ toda parede".
 **Pista:** todas as grades de bueiro da viela têm a mesma orientação de barras; uma, num beco sem
 saída aparente, está girada 90° em relação a todas as outras.
 
-**Como se entra:** notar a diferença de orientação (não a existência da grade, que é comum) e
-levantá-la.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-04-periferia-vielas-solucao.md`.
 
 **O que guarda:** categoria: atalho interno da própria dungeon, ligando dois ramos distantes do
 labirinto (não um atalho de mundo, só desta dungeon) + material de crafting. Conteúdo exato:
@@ -37,9 +37,8 @@ mão humana recente, não de acidente.
 **Pista:** um varal de roupas entre dois prédios está esticado ao ponto de balançar quase reto,
 mais tenso do que qualquer outro varal do bairro, afordância honesta de que aguenta peso.
 
-**Como se entra:** atravessar o varal andando; mecanicamente é um trecho de piso comum, percorrido
-com a locomoção de sempre (sem pulo, sem estado novo), na mesma grade e no mesmo plano de jogo de
-sempre — só que texturizado como corda esticada, ligação entre dois pontos que a rua não conecta.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-04-periferia-vielas-solucao.md`.
 
 **O que guarda:** categoria: célula de leitura espacial. A célula alcançada é um vão interno do
 quarteirão, cercado de prédios e sem entrada pela rua (só o varal liga as duas bordas). Geometricamente,
@@ -62,8 +61,8 @@ alcança.
 **Pista:** uma porta lateral tem um grafite discreto, um sigilo simples, que repete um símbolo já
 visto numa barraca de Tesla ou Zweistein na Praça: a única porta do labirinto marcada assim.
 
-**Como se entra:** reconhecer o símbolo repetido (não decifrá-lo, só notar que se repete) e
-bater/abrir naquela porta específica.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-04-periferia-vielas-solucao.md`.
 
 **O que guarda:** categoria: fragmento de lore dos refugiados cooperativos, recurso. Conteúdo
 exato: produção.
@@ -77,7 +76,7 @@ paralela à fala.
 **Pista:** uma pilha de caixas empilhadas contra uma parede tem um som de "oco" perceptível ao se
 aproximar, diferente do som surdo das outras pilhas do mesmo tipo na mesma rua.
 
-**Como se entra:** empurrar a pilha específica (a que soa oca), revelando um vão de rastejar.
+**Como se entra:** área cifrada, em `docs/_secret/dungeons/areas-secretas-04-periferia-vielas-solucao.md`.
 
 **O que guarda:** categoria: recurso, pequeno cache. Conteúdo exato: produção.
 
@@ -89,8 +88,8 @@ vida na Periferia, sem precisar de um NPC pra dizer isso.
 **Pista:** de um ponto central do labirinto, a Praça do Compilador, uma escada de incêndio
 distante é visível, mas nenhum caminho até ali parece existir a partir de onde o jogador está.
 
-**Como se entra:** clássico beat de labirinto: ver antes de poder alcançar; o jogador precisa
-guardar a imagem e voltar até ela depois de mapear o resto do labirinto por outra rota.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-04-periferia-vielas-solucao.md`.
 
 **O que guarda:** categoria: a maior recompensa das 5 (posição de fechamento do conjunto),
 crafting raro ou trecho de lore mais denso. Conteúdo exato: produção.

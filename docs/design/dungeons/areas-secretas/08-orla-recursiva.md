@@ -22,13 +22,13 @@ arbitrário.
 **Pista:** uma sala reproduz, em escala reduzida, o mesmo arranjo de destroços de uma sala vista
 3 salas antes: não é coincidência, é o padrão auto-similar da própria Orla se repetindo.
 
-**Como se entra:** reconhecer a repetição e procurar, na sala pequena, a MESMA posição relativa
-onde uma porta secreta já foi encontrada na sala grande.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-08-orla-recursiva-solucao.md`.
 
 **O que guarda:** categoria: crafting/lore fractal. Conteúdo exato: produção.
 
-**O que conta:** o jogador aprende a usar o próprio padrão do labirinto como mapa: achar uma
-coisa uma vez ensina onde procurar a próxima.
+**O que conta:** o jogador aprende a
+usar o próprio padrão do labirinto.
 
 ## Área secreta B: O corte reto no Rio Verdor
 
@@ -36,7 +36,7 @@ coisa uma vez ensina onde procurar a próxima.
 perfeitamente reto, artificial, quebrando a irregularidade natural do resto do curso, destoando
 por ser geometricamente simples num lugar geometricamente complexo.
 
-**Como se entra:** seguir o corte reto até a origem dele.
+**Como se entra:** área cifrada, em `docs/_secret/dungeons/areas-secretas-08-orla-recursiva-solucao.md`.
 
 **O que guarda:** categoria: um item de catalogação (frasco/caderno de campo) ligado à
 Anhuera Vanderbist, já canônica como catalogadora da região. Conteúdo exato: produção.
@@ -49,8 +49,8 @@ impor uma reta sobre um rio que se recusa a ter uma, coerente com o tema Pillar 
 **Pista:** o Rio Vesperal é o espelho fractal do Verdor (estrutura idêntica, invertida); em um
 ponto específico, o espelhamento falha: algo existe de um lado e não tem par do outro.
 
-**Como se entra:** notar a assimetria onde deveria haver simetria perfeita, e investigar o lado
-que "sobra".
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-08-orla-recursiva-solucao.md`.
 
 **O que guarda:** categoria: recurso raro/lore. Conteúdo exato: produção.
 
@@ -71,19 +71,18 @@ vista de cima e sem sistema novo; e os ícones de nó revelados no HUD, um a um,
 caem na mesma disposição de ramificação já vista no trecho percorrido até ali: a Orla se
 repetindo em escala maior, à frente e não atrás.
 
-**Como se entra:** reconhecer, na própria grade, o ponto onde a dobra aproxima o caminho andado
-do braço ainda não percorrido, e ler nos ícones revelados a disposição de ramificação repetida
-pra prever o caminho antes de andá-lo, coerente com o verbo da dungeon (ler a regra recursiva
-antes de se perder nela). Se a revelação dos nós no HUD conta como mapa, e some com o mini-mapa
-quando o sinal da dungeon está ligado (`save-por-local.md` §1.2): em aberto, aguarda o líder.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-08-orla-recursiva-solucao.md`.
+Se a revelação dos nós no HUD conta como mapa, e some
+com o mini-mapa quando o sinal da dungeon está ligado
+(`save-por-local.md` §1.2): em aberto, aguarda o líder.
 
 **O que guarda:** categoria: a maior recompensa das 5 (fecha o conjunto), crafting raro/lore
 denso. Conteúdo exato: produção.
 
-**O que conta:** o jogador não vê só "o que já andou": usa o padrão que já aprendeu pra
-reconhecer, à distância, uma parte do labirinto que ainda não pisou. O clímax de aprendizagem da
-dungeon deixa de ser nostalgia (ver de novo o que já foi visto) e vira previsão (usar o
-aprendido pra navegar o que falta), fechando o arco com a recompensa maior.
+**O que conta:** é o clímax de
+aprendizagem da dungeon, fechando o arco
+com a recompensa maior.
 
 ## Área secreta E: O redemoinho do Lentíssimo
 
@@ -91,10 +90,8 @@ aprendido pra navegar o que falta), fechando o arco com a recompensa maior.
 destroços girando em vez de sendo levados adiante, algo está preso ali, contra a física normal
 do rio.
 
-**Como se entra:** entrar no redemoinho e andar
-contra a corrente fraca até o centro dele (o leito ali é raso o bastante para atravessar a pé;
-sente-se a correnteza contra as pernas, mas é só textura de ambientação: o jogo não tem
-mecânica de terreno que retarde o passo, e o avanço é normal).
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-08-orla-recursiva-solucao.md`.
 
 **O que guarda:** categoria: item preso na correnteza (lore ou material). Conteúdo exato:
 produção.

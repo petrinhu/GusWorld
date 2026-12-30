@@ -23,13 +23,13 @@ alvenaria mais nova), coerente com o peso 3 de puzzle puro.
 sino específico toca sistematicamente um instante fora do compasso, sempre no mesmo ponto do
 ciclo, perceptível de ouvido, não só de olho, para quem já aprendeu a ouvir o resto do padrão.
 
-**Como se entra:** corrigir DELIBERADAMENTE aquele sino (sincronizá-lo, e não os outros na ordem
-"errada" que o puzzle principal talvez ignore) abre uma capela lateral.
+**Como se entra:** área cifrada, em `docs/_secret/dungeons/areas-secretas-10-catedrais-liturgico-solucao.md`.
+Resolvido, abre uma capela lateral.
 
 **O que guarda:** categoria: item/crafting mecânico-litúrgico. Conteúdo exato: produção.
 
-**O que conta:** ensina que nem todo desvio do padrão é erro do jogo: às vezes é a única nota
-que precisa de atenção deliberada, contra o instinto de "ignorar o que já funciona".
+**O que conta:** ensina que nem todo
+desvio do padrão é erro do jogo.
 
 ## Área secreta B: O mosaico que não fecha a conta
 
@@ -38,9 +38,9 @@ que precisa de atenção deliberada, contra o instinto de "ignorar o que já fun
 **Pista:** o piso tesselado do pátio (padrão geométrico repetido) tem uma seção que não fecha a
 conta do resto do desenho, um encaixe visivelmente errado numa mosaico normalmente perfeito.
 
-**Como se entra:** pressionar/girar a peça que não fecha revela, sob o piso, a entrada de uma
-capela lateral: ali esperam a bancada de vidro estilhaçado e os oito torniquetes de corda da
-rosácea, sob os pés de quem passa desde antes de a área existir para o jogador.
+**Como se entra:** área cifrada, em `docs/_secret/dungeons/areas-secretas-10-catedrais-liturgico-solucao.md`.
+Sob o piso fica a entrada de uma capela lateral: ali esperam a bancada de vidro estilhaçado e os oito
+torniquetes de corda da rosácea, sob os pés de quem passa desde antes de a área existir para o jogador.
 
 **O enigma:** o vitral das quatro cores. A peça de piso que não fecha a conta é só a pista que
 leva até a rosácea; o enigma que a party resolve dentro da capela é o vitral em si, concepção
@@ -62,7 +62,7 @@ fechar até alguém ler a fronteira com cuidado.
 **Pista:** uma escada do campanário termina numa parede visivelmente construída com pedra mais
 nova e menos desgastada que o resto da estrutura, sinal óbvio de "alguém tapou isso depois".
 
-**Como se entra:** quebrar/remover a alvenaria recente.
+**Como se entra:** área cifrada, em `docs/_secret/dungeons/areas-secretas-10-catedrais-liturgico-solucao.md`.
 
 **O que guarda:** categoria: item/lore guardado deliberadamente fora de vista pela própria Ordem.
 Conteúdo exato: produção.

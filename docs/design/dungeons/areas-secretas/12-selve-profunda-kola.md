@@ -31,9 +31,8 @@ ponto em que o calor torna a descida impossível.
 do que o resto do ambiente extremo, uma anomalia térmica perceptível mesmo sem instrumento,
 destoando do calor crescente que o resto do beat já estabelece.
 
-**Como se entra:** desviar para o túnel frio (opcional, sem risco adicional de queimadura, dado
-que a temperatura ali é MENOR que a do poço principal) antes de a party precisar recuar por falta
-de equipamento.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-12-selve-profunda-kola-solucao.md`.
 
 **O que guarda:** categoria: equipamento de sondagem/mineração mais antigo que a expedição da
 party, reforçando a grounding real já estabelecida no documento hub (secão 2: a geografia da Kola
@@ -56,8 +55,8 @@ para uma fresta que deixa passar um fio de luz mais forte do que o resto do corr
 longe, ANTES de qualquer decisão de lutar, sugerindo que há espaço aberto atrás dele que a
 própria postura do inimigo esconde.
 
-**Como se entra:** evitar o combate opcional daquele ponto específico (furtividade ou rota
-alternativa), revelando por inteiro a passagem que a fresta de luz já indicava.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-12-selve-profunda-kola-solucao.md`.
 
 **O que guarda:** categoria: um fragmento de disco, do mesmo formato do disco de ouro e da
 fechadura em forma de LP (beat 3-7), mas quebrado e sem uso, um objeto curioso, não uma segunda

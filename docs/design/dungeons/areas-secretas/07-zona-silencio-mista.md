@@ -35,9 +35,8 @@ valor, uma lição de leitura de encontro que serve o jogador pelo resto do jogo
 força bruta, mas racha visivelmente mais a cada vibração forte próxima (efeito colateral de
 combate abafado nas redondezas).
 
-**Como se entra:** provocar um combate próximo da porta (atrair inimigos reativos à vibração) até
-o barulho da luta a sacudir o suficiente para abrir: combina o mecanismo acústico com o mecanismo
-de combate no mesmo gesto, o "mista" da dungeon expresso na própria chave da área secreta.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-07-zona-silencio-mista-solucao.md`.
 
 **O que guarda:** categoria: pequeno puzzle acústico interno + recompensa de resolução (crafting
 ou lore leve). Conteúdo exato: produção.

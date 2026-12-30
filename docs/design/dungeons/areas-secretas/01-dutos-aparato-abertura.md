@@ -32,9 +32,8 @@ de energia ativa dos outros três (que só zumbem quando roteados). Ele está se
 precisa estar para o jogador terminar o puzzle principal: o próprio silêncio dele em relação ao
 puzzle é o convite.
 
-**Como se entra:** seguir o cano (não rotear energia nele; ele já está "vivo" por conta própria)
-até o ponto em que ele mergulha numa parede que, ao contrário das outras, tem uma superfície
-raspada e desgastada de mão, não lisa como o resto do concreto dos Dutos.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-01-dutos-aparato-abertura-solucao.md`.
 
 **O que guarda:** categoria: um fragmento de lore da Era 1, a pista de que existe um pilar maior
 lá embaixo, o "Pilar Era 1" do quinto nível (decisão do líder de 23/12/2026), e um recurso barato (sucata/carga de bateria avulsa), coerente com
@@ -55,7 +54,7 @@ camadas mais velhas do que a crise atual.
 
 **Pista:** perto dessa parede, a chama de uma vela acesa se deita sempre para o mesmo lado, e a fuligem dela corre para a fresta. Sem chama, o ar não se vê, e nada na parede a separa das outras. O sinal é de forma e de movimento, na tela, sem som e sem depender de cor (`_INDEX.md`, "A régua aplicada").
 
-**Como se entra:** seguir para onde a chama se deita até a fresta. A placa de concreto por onde o ar passa está solta e cede ao empurrão; as outras não cedem.
+**Como se entra:** área cifrada, em `docs/_secret/dungeons/areas-secretas-01-dutos-aparato-abertura-solucao.md`.
 
 **O que guarda:** categoria: uma bateria reserva, item que o líder já pôs entre as saídas de quem fica sem bateria (`save-por-local.md` §2.3), e que devolve a luz aos aparelhos na volta, e um recurso barato, como o da área A. Conteúdo exato: produção.
 

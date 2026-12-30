@@ -28,7 +28,7 @@ física (uma placa fora de ordem).
 leitura); um broto lateral, fora da rota, cresce numa proporção que quebra a fórmula esperada,
 um "erro" visível de quem já aprendeu a ler o padrão certo.
 
-**Como se entra:** seguir o broto anômalo até a raiz dele, revelando uma toca de fauna-bug.
+**Como se entra:** área cifrada, em `docs/_secret/dungeons/areas-secretas-09-selve-sombria-solucao.md`.
 
 **O que guarda:** categoria: material de crafting bio, coerente com o tema de bio-hacking de
 Jaci. Conteúdo exato: produção.
@@ -43,8 +43,8 @@ superfície matemática dela.
 virada ao contrário (de costas), quebra visível na sequência de um padrão físico simples que o
 jogador já assimilou sem perceber (números em ordem).
 
-**Como se entra:** notar a placa fora de ordem/orientação e sair da trilha principal naquele
-ponto.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-09-selve-sombria-solucao.md`.
 
 **O que guarda:** categoria: memento da Era 2, ligado aos pioneiros que colocaram as placas.
 Conteúdo exato: produção.

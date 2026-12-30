@@ -30,7 +30,7 @@ seção "Acessibilidade").
 produz uma vibração residual na Matriz Ortodôntica mesmo quando nada deveria estar soando ali,
 um "eco" sem fonte visível.
 
-**Como se entra:** seguir a vibração residual até a origem, revelando um painel oco por trás.
+**Como se entra:** área cifrada, em `docs/_secret/dungeons/areas-secretas-06-zona-silencio-acustico-solucao.md`.
 
 **O que guarda:** categoria: material de crafting acústico. Conteúdo exato: produção.
 
@@ -48,8 +48,8 @@ distante, ainda indistinta ali, mas perceptível de longe, e mais forte a cada p
 parede certa, até virar inconfundível bem junto dela: o mesmo sinal da Área A (rastreável a
 distância, crescente), só que aplicado a este cômodo.
 
-**Como se entra:** seguir a ressonância, que cresce de intensidade conforme o jogador se
-aproxima, através da parede até um compartimento oculto.
+**Como se entra:** área cifrada, em
+`docs/_secret/dungeons/areas-secretas-06-zona-silencio-acustico-solucao.md`.
 
 **O que guarda:** categoria: um pequeno objeto pessoal associado ao passado musical da família
 de Linda (o toca-discos apreendido já é canon; o objeto aqui é um eco menor daquilo, não uma
@@ -67,7 +67,7 @@ uma linha de diálogo.
 Câmara) aparece isolado, fora do agrupamento natural do resto da vegetação da câmara, cultivado,
 não crescido por acaso, plantado num ponto específico.
 
-**Como se entra:** empurrar/remover o espécime isolado revela um vão atrás dele.
+**Como se entra:** área cifrada, em `docs/_secret/dungeons/areas-secretas-06-zona-silencio-acustico-solucao.md`.
 
 **O que guarda:** categoria: lore ligado à descoberta de Joaquim Bartolomeu (Era 3, já canônico
 na Câmara), ou recurso. Conteúdo exato: produção.
