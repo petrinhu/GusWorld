@@ -474,7 +474,7 @@ Ordem de autoridade usada: `CHARS.md` (linha 267 e cabeçalho do §8d, linha 252
 - **O Pillar 1.** O deep:3 chama o Pillar 1 de "previsão vence afirmação", e o deep:17 de "o Pillar 1 com o sinal trocado"; o pillars:38 o chama de "Lógica vence força". É paráfrase compatível, e não contradição.
 - **A ordem dos documentos.** O deep:3 se diz "Terceiro e último doc do cluster física FIS"; o newton:3 e o planck:3 se dizem quarto e quinto "da subsérie". Um conta o cluster e o outro a subsérie.
 - **Mana, família e categoria.** O statlines (`docs/design/mecanicas/cartas-statlines-rascunho.md`:13), o efeitos:20 e a carta:14 batem: Cinético, ativa, mana 6.
-- **A dica para o Tusk.** O design:50 e o tusk-21:80 batem (todos os relógios de todos os mestres concordando).
+- **A dica para o Tusk.** O design:50 e o tusk-21:80 batem (a dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`).
 
 ### Lacunas fora da bateria
 

@@ -52,7 +52,7 @@ Numa câmara esquecida anexa a uma das Catedrais em ruína (arquivo secundário,
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir John Dee)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Onde o espelho não devolve o rosto de quem olha, mas o que se esconde atrás dele, o construtor de mundos guarda a chave que só se lê ao contrário."* (Reforça a mecânica: só com as 20 cartas o quadro inteiro fecha.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 15.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

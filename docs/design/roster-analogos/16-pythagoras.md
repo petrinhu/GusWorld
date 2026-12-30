@@ -46,7 +46,7 @@ Numa câmara esquecida onde cordões de metal estão esticados entre pilares (ru
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Pythagoras)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Toda corda tem sua nota certa, e toda nota certa aponta pra um só acorde. Onde as vinte notas soarem juntas em razão perfeita, o construtor de mundos ouvirá o chamado."* (Reforça a mecânica: só com as 20 cartas o acorde fecha.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 16.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

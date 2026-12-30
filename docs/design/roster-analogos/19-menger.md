@@ -46,7 +46,7 @@ Numa feira de trocas improvisada da Periferia Industrial, ruína de um antigo p�
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Menger)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Nada vale por si, vale pra quem precisa, na hora que precisa; segue a próxima moeda que ninguém cunhou e chegarás onde o valor de tudo, enfim, se soma."* (Reforça a mecânica: só com as 20 cartas a economia inteira do roster fecha.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 19.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

@@ -48,7 +48,7 @@ A **válvula de Tesla** é invenção real dele — o *valvular conduit* da pate
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Tesla)
 
-Enigma parcial, aponta pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Quem sintoniza a frequência certa acende sem tocar fio nenhum; o construtor de mundos também ressoa, mas só responde a quem parar de gritar e começar a escutar."* (Reforça a mecânica: só com as 20 cartas o feixe fecha; e contrasta com a dica de Faraday, que fala de convergência de linhas de força, esta fala de sintonia de frequência à distância.)
+Enigma parcial, aponta pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 3.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

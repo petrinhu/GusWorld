@@ -278,9 +278,9 @@ levarem o toca-discos. Atravessará tudo se tu deixar.
 
 O fungo de tronco-vermelho conta. A gente escuta.
 
-Quando o fungo pisca em quatro batidas seguidas, a folha
-ao lado vai cair em sete dias. Não falha. Aprendi com
-minha mãe. Ela aprendeu com a dela.
+[O resto deste fragmento, que o jogador lê inteiro no
+jogo, é área cifrada:
+docs/_secret/dungeons/ambientes-enigmas-solucao.md]
 
 [FRAGMENTO 23 — Estação Fria, sem lua]
 

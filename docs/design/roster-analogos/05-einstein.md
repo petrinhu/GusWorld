@@ -47,7 +47,7 @@ Numa torre-observatório abandonada da rede técnica, mais alta que qualquer out
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Einstein)
 
-Enigma parcial, aponta pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Quem sobe mais alto envelhece mais devagar do que quem fica embaixo, e mesmo assim os dois relógios contam a mesma história; o construtor de mundos guarda o ponto onde todos os relógios, de todos os mestres, finalmente concordam."* (Reforça a mecânica: só com as 20 cartas o feixe/circuito fecha por completo; ecoa em tom, sem repetir, as dicas de convergência de Faraday e de sintonia de Tesla.)
+Enigma parcial, aponta pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 5.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

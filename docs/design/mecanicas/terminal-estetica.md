@@ -66,8 +66,8 @@ Pool aprovado (rascunho; a redação final + os velados bem escondidos passam pe
 8. Blefe só funciona uma vez. Depois vira estatística a seu favor.
 9. Reduz o problema: um oponente previsível já tá resolvido.
 10. Cada rodada é um estado. Escolhe a transição, não o acaso.
-11. O padrão cresce somando o que veio antes. *(padrão numérico velado, não rotular no jogo)*
-12. Três passos pra ler o tabuleiro: observar, prever, agir. *(3 passos, velado)*
+11. Área cifrada: `docs/_secret/mecanicas/terminal-estetica-solucao.md`.
+12. Área cifrada, no mesmo arquivo.
 
 ## 6. Pendências de implementação
 

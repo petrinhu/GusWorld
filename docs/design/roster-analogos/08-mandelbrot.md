@@ -43,7 +43,7 @@ Na borda da Orla Recursiva, junto ao Rio Verdor (já canônico: coastline fracta
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Mandelbrot)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Meça a margem com a régua que quiser, ela nunca para de crescer; quem souber que o pedaço sempre repete o todo encontra, no menor recorte, o mapa inteiro do que o construtor de mundos escondeu."* (Reforça a mecânica: só com as 20 cartas o feixe/circuito fecha por completo; ecoa em tom, sem repetir, as dicas de convergência de Faraday e de referenciais de Einstein.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 8.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

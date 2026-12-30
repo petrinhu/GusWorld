@@ -30,7 +30,7 @@ Numa oficina abandonada da rede técnica mais antiga que a de Faraday (ruína r�
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Volta)
 
-Enigma parcial, aponta em pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Onde a carga se acumula em silêncio, camada sobre camada, sem nunca escapar antes da hora, ali espera o primeiro degrau do circuito que só se fecha inteiro."* (Reforça a mecânica: só com as 20 cartas o feixe/circuito fecha por completo.)
+Enigma parcial, aponta em pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 4.
 
 ## 6. Arte da carta (figura interior: prompt PixelLab; moldura comum separada)
 

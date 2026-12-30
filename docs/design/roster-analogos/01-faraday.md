@@ -47,7 +47,7 @@ Numa sub-área com interferência (os óculos táticos do Gus mostram estática)
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Faraday)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Onde as linhas de força de todos os mestres convergem num só ponto, o construtor de mundos aguarda quem juntar o feixe inteiro."* (Reforça a mecânica: só com as 20 cartas o feixe fecha.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 1.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

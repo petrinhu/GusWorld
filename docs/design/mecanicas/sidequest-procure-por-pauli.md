@@ -22,13 +22,8 @@ NPC em `CHARS.md` §6 (Joaquim Bartolomeu), mora na Zona do Silêncio; taxonomia
 
 ## 1. Decisão do líder (12/09/2026), verbatim
 
-*"opcao um, será sidequest dada por npc. Ele vai dizer: 'para achar o item [...], você deve procurar
-por Pauli!'. O jogador vai imaginar que Pauli é alguém que vai dar o item para ele, e nunca vai achar
-nenhum npc com esse nome. Mas, ao abrir essa porta num dungeon, vai encontrar [...] lá."*
-
-Um NPC manda o jogador procurar uma pessoa chamada Pauli. Essa pessoa não existe no elenco do jogo,
-em lugar nenhum. "Pauli" é, na verdade, uma porta escondida, em local e com recompensa fechados na
-área cifrada. Quem a abre encontra o item ali.
+A decisão, com a frase do líder, é área cifrada: `docs/_secret/mecanicas/sidequest-procure-por-pauli-solucao.md`.
+No lado público fica o que o jogador vê: um NPC manda procurar o Pauli.
 
 ## 2. Quem dá a missão: Joaquim Bartolomeu, e por quê
 

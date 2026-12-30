@@ -480,7 +480,7 @@ Ordem de autoridade usada: `CHARS.md`; no lugar da ficha, a linha do `CHARS.md` 
 - **O nome da carta.** "Espelho Negro" (CHARS.md:274; ids:23; deep:39) é o nome da carta, e "Black-Mirror" (carta:6 e :34; efeitos:74) é a alcunha do efeito, pela regra do efeitos:81.
 - **A raridade e a categoria.** O "item raro" do deep:39 segue o "R" do ids:23; "Universal" e "Híbrida" (carta:14; numeros:297 e :309) são outros eixos.
 - **O campus.** A topologia:365 põe o interior dele no campus das Catedrais Neo-Sylvania, "canon Era 1", e o vitral:142 e :143 repete o agrupamento; o design:49 põe a missão numa câmara anexa a uma catedral em ruína. Batem.
-- **A dica para o Tusk.** O design:55 e o tusk:90 dão a mesma chave "que só se lê ao contrário, atrás do espelho"; o deep não a traz, porque a dica é feature separada da prosa.
+- **A dica para o Tusk.** O design:55 e o tusk:90 dão a mesma chave (área cifrada, `docs/_secret/dicas-helion-tusk.md`); o deep não a traz, porque a dica é feature separada da prosa.
 - **O Tavus-Eco e o rádio.** O deep:43 e o CHARS.md:252 dizem o mesmo: ele morre na própria era, deixa o eco no artefato da carta, e sem o rádio do padre Landell sintonizado ninguém do outro lado escuta.
 - **O motivo do espelho.** O cronovisor:87 cita o Espelho Negro como motivo já canônico, sem acrescentar fato sobre ele.
 - **A linhagem da Selve na Era 1.** O deep:21 põe artesãos da Selve Sombria antes dele; a timeline:76 e a :88 dão a Era 1 em cooperação com a Selve e as aldeias-fronteira como descendentes dos sobreviventes.

@@ -30,9 +30,9 @@ O arquétipo por trás de Helion Tusk é o do **empreendedor-engenheiro serial q
 - **Nome no jogo:** Helion Tusk (near-name, figura viva, nunca o nome real).
 - **Era/lugar:** Era 3 (Era Sterling, o presente jogável), mas como figura quase-lendária que a população da Cidade só conhece por produto e por rumor, não por contato pessoal. Diferente dos outros 20 análogos (todos de eras passadas, descobertos como registro histórico), Helion Tusk é **contemporâneo do jogador**, o que muda o tom da descoberta: não é arqueologia, é rastrear alguém que pode ainda estar lá.
 - **O que ele construiu:** um consórcio industrial próprio, fora do guarda-chuva da FIR e sem vínculo com a Sterling Corp, que abrange ao mesmo tempo energia, veículos autônomos, autômatos de trabalho ("Mãos", o apelido popular dado aos robôs humanoides dele) e um núcleo de computação avançada. Nenhuma Família-Pilastra o patrocina; ele ergueu tudo por reinvestimento sucessivo, o mesmo padrão do item 1, tecido como biografia própria de GusWorld (não a Terra, um eco convergente, cf. `cosmologia-origem-deep.md`).
-- **Onde ele está (NOTA 2026-07-12: a Forja do Vértice deixa de ser dungeon jogável em G1; vira lore pura, ver "Canon de missão" ao final):** a sede real do consórcio, que a Cidade conhece só por rumor e pela sigla que estampa em cada veículo e autômato que sai de lá, fica oculta na parte mais profunda e menos mapeada da Selve Sombria, dentro da região que o canon já trata como **Selve Profunda** (setting do clímax do Ato 3). Proponho o nome **"Forja do Vértice"** pra essa instalação (sujeito a aprovação do criador; ecoa "forja" de indústria pesada e "vértice" de nó de convergência, sem citar termos técnicos de grafo em voz alta no mundo).
-- **Por que ali, e por que ele não sabe por quê:** a Forja do Vértice foi erguida, ao longo de décadas, exatamente sobre (ou junto à borda submersa de) a **Catedral-Mãe**, o epicentro físico do Transbordamento já canonizado em `cosmologia-origem-deep.md` §3. Helion Tusk nunca soube disso. Escolheu o sítio por razões inteiramente próprias e plausíveis dentro da lógica dele: geologia estranhamente estável pra fundações pesadas, uma anomalia de ressonância local que os instrumentos dele mediam sem explicar (e que ele tratou como curiosidade de engenharia, não como mistério cósmico), e isolamento suficiente pra testar tecnologia perigosa longe de gente. Ele não é um iniciado, não é um cronista, não busca a Catedral-Mãe. Ele apenas construiu, com instinto de engenheiro, exatamente onde o grafo do mundo "puxava" mais forte.
-- **A verdade enterrada (endgame, mesma lógica de `cosmologia-origem-deep.md` §4 a §5):** os outros 20 análogos são ecos de nós de alta conectividade dentro dos próprios domínios estreitos deles (o nó do campo, o nó do grafo, o nó do valor marginal). Helion Tusk é diferente em grau, não em tipo: ele é o eco do **nó que une todos os domínios ao mesmo tempo**, a posição estrutural mais próxima, em qualquer ramo do multiverso, daquilo que Helíaco Vyr ocupou em Era 1 quando tentou (e "alcançou além do que devia") unir pedra, som e o limite que fala numa única obra. Um construtor-síntese tende a nascer, mais cedo ou mais tarde, na posição de conectividade máxima de qualquer ramo consistente da mesma gramática (`docs/narrative/deep/ontologia/cosmologia-formal-deep.md` §5, princípio já canônico). Por isso a Forja do Vértice se ergueu, sem intenção, sobre o mesmo ponto físico onde a Catedral-Mãe se rompeu em ramos: não é coincidência narrativa, é necessidade combinatória, a mesma regra que já explica por que "Faraday" e "Euler" existem em GusWorld com nomes quase idênticos aos da Terra.
+- **Onde ele está (NOTA 2026-07-12: a Forja do Vértice deixa de ser dungeon jogável em G1; vira lore pura, ver "Canon de missão" ao final):** a sede real do consórcio, que a Cidade conhece só por rumor e pela sigla que estampa em cada veículo e autômato que sai de lá, tem o lugar guardado na área cifrada, `docs/_secret/dicas-helion-tusk.md`. Proponho o nome **"Forja do Vértice"** pra essa instalação (sujeito a aprovação do criador; a razão do nome é área cifrada, no mesmo arquivo).
+- **Por que ali, e por que ele não sabe por quê:** área cifrada, `docs/_secret/dicas-helion-tusk.md`.
+- **A verdade enterrada (endgame, mesma lógica de `cosmologia-origem-deep.md` §4 a §5):** área cifrada, `docs/_secret/dicas-helion-tusk.md`.
 - **Tece na timeline sem contradizer canon:** nenhuma data fechada muda. Helion Tusk é figura adicional do presente de jogo, sem vínculo com as Famílias-Pilastra, sem tocar a árvore genealógica Vance/Neumann/Chevalier já fixada, e sem esclarecer publicamente (nem pra ele mesmo) o que a Forja do Vértice recobre. A ambiguidade "ele sabe ou não sabe" permanece deliberadamente aberta até o jogo decidir revelar, exatamente como `cosmologia-origem-deep.md` §5 já prescreve pro Transbordamento inteiro.
 - **Nota de tom:** ele é retratado como engenheiro obcecado e recluso, não como magnata ostentoso. Sem imagética de luxo ou poder político; a estética dele é oficina pesada, macacão de trabalho, rascunho, protótipo quebrado no chão, não terno nem palco. Isso mantém o enquadramento positivo pela axiologia (inovação, risco, construção) sem deslizar pra qualquer leitura de casta ou controvérsia contemporânea.
 
@@ -52,9 +52,9 @@ Carta-capstone, a mais cara e a mais poderosa do Codex. O efeito precisa literal
 
 > **NOTA DE RECONCILIAÇÃO (2026-07-12):** o fluxo beat-a-beat completo da missão foi refeito pelo criador e vive agora na seção **"Canon de missão (revisado 2026-07-12, supera o canon de 2026-07-09)"** ao final deste documento. Os pontos abaixo (gate, localização, puzzle-de-puzzles, beat final) ficam marcados inline onde o fluxo novo altera algo, sem reter o texto do design substituído. Resumo do que muda: (1) a missão passa a **começar cedo** (via o antagonista Vitório Cardoso, na história principal), não fica invisível até as 20 cartas; (2) o puzzle final ("Câmara do Fecho de Abóbada") vira o **puzzle de encaixe dos 20 nós numa bancada emprestada do Tusk**, não mais 20 estações espalhadas por uma dungeon na Forja do Vértice; (3) a carta 21 é **forjada**, não encontrada solta numa câmara **(SUPERADO 25/08/2026: decisão do líder reverteu este ponto, a SUPER nunca foi forjada, é carta original, e a missão volta a ser sobre ACHÁ-LA; ver a nota de correção no início da seção "Canon de missão" mais abaixo)**; (4) a Forja do Vértice deixa de ser um dungeon jogável em G1: vira lore pura, mencionada/foreshadowed (fragmento velado Nível 2), nunca visitada.
 
-**Gate de entrada (fiel ao pedido "Master Sword do BOTW"):** o marcador de missão da Forja do Vértice fica **invisível no mapa e ausente do diário até o jogador ter as 20 outras cartas do roster**. Sugestão de UX diegética: ao entrar a 20ª carta no Codex, o diário do Gus reorganiza sozinho as 20 entradas antigas numa página nova que sintetiza a localização (visualmente, algo como um mapa rabiscado que só faz sentido com as 20 peças sobrepostas, literalizando "juntar o feixe inteiro" da dica de Faraday). Reforço de gate: sem a carta Gaiola de Faraday equipada, a interferência de campo ao redor da Forja do Vértice impede a leitura dos óculos táticos, então a missão pede não só as 20 cartas coletadas mas ao menos uma delas (Faraday) ativa no momento de entrar.
+**Gate de entrada (fiel ao pedido "Master Sword do BOTW"):** o marcador de missão da Forja do Vértice fica **invisível no mapa e ausente do diário até o jogador ter as 20 outras cartas do roster**. O resto deste gate é área cifrada, `docs/_secret/dicas-helion-tusk.md`.
 
-**A localização:** a Forja do Vértice, na região mais profunda da Selve Profunda, erguida sobre o epicentro submerso da Catedral-Mãe (item 2). Área nova, de exploração pesada, condizente com conteúdo de pós-jogo/fim de jogo.
+**A localização:** área cifrada, `docs/_secret/dicas-helion-tusk.md`.
 
 **O puzzle "de encaixe dos 20 nós" (mecânica original proposta em 2026-07-09, remapeada em 2026-07-12 — canon vigente em "O clímax" abaixo, fora da Forja):** não é um puzzle único, é um **puzzle-de-puzzles** de 20 estações/peças. Cada uma exige, em miniatura, o mesmo tipo de raciocínio do puzzle de descoberta daquele análogo específico (o que cada uma pede é área cifrada, `docs/_secret/dungeons/tusk-estacoes-do-encaixe-solucao.md`), por exemplo:
 - a estação Faraday;
@@ -69,32 +69,32 @@ Todas as 20 precisam estar simultaneamente resolvidas, não em sequência. É o 
 
 ## 5. Como as 20 dicas convergem
 
-Cada uma das 20 entradas de diário já grava, em vocabulário do próprio domínio daquele análogo, a mesma ideia: um ponto único onde tudo o que os mestres descobriram, cada um do seu jeito, aponta junto. A tabela abaixo sintetiza a imagem-chave de cada dica; nenhuma dica nomeia o local.
+Cada uma das 20 entradas de diário grava uma dica. As dicas e o que elas dizem juntas são área cifrada, `docs/_secret/dicas-helion-tusk.md`. A tabela abaixo diz a seção de cada mestre nesse arquivo.
 
 | # | Figura | Imagem-chave da dica |
 |---|---|---|
-| 1 | Faraday | linhas de força de todos os mestres convergindo num só ponto |
-| 2 | Maxwell | a luz é só mais uma frequência do mesmo campo |
-| 3 | Tesla | sintonia à distância, só responde a quem escuta |
-| 4 | Volta | carga acumulada em silêncio até o circuito fechar inteiro |
-| 5 | Einstein | todos os relógios de todos os mestres finalmente concordando |
-| 6 | Newton | todo corpo cai pro mesmo centro, onde o peso de todos repousa |
-| 7 | Planck | contar os degraus exatos até a porta certa |
-| 8 | Mandelbrot | o menor recorte já contém o mapa inteiro |
-| 9 | Euler | contar toda travessia até o nó onde nenhuma sobra |
-| 10 | Gödel | a peça que só existe fora da sala |
-| 11 | Ada Lovelace | escreve o passo, repete o passo, o resto o mundo alcança depois |
-| 12 | Turing | a chave na fronteira entre o que se resolve e o que roda pra sempre |
-| 13 | von Neumann | a peça que só encontra quem já calculou o pior lance do adversário |
-| 14 | Giordano Bruno | a nota que não muda de ramo em ramo |
-| 15 | John Dee | a chave que só se lê ao contrário, atrás do espelho |
-| 16 | Pythagoras | as vinte notas soando juntas em razão perfeita |
-| 17 | Hayek | onde o mercado, sozinho, já ergueu a primeira parede |
-| 18 | Mises | a conta que o construtor também precisou aprender antes de erguer o que ergueu |
-| 19 | Menger | onde o valor de tudo, enfim, se soma |
-| 20 | Bastiat | onde os vinte preços forem finalmente somados, mostrará a conta inteira |
+| 1 | Faraday | área cifrada, seção 1 |
+| 2 | Maxwell | área cifrada, seção 2 |
+| 3 | Tesla | área cifrada, seção 3 |
+| 4 | Volta | área cifrada, seção 4 |
+| 5 | Einstein | área cifrada, seção 5 |
+| 6 | Newton | área cifrada, seção 6 |
+| 7 | Planck | área cifrada, seção 7 |
+| 8 | Mandelbrot | área cifrada, seção 8 |
+| 9 | Euler | área cifrada, seção 9 |
+| 10 | Gödel | área cifrada, seção 10 |
+| 11 | Ada Lovelace | área cifrada, seção 11 |
+| 12 | Turing | área cifrada, seção 12 |
+| 13 | von Neumann | área cifrada, seção 13 |
+| 14 | Giordano Bruno | área cifrada, seção 14 |
+| 15 | John Dee | área cifrada, seção 15 |
+| 16 | Pythagoras | área cifrada, seção 16 |
+| 17 | Hayek | área cifrada, seção 17 |
+| 18 | Mises | área cifrada, seção 18 |
+| 19 | Menger | área cifrada, seção 19 |
+| 20 | Bastiat | área cifrada, seção 20 |
 
-**A leitura de conjunto:** é área cifrada, `docs/_secret/dungeons/tusk-estacoes-do-encaixe-solucao.md`. Quem sobrepõe as 20 imagens é o jogador (GW-38).
+**A leitura de conjunto:** é área cifrada, `docs/_secret/dungeons/tusk-estacoes-do-encaixe-solucao.md`. Quem resolve é o jogador (GW-38).
 
 ## 6. Referência de sprite (Wikimedia; nota sobre arte da carta)
 
@@ -186,7 +186,7 @@ O arco **começa cedo** (Vitório Cardoso aparece na missão principal, não fic
 
 ### Profundidade mítica (fragmento velado, Nível 2)
 
-Um único fragmento velado liga o sítio (a Montadora Confluência, e por extensão o consórcio inteiro do Tusk) à ramificação antiga do Transbordamento: **o Tusk é estruturalmente "o Vyr do presente"**: construiu sobre (ou perto d)o epicentro sem saber, pelo mesmo instinto de engenheiro já registrado no item 2 deste documento. Isso **nunca é confirmado nem nomeado** dentro da missão; fica no mesmo registro de mito/verdade ambíguo do resto do canon do Transbordamento (`cosmologia-origem-deep.md` §5).
+Um único fragmento velado; o que ele liga é área cifrada, `docs/_secret/dicas-helion-tusk.md`. Isso **nunca é confirmado nem nomeado** dentro da missão; fica no mesmo registro de mito/verdade ambíguo do resto do canon do Transbordamento (`cosmologia-origem-deep.md` §5).
 
 ### Rewards (economy-designer, já aprovado; referência, detalhe completo vai pra `economia.md` §7.9 em etapa à parte)
 
@@ -198,7 +198,7 @@ Ver seção dedicada mais abaixo neste documento ("Nomes propostos: Vitório Car
 
 ### Reconciliação com o canon de 2026-07-09 (3 pontas soltas)
 
-**(a) As 20 "dicas" de diário do design antigo.** No design 2026-07-09, cada uma das 20 cartas gravava, ao ser descoberta, uma dica de diário que **destravava** o local de início da missão do Tusk (ver item 5 deste documento, tabela das 20 imagens-chave). No fluxo novo essa função de "destravar o começo" desaparece: a missão já começa cedo, via Vitório Cardoso, sem depender de nenhuma dica. **Resolução proposta:** as 20 dicas mudam de papel, não de conteúdo. Elas deixam de ser um GATILHO de acesso e passam a ser **payoff retroativo**: o jogador que já resolveu as 20 missões dos análogos, ao chegar no encaixe que destrava o acesso à Carta 21, reconhece nas 20 imagens-chave da tabela (item 5) o que agora viu na revelação da Montadora Confluência. Mecanicamente, as 20 cartas continuam sendo o requisito literal de acesso (item "Gating do arco" acima): são os 20 "nós" físicos que a bancada pede para o encaixe que destrava o caminho até a carta. Ou seja: **de gatilho narrativo viraram ingrediente mecânico de acesso + confirmação temática tardia** (não mais "ingrediente de ritual"). Bônus de coerência: 21 (as 20 cartas + a achada) é ele mesmo parte da escada numérica canônica, reforçando o padrão pervasivo sem precisar nomeá-lo.
+**(a) As 20 "dicas" de diário do design antigo.** No design 2026-07-09, cada uma das 20 cartas gravava, ao ser descoberta, uma dica de diário que **destravava** o local de início da missão do Tusk (ver item 5 deste documento, tabela das 20 imagens-chave). No fluxo novo essa função de "destravar o começo" desaparece: a missão já começa cedo, via Vitório Cardoso, sem depender de nenhuma dica. **Resolução proposta:** as 20 dicas mudam de papel, não de conteúdo. Elas deixam de ser um GATILHO de acesso e passam a ser **payoff retroativo**: o jogador que já resolveu as 20 missões dos análogos ganha essa confirmação mais tarde (quando e como é área cifrada, `docs/_secret/dicas-helion-tusk.md`). Mecanicamente, as 20 cartas continuam sendo o requisito literal de acesso (item "Gating do arco" acima): são os 20 "nós" físicos que a bancada pede para o encaixe que destrava o caminho até a carta. Ou seja: **de gatilho narrativo viraram ingrediente mecânico de acesso + confirmação temática tardia** (não mais "ingrediente de ritual"). Bônus de coerência: 21 (as 20 cartas + a achada) é ele mesmo parte da escada numérica canônica, reforçando o padrão pervasivo sem precisar nomeá-lo.
 
 **(b) O "primeiro encontro breve com o Tusk" do canon antigo.** No design 2026-07-09 havia DOIS contatos: um encontro breve de conversa antes de achar a carta, e um reencontro depois, com Tusk sumido e achado dormindo. No fluxo novo, o brief do criador só descreve UM encontro: o beat "Tusk achado dormindo" na Montadora Confluência, com os 8 sub-beats de revelação. **Resolução proposta:** o encontro breve antigo é **absorvido** pelo beat "achado dormindo": ele passa a ser o ÚNICO encontro pessoal com Tusk nesta missão. Isso reforça o tom de figura quase-lendária e ocupada (item 2 deste documento: "não é arqueologia, é rastrear alguém que pode ainda estar lá") e evita gastar dois beats de conteúdo pra dizer a mesma coisa duas vezes. Fica registrado como proposta para confirmação do criador (não é one-way door grande, mas muda o ritmo de um arco já aprovado em parte, então sinalizado explicitamente aqui em vez de assumido em silêncio).
 

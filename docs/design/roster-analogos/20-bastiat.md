@@ -45,7 +45,7 @@ Numa praça de vilarejo-fronteira onde um edital recém-afixado promete recompen
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Bastiat)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"O que se vê é a promessa; o que não se vê é o preço. Onde os vinte preços forem finalmente somados, o construtor de mundos mostrará a conta inteira."* (Reforça a mecânica: só com as 20 cartas o "não-visto" fecha por completo.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 20.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

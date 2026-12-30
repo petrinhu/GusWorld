@@ -51,7 +51,7 @@ Numa feira técnica abandonada da Era 2 (ecoada nos arquivos do presente), o tra
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Hayek)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Onde ninguém manda e todos trocam, cresce sem arquiteto o alicerce do próximo mundo. Procura o construtor onde o mercado, sozinho, já ergueu a primeira parede."* (Reforça a mecânica: só com as 20 cartas o feixe fecha; e liga o tema de Hayek, ordem sem comando, ao próprio Tusk, visionário industrial que constrói impérios com times dispersos, não com um único gênio decidindo tudo.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 17.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

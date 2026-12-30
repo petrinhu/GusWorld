@@ -185,7 +185,7 @@ Vendedora dos perfumes-memória.
 
 - **Puzzle Setor Mirage:** "**Camadas de Fachada**". Em pontos canônicos (3 marcados pela Iara; a 4ª o Gus acha), há uma placa Era 2 por trás da fachada, e cabe ao jogador revelá-la. A solução é área cifrada: `docs/_secret/dungeons/ambientes-enigmas-solucao.md`. Knowledge Progression (Pillar 1): cada placa lida acumula contexto cooperativa antiga. 4 placas = contexto pleno + cripto-glifo Neo-Sylvania da §5.1 destrava-se.
 - **Encontro Cult Mirage:** infiltração no Caleidoscópio. Combate **assimétrico**: Gus + Iara contra patrulha de adeptos-soldados (não-letal, Pillar 4). Hierofantes menores (Cleomir Vasta, Tâmela Brida) são mini-bosses opcionais. Adila é o mini-boss canônico do arco como função: o encontro final é o desmonte público dela no Festival, sem duelo, e o que a party combate é o aparato da Cult, nunca a Adila. Mecânica: **decoy lumen** atrai patrulha pra setor errado; party real avança por corredor lateral.
-- **Encontro corredor-de-espelhos** (catacumbas Cult, nível -2): arena com 5 espelhos refrativos. Inimigos veem 5 Gus; Gus vê 5 inimigos. Cada espelho quebrado anula uma cópia. Iara guia ordem ótima (Knowledge média = guia; baixa = adivinhação).
+- **Encontro corredor-de-espelhos** (catacumbas Cult, nível -2): arena com 5 espelhos refrativos. Inimigos veem 5 Gus; Gus vê 5 inimigos. Como se vence é área cifrada, `docs/_secret/dungeons/ambientes-enigmas-solucao.md`.
 - **Exploração vertical:** prédios do Mirage têm 4-5 andares, fachadas escaláveis por andaime de eventos Cult. Cobertura visual permite ver "atrás" dos hologramas. Recompensa Knowledge: lore-fragments + linha-de-visão pra Praça do Olho Refratado.
 - **Revisita, telhados:** numa revisita ao Setor com a Iara na party, os óculos táticos do Gus captam sobre os telhados o clone holográfico de uma menina de nove anos ainda aceso; a Iara não comenta.
 - **Stealth ambient:** distrito tem patrulhas Cult contratadas + drones Sterling de baixa altitude. Gus pode atravessar sem combate usando **cifragem Iara** (token criptográfico + bool aliado). Falha em ato 2 = encontro forçado; sucesso = bypass + bonus Knowledge entry sobre rotas Cult.
@@ -248,11 +248,11 @@ De repente: cinco Iaras. Cinco Gus. Vinte e cinco reflexos.
 
 A primeira patrulha entra e atira em três Gus errados.
 
-Gus puxa Token Cinético-Object-Inimigo e empurra a parede
-falsa do quinto espelho.
+[Este trecho é área cifrada.
 
-O quinto espelho não é espelho. É porta.
-Atrás dela: escada que desce.
+O texto inteiro, sem corte, está em
+docs/_secret/dungeons/ambientes-enigmas-solucao.md
+]
 
 Iara passa primeiro. Encosta na escada e olha pra cima.
 

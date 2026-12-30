@@ -90,7 +90,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 #### CJ1.06 Distritos Inferiores: os aparatos
 
 - **Entrada:** CJ1.05; o Gus desce pela escada do Edifício Vance, com a volta sempre aberta.
-- **Acontece:** os aparatos dos vizinhos agem como possuídos; scan e triangulação levam ao fragmento antigo que a catadora Doralice espalhou, e conter o caco não para o defeito, porque a fonte transmite de baixo.
+- **Acontece:** os aparatos dos vizinhos agem como possuídos; aonde o scan e a triangulação levam é área cifrada, `docs/_secret/investigacao-da-abertura-solucao.md`.
 - **Próximos:** CJ1.07.
 - **Ref:** `docs/design/gus-abertura.md` § "13.3. Espinha da missão (8 passos)" (passos 1 a 5) e §13.4.
 

@@ -44,7 +44,7 @@ Numa câmara de arquivo abandonada da rede técnica de Era 2, um antigo posto de
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Mises)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Onde ninguém decreta o valor de nada, e cada troca, por menor que seja, escreve sozinha o número certo, ali mora a conta que o construtor de mundos também precisou aprender antes de erguer o que ergueu."* (Reforça a mecânica: só com as 20 cartas o feixe/cálculo fecha por completo.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 18.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

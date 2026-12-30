@@ -189,7 +189,7 @@ Convenções de colunas:
 
 | F### | Cat. | Plant (resumo curto) | Tipo Diário | Entry ID Diário | Knowledge gate 2ª-passada | Sticky note | Notas |
 |---|---|---|---|---|---|---|---|
-| F090 | E1/COM-JAC | Fungo de tronco-vermelho pisca 4 batidas → folha cai em 7 dias (doc 7 fragmento 11) | Pickup (linha P-DOC07) + Bestiary | P-DOC07 + F-BEST-09 | n/a (entregue por Mariana arco Jaci) | **Verde** + **Amarela** | Selve matemática previsível. |
+| F090 | E1/COM-JAC | Fungo de tronco-vermelho conta; a regra é área cifrada, `docs/_secret/dungeons/ambientes-enigmas-solucao.md` (doc 7 fragmento 11) | Pickup (linha P-DOC07) + Bestiary | P-DOC07 + F-BEST-09 | n/a (entregue por Mariana arco Jaci) | **Verde** + **Amarela** | Selve matemática previsível. |
 | F091 | E1/PAT/COM-JAC | "Esse lugar pulsa. Sempre pulsou." (doc 7 fragmento 23, mapeado §2.3) | (ver §2.3 F091) | n/a | n/a | n/a | Cross-ref. |
 | F092 | COM-JAC | "Vi com ela um homem que não sabe por que veio. Mas ela sabe." (doc 7 fragmento 47, com "Lia. Solano." à margem, em outra letra) | Pickup (linha P-DOC07) | P-DOC07 | Knowledge média | **Amarela** | Soraia escreveu sem nomes em -45; a Mariana pôs os nomes à margem depois de -8; o jogo nunca diz se a Soraia previu. |
 | F093 | COM-JAC | Ampola Pythia bio quebrada com líquido cinzento secando há 8 anos (estação Pythia, Lia trabalhou na noite antes) | Mapa + Manuscrito leve | MAP-08-07 + M-014 | n/a (visual) | **Amarela** | Wound canônico Jaci ambient. |

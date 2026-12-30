@@ -51,7 +51,7 @@ Num anexo esquecido do arquivo teórico da Universidade Pública de GusWorld Cit
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir von Neumann)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Onde a instrução e o dado dormem na mesma memória, e o molde se copia sem trair a própria forma, ali o construtor de mundos guarda a peça que só encontra quem já calculou o pior lance possível do adversário."* (A última cláusula ecoa o minimax sem virar mecânica própria; reforça, como as demais dicas, que só com as 20 cartas o quadro inteiro fecha.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 13.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

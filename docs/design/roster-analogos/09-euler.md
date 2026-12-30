@@ -43,7 +43,7 @@ A carta se descobre na Periferia (residencial): o labirinto de vielas em torno d
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Euler)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Não importa a trilha que os teus pés escolhem dentro de cada terra, só a ponte que cruzas e a próxima; segue contando toda travessia e chegarás ao nó onde nenhuma sobra."* (Reforça a mecânica: só com as 20 cartas o grafo inteiro fecha.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 9.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

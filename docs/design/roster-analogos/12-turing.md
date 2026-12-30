@@ -46,7 +46,7 @@ Numa sub-área da rede técnica onde um antigo mecanismo trava o acesso a um nú
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Turing)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (mais 1 das 20 dicas): *"A máquina que decide tudo que pode ser decidido também sabe, com a mesma certeza, o que nunca vai parar de rodar; o construtor de mundos escondeu a chave bem ali, na fronteira entre o que se resolve e o que corre pra sempre."* (Reforça a mecânica: só com as 20 cartas o feixe fecha.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (mais 1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 12.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

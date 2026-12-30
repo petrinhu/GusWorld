@@ -45,7 +45,7 @@ Numa sub-área da rede técnica onde um gerador antigo (herdeiro direto do traba
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Planck)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (mais 1 das 20 dicas): *"Onde a energia se recusa a dar meio-passo, o construtor de mundos conta os degraus exatos até a porta certa."* (Reforça a mecânica: só com as 20 cartas o feixe fecha, cada análogo entrega um fragmento do mesmo mapa contável.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (mais 1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 7.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

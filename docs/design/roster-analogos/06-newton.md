@@ -43,7 +43,7 @@ Numa câmara de observação abandonada, meio soterrada, onde um sítio arqueol�
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Newton)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Todo corpo, por mais distante, cai enfim para o mesmo centro; o construtor de mundos espera onde o peso de todos os mestres finalmente repousa."* (Reforça a mecânica: só com as 20 cartas o peso inteiro converge.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 6.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 

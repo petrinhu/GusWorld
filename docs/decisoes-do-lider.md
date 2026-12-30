@@ -170,7 +170,7 @@ O critério de entrada é **permanência**, não tema: entra decisão que, se co
 |---|---|---|---|---|
 | 12/09/2026 | enigmas resolvidos pelo jogador | Nenhum enigma do jogo cede por ferramenta do jogo em vez do jogador: nenhuma fala, HUD, scan ou contorno aponta a resposta; o jogo confere só o acerto | "o jogador resolve, nao é pra ser automatico" | `GODS_LAWS.md` §GW-38 |
 | 12/09/2026 | espiral de Ulam | O puzzle da Área Faraday se resolve com a espiral de Ulam | "quero a espiral de ulam como resolucao de um puzzle de dungeon ou caverna" | `docs/design/mundo-topologia.md` §4, item 13 |
-| 12/09/2026 | cordas emaranhadas | O puzzle das Catedrais tem treze cordas (A a M); a pedra grava lua, monstro e a letra "j" | "acrescente aos desenhos da lua e do monstro uma letra j gravada na pedra"; "Nao pede ceu aberto. Os desenhos na pedra tem um brilho sombrio especial, que chama atencao do jogador" | `docs/design/dungeons/catedrais-cordas-emaranhadas.md` |
+| 12/09/2026 | cordas emaranhadas | Decisão guardada na área cifrada, `docs/_secret/decisoes-de-enigma.md` | - | `docs/design/dungeons/catedrais-cordas-emaranhadas.md` |
 | 12/09/2026 | pontes de Königsberg | As Sete Pontes de Königsberg, nas vielas da Periferia, se fundem com a missão que concede a carta do Euler | "Fundir: a missão do Euler passa a acontecer nas vielas" | `docs/design/dungeons/periferia-pontes-de-konigsberg.md` |
 | 12/09/2026 | jardim de Conway, piso mutilado, vitral de quatro cores | Três puzzles aprovados: jogo da vida na Selve Sombria, piso mutilado no Setor Mirage, e o vitral das quatro cores dentro da área secreta B das Catedrais (sem criar área nova, preservando o par Fibonacci 21+34=55) | - | `docs/design/dungeons/selve-sombria-jardim-de-conway.md`; `docs/design/dungeons/mirage-piso-mutilado.md`; `docs/design/dungeons/areas-secretas/catedrais-vitral-quatro-cores.md` |
 | 12/09/2026 | sidequest "Procure por Pauli" | O NPC da sidequest mora longe da porta que o nome aponta (número da porta em área cifrada) | "o npc tem que morar em lugar distante de onde fica a porta [...]" | `docs/design/mecanicas/sidequest-procure-por-pauli.md` |
@@ -5216,7 +5216,7 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Faraday:** entra a mesa com a cadeira vazia e o convite fechado.
 - **Volta:** entra o pote do rival como pista falsa.
 - **Maxwell:** entra a imagem da mesa do Faraday.
-- **Menger:** entra a célula de pilha como moeda.
+- **Menger:** decisão guardada na área cifrada, `docs/_secret/decisoes-de-enigma.md`.
 - **Haineck (verbatim):** "opcao 1, mas como ele sabe que o mapa é atrasado?"; o mapa entra, e falta definir como o jogador percebe.
 - **Mises:** entra o selo raspado.
 - **Bastiat:** entra a linha do Dante.

@@ -43,7 +43,7 @@ Numa sub-área com máquinas antigas fora de sincronia (engrenagens, cartões pe
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Ada)
 
-Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas): *"Antes de a máquina existir, alguém já sabia o caminho que ela ia andar. Escreve o passo, repete o passo, o resto o mundo alcança depois."* (Reforça a mecânica: só com as 20 cartas o feixe fecha; e reforça o tema do Tusk como síntese de visão + tecnologia + IA, que a própria Ada antecipou ao imaginar a máquina compondo música.)
+Enigma parcial, aponta uma pista pro local de início da missão-capstone do Helion Tusk (1 das 20 dicas). A dica é área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 11.
 
 ## 6. Arte da carta (figura interior, prompt PixelLab; moldura comum separada)
 
