@@ -2,6 +2,7 @@
 
 Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para nada ficar sem lógica. Pedido do líder em 25/12/2026, 20:27 (verbatim): "sim e aponte pra ela pra nao esquecer". A ordem dele que vale para tudo aqui: "tudo entra na linha do tempo do jogo e temos de discutir momento e local, nao pode ficar nada de fora e sem lógica na historia".
 
+- **Revisão de 30/12/2026 (cartas do pai):** a MI-04 diz por onde as cartas do pai chegam ao Gus, pela decisão do líder de 30/12/2026. O estado dela continua "falta momento".
 - **Revisão de 30/12/2026 (entrega da carta do Faraday):** a MI-11 deixa de ter choque com o canon do rádio. No fim da primeira dungeon, o artefato do Faraday se abre sozinho e solta a carta, ninguém aparece, e essa é a única exceção à regra do rádio (decisão do líder de 30/12/2026). A linha MI-103 e o apontador da MI-11 seguem esse texto, e nenhum estado mudou.
 - **Revisão de 26/12/2026, 15:09 (fala do Faraday e moradores das extras):** a fala do Faraday na entrega da carta está aprovada (decisão do líder de 26/12/2026, 15:09; `docs/narrative/dialogos/chiado-e-fala-do-faraday.md`). A linha MI-103 e os dois apontadores para a proposta fora do repositório seguem esse texto, e o estado da MI-103 continua "falta resposta". A MI-93 ganha a pista das falas dos moradores perto da entrada das dungeons extras (decisão do líder de 26/12/2026, 14:55), e o estado dela continua "falta momento". Nenhuma outra linha mudou.
 - **Revisão de 26/12/2026, 12:29 (token-rádio):** a MI-93 deixa de dizer que a moeda só existe depois das cartas piratas. O Seu Bertoldo explica o token-rádio no primeiro encontro, e o saldo aparece daí; se o jogador ainda não o conhece, o eremita explica em uma frase e manda voltar depois. "Moeda" é gíria para token-rádio. Nenhuma outra linha mudou.
@@ -54,7 +55,7 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 | MI-01 | O "silêncio": o calendário da cidade conta até ele, e o jogo se passa quando a conta acaba | Ato 1, o calendário da cidade; sem nó (`timeline.md:204`; o plantio do silêncio em `foreshadowing.md`) | o manual de menos 1 | em parte no Ato 3, com texto do líder (22:14); o texto não está escrito, e o momento no Ato 3 não tem nó | não | falta resposta |
 | MI-02 | A irmandade mais velha | pista sem nó (F138; sinopse §10) | nenhuma com lugar | continuação; pela decisão das 19:15, a pista aparece no jogo com momento | não | falta momento |
 | MI-03 | Os objetos em volta do Gus | pista sem nó (F139) | nenhuma com lugar | continuação (19:15) | não | falta momento |
-| MI-04 | A carta ao tio | pista sem nó (F139) | nenhuma com lugar | continuação (19:15); envolve o Yakov | não | falta momento |
+| MI-04 | A carta ao tio | pista sem nó (F139) | as cartas do pai ao Gus, três ou quatro por ano, chegam pelo tio Yakov (30/12/2026); nenhuma pista com lugar | continuação (19:15); envolve o Yakov | não | falta momento |
 
 ## 2. Ato 1 e a abertura
 
@@ -193,7 +194,7 @@ Fonte das linhas dos Mestres: `~/gusworld-missoes-das-cartas.md` e as aprovaçõ
 | MI-83 | Ada: de que máquina é o cartão órfão | Ato 3 (boato no Ato 2), interior da Ada, quando o moinho completa o padrão (19:39) | o cartão não roda na máquina da Ada | área cifrada, `docs/_secret/dungeons/mestre-ada-moinho-de-cartoes-solucao.md`; a mensagem curta que ele mostra está por escrever | não | falta resposta |
 | MI-84 | von Neumann: por que a marca de oficina numa máquina tão velha | Ato 3, anexo da Universidade Pública, quando a cópia limpa sai (19:39) | a família da Linda reconhece a marca | aberto de propósito | a linha da Linda, se ela estiver no grupo | fechado |
 | MI-85 | Planck: a placa do gerador com duas marcas | Ato 3, interior do Planck, ao examinar o gerador (19:39) | as marcas dos interiores do Faraday e do Maxwell | a lição do eco | não | fechado |
-| MI-86 | A carta 21, do Tusk | parte 1: o discurso do Cardoso no Dia do Tomo (CJX.10), repetido até ser ouvido (19:27) | o bolsão sob a Torre Mater; a data errada, que o jogador nota; a Montadora | parte 2 no Ato 3, antes da subida sem volta; o lugar, o caminho, o método e o motivo são do líder e não estão escritos (`21-helion-tusk.md:169`) | seguir ou recusar, com volta possível | falta resposta |
+| MI-86 | A carta 21, do Tusk | parte 1: o discurso do Cardoso no Dia do Tomo (CJX.10), repetido até ser ouvido (19:27) | duas pistas na área cifrada, `docs/_secret/dicas-helion-tusk.md`, seção 23; a Montadora | parte 2 no Ato 3, antes da subida sem volta; o lugar, o caminho, o método e o motivo são do líder e não estão escritos (`21-helion-tusk.md:169`) | seguir ou recusar, com volta possível | falta resposta |
 | MI-87 | O destino do Cardoso | o discurso da praça | nenhuma | CJ-AB24, em aberto | não | falta resposta |
 | MI-88 | O que o Cronovisor mostra | Ato 2, a masmorra das vielas, na Periferia | nenhuma | a lista de cenas do Cronovisor não existe | não | falta resposta |
 

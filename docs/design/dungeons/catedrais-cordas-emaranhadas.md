@@ -14,7 +14,7 @@
 >
 > **Cross-refs:** `docs/design/mundo-topologia.md` §4 item 10 (Catedrais #1: vertical, nave e
 > campanário; gimmick de engrenagens/carrilhões que já existe e que este puzzle não substitui) e a
-> nota da espiral de Ulam no item 13 do mesmo arquivo (mesma trava de "o jogador resolve", adaptada
+> nota da câmara do Faraday no item 13 do mesmo arquivo (mesma trava de "o jogador resolve", adaptada
 > aqui). `docs/design/dungeons/areas-secretas/13-area-faraday.md` (segundo exemplar da mesma trava).
 > `docs/design/dungeons/areas-secretas/10-catedrais-liturgico.md` (as 3 áreas secretas da mesma
 > dungeon, sincronização de carrilhões). `docs/narrative/environments/03-catedrais-neo-sylvania.md`
@@ -95,7 +95,7 @@ Catedrais #1.
 
 ## 5. A trava obrigatória: o jogador resolve
 
-Mesma exigência da espiral de Ulam (`mundo-topologia.md` §4 item 13, decisão do líder, 12/09/2026,
+Mesma exigência da câmara do Faraday (`mundo-topologia.md` §4 item 13, decisão do líder, 12/09/2026,
 verbatim: "o jogador resolve, nao é pra ser automatico"). Três coisas nunca acontecem nesta câmara:
 
 1. **Nenhum personagem anuncia o padrão.** O Gus não explica o que a pedra grava e não

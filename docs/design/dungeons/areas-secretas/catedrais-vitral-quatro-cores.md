@@ -16,7 +16,7 @@
 >
 > **Cross-refs:** `docs/design/mundo-topologia.md` §4 item 10 (Catedrais #1: vertical, nave e
 > campanário; gimmick de engrenagens/carrilhões já existente, que este documento não substitui) e
-> a nota da espiral de Ulam no item 13 do mesmo arquivo (mesma trava de "o jogador resolve",
+> a nota da câmara do Faraday no item 13 do mesmo arquivo (mesma trava de "o jogador resolve",
 > adaptada aqui). `docs/design/dungeons/catedrais-cordas-emaranhadas.md` (segundo exemplar da
 > mesma trava, e origem do motivo corda/guincho reaproveitado abaixo). `docs/design/dungeons/areas-secretas/10-catedrais-liturgico.md`
 > (Área secreta B, cuja pista de piso abre o caminho até este enigma; as outras 2 áreas da mesma
@@ -92,7 +92,7 @@ atrás do vitral, só a recompensa opcional de quem procura (§8).
 
 ## 6. A trava obrigatória: o jogador resolve
 
-Mesma exigência das cordas emaranhadas e da espiral de Ulam
+Mesma exigência das cordas emaranhadas e da câmara do Faraday
 (`docs/design/mundo-topologia.md` §4 item 13, decisão do líder, 12/09/2026, verbatim: "o jogador
 resolve, nao é pra ser automatico"). Três coisas nunca acontecem nesta câmara:
 
@@ -119,7 +119,7 @@ exatamente o mesmo que resolver sabendo o nome.
 ## 7. Ao errar
 
 Como é área secreta e não caminho obrigatório, o custo do erro é mais leve que o das câmaras de
-puzzle do caminho principal (cordas emaranhadas: teleporte ao início da dungeon; espiral de Ulam:
+puzzle do caminho principal (cordas emaranhadas: teleporte ao início da dungeon; câmara do Faraday:
 devolução ao ponto de leitura). Aqui, uma peça mal encaixada simplesmente não se fixa: ela desce
 de volta à bancada no puxão seguinte da corda, sem penalidade de tempo de percurso, sem dano, sem
 teleporte, sem escalar castigo entre uma tentativa e a próxima. O jogador tenta de novo na hora,

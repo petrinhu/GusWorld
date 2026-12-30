@@ -57,13 +57,13 @@ Isto é **knowledge-gate**, no mesmo padrão já canônico do projeto (ex.: "Kno
 
 **Onde:** um documento in-world da Sterling Corp (relatório de produção/estoque/financeiro), no formato já canônico de `docs/narrative/in-world-docs.md` (numeração "doc N": o próximo número livre é trabalho de quem redigir o documento, não reservado aqui).
 
-**O tell, ao nível de mecanismo (não de números exatos, que são prosa/conteúdo, L-76):** o relatório traz uma sequência de valores cujos primeiros dígitos **não seguem** o padrão que a cena com Inácia ensinou o jogador a esperar. A direção exata é decisão de quem escrever o documento. Só quando a flag do Momento 1 é verdadeira o jogo expõe uma opção de diálogo/observação nova sobre o documento ("os números não fecham"), puxando o mesmo faro que Inácia ensinou, sem repetir a explicação dela.
+**O tell, ao nível de mecanismo (não de números exatos, que são prosa/conteúdo, L-76):** o relatório traz uma sequência de valores com um sinal que só a cena com Inácia ensina a notar (qual sinal é área cifrada, `docs/_secret/mecanicas/faro-de-inacia-solucao.md`). A direção exata é decisão de quem escrever o documento. Só quando a flag do Momento 1 é verdadeira o jogo expõe uma opção de diálogo/observação nova sobre o documento ("os números não fecham"), puxando o mesmo faro que Inácia ensinou, sem repetir a explicação dela.
 
 **Onde isto entra na história:** documento de missão contra a Sterling Corp (infiltração/heist, o tipo de conteúdo que já move o corpus, cf. `in-world-docs.md`); vira evidência/plot beat sobre números fabricados, reforçando o tema já canônico "Sterling = bug declarado feature" (`docs/narrative/comic-reliefs.md`).
 
 ## 6. Interface: nada novo, por desenho (GW-27)
 
-**Nenhuma tela nova é necessária ou proposta aqui.** Tanto o registro de números (Momento 1) quanto o "tell" do documento (Momento 2) são resolvidos inteiramente em **texto de diálogo e entrada de Diário**, seguindo o padrão já em uso no projeto para conteúdo do tipo `.dlg.txt` (`docs/narrative/comic-reliefs.md`, "Como estas cenas chegam ao jogador": direção cênica vira narração, não animação). **Não existe gráfico de barras, histograma nem qualquer visualização de distribuição de dígitos no v1 deste conteúdo**: isso seria interface nova e cai direto na GW-27 (nenhuma interface nasce antes do GlintFx). Se um dia alguém propuser um histograma visual como melhoria, ele nasce bloqueado até a camada `present/` existir, e não faz parte deste canon.
+**Nenhuma tela nova é necessária ou proposta aqui.** Tanto o registro de números (Momento 1) quanto o "tell" do documento (Momento 2) são resolvidos inteiramente em **texto de diálogo e entrada de Diário**, seguindo o padrão já em uso no projeto para conteúdo do tipo `.dlg.txt` (`docs/narrative/comic-reliefs.md`, "Como estas cenas chegam ao jogador": direção cênica vira narração, não animação). **Não existe gráfico de barras, histograma nem qualquer visualização do padrão no v1 deste conteúdo**: isso seria interface nova e cai direto na GW-27 (nenhuma interface nasce antes do GlintFx). Se um dia alguém propuser um histograma visual como melhoria, ele nasce bloqueado até a camada `present/` existir, e não faz parte deste canon.
 
 ## 7. Conferência dos 14 cortes (GW-29): nenhuma colisão encontrada
 
@@ -94,7 +94,7 @@ Aplicado nesta mesma fatia (canon do líder, não invenção de agente): `CHARS.
 ## 10. Pendências explícitas, para o líder e para o `economy-designer`
 
 1. **Quantos números o jogador precisa coletar** no Mercado antes do padrão do vendedor suspeito ficar identificável: fechado, área cifrada.
-2. **Margem/critério de "suspeito"** (quantos dígitos altos, de quantos, contam como anomalia): continua pendente de medição, por ordem explícita do líder. Proposta de fórmula/tabela paramétrica (nunca número literal no corpo da regra, GW-17), não de valor único; fica com `economy-designer`.
+2. **Margem/critério de "suspeito"** (a medida é área cifrada, `docs/_secret/mecanicas/faro-de-inacia-solucao.md`, seção 5): continua pendente de medição, por ordem explícita do líder. Proposta de fórmula/tabela paramétrica (nunca número literal no corpo da regra, GW-17), não de valor único; fica com `economy-designer`.
 3. **Nome de exibição da conquista e o texto exato da fala de Inácia e do documento do vilão:** prosa final, `narrative-writer` (L-76).
 4. **De onde vem o NOME formal do padrão** para o jogador: fechado, área cifrada.
 5. **Item novo de `TODO.md`** (não editado por mim, ordem explícita do team lead): sugestão de próximo ID livre medido em `TODO.md`, **D53** (maior D em uso hoje é D52), sem pré-requisito estrito, mas natural depender de nada além deste documento. Numeração de "doc N" em `in-world-docs.md` para o documento do vilão também não reservada aqui, pelo mesmo motivo.

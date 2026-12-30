@@ -11,9 +11,7 @@ Prosa final (a fala do Gus, se houver, e qualquer redação além das linhas ilu
 `narrative-writer`, por L-76 global: este documento é arquitetura, não prosa.
 
 **Ponteiros (GW-30):** cena em `docs/narrative/comic-reliefs/easter-eggs-educacionais.md` (EE-25);
-NPC em `CHARS.md` §6 (Joaquim Bartolomeu), mora na Zona do Silêncio; taxonomia e naming de carta em
-`docs/design/mecanicas/cartas-technomagik.md` §2.2 e `docs/design/mecanicas/cartas/pulso_eletrico.md`
-(padrão de carta comum de família Elétrico). As 2 áreas secretas já fechadas da Zona do Silêncio
+NPC em `CHARS.md` §6 (Joaquim Bartolomeu), mora na Zona do Silêncio. As 2 áreas secretas já fechadas da Zona do Silêncio
 (`docs/design/dungeons/areas-secretas/07-zona-silencio-mista.md`) e o orçamento de 34 áreas secretas
 (`mundo-topologia.md` §4.1) não são tocados por este documento.
 
@@ -35,8 +33,7 @@ errada e ele finge não saber do que está se falando"*, e *"se você sair daqui
 conheci."* Ele é exatamente o tipo de NPC que teria topado, nos próprios reparos de cabo e nos
 diagramas velhos do distrito, com um nome riscado que ele mesmo não sabe explicar, sem qualquer
 pista de para onde ele apontava, e que repassaria essa curiosidade ao Gus sem fingir saber mais do
-que sabe (a distância entre onde Joaquim achou o nome e onde a porta realmente fica é o ponto, e faz
-parte da área cifrada).
+que sabe.
 
 Nenhum outro NPC medido no corpus (CHARS.md completo, `docs/narrative/characters/`) combina, ao
 mesmo tempo, acesso físico a registros antigos do distrito e a voz de quem guarda segredo por ofício
@@ -57,9 +54,7 @@ sem nunca mentir sobre o que sabe. Por isso a escolha recai sobre ele, e não so
 > JOAQUIM: "Já te disse o que sei: Pauli. Não vou repetir de outro jeito só porque você quer mais
 > fácil. E se você achar antes de mim, me faz um favor: não me conta como foi. Eu não perguntei."
 
-A fala nunca afirma que Pauli é gente, e nunca mente: Joaquim genuinamente não sabe quem ou o que é
-Pauli, só repassa um nome que encontrou. Isso cumpre a exigência do líder (§1): o jogador imagina uma
-pessoa, sem que o jogo tenha dito uma mentira em nenhum momento.
+O que a fala cumpre da exigência do líder (§1) é área cifrada, no arquivo indicado no topo.
 
 ### Gatilho de disponibilidade (FECHADO, decisão do líder 12/09/2026)
 
@@ -69,26 +64,12 @@ que o jogador pode conversar com Joaquim, a missão já existe e pode ser aceita
 
 ## 3. A trava: a piada nunca se explica dentro do jogo
 
-Nenhum personagem, em tempo algum, diz:
-
-- que Pauli é ou não uma pessoa;
-- qualquer termo de física, biografia real ou explicação da referência;
-- onde a porta fica, antes de o jogador topar com ela por conta própria.
-
-O jogo nunca zomba do jogador por ter procurado um NPC chamado Pauli, e a porta é achável por
-exploração normal, por quem nunca ouviu a fala de Joaquim e nunca soube de nenhuma referência: quem
-topa com ela sem contexto entra do mesmo jeito e recebe a mesma recompensa. Quem conhece a
-referência real ganha só a piada, nunca um atalho, item extra ou vantagem mecânica que quem não
-conhece não tenha.
-
-**Frase-guarda:** qualquer redação futura que explique a referência, confirme ou negue Pauli como
-pessoa, ou dê vantagem mecânica a quem entende a piada, contradiz esta decisão.
+Nenhum personagem, em tempo algum, explica a piada, e quem a entende não ganha vantagem mecânica
+nenhuma. O que nunca se diz, item a item, e a frase-guarda inteira são área cifrada, no arquivo indicado no topo.
 
 ## 4. O que ainda fica para produção
 
-- Posição exata da porta dentro do grafo interno do local onde ela fica (fica para produção, junto
-  do layout fino da área, `mundo-topologia.md` §10 item 1).
-- Efeito numérico exato da carta que a porta guarda: `economy-designer`.
+- Duas medidas de conteúdo, descritas na área cifrada, no arquivo indicado no topo.
 - Redação final de qualquer linha além das ilustrativas acima: `narrative-writer`, L-76 global.
 
 Local, recompensa e gatilho (as três frentes que o líder decidiu em 12/09/2026) estão fechados na
@@ -98,13 +79,4 @@ Local, recompensa e gatilho (as três frentes que o líder decidiu em 12/09/2026
 
 Varredura contra o corpus público, refeita nesta rodada (12/09/2026):
 
-- **"Pauli" (qualquer grafia, case-insensitive):** achado só neste documento e em
-  `easter-eggs-educacionais.md` (a cena EE-25, que cita o NPC e a fala, sem local nem número).
-- **O número da porta, procurado como número isolado (valor na área cifrada):** 0 ocorrências no lado público desta sidequest;
-  ocorrências alheias em outros arquivos do corpus (linhas de arquivo citadas por número, código de
-  saída de processo) não têm relação com esta piada.
-- **Termos de referência física (lista na área cifrada):** 0 ocorrências no lado
-  público.
-
-**Total: nenhuma ocorrência pública liga "Pauli" ao número da porta fora deste ponteiro para a área cifrada.**
-Nenhum NPC, lugar ou item chamado Pauli existe no corpus.
+O resultado, item a item, é área cifrada, no arquivo indicado no topo.

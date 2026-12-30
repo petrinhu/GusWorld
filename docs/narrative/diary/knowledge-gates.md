@@ -99,7 +99,7 @@ A escolha vem **depois da última luta, na própria arena da Cúpula** (ato 3). 
 
 **Sem trava por categoria:** nenhuma categoria com poucos pontos fecha a saída norte ou a oeste; só a porcentagem do total conta, e no Ouro também o padrão (decisão do líder de 24/12/2026).
 
-**O padrão da saída oeste** é o padrão numérico recorrente na borda da Selve Profunda (`environments/08-selve-profunda.md` §7), sem ligação com o F099 nem com o Locke Core. A resposta dele se desenha à parte, sem pista que aponte para ela (GW-38; decisão do líder de 25/12/2026).
+**O padrão da saída oeste** é área cifrada, `docs/_secret/decisoes-de-enigma.md`, seção 7. A resposta dele se desenha à parte, sem pista que aponte para ela (GW-38; decisão do líder de 25/12/2026).
 
 ### 4.1 Bronze (rota de fuga, low-knowledge)
 

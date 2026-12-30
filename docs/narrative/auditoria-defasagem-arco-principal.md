@@ -170,8 +170,8 @@ na fase dois, além de descrever a fase um e o destino de Sterling de um jeito q
   `mundo-topologia.md:319`: "a decisão de ending entre três rotas". `deep/settings/08-selve-profunda.md:47`:
   decisão "em uma das três rotas que se abrem da borda externa do Núcleo".
 - **As rotas e o jogador.** `environments/08-selve-profunda.md:158-161`: leste (Bronze, fuga), norte
-  (Prata, confronto direto), oeste (Ouro, compilação reversa), e a oeste só abre "se Gus reconhece o
-  padrão numérico recorrente correto na borda". `:162`: "O jogador entra por uma das três. Caminho
+  (Prata, confronto direto), oeste (Ouro, compilação reversa), e a oeste só abre com o padrão
+  da borda (área cifrada, `docs/_secret/decisoes-de-enigma.md`, seção 7). `:162`: "O jogador entra por uma das três. Caminho
   influencia ending. Mecânica de seleção é silenciosa."
 - **A ponte já escrita.** `knowledge-gates.md:96`: gradiente knowledge-gated, clímax estrutural igual.
   `:98`: Knowledge baixa só lê a rota leste como opção real, média lê leste e norte, alta lê as três, e

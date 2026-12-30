@@ -19,7 +19,7 @@
 > problema, num distrito alagado diferente, ver §10 abaixo). `docs/design/mecanicas/cartas/euler.md`
 > (a carta Ponte de Euler / Bridge-Walk). GW-26 (perspectiva 3/4 top-down fixa, sem eixo de altura).
 > GW-27 (nenhuma marcação de interface antes de o GlintFx traduzir marcação). Mesma trava de
-> "o jogador resolve" da espiral de Ulam (`mundo-topologia.md` §4 item 13) e das cordas emaranhadas
+> "o jogador resolve" da câmara do Faraday (`mundo-topologia.md` §4 item 13) e das cordas emaranhadas
 > (`docs/design/dungeons/catedrais-cordas-emaranhadas.md`).
 >
 > **A resposta do enigma e a matemática por trás da malha são área cifrada:**
@@ -95,7 +95,7 @@ escala de mundo, `mundo-topologia.md` §9); não resolver custa tempo e repetiç
 
 ## 6. A trava obrigatória: o jogador resolve
 
-Mesma exigência da espiral de Ulam e das cordas emaranhadas (decisão do líder, 12/09/2026, verbatim:
+Mesma exigência da câmara do Faraday e das cordas emaranhadas (decisão do líder, 12/09/2026, verbatim:
 "o jogador resolve, nao é pra ser automatico"). Três coisas nunca acontecem nesta dungeon:
 
 1. **Nenhum personagem anuncia o padrão.** O Gus não nomeia a matemática por trás da malha e não

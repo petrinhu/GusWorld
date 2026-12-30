@@ -6,7 +6,7 @@
 
 ## Por que o jogador vem
 
-Na primeira missão, a fonte do defeito transmite de baixo. O Gus desce pela boca do Pátio de Sucata aos níveis de cima, acha o aparato da Era 1 num pilar menor da mesma obra antiga, encontra o Cauã hostil, desliga o aparato com ele e luta na saída. A fonte da interferência da masmorra e a máquina de passagens são duas máquinas (decisão do líder de 26/12/2026); qual das duas é o aparato: em aberto, aguarda o líder (`save-por-local.md` §6, item 9). Depois, os Dutos são o lar do Cauã, a volta de aprofundamento do arco dele (a disputa dos runners, o laboratório FIR e o payoff da Subestação 7) e o caminho até o pilar grande do nível 5, que fica para depois (decisão do líder de 23/12/2026).
+O motivo da descida, na primeira missão, é área cifrada, `docs/_secret/investigacao-da-abertura-solucao.md`. O Gus desce pela boca do Pátio de Sucata aos níveis de cima, acha o aparato da Era 1 num pilar menor da mesma obra antiga, encontra o Cauã hostil, desliga o aparato com ele e luta na saída. A fonte da interferência da masmorra e a máquina de passagens são duas máquinas (decisão do líder de 26/12/2026); qual das duas é o aparato: em aberto, aguarda o líder (`save-por-local.md` §6, item 9). Depois, os Dutos são o lar do Cauã, a volta de aprofundamento do arco dele (a disputa dos runners, o laboratório FIR e o payoff da Subestação 7) e o caminho até o pilar grande do nível 5, que fica para depois (decisão do líder de 23/12/2026).
 
 ## Marcos dos níveis de cima, vistos de longe na tela
 

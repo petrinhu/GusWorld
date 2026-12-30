@@ -542,7 +542,7 @@ Em ordem de importância para o enredo e para o leitor. Ordem de autoridade usad
    - Resolução: decidido pelo C-level em 22/12/2026 (PZ-9): o Hilário Tepenkov morre em -7, e o irmão-aprendiz do Bento morre antes de -7, sem nome; o Hilário de -80 é a origem do nome, porque a Ordem dá aos aprendizes o nome de mestres que caíram. Confirma o que o teste usou.
 
 10. **As possessões e o autômato da abertura: são dele?**
-    - Abertura:295 (passo 2: aparatos "possuídos"), :298 (passo 5: "a fonte ainda transmite de baixo") e :301 (passo 8: autômato "possuído" pelo mesmo sinal); o Patch-Zero é só o ruído "dentro dele" (:299), "Distinto do gancho da 'força antiga'" (:357).
+    - Abertura:295 (passo 2: aparatos "possuídos"), :298 (passo 5: área cifrada, `docs/_secret/investigacao-da-abertura-solucao.md`) e :301 (passo 8: autômato "possuído" pelo mesmo sinal); o Patch-Zero é só o ruído "dentro dele" (:299), "Distinto do gancho da 'força antiga'" (:357).
     - Nenhuma fonte diz se o sinal que possui os aparatos é dele, do aparato da Era 1 ou da força antiga.
     - Usado: só delimitou a janela: as possessões e o autômato ficaram fora da medição. Se o líder os atribuir a ele, sobem E3, E5 e N5 da rodada 2 e cai o A3.
     - Resolução: decidido pelo C-level em 22/12/2026 (PZ-10): o sinal que possui os aparatos e o autômato vem da fonte de baixo, o gancho da força antiga, e o Patch-Zero só pega carona como ruído dentro do autômato; o jogador e o Diário do Gus o culpam até o gancho ser pago. Confirma o recorte do teste, e as notas não mudam.

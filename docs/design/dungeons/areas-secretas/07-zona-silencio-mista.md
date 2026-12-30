@@ -2,7 +2,7 @@
 
 > Tipo: **mista** · Áreas secretas: **2** · Nível: conceito (ver `_INDEX.md`).
 >
-> **Momento no jogo (decisão do líder de 26/12/2026, 14:01):** logo depois da Zona do Silêncio #1, na mesma visita. A parte do Tusk, o bolsão sob a Torre Mater, segue opcional lá dentro.
+> **Momento no jogo (decisão do líder de 26/12/2026, 14:01):** logo depois da Zona do Silêncio #1, na mesma visita. A parte do Tusk segue opcional lá dentro.
 >
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 7 (linear com bolsões; combate abafado,
 > inimigos que só reagem a vibração, + pequenos puzzles acústicos; respiro de variedade após a

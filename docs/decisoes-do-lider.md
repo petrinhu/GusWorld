@@ -169,11 +169,11 @@ O critério de entrada é **permanência**, não tema: entra decisão que, se co
 | Data | Assunto | A decisão | Verbatim | Onde vive |
 |---|---|---|---|---|
 | 12/09/2026 | enigmas resolvidos pelo jogador | Nenhum enigma do jogo cede por ferramenta do jogo em vez do jogador: nenhuma fala, HUD, scan ou contorno aponta a resposta; o jogo confere só o acerto | "o jogador resolve, nao é pra ser automatico" | `GODS_LAWS.md` §GW-38 |
-| 12/09/2026 | espiral de Ulam | O puzzle da Área Faraday se resolve com a espiral de Ulam | "quero a espiral de ulam como resolucao de um puzzle de dungeon ou caverna" | `docs/design/mundo-topologia.md` §4, item 13 |
+| 12/09/2026 | puzzle da Área Faraday | Decisão guardada na área cifrada, `docs/_secret/decisoes-de-enigma.md` | - | `docs/design/mundo-topologia.md` §4, item 13 |
 | 12/09/2026 | cordas emaranhadas | Decisão guardada na área cifrada, `docs/_secret/decisoes-de-enigma.md` | - | `docs/design/dungeons/catedrais-cordas-emaranhadas.md` |
 | 12/09/2026 | pontes de Königsberg | As Sete Pontes de Königsberg, nas vielas da Periferia, se fundem com a missão que concede a carta do Euler | "Fundir: a missão do Euler passa a acontecer nas vielas" | `docs/design/dungeons/periferia-pontes-de-konigsberg.md` |
 | 12/09/2026 | jardim de Conway, piso mutilado, vitral de quatro cores | Três puzzles aprovados: jogo da vida na Selve Sombria, piso mutilado no Setor Mirage, e o vitral das quatro cores dentro da área secreta B das Catedrais (sem criar área nova, preservando o par Fibonacci 21+34=55) | - | `docs/design/dungeons/selve-sombria-jardim-de-conway.md`; `docs/design/dungeons/mirage-piso-mutilado.md`; `docs/design/dungeons/areas-secretas/catedrais-vitral-quatro-cores.md` |
-| 12/09/2026 | sidequest "Procure por Pauli" | O NPC da sidequest mora longe da porta que o nome aponta (número da porta em área cifrada) | "o npc tem que morar em lugar distante de onde fica a porta [...]" | `docs/design/mecanicas/sidequest-procure-por-pauli.md` |
+| 12/09/2026 | sidequest "Procure por Pauli" | Decisão guardada na área cifrada, `docs/_secret/decisoes-de-enigma.md` | - | `docs/design/mecanicas/sidequest-procure-por-pauli.md` |
 | 12/09/2026 | o faro da Inácia | O Diário dá nome ao padrão; o verbete completa após um número fechado de observações de mercado pelo jogador (o valor exato é área cifrada); o catálogo educacional fica separado do catálogo de homenagens por critério escrito | - | `docs/design/mecanicas/faro-de-inacia.md` |
 | 12/09/2026 | áreas secretas da Selve Profunda Kola | As duas áreas secretas aprovadas; o arquivo sai do estado de retido | - | `docs/design/dungeons/areas-secretas/12-selve-profunda-kola.md` |
 | 12/09/2026 | solução de enigma na área cifrada | A solução de cada enigma vai para a área cifrada; o que o jogador vê no jogo fica público | "empurra pro cripto" | `docs/_secret/dungeons/` (caminho citável, conteúdo cifrado) |
@@ -407,7 +407,7 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
   - X-15 e X-18 foram ao líder (Q-1 e Q-3), e nada muda até a resposta.
   - FA4, NE4, JD1, VO2 e MB1, enredo por Mestre: a cadeira honorária do Faraday era uma a mais, fora da conta dos quinze fundadores, e ele a recusou; o selo do Newton atesta o peso, e a troca escolheu a moeda; o John Dee viveu entre a Queda parcial de -750 e o Êxodo de -720; não há "Ghost do Volta", e quem ensina a energia é o Tavus-Eco, uma vez só; o Mandelbrot mediu a margem do Verdor antes da Atelaiá, sem crédito.
   - GB1 (A e B), enredo: o Giordano Bruno vive o meio século de instabilidade antes da Queda Parcial, de cerca de -800 a -750, e assim "meio século" e "lacração iminente" ficam como estão, com a timeline e o cap-02 (lacração e Queda em ~-750, Êxodo em ~-720) e com o `CHARS.md`, que só diz Era 1; ganha a história, porque a heresia dele, de que o colapso era apenas um jeito de acabar entre vários, vem às vésperas da lacração, quando a Ordem mais precisava de silêncio, e o Dee, que viveu depois da Queda (JD1), herda o ofício que acabou de queimar o Bruno.
-  - GB5 (B), GB6 (A) e GB10 (A), enredo: o interior do Bruno é a cripta da catedral menor onde o processo se encerrou, com as ruínas hoje na área das Catedrais Neo-Sylvania, longe de onde quer que a Catedral-Mãe tenha estado, e a "ravina do vilarejo-fronteira" do design sai; o espelho de obsidiana é do Dee, pela regra anti-triangulação do OBRA, e o puzzle do Bruno usa uma pedra-cantante polida até refletir, rachada em sete lascas, que amarra o puzzle à tese dele ("outra pedra canta a mesma nota") e às pedras que cantam do cap-06, sem os "espelhos de escuta" da Tabula Rasa, que o cap-06 não traz; a dica do Diário no §5 fica intocada, e o "espelho" dela vale como metáfora da pedra polida; quem o julgou foi um remanescente itinerante do ofício, sem nome, e o "Inquisidor-Mestre" do backlog é o ofício, não uma pessoa nomeada.
+  - GB5 (B), GB6 (A) e GB10 (A), enredo: o interior do Bruno é a cripta da catedral menor onde o processo se encerrou, com as ruínas hoje na área das Catedrais Neo-Sylvania, longe de onde quer que a Catedral-Mãe tenha estado, e a "ravina do vilarejo-fronteira" do design sai; o espelho de obsidiana é do Dee, pela regra anti-triangulação do OBRA, e a parte do puzzle do Bruno é decisão guardada na área cifrada, `docs/_secret/decisoes-de-enigma.md`; quem o julgou foi um remanescente itinerante do ofício, sem nome, e o "Inquisidor-Mestre" do backlog é o ofício, não uma pessoa nomeada.
   - GB7 e GB8 (C, sem edição): o eco guarda a tese como ele a pregou, uma hipótese, e cantar uma hipótese não revela nada; a rede da Era 2 nomeou o fenômeno pela raiz `tavus-`, a taxonomia da Era 3 o classifica com esse nome nas variantes técnica e arcana, e o "nome híbrido moderno da Era 3" do `technomagik.md` se lê como o registro em que o nome vive hoje.
   - GB3, GB4, GB9 e GB11 (A): a carta do Bruno duplica sempre o Gus, porque só ele leva carta especial (decisão do líder de 07/12/2026), e a presença "em dobro" é o sprite translúcido, enquanto o modelo do eco, por status ou com quarto ator, foi ao líder (QA-5); o título que a interface mostra é "Cantar pra Outra Pedra", e "Echo-Self" é a alcunha do efeito (X-17), com a chave `CARD_EXEC_BRUNO_NAME` no encaminhamento ao CTO; o deep dele segue as transversais X-12, X-20 e X-27, e a nota da carta OCU-01 no OBRA se atualiza; e é o deep do Bruno que abre o cluster oculto. O GB2 foi ao líder (QA-1).
   - AR1, ON1, ON2, ON3, ON5, EX1, EX2, EX4, EX5 e CA1 a CA7 (A, aplicam decisões já tomadas, quase todas do líder em 07/12/2026): o `style-guide.md` passa a dizer a regra da §4.4 também nas §6, §12 e §13; a câmera é 3/4 fixa (GW-26), e o roteiro da abertura deixa de ensinar a girá-la; com o modo sem pressa ligado, a escolha da carta da Volta espera o jogador; o save tem quatro modos fixos (G3), com o modo sem pressa como opção à parte; a primeira fatia vai a três testadores da família, sem ajuda; o scan mostra só o que existe, quem deduz o padrão é o jogador (GW-38), e a leitura tem duas camadas, a grátis e a paga; a linha do Turing no rascunho de statlines passa a dizer o efeito decidido, porque o puzzle cede só ao jogador; o cone de visão é em leque, apontando para onde o desenho olha, e o `level-designer` confere se o blockout 7×5 do `puzzle-gambito.md` continua solucionável; carta não se fabrica, só se copia, a COMUM recebe o modificador no cast e pode ser copiada na bancada do mercado negro, e o Tavus-Eco do mestre entrega a carta especial pronta, pela própria mão; e há um espaço único de especial, que nos dois HTML da bancada vai ao `ux-ui-designer`, com verificação do `qa-engineer`.
@@ -826,10 +826,10 @@ As entradas abaixo são decisões do C-level tomadas sob o autopilot, não decis
 
 ### 2026-12-22 23:40 -0300 | Colisão 9: dungeon do arco do Tusk | a ratificar
 - Pergunta: onde fica a dungeon do arco do Tusk na Zona do Silêncio, que só tem 2 dungeons?
-- Opções: (1) na Zona do Silêncio #2 (mista), num bolsão escondido sob a Torre Mater, sem tranca: o discurso de Cardoso dá a pista de onde procurar; (2) na Zona #1, lar da Linda; (3) virar cena de clímax do §4.2.
+- Opções: três, guardadas na área cifrada, `docs/_secret/decisoes-de-enigma.md`.
 - Escolha: (1). A Câmara Última Frequência sai do texto do arco, porque é a sede do Underground, linha da Linda.
-- Gancho que planta: quem já atravessou a Zona #2 passou ao lado do esconderijo sem vê-lo; quem o achar antes do discurso encontra pobreza e protótipos sem saber de quem são, e só o arco dá nome a eles.
-- Por quê: escondido, não trancado, como pede o C-02 (`mundo-topologia.md` §1: gating só por dificuldade); a pesquisa mostra a volta que revela a sala não vista como o retorno que mais rende. Cabe: câmaras ≥2 / 5 vão a ≥3 / 5, enigmas ≥2 / 3 vão a ≥3 / 3 (a dedução do bolsão), folga de enigmas zera. A caracterização do Tusk não muda.
+- Gancho que planta: guardado na área cifrada, no mesmo arquivo.
+- Por quê: escondido, não trancado, como pede o C-02 (`mundo-topologia.md` §1: gating só por dificuldade); a pesquisa mostra a volta que revela a sala não vista como o retorno que mais rende. Cabe: câmaras ≥2 / 5 vão a ≥3 / 5, enigmas ≥2 / 3 vão a ≥3 / 3, folga de enigmas zera. A caracterização do Tusk não muda.
 - Porta: mão dupla
 - Custo de reverter: quatro edições (Tusk, mundo-topologia, orçamento em dois pontos).
 - Decidiu: Capitolino (CPO)
@@ -3043,7 +3043,7 @@ As entradas abaixo são decisões e ordens do líder. Quando uma delas traz uma 
 - 9: **não abrir** colunas novas no orçamento.
 - 10: **autorizado** um agente a abrir a parte cifrada da dungeon final e devolver **só números**.
 - 11: a Área faraday **mantém a vaga de carta**.
-- 12: a dungeon do arco do Tusk é um **bolsão na Zona #2**, sob a Torre Mater, sem tranca; o total de 13 se mantém.
+- 12: onde fica a dungeon do arco do Tusk é decisão guardada na área cifrada, `docs/_secret/decisoes-de-enigma.md`; o total de 13 se mantém.
 - Decidiu: o líder.
 
 ---
@@ -3267,7 +3267,7 @@ As entradas abaixo são decisões e ordens do líder. Quando uma delas traz uma 
 ### 2026-12-23 11:29 -0300 | Combate 32 e 33, Euler e Periferia
 - 32: velocidade do inimigo comum **8**.
 - 33: na fase futura do save, o convertido ganha **ponto de conferência novo**.
-- Euler: o interior é uma casa vazia de propósito, com **um enigma e o eco**, e a carta continua nas vielas.
+- Euler: como é o interior é decisão guardada na área cifrada, `docs/_secret/decisoes-de-enigma.md`; a carta continua nas vielas.
 - Periferia: **teto 3** em câmaras e enigmas.
 - Decidiu: o líder.
 
@@ -3880,7 +3880,7 @@ As entradas abaixo são decisões e ordens do líder. Quando uma delas traz uma 
 
 
 ### 2026-12-23 15:48 -0300 | Ratificação H1-23 a H1-26
-- Bruno: às vésperas da queda; cripta, pedra em sete lascas, juiz sem nome.
+- Bruno: às vésperas da queda; cripta, puzzle na área cifrada, `docs/_secret/decisoes-de-enigma.md`, juiz sem nome.
 - Codificadora: duas leituras abertas.
 - Masmorra final: recuar o texto público para dizer só que há segredo (histórico fica).
 - Decidiu: o líder (todas as recomendadas).
@@ -4952,7 +4952,7 @@ Texto repassado pela gerência e confirmado pelo líder nesta sessão, verbatim:
 - A22: quantas sementes voltam depende só do final: nenhuma no Bronze, cerca de 60% na Prata e todas no Ouro. A sub-quest da base abandonada segue opcional e não muda a conta.
 - A23: na última luta, o companheiro que fica fora das quatro vagas fica na borda da arena, segurando a linha com os adultos, sem jogar.
 - A24: ir com o Dante ao bunker só soma Knowledge e não muda ramo, final nem cena.
-- A25: o padrão da saída oeste é o padrão numérico que se repete na borda da Selve Profunda, sem ligação com o F099 nem com o Locke Core. A resposta é desenhada à parte, sem pista que aponte para ela.
+- A25: a decisão sobre o padrão da saída oeste está guardada na área cifrada, `docs/_secret/decisoes-de-enigma.md`.
 - A26: a revelação do Seu Bertoldo pede só conhecer, por qualquer fonte, a figura que a ficha dele nomeia.
 - A29: a Catedral-Mãe é obra de gerações, começada por volta de -950, que termina quando o Helíaco Vyr a ergue e calibra, aos vinte e um anos.
 - A30: a fundação da Ordem Recursiva em -148 é informal no estatuto e cerimonial no rito. Nos 144 organismos da Orla Recursiva, a Atelaiá fez o catálogo de campo e a Anhuera o registro formal, sem edição.
@@ -5205,7 +5205,7 @@ Aprovadas pelo líder sobre as amostras de gusworld-cores-das-familias.html (md5
 - **Rádio:** fala primeiro o artefato a cujo lugar o jogador voltar primeiro.
 - **Newton:** missão própria até a chave de três dentes (encomenda, nichos vazios, lacre), em que o jogador descobre que a chave se diz.
 - **Catedrais menores:** um Mestre em cada (Newton na Atelaiá, Bruno na São Vargas, Dee na São Camilo, Pythagoras na Quarta).
-- **Euler:** a malha acorda o eco, a casa vazia o recebe, e o erro devolve o grupo à entrada com os dois portões no estado inicial.
+- **Euler:** decisão guardada na área cifrada, `docs/_secret/decisoes-de-enigma.md`.
 - **Maxwell e Tesla:** o Maxwell passa a compor a luz em sala escura.
 - **Núcleo e diálogos (verbatim):** "opcao um e todos os mestres devem ter dialogo que fique clara a criacao/invento/descoberta dele, sem ser uma aula, mas um diálogo que envolva sua criacao e tenha a ver com o jogo e enigma onde encontrar o próximo". Opção um: os cinco do Núcleo em corrente de história.
 - **Parte 1 da busca:** começa no discurso do Cardoso no Dia do Tomo, repetido até ser ouvido.
@@ -6147,3 +6147,40 @@ O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. A hora do t
 **Segue em aberto, com o líder:** quanto de velocidade a lentidão do Newton tira; o ajuste do veneno, da torre e dos outros danos fixos à escala nova; os sete nós do outro ramo e o ponto do ramo em que cada divisão fica; que traço da personalidade decide o lado, e o lado do Gus; e que nó e que equipamento aumentam a mão do Gus.
 
 **Onde se aplica:** `docs/design/mecanicas/combat.md`, `arvores-de-habilidade.md`, `deck-mao-sistema.md`, `cartas-technomagik.md` (§7.3 nova), `battle-screen.md`, `conquistas.md` (nº 77), `cartas/newton.md`, `cartas/maxwell.md`, `cartas-comuns-statlines.md` e `save-por-local.md`, todos em `docs/design/mecanicas/`; `docs/design/pillars.md`, `docs/design/roster-analogos/_EFEITOS-ESCOLHIDOS.md` e `docs/narrative/lingua/02-lexico-semente.md`. O `docs/design/mecanicas/economia.md` (§3.5, §7.1, §7.3, §7.4 e §7.6) e o `mini-mapa.md` (§0) também mudaram.
+
+## 2026-12-30 11:00 -0300, luta e dinheiro: lentidão, dano fixo, árvores, níveis das peças e token-rádio
+
+O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. A hora do título é a do registro. Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz. Todo número de jogo está a testar.
+
+### Luta e árvores
+
+- **Lentidão do Newton:** tira 3 de velocidade por 3 turnos; um inimigo comum tem 8. "Tira 3 (Recomendado)".
+- **Danos fixos:** o veneno comum vai a 3 por turno e o forte a 5; a torre do Dante atira 3 e a pesada 5; a torre que cai explode com 1, 3 ou 5, e a pesada com 2, 5 ou 8, conforme faltem um, dois ou três tiros; a Sobrecarga queima 5, 3 e 1. O totem de veneno, com 12 no total, fica como está e se mede. "Baixar agora (Recomendado)".
+- **O nó do outro ramo, o de examinar:** Gus, depois de examinar o campo, a próxima carta da família favorecida custa 1 de mana a menos; Cauã, o golpe básico também examina; Jaci, examinar um envenenado estica o veneno em 1 turno; Linda, examinar quem está sob interferência a passa para outro do mesmo tipo. "Aprovar os quatro (Recomendado)". Bento, examinar dá a ele um escudo de metade da defesa; Iara, examinar deixa o alvo exposto em 13% por 1 turno; Dante, a torre passa a mirar quem ele examina. "Aprovar os três (Recomendado)".
+- **Onde o ramo se divide:** "No último ponto (Recomendado)".
+- **Modo automático:** os três companheiros mais inventivos pegam o lado que muda o jeito de jogar, e os outros três, o da força. "Baixar a linha (Recomendado)".
+- **O Gus no automático:** "Um de cada (Recomendado)".
+- **A mão do Gus:** uma carta a mais com o último ponto da árvore e uma com uma peça do Tavus-Drive, que ocupa vaga; vai de 5 a 7. "Um ponto e uma peça (Recomendado)".
+
+### Dinheiro e peças
+
+- **Os três níveis das onze peças:** a tabela inteira está em `docs/design/mecanicas/economia.md` §7.6. "Aprovar todas (Recomendado)".
+- **Peças de mestria Sônica e Cinética:** a primeira interferência da luta dura 1 turno a mais; o primeiro empurrão atrasa 8 em vez de 5. "Um degrau cada (Recomendado)".
+- **Carta comum pirata:** 3 tokens no Fácil e no Médio, 2 no Difícil e no Hardcore, e a loja não compra carta pirata. "3 tokens, sem revenda (Recomendado)".
+- **Achado vendido por token enquanto se deve ao hospital:** não abate a dívida. "Pode (Recomendado)".
+- **Patrulha da FIR e missão:** 3 e 13 tokens. "3 e 13 (Recomendado)".
+- **Como se paga o atendimento fora do hospital:** "Só crédito, na hora (Recomendado)".
+- **O atendimento no Difícil:** tira também a fraqueza de quem caiu. "Sim, cura tudo (Recomendado)".
+- **Gargi:** "troca com taxas de câmbio".
+- **Taxa da Gargi:** vende 1 token por 5 créditos e compra 1 token por 2. "Vende a 5, compra a 2 (Recomendado)".
+- **Limite da troca com a Gargi:** "Até 13 tokens por dia (Recomendado)". O dia é o do calendário do jogo.
+
+### O que isto muda em decisões anteriores
+
+- **Troca entre as duas moedas:** a regra de 30/12/2026, de não haver troca direta, ganha uma exceção só, a Gargi.
+- **Desconto da carta pirata:** o preço em token substitui o preço em crédito que saía dos 30%, 50% e 70% de 18/07/2026. A 3 créditos por token, o desconto fica perto de 40% no Fácil e no Médio e de 60% no Difícil e no Hardcore, e segue maior no modo mais difícil.
+- **Pontos em aberto da entrada das 09:40:** ficam respondidos.
+
+**Segue em aberto, com o líder:** o nome da peça que dá mão; se a carta a mais do Gus vem com o oitavo ponto, junto do lado escolhido; e em que ramo o Gus pega cada lado no automático. **Com o CTO:** o piso de 1 na velocidade.
+
+**Onde se aplica:** `docs/design/mecanicas/combat.md`, `arvores-de-habilidade.md`, `deck-mao-sistema.md`, `cartas-technomagik.md`, `cartas-comuns-statlines.md`, `cartas-statlines-rascunho.md`, `cartas/newton.md`, `cartas/_INDEX.md`, `cartas/FORMATO.md`, `economia.md`, `cartas-numeros-proposta.md`, `cartas-hardware-pirataria-energia.md` e `modos-morte.md`, todos em `docs/design/mecanicas/`; `docs/design/pillars.md`, `docs/narrative/tradicoes-cultura.md` e `docs/narrative/diary/entries-manuscrito-glossario.md`.

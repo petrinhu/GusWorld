@@ -10,11 +10,11 @@
 >
 > **Critério que separa este catálogo do de homenagens (decisão do líder, 12/09/2026):**
 > homenagem aponta para obra externa reconhecível; educacional ensina conceito real (matemática,
-> estatística, ciência), sem apontar pra nenhuma obra específica. **A espiral de Ulam**, canonizada
-> na Área faraday (`docs/design/dungeons/areas-secretas/13-area-faraday.md`) e no puzzle principal de
-> `docs/design/mundo-topologia.md` §4, é candidata natural a este mesmo catálogo por esse critério
-> (ensina um padrão real de teoria dos números, não homenageia obra alguma). Fica só registrado
-> aqui, sem mover a entrada dela pra este arquivo agora.
+> estatística, ciência), sem apontar pra nenhuma obra específica. O puzzle principal da Área
+> faraday (`docs/design/dungeons/areas-secretas/13-area-faraday.md`; `docs/design/mundo-topologia.md`
+> §4, item 13) é candidato natural a este mesmo catálogo por esse critério; a razão é área cifrada,
+> `docs/_secret/dungeons/areas-secretas-13-area-faraday-solucao.md`. Fica só
+> registrado aqui.
 
 ### O faro da Inácia (2)
 
@@ -54,8 +54,8 @@ FRAUDE é que é o mal"): a fraude, não o mercado paralelo, é o problema.
 
 **EE-25: "Procure por Pauli"**
 
-Na Zona do Silêncio, Joaquim Bartolomeu recebe o jogador com um nome, não com um mapa. O que esse
-nome esconde fica bem longe de onde ele mora. Mecanismo completo, local, recompensa e gatilho
+Na Zona do Silêncio, Joaquim Bartolomeu recebe o jogador com um nome, não com um mapa.
+Mecanismo completo, local, recompensa e gatilho
 fechados em
 [`docs/design/mecanicas/sidequest-procure-por-pauli.md`](../../design/mecanicas/sidequest-procure-por-pauli.md)
 (GW-30): este arquivo é a cena/flavor, não a especificação.

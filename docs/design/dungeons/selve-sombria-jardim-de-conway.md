@@ -16,7 +16,7 @@
 >
 > **Cross-refs:** `docs/design/mundo-topologia.md` §4 item 9 (Selve Sombria: trilha orgânica
 > ramificada; gimmick de flora matemática + fauna-bug, intacto) e as notas de resolução do mesmo §4,
-> item 13 (a espiral de Ulam) e item 10 (as cordas emaranhadas), com a mesma trava de "o jogador resolve";
+> item 13 (a câmara do Faraday) e item 10 (as cordas emaranhadas), com a mesma trava de "o jogador resolve";
 > ver também a seção 10 abaixo. `docs/design/dungeons/areas-secretas/09-selve-sombria.md`
 > (as 2 áreas secretas já existentes desta dungeon; este obstáculo é distinto delas, não uma
 > terceira). `docs/narrative/environments/02-selve-sombria.md` §2 (landmark Orla Recursiva, o prop
@@ -67,7 +67,7 @@ documento).
 
 O jardim inteiro vive no piso, em grade quadrada 2D, sem eixo de altura e sem câmera que gire ou
 mude de ângulo (GW-26): cabe direto na perspectiva 3/4 top-down fixa do jogo, do mesmo jeito que a
-espiral de Ulam. A antecâmara usa grade 5x5; a câmara cheia usa
+câmara do Faraday. A antecâmara usa grade 5x5; a câmara cheia usa
 grade 13x13, que cabe inteira num único olhar de quem está diante
 dela.
 
@@ -95,7 +95,7 @@ resolver o jardim; perde tempo e enfrenta mais encontros, nunca menos jogo.
 
 ## 7. A trava obrigatória: o jogador resolve
 
-Mesma exigência da espiral de Ulam e das cordas emaranhadas (`mundo-topologia.md` §4, itens 13 e 10,
+Mesma exigência da câmara do Faraday e das cordas emaranhadas (`mundo-topologia.md` §4, itens 13 e 10,
 decisão do líder, 12/09/2026, verbatim: "o jogador resolve, nao é pra ser automatico"). Três coisas
 nunca acontecem neste jardim:
 
@@ -132,14 +132,14 @@ progresso.
 
 **John Horton Conway não está no roster de análogos históricos** (`docs/design/roster-analogos/`,
 medido por busca: nenhuma entrada o cita). Por essa razão, ele não entra no roster nem ganha
-encontro, interior ou carta: fica só como eco de lore, do mesmo jeito que a nota da espiral de Ulam
+encontro, interior ou carta: fica só como eco de lore, do mesmo jeito que a nota da câmara do Faraday
 trata von Neumann.
 
 **Von Neumann é precursor histórico real do autômato celular** (`docs/design/roster-analogos/13-von-neumann.md`
 §1, "autômatos auto-replicantes", projetados em papel décadas antes de qualquer computador rodar um):
 o autômato celular de 29 estados dele antecede e inspira o de dois estados de Conway. Isso não muda
 nada do canon já fechado sobre von Neumann: ele continua sem interior nem puzzle novo na Área
-faraday (`mundo-topologia.md` §4 item 13, última linha da nota da espiral de Ulam), e este documento
+faraday (`mundo-topologia.md` §4 item 13, última linha da nota da câmara do Faraday), e este documento
 não acrescenta nada a ele. É eco sobre eco, não conteúdo novo.
 
 **Um laço de lore com outro puzzle:**

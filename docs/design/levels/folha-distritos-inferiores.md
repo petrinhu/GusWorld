@@ -66,7 +66,7 @@ quarto do Gus → escada do Vance → porta da rua
 
 ## A decidir
 
-1. O que muda para quem desce aos Dutos antes de achar a Doralice, já que a descida não tranca (narrativa).
+1. O que muda para quem desce aos Dutos antes de terminar a investigação, já que a descida não tranca (narrativa).
 2. Se o holograma mostra a Cúpula já no primeiro ato, e com que nome, já que o foreshadow da Sterling fica para o segundo ato (`gus-abertura.md` §13.9).
 3. As bordas da fatia: a escadaria da Praça e o portão sul (pendência 7 da primeira fatia).
 4. De que área é o Mercado, que fica entre o Núcleo e a Periferia.

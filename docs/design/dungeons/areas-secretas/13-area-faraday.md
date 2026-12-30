@@ -7,7 +7,7 @@
 > Cross-refs: `docs/design/mundo-topologia.md` §4 item 13 (câmara blindada; dentro da gaiola o
 > scan/HUD "cega", sinal morto; o Gus resolve às escuras, por dedução pura; guarda carta/item-chave;
 > nota de resolução acrescentada em 12/09/2026 nomeia o mecanismo da fechadura/porta principal
-> citado na Área secreta C abaixo — **espiral de Ulam**, decisão do líder), `mundo-topologia.md` §2 (esta câmara fecha
+> citado na Área secreta C abaixo — área cifrada, decisão do líder), `mundo-topologia.md` §2 (esta câmara fecha
 > a primeira dungeon, a dos Dutos, camada distinta das áreas secretas internas aqui descritas), `mundo-topologia.md` §9 (o
 > item-chave Faraday/Tesla como chave de mundo). `docs/design/mecanicas/save-por-local.md`
 > §1.2: interferência, sem save nem mini-mapa lá dentro; com a carta Gaiola de Faraday equipada ou com a
@@ -65,7 +65,7 @@ resolveu o puzzle principal da câmara (a fechadura/porta
 principal).
 
 Vale aqui a mesma trava do puzzle principal (`mundo-topologia.md` §4,
-nota "a espiral de Ulam"): quem resolve é o jogador, sem anúncio do
+nota "a câmara do Faraday"): quem resolve é o jogador, sem anúncio do
 personagem, sem marcação de interface e sem ceder por insistência; o
 jogo confere só o acerto, nunca se o jogador sabe explicar o porquê.
 

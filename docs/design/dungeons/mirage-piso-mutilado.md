@@ -98,7 +98,7 @@ documento).
 
 ## 7. A trava obrigatória: o jogador resolve
 
-Mesma exigência das cordas emaranhadas, da espiral de Ulam, do jardim de Conway e das Sete Pontes
+Mesma exigência das cordas emaranhadas, da câmara do Faraday, do jardim de Conway e das Sete Pontes
 de Königsberg (decisão do líder, 12/09/2026, verbatim: "o jogador resolve, nao é pra ser
 automatico"). Três coisas nunca acontecem neste salão:
 

@@ -339,7 +339,7 @@ N5 | 10 | Vive com pouco (deep §3 e §4), mas voltou seis vezes à mesma placa 
 N6 | 8 | Fechou a pasta com a mesma calma com que a abriu (deep §1), mas diante do holograma do Sterling "Iara quase cede" e o Gus a ancora (ficha, Prova).
 E1 | 9 | Recusa antes de aceitar (ficha, Recusa), mantém o Sérgio só em contato indireto, por cartas dobradas em quatro (deep §5), e a opacidade é a falha que a torna difícil de ler até para quem está perto (ficha, Flaw).
 E2 | 8 | Foi atração calibrada de festival e sabe ler público (deep §1), hoje não se apresenta (deep §4) e se esconde dentro da paleta da Cult no meio da multidão, sem fugir dela (antologia §I, hábito).
-E3 | 15 | A aproximação é dela e é ela quem avalia o parceiro (deep §6), guia a ordem ótima dos espelhos nas Catacumbas (Mirage §7 e §8, Vinheta B), mas esperou um ano e precisou do Gus para agir (ficha, Chamado).
+E3 | 15 | A aproximação é dela e é ela quem avalia o parceiro (deep §6), mas esperou um ano e precisou do Gus para agir (ficha, Chamado).
 E4 | 15 | Um ano inteiro de preparação, a fronteira entre Adila e ala artista mapeada em cadernos, fotografias e desenhos de memória (deep §2 e §8) e a roupa recosturada em quatro noites (deep §3).
 E5 | 8 | Aos oito descobriu sozinha, brincando, o acesso ao nível -3 e nunca contou (Mirage §2.4), já tentou cortar o cabo Óxido da Sterling e perdeu (Mirage §3), mas não se expõe sem rota de fuga (antologia §I, hábito).
 E6 | 8 | Nenhuma cena de riso aberto até a entrada na party: o canon mostra o estado entre alívio e luto (deep §2) e só o prazer quieto de ver as três camadas do distrito ao mesmo tempo (Mirage §1).
