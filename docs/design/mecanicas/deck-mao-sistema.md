@@ -27,7 +27,7 @@ O efeito de cada carta é ortogonal a este sistema: o motor techMagic (ADR-016) 
 
 ## 3. Tamanho da mão (decisão: base por personagem, que cresce)
 
-Limite de mão = **base por personagem** (identidade; o tanque segura menos), que cresce. Números = `//PLAYTEST`. No Gus, as cinco comuns da decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 41) são o ponto de partida, e a mão **cresce pela árvore de habilidade e pelo equipamento**, como os óculos e o Tavus-Drive (decisão do líder de 23/12/2026, 11:09). Entre os companheiros, só o Bento ganha uma carta a mais, por um nó da árvore dele (decisão do líder de 22/12/2026; `arvores-de-habilidade.md` §11, item 6). **A mão do Gus vai de cinco a sete comuns** (decisão do líder de 30/12/2026, a testar): uma a mais com o último ponto da árvore dele (`arvores-de-habilidade.md` §1) e uma a mais com uma peça do Tavus-Drive, que ocupa vaga (`economia.md` §7.3).
+Limite de mão = **base por personagem** (identidade; o tanque segura menos), que cresce. Números = `//PLAYTEST`. No Gus, as cinco comuns da decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 41) são o ponto de partida, e a mão **cresce pela árvore de habilidade e pelo equipamento**, como os óculos e o Tavus-Drive (decisão do líder de 23/12/2026, 11:09). Entre os companheiros, só o Bento ganha uma carta a mais, por um nó da árvore dele (decisão do líder de 22/12/2026; `arvores-de-habilidade.md` §11, item 6). **A mão do Gus vai de cinco a sete comuns** (decisão do líder de 30/12/2026, a testar): uma a mais com o último ponto da árvore dele, seja qual for o lado escolhido (`arvores-de-habilidade.md` §1), e uma a mais com o **Realocador**, peça do Tavus-Drive que ocupa vaga (`economia.md` §7.3). O nome vem da lista que encheu e pede um espaço maior.
 
 ---
 
@@ -64,7 +64,7 @@ Limite de mão = **base por personagem** (identidade; o tanque segura menos), qu
 - **Saídas do deck morto:**
   - **Upload/reciclagem (base):** vira crédito à taxa-base (**1 crédito/carta**), com mensagem diegética: *"seu código foi enviado ao repositório-commons e será reusado por devs precisando de ideia — você recebeu N créditos por essa doação."* (Carta = código: não some do nada, faz **upload**.) Pode ser automático com o tempo/ao salvar.
   - **Vender a NPCs do caminho:** NPCs errantes **compram** (só compra, paga possivelmente mais que a base). Encostar no NPC → menu {1-Conversar, 2-Comerciar, ...}.
-  - **Lojas:** compram E vendem cartas (mercado).
+  - **Lojas:** compram E vendem cartas (mercado). **Carta pirata ninguém compra:** nem loja, nem personagem, nem ferro-velho (decisão do líder de 30/12/2026; `cartas-numeros-proposta.md` §7.2).
 
 ---
 
@@ -127,7 +127,7 @@ Todos afináveis no playtest N=3. O parecer completo (faucets×sinks, riscos-mes
 | Curva mana→power | 1→3, 2→5, 3→8 | canon §2.2 (combat.md), mantido |
 | Mão comum (base) | **5** | 83% do toolkit de 6 comuns da família = escolha real de loadout |
 | Delta Bento (tanque) | **−1 (mão 4)** | trava de identidade; compensar em Def/HP (medir TTK com/sem Bento no N=3) |
-| Crescimento da mão | no Gus, uma carta com o último ponto da árvore e uma com a peça do Tavus-Drive, de **5 a 7**; no Bento, por um nó da árvore (§3). **COM TETO** (mão máx ≤ toolkit−1): **5** para quem tem só as 6 comuns da família, igual à base; no Gus, que junta cartas das cinco famílias (30 comuns), o teto da conta é 29, e a mão de 7 cabe com folga | sem cap a mão iguala o toolkit e mata a escolha no late-game (anti-snowball) |
+| Crescimento da mão | no Gus, uma carta com o último ponto da árvore e uma com o Realocador, de **5 a 7**; no Bento, por um nó da árvore (§3). **COM TETO** (mão máx ≤ toolkit−1): **5** para quem tem só as 6 comuns da família, igual à base; no Gus, que junta cartas das cinco famílias (30 comuns), o teto da conta é 29, e a mão de 7 cabe com folga | sem cap a mão iguala o toolkit e mata a escolha no late-game (anti-snowball) |
 | Slots especiais do Gus | **1** dedicado | decisão do líder (conservador; não competir com comuns, não abrir com 2 especiais fortes); aceita ativa, passiva ou híbrida, uma por luta (decisão do líder de 07/12/2026) |
 | Deck/bolsa (capacidade) | **34 → 55 → 89** (progressão explícita, upgradável) | comporta 20 especiais + comuns no late-game |
 | Deck morto (limite) | **8** + **auto-upload FIFO** ao encher | one-way; ESPECIAL/SUPER nunca entram (§7 inv. 9) |

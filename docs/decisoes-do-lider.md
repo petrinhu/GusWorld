@@ -6181,6 +6181,40 @@ O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. A hora do t
 - **Desconto da carta pirata:** o preço em token substitui o preço em crédito que saía dos 30%, 50% e 70% de 18/07/2026. A 3 créditos por token, o desconto fica perto de 40% no Fácil e no Médio e de 60% no Difícil e no Hardcore, e segue maior no modo mais difícil.
 - **Pontos em aberto da entrada das 09:40:** ficam respondidos.
 
-**Segue em aberto, com o líder:** o nome da peça que dá mão; se a carta a mais do Gus vem com o oitavo ponto, junto do lado escolhido; e em que ramo o Gus pega cada lado no automático. **Com o CTO:** o piso de 1 na velocidade.
+**Respondido pelo líder na entrada das 11:50 de 30/12/2026:** o nome da peça que dá mão, a carta a mais do Gus com o oitavo ponto e o ramo de cada lado no automático. **Segue em aberto, com o CTO:** o piso de 1 na velocidade.
 
 **Onde se aplica:** `docs/design/mecanicas/combat.md`, `arvores-de-habilidade.md`, `deck-mao-sistema.md`, `cartas-technomagik.md`, `cartas-comuns-statlines.md`, `cartas-statlines-rascunho.md`, `cartas/newton.md`, `cartas/_INDEX.md`, `cartas/FORMATO.md`, `economia.md`, `cartas-numeros-proposta.md`, `cartas-hardware-pirataria-energia.md` e `modos-morte.md`, todos em `docs/design/mecanicas/`; `docs/design/pillars.md`, `docs/narrative/tradicoes-cultura.md` e `docs/narrative/diary/entries-manuscrito-glossario.md`.
+
+## 2026-12-30 11:45 -0300, vilarejos: falas e saudações aprovadas
+
+O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026, com o texto das falas dentro de cada pergunta. A hora do título é a do registro. Entre aspas, a resposta dele, letra por letra. O texto das falas não se repete aqui: vive em `docs/narrative/dialogos/falas-dungeons-extras.md`.
+
+- **Falas de chegada 22, 25, 26 e 27, com sotaque:** "Aprovar (Recomendado)" em cada uma das quatro. Substituem as versões sem sotaque.
+- **Falas de depois da visita 28 a 54:** "Aprovar as três (Recomendado)" em cada um dos nove lugares: Selve-do-Norte (28 a 30), Pedra-Cantante (31 a 33), Vale Boroshova (34 a 36), Garça-Preta-Nova (37 a 39), Caracará-Cinza (40 a 42), Sabiá-de-Bronze (43 a 45), Tucano-Cinza (46 a 48), Pelicano Roxo (49 a 51) e Tartaruga-Fractal (52 a 54).
+- **Saudações de Acaceiro Antigo, Vale Ferraz e Margem-do-Pelicano (15):** "Aprovar as cinco (Recomendado)" em cada um dos três lugares.
+- **Saudações dos nove lugares das falas 28 a 54 (45):** "Aprovar as dez (Recomendado)" em quatro perguntas, de dois lugares cada; para Tartaruga-Fractal, "Aprovar as cinco (Recomendado)".
+- **Status:** as 54 falas de depois da visita e as 90 saudações, cinco em cada um dos 18 lugares, estão aprovadas. As 25 saudações gerais de 28/12/2026 saem do sorteio, porque serviam de base só até cada lugar ter as próprias.
+- **Em aberto:** as falas de chegada 28 a 54 com sotaque ainda não foram mostradas ao líder; vale o texto aprovado em 28/12/2026.
+
+**Onde se aplica:** `docs/narrative/dialogos/falas-dungeons-extras.md`, falas 22, 25, 26 e 27 da seção 2 e as seções "Falas de depois da visita" e "Saudações por lugar".
+
+## 2026-12-30 11:50 -0300, luta e dinheiro: respostas que faltavam
+
+O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. A hora do título é a do registro. Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz. Todo número de jogo está a testar.
+
+- **A carta a mais do Gus:** vem junto com o oitavo ponto da árvore, qualquer que seja o lado escolhido. "A carta vem junto (Recomendado)".
+- **A peça que dá uma carta a mais na mão:** chama-se Realocador. A ideia é a lista que encheu e pede um espaço maior. "Realocador (Recomendado)".
+- **O Gus no automático:** no ramo 1, o da leitura, pega o lado que muda o jeito de jogar; no ramo 2, o da força. "Leitura muda o jogo (Recomendado)".
+- **Os nós que fazem o exame render:** valem uma vez por turno, por personagem. "Uma vez por turno (Recomendado)".
+- **Carta pirata usada:** ninguém compra, nem loja, nem personagem, nem ferro-velho. "Opcao 1: todos sabem que a qualidade é baixa e é escolha de quem não tem outra opção e não vale a pena pra loja. É como comprar roupa velha usada e com buracos de volta".
+- **O crédito que a Gargi paga:** conta como crédito recebido e abate a dívida do hospital. "Sim (Recomendado)".
+- **A patrulha da FIR:** entra no teto de vitórias por tipo de inimigo. "Sim, entram (Recomendado)".
+- **A luta comum de 2 rodadas contra 3 inimigos:** nenhum número muda antes da medição. "Medir antes de mexer (Recomendado)".
+
+**Leitura, e não resposta nova:** quem deve ao hospital pode comprar com token-rádio. Ela sai do "Pode (Recomendado)" da entrada das 11:00, sobre vender achado por token sem abater a dívida: o token fica fora da dívida.
+
+**O que isto muda em decisões anteriores:** a recusa da carta pirata, que na entrada das 11:00 era só da loja, passa a ser de todos. Os pontos que aquela entrada deixou em aberto com o líder ficam respondidos.
+
+**Segue em aberto, com o CTO:** o piso de 1 na velocidade.
+
+**Onde se aplica:** `combat.md` (§15.1), `arvores-de-habilidade.md`, `deck-mao-sistema.md`, `cartas-technomagik.md`, `cartas-comuns-statlines.md`, `economia.md`, `cartas-numeros-proposta.md` e `cartas-hardware-pirataria-energia.md`, todos em `docs/design/mecanicas/`; `docs/design/pillars.md` e `docs/design/roster-analogos/06-newton.md`.

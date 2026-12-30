@@ -1,6 +1,6 @@
 # Árvores de habilidade curtas (proposta, a ratificar pelo líder)
 
-> **Estado: proposta do `lead-game-designer`, a ratificar pelo líder (item `D81`).** Nada aqui é canon nem entra em teste como canon antes da ratificação. Base: a decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 39): o Gus e cada um dos seis companheiros têm uma árvore curta de 8 pontos em dois ramos, pagos com o que se ganha em lutas e marcos; cada ponto mexe só em número que já existe (pontos de ação, tamanho da mão, custo de examinar, duração do efeito da família); o modo automático escolhe pelo perfil e é o padrão. Por cima dela valem a decisão do líder de 23/12/2026 (12:54, item 8: "árvore com escolha de verdade", com bifurcações e nós que mudam o que o personagem faz) e as de 30/12/2026 (07:58: troca de lado paga; 09:40: uma divisão em cada ramo, os sete nós que mudam o jeito de jogar, o preço por divisão e o lado do modo automático; 11:00: a divisão no último ponto de cada ramo, os sete nós do outro ramo, os lados do modo automático e a carta a mais na mão do Gus).
+> **Estado: proposta do `lead-game-designer`, a ratificar pelo líder (item `D81`).** Nada aqui é canon nem entra em teste como canon antes da ratificação. Base: a decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 39): o Gus e cada um dos seis companheiros têm uma árvore curta de 8 pontos em dois ramos, pagos com o que se ganha em lutas e marcos; cada ponto mexe só em número que já existe (pontos de ação, tamanho da mão, custo de examinar, duração do efeito da família); o modo automático escolhe pelo perfil e é o padrão. Por cima dela valem a decisão do líder de 23/12/2026 (12:54, item 8: "árvore com escolha de verdade", com bifurcações e nós que mudam o que o personagem faz) e as de 30/12/2026 (07:58: troca de lado paga; 09:40: uma divisão em cada ramo, os sete nós que mudam o jeito de jogar, o preço por divisão e o lado do modo automático; 11:00: a divisão no último ponto de cada ramo, os sete nós do outro ramo, os lados do modo automático e a carta a mais na mão do Gus; 11:50: a carta vem com o oitavo ponto, os lados do Gus no automático e o limite de uma vez por turno dos nós de examinar).
 >
 > **Decisões do líder (22/12/2026):** as decisões 1 a 10 do §11 foram decididas pelo líder em 22/12/2026, com a opção recomendada (a) em todas, incluindo os quatro nós de partida fora da sequência (4 da mão, 4 da Ferrugem, 4 da Fratura, 6 da elite). As decisões 1 e 9 se leem com as de 23/12/2026 e 30/12/2026: a árvore se divide uma vez em cada ramo, e o jogador pode trocar de lado pagando (§1). Todo valor segue marcado com //PLAYTEST e nada vira número fixo. As pendências de outros documentos, que a ratificação própria do líder ainda cobre (GW-13), estão marcadas como "Pendente" no §11.
 >
@@ -24,8 +24,8 @@
 
 | Personagem | Ramo | Lado da força | Lado que muda o jeito de jogar | No automático |
 |---|---|---|---|---|
-| Gus | 1, leitura dos tipos | `limiar_elite` | examinar um inimigo vale para todos do mesmo tipo | muda o jogo (proposta, seção 6) |
-| Gus | 2, campo e ritmo | `limiar_minichefe` | depois de examinar o campo, a próxima carta da família favorecida custa 1 de mana a menos | força (proposta, seção 6) |
+| Gus | 1, leitura dos tipos | `limiar_elite` | examinar um inimigo vale para todos do mesmo tipo | muda o jogo |
+| Gus | 2, campo e ritmo | `limiar_minichefe` | depois de examinar o campo, a próxima carta da família favorecida custa 1 de mana a menos | força |
 | Cauã | 1, leitura | `limiar_comum` | o golpe básico também examina | muda o jogo |
 | Cauã | 2, rajada | Tavusa-Trava | o choque pula para um segundo inimigo | muda o jogo |
 | Jaci | 1, remédio | `ap` | a cura também tira veneno | força |
@@ -39,9 +39,9 @@
 | Dante | 1, fortificação | `ap` | a explosão da torre não machuca o grupo | força |
 | Dante | 2, leitura | `limiar_minichefe` | a torre passa a mirar quem ele examina | força |
 
-Todo número destes nós está a testar, e os que a tabela não traz saem da folha de números.
+Todo número destes nós está a testar, e os que a tabela não traz saem da folha de números. Os nós que fazem o exame render valem uma vez por turno, por personagem (decisão do líder de 30/12/2026).
 
-**A mão do Gus:** o último ponto da árvore, o oitavo, dá também uma carta a mais na mão (decisão do líder de 30/12/2026). Ele fecha um dos dois ramos, então traz junto o lado escolhido daquela divisão: a carta a mais vem com o ponto, em qualquer ramo e em qualquer lado, e não ocupa um dos oito nós. Esta leitura, que faz caberem juntas a divisão no último ponto do ramo e a carta no último ponto da árvore, está a confirmar pelo líder.
+**A mão do Gus:** o último ponto da árvore, o oitavo, dá também uma carta a mais na mão (decisão do líder de 30/12/2026). Ele fecha um dos dois ramos, então traz junto o lado escolhido daquela divisão: a carta a mais vem com o ponto, em qualquer ramo e em qualquer lado, e não ocupa um dos oito nós (decisão do líder de 30/12/2026).
 
 **A mão do Bento:** o `mao` é o lado da força do ramo dele. Quem escolhe o outro lado deixa o Bento com a mão de 4.
 
@@ -50,7 +50,7 @@ Todo número destes nós está a testar, e os que a tabela não traz saem da fol
 | Alavanca | O que já existe | Fonte | O que sobra para a árvore |
 |---|---|---|---|
 | Pontos de ação | 3 AP por turno e até três ações por vez; as ações de 2 AP (Gambito-Reordenar e `SwapBattery`) ocupam duas das três | `combat.md`, linhas 35, 251 e 255; `docs/decisoes-do-lider.md`, linha 28 | um nó, desde que o teto de três ações vire número próprio, separado do AP (decisão 2) |
-| Tamanho da mão | base 5, Bento 4, teto no toolkit menos 1, seis comuns por família | `deck-mao-sistema.md`, linhas 128 a 130; `cartas-comuns-statlines.md`, linha 21 | com seis cartas, o teto do companheiro é 5, que já é a base: só o Bento tem espaço. O Gus começa com a mão do mesmo tamanho que todos (`deck-mao-sistema.md`, linha 114), e a dele cresce de 5 a 7: uma carta com o último ponto da árvore (§1) e uma com a peça do Tavus-Drive que dá mão (`economia.md` §7.3) (decisões do líder de 23/12/2026, 11:09, e de 30/12/2026) |
+| Tamanho da mão | base 5, Bento 4, teto no toolkit menos 1, seis comuns por família | `deck-mao-sistema.md`, linhas 128 a 130; `cartas-comuns-statlines.md`, linha 21 | com seis cartas, o teto do companheiro é 5, que já é a base: só o Bento tem espaço. O Gus começa com a mão do mesmo tamanho que todos (`deck-mao-sistema.md`, linha 114), e a dele cresce de 5 a 7: uma carta com o último ponto da árvore (§1) e uma com o Realocador, peça do Tavus-Drive (`economia.md` §7.3) (decisões do líder de 23/12/2026, 11:09, e de 30/12/2026) |
 | Custo de examinar | Scan a 1 AP; Scan passivo depois de 8 vitórias contra o tipo comum, 6 contra a elite e 3 contra o mini-chefe (canon DA-1); Scan do campo a 1 AP | `combat.md`, linha 299 (Scan, na tabela de custos canônica), e §18 (Scan-ambiente); `knowledge-progression.md`, linhas 36 a 38 e 149 | os três limiares e o Scan do campo. O Scan do alvo a 0 AP fica de fora, porque quebra o AP escasso (`combat.md`, linha 845) e a trava por tipo (`knowledge-progression.md`, linha 126). O Scan do campo é outro verbo, com AP próprio (`combat.md` §18, Scan-ambiente): o nó dele não toca a leitura do inimigo nem a trava por tipo, e o que tira é a decisão de gastar AP para revelar o tier Codex (risco 11). O Gambito-Prever também fica de fora, porque a decisão do líder separa examinar de prever (`docs/decisoes-do-lider.md`, linha 24) |
 | Duração do efeito da família | `Duration` de cada carta, em turnos; nas torres do Dante, a conta é em tiros (`combat.md` §21); o Knockback é one-shot, consumido ao disparar, e o Decrypt é um reset que tira os buffs de uma vez, sem lockout; nenhum dos dois tem duração | `combat.md` §9, linhas `Duration`, `Knockback` e `Decrypt` da tabela de status; tabelas de `cartas-comuns-statlines.md` | um nó por carta da própria família que tem duração (decisão 4). O Gus fica de fora: é o compilador universal, e um nó dele alcançaria as cinco famílias e tiraria dos companheiros o papel de especialistas (`combat.md`, linha 332) |
 
@@ -200,7 +200,7 @@ A matriz conta os nós do catálogo, que são também o lado da força de cada d
 
 - **Empates:** o Cauã e a Linda empatam em 20, e a Jaci, o Bento e o Dante em 18. Nenhum empate cai no corte, que passa entre 20 e 18, e por isso a regra não precisa de desempate. Se um perfil mudar e o terceiro lugar empatar com o quarto, a escolha volta ao líder.
 - **Sensibilidade do lado:** com a autoimagem, a Iara (31), a Linda (23) e a Jaci (21) passam à frente do Cauã (20), do Dante (19) e do Bento (17).
-- **O lado do Gus, proposta a confirmar pelo líder:** no ramo 1, o que muda o jeito de jogar; no ramo 2, o da força. O ramo 1 é o ofício dele, a leitura dos tipos.
+- **O lado do Gus (decisão do líder de 30/12/2026):** no ramo 1, o que muda o jeito de jogar; no ramo 2, o da força. O ramo 1 é o ofício dele, a leitura dos tipos.
 
 - **Sensibilidade à leitura:** com a autoimagem, a Linda e a Jaci passam a alternar desde o primeiro ponto, a Iara e o Bento começam a alternância pelo outro ramo, e o Cauã e o Dante não mudam.
 - **O que sustenta os perfis:** a bateria é proposta para o piloto, versão 1 (`bateria-bfp.md`, linha 3); as decisões de conflito do perfil da Iara são provisórias até o líder ratificar (`iara-lumen.md`, linha 228); a revisão das notas da Linda que o combate pode tocar fica com o líder (`linda-siren.md`, linha 183). Se um perfil mudar, a ordem se recalcula fora do jogo, sem mudar a regra.
@@ -234,7 +234,7 @@ A matriz conta os nós do catálogo, que são também o lado da força de cada d
 | 9 | Pelo acréscimo absoluto, o degrau que parte de 3 é o maior de duração (dois turnos ou ticks a mais, onde os outros dão um) e cai em efeitos que somam por tick ou disparo (Poison, Regen e torre) e no Expose forte | Jaci, Iara, Dante | esses nós em braço próprio | degrau de um em um, fora da sequência (decisão 4) |
 | 10 | Escolha rasa: numa divisão em que um lado ganha sempre, a escolha volta a ser só a ordem | todos | quantos jogadores ligam o manual, quantos escolhem cada lado e quantos pagam a troca, no playtest | refazer o lado que ninguém escolhe |
 | 11 | Scan do campo grátis: some a decisão de gastar AP para revelar o tier Codex | Gus, Cauã, Bento, Iara, e o Dante na árvore de reserva | fração das lutas com o tier Codex revelado no primeiro turno | tirar o `scan_campo` |
-| 12 | Exame de graça que rende sem fim: quando o exame passa a custar 0 AP (limiar vencido, `scan_campo`), os nós que fazem o exame render mais (escudo do Bento, veneno da Jaci, exposição da Iara, interferência da Linda, desconto do Gus) dariam o efeito quantas vezes o jogador apertar | Gus, Jaci, Linda, Bento, Iara | vezes que o nó dispara por turno | cada nó dispara no máximo uma vez por turno, proposta a confirmar pelo líder |
+| 12 | Exame de graça que rende sem fim: quando o exame passa a custar 0 AP (limiar vencido, `scan_campo`), os nós que fazem o exame render mais (escudo do Bento, veneno da Jaci, exposição da Iara, interferência da Linda, desconto do Gus) dariam o efeito quantas vezes o jogador apertar, sem o limite por turno | Gus, Jaci, Linda, Bento, Iara | vezes que o nó dispara por turno | cada nó vale uma vez por turno, por personagem (decisão do líder de 30/12/2026); se ainda render demais, baixar o efeito |
 
 ## 9. Medição (`D14`) e o que trava
 
@@ -276,7 +276,7 @@ A matriz conta os nós do catálogo, que são também o lado da força de cada d
 3. `combat.md`, linha 21 (`Scanear`) (o Scan passa pelos Óculos e pela Matriz, o triângulo só do Gus, `cartas-technomagik.md`, linha 312, e há companheiros sem hardware, `docs/design/pillars.md`, linha 97), contra `battle-screen.md`, linha 152 (todo membro tem Scan e Gambito no menu).
 4. `deck-mao-sistema.md`, linha 130: com as seis comuns por família (`cartas-comuns-statlines.md`, linha 21),
    o teto da mão, o toolkit menos 1, é 5, igual à base da linha 128: nos companheiros, só o Bento tem espaço para crescer.
-5. **Resolvido pela decisão do líder de 30/12/2026:** a mão do Gus cresce uma carta com o último ponto da árvore e uma com a peça do Tavus-Drive (§1; `economia.md` §7.3). Falta o líder confirmar que a carta vem com o oitavo ponto, seja qual for o ramo que ele fecha.
+5. **Resolvido pela decisão do líder de 30/12/2026:** a mão do Gus cresce uma carta com o último ponto da árvore e uma com o Realocador, peça do Tavus-Drive (§1; `economia.md` §7.3). A da árvore vem junto com o oitavo ponto, seja qual for o lado escolhido.
 6. `docs/design/pillars.md`, linha 101 ("conforme arquétipo"), contra `docs/decisoes-do-lider.md`, linha 39 ("pelo perfil").
 7. `docs/design/pillars.md`, linha 103 (fora da party, XP automático), contra `economia.md` §2 (o marco rende só crédito); a seção 7 concilia pelo piso.
 8. `combat.md`, linha 934 (a árvore cresce AP e Scan passivo) é mais estreita que as quatro alavancas da decisão.
