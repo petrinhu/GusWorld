@@ -27,7 +27,7 @@ Carta de combate ATIVA (tema: descarga elétrica em cadeia, fiel à corrente alt
 
 ## 4. Descoberta (missão/puzzle)
 
-Nas ruínas de uma torre inacabada na periferia da rede técnica (o paralelo do Wardenclyffe de Tesla), o Gus encontra um núcleo de bobinas mortas. **Puzzle de ressonância:** três anéis concêntricos, cada um girando numa frequência diferente (indicada por um zumbido que os óculos táticos traduzem em onda visual), precisam ser alinhados na MESMA frequência pra "acender" o núcleo por indução, sem tocar em nada, só ajustando a rotação de cada anel até a onda casar. Alinhar errado gera uma descarga fraca que precisa recarregar (sem dano ao jogador, só tempo). Ensina o princípio da ressonância ao resolver: a energia não passa por fio nenhum, passa porque as frequências combinam. Gate cedo/meio-jogo (carta de combate).
+Nas ruínas de uma torre inacabada na periferia da rede técnica (o paralelo do Wardenclyffe de Tesla), o Gus encontra um núcleo de bobinas mortas. **Puzzle:** três anéis concêntricos giram, cada um com um zumbido que os óculos táticos traduzem em onda visual, e o jogador ajusta a rotação deles pra "acender" o núcleo. Errar gera uma descarga fraca que precisa recarregar (sem dano ao jogador, só tempo). **A solução é área cifrada:** `docs/_secret/dungeons/mestre-tesla-nucleo-de-bobinas-solucao.md`. Gate cedo/meio-jogo (carta de combate).
 
 ⚠️ **CANON NOVO, ordem do líder de 30/08/2026, verbatim:** *"quero que o formato do corredor de entrada inicial seja o de uma válvula de tesla (no sentido do fluxo dificultado) com 6 alças"*.
 

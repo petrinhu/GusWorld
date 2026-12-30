@@ -43,7 +43,7 @@ Carta-chave BÁSICA (obtida relativamente cedo). Efeito ligado à contribuição
 
 ## 4. Descoberta (missão/puzzle)
 
-Numa sub-área com interferência (os óculos táticos do Gus mostram estática), o Faraday, ou o registro/aparato dele, está inacessível por causa do ruído de campo. **Puzzle de blindagem, fiel ao método real do próprio Faraday:** como ele não calculava, ele desenhava e seguia linhas de força visualmente, o puzzle pede ao Gus que trace, com os óculos táticos em modo varredura, o percurso invisível das linhas de força ao redor de um conjunto de bobinas/ímãs na sala, conectando os nós onde elas convergem até fechar uma malha contínua, uma "ilha de silêncio", que blinda o núcleo por dentro. Resolver o puzzle ensina o princípio da gaiola pela mesma via geométrico-intuitiva que o Faraday real usou pra chegar lá (sem fórmula, por olho e método). Gate cedo (carta básica).
+Numa sub-área com interferência (os óculos táticos do Gus mostram estática), o Faraday, ou o registro/aparato dele, está inacessível por causa do ruído de campo. **Puzzle:** o jogador precisa chegar ao núcleo, com bobinas e ímãs espalhados pela sala. **A solução é área cifrada:** `docs/_secret/dungeons/mestre-faraday-sala-da-interferencia-solucao.md`. Gate cedo (carta básica).
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Faraday)
 
