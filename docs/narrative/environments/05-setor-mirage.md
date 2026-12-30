@@ -29,7 +29,7 @@ A regra estética: nada aqui é o que parece, e quem descobre o substrato de bai
 
 Coração público do distrito. Praça octogonal, piso de azulejo cromado que reflete em diagonal. No centro, **estátua do Olho Refratado** (símbolo Cult Mirage): olho aberto em prisma, com cinco facetas de cristal industrial que pulsam por dentro. À noite, holografia em torno da estátua projeta cinco cores que se sobrepõem no piso, criando padrão de Moiré.
 
-**O que ninguém comenta:** o pedestal da estátua tem **placa de latão Era 2 gravada**, originalmente do bairro cooperativo. Hoje coberta por painel de LED Sterling que projeta logo do Cult em loop. Iara conhece a posição exata. Em arco dela, mostra a Gus. Para ler, é preciso desligar o painel por 8 segundos. Player com Knowledge média escuta Iara dizer "abaixa, lê".
+**O que ninguém comenta:** o pedestal da estátua tem **placa de latão Era 2 gravada**, originalmente do bairro cooperativo. Hoje coberta por painel de LED Sterling que projeta logo do Cult em loop. Iara conhece a posição exata. Em arco dela, mostra a Gus. Como se chega a ler a placa é área cifrada: `docs/_secret/dungeons/ambientes-enigmas-solucao.md`.
 
 **Cross-ref:** uma das cinco peças do Rádio do Padre Landell, a peça que trata a luz como portadora, é achada entre o aparato do Festival do Setor Mirage (`docs/design/mecanicas/radio-padre-landell.md` §6).
 
@@ -204,11 +204,11 @@ Aponta com o queixo pro pedestal da estátua.
 
 Gus olha. Vê pedestal. LED. Logo Cult.
 
-Iara abre o capa de refração devagar.
-Lumen-decoy passa por trás do painel. Conjuro Sônico-Null
-cobre o circuito por oito segundos.
+[Este trecho é área cifrada.
 
-O LED apaga.
+O texto inteiro, sem corte, está em
+docs/_secret/dungeons/ambientes-enigmas-solucao.md
+]
 
 Atrás dele: placa de latão. Letras gravadas em fonte
 antiga.
@@ -299,4 +299,4 @@ Indiferente à perseguição.
 
 ---
 
-**Última revisão:** 2026-12-30: o que a Iara explica no corredor de espelhos (§7), pela decisão do líder de 30/12/2026. Revisão anterior: 2026-12-25: a loja de perfumes-memória Memórias Engarrafadas, na Rua dos Espelhos, é comércio de rua, com uma vendedora de nome a escrever e a fala dela de primeira passagem (§6, Comércio de rua), pela decisão do líder de 25/12/2026 sobre a loja. Revisão anterior: 2026-12-23: o som do Mirage segue as decisões de som do líder de 23/12/2026: nenhuma voz humana, com o pop do Cult instrumental, as falas em texto com toque e o poema da fita em texto (§1, §4, §6), e o ambiente sonoro Vitrine (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F, environmental storytelling). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-30: o que a Iara explica no corredor de espelhos (§7), pela decisão do líder de 30/12/2026, e, pela ordem dele do mesmo dia, o jeito de ler a placa passa à área cifrada (§2.1, §8). Revisão anterior: 2026-12-25: a loja de perfumes-memória Memórias Engarrafadas, na Rua dos Espelhos, é comércio de rua, com uma vendedora de nome a escrever e a fala dela de primeira passagem (§6, Comércio de rua), pela decisão do líder de 25/12/2026 sobre a loja. Revisão anterior: 2026-12-23: o som do Mirage segue as decisões de som do líder de 23/12/2026: nenhuma voz humana, com o pop do Cult instrumental, as falas em texto com toque e o poema da fita em texto (§1, §4, §6), e o ambiente sonoro Vitrine (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F, environmental storytelling). Atualizações exigem aprovação do criador supremo.

@@ -169,7 +169,7 @@ causal circular entre carta e espelho.
 6. **Passagem obrigatória pela Biblioteca Cintilante.** Antes de voltar à Kola-SG3-12262, a party leva
    o disco de ouro à Biblioteca Cintilante (ambiguidade resolvida pelo líder: é o disco de **ouro**,
    não o de obsidiana, que vai à biblioteca — captura-bruta, item 11). A biblioteca já está
-   canonizada como reaberta e em uso pela população antes desta missão (`PLACES.md:127`); este passo
+   canonizada como reaberta e em uso pela população antes desta missão (`PLACES.md:132`); este passo
    não reabre nada, só usa um lugar já vivo.
 7. **Terceira descida: a porta se abre.** De volta à Kola-SG3-12262, a party usa o disco de ouro para
    destrancar a porta em forma de LP e entra na sala do espelho.

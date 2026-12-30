@@ -7,7 +7,7 @@
 
 ## 1. Identidade
 
-A Selve não é floresta. A Selve é um **sistema vivo escrito em matemática**. Cada ramo cresce em ângulo de razão recorrente. Cada folha cai em padrão calculável se você lê o fungo de tronco-vermelho contar ([[in-world-docs]] doc 7). A bioluminescência verde-ciano que pulsa no escuro não é mística; é log de estado. Olho destreinado vê caos lindo. Olho treinado (óculos táticos de [[gus]], Matriz Ortodôntica, séculos de leitura Pelicano Branco) vê **função recursiva rodando em proteína e seiva**.
+A Selve não é floresta. A Selve é um **sistema vivo escrito em matemática**. Cada ramo cresce em ângulo de razão recorrente. Cada folha cai em padrão calculável por quem sabe ler a floresta ([[in-world-docs]] doc 7). A bioluminescência verde-ciano que pulsa no escuro não é mística; é log de estado. Olho destreinado vê caos lindo. Olho treinado (óculos táticos de [[gus]], Matriz Ortodôntica, séculos de leitura Pelicano Branco) vê **função recursiva rodando em proteína e seiva**.
 
 A sensação não é a de aventura selvagem. É a de **estar dentro de algoritmo antigo que conhece muito bem o que faz, e que vai te ignorar se você for cuidadoso, e vai te corrigir se você for arrogante**. A Selve não ataca por hostilidade. A Selve corrige bug. Quem entra mexendo no substrato vira bug. E nas zonas onde o GRE Sterling começou a escrever por cima do substrato, o sistema **falha de outra maneira**: descontinuidade visual, faixas de gradiente quebradas, mesh popping em plena copa de árvore. Esses pedaços não são natureza. São placeholder cinza. São a Selve sendo escrita por fora.
 
@@ -40,7 +40,7 @@ A sensação não é a de aventura selvagem. É a de **estar dentro de algoritmo
 | Cripto-glifo Era 1 em rocha de margem | Orla Recursiva, primeira clareira | Linguagem da floresta gravada em pedra. Decifrável tardio. |
 | Placa de latão Era 2 parafusada em casca de árvore | Trilha dos Pioneiros, ramos vários | Nome + ano + expedição. Mapeamento humano da Selve, herança Era 2. |
 | Placa companheira menor "não retornou" | algumas placas Trilha dos Pioneiros | Custo da exploração. Tragédia sem catarse. |
-| Fungo de tronco-vermelho | Orla e Pântano | Conta tempo em pulsações. Pelicano Branco lê ([[in-world-docs]] doc 7 fragmento 11). |
+| Fungo de tronco-vermelho | Orla e Pântano | O Pelicano Branco aprendeu a lê-lo ([[in-world-docs]] doc 7). O que ele diz é área cifrada: `docs/_secret/dungeons/ambientes-enigmas-solucao.md`. |
 | Coruja-Kernbrot empoleirada (não foge ao se aproximar) | Orla Recursiva | Fauna Selve não-hostil. Padrão olho-piscar em sequência fractal. Diagnóstico de "Selve sob controle aqui". |
 | Pegada Sterling Corp moderna ao lado de pegada Era 2 antiga | Trilha dos Pioneiros | Sterling sobrepôs rota. Cobertura cínica. |
 | Cartucho vazio de coleta Sterling jogado | Anomalia GRE adjacente | Extração ativa. Selve sendo capturada. |
@@ -62,7 +62,7 @@ Ambiente sonoro da área: **Chuva que Conta**, o 7 dos oito (`docs/narrative/dee
 - Silêncio cortado em zonas de anomalia GRE: o ambient soundscape simplesmente para, como se alguém tivesse mutado o canal, e volta na saída.
 - Ruído baixo que lembra sussurro de quase-palavras, misturado ao soundscape em borda do Kernbrot. Não é voz; forma padrões reconhecíveis ([[lore-bible]] §8.3 canal 2).
 - Tique distante de cronômetro mecânico Era 2 abandonado, ainda funcional, ouvido em ponto profundo da Trilha dos Pioneiros.
-- Estalo grave de ramo que cai em árvore de copa fractal (cadência calculável a partir do fungo de tronco-vermelho).
+- Estalo grave de ramo que cai em árvore de copa fractal, em cadência calculável.
 
 ## 5. Ruínas cross-era (3 eras)
 
@@ -133,4 +133,4 @@ A câmera entra por uma trilha normal. Há vento. Há canto de coruja distante. 
 
 ---
 
-**Última revisão:** 2026-12-25: a arena da Jaci é a Selve Sombria, e a Selve Profunda é o fim da jornada, sem dono (cabeçalho), pela decisão do líder de 25/12/2026 sobre a arena da Jaci. Revisão anterior: 2026-12-23: o som da Selve segue as decisões de som do líder de 23/12/2026: nenhuma voz humana no canal 2 e o ambiente sonoro Chuva que Conta (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo. **Exceção pontual:** §11 acrescentado em 31/08/2026 por autorização expressa do líder; §11 revisado em 05/09/2026 por decisão do líder. §11 ganhou o chefe da corrupção em 22/12/2026 por decisão do líder. O caminho do trunfo Gödel em §11 é decisão do líder da mesma data.
+**Última revisão:** 2026-12-30: pistas que resolvem enigma passam à área cifrada, pela ordem do líder de 30/12/2026 (§1, §3, §4). Revisão anterior: 2026-12-25: a arena da Jaci é a Selve Sombria, e a Selve Profunda é o fim da jornada, sem dono (cabeçalho), pela decisão do líder de 25/12/2026 sobre a arena da Jaci. Revisão anterior: 2026-12-23: o som da Selve segue as decisões de som do líder de 23/12/2026: nenhuma voz humana no canal 2 e o ambiente sonoro Chuva que Conta (§4). Revisão anterior: 2026-05-15. Canônico (Bloco F). Atualizações exigem aprovação do criador supremo. **Exceção pontual:** §11 acrescentado em 31/08/2026 por autorização expressa do líder; §11 revisado em 05/09/2026 por decisão do líder. §11 ganhou o chefe da corrupção em 22/12/2026 por decisão do líder. O caminho do trunfo Gödel em §11 é decisão do líder da mesma data.

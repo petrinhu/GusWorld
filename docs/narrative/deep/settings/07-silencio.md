@@ -10,7 +10,7 @@ O eixo vertical da Zona do Silêncio é geológico antes de ser social. Abaixo d
 
 A batida ocorreu em madrugada de fim de inverno. Quatorze técnicos presos numa única varredura, ordens forjadas, contrato municipal sem identificação clara de comando. Seis ressurgiram nos meses seguintes, falas mais lentas, ouvido encolhido para som alto. Oito desapareceram. Os oito haviam composto, semanas antes, a peça curta "Última Frequência", para violão, sopro de garrafa e estática moduladora. A partitura ficou escondida atrás de chapa de gesso por mão de uma costureira vizinha cujo nome o arquivo Underground não preservou, e veio à circulação restrita seis anos depois.
 
-A Era 3 chegou em duas ondas. Primeiro, em torno de menos sete, a Operação Espelho Acústico Sterling: malha de emissores em contrafase enterrada por baixo do distrito, calibrada para cancelar superfície de 60Hz a 8kHz. Depois, em menos cinco, o abandono. A empresa esqueceu de desinstalar. As antenas analógicas da Era 2 foram oficialmente declaradas fora de uso, e a rua perdeu placa por processo administrativo de desimportância. Padrinho Tiago Sevroski, aposentado só do cargo de coordenação em menos vinte, sem deixar o Underground, reassumiu o cargo em menos dois para coordenar recepção das transmissões residuais que começavam a chegar da Polis-Vermelha caída. Reaproveitou as antenas mortas como espaço comunitário oculto. Restaurou o pavimento tesselado da sala-bunker peça por peça, em argamassa de cimento e paciência, em torno de menos quinze.
+A Era 3 chegou em duas ondas. Primeiro, em torno de menos sete, a Operação Espelho Acústico Sterling: malha de emissores em contrafase enterrada por baixo do distrito, calibrada para cancelar os sons da superfície. Depois, em menos cinco, o abandono. A empresa esqueceu de desinstalar. As antenas analógicas da Era 2 foram oficialmente declaradas fora de uso, e a rua perdeu placa por processo administrativo de desimportância. Padrinho Tiago Sevroski, aposentado só do cargo de coordenação em menos vinte, sem deixar o Underground, reassumiu o cargo em menos dois para coordenar recepção das transmissões residuais que começavam a chegar da Polis-Vermelha caída. Reaproveitou as antenas mortas como espaço comunitário oculto. Restaurou o pavimento tesselado da sala-bunker peça por peça, em argamassa de cimento e paciência, em torno de menos quinze.
 
 ## 2. Geografia profunda + sistema espacial
 
@@ -75,4 +75,4 @@ Os números insistem com discrição. Treze frequências analógicas em rotaçã
 
 ---
 
-**Última revisão:** 2026-05-19. Canônico deep-lore. Não modificar sem aprovação criador supremo.
+**Última revisão:** 2026-12-30: a faixa que a operação cancela passa à área cifrada, pela ordem do líder de 30/12/2026. Revisão anterior: 2026-05-19. Canônico deep-lore. Não modificar sem aprovação criador supremo.

@@ -2,6 +2,7 @@
 
 Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para nada ficar sem lógica. Pedido do líder em 25/12/2026, 20:27 (verbatim): "sim e aponte pra ela pra nao esquecer". A ordem dele que vale para tudo aqui: "tudo entra na linha do tempo do jogo e temos de discutir momento e local, nao pode ficar nada de fora e sem lógica na historia".
 
+- **Revisão de 30/12/2026 (o doutor do aparelho):** pela decisão do líder de 30/12/2026, a MI-59 ganha lugar de resposta, o reduto do Dante depois da traição (CJ3.01a), e passa de "falta momento" para "fechado". Os apontadores de linha de `arco-principal.md` foram conferidos.
 - **Revisão de 30/12/2026 (cartas do pai e força antiga):** pelas decisões do líder de 30/12/2026, a MI-04 ganha momento, no Ato 1, e passa de "falta momento" para "fechado"; e a força antiga da MI-06 ganha nome, Orvela, com o estado ainda em "falta resposta".
 - **Revisão de 30/12/2026 (reencontro com o Faraday):** a MI-103 registra que, no Ato 2, ele confere a carta, pela decisão do líder de 30/12/2026. O estado não mudou.
 - **Revisão de 30/12/2026 (entrega da carta do Faraday):** a MI-11 deixa de ter choque com o canon do rádio. No fim da primeira dungeon, o artefato do Faraday se abre sozinho e solta a carta, ninguém aparece, e essa é a única exceção à regra do rádio (decisão do líder de 30/12/2026). A linha MI-103 e o apontador da MI-11 seguem esse texto, e nenhum estado mudou.
@@ -81,7 +82,7 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 | MI-16 | A entrada do Diário que é do Dante | CJX.03 | nenhuma | o texto da entrada é do líder e não está escrito | não | falta resposta |
 | MI-17 | A letra copiada | CJX.03 | o alarme do Dante (CJX.02) | na revelação da traição (CJ3.01) | não | fechado |
 | MI-18 | Quem é o traidor | CJX.02 | a letra copiada (CJX.03) | CJ3.01 | não | fechado |
-| MI-19 | Quem visitou a casa dos Vance sem causar dano | CJX.04, numa noite do Ato 2, sem data, com três suspeitos (F131; `arco-principal.md:221`) | os três suspeitos: o Brunus e outros dois, que ganham nome numa proposta (22:07) | foi o Brunus (22:07), e a resposta chega no Ato 3 (CJX.08), sem data; envolve o Gus | não | falta momento |
+| MI-19 | Quem visitou a casa dos Vance sem causar dano | CJX.04, numa noite do Ato 2, sem data, com três suspeitos (F131; `arco-principal.md:223`) | os três suspeitos: o Brunus e outros dois, que ganham nome numa proposta (22:07) | foi o Brunus (22:07), e a resposta chega no Ato 3 (CJX.08), sem data; envolve o Gus | não | falta momento |
 | MI-20 | O que é "deprecar" | um documento do caminho normal faz o jogador reler a palavra (CJX.08) | a lista completa no nível Ouro | CJX.08, momento sem data | V-KNOW | falta momento |
 | MI-21 | As três leituras da morte do pai do Dante: a oficial, o engano de remédio e a suspeita da empresa | arco do Dante (CJ2.DAN; F144) | três peças, a terceira só no Ouro | ficam em parte abertas de propósito; as três peças não têm lugar | V-DANTE, V-KNOW | falta momento |
 
@@ -99,9 +100,9 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 
 | ID | Mistério | Onde nasce | Pistas no caminho | Onde se responde | Escolha do jogador | Estado |
 |---|---|---|---|---|---|---|
-| MI-27 | O nome que a recitação dos mestres mortos pula | a recitação com "o silêncio do tamanho de um nome" (`arco-principal.md:189`) | a frase dos quarenta nomes, ouvida numa recitação em que o jogador está (19:20); o silêncio de trinta segundos, contado por alguém (19:20); as duas vozes na nave do Newton (19:34) | é o nome do irmão-aprendiz do Bento (22:11), que nunca se lê (MI-29); o momento em que o jogador sabe de quem é o silêncio não tem nó | Bento no grupo | falta momento |
+| MI-27 | O nome que a recitação dos mestres mortos pula | a recitação com "o silêncio do tamanho de um nome" (`arco-principal.md:191`) | a frase dos quarenta nomes, ouvida numa recitação em que o jogador está (19:20); o silêncio de trinta segundos, contado por alguém (19:20); as duas vozes na nave do Newton (19:34) | é o nome do irmão-aprendiz do Bento (22:11), que nunca se lê (MI-29); o momento em que o jogador sabe de quem é o silêncio não tem nó | Bento no grupo | falta momento |
 | MI-28 | Por que a Ordem lacrou uma máquina de cifra | Ato 3, interior do Turing, quando o painel abre: o Bento reconhece o selo e não diz nada (19:39) | nenhuma | aberto de propósito | Bento no grupo | fechado |
-| MI-29 | O irmão-aprendiz do Bento | morto em zona do Patch-Zero (`CHARS.md:30`) | a página arrancada do catálogo é a dele, e o nome nunca se lê (`arco-principal.md:355`) | o nome fica aberto de propósito; o catálogo não tem data (CJX.08) | V-KNOW | falta momento |
+| MI-29 | O irmão-aprendiz do Bento | morto em zona do Patch-Zero (`CHARS.md:30`) | a página arrancada do catálogo é a dele, e o nome nunca se lê (`arco-principal.md:357`) | o nome fica aberto de propósito; o catálogo não tem data (CJX.08) | V-KNOW | falta momento |
 | MI-30 | O lacre da Atelaiá quando o arco do Bento dá certo | o lacre nasce da perda do arco do Bento (24/12 09:21; `characters/bento-requiem.md:48-49`) | a missão da chave do Newton (19:27): encomenda, nichos vazios e lacre; a missão existe em todos os ramos (22:11) | no ramo de sucesso, a causa do lacre é a que o líder dá depois (22:11), e ela não está escrita | o resultado do arco do Bento | falta resposta |
 | MI-31 | Os sumidos: Ardenia, Cândido Rui e o destino do Bartolo Penkin | arcos do Ato 2 (trechos no inventário de 25/12) | o Tiago conhecia o Bartolo (F085, doc 5) | num livro da Biblioteca (22:14); o que o livro conta não está escrito, e a lista de livros, com título e conteúdo, segue em proposta (`~/gusworld-livros-da-biblioteca.md` §4) | não | falta resposta |
 | MI-32 | Quantos mestres da Ordem morreram | a recitação de cerca de quarenta nomes (texto de hoje) | a frase dos quarenta nomes (19:20), cujo número é o que quem fala acredita (22:14) | a contagem fica vaga, de propósito (21:40); a recitação em que o jogador ouve a frase não tem lugar escrito | não | falta momento |
@@ -118,7 +119,7 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 | MI-38 | A causa do surto de -8 no Pelicano Branco | arco da Jaci | o Underground culpa o Patch-Zero (sinopse, ano -8) | no nível Ouro, sem lugar escrito | V-KNOW | falta momento |
 | MI-39 | O fragmento do Documento 7 | arco da Jaci (Documento 7) | nenhuma | aberto de propósito | não | fechado |
 | MI-40 | O Patch-Zero passou pelo vilarejo | arco da Jaci | os sinais no vilarejo | no arco da Jaci | não | fechado |
-| MI-41 | O médico que operou o olho da Jaci | a operação em -2, sem ela saber quem foi | nenhuma | é o pai do Gus, no capítulo dela, no meio da história (G1-01) | não | fechado |
+| MI-41 | O médico que operou o olho da Jaci | a operação em -2, sem ela saber quem foi | nenhuma | é o pai do Gus, no arco dela, no meio da história (G1-01) | não | fechado |
 | MI-42 | "A placa vira pista": pista de quê? | arco da Jaci | a placa achada volta ao poste vazio e o vilarejo reage (21:32) | de que a placa é pista não está escrito | não | falta resposta |
 | MI-43 | Ninguém no vilarejo lembra de ter se mudado | sinopse §7 | nenhuma | neste jogo, no ritual (CJ3.07; 22:18); a resposta não está escrita | não | falta resposta |
 
@@ -143,10 +144,10 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 | MI-53 | O avô sem nome | F142 | a pista nas genealogias do arquivo da Ordem, no Ato 2 (22:07) | no Ato 3 (22:07), sem nó; quem é o avô não está escrito | não | falta resposta |
 | MI-54 | O apelido Dragon do personagem, dentro da ficção | F142 | nenhuma com lugar | sem momento; o provável é o Dragon Victory | V-PERDAO | falta momento |
 | MI-55 | O selo com o prumo | F155 | nenhuma | não está escrito | não | falta resposta |
-| MI-56 | Os sinais do conto do Pyotor | F140 | o alçapão sob o tapete do quarto, achado no Ato 3 (`arco-principal.md:299`) | o alçapão se paga na cadeia final; os outros três sinais do F140 não têm pagamento escolhido | não | falta resposta |
+| MI-56 | Os sinais do conto do Pyotor | F140 | o alçapão sob o tapete do quarto, achado no Ato 3 (`arco-principal.md:301`) | o alçapão se paga na cadeia final; os outros três sinais do F140 não têm pagamento escolhido | não | falta resposta |
 | MI-57 | O aparelho do Yakov ajudou a achar o Patch-Zero | registro de 25/12 | nenhuma | num documento da empresa, no nível Ouro de Knowledge (22:09; A20, das 02:49); o documento não está escrito nem tem lugar | V-KNOW | falta momento |
 | MI-58 | Quem inventou e quem soldou o aparelho do Gus | o aparelho em uso desde o Ato 1 | o Dante abre a peça na emboscada do Ato 2 e vê o desenho e a solda (21:40) | o Gus inventou a parte arcana e desenhou, a Gargi soldou sobre um aparelho comum, e o doutor ajusta (19:12); a Edilma soldou a peça (02:35); são duas soldas, de duas mãos, e as duas entradas valem (22:07); qual das duas o Dante vê na emboscada e qual o Gus acha à noite (MI-60) não está escrito | não | falta momento |
-| MI-59 | O doutor do aparelho some, e é obra da empresa | decisão 2g (`decisoes-do-lider.md:3467`): o Dante entra por isso | nenhuma | quando o jogador sabe do sumiço e da autoria não tem nó | não | falta momento |
+| MI-59 | O doutor do aparelho some, e é obra da empresa | arco do Dante (CJ2.DAN), quando a peça se quebra e o doutor não aparece; decisão 2g (`decisoes-do-lider.md:3467`): o Dante entra por isso | nenhuma | no reduto do Dante, depois da traição (CJ3.01a): um papel da empresa mostra que o doutor foi afastado para o Gus precisar do Dante (30/12/2026); o papel não diz onde ele está, e isso segue sem resposta | não | fechado |
 | MI-60 | A solda que não é do Dante | a noite depois da traição: sem fala, o Gus desmonta a peça na mesa do quarto (15:41) | a emboscada do Ato 2 (21:40) | são duas soldas, de duas mãos, e as duas valem (22:07): a Gargi soldou sobre o aparelho comum (19:12), e a Edilma soldou a peça (02:35); qual das duas o Gus acha à noite não está escrito (MI-58); e a peça se perde na perda do arco do Dante (24/12 09:21), e a mesa do quarto é de software (CJ-CO13) | V-DANTE | contradição |
 | MI-61 | O sonho do dragão, do Gus e do Pyotor | registro de 25/12 | nenhuma | sem momento | não | falta momento |
 | MI-105 | O aparelho dentário, o único fixo, que o Gus detesta e para o qual achou um uso tecnológico (26/12 01:32) | a abertura, na cena do quarto (`gus-abertura.md` §2): o aparelho fica à mostra, e a arte rejeita aparelho coberto (`docs/art/characters/gus.md:56`) | nenhuma com lugar | o uso é de antena: o aparelho "também serve de antena" (26/12 01:32), e a ficha já o chama de antena UHF/VHF amplificadora (`characters/gus.md:14`); o orgulho técnico e o não esconder da ficha (`characters/gus.md:14`) e o exibir sem vergonha do texto fundo (`deep/characters/gus-dragon.md:43`) cabem com o desgosto, que a ordem junta ao uso ("que ele detesta", "mas que Gus acabou achando um uso tecnológico pra ele"); como o desgosto aparece no jogo está por ver, pela mesma ordem, e as ideias seguem em proposta (`~/gusworld-gadgets.md` §7), sem aprovação | não | falta resposta |
@@ -166,7 +167,7 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 
 | ID | Mistério | Onde nasce | Pistas no caminho | Onde se responde | Escolha do jogador | Estado |
 |---|---|---|---|---|---|---|
-| MI-66 | O que é "antigo" no cordão que o Dante entrega | a quinta fala do Dante, "isso é antigo, você vai entender depois" (`arco-principal.md:315`) | nenhuma | neste jogo, no Retorno (CJF.00; 22:18); o que é "antigo" não está escrito | só na redenção com sucesso | falta resposta |
+| MI-66 | O que é "antigo" no cordão que o Dante entrega | a quinta fala do Dante, "isso é antigo, você vai entender depois" (`arco-principal.md:317`) | nenhuma | neste jogo, no Retorno (CJF.00; 22:18); o que é "antigo" não está escrito | só na redenção com sucesso | falta resposta |
 | MI-67 | O Vorto morre ou foge | A7 | nenhuma | aberto no sucesso; nos outros ramos, não está escrito | V-DANTE | falta resposta |
 | MI-68 | O destino do Dante capturado | o ramo da captura | nenhuma | aberto de propósito | V-DANTE (captura) | fechado |
 | MI-69 | A restauração | Ato 3 | o ritual (CJ3.07) | CJ3.13 | não | fechado |
@@ -205,7 +206,7 @@ Fonte das linhas dos Mestres: `~/gusworld-missoes-das-cartas.md` e as aprovaçõ
 |---|---|---|---|---|---|---|
 | MI-89 | O que há na Biblioteca Cintilante | o andar 1 reabre no Ato 1, com boato (21:28) | o andar 2 abre com o saber do arquivo da Ordem, que o rádio traz (21:24); o andar 3 abre na última preparação, antes da subida (21:32) | quem reabriu e por quê é lore novo, do líder, que a reabertura no Ato 1 pede (21:28, a resposta da B1), e não está escrito; o que cada andar guarda segue pendente (B5) | não | falta resposta |
 | MI-90 | Por que 23 placas sumiram | o poste vazio; a primeira placa fica no lugar secreto da superfície dos Dutos, no Ato 1 (21:32) | a placa achada volta ao poste, e o vilarejo reage (21:32) | a polícia analisou parte, que virou sucata, e as outras ficaram num laboratório que abre no Ato 2 (21:32); as que viraram sucata ainda se acham, em pedaços, e voltam ao poste depois de remontadas na bancada pública, na do apartamento do Gus ou na do subsolo do Edifício Vance (22:14); o laboratório não tem lugar nem nó, e o lugar de cada placa e de cada pedaço não está escolhido | não | falta momento |
-| MI-91 | Como se abre a porta da masmorra final | a porta com fechadura em forma de disco e inscrição em Sylvarin (`kola-sg3-12262-espelho-obsidiana.md:153`) | a tradução pelo Diário e pelo dicionário, bloqueada até existirem o texto da inscrição e o dicionário (D23 e D24; `kola-sg3-12262-espelho-obsidiana.md:154-162`); o que a inscrição diz tem linha na parte cifrada | a chave é o disco de ouro, achado na masmorra de oito níveis sob o Edifício Vance, pelo alçapão do quarto (`kola-sg3-12262-espelho-obsidiana.md:167-173`; `arco-principal.md:299`) | não | falta resposta |
+| MI-91 | Como se abre a porta da masmorra final | a porta com fechadura em forma de disco e inscrição em Sylvarin (`kola-sg3-12262-espelho-obsidiana.md:153`) | a tradução pelo Diário e pelo dicionário, bloqueada até existirem o texto da inscrição e o dicionário (D23 e D24; `kola-sg3-12262-espelho-obsidiana.md:154-162`); o que a inscrição diz tem linha na parte cifrada | a chave é o disco de ouro, achado na masmorra de oito níveis sob o Edifício Vance, pelo alçapão do quarto (`kola-sg3-12262-espelho-obsidiana.md:167-173`; `arco-principal.md:301`) | não | falta resposta |
 | MI-92 | O que foi a Era Lendária | sinopse §1; onde o jogador ouve falar dela pela primeira vez não está fixado no texto lido | a cadeia da masmorra final | na masmorra final (CJ3.06); o detalhe fica na parte cifrada | não | falta momento |
 
 ## 13. Conteúdo novo de 25/12 e achados soltos
@@ -235,7 +236,7 @@ São choques de momento entre textos, sem mistério próprio. Ficam registrados,
 - As festas fora da janela do jogo: pergunta 12 do inventário.
 - O Brunus e o Tusk juntos no passo 2 da masmorra final: pergunta 13 do inventário.
 - A contagem de 155 contra 130 (inventário de 25/12). Sem pergunta própria ainda: vai no próximo lote.
-- Quando o triângulo do Gus começa a funcionar: o documento de jogo dá uma ponta nos capítulos 1 e 2 e o triângulo completo nos capítulos 5 e 6 (`docs/design/gdd.md:109-111`), a abertura já ensina o scan do aparelho (`docs/design/gus-abertura.md:50`), e os módulos de partida são "esses e os gadgets que falei" (26/12 01:32). Decisão: pergunta 4 de `~/gusworld-gadgets.md`.
+- Quando o triângulo do Gus começa a funcionar: respondido. Os três vértices funcionam desde o começo, no básico (decisão do líder de 26/12/2026, 10:30; `docs/design/gdd.md` §7).
 
 ## Texto velho que uma decisão de 25/12 já venceu
 
@@ -289,7 +290,7 @@ O lugar já existe ou não depende de escolha: falta o texto, do líder ou de pr
 
 ## Momentos a propor
 
-As linhas em "falta momento" pedem lugar e gatilho. A proposta é levá-las ao líder em lote, por área, cada uma com o lugar, o gatilho e o nó do caminho do jogador: MI-02, 03, 09, 14, 15, 19, 20, 21, 24, 26, 27, 29, 32, 33, 36, 38, 44, 45, 47, 50, 51, 52, 54, 57, 58, 59, 61, 62, 63, 64, 71, 74, 90, 92, 93, 94, 95, 96, 97, 98 e 101. As da família do Gus (a 19 e as de 50 a 61) vão direto ao líder.
+As linhas em "falta momento" pedem lugar e gatilho. A proposta é levá-las ao líder em lote, por área, cada uma com o lugar, o gatilho e o nó do caminho do jogador: MI-02, 03, 09, 14, 15, 19, 20, 21, 24, 26, 27, 29, 32, 33, 36, 38, 44, 45, 47, 50, 51, 52, 54, 57, 58, 61, 62, 63, 64, 71, 74, 90, 92, 93, 94, 95, 96, 97, 98 e 101. As da família do Gus (a 19 e as de 50 a 61) vão direto ao líder.
 
 ## O que este levantamento não cobriu
 
@@ -301,8 +302,8 @@ As linhas em "falta momento" pedem lugar e gatilho. A proposta é levá-las ao l
 
 | Estado | Linhas |
 |---|---|
-| fechado, com a MI-104 ("respondido") | 27 |
-| falta momento | 41 |
+| fechado, com a MI-104 ("respondido") | 28 |
+| falta momento | 40 |
 | falta resposta | 37 |
 | contradição | 3 |
 | **Total** | **108** |

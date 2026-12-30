@@ -398,7 +398,7 @@ leituras.
 ### 7.1 Peso por ato (resolve a exigência do líder: "as primeiras horas contam menos")
 
 Cada episódio de dívida ganha um peso conforme o ato da história em que aconteceu, reaproveitando
-a estrutura de 3 atos já canônica (`pillars.md` §Estrutura de capítulos):
+a estrutura de 3 atos já canônica (`pillars.md` §Estrutura por ato):
 
 | Ato | Peso do episódio de dívida | Racional |
 |---|---|---|
@@ -412,8 +412,8 @@ positivo, sem peso por ato) é o placar que decide o bônus de clímax (§7.2).
 ### 7.2 A escada de reconhecimento (vários degraus, não dois momentos)
 
 O líder pediu algo mais gradual do que "um eco no fim do ato 2 mais a cena final". Proposta: uma
-escada de **seis degraus**, reaproveitando beats narrativos que já existem na estrutura de
-capítulos (`pillars.md` §Estrutura de capítulos: recrutamento de companions no ato 2, transição de
+escada de **seis degraus**, reaproveitando beats narrativos que já existem na estrutura
+por ato (`pillars.md` §Estrutura por ato: recrutamento de companions no ato 2, transição de
 atos), pra não pedir infraestrutura nova além de linhas de diálogo condicionais.
 
 | Degrau | Quando | Intensidade | O que acontece |

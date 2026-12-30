@@ -17,6 +17,13 @@ Na primeira missão, é a rua dos vizinhos. Os aparelhos deles começam a agir c
 
 O que as leituras dizem, como elas se resolvem e a regra de disposição para o editor são área cifrada, `docs/_secret/investigacao-da-abertura-solucao.md`. Enigma e investigação (GW-38): *"qualquer solução em que o jogo aponte a resposta contradiz esta decisão"*.
 
+## A coisa nova e o lugar que muda de sentido
+
+Decisões do líder de 30/12/2026 (`docs/design/mundo-topologia.md` §13).
+
+- **A coisa nova:** investigar uma vizinhança inteira antes de concluir, com muitas pistas para uma conclusão. As provas da escola, que também ficam nos Distritos, cobram o que o jogador já sabe, sem uma segunda regra nova.
+- **O lugar que muda de sentido:** a cerca do Pátio de Sucata, junto da boca dos Dutos. Na ida ela já está à vista, igual a qualquer cerca de ferro-velho, sem destaque nem comentário. Na volta da missão, é o lugar em que o vilão chamou o Gus pelo nome: ali está preso o bilhete com o selo da Sterling Corp (`docs/narrative/caminho-do-jogador.md`, CJ2.00).
+
 ## Saídas
 
 Cada saída é sinalizada no próprio cenário, sempre do mesmo jeito (decisão do líder de 23/12/2026). O desenho do sinal é da direção de arte: **a decidir**.
@@ -37,7 +44,7 @@ Cada saída é sinalizada no próprio cenário, sempre do mesmo jeito (decisão 
 | 3 | As leituras | média, subindo | Cada aparelho lido dá a hora, a direção do sinal, dita por um marco, e o tipo de corrupção. As leituras ficam registradas para consulta. |
 | 4 | O pé da escadaria | baixa, respiro | Um canto calmo, sem aparelho com defeito, de onde se veem os marcos das leituras: o lugar de cruzar os dados. |
 | 5 | O Pátio de Sucata | alta, sem ameaça | Área cifrada, `docs/_secret/investigacao-da-abertura-solucao.md`. |
-| 6 | A boca dos Dutos | média, subindo | No mesmo pátio, a boca: a luz fria que vem de baixo e o som dos Dutos chegando. É o limiar da primeira masmorra. |
+| 6 | A boca dos Dutos | média, subindo | No mesmo pátio, a boca: a luz fria que vem de baixo e o som dos Dutos chegando, com a cerca ao lado, já inteira na tela. É o limiar da primeira masmorra. |
 | 7 | A rua depois | baixa | Depois da missão, os aparelhos calam: o bairro mudou, e voltar por ele tem motivo. Fica fora da fatia, que termina na saída dos Dutos. |
 
 A ordem vem da geometria, não de tranca: o Pátio fica na ponta da rua oposta à porta do Vance, e o caminho natural passa pelos aparelhos antes dele. Nenhuma dedução fecha a boca dos Dutos: o primeiro enigma que tranca vem só mais adiante, já com o Cauã (decisão do líder de 23/12/2026, revisão do desenho do jogo, item 5).
@@ -75,3 +82,5 @@ quarto do Gus → escada do Vance → porta da rua
 ## No teste
 
 A pergunta "você soube para onde ir?" (decisão do líder de 23/12/2026) vale aqui duas vezes: depois da rua e depois dos Dutos. O que mais o teste mede é área cifrada, `docs/_secret/investigacao-da-abertura-solucao.md`. O plano de teste é do `qa-engineer`.
+
+**Última revisão:** 30/12/2026: a coisa nova da área e a cerca do Pátio de Sucata, à vista já na ida, pelas decisões do líder de 30/12/2026.

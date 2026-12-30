@@ -128,7 +128,7 @@ Mapeamento sistemático de conflitos canon detectados via cross-validation deep-
 
 **Conflito:** estado canônico atual da Edilma.
 
-**RESOLVIDO (decisões do líder, 22/12/2026):** a Edilma está presente e isolada no apartamento subsidiado, sem sequestro até o Ato 3; até lá, a chantagem sobre Dante é ameaça de fundo. No Ato 3 ela é levada à Caverna dos Perdidos: o `PLACES.md:91` e a cela de `deep/characters/dante-grid.md` §6 valem para esse momento.
+**RESOLVIDO (decisões do líder, 22/12/2026):** a Edilma está presente e isolada no apartamento subsidiado, sem sequestro até o Ato 3; até lá, a chantagem sobre Dante é ameaça de fundo. No Ato 3 ela é levada à Caverna dos Perdidos: o `PLACES.md:96` e a cela de `deep/characters/dante-grid.md` §6 valem para esse momento.
 
 ---
 

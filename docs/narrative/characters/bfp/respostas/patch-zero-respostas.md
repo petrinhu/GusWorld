@@ -633,7 +633,7 @@ Em ordem de importância para o enredo e para o leitor. Ordem de autoridade usad
     - Resolução: decidido pelo C-level em 22/12/2026 (PZ-23): no combat.md, "boss final" vira "tier Boss exclusivo do Patch-Zero"; o chefe final é a Sterling em duas fases.
 
 24. **Força e frequência do canal 2.**
-    - Ficha:139 (com fone o jogador percebe) e ficha:305 (30 a 200 Hz); environments/07-zona-do-silencio.md:144 ("abaixo de 60Hz"); cosmologia-formal-deep.md:61 ("abaixo do limiar consciente da audição infantil").
+    - Ficha:139 (com fone o jogador percebe) e ficha:305 (30 a 200 Hz); environments/07-zona-do-silencio.md §7 (a faixa do enigma está na área cifrada, em docs/_secret/dungeons/ambientes-enigmas-solucao.md); cosmologia-formal-deep.md:61 ("abaixo do limiar consciente da audição infantil").
     - Usado: não sustentou nota nem delimitou a janela.
     - Resolução: decidido pelo C-level em 22/12/2026 (PZ-24): vale a faixa da ficha, de 30 a 200 Hz, perceptível com fone; na Zona a banda fica abaixo de 55 Hz, e a criança ouve sem perceber que ouve.
 

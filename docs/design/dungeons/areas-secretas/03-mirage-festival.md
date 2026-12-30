@@ -16,14 +16,13 @@ em variações que o puzzle principal não explora: cada uma ensina uma leitura 
 mecânica, o que justifica o peso 3 do tipo "puzzle puro": a recompensa de explorar aqui é
 dominar a mecânica central mais fundo, não escapar dela.
 
-## Área secreta A: A parede que pisca
+## Área secreta A: O corredor de fundo
 
 **Onde vive:** um corredor lateral fora da rota do puzzle principal do Festival, junto de uma das
 paredes usadas como cenário de fundo holográfico.
 
-**Pista:** a parede pisca por uma fração de segundo quando dois projetores de fundo se sobrepõem,
-um glitch visual sutil, presente mesmo sem o scan ativo, que nenhuma outra parede do corredor
-tem.
+**Pista:** está no próprio corredor, à vista, mesmo sem o scan ativo. O que ela é, e o título
+original, são área cifrada, no arquivo indicado abaixo.
 
 **Como se entra:** área cifrada, em
 `docs/_secret/dungeons/areas-secretas-03-mirage-festival-solucao.md`.

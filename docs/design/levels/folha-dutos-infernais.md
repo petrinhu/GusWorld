@@ -18,6 +18,15 @@ O motivo da descida, na primeira missão, é área cifrada, `docs/_secret/invest
 
 Para visitas posteriores: o QG dos Runners, no nível 3, e o pilar grande, no nível 5. A Brecha do Setor 4-Norte é passagem escondida, não marco.
 
+## A coisa nova e o lugar que muda de sentido
+
+Decisões do líder de 30/12/2026 (`docs/design/mundo-topologia.md` §13).
+
+- **A coisa nova:** fazer a dois o que um só não faz. É o que os três circuitos pedem ao Gus e ao Cauã.
+- **O lugar que muda de sentido:** os destroços da Subestação 7. Na primeira missão, são um entulho que deixa o Cauã calado (momento 5). No arco dele, no Ato 2, o jogador descobre que ali morreu o irmão dele (`docs/narrative/caminho-do-jogador.md`, CJ2.CAU).
+
+**Na visita do arco do Cauã, uma passarela curta** (decisão do líder de 30/12/2026): todo jogador passa por ela. Quem pisa junto com o vapor atravessa; quem pisa fora leva um sopro que o devolve ao começo da passarela, sem dano. O ritmo do vapor se vê e se ouve, e nenhuma pista fica só no som. Onde ela fica, e a largura da janela de cada passo: **a decidir**, no teste.
+
 ## Saídas
 
 | Saída | Leva a | Estado |
@@ -92,4 +101,4 @@ boca do Pátio → descida → porta da masmorra (save)
 
 A pergunta "você soube para onde ir?" (decisão do líder de 23/12/2026) se faz ao sair dos Dutos. Nas lutas livres, o teste olha sem perguntar se o testador entra na luta seguinte por vontade, se muda de jogada entre uma e outra e quanto dura cada luta (revisão do desenho do jogo, item 3). O plano de teste é do `qa-engineer`.
 
-**Última revisão:** 30/12/2026: como é a entrega da carta e as velas na mesa do Faraday ("Onde se salva"), e os golpes na fonte depois da fala do Gus ("A decidir", item 6), pelas decisões do líder de 30/12/2026. Revisão anterior: 26/12/2026, 15:11: a cena do chiado na porta da masmorra (momento 2) e a fala do Faraday aprovada, com os golpes na fonte depois dela ("A decidir", item 6), pelas decisões do líder de 26/12/2026, 15:03 e 15:09; um hospital por área ("Onde se salva" e "A decidir", item 5), pela decisão do líder de 26/12/2026, 14:55; a entrada livre da Área faraday ("A decidir", item 7), pela decisão do líder de 26/12/2026, 15:11. Revisão anterior: 26/12/2026, 14:20: a entrega da carta da gaiola, obrigatória, na câmara do Faraday, que fecha a masmorra de abertura (decisão do líder de 26/12/2026, 14:04); a Área faraday como entrada da masmorra, ligada aos Dutos (decisão do líder de 26/12/2026, 14:20).
+**Última revisão:** 30/12/2026: a coisa nova da área, os destroços da Subestação 7 e a passarela da visita do arco do Cauã, pelas decisões do líder de 30/12/2026. Revisão anterior: 30/12/2026: como é a entrega da carta e as velas na mesa do Faraday ("Onde se salva"), e os golpes na fonte depois da fala do Gus ("A decidir", item 6), pelas decisões do líder de 30/12/2026. Revisão anterior: 26/12/2026, 15:11: a cena do chiado na porta da masmorra (momento 2) e a fala do Faraday aprovada, com os golpes na fonte depois dela ("A decidir", item 6), pelas decisões do líder de 26/12/2026, 15:03 e 15:09; um hospital por área ("Onde se salva" e "A decidir", item 5), pela decisão do líder de 26/12/2026, 14:55; a entrada livre da Área faraday ("A decidir", item 7), pela decisão do líder de 26/12/2026, 15:11. Revisão anterior: 26/12/2026, 14:20: a entrega da carta da gaiola, obrigatória, na câmara do Faraday, que fecha a masmorra de abertura (decisão do líder de 26/12/2026, 14:04); a Área faraday como entrada da masmorra, ligada aos Dutos (decisão do líder de 26/12/2026, 14:20).

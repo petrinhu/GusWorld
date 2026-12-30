@@ -6331,3 +6331,33 @@ O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. Entre aspas
 **Da primeira entrada de 30/12/2026:** as cinco partes do dia já estão em `missoes-cronometradas.md`. Falta aplicar as 21 conversas do grupo.
 
 **Onde se aplica:** `foreshadowing.md`, `in-world-docs.md`, `arco-principal.md`, `caminho-do-jogador.md`, `misterios.md`, `characters/dante-grid.md`, `characters/caua-volt.md`, `environments/06-periferia.md`, `dialogos/falas-dungeons-extras.md` e, em `diary/`, `knowledge-gates.md`, `foreshadow-links.md`, `entries-docs-descobriveis.md` e `entries-manuscrito-glossario.md`, tudo em `docs/narrative/`; `docs/design/mundo-topologia.md`; `cronovisor.md`, `radio-padre-landell.md`, `deck-mao-sistema.md`, `cartas-technomagik.md`, `economia.md`, `mini-mapa.md`, `missoes-cronometradas.md`, `conquistas.md` e `modos-morte.md`, em `docs/design/mecanicas/`; e a área cifrada.
+
+## 2026-12-30, hora do registro não medida, quarta leva: o que cada área traz de novo, lugares que mudam de sentido, fins de capítulo, o doutor, o arco do Cauã e o Pyotor na Cúpula
+
+O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz. Esta entrada aplica as decisões 2, 10, 11, 16, 16b e 20 da revisão do ciclo de jogo, do mesmo dia.
+
+**Mundo**
+
+- **Uma coisa nova por área:** a tabela das 13 áreas, com a pergunta do ato como régua. "Vale inteira (Recomendado)".
+- **O lugar que muda de sentido:** um por área, no mesmo mapa. Nove já existiam nos textos: "Valem os nove (Recomendado)". Quatro são novos: "Valem os quatro (Recomendado)".
+- **Os fins de capítulo:** são 13, e cada um fecha uma pergunta e abre outra, num ponto de save. "Capítulo" passa a ter um sentido só: o trecho entre dois desses fins. "Valem os 13 (Recomendado)".
+- **Os lugares secretos que se abrem por entender:** decisão guardada na área cifrada, em `docs/_secret/lugares-que-se-abrem-por-entender.md`.
+- **O que esses lugares guardam:** decisão guardada na área cifrada, no mesmo arquivo.
+- **A regra das máquinas antigas da Zona do Silêncio:** decisão guardada na área cifrada, em `docs/_secret/dungeons/zona-silencio-maquinas-solucao.md`.
+- **Para que serviam as máquinas:** as oito famílias de engenheiros do bairro as fizeram para repartir a luz das baterias entre as casas sem ninguém precisar falar. No arco da Linda, a luz delas dá força ao rádio que lê a mensagem das Cidades-Gêmeas. Quem não resolve busca as baterias a pé, de casa em casa. "Vale, no arco da Linda (Recomendado)".
+
+**História**
+
+- **Quando o jogador descobre que a empresa afastou o doutor do aparelho do Gus:** depois da traição, num papel entre as provas. "No esconderijo do Dante (Recomendado)".
+- **Uma escolha no arco do Cauã:** quando a turma radical parte para o ataque, só dá tempo de avisá-la ou de tirar os menores do túnel. O Calixto morre do mesmo jeito. Muda um detalhe: a turma se despede do Cauã, ou os menores deixam um desenho na parede do quartel. "Entra (Recomendado)".
+- **O Pyotor na Cúpula:** ele não segura a porta com os outros adultos; aparece à parte, só o grupo o vê, e a cena mostra por que ele está separado. "As duas (Recomendado)".
+
+**O que isto muda em decisões anteriores:**
+
+- **CJ-CO16 de `docs/narrative/caminho-do-jogador.md`:** fechada. A visita discreta do Pyotor (25/12/2026, 06:39) e a resposta sobre os adultos (30/12/2026) valem juntas.
+- **Quantas dungeons principais:** são 13, e não 14, como dizem uma entrada de 25/12/2026 ("Desafio extra") e uma de 30/12/2026 ("As conversas do grupo"). O 13 vem da decisão de 26/12/2026, 14:04, que juntou a câmara do Faraday à primeira dungeon. São 21 dungeons ao todo: 13 principais, 7 extras e 1 do Novo Jogo+; a dungeon nova da Biblioteca ainda não entra nessa conta. As conversas do grupo também são 21, por outra conta, a da decisão 17 da revisão do ciclo de jogo: uma depois de cada uma das 13 dungeons principais, uma no fim de cada um dos seis arcos, uma quando o rádio liga e uma na última preparação.
+- **Soluções de enigma só na área cifrada (30/12/2026):** saíram dos textos públicos as pistas que ainda entregavam resposta, e o original está em `docs/_secret/dungeons/`.
+
+**Segue em aberto, com o líder:** como fica a conta das conversas do grupo com as duas dungeons dos Ferrovelhos, que dividem uma conversa só pela primeira entrada de 30/12/2026, quando a decisão 17 conta uma por dungeon principal; o ponto exato da volta ao reduto do Dante (CJ-AB34); o roteiro e as falas dessa volta, da escolha do arco do Cauã, da cena dos robôs "Mãos" e da cena do Pyotor na Cúpula (GW-43); e os nomes dos adultos da arena (CJ-AB26).
+
+**Onde se aplica:** `mundo-topologia.md`, `orcamento-de-conteudo.md`, `gdd.md`, `pillars.md`, `levels/folha-distritos-inferiores.md`, `levels/folha-dutos-infernais.md`, `mecanicas/proposta-economia-comedimento.md`, `dungeons/kola-sg3-12262-espelho-obsidiana.md`, `dungeons/subsolo-vance-disco-de-ouro.md` e `dungeons/areas-secretas/03-mirage-festival.md`, em `docs/design/`; `arco-principal.md`, `caminho-do-jogador.md`, `misterios.md`, `foreshadowing.md`, `INCOHERENCES.md`, `characters/caua-volt.md`, `characters/dante-grid.md`, `characters/bfp/respostas/patch-zero-respostas.md`, `diary/foreshadow-links.md`, `deep/settings/07-silencio.md` e, em `environments/`, `02-selve-sombria.md`, `05-setor-mirage.md`, `07-zona-do-silencio.md` e `08-selve-profunda.md`, em `docs/narrative/`; e a área cifrada.

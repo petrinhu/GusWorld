@@ -45,7 +45,7 @@ ali a mesma leitura de padrão que a porta em forma de LP da Kola-SG3-12262 vai 
 **Forma:** trilha curta e linear, com desvios opcionais de retorno garantido que levam às 2 áreas secretas de `mundo-topologia.md` §4.1 (1 pendente, D61), não a caminho alternativo
 (triagem D66 de 22/12/2026, a ratificar), mais uma **segunda entrada**, pelos Dutos Infernais (seção 4).
 
-**Parada obrigatória na Biblioteca Cintilante** (`PLACES.md:127`, acervo do auge cooperativo da Era
+**Parada obrigatória na Biblioteca Cintilante** (`PLACES.md:132`, acervo do auge cooperativo da Era
 1): é o único acervo do mundo antigo o bastante para **autenticar** uma peça da idade do disco de
 ouro — sem essa confirmação a party não saberia ter achado a chave certa, só um disco qualquer.
 Entrega **prova de autenticidade**, não decifração: o conteúdo da inscrição da porta segue
