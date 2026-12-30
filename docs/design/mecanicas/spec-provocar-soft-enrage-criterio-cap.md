@@ -529,9 +529,9 @@ escalonamento de processo"), então isto é continuidade, não invenção.
 
 ### 3.8. Degeneração, ganho colateral e métricas
 
-- **Anti-exploit colateral, e é ganho real:** esticar a luta hoje é potencialmente lucrativo
-  para farmar Mastery/Knowledge por AÇÃO (o mesmo vetor que obrigou a trava 1x/turno do
-  Tavus-Overclock). O enrage fecha essa porta pelo lado do design, sem trava nova. Cruzar com
+- **Anti-exploit colateral:** esticar a luta não rende mestria, porque só o primeiro uso de
+  cada carta por luta conta (`combat.md` §7). O que sobrar de ganho por AÇÃO numa luta
+  esticada, o enrage fecha pelo lado do design, sem trava nova. Cruzar com
   o catálogo de exploits (`reference_catalogo_exploits_speedrun`, categorias softlock e
   farming) na revisão do Gus Dragon.
 - **Alinhamento com a doutrina do comedimento:** quem estica a luta paga mais HP e portanto

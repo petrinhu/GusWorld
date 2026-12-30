@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Force-Law (`newton`)
 
-**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 23/12/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
+**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 30/12/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
 
 Dado completo em [`resources/cards/newton.gw.card`](../../../../resources/cards/newton.gw.card).
 
@@ -17,7 +17,7 @@ Família **Universal** · categoria **Híbrida** · especial · mana 5 (decisão
 
 A carta tem **duas leis reais do Newton**, cada uma virando uma face mecânica distinta, roteada pelo lado do alvo:
 
-- **Contra um inimigo** ("Poço Gravitacional"): imobiliza (`Stun`, 1 turno) **todos** os inimigos vivos do grupo adversário. O dano que acompanha é só o ATK do conjurador — a carta em si não carrega poder próprio (`power = 0`).
+- **Contra um inimigo** ("Poço Gravitacional"): imobiliza (`Stun`, 1 turno) **todos** os inimigos vivos do grupo adversário. A carta não carrega força própria (`power = 0`), e a força da carta multiplica o ataque do conjurador (`combat.md` §11): com força zero, o Poço prende e não causa dano. Se a carta ganha força própria é decisão do líder, ainda não tomada.
 - **A favor de um aliado** ("Ação e Reação", modo-benefício): não ataca ninguém, concede `Reflect` (30%, 3 turnos) ao aliado alvo.
 - **Passiva própria, sempre ligada** (`OnDamageReceived → Reflect`): o dono da carta reflete uma fração do dano que recebe, independente das duas faces acima. Se o dono também estiver com o status `Reflect` da segunda face (por exemplo, um auto-cast), **as duas fontes somam** — não há dedup, cada uma dispara no seu próprio ponto do motor.
 

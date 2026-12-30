@@ -88,7 +88,7 @@ QTE; real-time twitch; HP-sponge boss; dano inflacionado por level; "spam habili
 
 **Frase-âncora:** Toda habilidade do Gus passa por **Óculos Táticos** (input/scan), **Matriz Ortodôntica** (range/amplificação) ou **Tavus-Drive** (executor). Mecânica nova encaixa no triângulo ou justifica exceção explícita.
 
-**O hardware no corpo do Gus (decisões do líder de 26/12/2026):** tudo o que ele usa é vestível e foi criado por ele, e nada é implantado; o único fixo é o aparelho dentário, a Matriz Ortodôntica. O Tavus-Drive é um mini computador no antebraço esquerdo, montado sobre a placa Lemon-Gama dele, que ele modificou, e precisa de módulos para funcionar; a lanterna é um deles, e o Gus não começa com ela: acha a lanterna na sucata da cidade, antes da primeira dungeon. O Tavus-Drive tem vagas limitadas para módulos, que crescem 2, 3, 5 e 8; o jogador escolhe o que liga, e só troca fora da dungeon (decisão do líder de 26/12/2026, 09:55). Os óculos especiais, o aparelho dentário e o Tavus-Drive funcionam desde o começo do jogo, no básico (decisão do líder de 26/12/2026, 10:30). A antena no lado esquerdo da cabeça também é dele, e as exo-botas continuam como mais um aparelho vestível do Gus (decisão do líder de 26/12/2026, 12:51).
+**O hardware no corpo do Gus (decisões do líder de 26/12/2026):** tudo o que ele usa é vestível e foi criado por ele, e nada é implantado; o único fixo é o aparelho dentário, a Matriz Ortodôntica. O Tavus-Drive é um mini computador no antebraço esquerdo, montado sobre a placa Lemon-Gama dele, que ele modificou, e precisa de módulos para funcionar; a lanterna é um deles, e o Gus não começa com ela: acha a lanterna na sucata da cidade, antes da primeira dungeon. O Tavus-Drive tem vagas limitadas para módulos, que crescem 2, 3, 5 e 8; o jogador escolhe o que liga, e só troca fora da dungeon (decisão do líder de 26/12/2026, 09:55). Função e ajuste disputam as mesmas vagas: a lanterna, o Módulo de Rastro, a filmadora, o Cache de Pulso, os três cartuchos e as cinco peças de mestria (`mecanicas/deck-mao-sistema.md` §5); os Óculos e a Matriz seguem com uma peça cada. A história abre as vagas: 2 no começo; 3 quando o rádio liga; 5 depois de três arcos de companheiro, quaisquer que sejam; 8 no começo do Ato 3 (a testar). O Gus ajusta o aparelho numa cena curta na bancada, e as falas são com o líder (decisões do líder de 30/12/2026, 07:58). Os óculos especiais, o aparelho dentário e o Tavus-Drive funcionam desde o começo do jogo, no básico (decisão do líder de 26/12/2026, 10:30). A antena no lado esquerdo da cabeça também é dele, e as exo-botas continuam como mais um aparelho vestível do Gus (decisão do líder de 26/12/2026, 12:51).
 
 ### Mecânicas que servem
 
@@ -101,7 +101,7 @@ QTE; real-time twitch; HP-sponge boss; dano inflacionado por level; "spam habili
   - **Dante exceção Pillar 3 invertida (meta-hardware)**: NÃO tem vértice próprio. Opera root nos vértices dos outros (instala componentes alheios + manipula hardware dos companions). Paralelo embrionário do 4º elemento Sterling (Locke Core + Rede). Foreshadow estrutural traição canon (D.1 rootkit). Cross-ref lore-bible:188.
 - **7 árvores de skill paralelas** (Gus + 6 companions), cada uma alinhada à tech/perfil do dono:
   - **Auto-mode**: IA sobe upgrade conforme arquétipo do personagem
-  - **Manual**: jogador escolhe ramo
+  - **Manual**: jogador escolhe o ramo e, onde o caminho se divide, o lado; pode trocar de lado pagando, na Recompilação e fora da luta (decisões do líder de 23/12/2026 e de 30/12/2026)
   - **XP individual** por participação em combate + **boost narrativo offscreen** quando companion está fora da party (volta pra cidade dele e ganha XP automático — não defasa)
 
 ### Antagonista coerente
@@ -242,7 +242,7 @@ Cada kill de inimigo rende **XP** e **conhecimento** até o teto de vitórias do
   - A luta marcada no mapa fica fora do teto e paga uma vez só
 - **Previsibilidade**: +X% por kill (até 100% = RNG zerado pra esse inimigo)
 - **Wiki/Lore**: +X% por kill no **Diário do Gus** (max 1 pág comum / 4 pág mestre-chave)
-- **Carta mestria**: ortogonal — cresce por **uso da carta**, não por kill
+- **Carta mestria**: ortogonal — cresce por **uso da carta**, não por kill; conta só o primeiro uso de cada carta por luta, por qualquer um do grupo, e três cartas da mesma família no máximo (a testar) dão a peça de mestria da família (decisão do líder de 30/12/2026; `docs/design/mecanicas/deck-mao-sistema.md` §5)
 
 **Trade-off do jogador:** farmar = vira "Vector" analítico (RNG menor, mais opções táticas) MAS XP definha rápido. Quem não farma joga com mais mistério/risco.
 
@@ -270,7 +270,7 @@ Wiki in-game paginada que registra Knowledge Progression, nas quatro abas aprova
 
 ### Skill Trees (7 paralelas)
 
-Uma por personagem da party (Gus + 6 companions). Auto-mode + manual. XP individual em combate + boost narrativo offscreen.
+Uma por personagem da party (Gus + 6 companions). Auto-mode + manual. XP individual em combate + boost narrativo offscreen. A árvore tem escolha de verdade: o caminho se divide em alguns pontos, e há nós que mudam o que o personagem faz (decisão do líder de 23/12/2026). O jogador pode trocar de lado pagando 13 créditos (a testar), na Recompilação e fora da luta (decisão do líder de 30/12/2026).
 
 Desenho proposto, a ratificar pelo líder (item `D81`, pela decisão do líder de 07/12/2026): `docs/design/mecanicas/arvores-de-habilidade.md`.
 
@@ -295,7 +295,7 @@ D híbrido (P3 / narrative):
 - **Anti-pillars são checklist de rejeição** em design review.
 - **Sistemas-âncora** ganham doc próprio assim que entrarem em produção; este aqui é o índice de referência.
 
-**Última revisão:** 26/12/2026: as exo-botas continuam como vestível do Gus, e a placa Lemon-Gama dele é modificada por ele (decisão do líder de 26/12/2026, 12:51); os óculos especiais, o aparelho dentário e o Tavus-Drive funcionam desde o começo do jogo, no básico (decisão do líder de 26/12/2026, 10:30); as vagas de módulo do Tavus-Drive (2, 3, 5 e 8), a troca só fora da dungeon, a lanterna que o Gus acha na sucata da cidade, antes da primeira dungeon (decisão do líder de 26/12/2026, 10:16), e o Cauã na party a partir da missão de abertura, pela decisão do líder de 26/12/2026 (09:55); o hardware do Gus é todo vestível e criado por ele, nada é implantado e só o aparelho dentário é fixo; o Tavus-Drive é um mini computador no antebraço esquerdo, sobre a placa Lemon-Gama e com módulos, a lanterna entre eles, e a antena no lado esquerdo da cabeça também é dele (Pillar 3), pelas decisões do líder de 26/12/2026 sobre os gadgets.
+**Última revisão:** 30/12/2026: o que ocupa as vagas do Tavus-Drive e quando a história abre cada uma, com Óculos e Matriz em uma peça cada (Pillar 3); árvore com bifurcação e troca de lado paga (Pillar 3 e Skill Trees); e mestria pelo primeiro uso de cada carta por luta, com uma peça por família (Knowledge Progression), pelas decisões do líder de 30/12/2026 (07:58). Revisão anterior: 26/12/2026: as exo-botas continuam como vestível do Gus, e a placa Lemon-Gama dele é modificada por ele (decisão do líder de 26/12/2026, 12:51); os óculos especiais, o aparelho dentário e o Tavus-Drive funcionam desde o começo do jogo, no básico (decisão do líder de 26/12/2026, 10:30); as vagas de módulo do Tavus-Drive (2, 3, 5 e 8), a troca só fora da dungeon, a lanterna que o Gus acha na sucata da cidade, antes da primeira dungeon (decisão do líder de 26/12/2026, 10:16), e o Cauã na party a partir da missão de abertura, pela decisão do líder de 26/12/2026 (09:55); o hardware do Gus é todo vestível e criado por ele, nada é implantado e só o aparelho dentário é fixo; o Tavus-Drive é um mini computador no antebraço esquerdo, sobre a placa Lemon-Gama e com módulos, a lanterna entre eles, e a antena no lado esquerdo da cabeça também é dele (Pillar 3), pelas decisões do líder de 26/12/2026 sobre os gadgets.
 
 **Revisão anterior:** 25/12/2026: a morte do Dante em cena e sem discurso, com o cordão entregue uma vez só, junto da quinta fala (Temas dark), pela decisão do líder de 25/12/2026 sobre a morte do Dante; a Selve Profunda é o fim da viagem, sem dono, e a arena da Jaci é a Selve Sombria (Pillar 5, "Os 8 settings"), pela decisão do líder de 25/12/2026 sobre a arena da Jaci.
 

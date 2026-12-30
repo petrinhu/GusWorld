@@ -42,7 +42,7 @@ Limite de mão = **base por personagem** (identidade; ex.: Gus prodígio segura 
 
 ## 5. Montagem da mão — quando (decisão: bancada + swap de emergência)
 
-- **Default: na BANCADA, fora do combate** (menu de deck em pontos seguros: cidade, save points, entre batalhas). O combate SEMPRE abre com a mão pronta → **zero tela no meio do fluxo** (preserva o ritmo). Como equipar antes de sair.
+- **Default: na BANCADA, fora do combate** (menu de deck em pontos seguros: cidade, save points, entre batalhas). O combate SEMPRE abre com a mão pronta → **zero tela no meio do fluxo** (preserva o ritmo). Como equipar antes de sair. **A coleção e a mestria das cartas também vivem na bancada** (decisão do líder de 07/12/2026). **Mestria (decisão do líder de 30/12/2026):** conta o uso de qualquer um do grupo, e só o primeiro uso de cada carta por luta; quando três cartas da mesma família chegam ao máximo `//PLAYTEST`, a família dá uma **peça de mestria**, um encaixe do Tavus-Drive com um efeito pequeno e sempre ligado. São cinco peças, uma por família (as cartas `Universal` do Dante não são de nenhuma das cinco e ficam fora da conta), e cada uma ocupa uma vaga do Tavus-Drive (`../pillars.md`, Pillar 3). O máximo de cada carta e o efeito de cada peça são decisão do líder, ainda não tomada.
 - **Válvula tática:** dá pra reconfigurar a mão **no meio da batalha gastando 1 ação/turno** (raro, para emergências). A troca mexe só nas comuns: o espaço de especial fica com a mesma especial a luta inteira, porque a especial é uma por luta (`docs/decisoes-do-lider.md`, linha 41).
 
 ---

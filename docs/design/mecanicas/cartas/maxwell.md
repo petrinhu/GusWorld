@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Spectra-Wave (`maxwell`)
 
-**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 23/12/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
+**Tipo Diátaxis:** Explanation. **Audiência:** design/engenharia deste projeto. **Last-reviewed:** 30/12/2026. **Owner:** `technical-writer`, extração do projeto anterior (GW-01).
 
 Dado completo em [`resources/cards/maxwell.gw.card`](../../../../resources/cards/maxwell.gw.card).
 
@@ -15,7 +15,7 @@ Família **Elétrico** · categoria **Híbrida** · especial · mana 5 (decisão
 
 ## Como funciona
 
-Causa dano a **todos** os inimigos vivos do lado oposto — dano-base (5) mais o ataque do conjurador, exatamente a mesma fórmula de qualquer ataque comum, sem nenhuma instrução declarativa extra: o dano-base **é** o efeito inteiro. Não existe nenhum bloco de efeito nesta carta porque não faz falta nenhum. Mirar um aliado é um no-op completo (a regra "fogo amigo desligado" já zera o dano, e sem instrução declarativa não sobra nada mais para acontecer).
+Causa dano a **todos** os inimigos vivos do lado oposto — a força da carta (5) multiplica o ataque do conjurador, a mesma fórmula de qualquer carta (`combat.md` §11), sem nenhuma instrução declarativa extra: o dano-base **é** o efeito inteiro. Não existe nenhum bloco de efeito nesta carta porque não faz falta nenhum. Mirar um aliado é um no-op completo (a regra "fogo amigo desligado" já zera o dano, e sem instrução declarativa não sobra nada mais para acontecer).
 
 ## Por que é assim
 

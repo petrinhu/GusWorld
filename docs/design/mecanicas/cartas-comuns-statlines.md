@@ -16,7 +16,7 @@
 
 ## Fundamentos (do canon)
 - **Comuns NÃO passam pelo executor techMagic (ADR-016)**, isso é exclusivo de ESPECIAL/SUPER. Comuns usam o record-base de carta (`combat.md §7`, `StatusApplied`) + a fórmula divisiva §11 + `StatusId` já existentes. **Zero EffectKind novo.**
-- Curva **mana→power: 1→3, 2→5, 3→8** (canon §2.2/§11).
+- Curva **mana→power: 1→3, 2→5, 3→8** (canon §2.2/§11). O Power multiplica o Atk de quem joga a carta, e a de custo 3 rende perto de três de custo 1 (`combat.md` §11; decisão do líder de 23/12/2026).
 - Status por família só os 2 canônicos de `combat.md §6`. Identidade não-sobreposta (anti feature-creep).
 - Template de 6 arquétipos por família (30 comuns). As cinco comuns da primeira fatia (`cartas/_INDEX.md`) entram nas trinta, na mesma curva, e não são cartas a mais (decisão do líder de 23/12/2026); as quatro de dano ocupam a vaga de Golpe+status da família, com força 5.
 
