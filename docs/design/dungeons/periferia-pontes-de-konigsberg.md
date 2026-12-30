@@ -45,34 +45,34 @@ item 4, antes desta nota). Este puzzle não substitui esse gimmick: nomeia o mec
   Saída.
 - **2 portões que o jogador controla**, sem contar os da antecâmara (§3): o **Portão do Quintal**,
   que começa **fechado** e liga a Quadra Alta direto à Quadra Baixa por trás dos quintais; e o
-  **Portão da Praça**, que começa **aberto** e é uma segunda passagem redundante ligando a Praça à
-  Quadra Alta.
+  **Portão da Praça**, que começa **aberto** e é uma segunda passagem ligando a Praça à Quadra
+  Alta.
 
-Com a malha como está, a travessia pedida (cruzar cada viela aberta exatamente uma vez e sair do
-outro lado) é impossível. Um dos dois portões, alternado de estado, destrava a travessia; o outro,
-alternado no lugar dele, não resolve nada. A resposta e a razão matemática vivem na área cifrada
-(topo deste documento).
+A travessia pedida é cruzar cada viela aberta exatamente uma vez e
+sair do outro lado. O que cada portão faz com essa travessia, a
+resposta e a razão matemática vivem na área cifrada (topo deste
+documento).
 
 ## 2. Por que esta dungeon, e não outra
 
 O gimmick da Periferia residencial já era "becos/portões/escadas que reconfiguram a rota" antes
 desta nota (`mundo-topologia.md` §4 item 4): um bairro remendado por quem vive nele, cheio de
 passagens que mudam de estado com o tempo. Não existe outro lugar no jogo onde reconfigurar uma
-passagem já seja, por si, o vocabulário nativo do espaço. As Sete Pontes de Königsberg pedem
-exatamente isso: um grafo que já existe, e um jogador que percebe que pode mudar UMA aresta dele
-para destravar a travessia inteira. O puzzle não é enxertado; é o nome do que o bairro já fazia.
+passagem já seja, por si, o vocabulário nativo do espaço. As Sete Pontes de
+Königsberg pedem exatamente isso. O puzzle não é enxertado; é o nome do que o bairro
+já fazia.
 
 ## 3. Como o jogo ensina antes de cobrar
 
-Uma antecâmara pequena, sem risco de falha, ensina a lição em escala mínima antes da malha cheia
-cobrar. Ela é um pátio de ensaio com três becos sem saída ao redor: cada beco tem uma única
-viela ligando-o ao pátio, e um quarto portão, entre dois dos becos, começa **fechado**. Como está,
-a travessia dos quatro pontos também é impossível (o pátio e os três becos sobram saída avulsa
-cada um). O jogador que testa o único portão que existe ali vê, no mesmo instante, o efeito da
-mudança sobre a travessia. A antecâmara ensina a mesma lógica que a malha cheia vai cobrar, em
-escala pequena o bastante para ver de uma olhada, sem punição alguma se o jogador só ficar curioso
-(não há outro portão para errar aqui: só existe este, e ele é o único jeito de interagir com a
-antecâmara).
+Uma antecâmara pequena, sem risco de falha, ensina a lição
+em escala mínima antes da malha cheia cobrar. Ela é um
+pátio de ensaio com três becos sem saída ao redor: cada
+beco tem uma única viela ligando-o ao pátio, e um portão,
+entre dois dos becos, começa **fechado**. É o único portão
+que existe ali e o único jeito de interagir com a
+antecâmara, sem punição alguma se o jogador só ficar
+curioso. O que ela mostra a quem o testa é área cifrada
+(topo deste documento).
 
 ## 4. Grade e câmera
 
@@ -86,7 +86,7 @@ orientação, não trecho escalável) e cabem direto na perspectiva 3/4 top-down
 
 Esta dungeon não é uma Área faraday contornável (`mundo-topologia.md` §9); é a própria dungeon da
 Periferia residencial, tipo labirinto, e a party precisa atravessá-la de algum jeito para seguir
-adiante. Quem não lê a malha como grafo não fica trancado: continua podendo vagar pelo labirinto do
+adiante. Quem não resolve a malha não fica trancado: continua podendo vagar pelo labirinto do
 jeito comum, testando vielas, batendo em becos sem saída, gastando mais tempo e cruzando de novo
 trechos já andados, exatamente como qualquer labirinto sem este puzzle. O que se perde é a
 travessia limpa, cruzando cada viela uma única vez até o outro lado. Resolver premia com a rota
@@ -98,33 +98,33 @@ escala de mundo, `mundo-topologia.md` §9); não resolver custa tempo e repetiç
 Mesma exigência da espiral de Ulam e das cordas emaranhadas (decisão do líder, 12/09/2026, verbatim:
 "o jogador resolve, nao é pra ser automatico"). Três coisas nunca acontecem nesta dungeon:
 
-1. **Nenhum personagem anuncia o padrão.** O Gus não nomeia grafo, grau, paridade nem Euler em
-   fala ou aparte, e não resolve o puzzle por diálogo. Se um aparte entrega a resposta, o jogador
-   assistiu, não descobriu.
-2. **Nenhuma marcação de interface aponta o caminho.** Sem numerar saídas, sem destacar o
-   cruzamento com saída avulsa, sem desenhar a rota no HUD, sem contorno de destaque em portão
-   nenhum. O jogador precisa perceber, olhando a malha, que certos cruzamentos têm saída sobrando.
-3. **A passagem não cede por insistência nem por tentativa exaustiva confortável.** Testar as duas
-   opções de portão é possível, mas cada tentativa errada custa a punição inteira (§8); não existe
-   "tentar até cansar" sem custo.
+1. **Nenhum personagem anuncia o padrão.** O Gus não nomeia a matemática por trás da malha e não
+   resolve o puzzle por diálogo. Se um aparte entrega a resposta, o jogador assistiu, não
+   descobriu.
+2. **Nenhuma marcação de interface aponta o caminho.** Sem numerar, sem destacar cruzamento nem portão,
+   sem desenhar a rota no HUD. A lista completa do que fica vetado é área cifrada (topo deste
+   documento).
+3. **A passagem não cede por insistência nem por tentativa exaustiva confortável.** Cada
+   tentativa errada custa a punição inteira (§8); não existe "tentar até cansar" sem
+   custo.
 
 **Frase-guarda:** qualquer solução em que o jogo aponte a resposta contradiz esta decisão.
 
 ## 7. O que o jogo confere
 
 Só o acerto: a party cruzou cada viela aberta da malha exatamente uma vez e chegou ao outro lado.
-Nunca o vocabulário. Quem resolve sem conseguir dizer "passeio euleriano", "grafo" ou "paridade"
-resolve exatamente igual a quem sabe os nomes.
+Nunca o vocabulário. Quem resolve sem saber dar nome ao que fez resolve exatamente igual a quem sabe os
+nomes.
 
 ## 8. Ao errar
 
-Pisar duas vezes na mesma viela (ou alternar o portão errado e tentar seguir mesmo assim, o que
-deixa a malha impossível do mesmo jeito) não mata, não tira item e não escala castigo. A party é
-devolvida à entrada do labirinto de vielas, tem que refazer o trajeto andado até aquele ponto, e a
-malha continua exatamente como estava: os mesmos dois portões, nos mesmos estados. O preço é tempo
-e caminho percorrido de novo, nunca um puzzle mais difícil na tentativa seguinte, e cada tentativa
-deixa o jogador ver mais um pouco de onde sobra saída, porque é ele quem está olhando de novo, não
-o jogo cedendo pista.
+Pisar duas vezes na mesma viela não mata, não tira item e não escala castigo.
+A party é devolvida à entrada do labirinto de vielas, tem que refazer o
+trajeto andado até aquele ponto, e a malha continua exatamente como estava:
+os mesmos dois portões, nos mesmos estados. O preço é tempo e caminho
+percorrido de novo, nunca um puzzle mais difícil na tentativa seguinte. O que
+cada tentativa ensina a quem olha de novo é área cifrada (topo deste
+documento).
 
 ## 9. Frase-guarda
 
@@ -138,7 +138,7 @@ dungeon é a missão de descoberta dela. Euler está no roster dos mestres do Co
 (`docs/design/roster-analogos/09-euler.md`, canônico em
 `docs/narrative/deep/characters/mestre-mat-02-euler.md`), e o problema real das sete passarelas e
 quatro ilhotas que ele mesmo resolveu em vida, num distrito alagado (`mestre-mat-02-euler.md` §2),
-é a mesma matemática de paridade desta malha. Este puzzle **não é aquele encontro, nem o
+inspira esta malha. Este puzzle **não é aquele encontro, nem o
 substitui, nem cria um segundo**: é a Periferia residencial, décadas depois e num bairro
 diferente, tropeçando de novo na mesma estrutura que o mestre já formalizou em vida, sem que
 ninguém no bairro tenha lido o tratado dele para perceber isso. Nenhum NPC da Periferia nomeia

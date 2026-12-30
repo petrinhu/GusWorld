@@ -155,13 +155,13 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
   custa a punição inteira.
 - **O que o jogo confere:** só o acerto, a corda certa puxada, nunca o vocabulário por trás dela.
 - **Frase-guarda:** qualquer solução em que o jogo aponte a resposta contradiz esta decisão.
-- **A pista completa, a corda certa e a matemática real por trás do obstáculo** estão detalhadas,
-  para quem for implementar, em `docs/design/dungeons/catedrais-cordas-emaranhadas.md`.
+- **A pista completa** está detalhada em `docs/design/dungeons/catedrais-cordas-emaranhadas.md`; a corda
+  certa e a matemática por trás do obstáculo são área cifrada, no arquivo que ele aponta.
 
 **Nota de resolução — a espiral de Ulam (decisão do líder, 12/09/2026):**
 
 - **Por que esta câmara, e não outra:** esta é a única câmara do jogo em que o scan/HUD do Gus não ajuda. Um padrão que só se revela a quem enxerga sem ferramenta é exatamente o que esta câmara pede — o enigma e o lugar dizem a mesma coisa, e é essa a razão de desenho da escolha, não coincidência.
-- **Como o jogo ensina antes de cobrar:** uma antecâmara pequena e sem risco de falha treina, em escala reduzida, a mesma leitura que a câmara principal depois cobra em escala cheia. Affordance honesto: todo ladrilho que parece marcado É parte do padrão, nunca decoração.
+- **Como o jogo ensina antes de cobrar:** uma antecâmara pequena e sem risco de falha treina, em escala reduzida, a mesma leitura que a câmara principal depois cobra em escala cheia. O resto é área cifrada: `docs/_secret/dungeons/areas-secretas-13-area-faraday-solucao.md`.
 - **Grade e câmera:** a espiral vive inteira no piso, em grade quadrada 2D, sem eixo de altura e sem câmera que gire ou mude de ângulo — cabe direto na perspectiva 3/4 top-down fixa do jogo.
 - **Quem desiste:** a câmara é o fim obrigatório da primeira dungeon, e todo jogador ganha ali a carta da gaiola, na abertura (decisão do líder de 26/12/2026, 14:04). Desistir só adia: o Faraday, que aparece no fim desta dungeon, está na lista de encontros obrigatórios do Ato 1, e a história espera, sem nenhuma porta de área fechar (§1, §6.1).
 - **Quem resolve é o jogador que segura o controle, não o personagem nem o jogo (decisão do líder, 12/09/2026, verbatim: "o jogador resolve, nao é pra ser automatico").** O Gus não anuncia o padrão em fala ou aparte — se ele diz a resposta, ou a fechadura cede a uma linha de diálogo dele, o jogador assistiu, não descobriu; nenhuma marcação de interface (HUD, scan, prompt, contorno de destaque) aponta o padrão por fora — esta câmara já cega o scan por desenho (acima), e destacar por outra via desfaz a própria razão de a câmara existir; e a fechadura não cede por insistência — nem tempo parado diante dela, nem item equipado, nem número de tentativas a abre sem a leitura correta. Enigma que abre porque o jogador tentou muitas vezes deixou de ser enigma.
@@ -178,26 +178,26 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
 - **Como o jogo ensina antes de cobrar:** uma antecâmara pequena, sem risco de falha, treina a mesma leitura em escala reduzida antes de a câmara cheia cobrar em escala real.
 - **Grade e câmera:** o jardim vive todo no piso, em grade quadrada 2D, sem eixo de altura e sem câmera que gire (GW-26); cabe direto na perspectiva 3/4 top-down fixa do jogo.
 - **O que perde quem desiste:** a trilha é ramificada por nome; o jardim abre o ramal mais curto, quem não resolve segue pelo ramal mais longo, com mais fauna-bug, sem ficar trancado.
-- **Quem resolve é o jogador que segura o controle, não o personagem nem o jogo (decisão do líder, 12/09/2026, verbatim: "o jogador resolve, nao é pra ser automatico"), mesma trava das cordas emaranhadas e da espiral de Ulam.** O Gus não nomeia o arranjo nem conta vizinhas; nenhuma marcação de interface aponta o próximo passo ou destaca o canteiro certo; a passagem não cede por insistência nem por plantio exaustivo.
+- **Quem resolve é o jogador que segura o controle, não o personagem nem o jogo (decisão do líder, 12/09/2026, verbatim: "o jogador resolve, nao é pra ser automatico"), mesma trava das cordas emaranhadas e da espiral de Ulam.** O Gus não resolve por diálogo; nenhuma marcação de interface aponta o próximo passo; a passagem não cede por insistência nem por plantio exaustivo.
 - **O que o jogo confere:** só o acerto, os canteiros-alvo vivos, nunca o vocabulário.
 - **Ao errar:** uma semente que seca não mata ninguém, não tira item e não escala castigo; o jogador limpa e replanta, mas replantar custa caminhar até reabastecer as sementes gastas, o mesmo padrão de custo de tempo e caminho das outras duas câmaras desta decisão.
 - **Frase-guarda:** qualquer solução em que o jogo aponte a resposta contradiz esta decisão.
 - **Âncora de lore, não encontro novo:** John Horton Conway não está no roster de análogos (`docs/design/roster-analogos/`); fica só como eco, mesmo tratamento que von Neumann recebe na nota acima.
-- **Especificação completa (as regras exatas e o arranjo que resolve):** `docs/design/dungeons/selve-sombria-jardim-de-conway.md`.
+- **Especificação completa (as regras exatas; o arranjo que resolve é área cifrada):** `docs/design/dungeons/selve-sombria-jardim-de-conway.md`.
 
 **Nota de resolução (as Sete Pontes de Königsberg, decisão do líder, 12/09/2026):**
 
 - **O padrão, em termos de jogo:** o bairro apertado da Praça do Compilador já é um grafo, por
   desenho: cinco cruzamentos (a Praça e quatro quarteirões vizinhos) ligados por vielas, com dois
-  portões que o jogador controla. Como a malha está hoje, a travessia pedida (cruzar cada viela
-  aberta uma única vez e sair do outro lado) é impossível; abrir o portão certo torna a travessia
-  possível.
+  portões que o jogador controla. A travessia pedida é cruzar cada viela aberta uma única vez e sair
+  do outro lado. **A solução é área cifrada:**
+  `docs/_secret/dungeons/periferia-pontes-de-konigsberg-solucao.md`.
 - **Por que esta dungeon, e não outra:** o gimmick da Periferia residencial já era "becos/portões/
   escadas que reconfiguram a rota" (item 4 acima); as Sete Pontes nomeiam o mecanismo que esse
   gimmick já pedia, sem substituí-lo.
-- **Como o jogo ensina antes de cobrar:** uma antecâmara pequena, sem risco de falha, com um pátio
-  e três becos sem saída e um único portão para abrir, mostra a mesma travessia impossível em
-  escala mínima antes da malha cheia cobrar.
+- **Como o jogo ensina antes de cobrar:** uma antecâmara pequena, sem risco de falha, com um pátio, três
+  becos sem saída e um único portão, ensina a mesma travessia em escala mínima antes da malha cheia
+  cobrar.
 - **Grade e câmera:** a malha inteira vive num único plano, em grade quadrada 2D, sem eixo de
   altura e sem câmera que gire (GW-26); as escadas do gimmick mudam rota, nunca altura.
 - **O que perde quem desiste:** esta não é uma área especial contornável (§1); é a própria dungeon da
@@ -205,9 +205,9 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
   perdendo só a travessia limpa, sem ficar trancado.
 - **Quem resolve é o jogador que segura o controle, não o personagem nem o jogo (decisão do líder,
   12/09/2026, verbatim: "o jogador resolve, nao é pra ser automatico"), mesma trava das cordas
-  emaranhadas, da espiral de Ulam e do jardim de Conway.** O Gus não nomeia a matemática por trás
-  da malha; nenhuma marcação de interface aponta qual portão abrir; a passagem não cede por
-  insistência nem por tentativa exaustiva confortável.
+  emaranhadas, da espiral de Ulam e do jardim de Conway.** O Gus não resolve por diálogo; nenhuma marcação
+  de interface aponta o caminho; a passagem não cede por insistência nem por tentativa exaustiva
+  confortável.
 - **O que o jogo confere:** só o acerto, cada viela aberta cruzada uma única vez até o outro lado,
   nunca o vocabulário.
 - **Ao errar:** pisar duas vezes na mesma viela não mata, não tira item e não escala castigo; a
@@ -219,7 +219,7 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
   descoberta da carta dele. O problema real das sete passarelas e quatro ilhotas, que Euler mesmo
   resolveu em vida num distrito alagado (`mestre-mat-02-euler.md` §2), inspira esta malha, décadas
   e um bairro depois. Nenhum NPC da Periferia nomeia Euler ao lado da malha.
-- **Especificação completa (qual portão, e a matemática real):**
+- **Especificação completa (a malha e a antecâmara; a solução é área cifrada):**
   `docs/design/dungeons/periferia-pontes-de-konigsberg.md`.
 
 **Nota de resolução (o piso mutilado, decisão do líder, 12/09/2026):**
@@ -229,29 +229,29 @@ Dungeons chamam-se "**faraday**" no idioma do local (motivo Gaiola de Faraday; v
   faltando os dois cantos diagonalmente opostos. As peças rituais cobrem sempre duas casas
   adjacentes. **A solução é área cifrada:**
   `docs/_secret/dungeons/mirage-piso-mutilado-solucao.md`.
-- **Por que esta dungeon, e não outra:** o gimmick do
-  Setor Mirage já é decifrar real de falso (item 3
-  acima); o piso mutilado estende esse tema para dentro
-  da própria matemática. A câmara não substitui o gimmick
-  de scan.
-- **Como o jogo ensina antes de cobrar:** uma antecâmara pequena e
-  sem risco de falha mostra um tabuleiro quatro por quatro faltando
-  dois cantos, num arranjo que o jogador consegue cobrir por
-  completo.
+- **Por que esta dungeon, e não outra:** o gimmick
+  do Setor Mirage já é decifrar real de falso (item
+  3 acima), e a câmara não substitui o gimmick de
+  scan. O resto da razão é área cifrada, no arquivo
+  acima.
+- **Como o jogo ensina antes de cobrar:** uma antecâmara
+  pequena e sem risco de falha mostra um tabuleiro quatro
+  por quatro faltando dois cantos e ensina a regra da
+  peça.
 - **Grade e câmera:** o piso vive todo num único plano, em grade quadrada 2D, sem eixo de altura e
   sem câmera que gire (GW-26); cabe direto na perspectiva 3/4 top-down fixa do jogo.
-- **O que perde quem desiste (de cobrir o piso, não da dungeon):**
-  nada. A saída não depende de nenhuma tentativa prévia no piso, e o
-  mecanismo dela é área cifrada. Quem nunca toca nas peças rituais
-  encontra a saída na mesma hora que encontraria depois de uma hora
-  tentando.
+- **O que perde quem desiste (de cobrir o piso,
+  não da dungeon):** nada. Ninguém fica preso no
+  salão; o mecanismo da saída, e quando ela se
+  abre, são área cifrada, no arquivo indicado
+  acima.
 - **Quem resolve é o jogador que segura o controle, não o personagem nem o jogo
   (decisão do líder, 12/09/2026, verbatim: "o jogador resolve, nao é pra ser
   automatico"), mesma trava das cordas emaranhadas, da espiral de Ulam, do jardim
-  de Conway e das Sete Pontes de Königsberg.** O Gus não entrega a conclusão; o
-  scan não emite veredito sobre a cobertura (só distingue real de holográfico, e
-  o piso é real); nenhuma marcação de interface conta casas, colore por fora,
-  recusa a peça errada antes do encaixe ou aponta a saída; e nada cede por
+  de Conway e das Sete Pontes de Königsberg.** O Gus não
+  entrega a conclusão; o scan não emite veredito sobre a
+  cobertura (só distingue real de holográfico, e o piso é
+  real); nenhuma marcação de interface ajuda; e nada cede por
   insistência.
 - **O que o jogo confere:** só o acerto, a
   party do outro lado, nunca o

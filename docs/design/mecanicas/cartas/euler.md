@@ -25,10 +25,10 @@ O nome vem do problema clássico: "As 7 pontes de Königsberg: dava pra cruzar t
 
 A face ativa ("Traçar Rota") revela o MAPA de uma dungeon (nós e conexões, nos óculos táticos):
 quais salas existem e o que liga a quê. Ela nunca revela qual caminho satisfaz a condição de um
-enigma, nunca destaca a saída certa, e nunca computa paridade ou qualquer outra conta do puzzle.
+enigma, nunca destaca a saída certa, e nunca faz conta nenhuma do puzzle.
 Nenhum puzzle do jogo, incluindo a própria missão de descoberta desta carta na Periferia
 (`docs/design/dungeons/periferia-pontes-de-konigsberg.md`), se resolve por equipá-la ou usá-la:
-mostrar que uma ligação existe não é o mesmo que apontar qual delas sobra ou falta. Decisão do
+mostrar que uma ligação existe não é o mesmo que resolver o enigma. Decisão do
 líder, 12/09/2026, generalizada em GW-38 de `GODS_LAWS.md`: nenhum enigma do jogo cede por
 ferramenta do jogo em vez do jogador que segura o controle.
 

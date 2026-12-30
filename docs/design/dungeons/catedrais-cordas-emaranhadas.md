@@ -8,9 +8,9 @@
 > planta nem disposição fina de encontro.
 >
 > **Decisão do líder, 12/09/2026.** Escolha de local por `AskUserQuestion` (Catedrais #1, sobre
-> outras opções apresentadas); escolha de 13 cordas por `AskUserQuestion` (sobre 11 e sobre 10, com
-> a razão aceita registrada na área cifrada acima: 13 é Fibonacci, e sobram cordas depois da
-> resposta).
+> outras opções apresentadas); escolha de 13 cordas por `AskUserQuestion` (sobre 11 e sobre 10), com a
+> razão aceita registrada na área cifrada, no arquivo indicado abaixo: 13 é Fibonacci, e há uma segunda
+> razão, cifrada.
 >
 > **Cross-refs:** `docs/design/mundo-topologia.md` §4 item 10 (Catedrais #1: vertical, nave e
 > campanário; gimmick de engrenagens/carrilhões que já existe e que este puzzle não substitui) e a
@@ -98,9 +98,9 @@ Catedrais #1.
 Mesma exigência da espiral de Ulam (`mundo-topologia.md` §4 item 13, decisão do líder, 12/09/2026,
 verbatim: "o jogador resolve, nao é pra ser automatico"). Três coisas nunca acontecem nesta câmara:
 
-1. **Nenhum personagem anuncia o padrão.** O Gus não nomeia o que a conta e a letra da pedra
-   significam, não diz o resultado da conta, e não resolve por diálogo. Se um aparte entrega a
-   resposta, o jogador assistiu, não descobriu.
+1. **Nenhum personagem anuncia o padrão.** O Gus não explica o que a pedra grava e não
+   resolve por diálogo. Se um aparte entrega a resposta, o jogador assistiu, não
+   descobriu.
 2. **Nenhuma marcação de interface aponta a corda certa.** Sem contorno de destaque, sem brilho
    reativo na corda certa, sem scan, sem prompt de botão. O brilho descrito na seção 2 é ambiente
    fixo da pedra, jamais indicador de resposta, e vale só para a pedra, nunca para as cordas.
@@ -117,10 +117,10 @@ pedra grava a conta e os desenhos; o jogo nunca pergunta ao jogador o que eles s
 
 ## 6. Por que esta pedra existe (leitura em jogo, sem explicar a matemática)
 
-A pedra grava lua, monstro, letra e conta juntos, de propósito: um jogador que nunca ouviu falar de
-teoria de grupos vê, ainda assim, uma equação incompleta faltando "mais um", e uma letra isolada,
-sem explicação ao lado. A ponte entre o que a conta resolve e qual corda carrega aquele resultado é
-a única leitura que a câmara pede. A resposta exata está na área cifrada (topo deste documento).
+A pedra grava lua, monstro, letra e conta juntos, de propósito, e a
+câmara não pede nenhum conhecimento prévio de matemática. A leitura que
+ela pede, e a resposta exata, estão na área cifrada (topo deste
+documento).
 
 ## 7. O que não está decidido
 

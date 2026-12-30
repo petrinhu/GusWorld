@@ -56,14 +56,14 @@ moldura externa que envolve o anel por fora. A lógica exata de qual região toc
 jogador nunca começa do zero: tem uma peça-âncora para comparar contra ela mesma antes de decidir
 o resto.
 
-## 2. A armadilha de leitura honesta
+## 2. A armadilha
 
-Duas regiões que só se tocam levemente podem, em certos casos, repetir a cor; noutros, não podem.
-Quem não lê a fronteira entre duas regiões com cuidado tende a jogar pelo seguro, e aí a bancada
-disponível deixa de bastar. A trava não é impedir essa tentativa (a bancada não limita quantas
-peças de cada cor o jogador pode testar): é deixar o próprio vitral, apagado, ser a única resposta
-de que a leitura errada custa uma cor. A lógica exata da armadilha é área cifrada (topo deste
-documento).
+O conteúdo da armadilha é área cifrada
+(topo deste documento). O que é público: a
+bancada não limita quantas peças de cada
+cor o jogador pode testar, e o próprio
+vitral, apagado, é a única resposta que ele
+dá.
 
 ## 3. Como o jogador manipula as peças, sem escalar a parede
 
@@ -78,11 +78,11 @@ Todo o quebra-cabeça se resolve com os pés no chão.
 
 ## 4. Como o jogo ensina antes de cobrar
 
-Perto da bancada, uma vidraça de amostra, pequena, com só quatro peças, mostra em miniatura a mesma
-distinção que a armadilha de §2 cobra na rosácea principal. A amostra não acende nem apaga; é só
-demonstração, sem risco de falha. O jogador que a examina antes de subir as oito peças da rosácea
-principal já viu a armadilha em miniatura, sem que ninguém tenha dito nada em voz alta. O conteúdo
-exato da distinção é área cifrada (topo deste documento).
+Perto da bancada, uma vidraça de amostra, pequena, com só quatro
+peças, prepara o jogador para a rosácea principal. A amostra não
+acende nem apaga; é só demonstração, sem risco de falha, e ninguém diz
+nada em voz alta. O que ela mostra é área cifrada (topo deste
+documento).
 
 ## 5. O que perde quem desiste
 
