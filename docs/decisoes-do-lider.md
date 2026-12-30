@@ -6269,3 +6269,65 @@ O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. Entre aspas
 **Falta aplicar:** o dado e o código da carta do John Dee, na rodada de dados (`TODO.md`, item `D146`).
 
 **Onde se aplica:** `chiado-e-fala-do-faraday.md` e `falas-dungeons-extras.md`, em `docs/narrative/dialogos/`; `docs/narrative/arco-principal.md`, `docs/narrative/caminho-do-jogador.md` e `docs/narrative/characters/dante-grid.md`; `docs/design/mundo-topologia.md`, `docs/design/levels/folha-dutos-infernais.md`, `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md`, `docs/design/dungeons/areas-secretas/12-selve-profunda-kola.md` e `docs/design/roster-analogos/_EFEITOS-ESCOLHIDOS.md`; `save-por-local.md`, `cartas-technomagik.md` e `cartas/dee.md`, em `docs/design/mecanicas/`; e a área cifrada.
+
+## 2026-12-30, hora do registro não medida, terceira leva: rotinas, escola, bolsos, recusas do lojista, Cronovisor, nomes técnicos e a conta dos 100%
+
+O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz.
+
+**História e personagens**
+
+- **A cronista Verônica e o Gus:** o que os liga é a ideia, e não o sangue. Ele recebe a lição "selar, não erradicar". "Herança de ideia (Recomendado)".
+- **Os adultos na arena, fora do Dragon Victory:** são os das famílias do grupo que o jogador já conheceu, sem o Pyotor. "Das famílias, sem o Pyotor (Recomendado)". Os nomes se escolhem um a um.
+- **A fala "Padrão de ronda... previsível.":** "Fica (Recomendado)".
+- **O reencontro com o Faraday, no Ato 2:** ele confere a carta na mão do jogador, como quem revisa um aparelho que voltou à oficina. "Confere a carta (Recomendado)".
+- **A hora em que se acha um Mestre:** o sinal está sempre lá e fica mais forte na hora do boato. "Ajuda, sem travar (Recomendado)".
+- **Um ponto sobre a Ordem:** respondido. A resposta está na área cifrada, em `docs/_secret/ordem-e-figuras-historicas.md`.
+
+**Rotinas e escola**
+
+- **O tempo dentro da dungeon:** para na hora em que o jogador entrou. "Não, fica parado (Recomendado)".
+- **Inimigos que mudam com a hora, fora das dungeons:** guardas da cidade, trabalhadores noturnos dos Dutos, bichos da floresta e drones de madrugada. "Quatro grupos (Recomendado)".
+- **As tardes do Ato 1:** a oficina com o Dante, o xadrez na praça ou a missão do bairro. "Escolhe uma entre três (Recomendado)".
+- **A escola depois do Ato 1:** "Férias". Ela fecha no Ato 2, o prédio vazio se visita, e as aulas voltam no Ato 3: "Férias fora de hora (Recomendado)". O motivo é a energia racionada no bairro, e o prédio fica escuro: "Falta de energia (Recomendado)".
+- **As provas que viram enigma:** uma no Ato 1 e outra na volta às aulas, no Ato 3. "Duas (Recomendado)".
+- **A rotina da família do Gus:** uma xícara a mais, o rádio quente, uma cadeira fora do lugar, nunca a cena que explica. "Só os sinais (Recomendado)".
+- **Espionar o Dante de madrugada:** ele comenta no dia seguinte, e o caminhão muda de hora por um tempo. "Sim, se for visto (Recomendado)".
+
+**Cartas, peças e lojas**
+
+- **A bolsa de cartas:** "bolso da roupa, sem objeto especifico".
+- **A capacidade de 34, 55 e 89 cartas:** continua. "Alguém costura bolsos novos", e quem costura é "A Inácia, mãe do Cauã (Recomendado)".
+- **Vender peça principal do Tavus-Drive:** "Não. Ninguém compra peça mexida ou manchada de chocolate ou arranhada no rótulo. Criar falas sobre as recusas, 5 falas". O roteiro da recusa: "Aprovar, com sorteio". A quarta fala foi trocada pelo líder: "Troca o 4. Não pode estar queimado ou o personagem não estaria usando"; no lugar dela, "Colaram figurinha nisto. Figurinha!". As cinco estão em `docs/narrative/dialogos/falas-dungeons-extras.md`, "Recusas do lojista".
+- **Os dez nomes técnicos:** Rastro, Trás-Trace; Leitura, Fetch-Decode; Achados, Flash-Repo; Energia, Buck-Boost; Visão, Fly-Back; Emissor do Tesla, Spark-Gap; Cache de Pulso, Pre-Fetch; Cartucho de Foco, Q-Factor; Cartucho de Cadência, Warm-Start; Cartucho de Eco, Phase-Lock. "Aprovar os dez (Recomendado)".
+- **O nome técnico do rádio do padre Landell:** "Sim, "Anematófono"". A palavra foi conferida no verbete "MOURA, Landell de" do CPDOC/FGV e no Diário da Câmara dos Deputados de 20/05/2005.
+- **O caderno do Salviano:** a prateleira alta pede o Tavus-Drive "Com três lugares abertos (Recomendado)".
+- **O adaptador Pythia:** "Um programa que o Gus instala (Recomendado)", numa cena com o Cauã.
+
+**Cronovisor**
+
+- **O que o Joaquim faz:** "Não, só a placa (Recomendado)".
+- **O que ele pede em troca:** um tubo de vácuo, um capacitor de alta tensão e um cristal de quartzo. "Três peças de rádio antigo (Recomendado)".
+- **Onde se acham:** "Vielas da Periferia (Recomendado)". **Onde ele entrega a placa:** "No apartamento do Gus (Recomendado)".
+- **A tela:** o tubo, adaptado pelo Gus. "De uma TV velha dos Ferrovelhos (Recomendado)".
+- **A família de placas, da mais velha à mais nova:** Banana-Alfa, Amora-Beta, Lemon-Gama, Figo-Delta e Caju-Épsilon. "Letra diz a idade (Recomendado)".
+
+**A conta dos 100%**
+
+- **O que fica de fora:** códigos clássicos, feitos de habilidade e dias marcados no calendário real. "Códigos, façanhas e datas (Recomendado)".
+- **O que uma escolha fechou:** sai da conta daquele jogo salvo. "Não, sai da conta (Recomendado)".
+- **O que passou com a história:** "Há outro jeito depois (Recomendado)".
+- **A luta pulada pela oferta do Fácil:** vencer o chefe depois completa a ficha. "O chefe espera revanche (Recomendado)".
+
+**O que isto muda em decisões anteriores:**
+
+- **Escola da sala 213 (25/12/2026, 19:15):** o capítulo que voltava nos Atos 2 e 3 passa a voltar no Ato 2 como prédio vazio, e no Ato 3 com aulas. As provas são duas.
+- **CJ-AB26 de `docs/narrative/caminho-do-jogador.md`:** fica respondido quem são os adultos; faltam os nomes.
+- **A visita discreta do Pyotor na Cúpula (25/12/2026, 06:39):** choca com a resposta sobre os adultos, porque a opção escolhida diz que ele fica fora, e a recusada o punha de longe, sem ser anunciado. Qual das duas vale na Cúpula é decisão do líder (CJ-CO16 de `docs/narrative/caminho-do-jogador.md`).
+- **`docs/design/mecanicas/cronovisor.md` §12:** fecham as pontas 1, 2, 3, 4 e 6. A 3 fecha porque a pergunta avisava que as vielas já guardam uma peça do rádio.
+- **`docs/design/mecanicas/mini-mapa.md` §8, item 10:** o Módulo de Rastro não se vende.
+
+**Segue em aberto, com o líder:** os nomes dos adultos da arena, e se o Pyotor ainda aparece na Cúpula; quem tem rotina na cidade; os nós e os dois enigmas do capítulo da escola; se a Inácia cobra ou pede missão; a cena do adaptador Pythia (CJ-AB33); a cena e a fala do reencontro com o Faraday; por quanto tempo o caminhão do Dante muda de hora, e o que ele comenta; o momento em que o jogador vê os outros nomes da família de placas; o nome técnico de Lente, Antena, Co-processador e Amplificador; a lista de cenas do Cronovisor; e, caso a caso, a razão de cada chefe pulado continuar ali e o segundo caminho do que a história deixa para trás.
+
+**Da primeira entrada de 30/12/2026:** as cinco partes do dia já estão em `missoes-cronometradas.md`. Falta aplicar as 21 conversas do grupo.
+
+**Onde se aplica:** `foreshadowing.md`, `in-world-docs.md`, `arco-principal.md`, `caminho-do-jogador.md`, `misterios.md`, `characters/dante-grid.md`, `characters/caua-volt.md`, `environments/06-periferia.md`, `dialogos/falas-dungeons-extras.md` e, em `diary/`, `knowledge-gates.md`, `foreshadow-links.md`, `entries-docs-descobriveis.md` e `entries-manuscrito-glossario.md`, tudo em `docs/narrative/`; `docs/design/mundo-topologia.md`; `cronovisor.md`, `radio-padre-landell.md`, `deck-mao-sistema.md`, `cartas-technomagik.md`, `economia.md`, `mini-mapa.md`, `missoes-cronometradas.md`, `conquistas.md` e `modos-morte.md`, em `docs/design/mecanicas/`; e a área cifrada.

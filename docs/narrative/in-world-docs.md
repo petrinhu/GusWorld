@@ -674,7 +674,7 @@ A regra é uma só: SELAR, NÃO ERRADICAR.
                                             [ASSINATURA ILEGÍVEL]
 ```
 
-**Subtexto:** revelação que **a tese Neo-Sylvania foi a mesma do tratado anônimo doc 10** ("selar, não erradicar"). Linhagem ininterrupta de sabedoria atravessou 700 anos. Sterling representa a ruptura — primeiro em séculos a tentar erradicar. Gus, sem saber, herda a tese ancestral. Coordenadas da Catedral-Mãe ficam **deliberadamente sem resolução** em G1 (sequel hook). Bento e Velhusto guardam a placa após o jogo.
+**Subtexto:** revelação que **a tese Neo-Sylvania foi a mesma do tratado anônimo doc 10** ("selar, não erradicar"). A mesma ideia atravessou 700 anos, passada de quem a escreveu a quem a leu. Sterling representa a ruptura — primeiro em séculos a tentar erradicar. Gus, sem saber, herda a ideia, e não o sangue (decisão do líder de 30/12/2026). Coordenadas da Catedral-Mãe ficam **deliberadamente sem resolução** em G1 (sequel hook). Bento e Velhusto guardam a placa após o jogo.
 
 ---
 
@@ -684,7 +684,7 @@ A regra é uma só: SELAR, NÃO ERRADICAR.
 **Autor:** Salviano Alencar (pai morto de [[characters/dante-grid|Dante]]; cooperativa de mecânica justa).
 **Data:** ano -10 a -8 (últimas anotações).
 **Onde se encontra:** prateleira alta no Galpão Cooperativo abandonado, Periferia Industrial. Escondido por trás de pilha de caixas vazias. O Padim Tércio Almagre menciona vagamente em diálogo casual ("o caderno do Salviano tinha mais coisa do que ele dizia") — pista ambient.
-**Trigger:** sub-quest do arco Dante. Acessível em qualquer momento pós-recrutamento Dante; obrigatório para Knowledge alta linha Periferia. Gate: Knowledge média (interagir com prateleira alta requer Tavus-Drive nível 2). Knowledge alta destrava caderno integral.
+**Trigger:** sub-quest do arco Dante. Acessível em qualquer momento pós-recrutamento Dante; obrigatório para Knowledge alta linha Periferia. Gate: Knowledge média (interagir com prateleira alta requer o Tavus-Drive com três lugares abertos). Knowledge alta destrava caderno integral.
 **Função:** humaniza Salviano (era pai presente, era técnico competente, viu Vorto chegando antes de morrer); reforça que Dante **viu** Vorto pelos olhos do pai antes de aceitar; substrato emocional pro reveal F026 (aliciamento começou no funeral). Fecha plants F019, F020, F021, F022.
 
 ```
@@ -1063,4 +1063,4 @@ qualquer coisa em si mesmos.
 
 ---
 
-**Última revisão:** 2026-12-25: a função do bilhete final do Pyotor, com a primeira volta dele às claras, em outubro, mostrada só no Retorno pós-clímax, pela decisão do líder de 25/12/2026 sobre o Pyotor (Documento 19); o Almagre pelo nome do inventário de personagens, Padim Tércio Almagre (Documento 16). Revisão anterior: 2026-05-16. Canônico (expansão Bloco G + Bloco H viralizado). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 2026-12-30: a herança de ideia no doc 15 e o Tavus-Drive com três lugares abertos no doc 16, pelas decisões do líder de 30/12/2026. Revisão anterior: 2026-12-25: a função do bilhete final do Pyotor, com a primeira volta dele às claras, em outubro, mostrada só no Retorno pós-clímax, pela decisão do líder de 25/12/2026 sobre o Pyotor (Documento 19); o Almagre pelo nome do inventário de personagens, Padim Tércio Almagre (Documento 16). Revisão anterior: 2026-05-16. Canônico (expansão Bloco G + Bloco H viralizado). Atualizações exigem aprovação do criador supremo.

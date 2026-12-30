@@ -43,13 +43,21 @@ Ponteiro (GW-30): `TODO.md` item `F4` (o item que governa este documento inteiro
 
 ---
 
-**Última revisão:** 23/12/2026: com o modo sem pressa ligado, estourar o tempo fora da batalha só perde o bônus, em qualquer dificuldade, pelas decisões do líder de 23/12/2026 (`docs/decisoes-do-lider.md`, "Acessibilidade, itens 1 a 4" e "Mini-mapa, id no mapa, parede falsa e modo sem pressa").
+**Última revisão:** 30/12/2026: as cinco partes do dia, a hora parada dentro da dungeon, os inimigos que mudam com a hora e as rotinas do Gus, da família dele e do Dante (seção do relógio, no fim), pelas decisões do líder de 30/12/2026.
+
+**Revisão anterior:** 23/12/2026: com o modo sem pressa ligado, estourar o tempo fora da batalha só perde o bônus, em qualquer dificuldade, pelas decisões do líder de 23/12/2026 (`docs/decisoes-do-lider.md`, "Acessibilidade, itens 1 a 4" e "Mini-mapa, id no mapa, parede falsa e modo sem pressa").
 
 **Revisão anterior:** 22/12/2026, item `D71`: o relógio de missão na batalha espera o jogador com o modo sem pressa ligado, pela decisão do líder de 07/12/2026 (`docs/decisoes-do-lider.md`, linha 33).
 
-## Relógio do jogo e passagem do tempo (decisões do líder de 26/12/2026, entradas das 08:55 e 09:06)
+## Relógio do jogo e passagem do tempo (decisões do líder de 26/12/2026, entradas das 08:55 e 09:06, e de 30/12/2026)
 
 - **Como se lê a hora:** a cidade é de noite contínua. O relógio do jogo aparece na tela em formato digital antigo, com caracteres de 7 segmentos em forma de 8, em cor verde ou vermelha, a escolher.
-- **Passagem da hora:** a hora corre fora da luta, e o jogador pode esperar em ponto de descanso para ela passar. A regra da missão cronometrada na batalha, acima, não muda com isso.
+- **As partes do dia** (30/12/2026): são cinco, aurora, manhã, tarde, noite e madrugada.
+- **Passagem da hora:** a hora corre fora da luta e fora da dungeon, e o jogador pode esperar em ponto de descanso para ela passar. A regra da missão cronometrada na batalha, acima, não muda com isso.
+- **Dentro da dungeon, a hora para** (30/12/2026): fica como estava quando o jogador entrou.
 - **Avanço do dia:** o dia do calendário avança com a história; a duração do ato é o limite.
-- **Rotinas dos moradores:** a rotina anda com a hora fora da luta, como a hora em si.
+- **Rotinas dos moradores:** a rotina anda com a hora fora da luta, como a hora em si. Quem tem rotina está em aberto, com o líder.
+- **Inimigos que mudam com a hora** (30/12/2026): quatro grupos, só fora das dungeons: os guardas da cidade, os trabalhadores noturnos dos Dutos, os bichos da floresta e os drones de madrugada. O que muda em cada parte do dia está por definir.
+- **As tardes do Ato 1** (30/12/2026): depois da aula, o jogador escolhe uma entre três: a oficina com o Dante, o xadrez na praça ou a missão do bairro. A escola nos três atos está em `docs/design/mundo-topologia.md` §2.
+- **A rotina da família do Gus** (30/12/2026): as visitas do Pyotor, o rádio das terças e as consultas no vilarejo só aparecem pelos sinais que deixam em casa: uma xícara a mais, o rádio ainda quente, uma cadeira fora do lugar. Nenhuma cena explica, e nenhum texto, marca ou entrada do Diário chama a atenção para o sinal (GW-38).
+- **Espionar o Dante de madrugada** (30/12/2026): tem preço se o jogador for visto (`docs/narrative/characters/dante-grid.md`, "Espionar o Dante de madrugada").

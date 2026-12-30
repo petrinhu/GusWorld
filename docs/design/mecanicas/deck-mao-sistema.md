@@ -33,7 +33,7 @@ Limite de mão = **base por personagem** (identidade; o tanque segura menos), qu
 
 ## 4. Estrutura: bolsa → mão (um nível)
 
-- **DECK/BOLSA = a coleção do personagem** (tudo que ele possui), num **slot de inventário**, com **capacidade upgradável** (cresce com upgrade de bolsa/hardware).
+- **DECK/BOLSA = a coleção do personagem** (tudo que ele possui), num **slot de inventário**, com **capacidade upgradável** (§8c). **No Gus, a bolsa é o bolso da roupa, sem objeto próprio** (decisão do líder de 30/12/2026, verbatim: "bolso da roupa, sem objeto especifico"), e a capacidade cresce quando a **Inácia**, mãe do Cauã, costura bolsos novos na roupa dele (mesma data, verbatim: "Alguém costura bolsos novos" e "A Inácia, mãe do Cauã (Recomendado)"). Se ela cobra ou pede uma missão está em aberto, com o líder.
 - **MÃO = uma SELEÇÃO (loadout) do deck ativo** para a batalha. **A mão NÃO é um container — é uma lista de IDs que aponta pro deck ativo** (invariante anti-dup, §7).
 - Sem nível intermediário de "deck curado": a única escolha significativa é a MÃO.
 - **Gus:** mão comum normal, como todos (no Gus, cinco comuns, a base de §8c) **+ 1 espaço DEDICADO só pra especial** (decisão do líder 2026-07-16; garante a identidade de compilador sem competir com comuns nem torná-lo dominante). **O espaço é único e aceita especial ativa, passiva ou híbrida (mista), uma por luta** (decisão do líder de 07/12/2026, `docs/decisoes-do-lider.md`, linha 41; categorias em `cartas-technomagik.md` §2.3). **O playtest mede se alguém equipa passiva.** `//PLAYTEST`. A SUPER tem slot próprio, fora das cinco comuns e do espaço de especial (decisão do líder de 23/12/2026; `cartas-technomagik.md` §2.4).
@@ -129,7 +129,7 @@ Todos afináveis no playtest N=3. O parecer completo (faucets×sinks, riscos-mes
 | Delta Bento (tanque) | **−1 (mão 4)** | trava de identidade; compensar em Def/HP (medir TTK com/sem Bento no N=3) |
 | Crescimento da mão | no Gus, uma carta com o último ponto da árvore e uma com o Realocador, de **5 a 7**; no Bento, por um nó da árvore (§3). **COM TETO** (mão máx ≤ toolkit−1): **5** para quem tem só as 6 comuns da família, igual à base; no Gus, que junta cartas das cinco famílias (30 comuns), o teto da conta é 29, e a mão de 7 cabe com folga | sem cap a mão iguala o toolkit e mata a escolha no late-game (anti-snowball) |
 | Slots especiais do Gus | **1** dedicado | decisão do líder (conservador; não competir com comuns, não abrir com 2 especiais fortes); aceita ativa, passiva ou híbrida, uma por luta (decisão do líder de 07/12/2026) |
-| Deck/bolsa (capacidade) | **34 → 55 → 89** (progressão explícita, upgradável) | comporta 20 especiais + comuns no late-game |
+| Deck/bolsa (capacidade) | **34 → 55 → 89** (progressão explícita, upgradável; no Gus, os bolsos que a Inácia costura, §4) | comporta 20 especiais + comuns no late-game |
 | Deck morto (limite) | **8** + **auto-upload FIFO** ao encher | one-way; ESPECIAL/SUPER nunca entram (§7 inv. 9) |
 | Upload ao commons (base) | **1 cr/carta** | abaixo da venda a NPC (3-5) e na loja (4-6), para a venda continuar valendo a pena |
 | Compra de comum na loja | **12-18 cr** | ratio compra:venda ~3-4:1 (padrão do gênero) |

@@ -2,6 +2,7 @@
 
 > **Status:** aprovado pelo líder em 28/12/2026, por pergunta: as 54 falas, do texto da proposta de 26/12/2026, seção 3, sem alteração (`docs/decisoes-do-lider.md`, entradas de 28/12/2026). Tucano-Cinza, Pelicano Roxo e Tartaruga-Fractal entram como vilarejos com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026). Verificação pendente (`TODO.md`, D147). Falas de chegada com sotaque: aprovadas em 28/12/2026 as falas 1, 2, 4 a 12, 14 a 18 e 20, e em 30/12/2026 as falas 22, 25, 26 e 27; as falas 13, 19, 21, 23 e 24 seguem sem mudança, e as falas 28 a 54 ainda não têm sotaque aprovado. Falas de depois da visita: as 54 aprovadas, 1 a 27 em 28/12/2026 e 28 a 54 em 30/12/2026 (seção "Falas de depois da visita"). Os 18 nomes das extras foram aprovados pelo líder em 30/12/2026 (seção "Nomes das extras").
 > **Saudações ao Gus:** aprovadas pelo líder em 28/12/2026, 25 saudações em cinco tons, com a regra do nome (seção "Saudações ao Gus"; `docs/decisoes-do-lider.md`, entrada de 28/12/2026). Saudações próprias de cada lugar: 90, cinco por lugar, nos 18 lugares (seção "Saudações por lugar"): 30 aprovadas em 28/12/2026 (Zona do Silêncio, Orla Recursiva, Selve Sombria, Catedrais Neo-Sylvania, Selve Profunda e Pelicano Branco) e 60 em 30/12/2026 (os outros 12 vilarejos).
+> **Recusas do lojista:** cinco falas aprovadas pelo líder em 30/12/2026, sem relação com as dungeons (seção "Recusas do lojista", no fim).
 > **Onde e quando:** cada fala é dita por um morador, em caixa de diálogo, quando o Gus conversa com ele perto da entrada de uma dungeon extra. Não é placa. O lugar de cada dungeon extra sai de sorteio entre as áreas não urbanas e os vilarejos; cada lugar do sorteio precisa das três falas, para o caso de a extra cair nele (decisão do líder de 26/12/2026, 14:45 a 14:55).
 > **Cross-refs:** `docs/decisoes-do-lider.md` (entradas de 26/12/2026, 14:45 a 14:55, e de 28/12/2026); `docs/design/mundo-topologia.md` §4 e §10, item 5; `docs/narrative/environments/07-zona-do-silencio.md`, `02-selve-sombria.md`, `03-catedrais-neo-sylvania.md` e `08-selve-profunda.md`; `docs/narrative/factions.md`; `docs/narrative/lore-bible.md`; `docs/narrative/tradicoes-cultura.md`; `PLACES.md` §4 e §5b.
 
@@ -496,3 +497,17 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 - **Desanimada:** "Eu comecei o dia cedo, Gus, mas o dia não começou comigo. Fala." (texto novo)
 - **Irônica:** "Já te dou atenção, Gus. Já, já. Quase... pronto. Fala." (texto novo)
 - **Irritada:** "Hoje já me apressaram, Gus. Antes do almoço! Fala, mas sem me apressar." (texto novo)
+
+## Recusas do lojista (aprovadas em 30/12/2026)
+
+Estas falas não têm relação com as dungeons extras; ficam aqui porque este é o documento de falas de morador. Peça principal do Tavus-Drive não se vende (decisão do líder de 30/12/2026; `docs/design/mecanicas/economia.md` §7.3).
+
+- **Cena** (roteiro aprovado, verbatim: "Aprovar, com sorteio"): o Gus põe no balcão uma peça principal do Tavus-Drive. O lojista vira a peça, acha um defeito, implica e devolve. O Gus guarda a peça, sem falar (GW-37), e nada muda na mochila.
+- **Sorteio:** as cinco falas valem em qualquer loja, e o jogo sorteia uma a cada recusa.
+- **Sem sotaque:** o texto é o mesmo em todo lugar.
+
+1. **Mexida:** "Quem trocou este parafuso? Foi você? Ah, não. Peça mexida eu não compro."
+2. **Chocolate:** "Espera, isto aqui é... chocolate? Leva de volta. E lava essa mão!"
+3. **Rótulo arranhado:** "Olha o rótulo, todo arranhado. Como é que eu vou vender um negócio desses?"
+4. **Figurinha:** "Colaram figurinha nisto. Figurinha!"
+5. **Nome a caneta:** "Tem um nome aqui, a caneta. G, u, s... É o seu? Então a peça é sua, ué. Fica com ela."

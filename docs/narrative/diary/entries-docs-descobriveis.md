@@ -66,7 +66,7 @@ Tom autoral por origem:
 - **Data:** ano -10 a -8 (últimas anotações).
 - **Onde encontra:** prateleira alta no Galpão Cooperativo abandonado, Periferia Industrial. Escondido por trás de pilha de caixas vazias. O Padim Tércio Almagre menciona vagamente em diálogo casual ("o caderno do Salviano tinha mais coisa do que ele dizia"); pista ambient.
 - **Trigger:** pickup em sub-quest do arco Dante. Acessível em qualquer momento pós-recrutamento Dante; obrigatório para Knowledge alta linha Periferia.
-- **Gate:** Knowledge média (interagir com prateleira alta requer Tavus-Drive nível 2).
+- **Gate:** Knowledge média (interagir com prateleira alta requer o Tavus-Drive com três lugares abertos; `docs/design/pillars.md`, Pillar 3).
 - **Knowledge contribuição:** +3 Lore-Periferia (legado Alencar), +2 Lore-Era3 (FIR predatória), +1 Lore-Companion-Dante.
 - **Cross-link Bloco I:** **F019** (placa "ALENCAR & FILHOS"), **F020** (moldura vazia), **F021** (caixa zinco Edilma), **F022** (Padim Tércio Almagre acolheu Dante aos 9).
 - **Conteúdo amostral (fragmento ato 2):**
@@ -389,7 +389,7 @@ Tom autoral por origem:
 - **Trigger:** pickup ambient, Selve Profunda. Não obrigatório; player atento detecta pelo brilho residual cripto-glífico noturno.
 - **Gate:** Knowledge alta (decifragem requer Bento + Gus + Anciã Mariana consultora).
 - **Knowledge contribuição:** +2 Lore-Era1, +1 Lore-Selve, +1 Lore-Endings.
-- **Cross-link Bloco I:** **F054** (cripto-glifos "limite que escolheu falar"), **F064** (linhagem Neo-Sylvania → Verônica → Gus, doc 15 Ouro).
+- **Cross-link Bloco I:** **F054** (cripto-glifos "limite que escolheu falar"), **F064** (herança de ideia Neo-Sylvania → Verônica → Gus, doc 15 Ouro).
 - **Conteúdo (decifrado):**
   ```
   ÁGUAS-DE-ESPELHO PASSA AQUI
@@ -532,4 +532,4 @@ Cenas de pickup emocional **nunca** envolvem música crescente, slow-motion, ou 
 
 ---
 
-**Última revisão:** 2026-12-30: as cartas do pai são três ou quatro por ano, pela decisão do líder de 23/12/2026 (Cobertura, item 4). Revisão anterior: 2026-12-26: o doc longo, quando o critério é atingido, aparece integral numa página nova do caderno escolar desenhado, sem animação, e o visual híbrido é o caderno escolar desenhado mais o texto limpo (Princípio), pela decisão do líder de 26/12/2026 sobre o Diário. Revisão anterior: 2026-12-25: a função do bilhete final do Pyotor, com a primeira volta dele às claras, em outubro, mostrada só no Retorno pós-clímax, pela decisão do líder de 25/12/2026 sobre o Pyotor (DD-019), como em [[in-world-docs]]; o Almagre pelo nome do inventário de personagens, Padim Tércio Almagre (DD-016); a causa real do surto de -8 no nível Ouro de Knowledge, que não é o final, pela aceitação antecipada do líder de 25/12/2026 (DD-020). Revisão anterior: 2026-05-16 (pós-aprovação). Canônico (Bloco H, doc 2 de 2). Os 23 DD-001 a DD-023 preservam integralmente o conteúdo canônico de [[in-world-docs]] (Bloco G originais 1-15 + Bloco H viralizado 16-23). Aprovação do criador supremo registrada em 2026-05-16: 8 propostas autorais DD-016 a DD-023 promovidas a canônicas.
+**Última revisão:** 2026-12-30: o caderno do Salviano pede o Tavus-Drive com três lugares abertos, e a F064 é herança de ideia, pelas decisões do líder de 30/12/2026. Revisão anterior: 2026-12-30: as cartas do pai são três ou quatro por ano, pela decisão do líder de 23/12/2026 (Cobertura, item 4). Revisão anterior: 2026-12-26: o doc longo, quando o critério é atingido, aparece integral numa página nova do caderno escolar desenhado, sem animação, e o visual híbrido é o caderno escolar desenhado mais o texto limpo (Princípio), pela decisão do líder de 26/12/2026 sobre o Diário. Revisão anterior: 2026-12-25: a função do bilhete final do Pyotor, com a primeira volta dele às claras, em outubro, mostrada só no Retorno pós-clímax, pela decisão do líder de 25/12/2026 sobre o Pyotor (DD-019), como em [[in-world-docs]]; o Almagre pelo nome do inventário de personagens, Padim Tércio Almagre (DD-016); a causa real do surto de -8 no nível Ouro de Knowledge, que não é o final, pela aceitação antecipada do líder de 25/12/2026 (DD-020). Revisão anterior: 2026-05-16 (pós-aprovação). Canônico (Bloco H, doc 2 de 2). Os 23 DD-001 a DD-023 preservam integralmente o conteúdo canônico de [[in-world-docs]] (Bloco G originais 1-15 + Bloco H viralizado 16-23). Aprovação do criador supremo registrada em 2026-05-16: 8 propostas autorais DD-016 a DD-023 promovidas a canônicas.

@@ -1,6 +1,6 @@
 # Cronovisor e a placa Lemon-Gama
 
-> **Status:** FECHADO em 11/10/2026, com as decisões do líder aplicadas: o Cronovisor é a metade que vê do rádio; ter o aparelho é **obrigatório no Ato 2**, e ver as cenas é **opcional** (decisão do líder de 25/12/2026, entrada das 17:53); a fabricação é do Joaquim Bartolomeu, com a cadeia de encomenda que segue; a visita acontece **depois** do rádio montado; a interface é uma placa de Lemon-Gama, que pertence a uma família; e o espelhamento da imagem é **defeito do aparelho**. Seis pontas continuam abertas e estão em §12. Documento novo, público (a partição está em §11).
+> **Status:** FECHADO em 11/10/2026, com as decisões do líder aplicadas: o Cronovisor é a metade que vê do rádio; ter o aparelho é **obrigatório no Ato 2**, e ver as cenas é **opcional** (decisão do líder de 25/12/2026, entrada das 17:53); a fabricação é do Joaquim Bartolomeu, com a cadeia de encomenda que segue; a visita acontece **depois** do rádio montado; a interface é uma placa de Lemon-Gama, que pertence a uma família; e o espelhamento da imagem é **defeito do aparelho**. Em 30/12/2026 o líder fechou a placa, a tela, os três suprimentos, a dungeon do pagamento, o lugar da entrega e os nomes da família de placas. Uma ponta continua aberta, a lista de cenas (§12). Documento novo, público (a partição está em §11).
 >
 > **Cross-ref:** `docs/design/mecanicas/radio-padre-landell.md` (peça irmã, mesma regra de acesso e mesma trava), `docs/design/technomagik.md` (seção Tavus-Eco, cena de encontro), `docs/design/mundo-topologia.md` §2 (grafo de 13 áreas e dificuldade), `CHARS.md` (Padrinho Tiago, linha 86; Joaquim Bartolomeu, linha 90, revisão 22/12/2026; Gargi Vance e Pyotor na §4), `PLACES.md` (Edifício Vance, linha 83; Subsolo do Edifício Vance, linha 84; Zona do Silêncio), `GODS_LAWS.md` GW-38 (o jogador resolve o enigma), GW-29 (cortes C-02, C-04 e C-15), `docs/narrative/comic-reliefs/easter-eggs-educacionais.md` (EE-25).
 
@@ -45,6 +45,8 @@ Separação de condições, como no rádio (`radio-padre-landell.md` §9): a **c
 
 A interface entre os dois aparelhos analógicos e o Tavus-Drive é uma placa de Lemon-Gama. É uma placa de computador de placa única, pequena e montada por um técnico só, sobre a qual o Joaquim fabrica a interface do Cronovisor e do rádio. Lemon-Gama é o nome comercial de uma SBC (computador de placa única) muito usada no GusWorld, e a placa do Gus é modificada por ele (decisão do líder de 26/12/2026, 12:51).
 
+**O Joaquim faz só a placa** (decisão do líder de 30/12/2026, verbatim: "Não, só a placa (Recomendado)"). A tela do Cronovisor é o tubo de uma TV velha dos Ferrovelhos, que o Gus adapta (mesma data, verbatim: "De uma TV velha dos Ferrovelhos (Recomendado)"). A montagem do aparelho continua sendo do Gus.
+
 Por que uma placa de computador faz sentido aqui: o rádio e o Cronovisor são aparelhos analógicos (bobina, diafragma, tubo, cristal), e o Tavus-Drive é o executor digital, que roda o eco compilado. Alguma coisa precisa ler o sinal analógico, convertê-lo e entregar pulso ao executor, e fazer o caminho inverso para a imagem. Um computador de placa única é exatamente esse meio-termo, e é o que um técnico analógico consegue manter com as próprias mãos.
 
 Ligações da Lemon-Gama:
@@ -61,19 +63,19 @@ Nome: **Lemon-Gama** segue o padrão de nome da casa, `Palavra-Palavra` com híf
 
 ### 4.1 Família de placas
 
-O mundo tem uma linha inteira de placas, e a Lemon-Gama é uma delas (decisão do líder, 11/10/2026: a família existe). A razão é de verossimilhança: peça que pertence a uma linha parece real, e peça solta parece feita para a ocasião. Os nomes abaixo são **proposta, não canon**, e cada um depende de aprovação do líder.
+O mundo tem uma linha inteira de placas, e a Lemon-Gama é uma delas (decisão do líder, 11/10/2026: a família existe). A razão é de verossimilhança: peça que pertence a uma linha parece real, e peça solta parece feita para a ocasião. Os nomes e o critério abaixo são do líder (decisão de 30/12/2026, verbatim: "Letra diz a idade (Recomendado)").
 
-Critério proposto: a letra grega indica a geração, pela ordem do alfabeto grego (Alfa é a primeira). O nome de fruta é só o nome da linha, e os três nomes do mesmo padrão ficam com o mesmo peso de nome próprio.
+A letra grega indica a geração, pela ordem do alfabeto grego: Alfa é a mais velha, e Épsilon, a mais nova. O nome de fruta é só o nome próprio de cada placa.
 
-| Proposta | Geração |
+| Placa | Geração |
 |---|---|
 | Banana-Alfa | 1 |
 | Amora-Beta | 2 |
-| Lemon-Gama | 3 (já no briefing) |
+| Lemon-Gama | 3 |
 | Figo-Delta | 4 |
 | Caju-Épsilon | 5 |
 
-Alternativas que o líder pode escolher no lugar do critério de geração: a letra indicando porte (da menor à maior), ou o fabricante do mundo. A escolha não muda o resto do documento.
+O momento em que o jogador vê os outros quatro nomes ainda não está escolhido (GW-41).
 
 ### 4.2 O defeito de espelhamento (canon, decisão do líder de 11/10/2026)
 
@@ -99,15 +101,15 @@ Decisão do líder (11/10/2026): **a visita acontece depois de o rádio estar mo
 1. **Referência.** O Padrinho Tiago, que atravessa entre o Núcleo Metropolitano e a Zona do Silêncio, diz ao Gus que o Joaquim aceita encomendas. **Onde:** no Núcleo Metropolitano, numa das travessias de Tiago (`CHARS.md`, linha 86; revisão 22/12/2026).
 2. **Esquema.** O Gus desenha o esquema completo do rádio e do Cronovisor, com as cinco peças do rádio nomeadas como no blueprint (`radio-padre-landell.md` §6) e a Lemon-Gama ligada aos dois. **Onde:** no apartamento Vance, sexto andar, lado leste do Núcleo (`PLACES.md`, linha 83).
 3. **Envio por email com fotos.** O Gus manda ao Joaquim o esquema e as fotos das peças que já tiver. **Onde:** no apartamento Vance.
-4. **Visita e ajuste ao vivo.** O Joaquim vai à casa do Gus, com o rádio já montado e ligado. Ele tenta conectar o Cronovisor pela primeira vez. A imagem sai espelhada (§4.2), e o ajuste ao vivo corrige a inversão. A conexão funciona em parte, mas a placa final não sai dessa visita. **Onde:** no apartamento Vance, na bancada ativa da Gargi (§8).
+4. **Visita e ajuste ao vivo.** O Joaquim vai à casa do Gus, com o rádio já montado e ligado. O Cronovisor já tem a tela, o tubo de uma TV velha que o Gus achou nos Ferrovelhos e adaptou (§4). O Joaquim tenta conectar o aparelho pela primeira vez. A imagem sai espelhada (§4.2), e o ajuste ao vivo corrige a inversão. A conexão funciona em parte, mas a placa final não sai dessa visita. **Onde:** no apartamento Vance, na bancada ativa da Gargi (§8).
 5. **Recusa do dinheiro.** O Joaquim não cobra em dinheiro, nem do Gus nem da party. Ele pede a conclusão de uma missão. **Onde:** na mesma visita, logo depois do ajuste.
-6. **Missão de pagamento.** O Gus e a party encontram os suprimentos eletrônicos que o Joaquim pede (§6) dentro do dungeon que ele teme. Só quando os itens chegam às mãos dele, o Joaquim entrega a interface pronta. **Onde:** a missão acontece na Periferia, em vielas (§6); a entrega acontece no apartamento Vance (§12, ponta 4).
+6. **Missão de pagamento.** O Gus e a party encontram os suprimentos eletrônicos que o Joaquim pede (§6) dentro do dungeon que ele teme. Só quando os itens chegam às mãos dele, o Joaquim entrega a placa pronta. **Onde:** a missão acontece na Periferia, em vielas (§6); a entrega acontece no apartamento Vance, o mesmo lugar do ajuste, para fechar a cena (decisão do líder de 30/12/2026, verbatim: "No apartamento do Gus (Recomendado)").
 
 Efeito que o jogador observa: o Joaquim não é comprado com moeda. Ele entrega o que o jogador conquistou, e a placa chega como resultado de uma missão, não de uma compra.
 
 ## 6. O dungeon que o Joaquim teme: Periferia, vielas
 
-**Escolhido:** o dungeon das **vielas da Periferia residencial**, do tipo **labirinto** (`mundo-topologia.md` §4, linhas 56 e 91).
+**Escolhido:** o dungeon das **vielas da Periferia residencial**, do tipo **labirinto** (`mundo-topologia.md` §4, linhas 56 e 91), pela decisão do líder de 30/12/2026 (verbatim: "Vielas da Periferia (Recomendado)").
 
 **Dificuldade no grafo:** tier 2, média (`mundo-topologia.md` §2, linha 22). Alcançável cedo, sem depender de nenhuma área difícil.
 
@@ -117,13 +119,13 @@ Efeito que o jogador observa: o Joaquim não é comprado com moeda. Ele entrega 
 
 - **Zona do Silêncio:** é a casa dele, tier 3, e o puzzle dela é acústico. Pôr o medo do Joaquim na própria casa seria contraditório.
 - **Dutos Infernais:** é o dungeon de abertura, já conhecido pela party desde o começo. Não cabe como medo.
-- **Ferrovelhos:** é o reduto do Dante, o traidor. Misturar a missão do Joaquim com o reduto dele amarraria duas tramas sem necessidade.
+- **Ferrovelhos:** é o reduto do Dante, o traidor. Misturar a missão do Joaquim com o reduto dele amarraria duas tramas sem necessidade. O tubo de TV que vira a tela sai de lá, mas é achado do Gus, fora da missão (§4).
 - **Setor Mirage:** é o Festival, de puzzle de ilusão, um tipo de desafio que não combina com o medo de um técnico de som.
 - **Catedrais Neo-Sylvania e Selve Sombria:** são tier 4, o que empurraria o Cronovisor para o fim do jogo. Como o rádio já é gate cedo, o Cronovisor não deve depender de área tardia.
 
-**Coexistência a registrar:** a Periferia também guarda a peça 4 do rádio, as esferas de faísca (`radio-padre-landell.md` §6, item 4). Ela pode ser achada na mesma área das vielas. A coexistência é aceitável porque a peça 4 é uma peça de rádio e os suprimentos pedidos são outros itens, mas a escolha não é neutra (§12, ponta 3).
+**Coexistência:** a Periferia também guarda a peça 4 do rádio, as esferas de faísca (`radio-padre-landell.md` §6, item 4), e o líder escolheu as vielas sabendo disso. A peça 4 é uma peça de rádio, e os suprimentos pedidos são outros itens.
 
-**Suprimentos eletrônicos pedidos:** os três abaixo são **proposta pendente de aprovação do líder** (§12, ponta 1). Nenhum deles é uma das cinco peças do rádio.
+**Suprimentos eletrônicos pedidos** (decisão do líder de 30/12/2026, verbatim: "Três peças de rádio antigo (Recomendado)"). Nenhum deles é uma das cinco peças do rádio.
 
 1. Um tubo de vácuo de estágio de alta tensão, do tipo que a sucata da Periferia ainda guarda de rádios antigos.
 2. Um capacitor de alta tensão, para o estágio de conversão da Lemon-Gama.
@@ -190,16 +192,11 @@ Nenhum conteúdo aqui é revelação escondida: as cenas do Cronovisor, quando f
 
 A relação prévia do Joaquim com o jogador vem da cena pública EE-25 (§7). Há também um desdobramento dessa cena em área cifrada (`docs/_secret/`). Este documento não lê nem cita o conteúdo desse arquivo, e não cria nenhuma relação nova que dependa dele.
 
-## 12. Pontas abertas para o líder
+## 12. Ponta aberta para o líder
 
-Estas seis questões não foram decididas por agente. Não se resolvem sem o líder, e cada uma precisa de resposta antes de virar canon.
+As pontas 1 a 4 e a 6 fecharam em 30/12/2026, nas seções acima. A 5 guarda o número, e só o líder a resolve.
 
-1. **Os três suprimentos (§6):** tubo de vácuo, capacitor de alta tensão e cristal de quartzo. São proposta, não canon.
-2. **Dungeon do pagamento:** a escolha de vielas da Periferia é recomendação deste documento, com as razões de §6. O líder decide.
-3. **Coexistência com a peça 4 do rádio:** a Periferia tem a peça 4 na mesma área das vielas. O líder confirma que a coexistência é aceitável.
-4. **Lugar da entrega da placa:** proposta de que o Joaquim espere no apartamento Vance, o mesmo lugar do ajuste, para fechar a cena. O líder decide.
 5. **Lista de cenas do Cronovisor:** ainda não existe. A composição é decisão do líder de 23/12/2026: uma cena pesada por região e uma cena impossível. A regra do §3 se mantém: nenhuma cena ajuda a resolver enigma, e o peso de cada cena segue o que o mundo pode mostrar na classificação (`docs/design/pillars.md`, Pillar 4). Quando a lista existir, com o que conta como região, qual é a cena impossível e o que a torna impossível, precisa de aprovação do líder e de revisão do designer do puzzle daquele mestre.
-6. **Nomes da família de placas (§4.1):** a tabela é proposta. O líder escolhe os nomes, ou o critério (geração, porte ou fabricante).
 
 **Decisões do líder de 11/10/2026, já aplicadas no documento:**
 
@@ -216,8 +213,14 @@ Estas seis questões não foram decididas por agente. Não se resolvem sem o lí
 - Ter o aparelho é obrigatório no Ato 2, e ver as cenas é opcional: §1, §6 e §10.
 - O alçapão sob o carpete do subsolo é a entrada da masmorra de oito níveis: §8.
 
+**Decisões do líder de 30/12/2026, já aplicadas no documento:**
+
+- O Joaquim faz só a placa, e a tela é o tubo de uma TV velha dos Ferrovelhos, adaptado pelo Gus: §4 e §5.
+- Os nomes e o critério da família de placas: §4.1.
+- Os três suprimentos, as vielas da Periferia e a entrega no apartamento Vance: §5 e §6.
+
 ---
 
 **Grounding de pesquisa** (verbetes em inglês `Pellegrino_Ernetti` e `Chronovisor`, consultados em 11/10/2026, sem o verbete em português disponível): nascimento em 13/10/1925, Rocca Santo Stefano; morte em 08/04/1994, Veneza; entrada na Abadia de San Giorgio Maggiore em 1941; alegação de 1972 sobre um visor mudo do passado; foto da Crucificação identificada como escultura de Lorenzo Coullaut Valera, espelhada em relação ao original, segundo a página do Cronovisor; Gemelli num gravador em 15/09/1952, segundo o relato de Peter Krassa; confissão de leito de morte, citada na Wikipedia. A versão de que Ernetti sustentou a alegação até morrer vem de uma fonte do líder e não foi encontrada nas consultas. Os itens não confirmados estão em §9.
 
-**Última revisão:** 2026-12-26: Lemon-Gama é o nome comercial de uma SBC muito usada no GusWorld, e a placa do Gus é modificada por ele, no começo da §4 (decisão do líder de 26/12/2026, 12:51); a câmera espectral (`docs/design/mecanicas/filmadora-espectral.md`) mostra o presente e este mostra o passado; o parágrafo sobre as duas peças foi acrescentado na §1 (decisão do líder de 08:35).
+**Última revisão:** 2026-12-30: a placa, a tela, a família de placas, os três suprimentos, as vielas e a entrega (§4, §4.1, §5, §6 e §12), pelas decisões do líder de 30/12/2026. Revisão anterior: 2026-12-26: Lemon-Gama é o nome comercial de uma SBC muito usada no GusWorld, e a placa do Gus é modificada por ele, no começo da §4 (decisão do líder de 26/12/2026, 12:51); a câmera espectral (`docs/design/mecanicas/filmadora-espectral.md`) mostra o presente e este mostra o passado; o parágrafo sobre as duas peças foi acrescentado na §1 (decisão do líder de 08:35).

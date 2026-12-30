@@ -78,6 +78,10 @@ Disputa interna dos runners juvenis dos Dutos: facção do Cauã (defesa) vs fac
 - **vs [[linda-siren]]:** **conflito principal**. Cauã estala dedo (faz ruído elétrico); Linda usa fones noise-canceling. Linda detesta ruído incidental. Cauã acha Linda "tensa demais pra alguém que vive em zona silenciosa". Aproximação durante arco Linda (Cauã percebe que ruído tem peso).
 - **vs [[bento-requiem]]:** respeito mútuo (ambos físicos). Pouco conflito.
 
+## Inácia, a mãe, e o Gus
+
+A Inácia costura os bolsos novos na roupa do Gus, onde ele guarda as cartas (`docs/design/mecanicas/deck-mao-sistema.md` §4; decisão do líder de 30/12/2026). Se ela cobra ou pede uma missão, e as falas, estão em aberto.
+
 ---
 
 ## Pulled quotes
@@ -120,4 +124,4 @@ Cauã chega de noite. Inácia tá sentada à mesa. Caixa de zinco aberta na fren
 
 ---
 
-**Última revisão:** 2026-12-25: na perda sem volta do arco, o Calixto morre no ataque e quem sobrou da facção radical vai embora dos túneis, sem voltar, pela decisão do líder de 25/12/2026 sobre a perda do Cauã (Mini-quest posterior). Revisão anterior: 2026-12-24: o bilhete do vilão na saída da missão de abertura, pela decisão do líder de 24/12/2026, com a reação calada do Cauã, como na proposta escolhida (Fase 1); a facção radical que vai embora dos túneis, a perda sem volta do arco, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos (Mini-quest posterior). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 2026-12-30: a Inácia costura os bolsos novos do Gus, pela decisão do líder de 30/12/2026. Revisão anterior: 2026-12-25: na perda sem volta do arco, o Calixto morre no ataque e quem sobrou da facção radical vai embora dos túneis, sem voltar, pela decisão do líder de 25/12/2026 sobre a perda do Cauã (Mini-quest posterior). Revisão anterior: 2026-12-24: o bilhete do vilão na saída da missão de abertura, pela decisão do líder de 24/12/2026, com a reação calada do Cauã, como na proposta escolhida (Fase 1); a facção radical que vai embora dos túneis, a perda sem volta do arco, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos (Mini-quest posterior). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).
