@@ -71,7 +71,7 @@ Decidido (decisão do líder de 26/12/2026, 08:52):
 - **O artefato do Faraday funciona pela metade, num sentido só:** o Gus ouve e não responde (decisão de 08:35). "Pela metade" vem de funcionar num sentido só; não contradiz os 95% de escuta.
 - **O artefato do Volta fica mudo** (decisão de 08:35).
 - **Este fim fecha a MI-11** de `docs/narrative/misterios.md`.
-- A carta Gaiola de Faraday não está resolvida aqui: a entrada das 21:53 diz que ela é entregue no fim da primeira dungeon, e a entrada das 07:50 diz que ela não volta se a redenção do Dante falhar. Ver §9.
+- A carta Gaiola de Faraday sai do artefato, que se abre sozinho no fim da primeira dungeon, sem ninguém aparecer (decisão do líder de 30/12/2026). Se a redenção do Dante falhar, ela não volta (entrada das 07:50). Ver §9.
 
 ## 9. Lacunas em aberto
 
@@ -82,7 +82,7 @@ Cada item diz o que falta decidir. Nada abaixo é canon.
 - **Número de usos.** Decidido (08:54): a bateria especial de grafeno, não recarregável, tem 8 usos no fácil, 5 no normal, 3 no difícil e 2 no hardcore.
 - **Percentuais.** Decidido: cada plano corta de 8% a 13%, sorteado na criação do save (decisão de 08:52, §4.1). O teto de 5x, da proposta de 07:44, não foi confirmado.
 - **Mochila.** Decidido em §4.1: o aparelho ocupa sempre até o quinto, e a última melhoria sai da mochila. Em aberto: o que "até o quinto" significa (espaço ou slot), e se a proposta de 07:44, que desligava os slots de itens, continua válida.
-- **Carta.** O campo elétrico em volta da filmadora obriga o Gus a acionar a carta Gaiola de Faraday para proteger o Tavus-Drive da interferência. A carta também tem um destino em aberto: a entrada das 21:53 a dá no fim da primeira dungeon, e a entrada das 07:50 diz que ela não volta se a redenção do Dante falhar. Decidido (08:54): na filmadora, a Gaiola cobre só a placa; a antena fica de fora e o rádio continua ouvindo. No clímax, a queima da carta Gaiola pelo Dante não muda a filmadora.
+- **Carta.** O campo elétrico em volta da filmadora obriga o Gus a acionar a carta Gaiola de Faraday para proteger o Tavus-Drive da interferência. O jogador a ganha no fim da primeira dungeon (entrada das 21:53), e ela não volta se a redenção do Dante falhar (entrada das 07:50). Decidido (08:54): na filmadora, a Gaiola cobre só a placa; a antena fica de fora e o rádio continua ouvindo. No clímax, a queima da carta Gaiola pelo Dante não muda a filmadora.
 - **Custo e craft.** A ideia de 07:44 diz que as filmadoras que funcionam no jogo são caras ou difíceis de craftar, e que o Gus craftou uma na mesma noite com sucata do ferro-velho, acabando com o material. O custo e a receita não foram fixados.
 - **Filtro de cor.** A ideia de 07:44 propõe colorizar a imagem com uma rede neural pequena no Tavus-Drive, destilada pelo próprio Gus. Não há resposta do líder.
 - **Silhueta em 3D.** A ideia de 07:44 propõe converter a silhueta tridimensional em imagem 3D invertendo a silhueta. Não há resposta do líder.
