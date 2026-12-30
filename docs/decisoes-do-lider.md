@@ -6061,3 +6061,41 @@ O líder respondeu a quatro perguntas por `AskUserQuestion`, em 30/12/2026. Entr
 - **Pistas em texto público:** vão todas para a área cifrada. O texto público conta o fato sem dizer nem insinuar como se resolve. Os nomes que o líder fixou para enigmas ficam. "Mover todas".
 
 **Onde se aplica:** `docs/design/mundo-topologia.md`, `docs/design/orcamento-de-conteudo.md`, `docs/design/mecanicas/economia.md`, `docs/design/mecanicas/mini-mapa.md`, `docs/design/dungeons/` (com `areas-secretas/`), `docs/design/gus-abertura.md`, `docs/design/roster-analogos/21-helion-tusk.md`, `docs/narrative/environments/`, `docs/narrative/deep/characters/`, `docs/narrative/characters/bfp/`, `docs/narrative/misterios.md`, `docs/narrative/foreshadowing.md`; o texto original vive em `docs/_secret/`.
+
+## 2026-12-30 09:03 -0300, nomes das dungeons extras, primeira dungeon, anciãos e cenas depois dos créditos
+
+O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. A hora do título é a do registro. Entre aspas, a resposta dele, letra por letra.
+
+- **Som amolecido (lenição) nos nomes compostos:** vale. "Vale, som amolecido (Recomendado)".
+- **Os 18 nomes das entradas das dungeons extras, em Sylvarin:**
+
+| Lugar | Nome | Resposta do líder |
+|---|---|---|
+| Zona do Silêncio | Meunrenha | "Crie o equivalente a porta do silêncio"; depois, "Meunrenha (Recomendado)" |
+| Orla Recursiva | Seilvesca | "Seilvesca" |
+| Selve Sombria | Gaunloiva | "Gaunloiva" |
+| Catedrais Neo-Sylvania | Fusrenha | "Fusrenha (Recomendado)" |
+| Selve Profunda | Soinvaida | "Soinvaida (Recomendado)" |
+| Pelicano Branco | Peusloiva | "Peusloiva" |
+| Acaceiro Antigo | Leurvauda | "Crie palavra para Acácia Velha"; depois, "Leurvauda (Recomendado)" |
+| Vale Ferraz | Leurneiva | "Leurneiva (Recomendado)" |
+| Margem-do-Pelicano | Launmeiva | "Crie para casa do pelicano"; depois, "Launmeiva (Recomendado)" |
+| Selve-do-Norte | Noilneuva | "criar arvore do norte"; depois, "Noilneuva (Recomendado)" |
+| Pedra-Cantante | Lhinondha | "Lhinondha (Recomendado)" |
+| Vale Boroshova | Feulmoiva | "criar vale do morro"; depois, "Feulmoiva (Recomendado)" |
+| Garça-Preta-Nova | Seurlonha | "Seurlonha (Recomendado)" |
+| Caracará-Cinza | Veirfuna | "Veirfuna (Recomendado)" |
+| Sabiá-de-Bronze | Aunvansa | "Aunvansa (Recomendado)" |
+| Tucano-Cinza | Poinondha | "Poinondha (Recomendado)" |
+| Pelicano Roxo | Deundilha | "Deundilha (Recomendado)" |
+| Tartaruga-Fractal | Moindarba | "Moindarba (Recomendado)" |
+
+- **Raízes novas:** as 30 que esses nomes usam entram na língua. O sentido de cada nome aparece só no dicionário, como decidido em 28/12/2026; o morador diz o nome sem traduzir.
+- **Vela da primeira dungeon:** vem da câmara do Faraday, onde há velas na mesa dele, à vista. "Da câmara do Faraday (Recomendado)".
+- **Entrega da carta Gaiola de Faraday:** o artefato se abre sozinho e solta a carta, e ninguém aparece. É a única exceção à regra do rádio do padre Landell. "O artefato solta a carta (Recomendado)". O que o Cauã percebe enquanto o Gus escuta segue em aberto.
+- **Anciãos dos vilarejos:** vale o texto aberto: Berenice Quaresma é do Tucano-Cinza, Otília Pamonha é do Pelicano Roxo e Bartolomeu Quintino é da Tartaruga-Fractal. "O texto aberto (Recomendado)".
+- **Cenas depois dos créditos:** as seis valem e se somam aos três ganchos. "Valem as seis". O que nelas contradiz o resto precisa de conserto, e o conserto passa pelo líder.
+
+**O que isto muda em decisões anteriores:** a exceção da carta fecha a pergunta sobre o rádio na entrega, aberta pelas entradas de 25/12/2026 (17:53 e 21:53) e de 26/12/2026 (01:39 e 15:09). Os nomes fecham "Vamos escolher os nomes que faltam", de 28/12/2026.
+
+**Onde se aplica:** `docs/narrative/lingua/02-lexico-semente.md`, `docs/narrative/dialogos/falas-dungeons-extras.md`, `docs/narrative/dialogos/chiado-e-fala-do-faraday.md`, `docs/narrative/deep/characters/mestre-elm-01-faraday.md`, `docs/narrative/characters/bfp/faraday.md`, `docs/narrative/misterios.md` (MI-11 e MI-103), `docs/narrative/arco-principal.md`, `docs/narrative/caminho-do-jogador.md`, `docs/design/mundo-topologia.md`, `docs/design/technomagik.md`, `docs/design/levels/folha-dutos-infernais.md`, `docs/design/dungeons/areas-secretas/13-area-faraday.md` e `TODO.md` (`D24` e `D147`). Os documentos de `docs/design/mecanicas/` ainda não mudaram.
