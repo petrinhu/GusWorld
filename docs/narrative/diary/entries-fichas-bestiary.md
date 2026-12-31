@@ -591,6 +591,8 @@ Cada entry de bestiary progride em **5 estágios de documentação por espécie*
 | **4. Fraqueza descoberta** | Explora a fraqueza sugerida com sucesso ao menos uma vez | Fraqueza confirmada, deixa de ser hipótese |
 | **5. Item de drop identificado** | Recebe o loot da espécie ao menos uma vez | Loot catalogado, exploit avançado, **companion-counter sugerido**, lore (origem) cross-ref Bloco I: era a antiga "página 4" |
 
+**Os seres gnósticos (decisões do líder de 30/12/2026, `docs/narrative/deep/antagonists/arcontes.md`).** Os que não lutam (os sete de rosto de animal e os dez nomes suaves) entram no Bestiário pelo cartão grande do primeiro encontro (§5.6 de `arcontes.md`), ficam fora da conta das 144 espécies, que é de inimigos, e não disparam `BestiaryEntryDocumented`. Para os seis arcontes que lutam, o texto antigo de onde veio o nome aparece junto do nome já no primeiro encontro, e não só no estágio 5.
+
 **Exceção (glitch), herdada do desenho anterior:** Patch-Zero (§5.4) e a Anomalia Glitch (§5.2) **travam no estágio 2** e nunca avançam a 3, 4 ou 5; a entry glitcha permanentemente em vez de estabilizar, exatamente como as duas linhas de tabela já descrevem ("não estabiliza nunca", "nenhuma fraqueza catalogada").
 
 **Os estágios 3 e 5 têm condições próprias que nem toda espécie alcança.** O estágio 3 exige "~3-6 combates adicionais contra a mesma espécie"; o estágio 5 exige "recebe o loot da espécie ao menos uma vez" (fraqueza confirmada não basta). Conferindo as 20 linhas de §5.1-§5.4 contra essas duas condições, além das 2 espécies-glitch já excepcionadas, mais 4 espécies não alcançam o estágio 5:

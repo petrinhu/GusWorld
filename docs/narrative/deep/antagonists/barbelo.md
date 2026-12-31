@@ -18,6 +18,8 @@ Barbelo é a **primeira potência** da escada do Pleroma (`pleroma-setiano.md` �
 
 **Pilar servido:** Pillar 1 (lógica vence força). O jogador avança fazendo-se entender, não batendo mais forte.
 
+**Por que ela age:** na história que o Seu Bertoldo conta (`arcontes.md` §6.4), os seres do alto saíram quando o mundo quase acabou, para pôr as coisas no lugar, e é isso que ela faz com a party. O jogo não confirma nem nega a história, e a origem do mundo segue sem resposta. Detalhe do quase fim na área cifrada.
+
 ### 1.1 A luta não é para vencer
 
 Um chefe normalmente tem uma barra que zera. Barbelo não tem. O que escala entre as fases não é dano, é **atenção**: o quanto ela enxerga a party. A conclusão do encontro é o reconhecimento, e ele é o ponto final, sem golpe de finalização.

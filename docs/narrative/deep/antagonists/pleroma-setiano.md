@@ -165,6 +165,7 @@ Ordem doutrinal, do mais alto ao mais baixo. A tradução dessa ordem em tier é
 - **Set e a Semente.** As fontes consultadas não dão uma ligação clara com o Yaldabaoth. O texto não inventa nenhuma.
 - **Almas.** São a única relação de captura do grupo: na doutrina, o Yaldabaoth as mantém presas. Esse é o único vínculo de captor da escada. Nesta proposta ele aparece só como presença (ponta P15). Não há mecânica de captura.
 - **Patch-Zero.** Não aparece aqui. Sua relação com o Yaldabaoth está em `demiurgo.md`, seção 10.
+- **Quando o mundo quase acabou.** Na história que o Seu Bertoldo conta (`arcontes.md` §6.4), os seres do alto saíram para pôr as coisas no lugar, enquanto os arcontes saíram irritados; isso diz de onde saíram os seres, e não de onde veio o mundo, que segue sem resposta. Detalhe do quase fim na área cifrada.
 
 ---
 

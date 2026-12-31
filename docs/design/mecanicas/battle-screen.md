@@ -205,6 +205,8 @@ Regra de jogo em [`combat.md`](combat.md) §12 e §13.2 (`docs/decisoes-do-lider
 - **Mira refeita:** quando o jogador usa firewall, provocação ou Gambito depois de ver a intenção, o inimigo refaz a escolha na hora e o ícone passa a mostrar o novo alvo, no mesmo instante, para o jogador ver a consequência do que fez (feedback imediato).
 - **Examinar não muda nada:** Scan e Gambito-Prever nunca mudam o ícone de alvo nem de ação; só acrescentam a camada paga.
 - **Patch-Zero:** as duas camadas mostram o ícone de ruído (decisão 5 do §1), nunca um alvo falso.
+- **Cópia do Ailoaeus (decisão do líder de 30/12/2026):** a cópia falsa de um membro da party não tem barra de vida, de propósito, e o alvo mostrado segue sendo o real (`docs/narrative/deep/antagonists/arcontes.md` §9.3).
+- **Os seis arcontes:** no primeiro encontro, o nome na tela vem junto do texto antigo de onde ele saiu (`arcontes.md` §9.2); a linha é por escrever com o líder.
 - **Pendências do líder:** a forma do "dano aproximado" (faixa ou ordem de grandeza); como a sequência inteira do inimigo de várias ações aparece sem mentir, enquanto a contradição registrada em `combat.md` §13.1 não se acerta.
 
 ## 3.7 Luta final com cinco atores na party (decisão do líder de 07/12/2026)

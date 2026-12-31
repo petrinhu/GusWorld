@@ -1,20 +1,20 @@
 # Arcontes: três tradições, um mundo
 
-> **Status:** PROPOSTA, em parte decidida. O líder decidiu em 30/12/2026, por `AskUserQuestion`, as pontas P19, P23, P24, P25, P26, P27 e P28 (a P21, de Caim e Abel, já vinha decidida de 24/12/2026, salvo a contagem do par): seis inimigos aprovados; sete lugares aprovados, com os rostos conferidos em edição crítica antes do desenho; mesmo nome com a tradição dita no Bestiário; força Elite, abaixo do Demiurgo; os seis falam uma frase curta cada ao aparecer e têm um som próprio com legenda; Leviatã e Behemoth como as bordas do mundo; e os dez nomes da lista das doze ganham lugar e tarefa. **Falta:** as pontas P20 e P22, que não foram levadas ao líder; a exceção de contagem do par Caim e Abel, que segue como leitura da equipe; o texto das seis frases e das seis legendas dos sons, por aprovar; e a proposta de lugar e tarefa dos dez nomes, em preparo por outro agente. As decisões estão em `docs/decisoes-do-lider.md`, sexta leva de 30/12/2026.
+> **Status:** PROPOSTA, em parte decidida. O líder decidiu em 30/12/2026, por `AskUserQuestion`, as pontas P19, P23, P24, P25, P26, P27 e P28, e a P21 (Caim e Abel) está ratificada, com a contagem do par: seis inimigos aprovados; sete lugares aprovados, com os rostos conferidos em edição crítica antes do desenho; mesmo nome com a tradição dita no Bestiário; força Elite, abaixo do Demiurgo; as seis frases e os seis sons aprovados (§9.1); Leviatã e Behemoth como as bordas do mundo; os dez nomes da lista das doze com lugar e tarefa só pelo gesto e pela brasa (§5.5); um par que aparece junto conta como um encaixe; a origem dos seres contada pelo Seu Bertoldo (§6.4); e um cartão grande para cada um dos que não lutam (§5.6). **Falta:** as pontas P20 e P22, que não foram levadas ao líder; o texto dos cartões e a cena do Seu Bertoldo na Praça, por escrever e por aprovar; a conferência dos sete rostos em livro de estudo; o texto e o desenho antigo das bordas do mundo; e as perguntas da seção 13 sobre a conta dos cartões. As decisões estão em `docs/decisoes-do-lider.md`, sexta e oitava levas de 30/12/2026.
 > **Data:** 11/10/2026.
 > **Origem:** decisão do líder de 11/10/2026, verbatim: *"acrescente os outros arcontes além de yaldabaoth (demiurgo)"*. A lista que ele mandou: *"behemoth, horaeus, ailoaeus, astaphaeus, adonai, sabaoth, iao, ialdabaoth, leviathan"*. Três escolhas por `AskUserQuestion`: **"quero tudo"** (entram os sete do Apócrifo de João e as doze autoridades); os nomeados **vivem no mundo por conta própria**, e a magia do Yaldabaoth invoca servos anônimos que não são estes; os rostos entram como **descrição escrita**, e a arte fica inteiramente com o líder.
 > **Companheiros:** `docs/narrative/deep/antagonists/demiurgo.md` (Yaldabaoth) e `docs/narrative/deep/antagonists/pleroma-setiano.md` (os seres acima dele). Este arquivo não redefine nenhum dos dois. Usa como base de geografia `docs/design/mundo-topologia.md` §2.
 > **Camada de rigor:** N4 (documento).
-> **Leis que governam este texto:** GW-02 (sem arte nem pipeline visual: os rostos são descrição de forma), GW-13 (canon desatualizado bloqueia), GW-14 (nada declarado morto por agente), GW-16 (sem homenagem a pessoa real), GW-29 (cortes; C-15 manda orçar conteúdo por área), GW-33 (atomização: o documento agrega porque a ordem de leitura é o próprio conteúdo), L-34, GW-38 (nenhum arconte resolve enigma pelo jogador). Do GODS_LAWS global, L-76 (falas em intent, nunca prosa final) e L-22 (pesquisa antes do planejamento).
+> **Leis que governam este texto:** GW-02 (sem arte nem pipeline visual: os rostos são descrição de forma), GW-13 (canon desatualizado bloqueia), GW-14 (nada declarado morto por agente), GW-16 (sem homenagem a pessoa real), GW-29 (cortes; C-15 manda orçar conteúdo por área), GW-33 (atomização: o documento agrega porque a ordem de leitura é o próprio conteúdo), L-34, GW-38 (nenhum arconte resolve enigma pelo jogador), GW-37 (a fala aprovada não se mexe), GW-41 (cada coisa de lore tem um momento no jogo), GW-42 (a área cifrada se lê junto), GW-43 e GW-44 (roteiro da cena antes da fala; gesto escrito entre parênteses). Do GODS_LAWS global, L-76 (falas em intent, nunca prosa final) e L-22 (pesquisa antes do planejamento).
 > **Tema proposto:** Fronteira. Segue sem confirmação do líder: a ponta P19, que este texto citava, tratou só dos homônimos.
 
 ---
 
 ## 1. Tese, e por que um arquivo só
 
-Os nomes desta lista não vêm de uma tradição só. Vêm de três corpos de texto distintos (seção 2), com sobreposição de nomes entre eles. Essa sobreposição é **fato histórico**, e este documento a registra como tal, sem escolher uma tradição como a certa.
+Os nomes desta lista não vêm de um catálogo só. Vêm de três (seção 2): a lista ofita de Orígenes e duas listas do mesmo livro, o Apócrifo de João, a dos sete com rosto e a das doze autoridades. Os nomes se repetem entre os catálogos. Essa sobreposição é **fato histórico**, e este documento a registra como tal, sem escolher um catálogo como o certo.
 
-Três tradições num documento só, porque a sobreposição entre elas é o próprio conteúdo: quem lê precisa ver os nomes repetidos lado a lado para entender por que eles não são um ser só. Cada tradição é um bloco com fronteira própria (seções 3, 4 e 5), e pode sair sozinha sem tocar as outras. A ordem da escada planetária (seção 3) é o próprio conteúdo, por isso fica em um bloco só (GW-33).
+Três catálogos num documento só, porque a sobreposição entre eles é o próprio conteúdo: quem lê precisa ver os nomes repetidos lado a lado para entender por que eles não são um ser só. Cada catálogo é um bloco com fronteira própria (seções 3, 4 e 5), e pode sair sozinho sem tocar os outros. A ordem da escada planetária (seção 3) é o próprio conteúdo, por isso fica em um bloco só (GW-33).
 
 ---
 
@@ -23,10 +23,10 @@ Três tradições num documento só, porque a sobreposição entre elas é o pr�
 | Tradição | Fonte de origem | O que contém | Seção |
 |---|---|---|---|
 | **C. Ofita** | Orígenes, *Contra Celsum* VI (a conferir na edição) | a lista que o líder mandou: sete arcontes e duas feras-fronteira | 3 |
-| **A. Setiana, os sete com rosto** | Apócrifo de João, passagem dos sete arcontes com forma animal (a conferir) | sete seres, cada um com forma de animal ou de fogo | 4 |
-| **B. Setiana, as doze autoridades** | Apócrifo de João, passagem separada das doze (a conferir) | doze nomes, sem forma descrita | 5 |
+| **A. Setiana, os sete com rosto** | Apócrifo de João, passagem dos sete arcontes com forma animal (tradução de Wisse conferida; falta livro de estudo) | sete seres, cada um com forma de animal ou de fogo | 4 |
+| **B. Setiana, as doze autoridades** | Apócrifo de João, passagem separada das doze, no mesmo livro (tradução de Wisse conferida) | doze nomes, sem forma descrita | 5 |
 
-**Regra de convivência.** Cada tradição tem IDs próprios: `OF-` para a ofita, `SE-` para os sete com rosto, `DZ-` para as doze. Nome igual em tradições diferentes gera **duas entradas**, nunca uma fusão. Dizer que dois nomes coincidem é fato sobre o texto, não prova que se trata do mesmo ser. Em jogo, a colisão de nome se resolve assim, por decisão do líder de 30/12/2026 (ponta P19): o jogador vê o mesmo nome, e o Bestiário diz de que texto veio. Nenhuma das entradas é apagada.
+**Regra de convivência.** Cada tradição tem IDs próprios: `OF-` para a ofita, `SE-` para os sete com rosto, `DZ-` para as doze. Nome igual em tradições diferentes gera **duas entradas**, nunca uma fusão. Dizer que dois nomes coincidem é fato sobre o texto, não prova que se trata do mesmo ser. Em jogo, a colisão de nome se resolve assim, por decisão do líder de 30/12/2026 (ponta P19): o jogador vê o mesmo nome, e o Bestiário diz de que texto veio. Nenhuma das entradas é apagada. O texto de origem do nome aparece já no primeiro encontro, e não só no fim da ficha: para os seis que lutam, junto do nome (§9.2); para os que não lutam, no cartão grande (§5.6).
 
 **Ialdabaoth não é entrada nova.** Ele aparece nas três tradições como nome do demiurgo (ou como figura ligada a ele), e a entrada canônica é `demiurgo.md`. A grafia `Ialdabaoth` é a da lista ofita; a grafia `Yaldabaoth` é a do documento que o líder já fechou. Os dois são o mesmo, e a mudança é só de grafia por tradição.
 
@@ -39,22 +39,22 @@ A lista que o líder mandou é a da ofita, descrita por Orígenes e reconstruíd
 | ID | Nome (lista do líder) | Grafia atestada (a conferir) | Planeta (Welburn, a conferir) | Papel doutrinal | Lugar no jogo |
 |---|---|---|---|---|---|
 | OF-1 | Ialdabaoth | Yaldabaoth, Ialdabaoth | Saturno | primeiro da série; é o demiurgo | `demiurgo.md`, sem entrada nova |
-| OF-2 | Iao | Iao, Yao | Júpiter | arconte da série (função a conferir) | combate, Periferia (seção 8) |
-| OF-3 | Sabaoth | Sabaoth | Marte | arconte da série (função a conferir) | combate, Montadora Confluência |
-| OF-4 | Adonai | Adonaios, Adonai | Sol | arconte da série (função a conferir) | combate, Dutos Infernais |
-| OF-5 | Astaphaeus | Astaphaios, Astaphaeus | Vênus | arconte da série (função a conferir) | combate, Orla Recursiva |
-| OF-6 | Ailoaeus | Ailoaios, Ailoaeus | Mercúrio | arconte da série (função a conferir) | combate, Setor Mirage |
-| OF-7 | Horaeus | Horaios, Horaeus | Lua | arconte da série (função a conferir) | combate, Zona do Silêncio |
-| FR-1 | Leviatã | Leviatã | não é planeta | **limite externo**: o círculo chamado Leviatã envolve os sete (Orígenes, a conferir) | moldura do mundo (seção 8.2) |
-| FR-2 | Behemoth | Behemoth | não é planeta | **limite interno**: a conferir (ver seção 3.1) | moldura do mundo (seção 8.2) |
+| OF-2 | Iao | Iao, Yao | Júpiter | aquele que brilha de noite (Orígenes) | combate, Periferia (seção 8) |
+| OF-3 | Sabaoth | Sabaoth | Marte | defensor da lei das criaturas dele (Orígenes) | combate, Montadora Confluência |
+| OF-4 | Adonai | Adonaios, Adonai | Sol | nada dito em Orígenes | combate, Dutos Infernais |
+| OF-5 | Astaphaeus | Astaphaios, Astaphaeus | Vênus | guarda a terceira porta; princípio da água (Orígenes) | combate, Orla Recursiva |
+| OF-6 | Ailoaeus | Ailoaios, Ailoaeus | Mercúrio | guarda a porta do símbolo da mãe (Orígenes) | combate, Setor Mirage |
+| OF-7 | Horaeus | Horaios, Horaeus | Lua | saltou a muralha de fogo; guarda a primeira porta (Orígenes) | combate, Zona do Silêncio |
+| FR-1 | Leviatã | Leviatã | não é planeta | **limite externo**: o círculo chamado Leviatã une os outros dez (Orígenes, VI, 25) | moldura do mundo (seção 8.2) |
+| FR-2 | Behemoth | Behemoth | não é planeta | **limite interno**: fica abaixo do círculo mais baixo (Orígenes, VI, 25) | moldura do mundo (seção 8.2) |
 
-**Atribuição de papel à ofita:** a fonte consultada não descreve a função de cada um dos seis, só a ordem e o planeta. Por isso o "papel" da tabela acima é só posição na série. Nenhuma função de mecânica nasce daqui: a função de jogo de cada um vem da seção 9, e é desenho deste documento, não doutrina.
+**Atribuição de papel à ofita:** Orígenes descreve a função de cinco dos seis (Iao, Sabaoth, Astaphaeus, Ailoaeus e Horaeus, pelas portas que a alma atravessa); só do Adonai o texto não diz nada. A função de jogo de cada um vem da seção 9, e é desenho deste documento, não doutrina. A correspondência planetária da tabela segue sendo leitura de Welburn.
 
 ### 3.1 A estrutura espacial
 
-- **Leviatã envolve os sete.** É o círculo externo, de acordo com Orígenes (a conferir).
+- **Leviatã une os outros dez círculos.** É o círculo que fecha o conjunto, de acordo com Orígenes (VI, 25).
 - **Os sete ficam dentro.** Uma leitura de estudo australiano coloca os círculos arcônticos entre Behemoth e Leviatã. Então Leviatã e Behemoth são os dois limites, e os sete ficam entre eles.
-- **Behemoth tem papel não confirmado.** O líder o incluiu, e a única referência que temos o situa entre os sete e Leviatã. Por isso aparece como **limite interno, a conferir**. Nenhuma fonte consultada confirma o papel dele no diagrama. Fica assim até a edição crítica.
+- **Behemoth fica abaixo do círculo mais baixo.** Orígenes (VI, 25) o põe ali. É o limite interno do conjunto.
 
 ### 3.2 Divergências declaradas (não resolvidas)
 
@@ -90,20 +90,20 @@ Doze nomes, em passagem separada da dos sete. Uma fonte diz que são doze ao tod
 
 | ID | Nome | Mesmo nome em outra tradição | Lugar no jogo |
 |---|---|---|---|
-| DZ-1 | Athoth | mesmo nome que SE-1 (tradição A) | lore; o jogo tem a presença SE-1 |
-| DZ-2 | Harmas | sem par | lore |
-| DZ-3 | Kalila-Oumbri | sem par | lore |
-| DZ-4 | Yabel | grafia próxima de DZ-9 (Yobel); duas entradas, a conferir | lore |
-| DZ-5 | Adonaios | mesmo nome que OF-4 (Adonai, tradição C) | lore; o jogo tem o combate OF-4 |
+| DZ-1 | Athoth | mesmo nome que SE-1 (tradição A); no jogo é um Athoth só | presença, Selve Sombria, com a ovelha (seção 5.5) |
+| DZ-2 | Harmas | sem par | presença suave, Periferia (seção 5.5) |
+| DZ-3 | Kalila-Oumbri | sem par | presença suave, Selve Sombria (seção 5.5) |
+| DZ-4 | Yabel | grafia próxima de DZ-9 (Yobel); duas entradas, a conferir | presença suave, Selve Profunda, junto de Yobel, um encaixe (seção 5.5) |
+| DZ-5 | Adonaios | mesmo nome que OF-4 (Adonai, tradição C); o texto também o chama de Sabaoth | presença suave, Núcleo Metropolitano (seção 5.5); outro ser que o combate OF-4 |
 | DZ-6 | Caim | sem par | presença, Distritos Inferiores, sem combate e sem fala (decisão do líder, seção 5) |
 | DZ-7 | Abel | sem par | presença, Distritos Inferiores, sem combate e sem fala (decisão do líder, seção 5) |
-| DZ-8 | Abrisene | sem par | lore |
-| DZ-9 | Yobel | grafia próxima de DZ-4 (Yabel); duas entradas, a conferir | lore |
-| DZ-10 | Armoupiéel | sem par | lore |
-| DZ-11 | Melcheir-Adonein | raiz Adonein, próxima de Adonai, a conferir | lore |
-| DZ-12 | Belias | sem par | lore |
+| DZ-8 | Abrisene | sem par | presença suave, Setor Mirage (seção 5.5) |
+| DZ-9 | Yobel | grafia próxima de DZ-4 (Yabel); duas entradas, a conferir | presença suave, Selve Profunda, junto de Yabel, um encaixe (seção 5.5) |
+| DZ-10 | Armoupiéel | sem par | presença suave, Zona do Silêncio (seção 5.5) |
+| DZ-11 | Melcheir-Adonein | raiz Adonein, próxima de Adonai, a conferir | presença suave, Montadora Confluência (seção 5.5) |
+| DZ-12 | Belias | sem par | presença suave, Ferrovelhos (seção 5.5) |
 
-**Os dez nomes deixam de ser só lore (decisão do líder, 30/12/2026, ponta P26).** A coluna "Lugar no jogo" da tabela acima guarda o que a proposta de 11/10/2026 dizia ("lore"), e a decisão a substitui para os dez nomes das doze que não são Caim nem Abel: Athoth, Harmas, Kalila-Oumbri, Yabel, Adonaios, Abrisene, Yobel, Armoupiéel, Melcheir-Adonein e Belias. Cada um ganha lugar e tarefa no jogo, e o líder pediu que sejam "bem suaves". A proposta de lugar e tarefa está em preparo por outro agente e não entra neste documento antes de o líder aprová-la. As fontes consultadas nomeiam as doze e não descrevem a função de cada uma, e continuam sem descrever: a tarefa de jogo é desenho, não doutrina (seção 12). Athoth e Adonaios já têm também a presença SE-1 e o combate OF-4 (mesmo nome, outra tradição); como isso se encaixa fica para a proposta em preparo.
+**Os dez nomes ganham lugar e tarefa (decisão do líder, 30/12/2026, ponta P26, e "Opcao um", 21:10).** Valem para os dez nomes das doze que não são Caim nem Abel: Athoth, Harmas, Kalila-Oumbri, Yabel, Adonaios, Abrisene, Yobel, Armoupiéel, Melcheir-Adonein e Belias. Cada um é "bem suave", visto só pelo gesto e pela brasa (seção 5.5). Os textos antigos nomeiam as doze, e dizem algo da função de quatro dos dez: Athoth (o que ceifa; um Athoth tem rosto de ovelha), Harmas (o olho da inveja; no Evangelho dos Egípcios, o olho do fogo), Adonaios (também chamado Sabaoth; o nome parece vir do hebraico "meu senhor") e Belias (sobre a profundeza do Hades). Dos outros seis, só há o nome. Sete das doze mandam nos céus e cinco no abismo, sem dizer quem é quem. A tarefa de jogo é desenho, não doutrina (seção 12).
 
 **Caim e Abel: decisões do líder de 24/12/2026** (`docs/decisoes-do-lider.md`, entradas de 24/12/2026 às 15:52 e às 16:22; a morte do Dante sem discurso, entrada de 25/12/2026 às 08:01). A história de origem entra com a morte, contada sem discurso, como a do Dante.
 
@@ -166,6 +166,48 @@ No bairro em que a sucata some de um dia para o outro, ninguém tira nada da ban
 - **Classificação:** a partir de 16 anos, sem ferida à mostra, pouco sangue, e o corpo não aparece depois da cena. No modo protegido, a cena tem versão suave: a imagem volta direto para Caim, sozinho, e para a lâmpada apagada do irmão (proposta; `docs/design/mecanicas/trava-dos-pais.md` §5, cena 2).
 - **Bestiário:** se Caim e Abel tiverem entrada no Bestiário (ponta P19), o texto é da voz do Gus e fica fora deste documento; ele não pode desmentir a morte.
 
+### 5.5 Os dez seres suaves: lugar, tarefa e gesto
+
+Decisão do líder, 30/12/2026, 21:10: "Opcao um" (as dez tarefas valem, vistos só pelo gesto e pela brasa). A tarefa, o cenário e o gesto são desenho deste documento, não doutrina; o que os textos antigos dizem de cada um está na seção 5.
+
+**Como valem, em regra para os dez:**
+
+- Não lutam, não falam e não respondem ao botão de ação. Terminam o que faziam e somem quando o grupo chega perto, sem susto, e ninguém do grupo comenta.
+- Aparecem na primeira visita à área (Ato 2); o Adonaios, no Ato 1, depois da missão de abertura. Mais tarde voltam de vez em quando ao mesmo lugar. No modo protegido nada muda.
+- Nenhum vira masmorra nem abre passagem. Na cidade, ficam na rua, à vista. Ficam longe de enigma, de lugar secreto, da porta de Mestre e do lugar que muda de sentido de cada área; o ponto exato é do level designer, que relê a área cifrada antes de escolher o ponto na Orla Recursiva, no Setor Mirage e na Montadora Confluência.
+- **No mapa, só a brasa:** uma brasa pequena, que esquenta e não clareia nada em volta, é o sinal comum dos dez. O corpo quase não se vê: o que aparece é o gesto. Quem tem corpo é o Athoth, a ovelha já aprovada. O desenho grande e parado de cada um fica no cartão (seção 5.6).
+- O som é de clima, sem voz, com legenda para quem liga "descrever sons" (`pillars.md`, Acessibilidade).
+- Cenário (clareira, oficina, fila de loja, fileira de carros, tambor de óleo) é desenho nosso e não pede nome novo em `PLACES.md`; o córrego, os jardins cuidados e os artistas do Beco dos Vestígios já existem no texto do jogo.
+- **Um par que aparece junto conta como um encaixe** (decisão do líder, 21:10, "Um par que aparece junto conta como um (Recomendado)"): Yabel com Yobel, como Caim com Abel. O Athoth é um só, o da Selve Sombria.
+- **Frase-guarda (GW-38):** nenhum deles resolve enigma nem dá pista. Qualquer solução em que o jogo aponte a resposta contradiz esta decisão.
+- **Como testar se ficou suave (a testar):** de 13 pessoas, 8 reparam em pelo menos um sem ninguém avisar, nenhuma se assusta e nenhuma tenta usá-lo como pista.
+
+| Ser | Onde e quando | Tarefa | O que se vê | Som (legenda) |
+|---|---|---|---|---|
+| Athoth (SE-1, DZ-1) | Selve Sombria, clareira de capim alto vista da trilha, Ato 2 | corta o capim em fileiras arrumadas e não come nada | o capim deita em fileiras; no fim de uma, a ovelha levanta a cabeça, olha e some, e o capim ainda balança; as fileiras nunca formam seta nem caminho | [capim sendo cortado, sem pressa] |
+| Harmas (DZ-2) | Periferia, oficina aberta para a rua, longe da Oficina Alencar e da Rua dos Tornos, de dia, Ato 2 | espia, com inveja, o conserto dos outros | o soldador para, e uma fagulha fica no ar, virada para a peça pronta; quando alguém olha, ela apaga, disfarçando | [chiado de solda, sem ninguém soldando] |
+| Kalila-Oumbri (DZ-3) | Selve Sombria, beira da trilha, longe das placas e do Pântano de Markov, Ato 2 | remenda asa rasgada de libélula | uma libélula parada com a asa rasgada; um fio fecha o rasgo, e ela levanta voo com o remendo à mostra | [asas de inseto batendo, firmes de novo] |
+| Yabel e Yobel (DZ-4, DZ-9) | Selve Profunda, córrego acima do vilarejo e fora dele, longe dos marcos das trilhas antigas, Ato 2 | cada um enche a cuia do seu lado e despeja no lado do outro | duas brasas, uma em cada margem, e duas cuias que enchem e esvaziam; a água é a mesma, e nenhum dos dois repara | [duas cuias de água despejadas, uma de cada lado] |
+| Adonaios (DZ-5) | Núcleo Metropolitano, fila de uma loja comum, de dia; o primeiro dos dez, no Ato 1, depois da missão de abertura | guarda o lugar de quem saiu da fila | um vão na fila, com uma brasa no meio; a fila anda, e o vão anda junto; a pessoa volta, a brasa apaga, e ninguém reclama | [passos da fila, e um deles sem dono] |
+| Abrisene (DZ-8) | Setor Mirage, canto do Beco dos Vestígios, longe da vitrine do espelho rachado, do antiquário e do mural, Ato 2 | é a plateia do artista que ninguém para pra ver | na frente do artista, uma almofada vazia afunda, como se alguém tivesse sentado; no fim, uma pessoa só bate palma | [uma pessoa só batendo palma, baixinho] |
+| Armoupiéel (DZ-10) | Zona do Silêncio, jardim de uma rua de moradores, longe da Praça Sem Eco e das antenas, Ato 2 | rega canteiro que já está molhado | de longe, um regador inclinado, e a água cai sem som; de perto, o barulho aparece por um instante, e o regador já está no chão, pingando | [água caindo na terra, só de bem perto] |
+| Melcheir-Adonein (DZ-11) | Montadora Confluência, fileira de carros prontos, longe da linha dos robôs, Ato 2, na busca da última carta | experimenta cada carro novo como se fosse trono | um carro parado afunda um palmo e sobe de novo; logo é a vez do carro do lado | [carro flutuante afundando um palmo e subindo de novo] |
+| Belias (DZ-12) | Ferrovelhos, tambor de óleo vazio em pé na sucata, longe do reduto do Dante e do labirinto, Ato 2 | manda no fundo do tambor e confere a fundura com um parafuso | um parafuso sobe até a boca do tambor e cai; o barulho demora demais para um tambor daquele tamanho; depois, lá dentro só se vê o fundo, com um parafuso | [um parafuso cai, e só bate no fundo bem depois] |
+
+O Adonaios também é chamado de Sabaoth no texto antigo, o que seria o terceiro Sabaoth do jogo (junto do dragão SE-5 e do que luta, OF-3). Na tela vale só "Adonaios"; o apelido fica para o Bestiário.
+
+### 5.6 Como o jogador fica sabendo quem são: o cartão grande
+
+Decisões do líder, 30/12/2026, 21:16 e 21:18. O jogador quase não conhece gnose, e a brasa e o gesto sozinhos não dizem o nome. A resposta tem de ser "evidente e gritante, didática" ("QUase ninguém conhece gnose, tem que ser melhor que isso, algo evidente e gritante, didático"):
+
+- **Um cartão grande para cada um dos que não lutam** (os sete de rosto e os dez nomes): "Sim, um cartão grande para cada um (Recomendado)", pelo mesmo caminho para todos ("Sim, o mesmo caminho para os dezessete (Recomendado)").
+- **Forma:** quando o grupo chega perto, o jogo para por um instante e um cartão grande ocupa a tela: desenho grande e parado, o nome, o gesto entre parênteses (GW-44) e uma explicação simples. "Só a brasa no mapa; o desenho grande fica no cartão (Recomendado)": a imagem do cartão é parada.
+- **Explicação de arconte:** inteira no primeiro cartão; curta nos seguintes. Nenhum cartão dá idade nem data ao texto antigo.
+- **Depois do cartão,** o ser entra no Bestiário com a página completa. Os que não lutam ficam fora da conta das 144 espécies, que é de inimigos, e não disparam `BestiaryEntryDocumented` (`docs/narrative/diary/entries-fichas-bestiary.md` §5).
+- **Quando o jogador aprende o que é gnose:** o Seu Bertoldo conta na Praça, "como história para criança" (seção 6.4), antes do primeiro cartão.
+- **Frase-guarda (GW-38):** o cartão não aponta enigma, passagem nem lugar secreto.
+- **Por escrever, com o líder:** o texto de cada cartão (nenhum foi escrito aqui) e a cena do Seu Bertoldo, com o roteiro da cena antes das falas (GW-43), os gestos entre parênteses (GW-44) e a aprovação linha a linha (GW-37). O texto final passa pelo líder.
+
 ---
 
 ## 6. Como os nomeados vivem no mundo
@@ -189,7 +231,17 @@ O que o Yaldabaoth invoca em combate, como magia, são **servos anônimos e desc
 
 Cada nomeado consome conteúdo da área onde vive (GW-29, corte C-15: orçamento de conteúdo por área); os de combate consomem também 1 encontro da linha da área no D66; o limite de 2 encaixes é regra de desenho deste documento, sem coluna no D66. A seção 8 respeita esse limite. A Catedrais Neo-Sylvania, por exemplo, tem o Yaldabaoth (que já vaga lá por `demiurgo.md` §4) e um segundo nomeado (SE-6). A área faraday fica sem nomeado, por desenho (seção 8).
 
-**Exceção de contagem para o par de irmãos.** Caim e Abel são dois seres, mas um único conjunto de ambiente (seção 8.1). O limite conta **encaixes de ambiente**, e o par ocupa um. Em Distritos Inferiores ficam então dois encaixes: o par de irmãos e SE-3. Esta exceção é de desenho e vai à ratificação do líder junto com a seção 8.1. Em 30/12/2026 o líder aprovou os sete lugares dos arcontes de presença, e Astaphaios em Distritos Inferiores é um deles, mas a pergunta não tratou do par de irmãos em palavras. A exceção de contagem segue, por isso, como leitura da equipe.
+**Um par que aparece junto conta como um encaixe (P21 ratificada).** Caim e Abel são dois seres, mas um único conjunto de ambiente (seção 8.1). O limite conta **encaixes de ambiente**, e o par ocupa um. Em Distritos Inferiores ficam então dois encaixes: o par de irmãos e SE-3. Em 30/12/2026, 21:10, o líder decidiu: "Um par que aparece junto conta como um (Recomendado)". A regra vale também para Yabel e Yobel (seção 5.5), que ocupam um encaixe na Selve Profunda.
+
+### 6.4 De onde vieram: a história que o Seu Bertoldo ouviu
+
+Decisões do líder, 30/12/2026, 21:10 e 21:16. A pergunta dele ("qual a origem deles e dos outros seres gnósticos?") ganha esta resposta, aberta de propósito:
+
+- **Já existiam, quietos, e saíram quando o mundo quase acabou.** Os textos antigos que falam deles são anteriores a esse quase fim. Qual foi o quase fim tem detalhe na área cifrada (GW-42), e nada dele entra neste arquivo.
+- **Cada grupo reagiu do seu jeito** ("Cada grupo reagiu do seu jeito (Recomendado)"): os arcontes, irritados; os do alto (os seres de `pleroma-setiano.md`, como a Barbelo), para pôr as coisas no lugar, sem maldade (`barbelo.md` §1).
+- **Quem conta é o Seu Bertoldo, como história que ouviu** ("O Seu Bertoldo, como história que ele ouviu (Recomendado)"). O jogo não confirma nem nega: nem o narrador, nem o Diário, nem o Bestiário, nem os cartões afirmam a origem.
+- **Não é a origem do mundo.** A história diz de onde saíram os seres, e não de onde veio o mundo. A origem do mundo continua sem resposta (`demiurgo.md` §1).
+- **Momento (GW-41):** a Praça, na mesma cena em que o Seu Bertoldo explica o que é gnose como história para criança (seção 5.6), com o aviso de que os arcontes são ladrões de nomes (`arco-principal.md`, camada gnóstica). O ponto exato do Ato 1 e a forma da cena estão por decidir, e as falas passam pelo líder (GW-37, GW-43, GW-44).
 
 ---
 
@@ -199,7 +251,7 @@ Cada nomeado consome conteúdo da área onde vive (GW-29, corte C-15: orçamento
 |---|---|---|---|
 | **Combate nomeado** | 6, aprovados em 30/12/2026 | OF-2 a OF-7 | inimigo em área, com intent de combate (seção 9), uma frase curta ao aparecer e um som próprio com legenda |
 | **Presença nomeada** | 9, os sete lugares aprovados em 30/12/2026 | SE-1 a SE-7, DZ-6 (Caim) e DZ-7 (Abel) | sem combate, sem fala; sinal de ambiente (seção 8); Caim e Abel têm também uma cena curta e muda (seção 5.1) |
-| **Os dez nomes das doze** | 10, com lugar e tarefa por decisão de 30/12/2026 | DZ-1 a DZ-5 e DZ-8 a DZ-12 | lugar e tarefa "bem suaves", em proposta por outro agente (seção 5); DZ-1 e DZ-5 remetem ao que o jogo já tem |
+| **Os dez nomes das doze** | 10, com lugar e tarefa por decisão de 30/12/2026 | DZ-1 a DZ-5 e DZ-8 a DZ-12 | presença suave, só pela brasa e pelo gesto, sem combate e sem fala (seção 5.5); DZ-1 é o mesmo Athoth de SE-1; Yabel e Yobel ocupam um encaixe; cartão grande no primeiro encontro (seção 5.6) |
 | **Moldura** | 2 | FR-1 e FR-2 | não são entidade nem inimigo: as bordas do mundo, num texto e num desenho antigo (seção 8.2) |
 
 **Por que os seis da ofita são os inimigos:**
@@ -209,7 +261,9 @@ Cada nomeado consome conteúdo da área onde vive (GW-29, corte C-15: orçamento
 
 **Por que os sete setianos são presença:** os rostos são descrição de forma, sem mecânica doutrinal definida. Viram sinal de ambiente, o que é mais barato em orçamento e não exige função que as fontes não confirmam.
 
-**Os dez restantes das doze:** a proposta de 11/10/2026 os deixava como lore, por falta de função confirmada nas fontes (seção 5). Em 30/12/2026 o líder decidiu que cada um ganha lugar e tarefa, "bem suaves". Caim e Abel saem dessa conta por decisão anterior do líder, e entram como presença conjunta.
+**Os dez restantes das doze:** em 30/12/2026 o líder decidiu que cada um ganha lugar e tarefa, "bem suaves" (seção 5.5). Caim e Abel saem dessa conta por decisão anterior do líder, e entram como presença conjunta.
+
+**Fora da conta das 144 espécies:** os que não lutam (os sete de rosto, os dez nomes, Caim e Abel) não são inimigos e não entram na conta de 144 espécies do Bestiário.
 
 **Relação com o Yaldabaoth:** ele continua sendo o mini-boss de `demiurgo.md` §6. Os seis da ofita ficam abaixo dele na escada doutrinal. Decisão do líder de 30/12/2026 (ponta P28): os seis são Elite, abaixo do Yaldabaoth. HP, AP e dano de cada um seguem com o `lead-game-designer`, por `docs/design/mecanicas/combat.md` §13, e não entram aqui com número.
 
@@ -224,20 +278,20 @@ Os tiers são os de `docs/design/mundo-topologia.md` §2 (tabela, linhas 19 a 26
 | Área | Tier (`mundo-topologia.md` §2) | Nomeados | Razão de desenho (encaixe de desenho, não doutrina) |
 |---|---|---|---|
 | Distritos Inferiores | 1 | SE-3 (presença), DZ-6 Caim e DZ-7 Abel (presença conjunta, um encaixe de ambiente) | rua suja e carniça: o rosto de hiena lê-se no próprio lugar. A bancada dos irmãos fica no fundo de um beco da metade sul: dois postos e, atrás do portão, um terreno baldio. Na primeira vez que o jogador para diante dela, depois da primeira missão, uma cena curta e muda, pulável, conta a morte de Abel; depois da cena, a presença dos dois é só pelos postos, o de Caim em uso e o de Abel parado (seção 5). Sem fala e sem combate |
-| Núcleo Metropolitano | 1 | SE-5 (presença) | cidade vertical e corporativa: a figura de poder do dragão |
+| Núcleo Metropolitano | 1 | SE-5 (presença), DZ-5 Adonaios (presença suave) | cidade vertical e corporativa: a figura de poder do dragão, e a fila onde alguém guarda o lugar dos outros |
 | Dutos Infernais | 2 | OF-4 Adonai (combate), SE-7 (presença) | calor, energia e brilho: o Sol e o fogo ficam no subterrâneo industrial |
-| Setor Mirage | 2 | OF-6 Ailoaios (combate) | comunicação e engano: o mensageiro e a ilusão do Festival |
-| Periferia | 2 | OF-2 Iao (combate) | autoridade sobre a rua. Não tem relação com os portões das Sete Pontes (`mundo-topologia.md` §4, nota) |
-| Ferrovelhos | 2 | SE-2 Eloaiou (presença) | carga e sucata: o asno do trabalho pesado |
-| Zona do Silêncio | 3 | OF-7 Horaios (combate) | luz refletida e silêncio: a Lua no distrito morto |
-| Orla Recursiva | 3 | OF-5 Astaphaeus (combate) | atração e flora fractal, na dobradiça entre cidade e Selve |
-| Selve Sombria | 4 | SE-1 Athoth (presença) | fauna: o rosto de ovelha |
+| Setor Mirage | 2 | OF-6 Ailoaios (combate), DZ-8 Abrisene (presença suave) | comunicação e engano: o mensageiro e a ilusão do Festival; a plateia do artista de rua |
+| Periferia | 2 | OF-2 Iao (combate), DZ-2 Harmas (presença suave) | autoridade sobre a rua; a inveja da oficina aberta. Não tem relação com os portões das Sete Pontes (`mundo-topologia.md` §4, nota) |
+| Ferrovelhos | 2 | SE-2 Eloaiou (presença), DZ-12 Belias (presença suave) | carga e sucata: o asno do trabalho pesado, e o tambor sem fundo à vista |
+| Zona do Silêncio | 3 | OF-7 Horaios (combate), DZ-10 Armoupiéel (presença suave) | luz refletida e silêncio: a Lua no distrito morto; o jardim cuidado de uma rua de moradores |
+| Orla Recursiva | 3 | OF-5 Astaphaeus (combate) | atração e flora fractal, na dobradiça entre cidade e Selve; sobra uma vaga |
+| Selve Sombria | 4 | SE-1 Athoth (presença, um só), DZ-3 Kalila-Oumbri (presença suave) | fauna: o rosto de ovelha na clareira; a libélula remendada |
 | Catedrais Neo-Sylvania | 4 | OF-1 Yaldabaoth (já vaga, `demiurgo.md` §4), SE-6 Adonin (presença) | liturgia repetida: o macaco que imita |
-| Montadora Confluência | 4 | OF-3 Sabaoth (combate) | ferro, fábrica e guerra: Marte |
-| Selve Profunda | 5 | SE-4 Yao (presença) | a serpente de sete cabeças. Convive com o ritual do Núcleo Kernbrot sem vínculo escrito (ponta P25) |
+| Montadora Confluência | 4 | OF-3 Sabaoth (combate), DZ-11 Melcheir-Adonein (presença suave) | ferro, fábrica e guerra: Marte; a fileira de carros prontos |
+| Selve Profunda | 5 | SE-4 Yao (presença), DZ-4 Yabel e DZ-9 Yobel (presença suave, um encaixe) | a serpente de sete cabeças. Convive com o ritual do Núcleo Kernbrot sem vínculo escrito (ponta P25); o córrego acima do vilarejo |
 | Área faraday | especial | nenhum | por desenho: presença aqui seria sinal de pista num enigma (GW-38) |
 
-**Conta por área:** nenhuma área passa de dois encaixes. Dutos Infernais, Catedrais Neo-Sylvania e Distritos Inferiores chegam a dois, sendo o de Distritos a exceção de contagem da seção 6.3.
+**Conta por área:** nenhuma área passa de dois encaixes. Todas chegam a dois, menos a Orla Recursiva (um) e a área faraday (zero, por regra). Os pares ocupam um encaixe (seção 6.3): Caim e Abel em Distritos Inferiores, Yabel e Yobel na Selve Profunda.
 
 **Sobre a Catedrais:** o Yaldabaoth já vaga pelas redondezas (`demiurgo.md` §4). Pelo limite de dois por área (seção 6.3), o segundo nomeado (SE-6) cabe, e não há terceiro.
 
@@ -247,7 +301,7 @@ Leviatã e Behemoth não são áreas, nem entidades, nem inimigos. São os **lim
 
 ---
 
-## 9. Intents de combate (stub, sem número; falas por aprovar)
+## 9. Intents de combate (stub, sem número) e as falas aprovadas
 
 Cada um dos seis tem **um intent próprio**, que não se repete. São stubs de desenho, para o `lead-game-designer` calibrar.
 
@@ -257,13 +311,61 @@ Cada um dos seis tem **um intent próprio**, que não se repete. São stubs de d
 | OF-3 | Sabaoth | [Investir: ataque direto no membro de maior dano recebido] | um membro |
 | OF-4 | Adonai | [Queimar: dano de área por turno] | a área |
 | OF-5 | Astaphaeus | [Atrair: puxar um membro para a área do ataque] | um membro |
-| OF-6 | Ailoaeus | [Falsear o alvo: atacar uma cópia do membro] | um membro |
+| OF-6 | Ailoaeus | [Falsear o alvo: faz surgir uma cópia falsa de um membro da party na luta] (cópia sem barra de vida, de propósito; seção 9.3) | um membro |
 | OF-7 | Horaeus | [Abafar: reduzir a eficácia de um membro] | um membro |
 
 **Restrições:**
 - Nenhum intent reordena a fila de iniciativa. Essa é a mecânica característica do Yaldabaoth (`demiurgo.md` §6), e não é repetida.
 - Nenhum intent toca portão, passagem ou engrenagem de enigma (GW-38). O intent de Iao não toca os portões das Sete Pontes, e o de Astaphaeus não puxa o jogador para fora da rota de nenhum puzzle.
-- Fala e som (decisão do líder de 30/12/2026, ponta P27, resposta "2+3. As falas tem a ver com os originais"): cada um dos seis diz **uma frase curta ao aparecer** e tem **um som próprio, com legenda que descreve o som**. O texto das seis frases e das seis legendas **ainda não foi aprovado** pelo líder e não entra neste documento; a redação segue a GW-37 e a GW-43 (roteiro da cena antes da fala), e este documento não escreve fala final (L-76). A frase não resolve enigma nem aponta caminho (GW-38).
+- Fala e som (decisão do líder de 30/12/2026, ponta P27, resposta "2+3. As falas tem a ver com os originais"): cada um dos seis diz **uma frase curta ao aparecer** e tem **um som próprio, com legenda que descreve o som**. O texto das seis frases e dos seis sons está aprovado pelo líder (30/12/2026, 21:10) e vem na seção 9.1. A frase não resolve enigma nem aponta caminho (GW-38).
+
+### 9.1 As seis frases, os seis sons e a cena de cada um
+
+Aprovação do líder, 30/12/2026, 21:10: "valem as seis frases e os seis sons". A fonte das frases é Orígenes, no *Contra Celso* (VI, 25 e 30 a 32), onde a alma sobe por uma série de portas e diz uma fala ao guardião de cada uma; as frases partem do que a alma diz a cada um.
+
+**Regras das seis:**
+
+- O som vem primeiro. A frase vem depois, **uma vez só, na primeira vez que ele aparece**; é texto na tela, porque o jogo não tem voz (corte C-04).
+- A legenda desses sons fica **sempre ligada**, porque o som avisa que vem inimigo. Cada som tem também uma coisa que se vê.
+- Nenhuma frase explica o truque da luta nem aponta caminho (GW-38), e nenhuma depende de trocadilho que só exista em português.
+- Iao, Sabaoth e Adonai usam nomes que, segundo Orígenes, saíram da Bíblia hebraica. Nenhum deles fala como se fosse Deus: são os ladrões de nomes de que o Seu Bertoldo avisa no começo do jogo.
+- Cenário e gestos são desenho deste documento; a forma visual é do líder (GW-02).
+- **Inglês: PROPOSTA.** O líder viu só o português. A coluna em inglês, palavra por palavra do rascunho, vai à aprovação dele junto do catálogo (GW-39); as legendas dos sons em inglês estão por traduzir.
+- **Gestos entre parênteses (GW-44):** as frases entram como o líder aprovou, sem gesto escrito. Se a cena pedir um gesto entre parênteses, é texto novo e passa pelo líder (GW-37).
+
+| Arconte | Frase (português, aprovada) | Inglês (proposta, não vista pelo líder) | Legenda do som |
+|---|---|---|---|
+| Iao, Periferia | "De noite quem brilha sou eu. Deu pra ver vocês lá da esquina." | "At night, I'm the one who shines. I could see you from the corner." | [zumbido de luz, sem lâmpada nenhuma por perto] |
+| Sabaoth, Montadora | "A lei daqui é minha. Alguém leu? ...Imaginei." | "The law here is mine. Did anyone read it? ...Thought so." | [carimbo batendo forte no papel] |
+| Adonai, Dutos | "Adonai quer dizer senhor. Gostei do nome e fiquei com ele." | "Adonai means lord. I liked the name, so I kept it." | [chama de fogão acendendo, só que grande demais] |
+| Astaphaeus, Orla Recursiva | "A água começou comigo. Pode devolver a que entrou na sua bota." | "Water started with me. Give back the part that got in your boot." | [passos molhados, sem ninguém à vista] |
+| Ailoaeus, Setor Mirage | "Minha mãe me esconde tudo. Nem me contou que vinham dois de você." | "My mother never tells me anything. She didn't say there'd be two of you." | [caixinha de música desafinada, tocando canção de ninar] |
+| Horaeus, Zona do Silêncio | "Não ouviram? Eu disse que pulei um muro de fogo!" | "Didn't you hear me? I said I jumped a wall of fire!" | [fogo estalando, e de repente nada] |
+
+**Roteiro da cena de cada um (quem quer o quê, GW-43):**
+
+| Arconte | Cena | O que ele quer | Por que fala | O que o texto antigo diz | Na tela |
+|---|---|---|---|---|---|
+| Iao | rua de oficinas fechadas, de noite, longe da Oficina Alencar, da Rua dos Tornos e da Subestação 11; na esquina há uma luz e nenhuma lâmpada, e ela vai atrás do grupo, de longe | pegar quem estiver mais à mostra | já viu o grupo faz tempo, e gosta de avisar | a alma se dirige a Iao como aquele que brilha de noite | a luz parada na esquina; quem só passar ali de dia não o encontra |
+| Sabaoth | muro do pátio, ao lado de um quadro de avisos coberto de folhas carimbadas; ele prega mais uma, e o grupo passa direto, como todo mundo | que alguém leia e obedeça a lei dele | mais gente passou sem ler | é o defensor da lei das criaturas dele, e a alma lhe mostra um símbolo guardado pela marca de uma imagem, como a de um carimbo | as folhas do quadro pulam a cada batida; elas não têm texto para ler |
+| Adonai | corredor largo dos Dutos, fora da primeira masmorra e longe das máquinas; um fogo aceso no chão, sem lenha, e ele atrás, como dono da casa | ser chamado pelo nome que pegou | adora se apresentar | nada sobre ele: é o único dos seis sem fala em Orígenes; a frase usa o sentido do nome em hebraico, "meu senhor" | o próprio fogo; vem do truque aprovado, e não do texto |
+| Astaphaeus | trilha depois da chuva, longe dos três rios, com uma poça grande no meio; o grupo pisa nela, começam passos molhados onde não há ninguém, e os anéis na água vêm na direção de quem pisou | a água dele de volta, e por isso puxa a pessoa para perto | alguém está levando um pouco dela na bota | guarda a terceira porta e cuida do princípio da água | os anéis na poça |
+| Ailoaeus | porta de uma loja comum da Avenida Refratada, longe da loja de penhor e da esquina da Rua dos Espelhos; emburrado, como quem não foi avisado da visita; do outro lado da rua, alguém igual a um do grupo para e olha também | saber das coisas antes dos outros | está se queixando, e nem é com o grupo | para passar pela porta dele, a alma mostra o símbolo da mãe dele, uma graça que os poderes esconderam | a cópia que aparece (seção 9.3) |
+| Horaeus | rua de moradores da Zona do Silêncio, longe da Praça Sem Eco; do outro lado ele conta vantagem com o corpo todo, a boca mexe e não sai texto, como com qualquer pessoa ali; ninguém reage, ele atravessa, chega perto e repete, irritado | plateia | a proeza dele passou em branco | saltou sem medo a muralha de fogo e ficou com a primeira porta | faíscas em volta dele, que se apagam juntas |
+
+- **Atenção (Horaeus):** "muro de fogo" lembra firewall nas duas línguas, e Firewall é uma proteção do jogo. A graça funciona, mas ninguém pode entender que ele fura essa proteção. Vale olhar no teste.
+
+### 9.2 O nome e o texto antigo, no primeiro encontro
+
+Decisão do líder, 30/12/2026, 21:16: "Junto com o nome, no primeiro encontro (Recomendado)". Na tela da luta, o nome do arconte aparece junto da vida dele, e **o texto antigo de onde veio o nome aparece com o nome, já no primeiro encontro**, e não só na última das cinco etapas da ficha do Bestiário. Assim os nomes repetidos (dois ou três Sabaoth, Adonai e Adonaios) se explicam desde o começo (ponta P19). A linha, na voz do Gus, é por escrever com o líder (GW-37, GW-43). Detalhe de tela em `docs/design/mecanicas/battle-screen.md` §3.6.
+
+### 9.3 A cópia do Ailoaeus
+
+Decisão do líder, 30/12/2026, 21:16: "opcao 1: a copia nao tem barra de vida de proposito". O Ailoaeus faz surgir uma cópia falsa de alguém da party na luta.
+
+- **A cópia não tem barra de vida, de propósito.** A tela de luta continua não mentindo (`docs/design/pillars.md`, Pilar 1): o alvo que ela mostra é o alvo verdadeiro, e a cópia engana o olho, e não a tela.
+- **O Ailoaeus não vira o quarto trapaceiro.** A lista de três trapaceiros (`docs/design/mecanicas/combat.md` §13.3) segue como está; ele não blefa em fala nem faz a tela mostrar alvo falso.
+- **Falta, com o `lead-game-designer`:** como a cópia atrapalha sem a tela mentir (efeito, duração, o que o jogador faz com ela), sem número neste documento.
 
 ---
 
@@ -277,11 +379,13 @@ Qualquer solução em que o jogo aponte a resposta contradiz esta decisão. Deci
 
 ## 11. Ressalva de fonte
 
-- **Nenhuma fonte primária foi conferida.** O material consultado é de divulgação e enciclopédia, mais dois artigos acadêmicos lidos por resumo.
-- **Para uso sério**, a referência é uma edição crítica ou tradução padrão, como *The Nag Hammadi Scriptures* (organização de Marvin Meyer). Nada deste documento vira canon antes disso.
-- **Atribuições:** Orígenes (*Contra Celsum* VI) e Celso (descrição dos círculos); A. J. Welburn (correspondência planetária, reconstrução moderna); estudo australiano (sequência e Behemoth); Apócrifo de João (tradições A e B). Todas a conferir.
+- **Conferido em tradução de domínio aberto ou em acesso livre (30/12/2026):** Orígenes, *Contra Celso*, VI, 25 e 30 a 32 (tradução de Crombie); Apócrifo de João, versão longa (tradução de Wisse); Evangelho dos Egípcios (Böhlig e Wisse); Evangelho de Judas (Mattison); Hipóstase dos Arcontes e Sobre a Origem do Mundo; Irineu, *Contra as Heresias*, I, 30. O Segundo Tratado do Grande Seth foi lido só em resumo.
+- **Não conferido:** a versão curta do Apócrifo de João (códice de Berlim e códice III), que não está aberta na internet; um livro de estudo recente, *The Secret Book of John* (M. David Litwa, Cambridge University Press), é a indicação, e não foi aberto. Os sete rostos batem com a tradução de Wisse, e a conferência em livro de estudo, que o líder pediu antes de desenhar (ponta P25), continua por fazer.
+- **Para quem for conferir no livro:** Apócrifo de João, códice II de Nag Hammadi, da página 10, linha 29, à página 11, linha 3; a segunda lista, com Kalila e Jabel, na página 17, linha 8. Evangelho dos Egípcios, códice III, página 58, linhas 8 a 21.
+- **Referência padrão para uso sério:** uma edição crítica ou tradução padrão, como *The Nag Hammadi Scriptures* (organização de Marvin Meyer). Nada deste documento vira canon de forma antes da conferência dos rostos.
+- **Atribuições:** Orígenes (*Contra Celsum* VI) e Celso (descrição dos círculos); A. J. Welburn (correspondência planetária, reconstrução moderna); estudo australiano (sequência); Apócrifo de João (as duas listas, a dos sete e a das doze).
 - **Grafias variantes registradas** (sem forma única atestada): Athoth e Atoth; Eloaiou e Elaios; Adonin, Adonai, Adonaios e Adonein; Yao e Iao; Astaphaios e Astaphaeus; Ailoaios e Ailoaeus; Horaios e Horaeus; Sabbede e Sabbataios; Yabel e Yobel; Ialdabaoth e Yaldabaoth.
-- **Escola:** o Apócrifo de João é texto setiano. A ofita é outra tradição (Orígenes). A tríade de Valentino, de `demiurgo.md` §9, não entra aqui. As três tradições deste documento não são a mesma escola, e o texto não as mistura.
+- **Escola:** o Apócrifo de João é texto setiano, e as duas listas dele, a dos sete e a das doze, são do mesmo livro. A ofita é outra tradição (Orígenes). A tríade de Valentino, de `demiurgo.md` §9, não entra aqui. A ofita e a setiana não são a mesma escola, e o texto não as mistura.
 
 ---
 
@@ -291,13 +395,14 @@ Qualquer solução em que o jogo aponte a resposta contradiz esta decisão. Deci
 - Não especifica arte, modelo, animação ou pipeline (GW-02). Os rostos são descrição de forma, e a arte é do líder.
 - Não dá tier numérico, nem AP, nem HP, nem dano.
 - Não funde tradições e não trata nome igual como o mesmo ser.
-- Não atribui função doutrinal às doze. A tarefa de jogo dos dez nomes, decidida em 30/12/2026, é desenho e vem em proposta à parte.
-- Não altera arquivo existente: `demiurgo.md`, `pleroma-setiano.md`, `mundo-topologia.md`, `CHARS.md`, `PLACES.md`, `TODO.md` e o `combat.md` ficam como estão.
-- Não cita nem sugere conteúdo de `docs/_secret/`.
+- Não atribui função doutrinal às doze. A tarefa de jogo dos dez nomes, decidida em 30/12/2026, é desenho (seção 5.5).
+- Não altera `mundo-topologia.md`, `CHARS.md`, `PLACES.md`, `sinopse.md`, `timeline.md` nem o `combat.md`: ficam como estão. Em `demiurgo.md`, `pleroma-setiano.md`, `barbelo.md` e `bertoldo-platao.md` há só um ponteiro curto para a seção 6.4.
+- Não traz conteúdo de `docs/_secret/`: o que depende dele (qual foi o quase fim do mundo) fica na área cifrada (GW-42).
 - Não conta a morte de Abel fora do modo da seção 5, sem discurso, numa cena curta e muda, e não mostra ferida nem o instante da morte.
 - Não cita o filho do líder (GW-16).
 - Não descreve os seres do Pleroma: eles estão em `pleroma-setiano.md`.
-- Não escreve fala final (L-76 global): os seis de combate falam uma frase curta cada, por decisão de 30/12/2026, mas o texto está por aprovar e fica fora deste documento. Os de presença seguem sem fala.
+- Não escreve fala nova (L-76 global): as seis frases da seção 9.1 são texto aprovado pelo líder em 30/12/2026, copiado dele, e o inglês é proposta marcada. O texto dos cartões, a cena do Seu Bertoldo na Praça, os gestos entre parênteses e a linha do Bestiário na voz do Gus estão por escrever e passam pelo líder (GW-37, GW-43, GW-44). Os de presença seguem sem fala.
+- Não escreve cartão: a forma do cartão está na seção 5.6, e o texto de cada um é do líder.
 
 ---
 
@@ -307,15 +412,17 @@ Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção re
 
 - **P19. Homônimos em jogo.** DECIDIDA em 30/12/2026: "Mesmo nome, e o Bestiário diz de que texto veio (Recomendado)". O jogador vê o mesmo nome, e o Bestiário diz de que tradição veio cada um. As duas entradas nunca são fundidas.
 - **P20. Sequência da escada.** ABERTA (não foi levada ao líder). Recomendado: periferia para o interior, leitura de Orígenes e Welburn (seção 3.2). Alternativa: ordem ascendente, leitura do estudo australiano, que inverte a escada.
-- **P21. Caim e Abel.** Decidido pelo líder em 24/12/2026: a história de origem entra com a morte, contada sem discurso, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum; depois da cena, a presença dos dois é só pelos postos da bancada (seção 5). Segue pendente a exceção de contagem da seção 6.3, para ratificação junto com a seção 8.1: em 30/12/2026 o líder aprovou os sete lugares dos arcontes de presença, mas a pergunta não tratou do par em palavras, e a exceção continua marcada como leitura da equipe.
+- **P21. Caim e Abel.** Decidido pelo líder em 24/12/2026: a história de origem entra com a morte, contada sem discurso, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum; depois da cena, a presença dos dois é só pelos postos da bancada (seção 5). RATIFICADA em 30/12/2026, 21:10: "Um par que aparece junto conta como um (Recomendado)" (seção 6.3).
 - **P22. Ajuste em `demiurgo.md` §8.** ABERTA (não foi levada ao líder). Recomendado: uma linha dizendo que os arcontes invocados pelo Yaldabaoth são os servos anônimos deste documento (seção 6.2). Este documento não edita `demiurgo.md`.
 - **P23. Os seis inimigos.** DECIDIDA em 30/12/2026: "Aprovo os seis (Recomendado)". A lista OF-2 a OF-7 é combate nomeado, cada um com o truque da seção 9.
 - **P24. Leviatã e Behemoth.** DECIDIDA em 30/12/2026: "Como as bordas do mundo, num texto e num desenho antigo (Recomendado)" (seção 8.2). Falta o texto, o desenho e o momento em que o jogo os mostra.
 - **P25. Encaixe dos sete setianos.** DECIDIDA em 30/12/2026: "Aprovo os sete lugares (Recomendado)", com os rostos conferidos em edição crítica (livro de estudo) antes do desenho. A conferência ainda não foi feita.
-- **P26. As doze.** DECIDIDA em 30/12/2026: "sao seres gnósticos, opcao 2, todos semelhantes aos gnosticos, mas bem suaves" (opção 2: cada um dos dez nomes ganha lugar e tarefa; Caim e Abel seguem a decisão de 24/12/2026). Falta a proposta de lugar e tarefa, em preparo por outro agente, e a aprovação do líder sobre ela.
-- **P27. Falas.** DECIDIDA em 30/12/2026: "2+3. As falas tem a ver com os originais". Cada um dos seis diz uma frase curta ao aparecer e tem um som próprio, com legenda que descreve o som (seção 9). Falta o texto das seis frases e das seis legendas, que o líder ainda tem de aprovar.
+- **P26. As doze.** DECIDIDA em 30/12/2026: "sao seres gnósticos, opcao 2, todos semelhantes aos gnosticos, mas bem suaves" (opção 2: cada um dos dez nomes ganha lugar e tarefa; Caim e Abel seguem a decisão de 24/12/2026). Lugar e tarefa aprovados em 30/12/2026, 21:10: "Opcao um" (seção 5.5).
+- **P27. Falas.** DECIDIDA em 30/12/2026: "2+3. As falas tem a ver com os originais". Cada um dos seis diz uma frase curta ao aparecer e tem um som próprio, com legenda que descreve o som (seção 9). As seis frases e os seis sons aprovados em 30/12/2026, 21:10 (seção 9.1). Falta o inglês, que o líder ainda não viu, e as legendas em inglês.
+- **P29. A conta dos cartões.** ABERTA. A resposta do líder de 21:16 fala em "dezessete" (os sete de rosto mais os dez nomes). Com um Athoth só, são dezesseis seres, e o Athoth entra uma vez só. Perguntas: o Athoth ganha um cartão ou dois (um por ser, recomendado)? Yabel e Yobel dividem um cartão ou têm um cada? Caim e Abel ganham cartão, ou a cena da morte (seção 5.1) basta?
+- **P30. O Seu Bertoldo explica gnose.** ABERTA. A cena em que ele conta, na Praça, o que é gnose como história para criança (seções 5.6 e 6.4) precisa conviver com o Bertoldo que com o Gus fala curto e finge ignorância (`bertoldo-platao.md` §1 e §2). Perguntas: quem ouve a história, o Gus sozinho ou o grupo; em que ponto do Ato 1; e o que ela diz do quase fim do mundo (o detalhe é da área cifrada).
 - **P28. Tier absoluto dos seis.** DECIDIDA em 30/12/2026: "Opcao 1" (inimigos fortes, abaixo do Demiurgo), isto é, Elite, abaixo do Yaldabaoth, que é Mini-boss. Os números seguem com o `lead-game-designer` (`docs/design/mecanicas/combat.md` §13).
 
 ---
 
-**Última revisão:** 2026-12-30. As oito respostas do líder sobre os arcontes, de 30/12/2026 (pontas P19, P23, P24, P25, P26, P27 e P28, e a nota da P21): seis inimigos, sete lugares, mesmo nome com o Bestiário dizendo o texto, força Elite, frase curta e som com legenda, bordas do mundo e lugar e tarefa para os dez nomes; P20 e P22 seguem abertas. Revisão anterior do mesmo dia: a cena da morte de Abel com a classificação em 16 anos e uma versão suave para o modo protegido (seção 5.4), pelas decisões do líder de 30/12/2026. Revisão anterior: 2026-12-25. Caim e Abel: a morte do Abel sem discurso, numa cena curta e muda, e, com a do Dante, em comum só o que as duas têm: nenhum discurso, a imagem que sai no instante e volta com quem morre já no chão, e nenhuma ferida à mostra, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e seção 12). Caim e Abel: a história de origem contada sem discurso, como a morte do Dante, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e ponta P21). Revisão anterior: 2026-12-24. Caim e Abel: a história de origem entra com a morte, contada de forma calada, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum, e depois da cena a presença dos dois é só pelos postos da bancada, pelas decisões do líder de 24/12/2026 (seção 5). Aguarda o líder nas pontas P20 e P22 e na ratificação da exceção de contagem (seção 6.3, ponta P21). Revisão anterior: 2026-10-11. Proposta N4.
+**Última revisão:** 2026-12-30, 21:10 a 21:18. As respostas do líder sobre os arcontes: as seis frases e os seis sons; os dez seres só pelo gesto e pela brasa; um par que aparece junto conta como um (P21 ratificada); a origem dos seres contada pelo Seu Bertoldo, como história que ouviu; o texto antigo junto do nome no primeiro encontro; cópia do Ailoaeus sem barra de vida, de propósito; e o cartão grande para os que não lutam. Revisão anterior do mesmo dia: as oito respostas do líder sobre os arcontes, de 30/12/2026 (pontas P19, P23, P24, P25, P26, P27 e P28, e a nota da P21): seis inimigos, sete lugares, mesmo nome com o Bestiário dizendo o texto, força Elite, frase curta e som com legenda, bordas do mundo e lugar e tarefa para os dez nomes; P20 e P22 seguem abertas. Revisão anterior do mesmo dia: a cena da morte de Abel com a classificação em 16 anos e uma versão suave para o modo protegido (seção 5.4), pelas decisões do líder de 30/12/2026. Revisão anterior: 2026-12-25. Caim e Abel: a morte do Abel sem discurso, numa cena curta e muda, e, com a do Dante, em comum só o que as duas têm: nenhum discurso, a imagem que sai no instante e volta com quem morre já no chão, e nenhuma ferida à mostra, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e seção 12). Caim e Abel: a história de origem contada sem discurso, como a morte do Dante, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e ponta P21). Revisão anterior: 2026-12-24. Caim e Abel: a história de origem entra com a morte, contada de forma calada, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum, e depois da cena a presença dos dois é só pelos postos da bancada, pelas decisões do líder de 24/12/2026 (seção 5). Aguarda o líder nas pontas P20 e P22. Revisão anterior: 2026-10-11. Proposta N4.

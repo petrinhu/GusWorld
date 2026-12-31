@@ -180,6 +180,7 @@ Decisão do líder de 11/10/2026: Yaldabaoth **cria arcontes como magia dele**, 
 
 - O corpus usa a palavra arconte com o sentido fixado em `docs/narrative/deep/antagonists/arcontes.md` (revisão 22/12/2026). Nome e forma dos arcontes são campo livre do líder, e a arte deles é do líder (GW-02).
 - **Servos anônimos, não arcontes nomeados.** Os seres que o Yaldabaoth invoca como magia são os servos anônimos e descartáveis de `docs/narrative/deep/antagonists/arcontes.md` §6.2: sem nome, sem fala, sem ficha e sem lugar fixo. Os arcontes nomeados daquele documento (as três tradições) são outra coisa: vivem no mundo por conta própria e não são invocados por ele.
+- **Origem dos arcontes nomeados.** A história que o Seu Bertoldo conta, de que eles já existiam quietos e saíram irritados quando o mundo quase acabou, está em `arcontes.md` §6.4 (detalhe na área cifrada). Ela diz de onde saíram os seres, e não de onde veio o mundo: a origem do mundo continua sem resposta.
 - Como magia, o arconte não tem fala de lore. Recomendação deste documento: nenhuma linha de diálogo para arcontes.
 - Cada invocação consome o orçamento de conteúdo da área (GW-29, C-15). A probabilidade por dificuldade é valor de `lead-game-designer`.
 

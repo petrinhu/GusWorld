@@ -6652,3 +6652,21 @@ Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opçã
 **Onde se aplica:** `GODS_LAWS.md` (GW-44 e índice), `docs/narrative/characters/gus.md`, `docs/narrative/guia-dialogos.md` (§12 e §13.6), `docs/design/mecanicas/conquistas.md` (§5.13), `docs/design/mecanicas/materiais-de-apoio.md` (§2 e §5) e `TODO.md` (D176, só a descrição).
 
 **Segue em aberto, com o líder:** quais conquistas só existem no fim ou depois dele (nº 19, nº 105, as da revanche e a nº 57, que pede todas as outras), e se a vitória na revanche conta para o extra daquele jogo salvo; o texto do aviso antes da última luta; como os 13 pontos acima dos 100% se dividem entre as quatro partes; em que momento a bateria caseira vaza, e o que acontece quando não há papel; quais lojas embrulham; e se a pilha de 20 papéis vale só para o papel ou para todo consumível.
+
+## 2026-12-30, hora aproximada 21:10 a 21:18, oitava leva: as seis falas dos arcontes, os dez seres suaves, a origem dos seres gnósticos e o cartão grande
+
+Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz. O conteúdo da resposta sobre a origem que depende da área cifrada não está aqui (GW-42): o registro dele está lá.
+
+- **As seis frases e os seis sons (21:10):** valem as seis frases e os seis sons dos arcontes que lutam (Iao, Sabaoth, Adonai, Astaphaeus, Ailoaeus e Horaeus). O líder viu só o português; o inglês é proposta.
+- **Os dez seres (21:10):** "Opcao um. Mas como o jogador vai saber que sao eles? Outra pergunta: qual a origem deles e dos outros seres gnosticos? Sugiro terem aparecido pois se irritaram com o quase fim do mundo". Opção um: só o gesto e a brasa; a ovelha do Athoth tem corpo.
+- **As vagas (21:10):** "Um par que aparece junto conta como um (Recomendado)". Vale para Yabel com Yobel e para Caim com Abel, e ratifica a P21. Um Athoth só.
+- **De onde vieram os seres gnósticos (21:16):** a resposta está na área cifrada. Aberto: "Cada grupo reagiu do seu jeito (Recomendado)" (os arcontes, irritados; os do alto, para pôr as coisas no lugar); quem conta: "O Seu Bertoldo, como história que ele ouviu (Recomendado)". O jogo não confirma nem nega.
+- **Como o jogador sabe quem são os dez (21:16):** primeira resposta, "ainda nao diz como associar o nome ao efeito ou pessoa, animal etc"; segunda, "QUase ninguém conhece gnose, tem que ser melhor que isso, algo evidente e gritante, didático". Os sete de rosto de animal: "Sim, o mesmo caminho para os dezessete (Recomendado)".
+- **O texto antigo dos seis (21:16):** "Junto com o nome, no primeiro encontro (Recomendado)".
+- **A cópia do Ailoaeus (21:16):** "opcao 1: a copia nao tem barra de vida de proposito". A tela de luta continua sem mentir, e ele não vira o quarto trapaceiro.
+- **O cartão grande (21:18):** "Sim, um cartão grande para cada um (Recomendado)": o jogo para, e o cartão traz desenho, nome, gesto entre parênteses e explicação simples; a de arconte inteira no primeiro e curta nos outros; depois vai para o Bestiário. O corpo: "Só a brasa no mapa; o desenho grande fica no cartão (Recomendado)", em imagem parada. Nenhum cartão dá idade nem data ao texto antigo.
+- **Quem explica gnose (21:18):** "O Seu Bertoldo conta na Praça, como história para criança (Recomendado)", com o roteiro da cena antes das falas.
+
+**Onde se aplica:** `docs/narrative/deep/antagonists/arcontes.md` (§5.5, §5.6, §6.3, §6.4 e §9), os ponteiros curtos em `demiurgo.md`, `pleroma-setiano.md` e `barbelo.md`, `docs/narrative/characters/bertoldo-platao.md`, `docs/narrative/diary/entries-fichas-bestiary.md` (§5), `docs/design/mecanicas/battle-screen.md` (§3.6) e `TODO.md` (D128, só a descrição).
+
+**Segue em aberto, com o líder:** o texto de cada cartão e a cena do Seu Bertoldo na Praça (GW-37, GW-43 e GW-44); o inglês das seis frases e as legendas em inglês; a conta dos cartões, porque o líder falou em dezessete e com um Athoth só são dezesseis seres (arcontes.md, P29); se o Seu Bertoldo conta a história ao Gus sozinho ou ao grupo, e em que ponto do Ato 1 (P30); como a cópia do Ailoaeus atrapalha sem a tela mentir; as pontas P20 e P22; a conferência dos sete rostos em livro de estudo; e o texto e o desenho antigo das bordas do mundo. Em `TODO.md`, item `D128`.
