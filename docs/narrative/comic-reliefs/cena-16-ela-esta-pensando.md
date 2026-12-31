@@ -4,10 +4,10 @@
 
 **Origem:** frente `LINGUAGENS-COMICAS-DISPUTAS`, aprovada pelo criador em 2026-07-27. Preenche o par **Cauã x Iara**, que o inventário achou VAZIO (lacuna L-03: nem diálogo escrito, nem linha na matriz de dinâmicas).
 
-**Contexto:** Ato 2, qualquer respiro depois de recrutar a Iara. **O Gus NÃO está na cena, e isso é o ponto:** os dois passam a briga inteira sem árbitro. Requisito de elenco: só dispara com o Gus fora do grupo ativo.
+**Contexto:** no esconderijo, Ato 2, qualquer respiro depois de recrutar a Iara. **O Gus está no esconderijo, em outro cômodo, mexendo na bancada dele, e o jogador ouve a briga pela porta.** Os dois passam a briga inteira sem árbitro, e isso é o ponto. Requisito de elenco: só dispara com o Gus em outro cômodo (decisão do líder, 30/12/2026, 21:49: "Com o Gus em outro cômodo (Recomendado)").
 
 ```
-[SALA COMUM. IARA monta uma carta na bancada, sem pressa. CAUÃ
+[ESCONDERIJO, sala da bancada. O Gus está no cômodo ao lado, mexendo na bancada dele, e a porta fica só encostada. IARA monta uma carta na bancada, sem pressa. CAUÃ
  já usou a dele três vezes e está entediado.]
 
 CAUÃ

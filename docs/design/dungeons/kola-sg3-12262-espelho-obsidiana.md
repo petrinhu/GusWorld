@@ -143,7 +143,7 @@ causal circular entre carta e espelho.
    suportar a descida. Nenhum dos dois consegue sozinho ("isso é muito complexo, não consigo fazer
    sozinho"); Gus conclui que os dois juntos formam a peça. Especificação completa da cena, do item e
    da divisão de trabalho entre o alquimista/químico (Brunus) e o tecnicista (Tusk): `D25`.
-   ⚠️ **Ponta nomeada, não resolvida aqui:** o corpus não registra que Brunus e Helion Tusk já se
+   **Resposta do líder (30/12/2026): o Brunus reaparece antes deste passo, e o Tusk vem atrás dele (Recomendado).** O passo fica com essa ordem. O corpus não registra que Brunus e Helion Tusk já se
    conheçam ou já tenham colaborado (`docs/_secret/dungeons/conferencia-canon-espelho-obsidiana.md`,
    secão 5, "Brunus e Helion já se conhecem?"); esta cena é a primeira vez que os dois trabalham
    juntos, e isso precisa ser escrito como início de relação, não como continuação de uma já

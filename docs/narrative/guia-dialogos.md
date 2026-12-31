@@ -349,6 +349,14 @@ Gus (olhando por cima dos ombros de Cauã): "É, deve ser isso."
 
 ---
 
+## 14. Termo "compilar" (regra do líder, 2026-12-30)
+
+- **Decisão do líder (30/12/2026, 21:49):** "Ficam as duas, com uma regra escrita (Recomendado)".
+- **Regra:** todo mundo diz "compilar" para selar uma carta. Os técnicos dizem também para preparar um programa. Os dois sentidos valem, e o contexto da fala ou da cena diz qual é.
+- **Exemplo:** na cena 16 (`docs/narrative/comic-reliefs/cena-16-ela-esta-pensando.md`), "compila antes de rodar" é o sentido do técnico, de programa.
+
+---
+
 ## Fontes consultadas
 
 **As 7 fontes indicadas:**

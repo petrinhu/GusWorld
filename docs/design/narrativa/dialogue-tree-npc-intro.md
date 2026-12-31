@@ -104,6 +104,7 @@ First-visit alvo: **≤30-45s de leitura**, para não alongar a primeira saída 
 - `n3_reconverge`: 1 linha + meia-linha de cor.
 - Total first-visit: ~5-6 linhas curtas. Skippable a qualquer momento (botão avançar; P-acessibilidade, sem trava temporal).
 - Anti wall-of-text: nenhum nó com bloco de lore expositiva. A lore mora no nó de lore (decifrável), não na boca do NPC. Se a fala precisar explicar o mundo, está errada (mover para in-world-doc).
+- **Exceção registrada em 30/12/2026, por decisão do líder ao aprovar as falas:** as cenas da Praça com o Seu Bertoldo sobre o que é gnose e de onde vieram os arcontes (`docs/narrative/dialogos/seu-bertoldo-praca-gnose.md`; a cena 2 é cifrada) explicam o mundo na boca dele, como história que ele ouviu. Fora essas cenas, a regra vale.
 
 ---
 

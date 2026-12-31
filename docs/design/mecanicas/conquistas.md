@@ -291,21 +291,25 @@ Completar 100% do jogo abre o "Core Dump", o panteão dos chefes (26/12, `docs/d
 
 **Passar de 100% (30/12, 21:06).** O total passa a ser **113%**. Os 13 pontos acima dos 100% vêm de quatro partes, todas com o sim do líder ("Recomendado"):
 
-- **Vencer todos os chefes na revanche** contra os chefes do "Core Dump".
-- **O conteúdo só do Novo Jogo+.**
-- **Os códigos clássicos.**
-- **Conteúdo escondido** (detalhe na área cifrada), que fica fora dos 100% e entra no extra.
+- **Vencer todos os chefes na revanche** (5 pontos) contra os chefes do "Core Dump".
+- **O conteúdo só do Novo Jogo+.** (3 pontos)
+- **Os códigos clássicos.** (2 pontos)
+- **Conteúdo escondido** (detalhe na área cifrada), que fica fora dos 100% e entra no extra (3 pontos).
 
-Passar de 100% nunca é exigido para abrir a revanche contra os chefes. Como os 13 pontos se dividem entre as quatro partes fica em aberto.
+Passar de 100% nunca é exigido para abrir a revanche contra os chefes. Os 13 pontos acima dos 100% se dividem em 5 (revanche), 3 (conteúdo escondido), 3 (Novo Jogo+) e 2 (códigos clássicos): decisão do líder, 30/12/2026, "5, 3, 3 e 2 (Recomendado)".
 
 **Depois do fim (30/12, 21:00 e 21:03).** Depois do fim, o jogador anda pelo mundo inteiro naquele jogo salvo ("opcao um, mas nao recebe mais os badges"), mas as conquistas param de ser ganhas nele: "Trava naquele jogo salvo, com aviso antes da última luta (Recomendado)". O jogo avisa antes da última luta. Quem perdeu alguma conquista ganha em outro jogo salvo ou no Novo Jogo+. Os 100% continuam contando e abrem a revanche contra os chefes.
 
-**Dúvidas em aberto, sem decisão:**
+**Decisões do líder sobre o que vem depois do fim (30/12/2026):**
 
-- As conquistas que só existem no fim ou depois dele: a nº 19 (terminar a campanha), a nº 105 (créditos), as da revanche contra os chefes e a nº 57 ("Tudo Compilado"), que pede todas as outras. Pela trava, a nº 57 não se ganha no jogo salvo em que a história acabou antes de tudo. Se ela ou as outras podem vir de outro jogo salvo, como a platina junta jogos salvos (§5.4), não está decidido.
-- Se a vitória na revanche, que vem depois do fim, conta para o extra daquele jogo salvo. A trava fala das conquistas e não diz o que acontece com o extra.
-- O texto do aviso antes da última luta, que ainda não foi escrito.
-- Como os 13 pontos acima dos 100% se dividem entre as quatro partes.
+- As conquistas que só existem no fim ou depois dele (nº 19, terminar a campanha; nº 105, os créditos; as da revanche contra os chefes) são a exceção à trava: ganham-se também depois do fim ("Essas poucas são a exceção (Recomendado)").
+- A nº 57, "Tudo Compilado", junta conquistas de todos os jogos salvos ("Sim, junta todos os jogos salvos (Recomendado)").
+- A vitória na revanche conta para o extra daquele jogo salvo. Leitura da equipe: decorre de ela valer 5 pontos e só existir depois dos 100%.
+- O aviso antes da última luta, aprovado palavra por palavra ("Vale (Recomendado)"), com dois botões. Aparece a cada tentativa de entrar na luta:
+
+> Esta é a última luta. Depois dela, você ainda pode andar pelo mundo inteiro, mas este jogo salvo não ganha mais conquistas. As de terminar a história e as da revanche continuam valendo.
+>
+> [Lutar agora] [Voltar e terminar o que falta]
 
 ---
 

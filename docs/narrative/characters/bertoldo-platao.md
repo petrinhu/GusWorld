@@ -55,6 +55,7 @@
 **O que ele não conta.** Não diz se o mundo tem origem divina ou não. Não diz se Yaldabaoth criou o mundo. Não arbitra entre as duas versões da Primeira Compilação (`docs/narrative/deep/antagonists/demiurgo.md`, seção 3).
 
 **A história dos seres (decisão do líder de 30/12/2026).** Na Praça, ele conta como história que ouviu, para criança, o que é gnose e de onde saíram os arcontes e os seres do alto: já existiam quietos e saíram quando o mundo quase acabou, os arcontes irritados e os do alto para pôr as coisas no lugar. O jogo não confirma nem nega, e a origem do mundo segue sem resposta. Ver `docs/narrative/deep/antagonists/arcontes.md` §6.4; a cena está por escrever e passa pelo líder.
+**Falas da cena da Praça (aprovadas em 30/12/2026):** a cena 1 e a versão curta estão em `docs/narrative/dialogos/seu-bertoldo-praca-gnose.md`; a cena 2 (origem) é cifrada, em `docs/_secret/seu-bertoldo-praca-origem.md`.
 
 **Tensão central, que é a razão dramática da fala.** As duas escolas gnósticas discordam, e o documento precisa declarar isso.
 

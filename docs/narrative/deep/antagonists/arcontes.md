@@ -175,7 +175,7 @@ Decisão do líder, 30/12/2026, 21:10: "Opcao um" (as dez tarefas valem, vistos 
 - Não lutam, não falam e não respondem ao botão de ação. Terminam o que faziam e somem quando o grupo chega perto, sem susto, e ninguém do grupo comenta.
 - Aparecem na primeira visita à área (Ato 2); o Adonaios, no Ato 1, depois da missão de abertura. Mais tarde voltam de vez em quando ao mesmo lugar. No modo protegido nada muda.
 - Nenhum vira masmorra nem abre passagem. Na cidade, ficam na rua, à vista. Ficam longe de enigma, de lugar secreto, da porta de Mestre e do lugar que muda de sentido de cada área; o ponto exato é do level designer, que relê a área cifrada antes de escolher o ponto na Orla Recursiva, no Setor Mirage e na Montadora Confluência.
-- **No mapa, só a brasa:** uma brasa pequena, que esquenta e não clareia nada em volta, é o sinal comum dos dez. O corpo quase não se vê: o que aparece é o gesto. Quem tem corpo é o Athoth, a ovelha já aprovada. O desenho grande e parado de cada um fica no cartão (seção 5.6).
+- **No mapa, a brasa é o sinal dos dez suaves:** uma brasa pequena, que esquenta e não clareia nada em volta. O corpo quase não se vê: o que aparece é o gesto. Athoth, a ovelha já aprovada, tem corpo (21:10). Os seis com rosto de animal também aparecem com corpo no mapa (21:54, "Com corpo"), como seis desenhos a mais que o líder faz; a brasa segue como sinal só dos dez. O que o jogador vê no mapa desses seis, além do corpo, não está escrito aqui. O desenho grande e parado de cada um fica no cartão (seções 5.6 e 5.7).
 - O som é de clima, sem voz, com legenda para quem liga "descrever sons" (`pillars.md`, Acessibilidade).
 - Cenário (clareira, oficina, fila de loja, fileira de carros, tambor de óleo) é desenho nosso e não pede nome novo em `PLACES.md`; o córrego, os jardins cuidados e os artistas do Beco dos Vestígios já existem no texto do jogo.
 - **Um par que aparece junto conta como um encaixe** (decisão do líder, 21:10, "Um par que aparece junto conta como um (Recomendado)"): Yabel com Yobel, como Caim com Abel. O Athoth é um só, o da Selve Sombria.
@@ -206,7 +206,93 @@ Decisões do líder, 30/12/2026, 21:16 e 21:18. O jogador quase não conhece gno
 - **Depois do cartão,** o ser entra no Bestiário com a página completa. Os que não lutam ficam fora da conta das 144 espécies, que é de inimigos, e não disparam `BestiaryEntryDocumented` (`docs/narrative/diary/entries-fichas-bestiary.md` §5).
 - **Quando o jogador aprende o que é gnose:** o Seu Bertoldo conta na Praça, "como história para criança" (seção 6.4), antes do primeiro cartão.
 - **Frase-guarda (GW-38):** o cartão não aponta enigma, passagem nem lugar secreto.
-- **Por escrever, com o líder:** o texto de cada cartão (nenhum foi escrito aqui) e a cena do Seu Bertoldo, com o roteiro da cena antes das falas (GW-43), os gestos entre parênteses (GW-44) e a aprovação linha a linha (GW-37). O texto final passa pelo líder.
+- **Estado dos cartões (30/12/2026, 21:52 a 21:54):** o texto dos 16 seres com texto está aprovado e vai na seção 5.7. A descrição de Caim e Abel é "...", texto final escolhido pelo líder. As falas das duas cenas da Praça estão escritas e aprovadas (`docs/narrative/dialogos/seu-bertoldo-praca-gnose.md`, e a cena 2 cifrada em `docs/_secret/seu-bertoldo-praca-origem.md`). Falta a aprovação linha a linha das falas em inglês (GW-37, GW-43, GW-44). O texto final passa pelo líder.
+
+### 5.7 Os cartões: texto aprovado, palavra por palavra
+
+Aprovado pelo líder em 30/12/2026: a explicação de arconte, "O guardião e a brasa (Recomendado)" (21:52); os dez suaves, "Valem os dez (Recomendado)" (21:52); os seis com rosto, "Valem os seis (Recomendado)" (21:52). O texto abaixo é o do rascunho `gusworld-proposta-cartoes-gnose.md` (seções 1, 2.2 e 2.3), copiado palavra por palavra. Os gestos entre parênteses seguem GW-44. A tabela da seção 5.5 é nota de desenho: o que vale na tela é o texto desta seção.
+
+**Texto dos cartões:** o texto completo do rascunho é o aprovado (decisão do líder, 30/12/2026: "A completa (Recomendado)"). Fechado.
+
+**Explicação de arconte, no primeiro cartão que o jogador vê:**
+
+> Um arconte é um guardião invisível. Há muito, muito tempo, algumas pessoas contavam que eles vigiavam o mundo e escondiam a verdade da gente. Viu uma brasa sozinha? Tem um por perto.
+
+**Brasa:** a frase "Viu uma brasa sozinha? Tem um por perto" vale para os dez suaves. A brasa segue como sinal deles; os seis com rosto aparecem com corpo no mapa (21:54).
+
+**Linha curta dos outros cartões:** "Arconte: um guardião invisível das histórias antigas." (decisão do líder, 30/12/2026: "(Recomendado)"). O nome do livro antigo fica no Bestiário e não aparece no cartão (decisão 8, fechada).
+
+**Os dez suaves** (lugar e tarefa aprovados em 21:10, seção 5.5):
+
+| # | Nome | Gesto | O que os textos antigos dizem |
+|---|---|---|---|
+| 1 | ATHOTH | (Corta o capim em fileiras arrumadas. Não come nem um fiapo.) | Um livro antigo diz que ele tinha rosto de ovelha. O apelido era segador, quem corta o trigo. Contavam que a força dele fez os nossos ossos. |
+| 2 | HARMAS | (Espia, com inveja, o conserto dos outros. Quando alguém olha, disfarça.) | Um livro antigo o chama de olho da inveja. Outro o chama de olho do fogo. |
+| 3 | KALILA-OUMBRI | (Remenda a asa rasgada de uma libélula. Ela voa com o remendo à mostra.) | Quase só sobrou o nome. Um livro antigo parece contar que ele ajudava a cuidar do corpo das pessoas. |
+| 4 | YABEL | (Enche a cuia do seu lado do córrego e despeja no lado do Yobel.) | Quase só sobrou o nome. Num livro, ele é o quarto da lista. No outro, o quarto é o Yobel. |
+| 5 | YOBEL | (Enche a cuia do seu lado do córrego e despeja no lado do Yabel.) | Só sobrou o nome, quase igual ao do Yabel. Nem os livros antigos combinam sobre quem vem primeiro. |
+| 6 | ADONAIOS | (Guarda o lugar de quem saiu da fila. Quando a pessoa volta, ele some.) | Numa história antiga, só ele recebeu bem um visitante que veio do alto. Os outros arcontes não gostaram. |
+| 7 | ABRISENE | (Senta na almofada vazia e aplaude o artista. Só ele aplaude.) | Só sobrou o nome. Os livros antigos não contam mais nada. |
+| 8 | ARMOUPIÉEL | (Rega, com todo o cuidado, um canteiro que já está molhado.) | Só sobrou o nome, e cada livro antigo escreve de um jeito. |
+| 9 | MELCHEIR-ADONEIN | (Senta em cada carro novo como se fosse um trono. Depois passa para o próximo.) | Só sobrou o nome. Ele lembra duas palavras muito antigas: rei e senhor. |
+| 10 | BELIAS | (Manda no fundo de um tambor vazio. Joga um parafuso para medir a fundura.) | Um livro antigo diz que ele cuidava do lugar mais fundo de todos, embaixo do mundo. |
+
+**Os seis com rosto de animal** (lugar e rosto aprovados; gesto novo, aprovado em 21:52):
+
+| # | Nome e lugar | Gesto | O que os textos antigos dizem |
+|---|---|---|---|
+| 11 | ELOAIOU, Ferrovelhos | (Carrega uma mola nas costas, bem devagar, como se pesasse uma tonelada.) | Um livro antigo diz que ele tinha rosto de jumento. Contavam que a força dele fez os nossos tendões, as cordinhas que puxam os ossos. |
+| 12 | ASTAPHAIOS, Distritos Inferiores | (Revira o lixo com cuidado. Acha uma colher torta e guarda como tesouro.) | Um livro antigo diz que ele tinha rosto de hiena. Contavam que a força dele fez a carne do nosso corpo. |
+| 13 | YAO, Selve Profunda | (Cada uma das sete cabeças quer ir para um lado. Ele não sai do lugar.) | Um livro antigo diz que ele era uma cobra de sete cabeças. Contavam que a força dele fez o miolo dos nossos ossos. |
+| 14 | SABAOTH, Núcleo Metropolitano | (Enrolado num poste de rua, guarda a luz como se fosse ouro.) | Um livro antigo diz que ele tinha rosto de dragão. Contavam que a força dele fez o nosso sangue. |
+| 15 | ADONIN, Catedrais Neo-Sylvania | (Varre o pátio junto com o monge, igualzinho a ele. Só esqueceu a vassoura.) | Um livro antigo diz que ele tinha rosto de macaco. Contavam que a força dele fez a nossa pele. |
+| 16 | SABBEDE, Dutos Infernais | (Encosta num cano frio para se esquentar. Quem esquenta é o cano.) | Um livro antigo diz que o rosto dele era um fogo que brilhava. Contavam que a força dele fez o nosso cabelo. |
+
+**Yabel e Yobel** (cartões 4 e 5): uma tela dividida em duas, um ser de cada lado, com duas páginas no Bestiário (21:54: "Uma tela dividida em duas (Recomendado)").
+
+**Caim e Abel** (21:54: "cartao igual yabel e yobel. Só com os nomes. A descrição de ambos é "...""): uma tela dividida em duas, igual à de Yabel e Yobel, só com os nomes. A descrição de ambos é "...", texto final escolhido pelo líder. A cena da morte segue muda (seção 5.1), e a entrada no Bestiário segue a seção 5.4.
+
+**A conta, por extenso:** 16 seres com texto aprovado (os dez suaves e os seis com rosto, com um Athoth só). Com Caim e Abel, são 18 seres com cartão. São 16 telas: 14 de um ser, uma de Yabel e Yobel e uma de Caim e Abel.
+
+### 5.8 Nota de fontes dos cartões
+
+As tarefas dos dez são invenção do jogo, já aprovada. Os seis gestos novos são invenção da equipe. A letra no fim de cada linha indica a fonte, na tabela de fontes deste mesmo bloco.
+
+| Ser | O que está no texto antigo | O que é leitura ou invenção |
+|---|---|---|
+| Athoth | o rosto de ovelha, o apelido, a ligação com os ossos (A) | "quem corta o trigo" é explicação da palavra |
+| Harmas | o olho da inveja (A) e o olho do fogo (B) | disfarçar quando alguém olha |
+| Kalila-Oumbri | o nome (A); um Kalila aparece entre os encarregados do corpo (A) | que os dois sejam o mesmo é provável, sem certeza; por isso o "parece" |
+| Yabel | é o quarto numa lista (A); na outra, o quarto é Yobel (B) | um Jabel, talvez ele, está no mesmo grupo do Kalila; deixei fora do cartão |
+| Yobel | é o nono numa lista (A) e o quarto na outra (B) | nada além da tarefa |
+| Adonaios | é o único que recebe bem quem chega do alto (C) | li só em resumo; no texto, o visitante é Jesus, e o cartão não diz, por respeito |
+| Abrisene | só o nome (A); em outro livro, Akiressina (B) | nada além da tarefa |
+| Armoupiéel | só o nome (A); em outro livro, Harmupiael (B) | nada além da tarefa |
+| Melcheir-Adonein | só o nome (A); em outro livro, Archir-Adonin (B) | "rei" e "senhor" é leitura minha do som; falta conferir com quem conhece a língua |
+| Belias | fica sobre a profundeza do mundo dos mortos (A) | troquei "mundo dos mortos" por "embaixo do mundo", por causa das crianças |
+| Eloaiou | rosto de jumento; tendões (A) | "cordinhas" é explicação da palavra |
+| Astaphaios | rosto de hiena; carne (A) | o gesto |
+| Yao | rosto de cobra e sete cabeças; medula (A) | "miolo dos ossos" é a medula |
+| Sabaoth | rosto de dragão; sangue (A) | o gesto |
+| Adonin | rosto de macaco; pele (A) | o gesto |
+| Sabbede | rosto de fogo brilhante; cabelo (A) | o gesto |
+
+**Duas simplificações.** No texto, quem faz cada parte é uma força que trabalha junto com o arconte, e daí vem "a força dele". E a parte feita é da alma, como uma alma de osso. No cartão ficou só "ossos".
+
+**Falta conferir:** os sete rostos em livro de estudo, como o líder pediu, antes de desenhar.
+
+**Fontes** (consultadas em 30/12/2026; tudo aqui é paráfrase):
+
+| | Texto | Endereço |
+|---|---|---|
+| A | Livro Secreto de João (Apócrifo de João), tradução de Frederik Wisse: a lista das doze, os sete rostos, as sete partes do corpo, os encarregados do corpo, o fogo sem luz | https://www.earlychristianwritings.com/text/apocryphonjohn.html |
+| B | Evangelho dos Egípcios, tradução de Böhlig e Wisse: a outra lista das doze | https://www.earlychristianwritings.com/text/greatspirit.html |
+| C | Segundo Tratado do Grande Seth, só o resumo da Wikipédia: Adonaios recebe bem o visitante | https://en.wikipedia.org/wiki/Second_Treatise_of_the_Great_Seth |
+| D | Hipóstase dos Arcontes: eles mantêm as pessoas ocupadas e sem conhecimento | https://www.earlychristianwritings.com/text/archons.html |
+| E | Internet Encyclopedia of Philosophy, "Gnosticism": gnose quer dizer conhecimento; a centelha dentro das pessoas | https://iep.utm.edu/gnostic/ |
+| F | Wikipédia, "Archon (Gnosticism)": arconte quer dizer governante | https://en.wikipedia.org/wiki/Archon_(Gnosticism) |
+| G | Orígenes, Contra Celso, livro VI: os guardiões das portas e os nomes tirados de outro lugar. Vem da proposta dos arcontes; não reli hoje | https://www.newadvent.org/fathers/04166.htm |
+
 
 ---
 
@@ -241,7 +327,7 @@ Decisões do líder, 30/12/2026, 21:10 e 21:16. A pergunta dele ("qual a origem 
 - **Cada grupo reagiu do seu jeito** ("Cada grupo reagiu do seu jeito (Recomendado)"): os arcontes, irritados; os do alto (os seres de `pleroma-setiano.md`, como a Barbelo), para pôr as coisas no lugar, sem maldade (`barbelo.md` §1).
 - **Quem conta é o Seu Bertoldo, como história que ouviu** ("O Seu Bertoldo, como história que ele ouviu (Recomendado)"). O jogo não confirma nem nega: nem o narrador, nem o Diário, nem o Bestiário, nem os cartões afirmam a origem.
 - **Não é a origem do mundo.** A história diz de onde saíram os seres, e não de onde veio o mundo. A origem do mundo continua sem resposta (`demiurgo.md` §1).
-- **Momento (GW-41):** a Praça, na mesma cena em que o Seu Bertoldo explica o que é gnose como história para criança (seção 5.6), com o aviso de que os arcontes são ladrões de nomes (`arco-principal.md`, camada gnóstica). O ponto exato do Ato 1 e a forma da cena estão por decidir, e as falas passam pelo líder (GW-37, GW-43, GW-44).
+- **Momento (GW-41):** a Praça, na primeira vez que o Gus passa por ela, antes da conversa que já existe, na cena em que o Seu Bertoldo explica o que é gnose como história para criança (seção 5.6), com o aviso de que os arcontes são ladrões de nomes (`arco-principal.md`, camada gnóstica). O roteiro da cena 1 está aprovado (21:52) e o da cena 2, da origem, também (21:54); a cena 2 é cifrada e fica em `docs/_secret/seu-bertoldo-praca-origem.md`. As falas passam pelo líder (GW-37, GW-43, GW-44). Texto aberto da cena 1: `docs/narrative/dialogos/seu-bertoldo-praca-gnose.md`.
 
 ---
 
@@ -419,10 +505,11 @@ Cada ponta é decisão do líder, levada por `AskUserQuestion`, com a opção re
 - **P25. Encaixe dos sete setianos.** DECIDIDA em 30/12/2026: "Aprovo os sete lugares (Recomendado)", com os rostos conferidos em edição crítica (livro de estudo) antes do desenho. A conferência ainda não foi feita.
 - **P26. As doze.** DECIDIDA em 30/12/2026: "sao seres gnósticos, opcao 2, todos semelhantes aos gnosticos, mas bem suaves" (opção 2: cada um dos dez nomes ganha lugar e tarefa; Caim e Abel seguem a decisão de 24/12/2026). Lugar e tarefa aprovados em 30/12/2026, 21:10: "Opcao um" (seção 5.5).
 - **P27. Falas.** DECIDIDA em 30/12/2026: "2+3. As falas tem a ver com os originais". Cada um dos seis diz uma frase curta ao aparecer e tem um som próprio, com legenda que descreve o som (seção 9). As seis frases e os seis sons aprovados em 30/12/2026, 21:10 (seção 9.1). Falta o inglês, que o líder ainda não viu, e as legendas em inglês.
-- **P29. A conta dos cartões.** ABERTA. A resposta do líder de 21:16 fala em "dezessete" (os sete de rosto mais os dez nomes). Com um Athoth só, são dezesseis seres, e o Athoth entra uma vez só. Perguntas: o Athoth ganha um cartão ou dois (um por ser, recomendado)? Yabel e Yobel dividem um cartão ou têm um cada? Caim e Abel ganham cartão, ou a cena da morte (seção 5.1) basta?
-- **P30. O Seu Bertoldo explica gnose.** ABERTA. A cena em que ele conta, na Praça, o que é gnose como história para criança (seções 5.6 e 6.4) precisa conviver com o Bertoldo que com o Gus fala curto e finge ignorância (`bertoldo-platao.md` §1 e §2). Perguntas: quem ouve a história, o Gus sozinho ou o grupo; em que ponto do Ato 1; e o que ela diz do quase fim do mundo (o detalhe é da área cifrada).
+- **P29. A conta dos cartões.** RESPONDIDA em 30/12/2026, 21:52 e 21:54 (seção 5.7). Athoth: um só ("Valem os dez"; o líder foi avisado de que eram 16). Yabel e Yobel: uma tela dividida em duas, um ser de cada lado (21:54). Caim e Abel: uma tela dividida, só com os nomes, com a descrição "..." (21:54). A conta por extenso: 16 seres com texto aprovado; 18 seres com cartão; 16 telas, sendo 14 de um ser e 2 de tela dividida. A regra "um par que aparece junto conta como um" (21:10) vale para o encaixe de ambiente (seção 6.3) e não para a conta de cartões. A descrição de Caim e Abel é "...", texto final escolhido pelo líder. O "dezessete" da resposta de 21:16 é a conta de antes da lista aprovada.
+- **P30. O Seu Bertoldo explica gnose.** RESPONDIDA EM PARTE em 30/12/2026: a cena 1 é na Praça, como história para criança (21:18), com duas crianças e o Gus ouvindo de perto, antes da conversa que já existe (21:52, roteiro em `docs/narrative/dialogos/seu-bertoldo-praca-gnose.md`). A cena 2, da origem, é aprovada (21:54) e cifrada (`docs/_secret/seu-bertoldo-praca-origem.md`). As falas das duas cenas estão escritas e aprovadas em 30/12/2026; as falas em inglês seguem como proposta. Conflito a levar ao líder: a regra de `docs/design/narrativa/dialogue-tree-npc-intro.md`, seção 8, proíbe explicação do mundo na boca do Seu Bertoldo.
+- **Decisões da proposta de cartões (`gusworld-proposta-cartoes-gnose.md`, numeração do rascunho):** 1, versão A do primeiro cartão (21:52); 3, um Athoth só (21:52); 4, tela dividida para Yabel e Yobel, com duas páginas no Bestiário (21:54); 5, os seis com rosto com corpo no mapa (21:54); 6 e 7, os seis gestos e os textos (21:52); 9, o Seu Bertoldo conta na Praça, como história para criança (21:18); 10, roteiro da cena 1 aprovado, falas por escrever (21:52); 11 e 12, roteiro da cena 2 aprovado (21:54); 13, cartão de tela dividida para Caim e Abel, só com os nomes (21:54). **Fechadas em 30/12/2026:** 2 (a linha curta dos outros cartões) e 8 (o nome do livro antigo fica no Bestiário, não no cartão). Não há decisão aberta da proposta.
 - **P28. Tier absoluto dos seis.** DECIDIDA em 30/12/2026: "Opcao 1" (inimigos fortes, abaixo do Demiurgo), isto é, Elite, abaixo do Yaldabaoth, que é Mini-boss. Os números seguem com o `lead-game-designer` (`docs/design/mecanicas/combat.md` §13).
 
 ---
 
-**Última revisão:** 2026-12-30, 21:10 a 21:18. As respostas do líder sobre os arcontes: as seis frases e os seis sons; os dez seres só pelo gesto e pela brasa; um par que aparece junto conta como um (P21 ratificada); a origem dos seres contada pelo Seu Bertoldo, como história que ouviu; o texto antigo junto do nome no primeiro encontro; cópia do Ailoaeus sem barra de vida, de propósito; e o cartão grande para os que não lutam. Revisão anterior do mesmo dia: as oito respostas do líder sobre os arcontes, de 30/12/2026 (pontas P19, P23, P24, P25, P26, P27 e P28, e a nota da P21): seis inimigos, sete lugares, mesmo nome com o Bestiário dizendo o texto, força Elite, frase curta e som com legenda, bordas do mundo e lugar e tarefa para os dez nomes; P20 e P22 seguem abertas. Revisão anterior do mesmo dia: a cena da morte de Abel com a classificação em 16 anos e uma versão suave para o modo protegido (seção 5.4), pelas decisões do líder de 30/12/2026. Revisão anterior: 2026-12-25. Caim e Abel: a morte do Abel sem discurso, numa cena curta e muda, e, com a do Dante, em comum só o que as duas têm: nenhum discurso, a imagem que sai no instante e volta com quem morre já no chão, e nenhuma ferida à mostra, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e seção 12). Caim e Abel: a história de origem contada sem discurso, como a morte do Dante, pela decisão do líder de 25/12/2026 sobre a morte do Dante (seção 5 e ponta P21). Revisão anterior: 2026-12-24. Caim e Abel: a história de origem entra com a morte, contada de forma calada, como a do Dante, numa cena curta e muda, com os dois irmãos em figura humana comum, e depois da cena a presença dos dois é só pelos postos da bancada, pelas decisões do líder de 24/12/2026 (seção 5). Aguarda o líder nas pontas P20 e P22. Revisão anterior: 2026-10-11. Proposta N4.
+**Última revisão:** 2026-12-30, 21:10 a 21:54. Nona leva (21:49 a 21:54): as respostas sobre os cartões (seção 5.7), a forma dos pares (5.6 e 5.7), o mapa dos seis com corpo (5.5), o roteiro das duas cenas da Praça (6.4 e `docs/narrative/dialogos/`), e a conta por extenso (P29). Oitava leva (21:10 a 21:18): as seis falas, os dez suaves, a origem, o cartão grande e o nome do arconte no primeiro encontro.

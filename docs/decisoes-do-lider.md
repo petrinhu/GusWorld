@@ -6670,3 +6670,47 @@ Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opçã
 **Onde se aplica:** `docs/narrative/deep/antagonists/arcontes.md` (§5.5, §5.6, §6.3, §6.4 e §9), os ponteiros curtos em `demiurgo.md`, `pleroma-setiano.md` e `barbelo.md`, `docs/narrative/characters/bertoldo-platao.md`, `docs/narrative/diary/entries-fichas-bestiary.md` (§5), `docs/design/mecanicas/battle-screen.md` (§3.6) e `TODO.md` (D128, só a descrição).
 
 **Segue em aberto, com o líder:** o texto de cada cartão e a cena do Seu Bertoldo na Praça (GW-37, GW-43 e GW-44); o inglês das seis frases e as legendas em inglês; a conta dos cartões, porque o líder falou em dezessete e com um Athoth só são dezesseis seres (arcontes.md, P29); se o Seu Bertoldo conta a história ao Gus sozinho ou ao grupo, e em que ponto do Ato 1 (P30); como a cópia do Ailoaeus atrapalha sem a tela mentir; as pontas P20 e P22; a conferência dos sete rostos em livro de estudo; e o texto e o desenho antigo das bordas do mundo. Em `TODO.md`, item `D128`.
+
+## 2026-12-30, hora aproximada 21:49 a 21:54 e hora não medida, nona leva: cartões, telas, "compilar", cenas 16 e 17, falas do Seu Bertoldo e seis respostas
+
+Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz. Parte das respostas toca conteúdo cifrado, e aqui entra só o que pode ser público: onde a resposta é cifrada, o registro diz só "duas respostas da área cifrada" ou aponta a área.
+
+- **As cartas nas telas (21:49):** "As cinco famílias da luta (Recomendado)". Aplicado em `docs/design/ui-kit/REQUISITOS-UI.md` (seção 3) e no D65.
+- **As cores do jogo (21:49):** "As da tela de luta já aprovada (Recomendado)". Aplicado no mesmo registro e no D65.
+- **"Compilar" (21:49):** "Ficam as duas, com uma regra escrita (Recomendado)". A regra está em `docs/narrative/guia-dialogos.md`, seção 14.
+- **As cenas 16 e 17 (21:49):** "Com o Gus em outro cômodo (Recomendado)", no esconderijo, com o jogador ouvindo pela porta. Aplicado em `docs/narrative/comic-reliefs/cena-16-ela-esta-pensando.md` e `cena-17-pra-frente-e-pra-tras.md`, sem mudar as falas.
+- **A explicação de arconte no primeiro cartão (21:52):** "O guardião e a brasa (Recomendado)".
+- **Os dez cartões suaves (21:52):** "Valem os dez (Recomendado)".
+- **Os seis cartões com rosto (21:52):** "Valem os seis (Recomendado)". O líder foi avisado de que são 16 seres com texto e de que nenhum dos sete tem rosto de leão. Os rostos seguem a conferir em livro de estudo antes do desenho.
+- **O roteiro da cena 1 da Praça (21:52):** "Vale; pode escrever as falas (Recomendado)".
+- **O roteiro da cena 2 da Praça, a origem (21:54):** "Vale; pode escrever as falas (Recomendado)". O roteiro e as falas estão na área cifrada, em `docs/_secret/seu-bertoldo-praca-origem.md`.
+- **Os seis com rosto de animal no mapa (21:54):** "Com corpo".
+- **Yabel e Yobel (21:54):** "Uma tela dividida em duas (Recomendado)".
+- **Caim e Abel (21:54):** "cartao igual yabel e yobel. Só com os nomes. A descrição de ambos é "..."". A cena da morte segue muda.
+- **As falas da cena 1 e da versão curta (hora não medida):** "Valem as treze (Recomendado)" e "Vale, com o jogador levantando a folha (Recomendado)". Ficam em `docs/narrative/dialogos/seu-bertoldo-praca-gnose.md`.
+- **As falas da cena 2 (hora não medida):** "Valem as treze (Recomendado)". Cifradas, como o roteiro.
+- **As festas que caem fora dos meses do jogo (hora não medida):** "Pelos restos que ficaram (Recomendado)". Aplicado em `docs/narrative/tradicoes-cultura.md`.
+- **O Brunus e o Tusk na missão da Kola (hora não medida):** "O Brunus reaparece antes, e o Tusk vem atrás dele (Recomendado)". Aplicado em `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` (§3) e `docs/narrative/caminho-do-jogador.md` (Ato 3).
+- **Duas respostas da área cifrada (hora não medida):** registradas na própria área cifrada, nos arquivos de livros e da Selve Profunda opcional.
+
+**Onde se aplica:** `docs/narrative/deep/antagonists/arcontes.md` (§5.5, §5.6, §5.7, §5.8, §6.4 e §13), `docs/narrative/dialogos/seu-bertoldo-praca-gnose.md`, `docs/narrative/characters/bertoldo-platao.md`, `docs/design/narrativa/dialogue-tree-npc-intro.md` (§8, exceção das cenas da Praça), `docs/narrative/environments/01-cidade-cyber-gotica.md` (a telinha travada), `docs/narrative/guia-dialogos.md` (§14), `docs/narrative/comic-reliefs/` (cenas 16 e 17), `docs/design/ui-kit/REQUISITOS-UI.md` (§3) e `TODO.md` (D65 e D128, só a descrição).
+
+**Segue em aberto, com o líder:** o inglês das falas e das seis frases; a conferência dos sete rostos em livro de estudo; o texto e o desenho antigo das bordas do mundo; como a cópia do Ailoaeus atrapalha sem a tela mentir; as pontas P20 e P22; e a fonte e os slots especiais do kit (D65, itens 3 e 4). Conflito de cena: a fala da cena 1 em que o banco fica vazio, e a conversa que já existe com o Seu Bertoldo sentado. Em `TODO.md`, itens `D128` e `D65`.
+
+## 2026-12-30, hora não medida, nona leva (parte 2): botões do protegido, divisão dos 100%, depois do fim, caderneta, bateria caseira, Biblioteca e cartões
+
+Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz.
+
+- **Os botões do modo protegido (Cronovisor, cena a cena):** "Vale a divisão (Recomendado)": mortes e sangue, sustos, textos e contos, com a lista de cada um. Aplicado em `docs/design/mecanicas/trava-dos-pais.md` §5, com a coluna do botão agora decidida.
+- **A divisão dos 13 pontos acima dos 100%:** "5, 3, 3 e 2 (Recomendado)": revanche, conteúdo escondido, Novo Jogo+ e códigos clássicos. Aplicado em `docs/design/mecanicas/conquistas.md` §5.13.
+- **As conquistas que só existem no fim ou depois dele:** "Essas poucas são a exceção (Recomendado)". A nº 57 "Tudo Compilado": "Sim, junta todos os jogos salvos (Recomendado)".
+- **O aviso antes da última luta:** "Vale (Recomendado)", palavra por palavra, com os botões "Lutar agora" e "Voltar e terminar o que falta". Aplicado em `conquistas.md` §5.13.
+- **Como as receitas chegam ao caderno da mãe:** "O Gus conta à mãe, ela testa e escreve a página (Recomendado)". Aplicado em `docs/design/mecanicas/comidas-ingredientes-craft.md` §5.5.6 e `docs/narrative/biblioteca-cintilante.md` §10 (item 6).
+- **O que conta como "efeito bom" (espaguete):** "Tudo o que ajuda e dura turnos (Recomendado)". Cura na hora e escudo ficam de fora. Aplicado em `comidas-ingredientes-craft.md` §5.5.1h.
+- **Vazamento da bateria caseira:** "Quando fica velha, com aviso (Recomendado)". Sem papel na mochila: "Estraga um item que estava perto, e o jogo mostra qual (Recomendado)". Aplicado em `docs/design/mecanicas/materiais-de-apoio.md` §2.2 e `cartas-hardware-pirataria-energia.md`. Tempo, item escolhido e bateria inchada ficam para o `lead-game-designer` (`//PLAYTEST`).
+- **Biblioteca, salas de desafio:** "Sim, 5 no total, com os três andares (Recomendado)". Aplicado em `docs/design/orcamento-de-conteudo.md`, item 22.
+- **Cartões dos arcontes:** "A completa (Recomendado)" para o texto do primeiro cartão e dos seis com rosto; "Arconte: um guardião invisível das histórias antigas." (Recomendado) para a linha dos cartões seguintes. Fecham as decisões 2 e 8 da proposta. A descrição de Caim e Abel é "...", texto final escolhido pelo líder.
+
+**Onde se aplica:** `docs/design/mecanicas/trava-dos-pais.md` (§5), `docs/design/mecanicas/conquistas.md` (§5.13), `docs/design/mecanicas/comidas-ingredientes-craft.md` (§5.5.1h e §5.5.6), `docs/narrative/biblioteca-cintilante.md` (§10), `docs/design/mecanicas/materiais-de-apoio.md` (§2.2), `docs/design/mecanicas/cartas-hardware-pirataria-energia.md`, `docs/design/orcamento-de-conteudo.md` (item 22), `docs/narrative/deep/antagonists/arcontes.md` (§5.6, §5.7 e §13), e `TODO.md` (D128, só a descrição).
+
+**Segue em aberto, com o líder:** as falas em inglês; P20 e P22; a conferência dos sete rostos em livro de estudo; a fonte e os slots do kit (D65, itens 3 e 4). Leitura da equipe, a confirmar: a vitória na revanche conta para o extra do jogo salvo em que ela acontece.

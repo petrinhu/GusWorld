@@ -305,7 +305,7 @@ Na edição de 1815 o conto se chama *Der Jud' im Dorn* (vol. 2, nº 24, p. 133)
 3. **O título em português** dos versos de cerca de 1023.
 4. **O ano do João e Maria de Nápoles.** O líder aprovou "(1634)". O livro de Basile saiu entre 1634 e 1636, e este conto está na última parte: conferir numa edição crítica antes de imprimir.
 5. **Em que livro fica a receita do mingau doce.** Hoje ela não tem livro: o 5 ficou com os quatro pratos do vilarejo, e o 15 só traz lanche sem fogão, e o mingau vai ao fogo.
-6. **Como as oito receitas chegam ao caderno da mãe do Gus.** Ler o livro não ensina o prato; o caderno ensina, e falta dizer como elas entram nele (`docs/design/mecanicas/comidas-ingredientes-craft.md` §5.5.1g).
+6. **Como as oito receitas chegam ao caderno da mãe do Gus.** Respondido em 30/12/2026: "O Gus conta à mãe, ela testa e escreve a página (Recomendado)" (`docs/design/mecanicas/comidas-ingredientes-craft.md` §5.5.6). Ler o livro não ensina o prato; o caderno ensina. As conversas estão por escrever e passam pelo líder.
 7. **Quem reabriu a Biblioteca, e por quê** (livro 31; MI-89 de `misterios.md`).
 8. **O autor do livro 22** e o título final do livro 27.
 9. **Quem é a pessoa da "Zeladoria"** (livro 1): nome e jeito, com a aprovação do líder.

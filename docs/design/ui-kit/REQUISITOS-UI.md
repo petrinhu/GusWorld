@@ -65,3 +65,12 @@ Para cada item: a exigência que o mockup faz, e a alternativa equivalente que o
 ### 2.9 SVG vetorial embutido inline
 **Exigência:** ícones vetoriais pequenos (triângulo de play, engrenagem, seta de voltar, moldura hexagonal, colchete de canto), nítidos em mais de um tamanho de exibição.
 **Alternativa equivalente:** um sprite raster pré-renderizado no tamanho final necessário para cada uso; coerente, inclusive, com o registro pixel-art 2D do jogo (`GODS_LAWS.md`, GW-02), que já não pede nitidez vetorial em tempo real.
+
+## 3. Decisões do líder sobre as telas de carta (30/12/2026)
+
+Registro das escolhas do líder sobre o kit, origem do item D65 do `TODO.md`. Os arquivos de desenho dele (`00-tokens.html` a `91-mercado.html`) não foram alterados.
+
+- **Famílias das cartas nas telas (respondida, 30/12/2026, 21:49):** "As cinco famílias da luta (Recomendado)". As cartas usam Elétrico, Bioquímico, Sônico, Cinético e Criptográfico (`docs/design/mecanicas/battle-screen.md`). Os cinco rótulos do kit (eletrico, termico, grupo, biologico, anomalia) não valem para a família. A leitura de "grupo" como eixo de alvo (`docs/design/mecanicas/combat.md`, TargetShape) segue a confirmar, porque a resposta fala de família e não de alvo.
+- **Cores (respondida, 30/12/2026, 21:49):** "As da tela de luta já aprovada (Recomendado)". Valem as cores de `battle-screen.md` §2 (ciano #22D3EE, magenta #E11D74, latão #E8A33D, fundo #0c0f1a). As cores deste kit (ciano #3ad0e0, fundo #080b11) não são as do jogo.
+- **Fonte (aberta):** o kit declara fallbacks (Consolas, DejaVu Sans Mono); o canon de `terminal-estetica.md` diz sem fallback para o texto do jogo. Escolha do líder pendente.
+- **Slots especiais (aberta):** o kit rotula "slots especiais" no plural; o canon fixa um slot dedicado, marcado //PLAYTEST. Escolha do líder pendente.

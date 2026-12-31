@@ -4,10 +4,10 @@
 
 **Origem:** frente `LINGUAGENS-COMICAS-DISPUTAS`, aprovada pelo criador em 2026-07-27. Preenche o par **Jaci x Linda**, que o inventário achou VAZIO (lacuna L-04).
 
-**Contexto:** Ato 2, imediatamente depois de um combate. Primeira vez que as duas trabalham lado a lado sem ninguém no meio. As duas contam o tempo inteiro e nunca perceberam que a outra também é uma contadora. Requisito de elenco: só dispara com o Gus fora do grupo ativo.
+**Contexto:** Ato 2, no esconderijo, imediatamente depois de um combate. Primeira vez que as duas trabalham lado a lado sem ninguém no meio. As duas contam o tempo inteiro e nunca perceberam que a outra também é uma contadora. Requisito de elenco: só dispara com o Gus em outro cômodo, mexendo na bancada dele, e o jogador ouve pela porta (decisão do líder, 30/12/2026, 21:49).
 
 ```
-[CORREDOR, pós-combate. LINDA marca compasso com dois dedos no
+[ESCONDERIJO, pós-combate. O Gus está no outro cômodo, mexendo na bancada, com a porta fechada. LINDA marca compasso com dois dedos no
  cano da parede. JACI, ajoelhada, conta ampolas.]
 
 LINDA

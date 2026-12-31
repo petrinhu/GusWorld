@@ -384,6 +384,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 - **Entrada:** CJ3.05, com os três dias do Almagre ainda correndo, quando V-ALMAGRE = contar; CJ3.03, quando V-ALMAGRE = calar; a cadeia de missões é a única trava de acesso do jogo (C-02), e as listas por ato são travas de história (CJX.13).
 - **Acontece:** cadeia de missões no coração da Selve Profunda, fim da viagem; uma parada é a masmorra de oito níveis sob o Subsolo do Edifício Vance, pelo alçapão sob o tapete da bancada pesada, no próprio subsolo, e outra é a Biblioteca Cintilante, aonde o grupo leva o disco de ouro (CJX.15). O motivo da fuga do Brunus se revela aqui, e o Brunus reaparece no Ato 3 em todos os caminhos; o desfecho da cadeia fica fora deste índice.
 - **Próximos:** CJ3.07.
+- **Ordem da Kola (decisão do líder, 30/12/2026: "O Brunus reaparece antes, e o Tusk vem atrás dele (Recomendado)"):** o Brunus reaparece antes do passo 2 do traje (`docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` §3), e o Tusk vem atrás dele. A cadeia de missões segue na mesma ordem.
 - **Ref:** `docs/narrative/arco-principal.md` § "Etapa 2: Masmorra final, no coração da Selve Profunda"; `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` § "3. Cadeia de missão (beat sheet estrutural)"; `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` § "2. Conceito".
 
 #### CJ3.07 Ritual do Núcleo Kernbrot

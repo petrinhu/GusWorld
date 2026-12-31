@@ -10,6 +10,8 @@
 
 ## Calendário in-world detalhado
 
+**Como aparecem no jogo (decisão do líder, 30/12/2026: "Pelos restos que ficaram (Recomendado)"):** o jogo começa em 21/02, e as duas festas de fevereiro (a Calibração, em 8, e a Coletivista, em 13) já passaram. A do Reaproveitamento, de novembro, fica nos cartazes velhos e nas flores de plástico dos caminhões. Nenhuma data muda.
+
 GusWorld usa calendário solar de **12 meses, 30-31 dias**, herdado intacto da Era 2. Estações, que mudam nos equinócios e solstícios: primavera (do equinócio de setembro ao solstício de dezembro), verão (do solstício de dezembro ao equinócio de março), outono (do equinócio de 21 de março ao solstício de 22 de junho), inverno (do solstício de junho ao equinócio de setembro). Hemisfério sul (importa pra clima das festividades).
 
 ### Festividades canônicas (5 maiores)
@@ -215,6 +217,8 @@ Movimento original (Era 2 tardia) era performance artística genuína. Anual, mo
 ---
 
 ## 7. Festival do Reaproveitamento (FIR, anual, novembro)
+
+**Como aparecem no jogo (decisão do líder, 30/12/2026: "Pelos restos que ficaram (Recomendado)"):** o jogo começa em 21/02, e as duas festas de fevereiro (a Calibração, em 8, e a Coletivista, em 13) já passaram. A do Reaproveitamento, de novembro, fica nos cartazes velhos e nas flores de plástico dos caminhões. Nenhuma data muda.
 
 ### Origem
 

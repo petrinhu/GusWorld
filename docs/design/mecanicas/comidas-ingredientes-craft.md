@@ -166,7 +166,7 @@ o número (magnitude, se dispensa 1 ou os 2 efeitos de uma vez) dentro deste tet
 O líder escolheu as nove uma a uma e aprovou os efeitos em 30/12/2026: "Valem as quatro
 (Recomendado)" para as do vilarejo (linhas 13 a 16), "Valem as quatro (Recomendado)" para as da
 merenda (linhas 17 a 20) e "O barulho atrai os guardas (Recomendado)" para a pipoca. A receita de
-verdade das oito primeiras está em `docs/narrative/biblioteca-cintilante.md` §8.
+verdade das oito primeiras está em `docs/narrative/biblioteca-cintilante.md` §8. Como elas entram no caderno (decisão do líder, 30/12/2026, "O Gus conta à mãe, ela testa e escreve a página (Recomendado)"): ver §5.5.6.
 
 **Onde o efeito encosta no que já existe** (leitura do `narrative-designer`, a conferir com o
 `lead-game-designer`):
@@ -229,9 +229,7 @@ Na resposta de 30/12/2026, o líder também disse, verbatim: "O morador ensina, 
 1. **Os números e o preço.** O `economy-designer` propõe, pela régua do comedimento (`economia.md`
    §0.1). Um efeito que dobra o seguinte só vale o prato se o seguinte também for caro ou raro,
    senão o par vira ritual obrigatório antes de toda luta (a mesma amarra do §5.5.1e).
-2. **O que conta como "efeito bom".** Falta a lista: a cura aos poucos, os aumentos de defesa, de
-   velocidade e de precisão, o escudo do pão de alho, a imunidade do macarrão ao alho e óleo? E uma
-   cura de uma vez só, que não dura nada, fica fora?
+2. **O que conta como "efeito bom": decidido** (30/12/2026, "Tudo o que ajuda e dura turnos (Recomendado)"). Vale tudo o que ajuda e dura turnos: defesa, velocidade, precisão, ataque, cura aos poucos e imunidade. Cura na hora e escudo ficam de fora.
 3. **O que "dobrar a duração" quer dizer** quando a duração não é contada em rodadas: a pizza de atum
    dura "até o próximo descanso" (§5.5.1e), e a imunidade e o escudo têm duração própria
    (§5.5.1c e §5.5.1d). E quando a duração é contada, a conta é em rodadas ou em turnos de quem tem o
@@ -461,6 +459,8 @@ tem seu próprio requisito de desbloqueio (ver §5.5.6, que nomeia isso como lac
 depende de como a caderneta distribui as receitas, não de quando a interação abre).
 
 ### 5.5.6 A caderneta na mecânica: cada receita nova é uma página escrita à mão pela mãe (decisão do líder, 2026-08-25)
+
+**Como a receita chega ao caderno (decisão do líder, 30/12/2026): "O Gus conta à mãe, ela testa e escreve a página (Recomendado)".** Ler o livro da Biblioteca não ensina o prato. As conversas em que o Gus conta a receita e a mãe testa estão por escrever e passam pelo líder (GW-43, GW-44).
 
 **A decisão:** aprender a cozinhar um prato É ler mais uma página escrita à mão por Gargi Vance.
 O craft de comida não é uma bancada abstrata que "desbloqueia receita": é, mecanicamente, a

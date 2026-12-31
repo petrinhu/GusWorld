@@ -71,9 +71,9 @@ O responsável não libera tudo de uma vez. São três partes, cada uma com o se
 5. O tempo para ler e reagir não muda. Para isso existe o modo sem pressa.
 6. Nenhum aviso de "cena cortada" aparece no meio do jogo.
 
-**As 19 cenas e textos com versão suave ("As 19 fortes e médias (Recomendado)").** A coluna do botão é proposta, fora a da linha 19, que o líder decidiu: "Mortes e sangue (Recomendado)". O texto de cada versão suave ainda não está escrito.
+**As 19 cenas e textos com versão suave ("As 19 fortes e médias (Recomendado)").** A coluna do botão está decidida pelo líder (30/12/2026: "Vale a divisão (Recomendado)"): mortes e sangue (cenas 1 a 4, 9 e 10), sustos (cenas 11, 12 e 15 a 18) e textos e contos (cenas 5 a 7, 13 e 14). A cena 8 é escolhida pelo Cronovisor, cena a cena. A 19 segue a decisão anterior: "Mortes e sangue (Recomendado)". O texto de cada versão suave ainda não está escrito.
 
-| # | Cena ou texto | Modo aberto | Modo protegido | Botão (proposta) | Onde está (`docs/`) |
+| # | Cena ou texto | Modo aberto | Modo protegido | Botão (decidido) | Onde está (`docs/`) |
 |---|---|---|---|---|---|
 | **Fortes** | | | | | |
 | 1 | Morte do Dante | a imagem vai para o rosto da mãe; ele aparece no chão, com pouco sangue, e diz as cinco frases | "A mesma cena, sem sangue (Recomendado)" | mortes e sangue | `narrative/arco-principal.md`, `narrative/characters/dante-grid.md` |

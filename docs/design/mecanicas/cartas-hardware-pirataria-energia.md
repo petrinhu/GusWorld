@@ -601,6 +601,8 @@ como item craftável); nascem quando alguém precisar deles, não aqui. A bateri
 craftada tem, junto dos dois insumos líquidos, três materiais sólidos — zinco, cobre e grafite —,
 sem degrau próprio, todos obrigatórios.
 
+**Vazamento da bateria caseira (decisão do líder, 30/12/2026):** a bateria caseira vaza quando fica velha ("Quando fica velha, com aviso (Recomendado)"), sem sorteio, e aparece inchada antes, como aviso. Com papel de embrulho na mochila, o papel absorve o vazamento. Sem papel, o vazamento "Estraga um item que estava perto, e o jogo mostra qual (Recomendado)". Nunca estraga carta nem item da história. Quanto tempo leva para ela ficar velha, qual item é escolhido e como se livrar da bateria inchada ficam para o `lead-game-designer`, marcados `//PLAYTEST`.
+
 **Consequência de desenho, não de balanceamento (decisão do líder, 05/09/2026): a bateria caseira
 é fraca por FÍSICA, não por decreto de balanceamento.** A química cítrica com o par zinco/cobre
 entrega tensão baixa por natureza — é exatamente essa fraqueza real que a torna "melhor que nada"
