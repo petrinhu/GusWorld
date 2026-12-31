@@ -2,6 +2,8 @@
 
 **Status:** proposta do `economy-designer`, decidida pelo líder em 22/12/2026 apenas quanto à existência do catálogo próprio (`docs/decisoes-do-lider.md`, linhas 457 e 460). Todo o resto deste documento é proposta, a ratificar pelo líder item a item; nada aqui é canon antes disso.
 
+**Decidido pelo líder em 30/12/2026, 21:00 (`docs/decisoes-do-lider.md`, sétima leva):** um papel por compra; até 20 papéis empilham no mesmo espaço da mochila; a bateria que vaza é a que o jogador fabrica; e o papel sujo vai para o descarte certo, junto das baterias usadas. O que segue em aberto está em §2.1, §2.2 e §5.
+
 **Escopo:** material que serve de apoio a outro sistema (compra, bateria) e que não é ingrediente de comida, nem de poção ou implante, nem material da bateria. Essa definição é do agente, não do líder (L-07). Cross-ref: `economia.md` §0.1 e §7.8; `cartas-hardware-pirataria-energia.md` §5; `comidas-ingredientes-craft.md` §5.5.2; `docs/narrative/comic-reliefs/homenagens-diegeticas.md` (EE-4).
 
 ---
@@ -20,14 +22,16 @@
 
 ### 2.1 Embrulhar o que se compra
 
-- Efeito mínimo proposto, sem sistema novo: a compra sai da loja já embrulhada e entra no inventário pronta para uso, sem passo de desembrulhar; o papel fica com o jogador, 1 por compra (`//PLAYTEST`, proposta do agente).
-- **Decisão em aberto, o gancho da loja:** quais lojas embrulham (cartas, Hospital, Sucata Honesta, lojas de ingredientes, mercado negro) e se a conta é por compra ou por item comprado.
+- Efeito mínimo proposto, sem sistema novo: a compra sai da loja já embrulhada e entra no inventário pronta para uso, sem passo de desembrulhar; o papel fica com o jogador.
+- **Decidido pelo líder em 30/12/2026, 21:00:** um papel por compra (verbatim: "opcao 1. Mas pode empilhar até 20 papeis no mesmo espaço da mochila"). Ou seja, até 20 papéis empilham no mesmo espaço da mochila. Se essa pilha vale só para o papel ou para todo consumível não está dito; `cartas-technomagik.md` §4 não fala de pilha. Os números do efeito seguem `//PLAYTEST`.
+- **Decisão em aberto, o gancho da loja:** quais lojas embrulham (cartas, Hospital, Sucata Honesta, lojas de ingredientes, mercado negro). A conta já é por compra, decidido em 30/12/2026.
 
 ### 2.2 Conter o vazamento da bateria
 
-- **Lacuna:** `cartas-hardware-pirataria-energia.md` não tem vazamento de bateria, nem como estado, nem como evento, nem como consequência; a busca em `docs/design/`, `docs/tech/` e `docs/narrative/`, fora das áreas cifradas, não achou ocorrência. A "vazão" da linha 248 é a taxa máxima de descarga por turno, não vazamento.
+- **Decidido pelo líder em 30/12/2026, 21:00:** a bateria que vaza é a que o jogador fabrica ("A que o jogador fabrica (Recomendado)"), ou seja, a caseira.
+- **Lacuna no documento de energia:** `cartas-hardware-pirataria-energia.md` ainda não tem vazamento de bateria, nem como estado, nem como evento, nem como consequência; a busca em `docs/design/`, `docs/tech/` e `docs/narrative/`, fora das áreas cifradas, não achou ocorrência. A "vazão" da linha 248 é a taxa máxima de descarga por turno, não vazamento.
 - O que já existe no mesmo documento e esta entrada não altera: a bateria descarregada é lixo tóxico que não se joga fora (linha 516) e vai para o compartimento de baterias usadas (linha 517); a pirata tem três riscos (linha 527), que a caseira herda (linha 676); a caseira leva dois insumos líquidos e três materiais sólidos (linhas 573, 582 e 600).
-- Proposta, condicionada à lacuna: quando uma bateria vazar com papel no inventário, 1 papel é consumido e absorve o vazamento, sem ação do jogador (`//PLAYTEST`, proposta do agente). O papel não muda capacidade, vazão, saúde nem os riscos da bateria.
+- Proposta, condicionada à lacuna: quando a bateria caseira vazar com papel no inventário, 1 papel é consumido e absorve o vazamento. Depois, o papel sujo vai para o descarte certo, junto das baterias usadas (decidido em 30/12/2026, 21:00: "Vai para o descarte certo, junto das baterias usadas (Recomendado)"). Em aberto: se absorver exige ação do jogador (`//PLAYTEST`, proposta do agente). O papel não muda capacidade, vazão, saúde nem os riscos da bateria.
 
 ### 2.3 Fonte e custo
 
@@ -52,8 +56,8 @@ O item do INBOX do `TODO.md` de 05/09/2026 contava "quatro materiais da bateria"
 ## 5. Lacunas e pendências
 
 - **Identidade do papel (decisão do C-level de 23/12/2026, a ratificar):** o papel de embrulho é um papel comum e absorvente, separado do papel alumínio colorido do Cogumelo-Recuperador (`homenagens-diegeticas.md`, linhas 35, 40 e 52). As duas funções ditas pelo líder pedem um papel que vem em toda compra de rotina e que absorve líquido; o alumínio sai de um drop único e não absorve. O alumínio fica como candidato a uma segunda entrada, com decisão própria (§1).
-- **Vazamento:** se existe; que bateria vaza, entre as candidatas que o canon já descreve (a caseira, com insumos líquidos, linha 573; a pirata, que pode danificar a carta, linha 527; a descarregada, no compartimento de baterias usadas, linhas 516 e 517); em que momento; e o que acontece quando não há papel.
-- **Papel usado:** depois de absorver a substância tóxica, se ele vira resíduo que, como a bateria descarregada (linha 516), não pode ser jogado fora.
+- **Vazamento:** decidido que é a bateria caseira, com insumos líquidos (linha 573), em 30/12/2026. Em aberto: em que momento ela vaza, e o que acontece quando não há papel. A pirata (linha 527) e a descarregada (linhas 516 e 517) não entram nesta decisão.
+- **Papel usado:** decidido em 30/12/2026, 21:00: vai para o descarte certo, junto das baterias usadas. O slot de baterias usadas de `cartas-hardware-pirataria-energia.md` (linha 518) já é esse destino; nada em aberto aqui.
 - **Quantidade carregada:** quantos papéis o jogador leva e em que espaço do inventário.
 - **Régua do comedimento** (`economia.md` §0.1, linha 25): a fonte por compra dá mais papel, e mais proteção, a quem compra mais; a verificação fica para quando o vazamento existir.
 - Pendente: ajustar `docs/design/mecanicas/economia.md` (§7.8, ponteiro para este catálogo) pela sua própria ratificação.
@@ -62,4 +66,4 @@ O item do INBOX do `TODO.md` de 05/09/2026 contava "quatro materiais da bateria"
 
 ---
 
-**Última revisão:** 23/12/2026 (criação; decisão do líder do mesmo dia sobre a existência do catálogo, `docs/decisoes-do-lider.md`, linha 457).
+**Última revisão:** 30/12/2026, 21:00 (hora aproximada): papel por compra, pilha de até 20, vazamento na bateria caseira e descarte, pela sétima leva do líder. Revisão anterior: 23/12/2026 (criação; decisão do líder do mesmo dia sobre a existência do catálogo, `docs/decisoes-do-lider.md`, linha 457).

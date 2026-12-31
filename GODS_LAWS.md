@@ -78,6 +78,7 @@ Cite these laws as GW-NN and those of the global GODS_LAWS as L-NN. Read a proje
 | [GW-41](#gw-41) | write, approve or cut lore, a character, place, tale, card or world document, or decide what of it the game shows |
 | [GW-42](#gw-42) | read, search or review lore, story, characters, cards, timeline or game design, or dispatch an agent to do it |
 | [GW-43](#gw-43) | write, propose, review or commission a line of character dialogue |
+| [GW-44](#gw-44) | write, propose or review a dialogue scene in which a character makes a gesture |
 
 ---
 
@@ -352,3 +353,9 @@ When you read lore, read the encrypted areas too: `docs/_secret/` and `docs/narr
 **Data:** ordem do líder, 28/12/2026. **Verbatim:** *"crie lei apontando para essas regras"*. Texto aprovado pelo líder por AskUserQuestion, verbatim: *"Gravar assim"*. A redação é do agente, aprovada pelo líder com o texto mostrado.
 
 Before writing a line of dialogue, follow section 13 of docs/narrative/guia-dialogos.md: first a beat sheet (who wants what in the scene), shown to the leader; only then the lines, with speech constraints (short sentences, interruptions, self-corrections, moderate slang) anchored in who speaks and where. Check the lines against the machine-writing markers listed there, taken from the /humanizar skill. When you dispatch a writer, order it to do the same.
+
+## GW-44
+
+**Data:** ordem do líder, 30/12/2026. **Verbatim:** *"torne lei a parte do texto teatral"*, e a frase dele das 21:00: *"como nao posso fazer tantas animacoes para os sprites, muita coisa fica como escrita de roteiro teatral com os gestos incluidos."* Texto aprovado pelo líder por AskUserQuestion, verbatim: *"Gravar assim (Recomendado)"*. A redação é do agente, aprovada pelo líder com o texto mostrado.
+
+Write dialogue scenes as stage script. When a character makes a gesture that the sprite does not animate, write the gesture in parentheses, after the character's name and before the line, so the player reads it on screen. Leader's example: `Gus (olhando por cima dos ombros de Cauã): "É, deve ser isso."` Do not ask for new animation for a gesture that can be written. This applies to every new line of dialogue. Existing lines gain the gesture when they are edited. GW-43 still comes first: the beat sheet before the lines.

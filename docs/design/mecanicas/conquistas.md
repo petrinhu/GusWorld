@@ -280,14 +280,32 @@ A conquista de vencer luta pede uma **dificuldade mínima** do jogo salvo, salvo
 - **Nenhuma**, para a nº 12 (vencer a primeira luta), que é marco da história e não pede dificuldade mínima.
 - **Fácil**, para a de aprender a trocar as cartas da mão, a de variar o grupo e as duas de vencer uma luta qualquer: nº 44, 87, 101 e 136. Como o Fácil é a dificuldade mais baixa, as quatro acontecem em qualquer dificuldade, e a luta pulada pela oferta do Fácil não conta para elas (§5.11).
 
-### 5.13 A conta dos 100% do jogo (30/12)
+### 5.13 A conta dos 100% do jogo, o extra acima dela e o que vem depois do fim (30/12)
 
-Completar 100% do jogo abre o "Core Dump", o panteão dos chefes (26/12, `docs/decisoes-do-lider.md`). Conta tudo o que existe no jogo para descobrir, com estas quatro regras do líder:
+Completar 100% do jogo abre o "Core Dump", o panteão dos chefes (26/12, `docs/decisoes-do-lider.md`), e com ele a revanche contra os chefes. A conta dos 100% reúne o que existe no jogo para descobrir, com estas regras do líder:
 
-- **O que fica de fora:** os códigos clássicos, os feitos de habilidade e os dias marcados no calendário real ("Códigos, façanhas e datas (Recomendado)").
+- **O que fica de fora dos 100%:** as façanhas de habilidade e os dias marcados no calendário real ("Códigos, façanhas e datas (Recomendado)", decisão original). Os códigos clássicos saíram desta lista em 30/12 e entram no extra, como abaixo.
 - **A escolha que fecha uma parte do jogo:** o que ela fechou sai da conta daquele jogo salvo ("Não, sai da conta (Recomendado)"). Dois jogos salvos com 100% podem ser diferentes.
 - **O que passou porque a história andou,** como uma festa: há sempre outro jeito, mais tarde, de aprender o mesmo ("Há outro jeito depois (Recomendado)"). Cada caso pede esse segundo caminho, por escrever.
 - **A luta pulada pela oferta do Fácil (§5.11):** o chefe fica no lugar dele à espera de uma revanche, e vencê-lo completa a ficha ("O chefe espera revanche (Recomendado)"). A razão, na história, de ele continuar ali se escreve caso a caso.
+
+**Passar de 100% (30/12, 21:06).** O total passa a ser **113%**. Os 13 pontos acima dos 100% vêm de quatro partes, todas com o sim do líder ("Recomendado"):
+
+- **Vencer todos os chefes na revanche** contra os chefes do "Core Dump".
+- **O conteúdo só do Novo Jogo+.**
+- **Os códigos clássicos.**
+- **Conteúdo escondido** (detalhe na área cifrada), que fica fora dos 100% e entra no extra.
+
+Passar de 100% nunca é exigido para abrir a revanche contra os chefes. Como os 13 pontos se dividem entre as quatro partes fica em aberto.
+
+**Depois do fim (30/12, 21:00 e 21:03).** Depois do fim, o jogador anda pelo mundo inteiro naquele jogo salvo ("opcao um, mas nao recebe mais os badges"), mas as conquistas param de ser ganhas nele: "Trava naquele jogo salvo, com aviso antes da última luta (Recomendado)". O jogo avisa antes da última luta. Quem perdeu alguma conquista ganha em outro jogo salvo ou no Novo Jogo+. Os 100% continuam contando e abrem a revanche contra os chefes.
+
+**Dúvidas em aberto, sem decisão:**
+
+- As conquistas que só existem no fim ou depois dele: a nº 19 (terminar a campanha), a nº 105 (créditos), as da revanche contra os chefes e a nº 57 ("Tudo Compilado"), que pede todas as outras. Pela trava, a nº 57 não se ganha no jogo salvo em que a história acabou antes de tudo. Se ela ou as outras podem vir de outro jogo salvo, como a platina junta jogos salvos (§5.4), não está decidido.
+- Se a vitória na revanche, que vem depois do fim, conta para o extra daquele jogo salvo. A trava fala das conquistas e não diz o que acontece com o extra.
+- O texto do aviso antes da última luta, que ainda não foi escrito.
+- Como os 13 pontos acima dos 100% se dividem entre as quatro partes.
 
 ---
 
@@ -517,7 +535,7 @@ Nenhuma pede repetir luta, e nenhuma é só do Hardcore. As de diamante ficam fo
 
 ---
 
-**Última revisão:** 30/12/2026, hora não medida: o envio à Steam começa conforme a idade, e a trava dos pais não muda conquista nenhuma (§5.5); o público de referência de 14 anos separado da classificação 16 (§3, pergunta 6), pelas decisões do líder de 30/12/2026. Revisão anterior: 30/12/2026, hora não medida: a conta dos 100% do jogo (§5.13), pelas decisões do líder de 30/12/2026. Revisão anterior: 30/12/2026, 09:40: a nº 77 se fecha gastando os 8 pontos da árvore (§6), pela decisão do líder de 30/12/2026. Revisão anterior: 30/12/2026: a troca paga de lado na árvore de habilidade entra na nota da nº 77 (§6), pela decisão do líder de 30/12/2026 (07:58). Revisão anterior: 25/12/2026: o catálogo medido do Bestiário passa a 20 espécies e a 84 eventos no máximo (§2.9), com a volta da luta contra o eco dos mestres no arco do Bento, pela decisão do líder de 25/12/2026; a dificuldade mínima Fácil para a nº 101 e a nº 136 (§5.12 e as linhas delas na §6), pela decisão do líder de 25/12/2026; e o jogo salvo que sai do Difícil deixando de destravar o Hardcore, com o aviso de baixar que diz isso (§5.8), pelas decisões do líder de 24/12/2026.
+**Última revisão:** 30/12/2026, 21:00 a 21:06 (horas aproximadas): §5.13, com o extra acima dos 100% (113%), o que vem depois do fim e as dúvidas em aberto. Revisão anterior: 30/12/2026, hora não medida: o envio à Steam começa conforme a idade, e a trava dos pais não muda conquista nenhuma (§5.5); o público de referência de 14 anos separado da classificação 16 (§3, pergunta 6), pelas decisões do líder de 30/12/2026. Revisão anterior: 30/12/2026, hora não medida: a conta dos 100% do jogo (§5.13), pelas decisões do líder de 30/12/2026. Revisão anterior: 30/12/2026, 09:40: a nº 77 se fecha gastando os 8 pontos da árvore (§6), pela decisão do líder de 30/12/2026. Revisão anterior: 30/12/2026: a troca paga de lado na árvore de habilidade entra na nota da nº 77 (§6), pela decisão do líder de 30/12/2026 (07:58). Revisão anterior: 25/12/2026: o catálogo medido do Bestiário passa a 20 espécies e a 84 eventos no máximo (§2.9), com a volta da luta contra o eco dos mestres no arco do Bento, pela decisão do líder de 25/12/2026; a dificuldade mínima Fácil para a nº 101 e a nº 136 (§5.12 e as linhas delas na §6), pela decisão do líder de 25/12/2026; e o jogo salvo que sai do Difícil deixando de destravar o Hardcore, com o aviso de baixar que diz isso (§5.8), pelas decisões do líder de 24/12/2026.
 
 **Revisão anterior:** 24/12/2026: a oferta do Fácil aceita contando como luta pulada (§5.11); a dificuldade que o jogador baixa quantas vezes quiser, nunca sobe e não baixa no save Hardcore (§5.8); a dificuldade mínima das conquistas de vencer luta, Médio para as de luta grande e Fácil para a nº 44 e a nº 87, com a nº 45 e a nº 58 no Médio, a nº 58 valendo para todas as lutas da masmorra, e a nº 12 sem mínimo (§5.12 e as linhas delas na §6); a conquista ganha no álbum da máquina e no jogo salvo e, jogando pela Steam, também na Steam (§0, §5.4); e as 31 conquistas recomendadas, que fecham as 144 em 70 bronze, 34 prata, 34 ouro, 1 platina e 5 diamante (§6 e §6.13 a §6.16), com a nº 100 entre as presas a data (§5.9), a nº 121 entre as de dificuldade (§5.8), a nº 137 no Médio e a nº 101 e a nº 136 com o mínimo a definir (§5.12) e o furo aceito de fechar o jogo no meio da luta (nº 52 e nº 121), pelas decisões do líder de 24/12/2026; as perguntas abertas da §3 numeradas de 1 a 9.
 

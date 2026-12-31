@@ -215,7 +215,7 @@ Lembrar, ao escrever qualquer fala dele: **fala curta não é o padrão dele, é
 
 **A régua entre "vira prosa" e "vira sistema" é CASO A CASO, não uma lei geral (registrado em 2026-08-04, para ninguém "corrigir" depois).** A escada de 8 degraus (Q3) ficou decidida como só prosa: nada de medidor de paciência, nada de estado numérico derivado dela, porque ela **perde** ao virar número. Mas duas outras respostas do líder, na mesma leva de perguntas, foram o oposto: insistir num assunto imposto ao Gus (Q5) passou a fazer um NPC perder afinidade e mudar de estado de diálogo, e o "eu avisei" (Q6) passou a ser escolha do jogador (ouvir ou ignorar o aviso), com consequência distinta e reconhecimento de mérito quando ouvido a tempo. **As três respostas não se contradizem.** A régua não é "personalidade do Gus não vira sistema"; é que a afinidade e a escolha do aviso são **decisões do jogador**, e decisão do jogador é justamente o que merece sistema, enquanto a escada é textura de cena que só existe para ser lida em prosa. Ao decidir se um traço novo do Gus vira mecânica, perguntar: isto é o jogador escolhendo algo, ou é o personagem sendo descrito? Detalhe completo das quatro perguntas (Q4 a Q7): `docs/narrative/PERGUNTAS-CANON-GUS-AHSD-2026-08-01.md`. **O desenho das três, aprovado pelo líder em 30/12/2026, não mora neste guia:** `docs/design/mecanicas/pessoas-que-lembram.md` §3, `docs/design/mecanicas/aviso-do-gus.md` e `docs/design/mecanicas/cena-do-palco-do-festival.md`.
 
-**A palavra alterada de propósito (traço dado pelo líder em 30/12/2026).** De vez em quando, o Gus altera uma palavra por gosto. O exemplo do líder é "intesserante". **A grafia é proposital, e nenhuma revisão a corrige**, nem corretor automático nem revisor de texto. Não é toda hora, e quem escolhe a palavra e o lugar é o líder, como em toda fala do Gus (GW-37). Detalhe em `gus.md`, seção "A palavra alterada de propósito".
+**A palavra alterada de propósito (traço dado pelo líder em 30/12/2026).** De vez em quando, o Gus altera uma palavra por gosto. O exemplo do líder é "intesserante". **A grafia é proposital, e nenhuma revisão a corrige**, nem corretor automático nem revisor de texto. Não é toda hora, e quem escolhe a palavra e o lugar é o líder, como em toda fala do Gus (GW-37). As três trocas dadas pelo líder em 30/12/2026, 21:06, são: interessante vira "intesserante"; cavalo vira "vacalo"; passarinho vira "saparinho". Só essas três. Detalhe em `gus.md`, seção "A palavra alterada de propósito".
 
 ### 12.1 O estudo dele é apetite, não esforço (adendo do líder, 2026-08-01)
 
@@ -345,6 +345,7 @@ Gus (olhando por cima dos ombros de Cauã): "É, deve ser isso."
 ```
 
 - **Ligação:** é a mesma decisão do gesto escrito sem animação de 28/12/2026 (`docs/decisoes-do-lider.md`, "2026-12-28, fala 3 da Zona do Silêncio: gesto escrito, sem animação").
+- **Lei:** GW-44 em `GODS_LAWS.md`, com o texto aprovado em 30/12/2026 ("Gravar assim (Recomendado)"). Vale para toda fala nova; as prontas ganham o gesto quando forem mexidas.
 
 ---
 
