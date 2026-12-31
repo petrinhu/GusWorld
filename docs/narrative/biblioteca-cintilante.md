@@ -35,7 +35,7 @@ A Biblioteca é subterrânea, e por isso os andares descem: do que todos conhece
 | Andar | Abre | Como | Livros |
 |---|---|---|---|
 | Primeiro | Ato 1 | já reaberto, com um boato que leva até lá (25/12/2026, 21:28) | 1 a 21 |
-| Segundo | Ato 2 | com o saber do arquivo da Ordem, que o rádio traz (25/12/2026, 21:24) | 22 a 29 |
+| Segundo | Ato 2 | com a primeira parte do arquivo da Ordem que o rádio traz, depois de CJ2.00a, em qualquer ordem de arcos (30/12/2026, 22:11) | 22 a 29 |
 | Terceiro | Ato 3 | na última preparação, antes da subida (25/12/2026, 21:32) | 30 a 34 |
 
 **A pergunta que a Biblioteca faz (tema): quem pode ler?**
@@ -73,8 +73,8 @@ A estante do povo. Muitos livros chegam por doação de quem vem ler, e por isso
 | 15 | Merenda sem Fogo | a merendeira da escola | estante | **receitas:** 3 lanches sem fogão (seção 8) | 1 |
 | 16 | O Livro do Remendo | consertador do Mercado da Sucata Honesta | estante | **craft:** a bancada e três consertos de verdade, com a pilha de limão; nada que responda enigma | 1 |
 | 17 | Vocabulário da Beira da Selve | professora que anda de vila em vila | estante | **dicionário** do falar da fronteira, com um pouco de Sylvarin; não traduz os nomes das entradas das dungeons | 1 |
-| 18 | Contos do Pote e da Neve | a decidir (seção 10) | estante | **infantil:** contos antigos até 1697, em ordem de ano, leves para todos e fortes só com autorização (seção 9) | 1 |
-| 19 | Contos da Mata Fechada | a decidir (seção 10) | estante | **infantil:** os contos dos irmãos Grimm, em ordem de ano, leves para todos e fortes só com autorização (seção 9) | 1 |
+| 18 | Contos da Mata Fechada | Querubina das Feiras, contadora de histórias que anda de feira em feira | estante | **infantil:** contos antigos até 1697, em ordem de ano, leves para todos e fortes só com autorização (seção 9) | 1 |
+| 19 | Contos do Pote e da Neve | os irmãos Crispim e Crispiniano, sapateiros que trocam conserto por história | estante | **infantil:** os contos dos irmãos Grimm, em ordem de ano, leves para todos e fortes só com autorização (seção 9) | 1 |
 | 20 | Atlas das Trilhas Antigas | cartógrafo viajante | estante | **mapa:** as três trilhas do Êxodo, por marcos no caminho; o jogador copia à mão no mapa dele | 1 |
 | 21 | A Casa das Vinte e Uma Famílias | escrivã do Pelicano Branco | estante | **famílias:** quem atravessou no Êxodo, uma página por casa | 1 |
 
@@ -84,7 +84,7 @@ Os detalhes estão decididos, e os textos não estão escritos (`TODO.md`, item 
 
 | Nº | O que fica decidido | A palavra do líder |
 |---|---|---|
-| 1 | O quadro sai assinado só "A Zeladoria". Quem cuida da sala é criado depois, com nome aprovado pelo líder. | "Assina só "A Zeladoria" (Recomendado)" |
+| 1 | O quadro sai assinado só "A Zeladoria". Quem cuida da sala é Zulmira, a Zeladoria (nome aprovado em 30/12/2026, 22:11); a ficha completa e o restante ficam fora deste arquivo. | "Assina só "A Zeladoria" (Recomendado)" |
 | 2 | Nomes, datas e recados curtos de quem veio ler, com páginas novas a cada ato. Moradores que o jogador conhece assinam e brigam pelo folhetim do livro 9. O jogador lê e também pode assinar, sem digitar nada: entra o nome do Gus, a data e um recado só, com o texto exato do líder. **A palavra trocada é de propósito, e nenhuma revisão a corrige.** | "1+2. Ele coloca somente um recado. "Estive aqui hoje. Achei intesserante" [com a palavra alterada de propósito, Gus gosta de fazer isso de vez em quando]." |
 | 3 | Festas do ano, conselhos de plantio e ditados. A contagem dos anos da cidade acaba neste ano, e a folha depois do último mês está em branco, com palpites de gente comum rabiscados à margem. Todos os palpites estão errados, e nenhum encosta na resposta verdadeira. O livro não explica nada. | "Folha em branco com anotações de leitores" |
 | 4 | Três fábulas de uma página: a raposa que atravessou o cinza e voltou de outra cor; o pelicano que deixa uma pena e não volta; e a aldeia que dormiu numa margem do rio e acordou na outra. Na primeira leitura são só fábulas, e a da aldeia ganha sentido mais tarde. | "Os três contos (Recomendado)" |
@@ -116,12 +116,12 @@ Os detalhes estão decididos, e os textos não estão escritos (`TODO.md`, item 
 
 | Nº | Título | Autor no mundo do jogo | Como se acha | O que entrega | Ato |
 |---|---|---|---|---|---|
-| 22 | Registro dos que Não Voltaram | a decidir | estante | **mistério:** o último rastro dos três sumidos | 2 |
+| 22 | Registro dos que Não Voltaram | Mestre Hugo Tirol | estante | **mistério:** o último rastro dos três sumidos | 2 |
 | 23 | As Nove Hipóteses da Queda | nove autores, com síntese do Velhusto | estante | **mistério:** nove explicações para a queda da Era 1, e nenhuma vence | 2 |
 | 24 | O Livro da Vigília | a Ordem | estante | **mistério:** os nomes que a Ordem recita; a costura está quebrada, e ninguém consegue contar | 2 |
 | 25 | As Árvores do Arquivo | genealogistas da Ordem | estante; cresce com o rádio | **famílias:** a ficha da Gargi, a pista do avô e o parentesco | 2 e 3 |
 | 26 | O Livro das Cronistas | as cronistas da Ordem | estante | **mistério:** a linha das mulheres que escreveram a história da Ordem | 2 |
-| 27 | O Tratado da Lavínia (o título final é do líder) | Mestra Lavínia Sevra | estante | **a Ordem:** por que um silêncio se ouve na nave inteira | 2 |
+| 27 | Tratado da Abóbada e da Voz | Mestra Lavínia Sevra | estante | **a Ordem:** por que um silêncio se ouve na nave inteira | 2 |
 | 28 | As Três Placas do Mestre-Engenheiro | três placas da Era 1 | galeria, com a lamparina | **mistério:** a proposta de prender a anomalia, e o silêncio sobre quem a fez | 2 |
 | 29 | Os Vilarejos Voluntários | cronista dos vilarejos | estante | **história:** vilas livres engolidas pelo banco central, sem ninguém comentar a semelhança com hoje | 2 |
 
@@ -158,7 +158,7 @@ As oito também viram comida no jogo, escolhidas uma a uma pelo líder. O efeito
 | 5 | Batata assada com ervas | batata-de-margem | batata, óleo ou azeite, sal, alecrim, orégano | temperar e assar entre 180 e 200 graus, de 35 a 45 minutos, virando na metade | R3, R4 |
 | 5 | Sopa de três raízes doces | raízes do vilarejo | batata-doce, cenoura, inhame, cebola, óleo, sal, água | cozinhar de 25 a 30 minutos, até amolecer, e bater | R5, R6, R7 |
 | 5 | Refresco de hortelã com limão | erva-de-pedra | 1 litro de água, umas 15 folhas de hortelã, 1 limão | misturar e gelar por 2 horas | R8 |
-| a decidir (seção 10) | Mingau doce de painço | o pote do conto (seção 9) | 1 parte de painço para 3 a 5 de leite, uma pitada de sal, açúcar | mexer em fogo baixo por uns 15 minutos | R9, R10, R11 |
+| 19, na página logo depois do conto do mingau (respondido em 30/12/2026) | Mingau doce de painço | o pote do conto (seção 9) | 1 parte de painço para 3 a 5 de leite, uma pitada de sal, açúcar | mexer em fogo baixo por uns 15 minutos | R9, R10, R11 |
 | 15 | Salada de maçã com passas | merenda da escola | 4 maçãs, meio limão, 2 xícaras de passas, 2 xícaras de iogurte natural, hortelã, uma pitada de sal | picar e misturar | R12 |
 | 15 | Patê de atum com cenoura | merenda da escola | 1 lata de atum, maionese ou requeijão, cenoura ralada | escorrer, misturar e passar no pão | R13, R14 |
 | 15 | Salada de frutas | merenda da escola | frutas maduras, suco de laranja, banana só na hora de servir | picar, regar com o suco e gelar por uns 30 minutos | R15, R16 |
@@ -202,7 +202,7 @@ As oito também viram comida no jogo, escolhidas uma a uma pelo líder. O efeito
 
 | Título e ano | Autor, na linha de baixo | O que é | Fonte |
 |---|---|---|---|
-| título em português a escolher (cerca de 1023) | Egberto de Liège | 14 versos em latim sobre uma menina de roupa vermelha levada por um lobo; os filhotes não a machucam | C9 |
+| "A menina salva dos lobinhos" (cerca de 1023, título antigo traduzido) | Egberto de Liège | 14 versos em latim sobre uma menina de roupa vermelha levada por um lobo; os filhotes não a machucam | C9 |
 | Cinderela (1697) | Charles Perrault | a versão francesa, sem sangue, com abóbora, fada e sapatinho de vidro; a moça perdoa as irmãs | C10 |
 | João e Maria (1812) | Irmãos Grimm, recontado para o modo protegido | versão leve de hoje, escrita por nós | não há |
 | Branca de Neve (1812) | Irmãos Grimm, recontado para o modo protegido | versão leve de hoje, escrita por nós | não há |
@@ -301,17 +301,17 @@ Na edição de 1815 o conto se chama *Der Jud' im Dorn* (vol. 2, nº 24, p. 133)
 ## 10. Em aberto, com o líder
 
 1. **Os detalhes dos livros 22 a 34 e o texto de todos.** Nos do primeiro andar, os recados dos livros 2 e 5, as letras das três canções e a lista das 21 famílias passam antes pelo líder.
-2. **Que autor de dentro do mundo assina os livros 18 e 19.** Os 24 contos já estão divididos entre os dois, por idade da história (§9.1). Falta decidir o autor de cada livro.
-3. **O título em português** dos versos de cerca de 1023.
+2. **Respondido (30/12/2026):** o livro 18 é assinado por Querubina das Feiras, e o 19 pelos irmãos Crispim e Crispiniano (§4). Os títulos dos dois foram trocados entre si (§4).
+3. **Respondido (30/12/2026):** os versos de cerca de 1023 se chamam "A menina salva dos lobinhos" (§9.3 e tabela de fontes em §9.8).
 4. **O ano do João e Maria de Nápoles.** O líder aprovou "(1634)". O livro de Basile saiu entre 1634 e 1636, e este conto está na última parte: conferir numa edição crítica antes de imprimir.
-5. **Em que livro fica a receita do mingau doce.** Hoje ela não tem livro: o 5 ficou com os quatro pratos do vilarejo, e o 15 só traz lanche sem fogão, e o mingau vai ao fogo.
+5. **Respondido (30/12/2026):** a receita do mingau doce fica no livro 19, na página logo depois do conto. O livro 5 segue com quatro pratos, e o 15 segue só com lanche sem fogão.
 6. **Como as oito receitas chegam ao caderno da mãe do Gus.** Respondido em 30/12/2026: "O Gus conta à mãe, ela testa e escreve a página (Recomendado)" (`docs/design/mecanicas/comidas-ingredientes-craft.md` §5.5.6). Ler o livro não ensina o prato; o caderno ensina. As conversas estão por escrever e passam pelo líder.
-7. **Quem reabriu a Biblioteca, e por quê** (livro 31; MI-89 de `misterios.md`).
-8. **O autor do livro 22** e o título final do livro 27.
-9. **Quem é a pessoa da "Zeladoria"** (livro 1): nome e jeito, com a aprovação do líder.
+7. **Respondido (30/12/2026):** quem reabriu a Biblioteca, e por quê, aparece no livro 31 (MI-89 de `misterios.md`).
+8. **Respondido (30/12/2026):** o autor do livro 22 é o Mestre Hugo Tirol, e o título do livro 27 é "Tratado da Abóbada e da Voz".
+9. **Respondido (30/12/2026):** a pessoa da "Zeladoria" (livro 1) é Zulmira, com o nome aprovado. O restante fica fora deste arquivo.
 10. **O recado do livro 2 em inglês:** como fica a palavra trocada de propósito (GW-39).
 11. **A data antiga do livro 8**, que é do líder.
 
 ---
 
-**Última revisão:** 30/12/2026, por volta das 21:00: a cena dos contos na forma de roteiro, com o Cauã com o livro e o Gus olhando por cima dos ombros dele (§1 e §9.1; guia de diálogos, §13.6); a tabela dos livros 18 e 19 (§4 e §4.1) segue a divisão de 20:56. Revisão anterior: 30/12/2026, por volta das 20:56: a leitura errada do Cauã, cena única, com as falas aprovadas (§9.1); os contos leves de João e Maria e de Branca de Neve com (1812) e o autor Grimm (§9.3); os 24 contos divididos entre os livros 18 e 19 por idade da história (§9.1 a §9.4); e as perguntas respondidas saem dos pontos em aberto, que passam a ter 11 itens (§10). Revisão anterior: 30/12/2026, por volta das 20:45: o modo aberto mostra as duas versões de cada conto, em ordem cronológica, e o livro de contos tem índice com botões (§9.1); as tabelas de contos (§9.2 a §9.4) saem em ordem de ano; a pergunta sobre as versões leves sai dos pontos em aberto, que passam a ter 12 itens (§10). Revisão anterior: 30/12/2026: detalhes dos 21 livros do primeiro andar, decididos um por um (§4.1), e os nomes dos dois modos na tela (§9), pela quinta leva de 30/12/2026 de `docs/decisoes-do-lider.md` (`TODO.md`, itens D164 e D174). Revisão anterior: 30/12/2026: documento criado com os 34 livros das estantes, as oito receitas e os contos antigos por modo, pela mesma leva (`TODO.md`, itens D163 e D164).
+**Última revisão:** 30/12/2026, 22:06 a 22:19 (respostas da área cifrada à parte): a lista de livros 18, 19 e 22, o título do 27, os versos de 1023, a receita do mingau, a Zeladoria (primeiro nome), o segundo andar no Ato 2 e a Vanda do boato; a seção 10 marca o que foi respondido. Revisão anterior: 30/12/2026, por volta das 21:00: a cena dos contos na forma de roteiro, com o Cauã com o livro e o Gus olhando por cima dos ombros dele (§1 e §9.1; guia de diálogos, §13.6); a tabela dos livros 18 e 19 (§4 e §4.1) segue a divisão de 20:56. Revisão anterior: 30/12/2026, por volta das 20:56: a leitura errada do Cauã, cena única, com as falas aprovadas (§9.1); os contos leves de João e Maria e de Branca de Neve com (1812) e o autor Grimm (§9.3); os 24 contos divididos entre os livros 18 e 19 por idade da história (§9.1 a §9.4); e as perguntas respondidas saem dos pontos em aberto, que passam a ter 11 itens (§10). Revisão anterior: 30/12/2026, por volta das 20:45: o modo aberto mostra as duas versões de cada conto, em ordem cronológica, e o livro de contos tem índice com botões (§9.1); as tabelas de contos (§9.2 a §9.4) saem em ordem de ano; a pergunta sobre as versões leves sai dos pontos em aberto, que passam a ter 12 itens (§10). Revisão anterior: 30/12/2026: detalhes dos 21 livros do primeiro andar, decididos um por um (§4.1), e os nomes dos dois modos na tela (§9), pela quinta leva de 30/12/2026 de `docs/decisoes-do-lider.md` (`TODO.md`, itens D164 e D174). Revisão anterior: 30/12/2026: documento criado com os 34 livros das estantes, as oito receitas e os contos antigos por modo, pela mesma leva (`TODO.md`, itens D163 e D164).

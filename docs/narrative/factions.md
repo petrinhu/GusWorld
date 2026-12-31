@@ -661,7 +661,7 @@ Sobrevivência cooperativa em terreno hostil. Sem manifesto. Lealdade horizontal
 - **Bel Galvão** (14): mais velha do grupo. Treina os menores em combate básico. Voz mais firme do grupo após Cauã.
 - **Pirilampo** (apelido, 13): sem nome formal conhecido (órfão registrado). Especialista em improvisar luz com baterias descartadas. Apelido vem do tic de iluminar a si mesmo no escuro.
 - **Tata Bruno** (10): caçula do grupo. Aprendiz; ainda não autorizado a entrar nos Dutos profundos. Cauã o protege.
-- **Fac-ção radical interna:** **Calixto Rivaz** (15 no Ano 0, expulso em -2) lidera ala "ataque direto FIR". Cauã defende paciência. Calixto morre no Ano 0, em ataque suicida, e quem sobrou do grupo radical vai embora dos túneis, sem voltar (catalyst da reflexão filosófica Cauã pós-recrutamento).
+- **Fac-ção radical interna:** **Calixto Rivaz** (15 no Ano 0, expulso em -2) lidera ala "ataque direto FIR". Cauã defende paciência. Calixto morre no Ano 0, num ataque sem plano a uma base bem guardada, e quem sobrou do grupo radical vai embora dos túneis, sem voltar (catalyst da reflexão filosófica Cauã pós-recrutamento).
 
 ### Tradições internas
 

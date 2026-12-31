@@ -218,7 +218,7 @@ A linguagem de cor/forma/movimento por família é **agnóstica de dimensão** e
 - **Não é cel-shaded anime 3D.** **Vigente:** paleta restrita, não anime AAA — não Genshin, não BoTW.
 - **Não é fotorrealista cyberpunk.** A cidade é estilizada gótica neon, não Cyberpunk 2077. Vigente.
 - **É chibi-SD canônico, NÃO realista, com tom analítico/gótico, não fofo/kawaii.** O princípio de proporção/tom é vigente; a formulação exata em pixel-grid é pendência de spec 2D (ver §3.2).
-- **Não é gore.** Sangue, vísceras, dismemberment proibidos. Inimigos derrotados "compilam erro" + dissolvem em partículas. Vigente.
+- **Não é gore.** Sangue segue `docs/design/pillars.md` (pouco em batalha, gota leve e não jato; nenhum no modo protegido). Vísceras e desmembramento seguem proibidos. Inimigos derrotados "compilam erro" + dissolvem em partículas. Vigente.
 - **Não é zona-híbrida-genérica.** Cidade e Selve só se misturam na fronteira e no clímax final (§4.4). Vigente.
 - **Não é HD-2D (Octopath).** Esse visual combina sprites 2D com ambiente 3D, câmera de profundidade variável e desfoque tipo diorama/tilt-shift pra dar sensação de espaço. GusWorld não tem ambiente 3D em runtime, e a câmera é 3/4 fixa, sem giro nem órbita, sobre grade quadrada sem eixo de altura — não há profundidade nem plano de foco variável para esse efeito operar. Vigente. (Decisão do líder, 06/09/2026.)
 - **Não é open-world.** Áreas curadas, navegação limitada por região. Vigente.

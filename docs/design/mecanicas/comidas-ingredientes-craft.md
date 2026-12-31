@@ -67,7 +67,7 @@ fechado, não um efeito em aberto (GW-11: quem decide é o líder, não o agente
 | 19 | **Salada de frutas** | **recupera o fôlego do grupo todo** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
 | 20 | **Salada de maçã com passas** | **comida antes da luta, faz agir primeiro na próxima** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
 | 21 | **Pipoca de panela** | **só fora da luta: o barulho atrai a patrulha** (ver §5.5.1g) | nenhum decidido | líder, 2026-12-30 |
-| 22 | **Espaguete com camarão** (nome provisório, o líder ainda não deu o do jogo) | **dobra a duração do próximo efeito bom que o grupo receber** (ver §5.5.1h) | receita ditada pelo líder; cita **Alho**, **Manteiga**, **Orégano**, **Queijo parmesão ralado** e **Camarões sem casca** (§5.5.2) e pede quatro ingredientes novos (§5.5.2d) | líder, 2026-12-30 |
+| 22 | **Espaguete com camarão** (nome do jogo, decidido pelo líder em 30/12/2026, 22:30) | **dobra a duração do próximo efeito bom que o grupo receber** (ver §5.5.1h) | receita ditada pelo líder; cita **Alho**, **Manteiga**, **Orégano**, **Queijo parmesão ralado** e **Camarões sem casca** (§5.5.2) e pede quatro ingredientes novos (§5.5.2d) | líder, 2026-12-30 |
 
 #### 5.5.1a Churrasco: amarra de preço (`economy-designer`)
 
@@ -206,8 +206,8 @@ verdade das oito primeiras está em `docs/narrative/biblioteca-cintilante.md` §
 
 ### 5.5.1h A 22ª comida: o espaguete com camarão
 
-**Nome:** "Espaguete com camarão" é **nome provisório**, escrito pela equipe. O líder ainda não deu o
-nome do jogo.
+**Nome:** "Espaguete com camarão" (resposta do líder, 30/12/2026, 22:30: "Espaguete com camarão
+(Recomendado)"). Deixa de ser provisório.
 
 **A receita, ditada pelo líder em 2026-12-30** (letra por letra, com a grafia dele): "espaguete passado
 no alho refogado na manteiga e azeite com camaroes sem casca nem cabeça servido com queijo parmesao
@@ -218,9 +218,12 @@ então que o efeito e a forma de descobrir estavam por decidir, e decidiu em seg
 escolheu a opção que a equipe recomendou, e a equipe a recomendou porque o prato pede muitos
 ingredientes e por isso merece ser forte.
 
-**Como se aprende:** "Um morador da Orla Recursiva ensina". A cena e as falas estão **por propor**
-(GW-43), e o morador ainda não tem nome nem ficha: uma entrada nova em `CHARS.md` precisa do sim do
-líder (`TODO.md`, item `D176`).
+**Como se aprende:** "Um morador da Orla Recursiva ensina". Quem ensina é **Dona Marinalva** (resposta
+do líder, 30/12/2026, 22:30: "Dona Marinalva (Recomendado)"): cerca de 60 anos, dona de barraca de
+peixe na Orla Recursiva; chama todos de "meu filho", descasca camarão sem olhar, e conta a história de
+pescaria com o peixe maior a cada vez. Ensina porque o Gus foi o único que ouviu a história até o fim.
+A entrada dela em `CHARS.md` está aprovada. A cena e as falas seguem **por propor** (GW-43): as falas
+passam pelo líder antes de existir (`TODO.md`, item `D176`).
 
 Na resposta de 30/12/2026, o líder também disse, verbatim: "O morador ensina, e o Gus anota no caderno da mãe (Recomendado)". A caderneta da mãe continua sendo o lugar de todas as receitas (§5.5.6).
 
@@ -234,8 +237,9 @@ Na resposta de 30/12/2026, o líder também disse, verbatim: "O morador ensina, 
    dura "até o próximo descanso" (§5.5.1e), e a imunidade e o escudo têm duração própria
    (§5.5.1c e §5.5.1d). E quando a duração é contada, a conta é em rodadas ou em turnos de quem tem o
    efeito (§5.5.1g, já decidido: turnos de quem comeu).
-4. **Se o dobro se perde sem uso:** se o grupo come o espaguete e não recebe nenhum efeito bom antes de
-   dormir ou de a luta acabar, o efeito some ou espera?
+4. **Se o dobro se perde sem uso: fechado** (30/12/2026, 22:30, "Espera até o grupo dormir
+   (Recomendado)"). O efeito guardado espera até o grupo dormir, e então some. O item 2 já estava
+   fechado antes; os itens 1 (números e preço) e 3 (o que "dobrar" quer dizer sem rodadas) seguem abertos.
 ### 5.5.2 Ingredientes de craft (8)
 
 Catálogo à parte, ditado no mesmo dia. São insumos de craft, não consumíveis de cura (não

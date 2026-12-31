@@ -303,6 +303,8 @@ O jogo continua no modo protegido. O site do jogo ensina o responsável a começ
 
 ### 14.7 O tempo do dia
 
+> **Suporte do framework (GlintFx, 30/12/2026, 21:00):** o limite diário de jogo usa a opção "não conta" para o tempo com o computador suspenso. Ainda não existe no framework; ver `docs/design/mecanicas/missoes-cronometradas.md`.
+
 Nos avisos, com 60, 30, 15 e 5 minutos (a seção 8 diz onde cada um aparece):
 
 ```text

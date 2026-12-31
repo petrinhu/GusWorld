@@ -572,7 +572,7 @@ Cada facção tem ficha visual + texto. Knowledge cresce em 3 estados como nos c
 | Setting | [[04-dutos-infernais|Dutos Infernais]] |
 | Cumprimento canônico | "Tá no fio." / "Tá no volt." |
 | Knowledge baixa | "garotada nos Dutos. corre rápido. carne-de-rato-cinético." |
-| Knowledge média | "Cauã lidera. Tao Berisi segundo. cooperativa post-Davi. ataque suicida Calixto destruiu ala radical." |
+| Knowledge média | "Cauã lidera. Tao Berisi segundo. cooperativa post-Davi. ataque sem plano a uma base bem guardada, Calixto destruiu ala radical." |
 | Knowledge alta | "Hosvaldo Pinhão (técnico-chefe) respeita pós-incidente fluxo. Vespa Calderón pichador 'while alive: roda' aliado periférico." |
 
 ---

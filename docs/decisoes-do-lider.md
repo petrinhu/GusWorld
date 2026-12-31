@@ -6714,3 +6714,38 @@ Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opçã
 **Onde se aplica:** `docs/design/mecanicas/trava-dos-pais.md` (§5), `docs/design/mecanicas/conquistas.md` (§5.13), `docs/design/mecanicas/comidas-ingredientes-craft.md` (§5.5.1h e §5.5.6), `docs/narrative/biblioteca-cintilante.md` (§10), `docs/design/mecanicas/materiais-de-apoio.md` (§2.2), `docs/design/mecanicas/cartas-hardware-pirataria-energia.md`, `docs/design/orcamento-de-conteudo.md` (item 22), `docs/narrative/deep/antagonists/arcontes.md` (§5.6, §5.7 e §13), e `TODO.md` (D128, só a descrição).
 
 **Segue em aberto, com o líder:** as falas em inglês; P20 e P22; a conferência dos sete rostos em livro de estudo; a fonte e os slots do kit (D65, itens 3 e 4). Leitura da equipe, a confirmar: a vitória na revanche conta para o extra do jogo salvo em que ela acontece.
+
+## 2026-12-30, hora 22:06 a 22:19 (horário da fonte), décima leva: Calixto, Filomena, gíria dos Dutos, Biblioteca e respostas cifradas
+
+Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz. Respostas da área cifrada aparecem só como "respostas da área cifrada", sem conteúdo.
+
+- **22:06, o ataque do Calixto:** "Um ataque sem plano a uma base bem guardada (Recomendado)". Sai "ataque suicida" dos textos. Aplicado em `docs/book/BIBLE-V1-GLOSSARIO.md`, `docs/narrative/factions.md`, `docs/narrative/diary/entries-fichas-bestiary.md`, `docs/narrative/deep/characters/caua-volt.md`, `docs/narrative/deep/factions/facoes-menores.md` e `docs/narrative/deep/settings/04-dutos.md`. Fora do ajuste: as regras de `pillars.md`, `INCOHERENCES.md` e `PERGUNTAS.md` do 8values, que falam da palavra e não são texto de jogo.
+- **22:06, a Filomena:** "Luz e som demais por tempo demais (Recomendado)". Sai "overdose"; o culto chama de "acidente sensorial". Aplicado em `docs/narrative/deep/antologia/03-iara-lumen.md` e `docs/narrative/deep/antagonists/npcs-antagonistas.md`. Ponto a confirmar: a linha 23 desse arquivo é da mãe da Adila, e a troca nela foi pedida pelo coordenador por analogia, não pela resposta sobre a Filomena.
+- **22:06:** respostas da área cifrada.
+- **22:06, dutos e pipe:** "Na cena do Cauã com o Bento e em algumas falas de rua (Recomendado)", com falas uma a uma. Aplicado em `docs/narrative/guia-dialogos.md` §13.7.
+- **22:09 a 22:19:** respostas da área cifrada.
+- **22:11, Biblioteca:** respostas da área cifrada; a Zeladoria: nome aprovado, só o primeiro nome no aberto, com o resto na área cifrada. Segundo andar: "Com a primeira parte do arquivo, no começo (Recomendado)". Boato do Ato 1: "A Vanda do Café, na Praça da Compilação (Recomendado)". Aplicado em `docs/narrative/biblioteca-cintilante.md` (§2, §4, §10), `docs/narrative/caminho-do-jogador.md` (CJX.15 e CJ-AB35), `docs/narrative/environments/01-cidade-cyber-gotica.md` (Vanda, sem fala) e `CHARS.md` (uma linha, só com o nome e a função). Em arquivo aberto, quem reabriu aparece no livro 31.
+- **Por volta das 22:15:** quem juntou os contos: "Valem os três nomes (Recomendado)"; títulos dos livros 18 e 19: "Trocar (Recomendado)"; autor do livro 22: "O Mestre Hugo Tirol (Recomendado)"; título do livro 27, versos de cerca de 1023 e receita do mingau: "Valem os três (Recomendado)". Aplicado em `docs/narrative/biblioteca-cintilante.md` (§4, §8, §9.3, §10), `docs/narrative/misterios.md` (MI-31 e MI-89) e nas tabelas de textos antigos: `BIBLE-V1-GLOSSARIO.md`, `BIBLE-V1-INDICE.md` e `capitulo-06`.
+- **22:14 a 22:20, pergunta do chat e ordem:** respostas da área cifrada.
+- **Lote do coordenador (22:17 a 22:23):** respostas da área cifrada.
+
+**Onde se aplica (aberto):** `docs/narrative/guia-dialogos.md` (§13.7), `docs/narrative/biblioteca-cintilante.md`, `docs/narrative/caminho-do-jogador.md`, `docs/narrative/environments/01-cidade-cyber-gotica.md`, `docs/narrative/misterios.md`, `docs/narrative/deep/eras/era-1-pre-codigo/capitulo-06-acustica-luz-reativa-pedras-que-cantam.md`, `docs/book/BIBLE-V1-GLOSSARIO.md`, `docs/book/BIBLE-V1-INDICE.md`, `CHARS.md`, e as linhas do Calixto e da Filomena listadas acima.
+
+**A17, linha de decisoes-do-lider.md:** não muda no aberto; a leva nova diz só "respostas da área cifrada".
+
+**Segue em aberto, com o líder:** o texto dos livros e o pedido que fica com o orquestrador.
+
+## 2026-12-30, hora 22:25 a 22:33 (horário da fonte), décima primeira leva: cartas, espaguete, Lúcio e respostas cifradas
+
+Entre aspas, a resposta dele, letra por letra. Respostas da área cifrada aparecem só como "respostas da área cifrada", sem conteúdo.
+
+- **22:25 a 22:28:** respostas da área cifrada.
+- **22:30, espaguete com camarão:** "Dona Marinalva (Recomendado)" (quem ensina); "Espaguete com camarão (Recomendado)" (nome do prato, que deixa de ser provisório); "Espera até o grupo dormir (Recomendado)" (o efeito guardado espera até o grupo dormir e então some). Aplicado em `docs/design/mecanicas/comidas-ingredientes-craft.md` (tabela de receitas e §5.5.1h, com os itens 2 e 4 da lista de pendentes), em `CHARS.md` (uma linha, aprovada) e na descrição de `TODO.md` D176, que segue ⏳ porque falta a cena e as falas.
+- **22:30, conferência sem pergunta:** a conquista 119 (`docs/design/mecanicas/conquistas.md`) perde a exceção da dungeon de abertura, que contradizia "TODAS AS DUNGEONS!" (`save-por-local.md`); `docs/art/style-guide.md` passa a seguir `docs/design/pillars.md` no sangue.
+- **22:33, Lúcio Ostraconis (capítulo 6, linhas 115 e 117):** "São duas atas, e uma desmente a outra (Recomendado)". A primeira ata diz que ele cumpriu os noventa dias sem incidente; a segunda, escrita depois da denúncia dos amigos, admite a morte por causa cardíaca por volta do sexagésimo dia. As placas dissidentes seguem falando em veneno. Aplicado em `capitulo-06-acustica-luz-reativa-pedras-que-cantam.md`, mudando só a atribuição de cada ata.
+- **22:33:** respostas da área cifrada.
+- **Dado do framework (não é ordem):** a resposta do GlintFx de 30/12/2026, 21:00, sobre timers e o livro com índice entrou em `docs/design/mecanicas/missoes-cronometradas.md` (no topo) e em `docs/design/mecanicas/trava-dos-pais.md` §14.7, marcada como "ainda não existe".
+
+**A17, linha de decisoes-do-lider.md:** não muda no aberto.
+
+**Segue em aberto:** os números e o preço do espaguete (item 1 da lista); o que "dobrar a duração" quer dizer sem rodadas (item 3); a cena e as falas do morador; e o pedido ao GlintFx, com o orquestrador.

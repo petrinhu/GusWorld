@@ -311,8 +311,8 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 #### CJX.15 A Biblioteca Cintilante
 
-- **Entrada:** um andar por ato (entrada de 25/12/2026 19:54). O primeiro já está reaberto no Ato 1, e um boato leva até lá (entrada de 25/12/2026 21:28); o segundo abre no Ato 2, com o saber do arquivo da Ordem, que o rádio traz (CJ2.00a; entrada de 25/12/2026 21:24); o terceiro abre no Ato 3, na última preparação, antes da subida (CJ3.10; entrada de 25/12/2026 21:32).
-- **Posição:** o ponto de cada visita dentro do ato não está decidido (CJ-AB35).
+- **Entrada:** um andar por ato (entrada de 25/12/2026 19:54). O primeiro já está reaberto no Ato 1, e um boato leva até lá (entrada de 25/12/2026 21:28); o segundo abre no Ato 2, com a primeira parte do arquivo da Ordem que o rádio traz, depois de CJ2.00a, em qualquer ordem de arcos (30/12/2026, 22:11; entrada de 25/12/2026 21:24); o terceiro abre no Ato 3, na última preparação, antes da subida (CJ3.10; entrada de 25/12/2026 21:32).
+- **Posição (respondido em 30/12/2026, 22:11, CJ-AB35):** primeiro andar, no Ato 1, depois do boato da Vanda do Café, na Praça da Compilação; segundo andar, no Ato 2, depois de CJ2.00a, com a primeira parte do arquivo que o rádio traz; terceiro andar, na última preparação do Ato 3 (CJ3.10).
 - **Acontece:** na Selve Profunda, debaixo da terra, o jogador lê os livros das estantes, que vão do que todos conhecem ao que poucos puderam ler: 21 no primeiro andar, 8 no segundo e 5 no terceiro (decisões do líder de 30/12/2026). Eles trazem mistérios, mapas, receitas, famílias e contos antigos; os contos abrem na versão leve ou na original forte, conforme a trava dos pais. Nenhum livro traz resposta de enigma (GW-38). Os detalhes dos 21 livros do primeiro andar estão decididos, e os textos dos livros não estão escritos.
 - **Próximos:** volta ao nó em curso.
 - **Ref:** `docs/narrative/biblioteca-cintilante.md` § "2. Os três andares"; `docs/design/mundo-topologia.md` § 4.2; `docs/narrative/misterios.md`, MI-31, MI-51 a MI-53, MI-89 e MI-96.
@@ -635,7 +635,7 @@ Nada aqui é decisão; cada item espera o líder ou o documento de referência.
 - **CJ-AB32.** O ponto do Ato 1 em que cai a visita ao tio Yakov, e se ela é obrigatória (CJ1.05a). Em aberto, aguarda o líder.
 - **CJ-AB33.** A cena em que o Gus instala o adaptador Pythia, um programa do Tavus-Drive, num momento com o Cauã (decisão do líder de 30/12/2026): o ato, o lugar e o nó não estão escolhidos, e a cena não está escrita. Em aberto, aguarda o líder.
 - **CJ-AB34.** O ponto exato da volta ao reduto do Dante (CJ3.01a), em relação à noite do Gus (CJ3.03) e à cena do Almagre (CJ3.04), e a cena. Em aberto, aguarda o líder.
-- **CJ-AB35.** A Biblioteca Cintilante (CJX.15): quem conta o boato do Ato 1 e onde; em que ponto do Ato 2 o segundo andar abre; quem a reabriu, e por quê (`docs/narrative/misterios.md`, MI-89); e os detalhes dos livros 22 a 34 e o texto de todos (`docs/narrative/biblioteca-cintilante.md` § "10. Em aberto, com o líder"). Em aberto, aguarda o líder.
+- **CJ-AB35 (respondido em 30/12/2026, 22:11).** A Biblioteca Cintilante (CJX.15): o boato do Ato 1 é da Vanda do Café, na Praça da Compilação; o segundo andar abre no Ato 2, depois de CJ2.00a, com a primeira parte do arquivo que o rádio traz. Quem reabriu a Biblioteca aparece no livro 31 (`docs/narrative/misterios.md`, MI-89). Segue em aberto só o detalhe dos livros 22 a 34 e o texto de todos (`docs/narrative/biblioteca-cintilante.md` § "10. Em aberto, com o líder").
 - **CJ-AB36.** A página 156 do diário da Lia (CJX.08; `docs/narrative/misterios.md`, MI-37): o texto dela, a cena em que a Jaci dá a permissão e o ponto do Ato 3 em que ela acontece. Em aberto, aguarda o líder.
 
 ---

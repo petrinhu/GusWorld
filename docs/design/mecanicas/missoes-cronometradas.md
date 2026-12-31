@@ -8,6 +8,8 @@
 
 Uma missão de **aventura/exploração** (fora do core de combate): o player tem **X minutos de tempo REAL** para ir do **ponto A ao ponto B** do mapa e **fazer/levar algo** antes de o relógio zerar.
 
+> **Suporte do framework (GlintFx, resposta de 30/12/2026, 21:00):** os timers entram no framework: avisos em marcas no meio da contagem, começo de um valor guardado, leitura do valor a qualquer momento, e vários timers ao mesmo tempo, cada um com a sua pausa. Cada timer escolhe se o tempo suspenso do computador conta: um prazo de relógio de parede usa "conta"; o limite diário de jogo usa "não conta". Vale igual no Linux e no Windows. **Ainda não existe: não dá para usar** até o aviso de pronto do framework, com o CI verde.
+
 ## Decisões fechadas
 
 - **O relógio corre durante a batalha só a partir do Difícil** (decisão do líder, 24/08/2026, item `G5` — resolve a tensão com o Pilar 1, *"Active turn-based sem timer no turno do jogador"*):

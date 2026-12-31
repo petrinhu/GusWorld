@@ -347,6 +347,13 @@ Gus (olhando por cima dos ombros de Cauã): "É, deve ser isso."
 - **Ligação:** é a mesma decisão do gesto escrito sem animação de 28/12/2026 (`docs/decisoes-do-lider.md`, "2026-12-28, fala 3 da Zona do Silêncio: gesto escrito, sem animação").
 - **Lei:** GW-44 em `GODS_LAWS.md`, com o texto aprovado em 30/12/2026 ("Gravar assim (Recomendado)"). Vale para toda fala nova; as prontas ganham o gesto quando forem mexidas.
 
+### 13.7 Gíria do lugar: dutos e pipe (resposta do líder, 30/12/2026, 22:06)
+
+- **Verbatim do líder (30/12/2026, 22:06):** "Na cena do Cauã com o Bento e em algumas falas de rua (Recomendado)", com a aprovação "falas uma a uma".
+- **Regra:** a gíria dos Dutos, em que "pipe" e "dutos" querem dizer o mesmo cano e a palavra "pipe" também nomeia um mecanismo de programação, fica só em duas situações: na cena do Cauã com o Bento e em algumas falas de rua.
+- **Aprovação:** cada fala que usa a gíria vai ao líder uma a uma, com o beat sheet da cena (13.3). Nenhuma fala de gíria entra em lote.
+- **Fora dessas situações:** nenhuma fala usa a gíria. Nome de lugar ("Dutos Infernais") continua igual; o que se restringe é a gíria nas falas.
+
 ---
 
 ## 14. Termo "compilar" (regra do líder, 2026-12-30)
