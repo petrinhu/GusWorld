@@ -24,6 +24,9 @@
 | O texto dos livros | "O conteúdo de todos os livros será feito aqui depois, com detalhes. Depois vão para os livros do jogo, no outro projeto, integralmente, como apêndices." | 30/12/2026 |
 | O ano dos contos | "Ponha o ano ao lado dos títulos entre parênteses, para a pessoa saber qual história está lendo e o tanto que ela é antiga" | 30/12/2026 |
 | O autor dos contos | "além do ano, ponha o autor abaixo do título" | 30/12/2026 |
+| A leitura do Cauã, cena única | "Aprovo (Recomendado)" | 30/12/2026, 20:56 |
+| Os contos leves de João e Maria e de Branca de Neve | "(1812)" e embaixo "Irmãos Grimm, recontado para o modo protegido" (Recomendado) | 30/12/2026, 20:56 |
+| Onde ficam os 24 contos | "Nos dois livros, divididos por idade da história (Recomendado)" | 30/12/2026, 20:56 |
 
 ## 2. Os três andares
 
@@ -70,8 +73,8 @@ A estante do povo. Muitos livros chegam por doação de quem vem ler, e por isso
 | 15 | Merenda sem Fogo | a merendeira da escola | estante | **receitas:** 3 lanches sem fogão (seção 8) | 1 |
 | 16 | O Livro do Remendo | consertador do Mercado da Sucata Honesta | estante | **craft:** a bancada e três consertos de verdade, com a pilha de limão; nada que responda enigma | 1 |
 | 17 | Vocabulário da Beira da Selve | professora que anda de vila em vila | estante | **dicionário** do falar da fronteira, com um pouco de Sylvarin; não traduz os nomes das entradas das dungeons | 1 |
-| 18 | Contos do Pote e da Neve | a decidir (seção 10) | estante | **infantil:** contos antigos leves (seção 9) | 1 |
-| 19 | Contos da Mata Fechada | a decidir (seção 10) | estante | **infantil:** contos antigos, leves para todos e fortes só com autorização (seção 9) | 1 |
+| 18 | Contos do Pote e da Neve | a decidir (seção 10) | estante | **infantil:** contos antigos até 1697, em ordem de ano, leves para todos e fortes só com autorização (seção 9) | 1 |
+| 19 | Contos da Mata Fechada | a decidir (seção 10) | estante | **infantil:** os contos dos irmãos Grimm, em ordem de ano, leves para todos e fortes só com autorização (seção 9) | 1 |
 | 20 | Atlas das Trilhas Antigas | cartógrafo viajante | estante | **mapa:** as três trilhas do Êxodo, por marcos no caminho; o jogador copia à mão no mapa dele | 1 |
 | 21 | A Casa das Vinte e Uma Famílias | escrivã do Pelicano Branco | estante | **famílias:** quem atravessou no Êxodo, uma página por casa | 1 |
 
@@ -98,7 +101,7 @@ Os detalhes estão decididos, e os textos não estão escritos (`TODO.md`, item 
 | 15 | Os lanches sem fogão, para criança fazer em casa. A merendeira fala direto com as crianças, carinhosa e brava na medida, e o aviso de segurança faz parte do jeito dela. Leva o mesmo aviso do livro 5. | "Ela fala direto com as crianças (Recomendado)" |
 | 16 | Três consertos que dão para fazer de verdade: a pilha de limão, a limpeza de um contato sujo e a busca de um fio partido. Leva aviso de segurança: nunca com aparelho na tomada. Não responde enigma nenhum. | "Três consertos de verdade (Recomendado)" |
 | 17 | O falar do dia a dia dos vilarejos da fronteira, com exemplos de uso, e algumas saudações em Sylvarin, a língua antiga (`lingua/`). Não traduz os nomes das entradas das dungeons. | "Palavras dos vilarejos e um pouco de Sylvarim (Recomendado)" |
-| 18 e 19 | Decididos junto com os contos (seção 9). | seção 9 |
+| 18 e 19 | Os 24 contos ficam divididos entre os dois por idade da história: o 18 até 1697, o 19 os dos irmãos Grimm, em ordem de ano e com índice de botões (seção 9). Falta o autor de dentro do mundo de cada um (seção 10). | "Nos dois livros, divididos por idade da história (Recomendado)" |
 | 20 | As três trilhas do Êxodo contadas por marcos no caminho, como uma pedra ou uma curva de rio, sem dizer o que existe no fim delas. O jogador lê e marca sozinho no mapa dele onde acha que cada marco fica, e errar faz parte. | "Copia à mão no mapa dele (Recomendado)" |
 | 21 | Uma página por família, com três ou quatro linhas: de onde veio, um objeto que trouxe na bagagem e onde os descendentes moram hoje. Moradores que o jogador conhece aparecem entre eles. A lista de famílias passa antes pelo líder. | "21 páginas curtas (Recomendado)" |
 
@@ -175,19 +178,25 @@ As oito também viram comida no jogo, escolhidas uma a uma pelo líder. O efeito
 - **O cabeçalho tem duas linhas:** o título com o ano entre parênteses e, logo abaixo, o autor. Vale para todos, nos dois modos.
 - **O modo segue a trava dos pais**, no botão "textos e contos" (`docs/design/mecanicas/trava-dos-pais.md`). Na tela, os dois se chamam "Modo protegido" e "Modo aberto" (decisão do líder de 30/12/2026). "Versão leve" é o nome do conto manso, e não do modo.
 - **Desenhos:** os 14 do modo aberto estão aprovados e ficam na área cifrada, porque o repositório é público. Os do modo protegido são feitos junto com os livros. A procedência está em `docs/tech/ai-assets-provenance.md`.
+- **Ordem e versões no modo aberto:** a estante mostra também as versões leves dos contos, junto das fortes, e cada versão com o seu ano. Os contos ficam sempre em ordem cronológica progressiva, do mais antigo ao mais novo. Ano aproximado entra pelo valor aproximado: "cerca de 850" conta como 850. Uma versão cujo ano ainda não está decidido não tem lugar na ordem até o ano sair. Decisão do líder de 30/12/2026, verbatim: "opcao um. Sempre coloque na ordem cronológica progressiva os contos."
+- **O índice:** o livro de contos tem um índice com botões, e cada botão leva à página do conto. Decisão do líder de 30/12/2026, verbatim: "O livro deve ter indice com botao que vai encaminhar para a página correta." O botão depende dos componentes de tela da GlintFx (linha `GFML-CONTROLS` do `TODO.md` dela, prevista para antes da versão 1.0 dela). A escolha da página é regra do jogo.
+- **Livros 18 e 19:** os 24 contos ficam divididos entre os dois por idade da história. O livro 18 leva os contos até 1697, e o livro 19 leva os dos irmãos Grimm. Os dois em ordem de ano e com índice de botões (decisão do líder de 30/12/2026, 20:56).
+- **Leitura errada de propósito (cena única):** acontece uma vez, na primeira vez que o jogador abre um dos livros de contos com o Cauã no grupo. Quem está com o livro é o Cauã, e o Gus olha por cima dos ombros dele. Cauã procura o nome da história e estranha o número ao lado do título. O Gus só concorda, e a leitura segue. Falas aprovadas pelo líder em 30/12/2026 (20:56), na forma de roteiro com o gesto entre parênteses (21:00; guia de diálogos, §13.6):
+  - Cauã: "Que número é esse do lado do nome, mano? Deve ser o jeito que eles guardam os livros aqui. Ninguém entende, só bibliotecário."
+  - Gus (olhando por cima dos ombros de Cauã): "É, deve ser isso."
 
 ### 9.2 Nos dois modos (8)
 
 | Título e ano | Autor, na linha de baixo | Em alemão, número e páginas da primeira edição | Fonte |
 |---|---|---|---|
-| O mingau doce (1815) | Irmãos Grimm | *Vom süßen Brei*, vol. 2, nº 17, p. 107 e 108 | C1 |
 | A menina pobre (1812) | Irmãos Grimm | *Das arme Mädchen*, nº 83, p. 382 e 383 | C2 |
 | Dona Holle (1812) | Irmãos Grimm | *Frau Holle*, nº 24, p. 106 a 110 | C3 |
 | Os homenzinhos (1812) | Irmãos Grimm | *Von den Wichtelmännern*, nº 39, p. 180 a 183, partes I e II | C4 |
-| A chave de ouro (1815) | Irmãos Grimm | *Der goldene Schlüssel*, vol. 2, nº 70, p. 297 e 298 | C5 |
 | Chapeuzinho Vermelho (1812) | Irmãos Grimm | *Rothkäppchen*, nº 26, p. 113 a 118 | C6 |
 | A palha, a brasa e o feijão (1812) | Irmãos Grimm | *Strohhalm, Kohle und Bohne*, nº 18, p. 67 e 68 | C7 |
 | O bando de trapos (1812) | Irmãos Grimm | *Das Lumpengesindel*, nº 10, p. 30 a 33 | C8 |
+| O mingau doce (1815) | Irmãos Grimm | *Vom süßen Brei*, vol. 2, nº 17, p. 107 e 108 | C1 |
+| A chave de ouro (1815) | Irmãos Grimm | *Der goldene Schlüssel*, vol. 2, nº 70, p. 297 e 298 | C5 |
 
 ### 9.3 Só no modo protegido (4)
 
@@ -195,23 +204,23 @@ As oito também viram comida no jogo, escolhidas uma a uma pelo líder. O efeito
 |---|---|---|---|
 | título em português a escolher (cerca de 1023) | Egberto de Liège | 14 versos em latim sobre uma menina de roupa vermelha levada por um lobo; os filhotes não a machucam | C9 |
 | Cinderela (1697) | Charles Perrault | a versão francesa, sem sangue, com abóbora, fada e sapatinho de vidro; a moça perdoa as irmãs | C10 |
-| João e Maria (a linha do ano, a decidir) | a decidir | versão leve de hoje, escrita por nós | não há |
-| Branca de Neve (a linha do ano, a decidir) | a decidir | versão leve de hoje, escrita por nós | não há |
+| João e Maria (1812) | Irmãos Grimm, recontado para o modo protegido | versão leve de hoje, escrita por nós | não há |
+| Branca de Neve (1812) | Irmãos Grimm, recontado para o modo protegido | versão leve de hoje, escrita por nós | não há |
 
 ### 9.4 Só no modo aberto; antes dos 16 anos, com autorização do responsável (12)
 
 | Título e ano | Autor, na linha de baixo | Edição | Por que pede autorização | Fonte |
 |---|---|---|---|---|
-| João e Maria (1812) | Irmãos Grimm | *Hänsel und Gretel*, nº 15, p. 49 a 58 | a própria mãe manda largar as crianças; a bruxa morre no forno | C11 |
-| Branca de Neve (1812) | Irmãos Grimm | *Sneewittchen*, nº 53, p. 238 a 250 | a rainha má é a própria mãe e morre com sapatos de ferro em brasa | C12 |
-| Cinderela (1812) | Irmãos Grimm | *Aschenputtel*, nº 21, p. 88 a 101 | as irmãs cortam o próprio pé, com sangue no sapato | C13 |
+| Cinderela da China (cerca de 850) | Duan Chengshi | a menina Ye Xian, em chinês | a madrasta e a filha dela morrem atingidas por pedras que voam | C19 |
+| O rei Herla (século 12) | Walter Map | em latim | os homens que descem do cavalo viram pó | C20 |
+| Cinderela de Nápoles (1634) | Giambattista Basile | *La gatta Cenerentola*, 1º dia, conto 6 | a moça mata a primeira madrasta | C17 |
+| João e Maria de Nápoles (1634) | Giambattista Basile | *Nennillo e Nennella*, 5º dia, conto 8 | a madrasta morre rolando num barril | C18 |
 | Chapeuzinho Vermelho (1697) | Charles Perrault | *Le petit chaperon rouge* | o lobo come a avó e a menina, sem resgate; sai sem o trecho da cama | C14 |
 | As Fadas (1697) | Charles Perrault | *Les Fées* | a irmã má é expulsa de casa e morre sozinha no mato | C15 |
 | O Pequeno Polegar (1697) | Charles Perrault | *Le petit Poucet* | o ogro mata as próprias filhas por engano | C16 |
-| Cinderela de Nápoles (1634) | Giambattista Basile | *La gatta Cenerentola*, 1º dia, conto 6 | a moça mata a primeira madrasta | C17 |
-| João e Maria de Nápoles (1634) | Giambattista Basile | *Nennillo e Nennella*, 5º dia, conto 8 | a madrasta morre rolando num barril | C18 |
-| Cinderela da China (cerca de 850) | Duan Chengshi | a menina Ye Xian, em chinês | a madrasta e a filha dela morrem atingidas por pedras que voam | C19 |
-| O rei Herla (século 12) | Walter Map | em latim | os homens que descem do cavalo viram pó | C20 |
+| João e Maria (1812) | Irmãos Grimm | *Hänsel und Gretel*, nº 15, p. 49 a 58 | a própria mãe manda largar as crianças; a bruxa morre no forno | C11 |
+| Branca de Neve (1812) | Irmãos Grimm | *Sneewittchen*, nº 53, p. 238 a 250 | a rainha má é a própria mãe e morre com sapatos de ferro em brasa | C12 |
+| Cinderela (1812) | Irmãos Grimm | *Aschenputtel*, nº 21, p. 88 a 101 | as irmãs cortam o próprio pé, com sangue no sapato | C13 |
 | Como umas crianças brincaram de açougueiro (1812) | Irmãos Grimm | *Wie Kinder Schlachtens mit einander gespielt haben*, nº 22, p. 101 a 103 | mortes de crianças e o suicídio de uma mãe, em poucas linhas | C21 |
 | Pele de Todos os Bichos (1812) | Irmãos Grimm | *Allerlei-Rauh*, nº 65, p. 308 a 316 | um rei quer casar com a própria filha, e ela foge | C22 |
 
@@ -292,19 +301,17 @@ Na edição de 1815 o conto se chama *Der Jud' im Dorn* (vol. 2, nº 24, p. 133)
 ## 10. Em aberto, com o líder
 
 1. **Os detalhes dos livros 22 a 34 e o texto de todos.** Nos do primeiro andar, os recados dos livros 2 e 5, as letras das três canções e a lista das 21 famílias passam antes pelo líder.
-2. **Em que livro ficam os contos somados à lista.** Os livros 18 e 19 foram pensados para onze contos dos irmãos Grimm. Agora são 24 textos, de seis autores diferentes, e uma página de aviso. Falta decidir se eles cabem nos dois e que autor de dentro do mundo assina esses livros.
-3. **Se o modo aberto mostra também as versões leves** de Cinderela, João e Maria, Branca de Neve e da menina de vermelho.
-4. **O título em português** dos versos de cerca de 1023.
-5. **A linha do ano e do autor** nas duas versões leves escritas por nós.
-6. **O ano do João e Maria de Nápoles.** O líder aprovou "(1634)". O livro de Basile saiu entre 1634 e 1636, e este conto está na última parte: conferir numa edição crítica antes de imprimir.
-7. **Em que livro fica a receita do mingau doce.** Hoje ela não tem livro: o 5 ficou com os quatro pratos do vilarejo, e o 15 só traz lanche sem fogão, e o mingau vai ao fogo.
-8. **Como as oito receitas chegam ao caderno da mãe do Gus.** Ler o livro não ensina o prato; o caderno ensina, e falta dizer como elas entram nele (`docs/design/mecanicas/comidas-ingredientes-craft.md` §5.5.1g).
-9. **Quem reabriu a Biblioteca, e por quê** (livro 31; MI-89 de `misterios.md`).
-10. **O autor do livro 22** e o título final do livro 27.
-11. **Quem é a pessoa da "Zeladoria"** (livro 1): nome e jeito, com a aprovação do líder.
-12. **O recado do livro 2 em inglês:** como fica a palavra trocada de propósito (GW-39).
-13. **A data antiga do livro 8**, que é do líder.
+2. **Que autor de dentro do mundo assina os livros 18 e 19.** Os 24 contos já estão divididos entre os dois, por idade da história (§9.1). Falta decidir o autor de cada livro.
+3. **O título em português** dos versos de cerca de 1023.
+4. **O ano do João e Maria de Nápoles.** O líder aprovou "(1634)". O livro de Basile saiu entre 1634 e 1636, e este conto está na última parte: conferir numa edição crítica antes de imprimir.
+5. **Em que livro fica a receita do mingau doce.** Hoje ela não tem livro: o 5 ficou com os quatro pratos do vilarejo, e o 15 só traz lanche sem fogão, e o mingau vai ao fogo.
+6. **Como as oito receitas chegam ao caderno da mãe do Gus.** Ler o livro não ensina o prato; o caderno ensina, e falta dizer como elas entram nele (`docs/design/mecanicas/comidas-ingredientes-craft.md` §5.5.1g).
+7. **Quem reabriu a Biblioteca, e por quê** (livro 31; MI-89 de `misterios.md`).
+8. **O autor do livro 22** e o título final do livro 27.
+9. **Quem é a pessoa da "Zeladoria"** (livro 1): nome e jeito, com a aprovação do líder.
+10. **O recado do livro 2 em inglês:** como fica a palavra trocada de propósito (GW-39).
+11. **A data antiga do livro 8**, que é do líder.
 
 ---
 
-**Última revisão:** 30/12/2026: detalhes dos 21 livros do primeiro andar, decididos um por um (§4.1), e os nomes dos dois modos na tela (§9), pela quinta leva de 30/12/2026 de `docs/decisoes-do-lider.md` (`TODO.md`, itens D164 e D174). Revisão anterior: 30/12/2026: documento criado com os 34 livros das estantes, as oito receitas e os contos antigos por modo, pela mesma leva (`TODO.md`, itens D163 e D164).
+**Última revisão:** 30/12/2026, por volta das 21:00: a cena dos contos na forma de roteiro, com o Cauã com o livro e o Gus olhando por cima dos ombros dele (§1 e §9.1; guia de diálogos, §13.6); a tabela dos livros 18 e 19 (§4 e §4.1) segue a divisão de 20:56. Revisão anterior: 30/12/2026, por volta das 20:56: a leitura errada do Cauã, cena única, com as falas aprovadas (§9.1); os contos leves de João e Maria e de Branca de Neve com (1812) e o autor Grimm (§9.3); os 24 contos divididos entre os livros 18 e 19 por idade da história (§9.1 a §9.4); e as perguntas respondidas saem dos pontos em aberto, que passam a ter 11 itens (§10). Revisão anterior: 30/12/2026, por volta das 20:45: o modo aberto mostra as duas versões de cada conto, em ordem cronológica, e o livro de contos tem índice com botões (§9.1); as tabelas de contos (§9.2 a §9.4) saem em ordem de ano; a pergunta sobre as versões leves sai dos pontos em aberto, que passam a ter 12 itens (§10). Revisão anterior: 30/12/2026: detalhes dos 21 livros do primeiro andar, decididos um por um (§4.1), e os nomes dos dois modos na tela (§9), pela quinta leva de 30/12/2026 de `docs/decisoes-do-lider.md` (`TODO.md`, itens D164 e D174). Revisão anterior: 30/12/2026: documento criado com os 34 livros das estantes, as oito receitas e os contos antigos por modo, pela mesma leva (`TODO.md`, itens D163 e D164).

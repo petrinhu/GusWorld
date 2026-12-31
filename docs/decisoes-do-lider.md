@@ -6549,7 +6549,7 @@ O líder respondeu a 19 perguntas por `AskUserQuestion`, em 30/12/2026. Entre as
 - **O portão sul dos Distritos Inferiores:** leva direto à Periferia. O Mercado da Sucata Honesta fica em outro caminho, que sai do Núcleo; são duas rotas para a Periferia. "Direto para a Periferia (Recomendado)".
 - **A recusa do chamado, na abertura:** o Gus sai para procurar o Brunus sem hesitar, e não entra cena de dúvida. "aceito sua sugestao  da etapa mais fraca de recusa". A conversa opcional com a mãe continua como está.
 
-**Os arcontes, respondidos em duas levas no mesmo dia (a primeira por volta das 22:15, a segunda por volta das 22:25; horas aproximadas)**
+**Os arcontes, respondidos em duas levas no mesmo dia (a primeira por volta das 20:22, a segunda por volta das 20:29; horas aproximadas)**
 
 Oito respostas a mais, fora das 19 acima. Mesma regra: entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz.
 
@@ -6564,7 +6564,7 @@ Oito respostas a mais, fora das 19 acima. Mesma regra: entre aspas, a resposta d
 
 Não foram levadas ao líder nesta leva as pontas P20 (sequência da escada) e P22 (ajuste em `demiurgo.md` §8) de `docs/narrative/deep/antagonists/arcontes.md`, e a exceção de contagem do par Caim e Abel segue como leitura da equipe: a aprovação dos sete lugares não tratou do par em palavras.
 
-**Três respostas de 22:45, no mesmo dia, depois dos arcontes (hora aproximada)**
+**Três respostas de 20:34, no mesmo dia, depois dos arcontes (hora aproximada)**
 
 Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz.
 
@@ -6572,21 +6572,51 @@ Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opçã
 - **Maxwell, na lista de personagens:** a linha dizia que ele "unificou o campo elétrico e magnético numa só equação". Na vida real foram várias equações, que hoje se escrevem em quatro linhas. Como fica? "num só conjunto de equações (Recomendado)". A linha passa a dizer "num só conjunto de equações".
 - **Final Ouro, epílogo bônus:** os textos discordavam entre três e quatro cenas. O que vale? "Cinco cenas: as quatro e a do disco (Recomendado)". As cinco, na ordem: o vilarejo com a Jaci e a avó; o Bento na catedral aberta; o Cauã e a Linda na oficina; a Beatriz e a escola na Periferia; por último, a Mara ouvindo o vinil reconstituído, com o pedaço que o Gus devolve. A ordem é leitura da equipe. Aplicado em `docs/narrative/arco-principal.md` (seção Ouro), `docs/narrative/caminho-do-jogador.md` (CJF.OU, V-VINIL e a tabela de finais) e `docs/narrative/diary/knowledge-gates.md` (§4.3). A cena da Mara, que estava dentro da cena 3 do diário, virou a cena 5.
 
-**Onde se aplica (três respostas de 22:45):** `CHARS.md` (duas linhas), `docs/narrative/arco-principal.md`, `docs/narrative/caminho-do-jogador.md` e `docs/narrative/diary/knowledge-gates.md`.
+**Onde se aplica (três respostas de 20:34):** `CHARS.md` (duas linhas), `docs/narrative/arco-principal.md`, `docs/narrative/caminho-do-jogador.md` e `docs/narrative/diary/knowledge-gates.md`.
 
-**A 22ª comida e a lei da Califórnia, respondidas no mesmo dia (a receita por volta das 22:45, o resto por volta das 23:00; horas aproximadas)**
+**A 22ª comida e a lei da Califórnia, respondidas no mesmo dia (a receita por volta das 20:34, o resto por volta das 20:38; horas aproximadas)**
 
 Entre aspas, a resposta dele, letra por letra, com a grafia dele; o que vem antes é o que a opção escolhida diz.
 
-- **Queijo ralado e camarão, que não tinham papel (22:45):** a pergunta era para que serviam, já que nenhuma das comidas os usava. "uma receita a mais: espaguete passado no alho refogado na manteiga e azeite com camaroes sem casca nem cabeça servido com queijo parmesao ralado, um raminho de majericao, orégano, pimenta preta moide na hora e um fio de azeite". Vira a 22ª comida, e o catálogo passa de vinte e uma para vinte e duas. O nome no jogo ele ainda não deu: "Espaguete com camarão" é provisório. O camarão passa a **Cozinhar** e o queijo a **Temperar**, leitura da equipe que ele pode corrigir.
-- **O efeito do espaguete com camarão (23:00):** "Dobra a duração do próximo efeito bom que o grupo receber (Recomendado)". O que conta como efeito bom e o que "dobrar" quer dizer para as durações que não se contam em rodadas ficam abertos.
-- **Como se aprende o espaguete (23:00):** "Um morador da Orla Recursiva ensina". A cena e as falas estão por propor (GW-43), e o morador ainda não tem nome nem ficha.
-- **A lei da Califórnia sobre o sinal de idade (23:00):** a lei, em vigor a partir de 01/01/2027, deve pedir que programas de loja consultem a faixa de idade que o sistema ou a loja informa, e pode alcançar a Steam. "Anotar e conferir antes de publicar na Steam (Recomendado)".
-- **A linha da lei no jogo em inglês (23:00, mesma leva):** "veja também leis da uniao europeia". A linha segue em estudo, agora com as leis americanas e as da União Europeia.
+- **Queijo ralado e camarão, que não tinham papel (20:34):** a pergunta era para que serviam, já que nenhuma das comidas os usava. "uma receita a mais: espaguete passado no alho refogado na manteiga e azeite com camaroes sem casca nem cabeça servido com queijo parmesao ralado, um raminho de majericao, orégano, pimenta preta moide na hora e um fio de azeite". Vira a 22ª comida, e o catálogo passa de vinte e uma para vinte e duas. O nome no jogo ele ainda não deu: "Espaguete com camarão" é provisório. O camarão passa a **Cozinhar** e o queijo a **Temperar**, leitura da equipe que ele pode corrigir.
+- **O efeito do espaguete com camarão (20:38):** "Dobra a duração do próximo efeito bom que o grupo receber (Recomendado)". O que conta como efeito bom e o que "dobrar" quer dizer para as durações que não se contam em rodadas ficam abertos.
+- **Como se aprende o espaguete (20:38):** "Um morador da Orla Recursiva ensina". A cena e as falas estão por propor (GW-43), e o morador ainda não tem nome nem ficha.
+- **A lei da Califórnia sobre o sinal de idade (20:38):** a lei, em vigor a partir de 01/01/2027, deve pedir que programas de loja consultem a faixa de idade que o sistema ou a loja informa, e pode alcançar a Steam. "Anotar e conferir antes de publicar na Steam (Recomendado)".
+- **A linha da lei no jogo em inglês (20:38, mesma leva):** "veja também leis da uniao europeia". A linha segue em estudo, agora com as leis americanas e as da União Europeia. Superada pela resposta de 20:51, mais abaixo.
 
-**Onde se aplica (a 22ª comida e a lei da Califórnia):** `docs/design/mecanicas/comidas-ingredientes-craft.md` (linha 22, §5.5.1h, §5.5.2b e §5.5.2d) e `docs/design/mecanicas/trava-dos-pais.md` (§10 e §13, item 3). Em `TODO.md`, o item `D133` avança, e entram `D175` (a conferência das leis antes da Steam) e `D176` (a cena do morador da Orla Recursiva).
+**Onde se aplica (a 22ª comida e a lei da Califórnia):** `docs/design/mecanicas/comidas-ingredientes-craft.md` (linha 22, §5.5.1h, §5.5.2b e §5.5.2d) e `docs/design/mecanicas/trava-dos-pais.md` (§10 e §13, item 2). Em `TODO.md`, o item `D133` avança, e entram `D175` (a conferência das leis antes da Steam) e `D176` (a cena do morador da Orla Recursiva).
 
 **Segue em aberto, com o líder:** o nome da 22ª comida no jogo; o papel do queijo, que é leitura da equipe; os números e o preço da comida; o papel, a origem e o preço dos quatro ingredientes novos (espaguete, azeite, manjericão e pimenta-do-reino); o que conta como "efeito bom"; o morador e as falas da cena; e como um morador que ensina convive com a regra de que só a caderneta da mãe do Gus ensina os pratos.
+
+**Respostas de 30/12/2026, por volta das 20:45 e das 20:48 (horas aproximadas), na mesma sexta leva**
+
+Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz.
+
+- **Tempo do dia numa dungeon com a fonte destruída (20:45):** "Salva ali mesmo (Recomendado)". Onde a dungeon já deixa salvar, por fonte destruída ou Gaiola equipada, o jogo salva ali mesmo, sem levar à porta; nas outras, segue a regra da porta. A luta em curso termina antes, nos dois casos.
+- **Aviso de 5 minutos no meio da luta (20:45):** "Pequeno no canto, e grande quando a luta acaba (Recomendado)".
+- **Botão da tela da escolha entre modo protegido e modo aberto (20:45):** "[Continuar] (Recomendado)". Sem nenhuma caixa marcada, o perfil segue no modo protegido.
+- **Contos no modo aberto (20:45):** "opcao um. Sempre coloque na ordem cronológica progressiva os contos. O livro deve ter indice com botao que vai encaminhar para a página correta. Veja se glintfx pode fazer essa funcao ou ja tem planejada". A opção um é a de mostrar as duas versões, a leve e a forte, cada uma com o seu ano. O índice com botões depende de `GFML-CONTROLS` da GlintFx, prevista para antes da versão 1.0 dela.
+- **Falas de pausa (20:48):** "Valem as duas (Recomendado)", sobre a fala do Dante, que some quando ele sai do grupo, e sobre o trecho triste depois da traição, que tem só a 1 e a 4.
+- **Frase da lei na tela que pede a senha (20:48):** "Sim, em todas (Recomendado)".
+- **"3 rodadas" das comidas (20:48):** "Os turnos de quem comeu (Recomendado)". Vale só para as comidas; a definição de rodada de 05/09/2026 segue no resto.
+- **Espaguete com camarão e o caderno (20:48):** "O morador ensina, e o Gus anota no caderno da mãe (Recomendado)". O caderno continua sendo o lugar de todas as receitas.
+
+**Onde se aplica (respostas de 20:45 e 20:48):** `docs/design/mecanicas/trava-dos-pais.md` (§3, §8, §9, §13, §14.2 e §14.6), `docs/design/mecanicas/save-por-local.md` (§1.4), `docs/narrative/dialogos/lembrete-de-pausa.md` (§2), `docs/narrative/biblioteca-cintilante.md` (§9 e §10), `docs/design/mecanicas/comidas-ingredientes-craft.md` (§5.5.1g, §5.5.1h e §5.5.6) e, em `TODO.md`, os itens `D169` e `D176`.
+
+**Segue em aberto, com o líder:** quem escreve a página do espaguete na caderneta, se o Gus ou a Gargi (`comidas-ingredientes-craft.md` §5.5.6, lacuna 6), já que a decisão de 25/08/2026 diz que toda página é escrita pela mãe; e a linha do ano e do autor das duas versões leves escritas por nós (`biblioteca-cintilante.md` §10, item 4).
+
+**Respostas de 30/12/2026, por volta das 20:51, 20:56 e 21:00 (horas aproximadas), na mesma sexta leva**
+
+Entre aspas, a resposta dele, letra por letra; o que vem antes é o que a opção escolhida diz.
+
+- **A frase da lei no jogo em inglês (20:51):** "Protection for minors required by Brazilian law (Digital ECA)" (Recomendado). Nenhuma lei americana nem europeia de hoje obriga um jogo como este a ter trava, por isso a linha cita a lei brasileira. A proposta europeia EU KIDS Act (17/09/2026) pode mudar isso em 2027 ou 2028. A linha está em `docs/design/mecanicas/trava-dos-pais.md` §14.11.
+- **A cena do número ao lado do título (20:56):** "Aprovo (Recomendado)", com as falas do Cauã e do Gus. Na forma final (21:00), quem está com o livro é o Cauã, e o Gus olha por cima dos ombros dele. Está em `docs/narrative/biblioteca-cintilante.md` §9.1.
+- **A regra de falas, com o gesto escrito como roteiro de teatro (21:00):** "como nao posso fazer tantas animacoes para os sprites, muita coisa fica como escrita de roteiro teatral com os gestos incluidos." Fica em `docs/narrative/guia-dialogos.md` §13.6, ligada ao gesto escrito de 28/12/2026.
+- **A forma final da cena dos contos (21:00):** Cauã: "Que número é esse do lado do nome, mano? Deve ser o jeito que eles guardam os livros aqui. Ninguém entende, só bibliotecário." Gus (olhando por cima dos ombros de Cauã): "É, deve ser isso."
+- **Os contos leves de João e Maria e de Branca de Neve (20:56):** "(1812)" e embaixo "Irmãos Grimm, recontado para o modo protegido" (Recomendado). Aplicado em `docs/narrative/biblioteca-cintilante.md` §9.3.
+- **Onde ficam os 24 contos (20:56):** "Nos dois livros, divididos por idade da história (Recomendado)". O livro 18 leva os contos até 1697, e o livro 19, os dos irmãos Grimm, os dois em ordem de ano e com índice de botões. Aplicado em `docs/narrative/biblioteca-cintilante.md` §4, §9 e §10.
+
+**Onde se aplica (respostas de 20:51, 20:56 e 21:00):** `docs/design/mecanicas/trava-dos-pais.md` (§10, §13 e §14.11) e `TODO.md` (D175); `docs/narrative/biblioteca-cintilante.md` (§1, §4, §4.1, §9.1, §9.3 e §10); `docs/narrative/guia-dialogos.md` (§13.6). Fecha também a lacuna 6 da caderneta (`docs/design/mecanicas/comidas-ingredientes-craft.md` §5.5.6), que o bloco acima deixou em aberto, e o antigo item 4 do §10 da biblioteca, a linha do ano das versões leves.
 
 **Alinhamento pela fonte que manda, sem decisão nova**
 

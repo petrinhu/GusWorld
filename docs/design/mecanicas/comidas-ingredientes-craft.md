@@ -185,9 +185,7 @@ verdade das oito primeiras está em `docs/narrative/biblioteca-cintilante.md` §
 
 **O que já se tira da decisão:**
 
-- **As 3 rodadas** são a palavra do líder, e rodada tem definição dele: a volta completa de todos
-  (`combat.md` §4.2, 05/09/2026). Os status contam a duração de outro jeito, em turnos de quem os
-  tem (`combat.md` §9). Até ele confirmar, vale a palavra dele, rodada (item 5 abaixo).
+- **As 3 rodadas** das comidas são os turnos de quem comeu. Decisão do líder de 30/12/2026, verbatim: "Os turnos de quem comeu (Recomendado)". Vale só para as comidas: a definição de rodada de 05/09/2026 (`combat.md` §4.2) segue no resto. Os status contam a duração de outro jeito, em turnos de quem os tem (`combat.md` §9).
 - **O mingau** é um item só, com duas porções, como o pote do conto que não acaba.
 - **A salada de maçã** se come fora da luta, e o efeito espera a próxima. Não é a vantagem por Scan,
   que continua proibida (`core-loop-exploracao.md` §10, DA-2).
@@ -205,9 +203,6 @@ verdade das oito primeiras está em `docs/narrative/biblioteca-cintilante.md` §
    receita para casa, e a Gargi a copia; assim, toda receita continua com a letra dela.
 4. **A pipoca dentro do quebra-cabeça da patrulha** (`puzzle-gambito.md`). Proposta do agente: ali
    ela não funciona, porque mudaria o caminho do guarda, que é o próprio enigma.
-5. **Como se contam as 3 rodadas** do cuscuz, da batata, do refresco e do patê: pela volta completa
-   de todos (`combat.md` §4.2) ou pelos turnos de quem comeu, como os outros efeitos da luta
-   (`combat.md` §9).
 
 ### 5.5.1h A 22ª comida: o espaguete com camarão
 
@@ -227,6 +222,8 @@ ingredientes e por isso merece ser forte.
 (GW-43), e o morador ainda não tem nome nem ficha: uma entrada nova em `CHARS.md` precisa do sim do
 líder (`TODO.md`, item `D176`).
 
+Na resposta de 30/12/2026, o líder também disse, verbatim: "O morador ensina, e o Gus anota no caderno da mãe (Recomendado)". A caderneta da mãe continua sendo o lugar de todas as receitas (§5.5.6).
+
 **Pendente do líder:**
 
 1. **Os números e o preço.** O `economy-designer` propõe, pela régua do comedimento (`economia.md`
@@ -238,14 +235,9 @@ líder (`TODO.md`, item `D176`).
 3. **O que "dobrar a duração" quer dizer** quando a duração não é contada em rodadas: a pizza de atum
    dura "até o próximo descanso" (§5.5.1e), e a imunidade e o escudo têm duração própria
    (§5.5.1c e §5.5.1d). E quando a duração é contada, a conta é em rodadas ou em turnos de quem tem o
-   efeito (§5.5.1g, item 5).
+   efeito (§5.5.1g, já decidido: turnos de quem comeu).
 4. **Se o dobro se perde sem uso:** se o grupo come o espaguete e não recebe nenhum efeito bom antes de
    dormir ou de a luta acabar, o efeito some ou espera?
-5. **O encontro com a caderneta.** O §5.5.6 diz que aprender um prato é ler uma página escrita pela
-   mãe do Gus, e o §5.5.1g, item 3, diz que só a caderneta ensina. Esta receita vem de um morador,
-   por decisão do líder. Falta dizer se o morador ensina e a página entra na caderneta, ou se este é
-   o único prato que não passa por ela. Não se decide por simetria.
-
 ### 5.5.2 Ingredientes de craft (8)
 
 Catálogo à parte, ditado no mesmo dia. São insumos de craft, não consumíveis de cura (não
@@ -479,6 +471,8 @@ explicando isso.** O jogador não é informado "esta receita é especial porque 
 ele simplesmente lê a letra dela toda vez que aprende a cozinhar algo novo, e o jogo confia nisso
 para carregar o peso, não numa cutscene.
 
+**Exceção de 30/12/2026 (decisão do líder):** a 22ª comida, o espaguete com camarão, é ensinada por um morador da Orla Recursiva, e não pela caderneta. Verbatim: "O morador ensina, e o Gus anota no caderno da mãe (Recomendado)". O caderno da mãe continua sendo o lugar de todas as receitas: a receita do espaguete entra nele porque o Gus a anota. Quem escreve a página é o Gus (lacuna 6, fechada em 30/12/2026); as outras páginas seguem da mãe.
+
 **Por que isto é mecânica e não nota de rodapé:** o Documento 19 já faz esse mesmo trabalho
 silencioso para o Pyotor: a "Função" do documento registra que os bilhetes "humanizam Pyotor
 (presente em ausência via cartas raras)" sem precisar de uma fala explicando o vazio que ele
@@ -516,6 +510,7 @@ letra da mãe, de novo e de novo, ao longo do jogo inteiro, não uma única vez 
 5. Se, além da trava geral de três retornos (§5.5.5), cada receita individual tem um segundo gate
    de Knowledge próprio, ou se todas ficam disponíveis de uma vez assim que a trava geral
    abre.
+6. **Fechada em 30/12/2026.** Quem escreve a página do espaguete com camarão é o Gus, pela decisão mais nova: "O morador ensina, e o Gus anota no caderno da mãe (Recomendado)". Ela vale para o espaguete e substitui, só nele, a regra de 25/08/2026, que dizia que a Gargi escreve toda página. As outras páginas seguem da mãe.
 
 **Quem cruza o quê:** o mapeamento página↔receita, se e quando o líder decidir, cruza
 `in-world-docs.md` Documento 19 (lore, propriedade do time de narrativa; este documento só lê,
@@ -524,8 +519,8 @@ não inventa efeito mecânico de prato, mecânica não inventa conteúdo de pág
 
 ---
 
-**Última revisão:** 2026-12-30: a 22ª comida, o espaguete com camarão (linha 22 e §5.5.1h), com o efeito de dobrar a duração do próximo efeito bom e o morador da Orla Recursiva que ensina; os quatro ingredientes novos que ela pede (§5.5.2d); o camarão passa a **Cozinhar** e o queijo a **Temperar** (leitura da equipe) no §5.5.2b; o catálogo passa a vinte e duas comidas, pela sexta leva de decisões do líder de 30/12/2026 (`TODO.md`, itens `D133` e `D176`). Revisão anterior: 2026-12-30: as 3 rodadas das comidas novas seguem a definição de rodada do líder
-(`combat.md` §4.2), e a forma de contar vai a ele (§5.5.1g, item 5). Revisão anterior: 2026-12-30: ler
+**Última revisão:** 2026-12-30, por volta das 20:48: a lacuna 6 do §5.5.6 fica fechada, e o Gus anota a página do espaguete com camarão no caderno da mãe (§5.5.6, §5.5.1h); as 3 rodadas das comidas são os turnos de quem comeu, e o item 5 sai da lista do §5.5.1g; o morador da Orla ensina o espaguete e o Gus anota a receita no caderno da mãe, que continua sendo o lugar de todas as receitas (§5.5.1h, com o item 5 fora da lista, e §5.5.6, com a lacuna 6), pela sexta leva de decisões do líder de 30/12/2026 (`TODO.md`, itens `D169` e `D176`). Revisão anterior: 2026-12-30: a 22ª comida, o espaguete com camarão (linha 22 e §5.5.1h), com o efeito de dobrar a duração do próximo efeito bom e o morador da Orla Recursiva que ensina; os quatro ingredientes novos que ela pede (§5.5.2d); o camarão passa a **Cozinhar** e o queijo a **Temperar** (leitura da equipe) no §5.5.2b; o catálogo passa a vinte e duas comidas, pela sexta leva de decisões do líder de 30/12/2026 (`TODO.md`, itens `D133` e `D176`). Revisão anterior: 2026-12-30: as 3 rodadas das comidas novas seguem a definição de rodada do líder
+(`combat.md` §4.2), e a forma de contar foi decidida depois (§5.5.1g, turnos de quem comeu). Revisão anterior: 2026-12-30: ler
 a receita num livro não ensina o prato ao Gus (§5.5.1g, item 3),
 pela resposta do líder sobre o livro 5 da Biblioteca. Revisão anterior: 2026-12-30: nove comidas novas
 com efeito aprovado (linhas 13 a 21 e §5.5.1g), e

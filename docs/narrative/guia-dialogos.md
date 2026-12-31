@@ -333,6 +333,19 @@ Marcas da skill /humanizar que valem para diálogo. Os números são os da skill
 - **Pendente:** resolvido. A pesquisa dos sotaques e o sorteio estão feitos e aceitos; o que falta é o texto ajustado das falas, que volta para aprovação.
 - **Pronome no sotaque caipira (resposta do líder, 28/12/2026, "Usar \"mecê\" (Recomendado)"):** nas falas dos moradores de sotaque caipira (Catedrais Neo-Sylvania e Pelicano Branco), "mecê" troca "você", por exemplo "Mecê vai entrar ali?". Vale também para as falas de chegada já aprovadas desses dois lugares, que voltam para aprovação com "mecê" no lugar de "você". O Gus e os companheiros não usam "mecê".
 
+### 13.6 Gesto escrito, como em roteiro de teatro (regra do líder, 2026-12-30)
+
+- **Verbatim do líder (30/12/2026, 21:00):** "como nao posso fazer tantas animacoes para os sprites, muita coisa fica como escrita de roteiro teatral com os gestos incluidos."
+- **Regra:** o gesto vai entre parênteses, depois do nome da personagem e antes da fala.
+- **Exemplo do líder, inteiro:**
+
+```text
+Cauã: "Que número é esse do lado do nome, mano? Deve ser o jeito que eles guardam os livros aqui. Ninguém entende, só bibliotecário."
+Gus (olhando por cima dos ombros de Cauã): "É, deve ser isso."
+```
+
+- **Ligação:** é a mesma decisão do gesto escrito sem animação de 28/12/2026 (`docs/decisoes-do-lider.md`, "2026-12-28, fala 3 da Zona do Silêncio: gesto escrito, sem animação").
+
 ---
 
 ## Fontes consultadas

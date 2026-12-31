@@ -46,7 +46,7 @@ As respostas do líder: "Na leve, para todos (Recomendado)"; "Sim, a trava passa
 
 **A senha se pede poucas vezes:** "pede, faz a senha para autorizar e nao pede mais para continuar o jogo no memso save. Somente pede a senha de novo para alterar coisas sensiveis do jogo nas configs, numa aba específica de controle parental."
 
-**A linha da lei:** todo menu de verificação traz "Proteção exigida pelo ECA Digital (Lei Felca)". Nos textos aprovados, ela está na tela da data, na de criar a senha e em "Controle dos pais". A tela que pede a senha foi aprovada sem ela (seção 13).
+**A linha da lei:** todo menu de verificação traz "Proteção exigida pelo ECA Digital (Lei Felca)". Nos textos aprovados, ela está na tela da data, na de criar a senha, na que pede a senha (§14.6) e em "Controle dos pais". Na resposta de 30/12/2026, o líder confirmou: "Sim, em todas (Recomendado)".
 
 A tela de proteções da primeira abertura (letra, clarões, pressa e sons, `docs/design/pillars.md`, "Acessibilidade") é outra coisa: continua separada e sem senha.
 
@@ -130,9 +130,9 @@ O modo é do perfil: os jogos salvos daquele perfil seguem o modo de agora, e n�
 
 O responsável escolhe quanto tempo se joga por dia, com a senha dele (decisão de 25/12/2026, 20:27). O limite é de cada perfil, e o tempo de um irmão não gasta o do outro: "Para cada perfil (Recomendado)".
 
-1. **Avisos:** 60, 30, 15 e 5 minutos antes de acabar, no canto da tela. O de 5 minutos aparece no meio da tela, fora das lutas: "Aprovo, com o aviso de 5 minutos maior".
+1. **Avisos:** 60, 30, 15 e 5 minutos antes de acabar, no canto da tela. O de 5 minutos aparece no meio da tela, fora das lutas: "Aprovo, com o aviso de 5 minutos maior". No meio de uma luta, ele aparece pequeno no canto, e fica grande quando a luta acaba (decisão do líder de 30/12/2026, verbatim: "Pequeno no canto, e grande quando a luta acaba (Recomendado)").
 2. **Quando o tempo acaba fora de uma dungeon:** o jogo salva no espaço automático, bloqueia a tela e mostra o letreiro do tempo diário acabado (§14.7), com dois botões: OK, que volta ao menu inicial, e seguir jogando, que pede a senha dos pais.
-3. **Quando o tempo acaba dentro de uma dungeon:** a luta que está acontecendo termina, o grupo vai para a porta da dungeon, e o jogo salva ali. A regra de que dungeon e luta não salvam continua inteira, porque a porta é lugar de save (`docs/design/mecanicas/save-por-local.md` §1.2, §1.3 e §1.4).
+3. **Quando o tempo acaba dentro de uma dungeon:** a luta que está acontecendo termina. Se a dungeon já deixa salvar ali, porque a fonte da interferência foi destruída ou a Gaiola de Faraday está equipada, o jogo salva ali mesmo, sem levar o grupo à porta. Nas outras, o grupo vai para a porta da dungeon, e o jogo salva ali, porque a porta é lugar de save. A regra de que dungeon e luta não salvam continua inteira (`docs/design/mecanicas/save-por-local.md` §1.2, §1.3 e §1.4).
 4. **Quando o tempo acaba no meio de uma cena, de uma conversa ou de uma missão com relógio:** a cena ou a conversa termina, e o relógio da missão congela. Nada se perde: a missão continua no dia seguinte com o mesmo tempo que faltava (`docs/design/mecanicas/missoes-cronometradas.md`). "Termina a cena ou a conversa; o relógio da missão congela (Recomendado)".
 5. **Depois da senha certa:** mais 15 minutos, mais 1 hora, o dia todo, ou cancelar (decisão de 25/12/2026, 21:10).
 6. **O bloqueio sai no dia seguinte**, pela data que a GlintFx informa.
@@ -144,7 +144,7 @@ O responsável escolhe quanto tempo se joga por dia, com a senha dele (decisão 
 
 A cada 55 minutos o jogo sugere uma pausa. Não bloqueia nada e não tira nada de quem continua. A seção 2 diz como ele começa em cada idade.
 
-Quem faz o convite são os companheiros do grupo e o Gus, com dez falas aprovadas pelo líder em 30/12/2026, palavra por palavra. Elas estão em `docs/narrative/dialogos/lembrete-de-pausa.md`. Antes de haver companheiro, só saem as duas do Gus. As outras regras do sorteio estão no mesmo documento, e duas delas esperam a confirmação do líder.
+Quem faz o convite são os companheiros do grupo e o Gus, com dez falas aprovadas pelo líder em 30/12/2026, palavra por palavra. Elas estão em `docs/narrative/dialogos/lembrete-de-pausa.md`. Antes de haver companheiro, só saem as duas do Gus. As outras regras do sorteio estão no mesmo documento. As duas regras que eram leitura, a da fala do Dante quando ele sai do grupo e a do trecho triste depois da traição, viraram decisão do líder em 30/12/2026 ("Valem as duas (Recomendado)").
 
 ## 10. Demonstração, loja e site
 
@@ -154,7 +154,7 @@ Quem faz o convite são os companheiros do grupo e o Gus, com dez falas aprovada
 - **Site:** a frase "verifique a classificação indicativa" entra já, e a página para os pais, junto com a demonstração. Essa página ensina a apagar o arquivo de quem esqueceu a senha e a resposta.
 - **Advogado humano antes de publicar:** "Não".
 - **As tarefas da lei** estão em `TODO.md`, item D167.
-- **A lei da Califórnia (vigor em 01/01/2027) e a da Louisiana (01/07/2027) sobre sinal de idade:** conferir antes de publicar na Steam, pela resposta do líder de 30/12/2026, "Anotar e conferir antes de publicar na Steam (Recomendado)" (`TODO.md`, item D175).
+- **A lei da Califórnia (vigor em 01/01/2027) e a da Louisiana (01/07/2027) sobre sinal de idade:** conferir antes de publicar na Steam, pela resposta do líder de 30/12/2026, "Anotar e conferir antes de publicar na Steam (Recomendado)" (`TODO.md`, item D175). Entram na mesma conferência, antes da Steam e de cada venda: a nota exigida para vender na Alemanha, a etiqueta de idade da França e a proposta europeia EU KIDS Act (17/09/2026), que pode mudar a linha da lei em inglês (§14.11).
 
 ## 11. O que depende da GlintFx
 
@@ -175,10 +175,6 @@ O jogo não contorna nada disto; o pedido vai pelo bus, e quem envia é o orques
 ## 13. Em aberto, com o líder
 
 1. **O botão das outras 18 cenas** da seção 5, e se os desenhos fortes dos contos seguem só o botão "textos e contos" (proposta: seguem, e a tela avisa que há desenhos fortes).
-2. **O tempo do dia em dois casos:** se, com a fonte destruída ou a Gaiola equipada, o jogo salva no lugar em vez de levar o grupo à porta; e onde aparece o aviso de 5 minutos quando ele chega durante uma luta.
-3. **A linha da lei em inglês:** em estudo. "No modo em inglês, avalie leis americanas para colocar no lugar de eca digital". Na resposta de 30/12/2026, o líder acrescentou: "veja também leis da uniao europeia". O estudo cobre, portanto, as leis americanas e as da União Europeia, e a linha segue aberta.
-4. **A linha da lei na tela que pede a senha:** a regra a põe em todos os menus de verificação, e o texto aprovado dessa tela não a traz.
-5. **O botão que fecha a tela da escolha** (§14.2): o texto aprovado não traz nenhum. Proposta: "[Continuar]", como na tela 1; sem nenhuma caixa marcada, o perfil segue no modo protegido.
 
 ## 14. Os textos aprovados das telas
 
@@ -206,7 +202,10 @@ MODO PROTEGIDO: mortes sem sangue, textos aliviados, versão leve dos contos ant
 MODO ABERTO: você escolhe o que liberar.
 [ ] Mortes e sangue [ ] Textos e contos [ ] Sustos
 Nos dois modos, a história fala de luto, de quebra de confiança e de crianças postas para trabalhar. Não há palavrão nem cena de sexo.
+[Continuar]
 ```
+
+- Sem nenhuma caixa marcada, o perfil segue no modo protegido (30/12/2026).
 
 ### 14.3 Tela 3, a senha e a pergunta secreta
 
@@ -271,6 +270,7 @@ Quando o jogo pede a senha:
 
 ```text
 Senha dos pais [ ]
+Proteção exigida pelo ECA Digital (Lei Felca)
 [Abrir] [Cancelar] [Esqueci a senha]
 ```
 
@@ -357,6 +357,18 @@ Este perfil usa o modo aberto, mas ainda não foi liberado neste computador. Por
 
 - "Liberar" pede a senha dos pais, ou nada para quem tem 16 anos ou mais.
 
+### 14.11 A linha da lei, nas duas línguas
+
+Decisão do líder de 30/12/2026, às 20:51: "Protection for minors required by Brazilian law (Digital ECA)" (Recomendado). É a linha de todo menu de verificação, em português e em inglês:
+
+```text
+Proteção exigida pelo ECA Digital (Lei Felca)
+Protection for minors required by Brazilian law (Digital ECA)
+```
+
+- Nenhuma lei americana de hoje obriga um jogo como este a ter trava. Nenhuma lei da União Europeia de hoje obriga um jogo sem internet, sem conta e sem coleta a ter trava. Por isso a linha não cita nenhuma delas: citá-las seria falso.
+- A proposta europeia EU KIDS Act (17/09/2026) pode mudar isso em 2027 ou 2028. Se ela virar lei, a linha precisa ser conferida de novo com o líder.
+
 ---
 
-**Última revisão:** 30/12/2026: a tarefa da lei da Califórnia (§10) e as leis da União Europeia no estudo da linha da lei em inglês (§13, item 3), pela sexta leva de 30/12/2026 de `docs/decisoes-do-lider.md` (`TODO.md`, item D175). Revisão anterior: 30/12/2026: o botão dos choques da noite do circuito (§4 e §5), o tempo do dia que acaba no meio de uma cena, de uma conversa ou de uma missão com relógio (§8), o limite e o tempo jogado guardados no jogo salvo (§7 e §8) e as dez falas aprovadas do lembrete de pausa (§9), pela quinta leva de 30/12/2026 de `docs/decisoes-do-lider.md`. Revisão anterior: 30/12/2026: os textos aprovados das telas (§14) e as regras que eles fixam: "Controle dos pais" como nome da página (§3), a mudança de modo a partir da próxima cena (§6), as dez perguntas prontas, o menu de confirmação e o perfil de outro computador (§7), o aviso de 5 minutos no meio da tela (§8), o lembrete de pausa dito pelos companheiros (§9) e a digitação de letras (§11), pela quinta leva de 30/12/2026 de `docs/decisoes-do-lider.md`. Revisão anterior: 30/12/2026: a data de nascimento não fica guardada (§3 e §12), o limite de tempo é de cada perfil (§8), perfil novo sem trava extra (§7), modo aberto sem senha a partir dos 16 anos (§2), a nota de idade dada por nós (§10) e os nomes dos dois modos na tela, pelas respostas seguintes do líder na quinta leva de 30/12/2026 de `docs/decisoes-do-lider.md`. Revisão anterior: 30/12/2026: documento criado com a trava em 16 anos, os três botões, a senha por perfil, as 19 cenas com versão suave, o limite de tempo por dia e o lembrete de pausa, pela quinta leva de 30/12/2026 de `docs/decisoes-do-lider.md` (`TODO.md`, itens D165, D166 e D167).
+**Última revisão:** 30/12/2026, por volta das 20:51: a frase da lei em inglês, decidida pelo líder, ganha a subseção 14.11 (nas duas línguas); a linha sai da §13; a §10 soma à conferência da Steam a nota da Alemanha, a etiqueta da França e o EU KIDS Act (`TODO.md`, item D175). Revisão anterior: 30/12/2026, por volta das 20:48: a frase da lei em todas as telas de verificação, inclusive a que pede a senha (§3 e §14.6, com o item da §13 retirado); as duas regras do sorteio do lembrete de pausa decididas (§9); e, por volta das 20:45, o aviso de 5 minutos no meio da luta (§8, item 1), o tempo do dia numa dungeon que já deixa salvar (§8, item 3), o botão "[Continuar]" da tela 2 e a nota sobre a caixa não marcada (§14.2), com a §13 sem os itens já respondidos, pela sexta leva de 30/12/2026 de `docs/decisoes-do-lider.md`. Revisão anterior: 30/12/2026: a tarefa da lei da Califórnia (§10) e as leis da União Europeia no estudo da linha da lei em inglês (§13, item 2), pela sexta leva de 30/12/2026 de `docs/decisoes-do-lider.md` (`TODO.md`, item D175). Revisão anterior: 30/12/2026: o botão dos choques da noite do circuito (§4 e §5), o tempo do dia que acaba no meio de uma cena, de uma conversa ou de uma missão com relógio (§8), o limite e o tempo jogado guardados no jogo salvo (§7 e §8) e as dez falas aprovadas do lembrete de pausa (§9), pela quinta leva de 30/12/2026 de `docs/decisoes-do-lider.md`. Revisão anterior: 30/12/2026: os textos aprovados das telas (§14) e as regras que eles fixam: "Controle dos pais" como nome da página (§3), a mudança de modo a partir da próxima cena (§6), as dez perguntas prontas, o menu de confirmação e o perfil de outro computador (§7), o aviso de 5 minutos no meio da tela (§8), o lembrete de pausa dito pelos companheiros (§9) e a digitação de letras (§11), pela quinta leva de 30/12/2026 de `docs/decisoes-do-lider.md`. Revisão anterior: 30/12/2026: a data de nascimento não fica guardada (§3 e §12), o limite de tempo é de cada perfil (§8), perfil novo sem trava extra (§7), modo aberto sem senha a partir dos 16 anos (§2), a nota de idade dada por nós (§10) e os nomes dos dois modos na tela, pelas respostas seguintes do líder na quinta leva de 30/12/2026 de `docs/decisoes-do-lider.md`. Revisão anterior: 30/12/2026: documento criado com a trava em 16 anos, os três botões, a senha por perfil, as 19 cenas com versão suave, o limite de tempo por dia e o lembrete de pausa, pela quinta leva de 30/12/2026 de `docs/decisoes-do-lider.md` (`TODO.md`, itens D165, D166 e D167).

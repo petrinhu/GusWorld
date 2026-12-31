@@ -1,6 +1,6 @@
 # Falas do lembrete de pausa
 
-> **Status:** aprovado pelo líder em 30/12/2026, por pergunta: as dez falas, com as mudanças que ele pediu (`docs/decisoes-do-lider.md`, 30/12/2026, quinta leva). Duas regras do sorteio esperam a confirmação dele (seção 2). Falta a versão em inglês.
+> **Status:** aprovado pelo líder em 30/12/2026, por pergunta: as dez falas, com as mudanças que ele pediu (`docs/decisoes-do-lider.md`, 30/12/2026, quinta leva). As duas regras do sorteio (seção 2) foram decididas pelo líder em 30/12/2026, verbatim: "Valem as duas (Recomendado)". Falta a versão em inglês.
 > **Onde e quando:** com o lembrete de pausa ligado, a cada 55 minutos de jogo, fora das lutas, enquanto o grupo anda entre um lugar e outro. Sai uma fala por vez, e o lembrete não trava nada. Quem o recebe e como ele se desliga estão em `docs/design/mecanicas/trava-dos-pais.md` §2 e §9.
 > **Cross-refs:** `docs/design/mecanicas/trava-dos-pais.md` §9; `docs/narrative/caminho-do-jogador.md` (CJX.07, o trecho sem humor); `docs/narrative/vozes-party.md` (a voz de cada um); `docs/narrative/guia-dialogos.md` §13.
 >
@@ -30,11 +30,11 @@
 ## 2. Quando cada uma pode sair
 
 - **Antes de haver companheiro:** só as duas do Gus, a 9 e a 10, que funcionam com ele sozinho.
-- **Depois que o Dante sai do grupo:** a fala 8 sai do sorteio e não volta, mesmo que ele reapareça. **Leitura, à espera de confirmação.**
-- **No trecho sem humor que vem depois da traição (CJX.07):** só a 1 e a 4. **Leitura, à espera de confirmação.**
+- **Depois que o Dante sai do grupo:** a fala 8 sai do sorteio e não volta, mesmo que ele reapareça. Decisão do líder de 30/12/2026.
+- **No trecho sem humor que vem depois da traição (CJX.07):** só a 1 e a 4. Decisão do líder de 30/12/2026.
 - **O sorteio:** só entram as falas de quem já está no grupo, e nenhuma se repete enquanto houver outra que ainda não saiu (proposta da equipe).
 
-As duas regras marcadas como leitura foram mostradas ao líder junto com a fala do Dante. Ele mexeu na fala e não respondeu sobre elas.
+As duas regras foram mostradas ao líder junto com a fala do Dante. Ele mexeu na fala, e em 30/12/2026 aprovou as duas regras: "Valem as duas (Recomendado)".
 
 ## 3. A fala que conversa com o jogador
 
@@ -46,4 +46,4 @@ Cada fala é um texto inteiro no catálogo de cada língua. Nenhuma depende de g
 
 ---
 
-**Última revisão:** 30/12/2026: primeira versão, com as dez falas aprovadas e as regras do sorteio, pelas decisões do líder de 30/12/2026.
+**Última revisão:** 30/12/2026, por volta das 20:48: as duas regras do sorteio (seção 2) viram decisão do líder e saem da leitura. Revisão anterior: 30/12/2026: primeira versão, com as dez falas aprovadas e as regras do sorteio, pelas decisões do líder de 30/12/2026.
