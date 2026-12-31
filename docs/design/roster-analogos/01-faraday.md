@@ -25,7 +25,7 @@
 ## 2. Identidade GusWorld
 
 - **Nome no jogo:** Faraday.
-- **Era/lugar:** Era 2 (Era do Compilador), a era técnica. Cientista-artesão autodidata da rede técnica, não uma das 4 Famílias-Pilastra canônicas; figura ADICIONAL que não contradiz a timeline existente.
+- **Era/lugar:** Era 2 (Era do Compilador), a era técnica. Cientista-artesão autodidata da rede técnica, não uma das 8 Famílias-Pilastra canônicas; figura ADICIONAL que não contradiz a timeline existente.
 - **Origem tecida na história própria:** assim como o Faraday real veio de origem humilde e aprendeu lendo o que caía nas mãos de um ofício manual, o Faraday de GusWorld é um artesão-eletricista sem linhagem nem patrocínio das Famílias-Pilastra, que aprendeu o ofício reparando e desmontando aparatos técnicos alheios antes de formular, sozinho, o princípio da blindagem.
 - **Papel:** o pioneiro do campo e da blindagem. Formulou, gerações antes do presente do jogo, o princípio que hoje reveste em "gaiola" as dungeons/faraday e contém o PEM lá dentro (amarra direto com `project_save_dungeon_pem_faraday` + `FARADAY-DUNGEON-ITENS`).
 - **A verdade enterrada (endgame):** ele é um eco convergente do arquétipo "domador de campo" que recorre pela ramificação do Transbordamento (ver `docs/narrative/deep/eras/cosmologia-origem-deep.md` §4, princípio dos ecos convergentes: onde a topologia de um ramo exige um nó de altíssima conectividade, um nó estruturalmente equivalente tende a se formar em qualquer outro ramo da mesma gramática, sob nome e biografia de superfície próprios). Não é o Faraday da Terra transportado; é a mesma "pergunta de alta conectividade" respondida de novo, em GusWorld, com um nome quase idêntico por coincidência estrutural do multiverso, não por importação literal.

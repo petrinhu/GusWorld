@@ -41,6 +41,7 @@
 
 Todo número destes nós está a testar, e os que a tabela não traz saem da folha de números. Os nós que fazem o exame render valem uma vez por turno, por personagem (decisão do líder de 30/12/2026).
 
+**Troca de lado:** quem quer o outro lado de uma divisão paga **13 créditos por divisão trocada**, na Recompilação e fora da luta (decisões do líder de 30/12/2026, "Por divisão (Recomendado)"; o preço fica a testar, "Opcao um, testar depois o preço").
 **A mão do Gus:** o último ponto da árvore, o oitavo, dá também uma carta a mais na mão (decisão do líder de 30/12/2026). Ele fecha um dos dois ramos, então traz junto o lado escolhido daquela divisão: a carta a mais vem com o ponto, em qualquer ramo e em qualquer lado, e não ocupa um dos oito nós (decisão do líder de 30/12/2026).
 
 **A mão do Bento:** o `mao` é o lado da força do ramo dele. Quem escolhe o outro lado deixa o Bento com a mão de 4.

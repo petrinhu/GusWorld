@@ -502,7 +502,7 @@ A carta MAIS SIMPLES do catalogo ate hoje: Maxwell **NAO precisa de `EffectKind`
 `TargetShape::Grupo` ja existente (`resolve_targets`/`resolve_use_card`, entregue pelo
 Newton no addendum "Balde B, PR2" acima) ja cobre exatamente isso: qualquer carta `Grupo`
 atinge todos os inimigos vivos do lado OPOSTO ao conjurador, com o dano-base saindo da MESMA
-cadeia divisiva de sempre (`card.power + actor.atk()`, secao 11) - sem tocar em
+cadeia divisiva de sempre (`Atk × multCarta`, secao 11; alinhado em 31/12/2026 à decisão do líder de 23/12/2026) - sem tocar em
 `resolve_use_card`, `resolve_targets` nem `estimate_card_damage`.
 
 - **`master_cards.cpp::maxwell`**: `Hibrida`/`Eletrico`/`TargetShape::Grupo`, mana

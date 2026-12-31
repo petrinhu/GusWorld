@@ -174,7 +174,7 @@ O jogo não contorna nada disto; o pedido vai pelo bus, e quem envia é o orques
 
 ## 13. Em aberto, com o líder
 
-1. **O botão das outras 18 cenas** da seção 5, e se os desenhos fortes dos contos seguem só o botão "textos e contos" (proposta: seguem, e a tela avisa que há desenhos fortes).
+1. **Respondido (30/12/2026, 22:01, "Vale a divisão (Recomendado)"):** o botão das outras 18 cenas é o da coluna da seção 5. Segue em aberto só o que a resposta não cobre: se a tela avisa que os desenhos fortes dos contos existem (proposta da equipe: avisa), sem resposta do líder até agora.
 
 ## 14. Os textos aprovados das telas
 

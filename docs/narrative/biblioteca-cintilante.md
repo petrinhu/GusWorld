@@ -34,7 +34,7 @@ A Biblioteca é subterrânea, e por isso os andares descem: do que todos conhece
 
 | Andar | Abre | Como | Livros |
 |---|---|---|---|
-| Primeiro | Ato 1 | já reaberto, com um boato que leva até lá (25/12/2026, 21:28) | 1 a 21 |
+| Primeiro | Ato 1 | já reaberto, com um boato que leva até lá: o boato acerta o lugar e erra quem abriu (25/12/2026, 21:28; 30/12/2026, 22:11) | 1 a 21 |
 | Segundo | Ato 2 | com a primeira parte do arquivo da Ordem que o rádio traz, depois de CJ2.00a, em qualquer ordem de arcos (30/12/2026, 22:11) | 22 a 29 |
 | Terceiro | Ato 3 | na última preparação, antes da subida (25/12/2026, 21:32) | 30 a 34 |
 

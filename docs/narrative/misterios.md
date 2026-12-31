@@ -2,6 +2,7 @@
 
 Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para nada ficar sem lógica. Pedido do líder em 25/12/2026, 20:27 (verbatim): "sim e aponte pra ela pra nao esquecer". A ordem dele que vale para tudo aqui: "tudo entra na linha do tempo do jogo e temos de discutir momento e local, nao pode ficar nada de fora e sem lógica na historia".
 
+- **Revisão de 31/12/2026 (respostas já dadas que ainda apareciam como "falta resposta"):** MI-06, MI-08, MI-100 e MI-102 passam para "falta momento", porque a resposta existe na área cifrada e falta o lugar no jogo (MI-06 espera CJ-AB31; MI-08 espera o lugar do objeto; MI-100 e MI-102 esperam o texto dos livros 45 e 43). MI-31 segue "falta resposta", porque não há resposta para o destino do Bartolo Penkin. MI-49, MI-103, MI-105 e MI-107 seguem "falta resposta": a resposta não está na fonte.
 - **Revisão de 30/12/2026 (detalhes dos livros do primeiro andar):** pelas decisões do líder de 30/12/2026 sobre cada livro, a MI-37 ganha o motivo, que fica na parte cifrada, e o lugar, a página 156 do diário da Lia, e passa de "falta resposta" para "fechado"; e a MI-01, a MI-43, a MI-49, a MI-50 e a MI-90 ganham pista num livro da Biblioteca, com o mesmo estado.
 - **Revisão de 30/12/2026 (livros da Biblioteca):** pelas decisões do líder de 30/12/2026 sobre os livros, a MI-31, a MI-51, a MI-52, a MI-53 e a MI-96 ganham livro e nó, a Biblioteca Cintilante (CJX.15); a MI-89 diz quantos livros há em cada andar; e a MI-100 e a MI-102 têm lugar de resposta escolhido, na parte cifrada. Os textos dos livros não estão escritos e o ponto do Ato 2 em que o segundo andar abre segue em aberto (CJ-AB35), e por isso o estado destas linhas não mudou.
 - **Revisão de 30/12/2026 (o doutor do aparelho):** pela decisão do líder de 30/12/2026, a MI-59 ganha lugar de resposta, o reduto do Dante depois da traição (CJ3.01a), e passa de "falta momento" para "fechado". Os apontadores de linha de `arco-principal.md` foram conferidos.
@@ -66,9 +67,9 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 | ID | Mistério | Onde nasce | Pistas no caminho | Onde se responde | Escolha do jogador | Estado |
 |---|---|---|---|---|---|---|
 | MI-05 | Por que o Brunus sumiu | CJ1.02, o sumiço; CJ1.03, o recado | rastros dele no Ato 2, em cada região (`characters/brunus-vetorial.md:89`) | na masmorra final (CJ3.06); o texto aberto fixa só o momento, e o motivo não está escrito | não | falta resposta |
-| MI-06 | A força antiga que persegue quem sabe demais | CJ1.04 | o nome, Orvela (30/12/2026), dito neste jogo numa fala que é cortada antes do motivo (22:18 e 22:35); o momento não está escolhido (CJ-AB31) | a identidade e o motivo seguem velados; o detalhe fica na parte cifrada | não | falta resposta |
+| MI-06 | A força antiga que persegue quem sabe demais | CJ1.04 | o nome, Orvela (30/12/2026), dito neste jogo numa fala que é cortada antes do motivo (22:18 e 22:35); o momento não está escolhido (CJ-AB31) | a identidade e o motivo seguem velados; o detalhe fica na parte cifrada (respondido na área cifrada, 30/12/2026) | não | falta momento |
 | MI-07 | O pai sabe mais do que diz | Ato 1; o texto aberto não dá nó | a ampola do Dragon Victory responde uma parte | o resto não está escrito; envolve o Pyotor | V-PERDAO | falta resposta |
-| MI-08 | O objeto antigo do Brunus no quarto do Gus | CJ1.01 | nenhuma | "a determinar" (ABERTURA-3); a pergunta B2 da busca de caminhos está pendente | não | falta resposta |
+| MI-08 | O objeto antigo do Brunus no quarto do Gus | CJ1.01 | nenhuma | "a determinar" (ABERTURA-3); a resposta já está na área cifrada (B2 da busca de caminhos, 30/12/2026, 22:33), sem lugar no jogo | não | falta momento |
 | MI-09 | O ruído sem nome | CJ1.07 | a primeira entrada do Patch-Zero (CJX.01) | quando o Patch-Zero ganha nome; esse momento não tem nó no texto lido | V-ORDEM | falta momento |
 | MI-10 | O Cauã reage mal à Subestação 7 | CJ1.09 | as anotações do Davi falam dos cabos da subestação (doc 13) | no arco do Cauã (CJ2.CAU) | não | fechado |
 | MI-11 | Os dois artefatos que reagem e ficam mudos | Ato 1, interiores do Faraday e do Volta, nos Dutos | o bilhete na cerca só aparece com as duas provas resolvidas (CJ2.00) | o rádio abre o Ato 2, e fala primeiro o artefato a cujo lugar o jogador voltar primeiro (19:27); o rádio e a primeira voz não têm nó no caminho do jogador. Fechado em 26/12 08:35: o Faraday funciona pela metade, num sentido só (o Gus ouve e não responde), e o Volta fica mudo. Fechado em 30/12/2026: no fim da primeira dungeon, o artefato do Faraday se abre sozinho e solta a carta Gaiola de Faraday, sem o rádio, e ninguém aparece; é a única exceção à regra do rádio ("O artefato solta a carta (Recomendado)") | a ordem da volta | fechado (26/12 08:35 e 30/12/2026) |
@@ -222,9 +223,9 @@ Fonte das linhas dos Mestres: `~/gusworld-missoes-das-cartas.md` e as aprovaçõ
 | MI-97 | As datas da Atelaiá | F152 | nenhuma | sem momento | não | falta momento |
 | MI-98 | O catálogo de crianças da empresa | CJX.08: a capa e a página do Dante no caminho normal | todas as páginas no Ouro | momento sem data | V-KNOW | falta momento |
 | MI-99 | O selo sem nome do Castelo Vance | registro de 25/12 | nenhuma | não está escrito | não | falta resposta |
-| MI-100 | Os oito técnicos sumidos antes de -50 | registro de 25/12 | nenhuma | respondido em 30/12/2026 (livro 45, 22:17) na parte cifrada; o texto do livro 45 ainda não está escrito | não | falta resposta |
+| MI-100 | Os oito técnicos sumidos antes de -50 | registro de 25/12 | nenhuma | respondido em 30/12/2026 (livro 45, 22:17) na parte cifrada; o texto do livro 45 ainda não está escrito | não | falta momento |
 | MI-101 | A Matriz grava sussurros desde o Dia 1 | registro de 25/12 | nenhuma | sem momento | não | falta momento |
-| MI-102 | Quem avisou a Ordem antes de -8 | gancho registrado (`decisoes-do-lider.md:525`) | a facção pró-Sterling de Felippe Garante, morta em -0.5, é a suspeita natural | respondido em 30/12/2026 (livro 43, 22:17) na parte cifrada; o texto do livro 43 ainda não está escrito | não | falta resposta |
+| MI-102 | Quem avisou a Ordem antes de -8 | gancho registrado (`decisoes-do-lider.md:525`) | a facção pró-Sterling de Felippe Garante, morta em -0.5, é a suspeita natural | respondido em 30/12/2026 (livro 43, 22:17) na parte cifrada; o texto do livro 43 ainda não está escrito | não | falta momento |
 | MI-108 | Quem pôs a malha de cobre dentro da rocha das dungeons, como e por quê | decisão do líder de 26/12/2026, 08:29 (tabela aberta) | a definir | a definir | não | falta resposta |
 
 ---
@@ -304,8 +305,11 @@ As linhas em "falta momento" pedem lugar e gatilho. A proposta é levá-las ao l
 
 | Estado | Linhas |
 |---|---|
-| fechado, com a MI-104 ("respondido") | 29 |
-| falta momento | 40 |
-| falta resposta | 36 |
+| fechado | 29 |
+| respondido (MI-104) | 1 |
+| falta momento | 44 |
+| falta resposta | 31 |
 | contradição | 3 |
 | **Total** | **108** |
+
+Contagem refeita em 31/12/2026 pelas linhas da tabela (não pela leitura): a versão anterior dizia 36 em "falta resposta" e 40 em "falta momento", e a soma não fechava com a MI-104 contada à parte.

@@ -18,7 +18,7 @@ O canal mais delicado é o **`multAmbiente`**: ele entra na **fórmula de dano �
 
 Contrato canônico do `EnvironmentModifier` e da integração com a fórmula §11, ratificado pelo criador supremo:
 
-1. **`multAmbiente` é o ÚLTIMO fator da fórmula §11.** Ordem da cadeia divisiva: `(Power + Atk) × (100/(100+Def)) × multFraqueza × multMod × multCombo × multExpose × multDisrupt × multAmbiente`, seguida de variância Knowledge → crit → `round` único.
+1. **`multAmbiente` é o ÚLTIMO fator da fórmula §11.** Ordem da cadeia divisiva (alinhado em 31/12/2026 à decisão do líder de 23/12/2026): `Atk × multCarta × (100 / (100 + Def)) × multFraqueza × multMod × multCombo × multExpose × multSynergy × multAmbiente`, seguida de variância Knowledge → crit → `round` único.
 2. **Default = 1.0 (retrocompat).** Encontro sem ambiente marcado produz `multAmbiente = 1.0`; o combate sem ambiente fica **inalterado** byte-a-byte. Só `UseCard` consome; o ataque básico subtrativo não.
 3. **Stacking de 3 camadas MULTIPLICA.** Os multiplicadores das camadas ATIVAS (terreno × clima × período) que afetam a mesma família se **multiplicam** entre si, com **cap final `multAmbiente ∈ [0.44, 2.25]`** (piso 0.66 × 0.66 ≈ 0.44; teto 1.5 × 1.5 = 2.25). O cap é trava de segurança numérica; a curadoria de transições (§18.6) impede que 2 fontes ×1.5 da mesma família coexistam organicamente.
 4. **NUNCA toca `multFraqueza`.** O ambiente é fator próprio na cadeia divisiva; a roda de fraqueza (§6) é independente e nunca é alterada por ambiente.

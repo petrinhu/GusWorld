@@ -321,7 +321,7 @@ O vilão que o jogador persegue o jogo inteiro é a porta, não o fim. O que est
 ### Etapa 4: Subida pelas drenagens
 
 - A última preparação fica no coração da floresta, antes da subida (decisão do líder de 24/12/2026).
-- Do coração da floresta o grupo sobe pelas drenagens e sai debaixo da Cúpula: é o caminho que o Patch-Zero fez na fuga, ao contrário, e o espaço conta isso sem texto. Trecho curto, sem volta até a luta acabar; depois vira atalho permanente.
+- Do coração da floresta o grupo sobe pelas drenagens e sai debaixo da Cúpula: é o caminho que o Patch-Zero fez na fuga, ao contrário, e o espaço conta isso sem texto. Trecho curto, sem volta até a luta acabar; depois vira atalho permanente. Os adultos da arena não sobem por aí: chegam por cima, pela cidade (decisão do líder de 25/12/2026, 15:41).
 
 ### Etapa 5: Cúpula, luta 1, Sterling (chão de cidade)
 

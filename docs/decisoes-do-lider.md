@@ -6749,3 +6749,11 @@ Entre aspas, a resposta dele, letra por letra. Respostas da área cifrada aparec
 **A17, linha de decisoes-do-lider.md:** não muda no aberto.
 
 **Segue em aberto:** os números e o preço do espaguete (item 1 da lista); o que "dobrar a duração" quer dizer sem rodadas (item 3); a cena e as falas do morador; e o pedido ao GlintFx, com o orquestrador.
+
+## 2026-12-31 09:56 -0300, exceção à C-04 para gravações históricas
+
+Entre aspas, a resposta dele. Parte da decisão toca conteúdo cifrado; aqui fica só o que pode ser público.
+
+- **Exceção à C-04 (verbatim, trecho mascarado):** "Sim, só para as [gravações históricas] (Recomendado)". Só as gravações históricas listadas na área cifrada, sempre com tradução escrita na tela. Nenhum personagem ganha voz. Aplicado em `GODS_LAWS.md` (GW-29, corte C-04 e linha de Data) e em `docs/design/pillars.md` (acessibilidade, duas frases).
+- **Argumento contrário:** foi apresentado ao líder antes da decisão, como manda a lei.
+- **Respostas da área cifrada:** o resto da decisão (o que toca, o que fica fora, a condição e o que falta) está na área cifrada. Nada dela aparece aqui.
