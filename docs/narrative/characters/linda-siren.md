@@ -55,7 +55,7 @@ Underground tem ala "antenas ativas" (luta por preservação) vs ala "antenas do
 
 **Crise (branching 4, ramo sigilo):** a Zona guarda a mensagem e não responde. Sem confirmação, Cidades-Gêmeas seguem chamando nas treze frequências reservadas. Sterling Corp segue a rotação dessas chamadas sem resposta e triangula a Zona. Ataque iminente, sem aliado avisado do outro lado.
 
-**Reflexão filosófica:** Linda já acredita, com a geração nova do Underground, que sobrevivência sem comunicação é estoque; na crise, perde a fé na frase. No ramo alertar, duvida: "fui rápida demais. expus a comunidade. underground sobrevivia por estar escondido; agora vamos ser caçados." Gus devolve a ela a frase: "sobrevivência sem comunicação não é sobrevivência; é estoque. você ativou o sinal. cidades-irmãs respondem. **vocês existem agora**." No ramo sigilo, duvida pelo avesso: "calei e eles vieram assim mesmo. as gêmeas não sabem de nada. se a gente cair, cai calada." Gus devolve a ela a mesma frase: "sobrevivência sem comunicação não é sobrevivência; é estoque." Linda entende que o sigilo foi tática de hora, não renúncia ao sinal: defender as antenas é defender a transmissão que ainda vai sair.
+**Reflexão filosófica:** Linda já acredita, com a geração nova do Underground, que sobrevivência sem comunicação é estoque; na crise, perde a fé na frase. No ramo alertar, duvida: "fui rápida demais. expus a comunidade. underground sobrevivia porque vivia escondido; agora vão caçar a gente." Gus devolve a ela a frase: "sobrevivência sem comunicação não é sobrevivência; é estoque. você ativou o sinal. as cidades-irmãs estão respondendo. **agora vocês existem**." No ramo sigilo, duvida pelo avesso: "calei e eles vieram assim mesmo. as gêmeas não sabem de nada. se a gente cair, cai calada." Gus devolve a ela a mesma frase: "sobrevivência sem comunicação não é sobrevivência; é estoque." Linda entende que o sigilo foi tática de hora, não renúncia ao sinal: defender as antenas é defender a transmissão que ainda vai sair.
 
 **Resolução:** defesa da Zona do Silêncio (combate tático em terreno + acústica de cânion). Vitória defensiva. Underground sobrevive + ganha visibilidade internacional moderada (no ramo sigilo, sobrevive sem visibilidade, e Cidades-Gêmeas demoram a reagir). Depois da defesa, [[caua-volt]] + Linda treinam combo Pulso EM + onda infra-sônica, e o treino destrava o **Eco do Cânion** (sinergia perfeita; rivalidade vira parceria operacional). A perda sem volta do arco: a fita da cidade caída se apaga.
 
@@ -78,7 +78,7 @@ Destrava: **upgrade fones industriais** (modo "ressonância seletiva": Linda pod
 - "Que horror." (Cena 6, ao perceber que pensou como Sterling)
 - "Eu frequenço melhor de noite. Frequência é matéria."
 - "Cidades-Gêmeas respondem em meio-tom mais agudo. Crise. Crise organizada."
-- (climax) "Eu ouvi Polis-Vermelha morrer. Não vamos ouvir mais cidades."
+- (climax) "Eu ouvi Polis-Vermelha morrer. A gente não vai ouvir mais nenhuma cidade morrer."
 
 ---
 

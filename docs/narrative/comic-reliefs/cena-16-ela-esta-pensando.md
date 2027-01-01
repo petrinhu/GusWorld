@@ -29,7 +29,7 @@ Uma eu acertei. Eu só precisava de uma.
 [IARA continua montando. CAUÃ senta na beirada da bancada.]
 
 CAUÃ
-Use a minha. Vai. Empresto.
+Use a minha. Vai, eu empresto.
 
 IARA
 Use você.
@@ -56,7 +56,7 @@ CAUÃ
 Funcionou.
 
 IARA
-Funcionou. Eventualmente.
+Funcionou. No tempo dela.
 
 [CAUÃ olha pra carta. Olha pra IARA. Tira outra carta do bolso.
  Esta ele manuseia com um cuidado diferente.]

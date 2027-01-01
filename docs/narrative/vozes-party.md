@@ -49,7 +49,7 @@ Casa com o perfeccionismo canônico do Gus (base gifted-kid), com a party como c
 1. "Essas porcarias velhas nunca funcionam direito. Por isso prefiro codar a montar…"
 2. "Software não enferruja. Já esse cabo aqui, é capaz de criar vida própria só pra me irritar."
 3. "Comprei 'seminovo'. Ou seja: já morreu uma vez e ressuscitaram na marra."
-4. "No código, se dá erro, ele ao menos AVISA. Esse capacitor só solta fumaça e finge que a culpa é minha."
+4. "No código, se dá erro, ele pelo menos AVISA. Esse capacitor só solta fumaça e finge que a culpa é minha."
 5. "Meu pai chama de gambiarra. Eu chamo de arquitetura resiliente sob restrição de orçamento."
 6. "Se hardware fosse honesto, vinha com um README dizendo em que dia ele pretende falhar."
 7. "Solda fria de novo. Eu escrevo mil linhas sem errar uma chave, mas encostar um ferro quente já é demais pra esse mundo."
@@ -95,9 +95,9 @@ Contraponto ao Gus/"Dragon" (líder frio e calculista em batalha): o Cauã é o 
 - EN: "Get past me. I'll hold the rest."
 
 **Aliado em perigo (HP baixo)**
-- PT: "Ei! Aguenta aí, eu chego!" (voz sobe, exo-botas disparam)
+- PT: "Ei! Aguenta aí, tô chegando!" (voz sobe, exo-botas disparam)
 - EN: "Hey! Hold on, I'm coming!"
-- PT: "Não. Não hoje." (frases cortadas, contenção sob pressão) "Eu chego."
+- PT: "Não. Hoje não." (frases cortadas, contenção sob pressão) "Tô chegando."
 - EN: "No. Not today." (clipped, holding it together) "I'm coming."
 
 **Vitória**
@@ -268,7 +268,7 @@ Contraponto total ao Cauã (grita, avança primeiro, calor de linha de frente): 
 - EN: "Stay still for two seconds. Just two."
 
 **Avisar perigo com frieza técnica**
-- PT: "Segura. A hemorragia primeiro."
+- PT: "Calma. Primeiro a hemorragia."
 - EN: "Hold on. The bleeding first."
 - PT: "Não respire fundo. Costela trincada."
 - EN: "Don't breathe deep. Cracked rib."
@@ -315,7 +315,7 @@ O padrão é MIX: ela FAZ o cuidado (serve, empurra, ajeita) e, raramente, solta
 Canon: `party.md` §"Sem triângulos" + §"Não fazer" (exceção nuançada 2026-07-18). Regras herdadas, repetidas aqui pra fixar: nunca dito em voz alta por nenhum dos dois; aparece só em gesto, um emoji de carinha (ver §5), uma hesitação; nunca vira triângulo, declaração ou "arco romântico"; se um leigo perceber, foi longe demais. É a camada extra do "cuidar sem dizer", não um enredo.
 
 **Exemplo A (rotina que vira gesto, chegada de missão pesada)**
-- PT: (a Jaci já está com o chá pronto quando o Gus chega, antes mesmo dele abrir a boca) "Senta." (aponta a cadeira, não olha pra ele enquanto fala, olha pra chaleira)
+- PT: (a Jaci já está com o chá pronto quando o Gus chega, antes mesmo dele abrir a boca) "Sente aí." (aponta a cadeira, não olha pra ele enquanto fala, olha pra chaleira)
 - EN: (Jaci already has the tea ready when Gus arrives, before he even opens his mouth) "Sit." (points at the chair, doesn't look at him while she says it, looks at the kettle instead)
 - *Nota de sutileza:* o não-olhar é o detalhe que carrega o subtexto; a fala em si é puro cuidado funcional, um leigo lê só isso.
 
@@ -361,7 +361,7 @@ Falas novas reutilizáveis, mesmo registro (sobrecarga sem drama):
 
 - PT: "Eu contei errado." (pausa) "De novo."
 - EN: "I miscounted." (pause) "Again."
-- PT: "Reconta. Aprende. Cuida." (baixinho, só pra si, antes de recomeçar a contagem, o mantra do ponto 2)
+- PT: "Reconte. Aprenda. Cuide." (baixinho, só pra si, antes de recomeçar a contagem, o mantra do ponto 2)
 - EN: "Recount. Learn. Care." (quietly, just to herself, before she starts the count over)
 - PT: "Não dá pra salvar todo mundo." (pausa) "Dá pra não desistir de ninguém antes da hora."
 - EN: "You can't save everyone." (pause) "You can refuse to give up on anyone before it's time." (nota: tradução literal da dupla-negação em português soa estranha em inglês; "refuse to give up" preserva o peso moral sem quebrar a cadência)
@@ -453,7 +453,7 @@ Contraponto a Cauã (grita, avança, calor de linha de frente) e a Jaci (calma c
 - EN: "I can take more." (short pause) "I always have."
 
 **Aliado em perigo (HP baixo)**
-- PT: "Não passa. Não hoje." (avança um passo à frente do aliado caído)
+- PT: "Não passa. Hoje não." (avança um passo à frente do aliado caído)
 - EN: "It does not pass. Not today." (steps forward, placing himself ahead of the fallen ally)
 - PT: "Levante atrás de mim. Eu seguro o resto."
 - EN: "Rise behind me. I will hold the rest."
@@ -502,7 +502,7 @@ Regra canônica (`comic-reliefs.md`): os dois têm razão em metade dos casos; B
 - BENTO (EN): (pause, glancing down at the chronometer on his chest) "Fast to correct what, lad? A single line, or an entire cathedral?"
 - GUS (PT): "...depende da escala."
 - GUS (EN): "...depends on the scale."
-- BENTO (PT): "Exatamente. Na sua escala, corrigir depois é sabedoria. Na minha, é ruína que ninguém viu chegar a tempo de recusar." (pausa) "Os dois estamos certos. Só nunca ao mesmo tempo."
+- BENTO (PT): "Exatamente. Na sua escala, corrigir depois é sabedoria. Na minha, é ruína que ninguém viu chegar a tempo de recusar." (pausa) "Nós dois estamos certos. Só que nunca ao mesmo tempo."
 - BENTO (EN): "Precisely. At your scale, correcting later is wisdom. At mine, it is ruin no one saw coming in time to refuse." (pause) "We are both right. Only never at the same time."
 - *Resultado: empate reconhecido pelo próprio Bento, síntese em vez de vitória.*
 
@@ -522,7 +522,7 @@ Regra canônica (`comic-reliefs.md`): os dois têm razão em metade dos casos; B
 - GUS (EN): "Your chronometer. Did you know it's a state machine? Each gear is a state, each tooth a transition."
 - BENTO (PT): (pausa, surpreso pela primeira vez de verdade) "...ninguém na Ordem nunca me disse assim."
 - BENTO (EN): (pause, genuinely surprised for the first time) "...no one in the Order has ever put it to me that way."
-- GUS (PT): "Achei que ia gostar."
+- GUS (PT): "Achei que você ia gostar."
 - GUS (EN): "I thought you would like that."
 - BENTO (PT): "Gostei." (pausa) "Guarde essa frase, garoto. Vale mais do que parece."
 - BENTO (EN): "I did." (pause) "Keep that thought, lad. It is worth more than it seems."
@@ -533,7 +533,7 @@ Regra canônica (`comic-reliefs.md`): os dois têm razão em metade dos casos; B
 - GUS (EN): "Still feel portable?"
 - BENTO (PT): (quase um meio-sorriso, raro nele) "Portátil o suficiente pra estar aqui, longe da catedral, discutindo tabulação com um garoto de C-Arcane."
 - BENTO (EN): (something close to a half-smile, rare for him) "Portable enough to be here, far from the cathedral, arguing indentation with a C-Arcane lad."
-- GUS (PT): "Isso é uma resposta sim ou não?"
+- GUS (PT): "Isso é um sim ou um não?"
 - GUS (EN): "Is that a yes or a no?"
 - BENTO (PT): "É uma resposta de Asmódico." (pausa) "Recusa a pergunta binária antes de errar."
 - BENTO (EN): "It is an Asmódico answer." (pause) "It refuses the binary question before it can be wrong."
@@ -652,7 +652,7 @@ Contraponto ao Cauã (calor gritado) e à Jaci (calma clínica): a Iara trata co
 - EN: "That wasn't in the script." (a thin smile, no real humor in it)
 
 **Recompor a capa / retomar fôlego**
-- PT: "Corta a cena. Regravamos de outro ângulo." (recua um passo; a capa de refração já dobra a luz ao redor dela)
+- PT: "Corta a cena. A gente regrava de outro ângulo." (recua um passo; a capa de refração já dobra a luz ao redor dela)
 - EN: "Cut the scene. We reshoot from another angle." (steps back; the refraction cape already bending the light around her)
 
 ### 3. Interação com o Gus (o código que ela não decifra) + conflito com a Linda
@@ -706,13 +706,13 @@ Canon (`party.md` §Dinâmicas, `iara-lumen.md` §Conflito): o Underground do Si
 
 **Nota de blindagem (atualizada 2026-07-18, guia da Linda publicado):** a Linda agora tem guia de voz próprio (ver seção `LINDA "SIREN" NEUMANN` abaixo, eixo cadência rítmica/vigilância sonora, auditivo em vez do visual/cinema da Iara). As falas dela nesta subseção foram conferidas contra o guia oficial e continuam consistentes (registro seco, direto, sem ornamentação); deixam de ser **provisórias** e passam a ser oficiais deste lado do conflito também (ver §3.3 do guia da Linda pra harmonização completa, com uma fala de fechamento nova do lado dela).
 
-- LINDA (PT): "Fala bonito de novo. Deve ser hábito."
+- LINDA (PT): "Falando bonito de novo. Deve ser hábito."
 - LINDA (EN): "Talking pretty again. Must be a habit."
-- IARA (PT): "Falar feio não te faz mais honesta." (sussurra a última palavra) "Só mais alta."
+- IARA (PT): "Falar feio não te faz mais honesta." (sussurra a última palavra) "Só te faz falar mais alto."
 - IARA (EN): "Talking ugly doesn't make you more honest." (whispers the last word) "Just louder."
-- LINDA (PT): "Alta o bastante pra não precisar de holograma pra ser ouvida."
+- LINDA (PT): "Alto o bastante pra eu não precisar de holograma pra ser ouvida."
 - LINDA (EN): "Loud enough that I don't need a hologram to be heard."
-- IARA (PT): "Justo." (pausa) "Trabalhamos juntas mesmo assim."
+- IARA (PT): "Justo." (pausa) "A gente trabalha junto mesmo assim."
 - IARA (EN): "Fair." (pause) "We work together anyway."
 - *Resultado: aliança operacional, não pessoal (canon `party.md`); nenhuma cede terreno estético, mas a missão vence a implicância.*
 
@@ -732,7 +732,7 @@ Regra de voz (decisão do líder, ponto 2): ao contrário do Cauã (o bordão SO
 - IARA (PT): "Ela me ensinou tudo. Eu sou a aluna que ataca o mestre." (pausa) "E se eu virar igual a ela, por matar ela?"
 - IARA (EN): "She taught me everything. I'm the student attacking the master." (pause) "What if I become just like her, by killing her?"
 - *Nota de entrega:* voz limpa, sem sussurro, a primeira vez que verbaliza dúvida em voz alta pra alguém.
-- GUS (PT): "Você não está matando. Está fechando o programa que ela escreveu em você." (pausa) "Compilando seu próprio binário."
+- GUS (PT): "Você não tá matando. Tá fechando o programa que ela escreveu em você." (pausa) "Compilando seu próprio binário."
 - GUS (EN): "You're not killing her. You're closing the program she wrote into you." (pause) "Compiling your own binary."
 
 Falas novas reutilizáveis, mesmo registro (voz limpa, sem sussurro, sem monólogo, sem discurso):
@@ -887,7 +887,7 @@ Canon (`comic-reliefs/cena-06-bug-declarado-feature.md` "Bug declarado Feature",
 
 - LINDA (PT): (cantarolando, fones) "Bug é feature, débito é capital, Chapter 11 é renovação institucional..."
 - LINDA (EN): (humming, headphones on) "Bug is a feature, debt is capital, Chapter 11 is institutional renewal..."
-- GUS (PT): "Para. Você está pensando como Sterling."
+- GUS (PT): "Pare. Você tá pensando como o Sterling."
 - GUS (EN): "Stop. You're thinking like Sterling."
 - LINDA (PT): (congela, assustada) "Que horror."
 - LINDA (EN): (freezes, startled) "How horrifying."
@@ -902,16 +902,16 @@ Fala nova, ambientada mais tarde na campanha, reforça o mesmo insight sem reesc
 
 Canon (`party.md` §Dinâmicas, `linda-siren.md` §Conflito): desprezo mútuo inicial (Underground x Cult Mirage); aliança operacional gradual durante o arco da Linda (a Iara sabota a holografia da Sterling Corp por dentro). As falas da Linda no §3.2 do guia da Iara (acima) foram conferidas contra este guia e ficam **oficiais** a partir de agora (edição de harmonização já aplicada lá):
 
-- LINDA (PT): "Fala bonito de novo. Deve ser hábito."
+- LINDA (PT): "Falando bonito de novo. Deve ser hábito."
 - LINDA (EN): "Talking pretty again. Must be a habit."
-- IARA (PT): "Falar feio não te faz mais honesta." (sussurra a última palavra) "Só mais alta."
-- LINDA (PT): "Alta o bastante pra não precisar de holograma pra ser ouvida."
+- IARA (PT): "Falar feio não te faz mais honesta." (sussurra a última palavra) "Só te faz falar mais alto."
+- LINDA (PT): "Alto o bastante pra eu não precisar de holograma pra ser ouvida."
 - LINDA (EN): "Loud enough that I don't need a hologram to be heard."
 
 Fechamento do lado da Linda (fala nova, não presente no §3.2 da Iara, reutilizável pelo `narrative-writer`):
 - LINDA (PT): (ajusta o fone, sem se abalar com o tom da Iara) "Bonito não é mentira." (pausa) "Só é mais devagar de decifrar. Eu prefiro rápido."
 - LINDA (EN): (adjusts her headphones, unbothered by Iara's tone) "Pretty isn't a lie." (pause) "It's just slower to decode. I prefer fast."
-- LINDA (PT): "Trabalhamos juntas." (pausa) "Isso não muda o que eu acho da sua estética."
+- LINDA (PT): "A gente trabalha junto." (pausa) "Isso não muda o que eu acho da sua estética."
 - LINDA (EN): "We work together." (pause) "That doesn't change what I think of your aesthetic."
 - *Resultado: aliança operacional confirmada dos dois lados (canon `party.md`); zero calor pessoal, zero sabotagem também.*
 
@@ -926,14 +926,14 @@ Regra de voz (decisão do líder, ponto 2): ao contrário do Cauã (o bordão SO
 - PT: "Cidades-Gêmeas respondem em meio-tom mais agudo. Crise. Crise organizada."
 - EN: "The Twin Cities are answering a half-tone sharper. Crisis. Organized crisis."
 - *Nota de entrega:* crise processada AINDA com cadência (ela está analisando, não sofrendo ainda); a voz só quebra na linha seguinte, no climax.
-- PT: (climax) "Eu ouvi Polis-Vermelha morrer. Não vamos ouvir mais cidades."
+- PT: (climax) "Eu ouvi Polis-Vermelha morrer. A gente não vai ouvir mais nenhuma cidade morrer."
 - EN: "I heard Polis-Vermelha die. We're not losing another city."
 - *Nota de entrega:* fones já fora, voz reta, zero cadência, zero cantarolar, do início ao fim da linha.
 
 **Diálogo canônico da reflexão filosófica** (`linda-siren.md`, mini-quest pós-recrutamento; substância não reescrita, só formatada bilíngue com nota de entrega):
-- LINDA (PT): (fones no pescoço, não nos ouvidos) "Fui rápida demais." (pausa) "Expus a comunidade. Underground sobrevivia por estar escondido. Agora vamos ser caçados."
+- LINDA (PT): (fones no pescoço, não nos ouvidos) "Fui rápida demais." (pausa) "Expus a comunidade. O Underground sobrevivia porque vivia escondido. Agora vão caçar a gente."
 - LINDA (EN): (headphones around her neck, not on her ears) "I was too fast." (pause) "I exposed the community. The Underground survived by staying hidden. Now we're going to be hunted."
-- GUS (PT): "Sobrevivência sem comunicação não é sobrevivência." (pausa) "É estoque." (pausa) "Você ativou o sinal. Cidades-irmãs respondem." (pausa mais longa) "Vocês existem agora."
+- GUS (PT): "Sobrevivência sem comunicação não é sobrevivência." (pausa) "É estoque." (pausa) "Você ativou o sinal. As cidades-irmãs estão respondendo." (pausa mais longa) "Agora vocês existem."
 - GUS (EN): "Survival without communication isn't survival." (pause) "It's storage." (pause) "You activated the signal. Sister cities are answering." (longer pause) "You exist now."
 
 Falas novas reutilizáveis, mesmo registro (ritmo ausente, sem cantarolar, sem metáfora de música, frases retas):
@@ -944,7 +944,7 @@ Falas novas reutilizáveis, mesmo registro (ritmo ausente, sem cantarolar, sem m
 - EN: (touches the needle at her chest, no hum in her voice) "My father unscrewed this in thirty seconds." (pause) "Thirty seconds to save a needle. Zero seconds to save the rest."
 - PT: (sobre a batida, se perguntada direto, voz reta) "Eu tinha o quê. Quatro anos." (pausa) "Não lembro direito." (pausa) "Lembro da agulha."
 - EN: (about the raid, if asked directly, flat voice) "I was, what. Four." (pause) "I don't remember right." (pause) "I remember the needle."
-- PT: "Eu não vou cantarolar isso." (pausa) "Isso não é matéria pra canção."
+- PT: "Eu não vou cantarolar isso." (pausa) "Isso não é matéria pra música."
 - EN: "I'm not humming this one." (pause) "This isn't material for a song."
 - PT: (fones pendurados no pescoço, não nos ouvidos) "Deixa eu não ouvir nada por um minuto." (pausa) "Só um minuto."
 - EN: (headphones hanging around her neck, not on her ears) "Let me not hear anything for a minute." (pause) "Just one minute."
@@ -1020,7 +1020,7 @@ Contraponto a toda a party: Dante não lidera a linha de frente (Bento), não cu
 - PT: "Fique parado." (ajusta o dedo modular no encaixe) "Não vai doer."
 - EN: "Hold still." (adjusts his modular finger into the socket) "It won't hurt."
 - *Camada oculta:* "não vai doer" tem duplo sentido físico e sistêmico; é literalmente a mesma frase de manutenção que ele usa no Gus fora de combate (§3.1). Repetição deliberada pro jogador atento cruzar depois.
-- PT: "Isso aí não é hardware, é sucata. Troco em dez segundos."
+- PT: "Isso aí não é hardware, é sucata. Eu troco em dez segundos."
 - EN: "That's not hardware, that's scrap. I'll swap it in ten seconds."
 
 **Cobrir aliado (cobertura temporária)**
@@ -1039,7 +1039,7 @@ Contraponto a toda a party: Dante não lidera a linha de frente (Bento), não cu
 - EN: "Still standing." (dismantles the tower in silence) "Function done."
 
 **Tomar dano**
-- PT: "Superficial." (olha o próprio braço um segundo, sem se abalar) "Continuo."
+- PT: "Superficial." (olha o próprio braço um segundo, sem se abalar) "Eu continuo."
 - EN: "Surface damage." (glances at his own arm for a second, unfazed) "I keep going."
 
 **Retomar / recarregar ferramentas**
@@ -1055,16 +1055,16 @@ Regra geral desta seção: cada par abaixo tem UMA leitura de superfície (o que
 Não é banter, não é rivalidade, não é aliança emocional como nos outros companions; é uma rotina disfarçada de cuidado técnico. Toda a proximidade Gus-Dante nasce da manutenção do aparelho ortodôntico, o ponto exato onde o rootkit progride (`dante-grid.md` §Função técnica como traidor).
 
 **Exemplo A, a primeira manutenção (pré-recrutamento, tom quase caloroso)**
-- DANTE (PT): "Senta. Abre a boca." (ajusta a ferramenta, tom rotineiro, sem urgência) "Não vai doer."
+- DANTE (PT): "Sente aí. Abra a boca." (ajusta a ferramenta, tom rotineiro, sem urgência) "Não vai doer."
 - DANTE (EN): "Sit down. Open up." (adjusts the tool, routine tone, no urgency) "It won't hurt."
-- GUS (PT): "Confio em você com isso." (abre a boca, sem hesitar)
+- GUS (PT): "Eu confio em você." (abre a boca, sem hesitar)
 - GUS (EN): "I trust you with this." (opens his mouth, without hesitating)
 - DANTE (PT): (olha pro lado, breve) "...eu sei." (pausa) "Fique quieto um segundo."
 - DANTE (EN): (glances aside, brief) "...I know." (pause) "Stay still a second."
 - *Camada oculta:* o "eu sei" carrega peso duplo: é resposta gentil normal E, na releitura, o reconhecimento seco de que ele SABE exatamente o que essa confiança vale pra operação. O glance dura o tempo canônico de 1 segundo, o tic no seu primeiro uso documentado.
 
 **Exemplo B, meio de jogo (rotina de manutenção grátis oferecida)**
-- DANTE (PT): "Trago meu kit na próxima vez. Não cobro essa."
+- DANTE (PT): "Na próxima eu trago meu kit. Essa eu não cobro."
 - DANTE (EN): "I'll bring my kit next time. This one's on the house."
 - GUS (PT): "Por quê?"
 - GUS (EN): "Why?"
@@ -1133,7 +1133,7 @@ Canon: parceria operacional sem tensão; Cauã não tem antena pra detectar dupl
 
 - CAUÃ (PT): "Firmeza, mano! Essa torre salvou a gente."
 - CAUÃ (EN): "Solid, bro! That tower saved us."
-- DANTE (PT): "Função dela." (olha pro lado, rápido) "Continua vivo. É o que importa."
+- DANTE (PT): "Função dela." (olha pro lado, rápido) "Continue vivo. É o que importa."
 - DANTE (EN): "That's its function." (quick glance aside) "Stay alive. That's what matters."
 - *Nota:* sem camada oculta aqui, de propósito. Cauã lê o glance como o jeito calado de Dante ser Dante, nada mais. Usar este par sempre que o `narrative-writer` precisar de uma cena Dante SEM peso adicional, pra não saturar o jogador de pistas.
 

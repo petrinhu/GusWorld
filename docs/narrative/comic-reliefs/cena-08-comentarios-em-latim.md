@@ -11,11 +11,11 @@ BENTO
 Onde estão os comentários?
 
 GUS
-Está auto-documentado. Os nomes das variáveis explicam tudo.
+Tá autodocumentado. Os nomes das variáveis explicam tudo.
 
 BENTO
 [escandalizado]
-Auto-documentado? AUTO?
+Autodocumentado? AUTO?
 
 GUS
 Sim. `frequência_ressonante_da_matriz` significa

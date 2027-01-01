@@ -87,7 +87,7 @@ CAUÃ
 [pausa]
 
 CAUÃ
-Pergunta amanhã.
+Pergunte amanhã.
 
 [Ele guarda o estilete. Vai embora devagar.]
 

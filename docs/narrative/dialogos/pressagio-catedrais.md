@@ -10,16 +10,16 @@ Nenhuma das dez falas confirma nem nega a presença de algo no lugar. A fala de 
 ## Conjunto A: quem sente
 
 1. Não gosto daqui. Tá pesado, sabe? Um peso no peito que não passa.
-2. Eu não sei explicar, mas esse lugar me deixa com mal-estar.
+2. Eu não sei explicar, mas esse lugar me deixa meio mal.
 3. O ar tá esquisito. Parece que alguma coisa tá errada e eu não sei o quê.
-4. Não consigo parar de sentir um arrepio. Algo não tá bem aqui.
+4. Toda hora me dá um arrepio. Isso aqui não tá normal.
 5. Meu estômago tá virado. Esse lugar me revira por dentro, não sei dizer por quê.
 
 ## Conjunto B: quem menospreza
 
 1. Você tá tenso por causa dessas catedrais, é normal.
 2. Pare com isso. Todo mundo fica assim aqui dentro, é o lugar.
-3. Deve ser cansaço. A gente anda há horas, a cabeça fica esquisita.
+3. Deve ser cansaço. A gente tá andando faz horas, a cabeça fica esquisita.
 4. Nervosismo, cara. Catedral impressiona, a gente sente coisa à toa.
 5. Impressão sua. Escuro e silêncio mexem com a cabeça de qualquer um.
 

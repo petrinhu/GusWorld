@@ -59,7 +59,7 @@ O que falta às sete acima (que já tinham trava temporal) e às duas travas de 
 
 ### F01 · gatilho: carta Pythia demora a resolver
 
-> **GUS:** "Ela está lendo o teu feitiço agora, Cauã. Enquanto ele acontece. Uma linha de cada vez."
+> **GUS:** "Ela tá lendo o seu feitiço agora, Cauã. Enquanto ele acontece. Uma linha de cada vez."
 >
 > **CAUÃ:** "Tá lendo com atenção. Diferente de você, que já saiu correndo."
 
@@ -83,7 +83,7 @@ Versão de evento do aparte A4, que é de caminhada. Dispara quando a lentidão 
 
 > **CAUÃ:** "Enquanto você monta o seu, eu já tentei três jeitos diferentes do meu."
 >
-> **GUS:** "E dois estavam errados."
+> **GUS:** "E dois tavam errados."
 >
 > **CAUÃ:** "E um tava certo. Eu só precisava de um."
 
@@ -97,7 +97,7 @@ Versão de evento do aparte A4, que é de caminhada. Dispara quando a lentidão 
 
 ### F04 · gatilho: loot de carta Óxido
 
-> **GUS:** "Por que a tua carta pesa três vezes mais que a minha pra fazer a mesma coisa?"
+> **GUS:** "Por que a sua carta pesa o triplo da minha, se as duas fazem a mesma coisa?"
 >
 > **IARA:** "Porque ela leva a biblioteca inteira junto." *(sussurra o fim)* "Você prefere leve. Eu prefiro que chegue inteira."
 
@@ -109,7 +109,7 @@ Resposta que faltava ao aparte A7, provocativo e sem réplica desde que os 29 ap
 
 > **IARA:** "Você pegou a memória do vizinho de novo, Gus."
 >
-> **GUS:** "Ela estava ali."
+> **GUS:** "Ela tava ali."
 >
 > **IARA:** "Estava ali. Não era sua."
 
@@ -151,7 +151,7 @@ Trocar "linguagem" por "ferramenta" é o esvaziamento inteiro do Asmódico numa 
 
 > **DANTE:** "Deixa eu ver o seu Drive."
 >
-> **GUS:** "Está funcionando."
+> **GUS:** "Tá funcionando."
 >
 > **DANTE:** "Está. Eu confiro mesmo assim." *(olha pro lado)*
 

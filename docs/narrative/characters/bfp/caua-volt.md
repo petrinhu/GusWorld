@@ -164,7 +164,7 @@ O que ele não diria no momento da primeira aparição:
 
 Em combate, o Cauã é o calor da linha de frente (`vozes-party.md`, seção do Cauã, §2 Combate): avança primeiro, e o impulso dele é proteger, nunca brilhar sozinho. É a Assertividade e o Nível de atividade no alto, somados ao Altruísmo e à Compaixão no topo. Não usa arma de fogo: o pulso eletromagnético dele é magia cinética. Na primeira aparição, passado o atrito, toda a ação é cooperativa. No aparato da Era 1, o Gus lê o circuito e dita a sequência, e o Cauã é a corrente que a executa, nó por nó; na saída, os dois enfrentam juntos o autômato corrompido que bloqueia o corredor, no primeiro combate do jogo.
 
-Sob pressão, ele não entra em pânico: calcula rápido e age. O risco dele é outro. Com a Cautela baixa no comportamento, a decisão chega antes do fim da conta. Quando um aliado corre perigo, ele chama alto ("Ei! Aguenta aí, eu chego!") ou parte a frase em pedaços ("Não. Não hoje." e, logo depois, "Eu chego."), sem perder o controle (`vozes-party.md`, seção do Cauã, §2 Combate, Aliado em perigo). Ferido, ele minimiza, como fez no resgate da Inês, de costelas quebradas: "tô vivo".
+Sob pressão, ele não entra em pânico: calcula rápido e age. O risco dele é outro. Com a Cautela baixa no comportamento, a decisão chega antes do fim da conta. Quando um aliado corre perigo, ele chama alto ("Ei! Aguenta aí, tô chegando!") ou parte a frase em pedaços ("Não. Hoje não." e, logo depois, "Tô chegando."), sem perder o controle (`vozes-party.md`, seção do Cauã, §2 Combate, Aliado em perigo). Ferido, ele minimiza, como fez no resgate da Inês, de costelas quebradas: "tô vivo".
 
 ### Diretrizes para quem escreve os diálogos dele
 

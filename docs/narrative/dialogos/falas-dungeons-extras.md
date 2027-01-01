@@ -52,7 +52,7 @@ Do cânone: o cumprimento "A engrenagem te guie."; o aprendiz que acerta os cron
 
 10. **Convite**, um aprendiz: "Mecê vai entrar ali? Eu ia junto, mas tenho que acertar os cronômetros antes de anoitecer. Depois me conta tudo?"
 11. **Medo**, um monge da Ordem: "A engrenagem te guie. Que eu saiba, nenhum monge entrou ali. Não é proibido, mecê entende. Só que ninguém quis ser o primeiro."
-12. **Enigma**, quem vem da cidade em peregrinação: "Na catedral, qualquer passo que mecê dá se ouve de longe. Daquela entrada eu nunca ouvi nada. Ou quem está lá sabe ficar bem quieto, ou não tem ninguém."
+12. **Enigma**, quem vem da cidade em peregrinação: "Na catedral, dá pra ouvir de longe cada passo de mecê. Daquela entrada eu nunca ouvi nada. Ou quem tá lá sabe ficar bem quieto, ou não tem ninguém."
 
 ### Selve Profunda
 
@@ -131,7 +131,7 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 - Do cânone: a borda da Selve Sombria (`PLACES.md` §5b). Fica de fora, de propósito, a agência do vilarejo (GW-11).
 - Meu: o resto.
 
-37. **Convite**, quem vende na praça: "Todo mundo que passa por aqui pergunta daquela entrada, e ninguém entra. Você vai entrar ou vai ser só mais um a perguntar?"
+37. **Convite**, quem vende na praça: "Todo mundo que passa por aqui pergunta daquela entrada, e ninguém entra. Você vai entrar ou vai ser só mais um perguntando?"
 38. **Medo**, quem mora na casa mais perto da floresta: "Aqui toda mãe diz: pode brincar onde quiser, menos perto daquela entrada. Até hoje, ninguém desobedeceu."
 39. **Enigma**, uma criança: "Dizem que quem chega lá no fundo encontra companhia. Nem que seja a própria sombra."
 
@@ -176,9 +176,9 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 - Do cânone: o mais distante, ao sul, visitado raramente (`factions.md`, aldeias-fronteira). Entra como vilarejo com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026).
 - Meu: o jeito devagar; o resto.
 
-52. **Convite**, quem descansa na porta de casa: "Aqui a gente faz tudo devagar, até criar coragem. A sua já chegou? Então entra lá."
+52. **Convite**, quem descansa na porta de casa: "Aqui a gente faz tudo devagar, até criar coragem. A sua já chegou? Então entre lá."
 53. **Medo**, uma criança: "Meu avô diz que a coragem dele ficou no meio do caminho até aquela entrada. A gente nem chegou no meio."
-54. **Enigma**, quem senta na sombra da tarde: "Faz tempo que a gente pensa em quem estaria lá dentro. Devagar, como tudo aqui. Por enquanto, a resposta é: alguém. Ou ninguém."
+54. **Enigma**, quem senta na sombra da tarde: "Faz tempo que a gente fica pensando quem será que tá lá dentro. Devagar, como tudo aqui. Por enquanto, a resposta é: alguém. Ou ninguém."
 
 ## Saudações ao Gus (aprovadas em 28/12/2026)
 
@@ -244,7 +244,7 @@ Aprovadas pelo líder: 1 a 27 em 28/12/2026 ("Aprovo as três" em cada lugar) e 
 
 ### Zona do Silêncio (paraense)
 
-- **Pós-visita 1**, criança do bairro: "Você foi e voltou, pai d'égua, vem, vem, agora você guia, segura a mão de quem tá vendado e vai levando pela rua, devagar, sem soltar, né?"
+- **Pós-visita 1**, criança do bairro: "Você foi e voltou, pai d'égua, vem cá, vem cá, agora você guia, segura a mão de quem tá vendado e vai levando pela rua, devagar, sem soltar, né?"
 - **Pós-visita 2**, quem mexe com rádio: "Égua, você entrou ali. Agora segure essa antena pra mim, mais pra cima... aí. Câmbio... quer dizer, valeu."
 - **Pós-visita 3**, quem cuida do jardim (só o gesto antes da fala): "O pé... tá na muda nova. Deixar pisar? Mas quando. Calma, coitadinha, é o menino que foi lá, ele já tira."
 
@@ -346,7 +346,7 @@ Aprovadas pelo líder: 1 a 27 em 28/12/2026 ("Aprovo as três" em cada lugar) e 
 
 ### Tartaruga-Fractal (gaúcho)
 
-- **Pós-visita 52**, quem descansa na porta de casa, diante de um tabuleiro: "Bah, você já foi e já voltou? O vizinho aqui ainda tá pensando na jogada. Desde terça. Não apressa ele, tchê, que ele esquece e começa de novo."
+- **Pós-visita 52**, quem descansa na porta de casa, diante de um tabuleiro: "Bah, você já foi e já voltou? O vizinho aqui ainda tá pensando na jogada. Desde terça. Não apresse ele, tchê, que ele esquece e começa de novo."
 - **Pós-visita 53**, criança que conhece bem o avô: "Que tri, você foi! Quando eu contar pro meu avô, ele vai dizer que no tempo dele era mais longe. E de subida. E chovendo."
 - **Pós-visita 54**, quem senta na sombra da tarde, olhando uma tartaruga: "Olha a tartaruga, guri. De manhã ela tava atrás da pedra, agora já tá do lado. Bah, que correria hoje. Ela passeando, você entrando lá..."
 
@@ -359,7 +359,7 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 - **Animada:** "Oi, Gus, que bom te ver... chegue mais perto, que eu tenho coisa pra contar." (base: SAU-02)
 - **Neutra:** "Frequência boa, Gus. Hum... por onde eu começo..." (base: SAU-09)
 - **Desanimada:** "Oi, Gus... hoje é preguiça até de falar. Mas vai, diga." (base: SAU-13)
-- **Irônica:** "Oi, Gus. Hoje eu não vou reclamar, prometido. Eu, reclamar? Mas quando... bom, vamos ao que interessa." (base: SAU-18)
+- **Irônica:** "Oi, Gus. Hoje eu não vou reclamar, prometo. Eu, reclamar? Mas quando... bom, vamos ao que interessa." (base: SAU-18)
 - **Irritada:** "Égua, que dia... desculpa, Gus, não é com você. Deixa eu respirar e a gente conversa." (base: SAU-22)
 
 ### Orla Recursiva (curitibano)
@@ -368,7 +368,7 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 - **Neutra:** "Opa, piá! Tá de passagem? Então fale rápido, que eu também tô." (base: SAU-08)
 - **Desanimada:** "Ah, oi, Gus. Dia comprido hoje, viu... mas manda." (base: SAU-14)
 - **Irônica:** "Olha só, Gus. Pode chegar, que fila aqui só se for de planta. E então?" (base: SAU-16)
-- **Irritada:** "Ô, Gus, nem me fala... hoje até o café queimou. Mas vá lá, o que foi?" (base: SAU-25)
+- **Irritada:** "Ô, Gus, nem me fale... hoje até o café queimou. Mas vai, o que foi?" (base: SAU-25)
 
 ### Selve Sombria (florianopolitano)
 
@@ -383,7 +383,7 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 - **Animada:** "Que alegria encontrar mecê por essas bandas, Gus. Chegue, chegue." (base: SAU-01)
 - **Neutra:** "A engrenagem te guie, Gus. Que bons ventos te trazem?" (base: SAU-06)
 - **Desanimada:** "Hoje o dia tá arrastado que só vendo, Gus... mas vamos lá." (base: SAU-11)
-- **Irônica:** "Olá, Gus. Aqui é agito o dia inteiro, nem imagina. Diz aí." (base: SAU-17)
+- **Irônica:** "Olá, Gus. Aqui é agito o dia inteiro, mecê nem imagina. Diz aí." (base: SAU-17)
 - **Irritada:** "Tá tudo do avesso hoje, Gus, tudo. Mas com mecê eu falo." (base: SAU-21)
 
 ### Selve Profunda (manauara)
@@ -415,7 +415,7 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 - **Animada:** "Oi, Gus! Bom demais ter visita. Chega mais!" (texto novo)
 - **Neutra:** "Oi, Gus. Tô aqui, como sempre. O que manda?" (texto novo)
 - **Desanimada:** "Hoje o corpo tá doendo até no cabelo, Gus. Mas diga." (texto novo)
-- **Irônica:** "Chegou bem na hora do biscoito, Gus... só que eu já comi todos. O que conta?" (texto novo)
+- **Irônica:** "Chegou bem na hora do biscoito, Gus... só que eu já comi tudo. O que é que você conta?" (texto novo)
 - **Irritada:** "Nem vem, Gus, que hoje o dia já começou torto. Desembucha." (texto novo)
 
 ### Margem-do-Pelicano (paulistano; textos novos, aprovados em 30/12/2026)
@@ -428,7 +428,7 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 
 ### Selve-do-Norte (brasiliense; textos novos, aprovados em 30/12/2026)
 
-- **Animada:** "Olha o Gus aí! Já deu até pra aquecer. Fala!" (texto novo)
+- **Animada:** "Olha o Gus aí! Já deu até pra esquentar. Fale!" (texto novo)
 - **Neutra:** "Fala, véi. Frio, né? Aqui é sempre frio. Pode dizer." (texto novo)
 - **Desanimada:** "Dormi mal, Gus. A coruja cantou a noite inteira, e olha que ela canta mal. Diz aí." (texto novo)
 - **Irônica:** "Por aqui, Gus, todo mundo é simpático quando esquenta. Só que não esquenta. Mas fale." (texto novo)
@@ -439,7 +439,7 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 - **Animada:** "Ó lhó lhó, Gus! Que bom ver gente. Chegue pertinho!" (texto novo)
 - **Neutra:** "Oi, Gus. Peraí, deixa eu sacudir a poeira da roupa. Pronto, diga." (texto novo)
 - **Desanimada:** "Subi a ladeira duas vezes hoje, Gus, e nas duas esqueci por quê. Fale." (texto novo)
-- **Irônica:** "Eu até cantava pra te receber, Gus, mas fiquei com peninha. Fala." (texto novo)
+- **Irônica:** "Eu até ia cantar pra te receber, Gus, mas fiquei com peninha. Fale." (texto novo)
 - **Irritada:** "O vizinho martelou a manhã inteirinha, Gus. Um prego só! O que foi?" (texto novo)
 
 ### Vale Boroshova (baiano; textos novos, aprovados em 30/12/2026)
@@ -492,11 +492,11 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 
 ### Tartaruga-Fractal (gaúcho; textos novos, aprovados em 30/12/2026)
 
-- **Animada:** "Colhi a primeira bergamota do pé, Gus, tá um mel! Fala!" (texto novo)
+- **Animada:** "Colhi a primeira bergamota do pé, Gus, tá um mel! Fale!" (texto novo)
 - **Neutra:** "Oi, guri. Te acomoda aí e fala com calma." (texto novo)
-- **Desanimada:** "Eu comecei o dia cedo, Gus, mas o dia não começou comigo. Fala." (texto novo)
-- **Irônica:** "Já te dou atenção, Gus. Já, já. Quase... pronto. Fala." (texto novo)
-- **Irritada:** "Hoje já me apressaram, Gus. Antes do almoço! Fala, mas sem me apressar." (texto novo)
+- **Desanimada:** "Eu comecei o dia cedo, Gus, mas o dia não começou comigo. Fale." (texto novo)
+- **Irônica:** "Já te dou atenção, Gus. Já, já. Quase... pronto. Fale." (texto novo)
+- **Irritada:** "Hoje já me apressaram, Gus. Antes do almoço! Fale, mas sem me apressar." (texto novo)
 
 ## Recusas do lojista (aprovadas em 30/12/2026)
 
@@ -507,7 +507,7 @@ Estas falas não têm relação com as dungeons extras; ficam aqui porque este �
 - **Sem sotaque:** o texto é o mesmo em todo lugar.
 
 1. **Mexida:** "Quem trocou esse parafuso? Foi você? Ah, não. Peça mexida eu não compro."
-2. **Chocolate:** "Espera, isto aqui é... chocolate? Leva de volta. E lava essa mão!"
+2. **Chocolate:** "Peraí, isso aqui é... chocolate? Leve de volta. E lave essa mão!"
 3. **Rótulo arranhado:** "Olha o rótulo, todo arranhado. Como é que eu vou vender um negócio desses?"
 4. **Figurinha:** "Colaram figurinha nisso. Figurinha!"
 5. **Nome a caneta:** "Tem um nome aqui, a caneta. G, u, s... É o seu? Então a peça é sua, ué. Fique com ela."

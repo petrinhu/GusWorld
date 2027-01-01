@@ -52,7 +52,7 @@
 2. Menina (apontando o menino menor, que olha dentro da própria camisa): "De novo? Essa parte eu já ouvi! E na camisa dele não tem luz nenhuma, eu também olhei."
 3. Seu Bertoldo (cobrindo a telinha acesa da menina com uma folha do jornal): "Oxente. E a luz da sua telinha, cadê?"
 4. Menina (levantando a folha): "Tá aqui, ó! Nem apagou. O senhor só botou o jornal em cima."
-5. Seu Bertoldo: "Pois. Você foi olhar e achou. Isso tem um nome bem velho: gnose. É conhecer uma coisa porque você mesma descobriu. Com a luz de dentro, diz que é igual."
+5. Seu Bertoldo: "Pois então. Você foi olhar e achou. Isso tem um nome bem velho: gnose. É conhecer uma coisa porque você mesma descobriu. Com a luz de dentro, diz que é igual."
 6. Menino (pondo a mão na barriga): "Gnomo? Tem um gnomo dentro de mim?"
 7. Menina (cobrindo e descobrindo a telinha com a folha): "Gnose, menino! É quando a gente descobre sozinho. Tá, mas e a luz da gente? Quem foi que botou o jornal em cima?"
 8. Seu Bertoldo (baixando a voz): "Os arcontes. Diz que são uns guardas que quase ninguém enxerga, e não querem ninguém levantando a folha. Onde tem um, fica uma brasa. Esquenta, mas não clareia nada."

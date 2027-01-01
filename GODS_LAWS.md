@@ -79,6 +79,7 @@ Cite these laws as GW-NN and those of the global GODS_LAWS as L-NN. Read a proje
 | [GW-42](#gw-42) | read, search or review lore, story, characters, cards, timeline or game design, or dispatch an agent to do it |
 | [GW-43](#gw-43) | write, propose, review or commission a line of character dialogue |
 | [GW-44](#gw-44) | write, propose or review a dialogue scene in which a character makes a gesture |
+| [GW-45](#gw-45) | write, rewrite, translate or review in Portuguese any line a character speaks or any text the player reads |
 
 ---
 
@@ -360,3 +361,15 @@ Before writing a line of dialogue, follow section 13 of docs/narrative/guia-dial
 **Data:** ordem do líder, 30/12/2026. **Verbatim:** *"torne lei a parte do texto teatral"*, e a frase dele das 21:00: *"como nao posso fazer tantas animacoes para os sprites, muita coisa fica como escrita de roteiro teatral com os gestos incluidos."* Texto aprovado pelo líder por AskUserQuestion, verbatim: *"Gravar assim (Recomendado)"*. A redação é do agente, aprovada pelo líder com o texto mostrado.
 
 Write dialogue scenes as stage script. When a character makes a gesture that the sprite does not animate, write the gesture in parentheses, after the character's name and before the line, so the player reads it on screen. Leader's example: `Gus (olhando por cima dos ombros de Cauã): "É, deve ser isso."` Do not ask for new animation for a gesture that can be written. This applies to every new line of dialogue. Existing lines gain the gesture when they are edited. GW-43 still comes first: the beat sheet before the lines.
+
+## GW-45
+
+**Data:** ordem do líder, 01/01/2027. **Verbatim:** *"torne lei essa forma de escrita brasileira informal como decidido antes"*; e a ordem que ela torna lei, do mesmo dia: *"Seu português é muito formal e lusitano. Seja mais informal e brasileiro. Exemplo: “Entra!” Troque por “Entre!”"*. Texto aprovado pelo líder por AskUserQuestion, com o texto mostrado, verbatim: *"Está certo (Recomendado)"*; e, sobre os textos de tela: *"Só tirar o jeito de Portugal (Recomendado)"*. A redação é do agente.
+
+Write every Portuguese line in informal Brazilian speech, never in formal or European Portuguese. Follow section 13.8 of docs/narrative/guia-dialogos.md, which holds the rules the leader approved: requests in the `você` form (`entre`, `espere`, `olhe`), with the fixed expressions everybody says (`deixa eu`, `vem cá`, `olha só`, `peraí`); `tá`, `tô`, `pra`, `pro`, `cadê`, `né` and `a gente`; the pronoun before the verb; `seu` and `sua`, never `tu`, `teu` or `tua`, in any place of the game; the everyday word instead of the bookish one. Do not change meaning, clue, gesture or accent to get there.
+
+Keep the serious tone, and remove only the European phrasing, for the historical Masters, Bento in the liturgy, Patch-Zero, Sterling in public, and books, old letters and company papers. Bento and Iara say `está` and `estou` in full.
+
+In screen text that nobody speaks (menus, buttons, warnings, card descriptions), remove only the European phrasing and keep it plain and clear.
+
+Apply a simple word swap to an existing line directly. Take a rewritten sentence, and every line by Gus, to the leader with the before and the after (GW-37). When you dispatch a writer, translator or reviewer, order it to follow this law.

@@ -17,7 +17,7 @@ CAUÃ
 Tem. Mas não tem o encanador.
 
 LINDA
-Tem o encanador de mascote ELES.
+Eles têm um encanador também, de mascote.
 
 CAUÃ
 Não, o ENCANADOR encanador. O original.
@@ -38,7 +38,7 @@ E você pode JOGAR DEITADA.
 
 LINDA
 [para tudo]
-Espera. Como assim deitada?
+Peraí. Como assim, deitada?
 
 CAUÃ
 Você solta da TV e leva.

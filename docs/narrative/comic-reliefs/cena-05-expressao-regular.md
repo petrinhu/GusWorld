@@ -30,7 +30,7 @@ IARA
 Três conjuros que fazem o mesmo que UMA expressão regular?
 
 GUS
-Sim, mas eu vou conseguir LER em seis meses.
+Sim, mas os meus eu ainda consigo LER daqui a seis meses.
 
 IARA
 [sussurro grave, fechando a projeção]

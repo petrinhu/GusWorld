@@ -53,7 +53,7 @@ Iara já é desertora. Disputa de facção: ala pró-Sterling (Adila) vs ala art
 
 **Crise:** Adila descobre que Iara forneceu prova. Retalia capturando a ala artista para "reabilitação sensorial" (eufemismo: re-doutrinação).
 
-**Reflexão filosófica:** Iara duvida: "ela me ensinou tudo. eu sou a aluna que ataca o mestre. e se eu virar igual a ela por matar ela?" Gus responde: "você não está matando. está fechando o programa que ela escreveu em você. compilando seu próprio binário."
+**Reflexão filosófica:** Iara duvida: "ela me ensinou tudo. eu sou a aluna que ataca o mestre. e se eu virar igual a ela por matar ela?" Gus responde: "você não tá matando. tá fechando o programa que ela escreveu em você. compilando seu próprio binário."
 
 **Resolução:** invasão clandestina ao Cult Mirage central + libertação ala artista. Confronto Adila não-letal (Pillar 4): Iara desativa Adila com decoy lumen + denúncia pública. Adila desce do palco silenciada.
 

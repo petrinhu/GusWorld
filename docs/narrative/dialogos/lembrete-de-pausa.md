@@ -22,7 +22,7 @@
 | 4 | Jaci | vê o olho vermelho do Gus | "Hora do intervalo, seu olho tá vermelho. Olhe pra longe um pouco, que passa. Mais longe... isso." |
 | 5 | Bento | não aguenta o peso da armadura e não quer a fama de quem pediu | "Garoto, esta armadura pesa mais do que eu costumo admitir. Vamos parar um pouco? Se perguntarem, a ideia foi sua." |
 | 6 | Iara | está com a vista cansada e fingiu que não | "Corta. Meus olhos pediram intervalo faz tempo, e eu fingi que não era comigo. Vou olhar pra longe um pouco... pode olhar também, se quiser." |
-| 7 | Linda | ouviu um som grave, e era a barriga dela | "Tá ouvindo esse ronco? É a minha barriga. Vou comer alguma coisa, vem." |
+| 7 | Linda | ouviu um som grave, e era a barriga dela | "Tá ouvindo esse ronco? É a minha barriga. Vou comer alguma coisa, vem comigo?" |
 | 8 | Dante | carregou e montou torre, e quer esticar os braços | "Carreguei muita torre hoje. Vou esticar os braços um pouco. Faz bem, Gus. Você também, amigo jogador." |
 | 9 | Gus | o pescoço dele travou, e ele põe a culpa no hardware | "Ai, meu pescoço travou. Pescoço é hardware, por isso que dá defeito. Vou esticar antes que piore. Hora do nosso intervalo." |
 | 10 | Gus | releu a mesma linha, e nada entrou | "Li a mesma linha três vezes e não entrou nada. Vou andar um pouco e depois eu leio de novo. Hora do intervalo." |

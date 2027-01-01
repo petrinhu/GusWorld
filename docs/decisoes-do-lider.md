@@ -6899,3 +6899,15 @@ Entre aspas, as respostas abertas, verbatim, com a hora. As falas das cenas cifr
 - **18:46, cena 7 (convite do Faraday):** "Aprovo (Recomendado)", com o texto do convite. Fala do Gus, em voz baixa: "Maxwell." (Recomendado).
 - **18:46, cena 9 (costuras da Inácia):** "Aprovo (Recomendado)" nas duas costuras. Fala do Gus na costura 1: "Ainda não achei o fundo." (Recomendado). Troca aprovada na fala 9.13: "E eu preciso de um chassi de toca-discos. Tá lá no pátio do Distrito 4. Apex-Data, 1147. A FIR vai limpar aquilo tudo hoje de noite."
 - **18:48, cena 9, fala do Gus na costura 2:** "Agora essa bolsa aguenta mais peso que eu." (Recomendado).
+
+## 2027-01-01, 18:50 a 19:20, falas antigas aprovadas (moradores, grupo e Gus)
+
+Entre aspas, as respostas abertas, verbatim, com a hora. O texto das falas fica nos arquivos de fala; aqui só a resposta.
+
+- **18:50, falas antigas dos moradores, partes 1 e 2:** "Aprovo (Recomendado)" em cada parte.
+- **18:50, Tartaruga-Fractal:** "Só “você” (Recomendado)".
+- **18:50, Bento e Iara:** "Os dois continuam com “está” (Recomendado)".
+- **19:19, falas antigas do grupo, partes 1 a 3:** "Aprovo (Recomendado)" em cada parte.
+- **19:19, cena 15 ("Pergunta amanhã"):** "Muda a fala, o título fica (Recomendado)".
+- **19:20, falas antigas do Gus, partes 1 a 3:** "Aprovo (Recomendado)" em cada parte.
+- **19:20, pompa do "subiremos" (cena 1):** "Essa pompa é de propósito?" "Sim, deixa como está (Recomendado)".

@@ -10,11 +10,11 @@
 [DUTOS INFERNAIS, Cauã se exibe.]
 
 CAUÃ
-Olha esse novo conjuro: BAM!
+Olha só esse conjuro novo: BAM!
 [ataque dispara em zero tempo]
 
 GUS
-Impressionante velocidade.
+Velocidade impressionante.
 
 CAUÃ
 De novo: BAM!
@@ -39,8 +39,8 @@ CAUÃ
 Tá. E?
 
 GUS
-A primeira vez foi compilado e guardado.
-Segunda vez, o cache invalidou. Recompilou.
+Na primeira vez, compilou e guardou.
+Na segunda, o cache invalidou. Recompilou.
 
 CAUÃ
 Então como faço pra ser sempre BAM?
@@ -49,7 +49,7 @@ GUS
 Você não invalida o cache.
 
 CAUÃ
-Como invalido o cache?
+E como é que eu invalido o cache?
 
 GUS
 Cauã, dos dois problemas mais difíceis em ciência da

@@ -14,10 +14,10 @@ Push forçado, mais limpo.
 
 GUS
 [alerta, sentando-se]
-Espera. Force push?
+Peraí. Force push?
 
 DANTE
-Sim, é mais rápido. Histórico fica limpo.
+É, é mais rápido. O histórico fica limpo.
 
 GUS
 Dante, na Ordem do Asmódico, force push é considerado...

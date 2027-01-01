@@ -50,7 +50,7 @@ Sem reiniciar.
 IARA
 [encara o terminal Janelarum]
 [encara Gus]
-Empresta.
+Me empresta?
 ```
 
 **Payoff:** Windows Update meme universal. Conversion sutil de Iara (não frontal) pra Pinguium.

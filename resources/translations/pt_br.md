@@ -653,7 +653,7 @@ Silêncio. Um dos moleques maiores levanta a cabeça, curioso, porque também nu
 A frase não continua.
 
 ## DIALOGUE_CENA15_M1_N26_AMANHA
-Pergunta amanhã.
+Pergunte amanhã.
 
 ## DIALOGUE_CENA15_M1_N27_SAIDA
 Ele guarda o estilete e vai embora devagar. A mão dele fica parada o caminho inteiro. Nenhum dos moleques acha isso estranho: o Cauã sempre volta.

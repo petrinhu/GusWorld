@@ -148,7 +148,7 @@ Rootkit progride em ondas:
 ## Pulled quotes
 
 - "Histórico é peso morto." (Cena 4)
-- "Force push, mais limpo. Histórico fica limpo." (Cena 4)
+- "Force push, mais limpo. O histórico fica limpo." (Cena 4)
 - "Pode mexer aí. Eu seguro o passo." (operacional)
 - "Bento se preocupa demais com tradição." (Cena 4, passing comment, foreshadow)
 - (climax) "Eu não pedi pra você confiar."

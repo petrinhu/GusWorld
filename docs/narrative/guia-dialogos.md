@@ -363,10 +363,12 @@ Gus (olhando por cima dos ombros de Cauã): "É, deve ser isso."
   1. Pedido e ordem na forma de "você": entre, espere, fique, bata, olhe. Ficam as expressões que todo mundo fala assim: "deixa eu", "vem cá", "olha só", "peraí".
   2. Usar "tá", "tô", "pra", "pro", "cadê", "né" e "a gente".
   3. Pronome antes do verbo: "me carregando", nunca "carregando-me".
-  4. "seu" e "sua", nunca "teu" e "tua", salvo no sotaque que usa "tu".
+  4. "seu" e "sua", nunca "teu" e "tua". Nenhum lugar usa "tu".
   5. Palavra de conversa no lugar da palavra de livro.
   6. O sentido, a pista, o gesto e o sotaque de cada um não mudam.
 - **Exceção:** as figuras que falam de um jeito mais sério de propósito perdem só o jeito lusitano, e o tom sério fica. São elas: os Mestres históricos, o Bento na liturgia, o Patch-Zero, o Sterling em público, e os livros, cartas antigas e papéis da empresa (verbatim do líder, 01/01/2027: "Só tirar o jeito lusitano (Recomendado)").
+- **Bento e Iara (líder, 01/01/2027, 18:50):** dizem "está" e "estou" por inteiro.
+- **Sem "tu" (líder, 01/01/2027, 18:50):** nenhum lugar usa "tu", nem o gaúcho. Os pedidos ficam na forma de "você", inclusive os da Tartaruga-Fractal.
 - **Pares de troca:**
   - "Ele caiu carregando-me." → "Ele caiu me carregando." (regra 3)
   - "Fica parado dois segundos. Só dois." → "Fique parado dois segundos. Só dois." (regra 1)

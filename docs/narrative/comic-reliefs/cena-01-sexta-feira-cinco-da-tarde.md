@@ -36,13 +36,13 @@ GUS
 Cauã.
 
 CAUÃ
-...sim?
+...oi?
 
 GUS
 Sexta-feira. Cinco da tarde.
 
 CAUÃ
-Sim. E?
+É. E daí?
 
 GUS
 [gravidade total]
@@ -62,7 +62,7 @@ CAUÃ
 Não tinha trovão antes.
 
 GUS
-Existe sempre, Cauã. Só não escutamos.
+Sempre tem, Cauã. A gente é que não escuta.
 
 [BENTO entra carregando o escudo-catedral. Para. Avalia
  a cena com gravidade.]
@@ -71,7 +71,7 @@ BENTO
 Sexta-feira, cinco da tarde, e alguém vai subir código?
 
 GUS
-Eu o detive a tempo.
+Eu segurei ele a tempo.
 
 BENTO
 [fazendo o sinal do compilador no peito]

@@ -171,7 +171,7 @@ O registro é o da ficha: vocabulário técnico-prático, frases curtas operacio
 
 A Cordialidade que a cobertura sobe na cena precisa soar verdadeira, porque a ajuda é verdadeira. No Sho, depois da emboscada em que a peça do aparelho do Gus se quebrou de propósito, a oferta é curta e sem cobrança: "senta aí, não vou cobrar" (arco-principal.md, Arco Dante). O guia de voz guarda o mesmo desenho para a primeira manutenção e para a fase de calor (guia de voz, §3.1, Exemplo A, e §4, fase a):
 
-- DANTE: "Senta. Abre a boca." (ajusta a ferramenta, tom rotineiro, sem urgência) "Não vai doer."
+- DANTE: "Sente aí. Abra a boca." (ajusta a ferramenta, tom rotineiro, sem urgência) "Não vai doer."
 - DANTE: "Chega mais. Deixa eu ver esse fio." (ajusta o estilete, sem pressa) "Não é nada. Eu resolvo rápido."
 
 O Gus aceita o conserto por necessidade, não por confiança (arco-principal.md, resumo do Dante e Arco Dante), e a fala do Dante funciona sem pedir resposta calorosa. A ironia sai seca, de quem avisou, como na Cena 11, diante do terminal do aliado: "Eu te falei pra trocar." "Era de graça porque eles cobram depois." "É, pelo visto." Dita no Ki, a segunda frase descreve de antemão o conserto de graça que ele mesmo vai oferecer no Sho.
@@ -191,7 +191,7 @@ O que ele não diria no momento da primeira aparição:
 
 Em combate, o Dante sustenta: torre, cobertura e reparo, e cada fala soa como manutenção, nunca como bravura (guia de voz, §2). É o perfil em ação: Autoeficácia e Esforço por realização no muito alto, Nível de atividade entre o alto e o muito alto, Busca de sensações no fundo do domínio e Assertividade no meio. Ele não lidera a linha de frente nem arrisca por gosto; monta atrás e segura a abertura: "Segura essa linha. Eu monto atrás." A vitória é funcional: "Tá de pé." (desmonta a torre em silêncio) "Função cumprida." Na mini-quest do recrutamento, contra a patrulha da FIR que o Vorto encenou, ele conserta a peça do aparelho do Gus, mostra a habilidade técnica na instalação rápida das torres e salva o Gus de uma armadilha, de verdade, porque precisa do alvo vivo.
 
-Sob pressão, ele não entra em pânico: "Mantenho a calma sob pressão" recebe 5 na autoimagem e 4 no comportamento, e "Entro em pânico com facilidade", 1 nas duas. A pressão vira calibragem: ele confere a segunda saída da sala, olha um segundo para o lado e ajusta um parâmetro sem pressa aparente, mas rápido. Ferido, minimiza sem drama: "Superficial." (olha o próprio braço um segundo, sem se abalar) "Continuo." A dissonância, quando vem, é breve, chega depois das missões que favorecem a Sterling, e ele a chama de cansaço técnico. Nada disso vira desabafo.
+Sob pressão, ele não entra em pânico: "Mantenho a calma sob pressão" recebe 5 na autoimagem e 4 no comportamento, e "Entro em pânico com facilidade", 1 nas duas. A pressão vira calibragem: ele confere a segunda saída da sala, olha um segundo para o lado e ajusta um parâmetro sem pressa aparente, mas rápido. Ferido, minimiza sem drama: "Superficial." (olha o próprio braço um segundo, sem se abalar) "Eu continuo." A dissonância, quando vem, é breve, chega depois das missões que favorecem a Sterling, e ele a chama de cansaço técnico. Nada disso vira desabafo.
 
 ### Diretrizes para quem escreve as falas dele
 

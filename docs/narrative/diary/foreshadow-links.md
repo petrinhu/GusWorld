@@ -220,7 +220,7 @@ Convenções de colunas:
 |---|---|---|---|---|---|---|---|
 | F013 | MEC/DAN | Stats Gus degradam (mapeado §2.1) | (ver §2.1 F013) | n/a | n/a | n/a | Cross-ref. |
 | F100 | END | 3 caminhos visíveis do limite externo Núcleo Kernbrot Interno; cada trilha começa numa pedra com um desenho antigo, um por trilha (os cripto-glifos da Era 1 das rochas musgosas do Núcleo), o musgo em volta do traço sem cobri-lo | Mapa | MAP-08-10 (Núcleo Kernbrot) | n/a (visual) / decisão Knowledge | **Azul** | Endings visualizados no espaço: as três saídas da arena da Cúpula, depois da última luta, têm a cara dessas três rotas, e em cada saída brota o desenho da pedra da trilha correspondente, que mostra qual saída é qual trilha, sem pista de qual é o melhor final. |
-| F103 | COM-LIN/STE/theme | Cena pública: "Linda, você está pensando como Sterling." / "Que horror." | Manuscrito | M-014 (mesma entry cena 6 `comic-reliefs/cena-06-bug-declarado-feature.md`) | n/a | **Amarela** + **Cinza-prateado** | Theme afirmado. |
+| F103 | COM-LIN/STE/theme | Cena pública: "Pare. Você tá pensando como o Sterling." / "Que horror." | Manuscrito | M-014 (mesma entry cena 6 `comic-reliefs/cena-06-bug-declarado-feature.md`) | n/a | **Amarela** + **Cinza-prateado** | Theme afirmado. |
 | F105 | DAN/END | Hook 3 pós-créditos: texto na tela escura, sem dono declarado, "não pedi pra você confiar..." | Manuscrito (entry pós-créditos ambíguo) | M-EPI-HOOK3 | n/a (pós-créditos universal) | **Vermelha** + **Azul** | Pillar 4 contém ambiguidade. |
 | F115 | DAN/END | Sub-Diretora Vitória Marquês (FIR) começa a temer Sterling em ato 2 | Ficha-Vitória + Manuscrito | F-NPC-29 + M-040 | Ouro | **Amarela** + **Cinza-prateado** + **Azul** | Sidequest Ouro destrava aproximação. |
 

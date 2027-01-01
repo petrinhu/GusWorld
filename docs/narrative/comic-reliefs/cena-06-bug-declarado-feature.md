@@ -29,7 +29,7 @@ Bug é feature, débito é capital,
 Chapter 11 é renovação institucional...
 
 GUS
-Para. Você está pensando como Sterling.
+Pare. Você tá pensando como o Sterling.
 
 LINDA
 [congela, assustada]
