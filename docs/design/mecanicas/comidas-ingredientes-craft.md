@@ -233,13 +233,10 @@ Na resposta de 30/12/2026, o líder também disse, verbatim: "O morador ensina, 
    §0.1). Um efeito que dobra o seguinte só vale o prato se o seguinte também for caro ou raro,
    senão o par vira ritual obrigatório antes de toda luta (a mesma amarra do §5.5.1e).
 2. **O que conta como "efeito bom": decidido** (30/12/2026, "Tudo o que ajuda e dura turnos (Recomendado)"). Vale tudo o que ajuda e dura turnos: defesa, velocidade, precisão, ataque, cura aos poucos e imunidade. Cura na hora e escudo ficam de fora.
-3. **O que "dobrar a duração" quer dizer** quando a duração não é contada em rodadas: a pizza de atum
-   dura "até o próximo descanso" (§5.5.1e), e a imunidade e o escudo têm duração própria
-   (§5.5.1c e §5.5.1d). E quando a duração é contada, a conta é em rodadas ou em turnos de quem tem o
-   efeito (§5.5.1g, já decidido: turnos de quem comeu).
+3. **Parte respondida** (01/01/2027, 16:51, verbatim: "Dura até o segundo descanso (Recomendado)"). Com o espaguete, a pizza de atum, que não conta turnos e dura até o próximo descanso (§5.5.1e), passa a durar até o segundo descanso. Segue aberto o que "dobrar" quer dizer para a imunidade e o escudo, que têm duração própria (§5.5.1c e §5.5.1d). A conta em turnos de quem tem o efeito segue o já decidido em §5.5.1g (turnos de quem comeu).
 4. **Se o dobro se perde sem uso: fechado** (30/12/2026, 22:30, "Espera até o grupo dormir
    (Recomendado)"). O efeito guardado espera até o grupo dormir, e então some. O item 2 já estava
-   fechado antes; os itens 1 (números e preço) e 3 (o que "dobrar" quer dizer sem rodadas) seguem abertos.
+   fechado antes; o item 1 (números e preço) segue aberto, e o item 3 só em parte (imunidade e escudo).
 ### 5.5.2 Ingredientes de craft (8)
 
 Catálogo à parte, ditado no mesmo dia. São insumos de craft, não consumíveis de cura (não
@@ -507,13 +504,8 @@ letra da mãe, de novo e de novo, ao longo do jogo inteiro, não uma única vez 
 2. Quantas páginas por receita, e se isso varia por prato.
 3. A ordem em que as comidas são desbloqueadas: linear pela ordem da tabela §5.5.1, por escolha livre
    do jogador, ou amarrada a outro marco narrativo.
-4. Se os quatro bilhetes do Pyotor interferem no ritmo de aprendizado: o Documento 19 já descreve
-   um bilhete encartado "no meio do caderno, receita interrompida pela metade": se isso significa
-   que uma receita específica fica mecanicamente bloqueada até certo ponto da história por causa
-   do bilhete, ou se é só ambientação de texto sem efeito de craft, não foi perguntado ao líder.
-5. Se, além da trava geral de três retornos (§5.5.5), cada receita individual tem um segundo gate
-   de Knowledge próprio, ou se todas ficam disponíveis de uma vez assim que a trava geral
-   abre.
+4. **Fechada** (01/01/2027, 16:53, verbatim: "Não, é só história (Recomendado)"). O bilhete do Pyotor que corta uma receita pela metade não trava a receita no jogo; é só história, sem efeito de craft.
+5. **Respondida em parte** (01/01/2027, 16:53, verbatim: "Uma por visita (Recomendado)"). Depois da trava dos três retornos (§5.5.5), a caderneta libera uma receita por visita, e não todas de uma vez. Segue aberto se cada receita tem um gate de Knowledge próprio, além da trava geral.
 6. **Fechada em 30/12/2026.** Quem escreve a página do espaguete com camarão é o Gus, pela decisão mais nova: "O morador ensina, e o Gus anota no caderno da mãe (Recomendado)". Ela vale para o espaguete e substitui, só nele, a regra de 25/08/2026, que dizia que a Gargi escreve toda página. As outras páginas seguem da mãe.
 
 **Quem cruza o quê:** o mapeamento página↔receita, se e quando o líder decidir, cruza
@@ -523,7 +515,7 @@ não inventa efeito mecânico de prato, mecânica não inventa conteúdo de pág
 
 ---
 
-**Última revisão:** 2026-12-30, por volta das 20:48: a lacuna 6 do §5.5.6 fica fechada, e o Gus anota a página do espaguete com camarão no caderno da mãe (§5.5.6, §5.5.1h); as 3 rodadas das comidas são os turnos de quem comeu, e o item 5 sai da lista do §5.5.1g; o morador da Orla ensina o espaguete e o Gus anota a receita no caderno da mãe, que continua sendo o lugar de todas as receitas (§5.5.1h, com o item 5 fora da lista, e §5.5.6, com a lacuna 6), pela sexta leva de decisões do líder de 30/12/2026 (`TODO.md`, itens `D169` e `D176`). Revisão anterior: 2026-12-30: a 22ª comida, o espaguete com camarão (linha 22 e §5.5.1h), com o efeito de dobrar a duração do próximo efeito bom e o morador da Orla Recursiva que ensina; os quatro ingredientes novos que ela pede (§5.5.2d); o camarão passa a **Cozinhar** e o queijo a **Temperar** (leitura da equipe) no §5.5.2b; o catálogo passa a vinte e duas comidas, pela sexta leva de decisões do líder de 30/12/2026 (`TODO.md`, itens `D133` e `D176`). Revisão anterior: 2026-12-30: as 3 rodadas das comidas novas seguem a definição de rodada do líder
+**Última revisão:** 01/01/2027, por volta das 16:53: a pizza de atum passa a durar até o segundo descanso quando o espaguete a dobra (§5.5.1h, item 3, com imunidade e escudo ainda abertos), e a caderneta não trava a receita pelo bilhete do Pyotor e libera uma receita por visita depois dos três retornos (§5.5.6, lacunas 4 e 5), pelas decisões do líder de 01/01/2027. **Revisão anterior:** 2026-12-30, por volta das 20:48: a lacuna 6 do §5.5.6 fica fechada, e o Gus anota a página do espaguete com camarão no caderno da mãe (§5.5.6, §5.5.1h); as 3 rodadas das comidas são os turnos de quem comeu, e o item 5 sai da lista do §5.5.1g; o morador da Orla ensina o espaguete e o Gus anota a receita no caderno da mãe, que continua sendo o lugar de todas as receitas (§5.5.1h, com o item 5 fora da lista, e §5.5.6, com a lacuna 6), pela sexta leva de decisões do líder de 30/12/2026 (`TODO.md`, itens `D169` e `D176`). Revisão anterior: 2026-12-30: a 22ª comida, o espaguete com camarão (linha 22 e §5.5.1h), com o efeito de dobrar a duração do próximo efeito bom e o morador da Orla Recursiva que ensina; os quatro ingredientes novos que ela pede (§5.5.2d); o camarão passa a **Cozinhar** e o queijo a **Temperar** (leitura da equipe) no §5.5.2b; o catálogo passa a vinte e duas comidas, pela sexta leva de decisões do líder de 30/12/2026 (`TODO.md`, itens `D133` e `D176`). Revisão anterior: 2026-12-30: as 3 rodadas das comidas novas seguem a definição de rodada do líder
 (`combat.md` §4.2), e a forma de contar foi decidida depois (§5.5.1g, turnos de quem comeu). Revisão anterior: 2026-12-30: ler
 a receita num livro não ensina o prato ao Gus (§5.5.1g, item 3),
 pela resposta do líder sobre o livro 5 da Biblioteca. Revisão anterior: 2026-12-30: nove comidas novas

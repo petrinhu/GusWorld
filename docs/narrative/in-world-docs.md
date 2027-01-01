@@ -638,7 +638,7 @@ Reporte às 06:00 amanhã.
 **Tipo:** placa de pedra fragmentada, ~40 cm. Cripto-glifo gravado em superfície interna.
 **Autor:** anônimo Neo-Sylvania (linhagem dos mestres da Catedral-Mãe).
 **Data:** ano ~-770 pela estimativa carbônica do suporte; a inscrição é de ~-750, gravada numa placa que já tinha vinte anos quando alguém a escolheu.
-**Onde se encontra:** ⚠️ **GATE OURO.** Catedral perdida (uma das duas catedrais perdidas, a que só o círculo da Mestre Lavínia Sevra conta; descoberta apenas se branching arco Bento concluiu expedição conjunta com sucesso E Knowledge total > 80%). No altar central da catedral, embaixo de tampa de latão antiga.
+**Onde se encontra:** ⚠️ **GATE OURO.** Catedral perdida (uma das duas catedrais perdidas, a que só o círculo da Mestre Lavínia Sevra conta; descoberta apenas se branching arco Bento concluiu expedição conjunta com sucesso E Knowledge total de 75% ou mais, igual ao Ouro; decisão do líder de 01/01/2027, 16:53: "75%, igual ao Ouro (Recomendado)"). No altar central da catedral, embaixo de tampa de latão antiga.
 **Função:** revelação final lore-profunda (coordenadas da Catedral-Mãe); semente para sequel (não resolvido em G1).
 
 **Texto original (em cripto-glifo, transcrição visual):**
@@ -1063,4 +1063,4 @@ qualquer coisa em si mesmos.
 
 ---
 
-**Última revisão:** 2026-12-30: a herança de ideia no doc 15 e o Tavus-Drive com três lugares abertos no doc 16, pelas decisões do líder de 30/12/2026. Revisão anterior: 2026-12-25: a função do bilhete final do Pyotor, com a primeira volta dele às claras, em outubro, mostrada só no Retorno pós-clímax, pela decisão do líder de 25/12/2026 sobre o Pyotor (Documento 19); o Almagre pelo nome do inventário de personagens, Padim Tércio Almagre (Documento 16). Revisão anterior: 2026-05-16. Canônico (expansão Bloco G + Bloco H viralizado). Atualizações exigem aprovação do criador supremo.
+**Última revisão:** 01/01/2027, 16:53 (o portão do doc 15 passa de mais de 80% para 75% ou mais, igual ao Ouro). Revisão anterior: 2026-12-30: a herança de ideia no doc 15 e o Tavus-Drive com três lugares abertos no doc 16, pelas decisões do líder de 30/12/2026. Revisão anterior: 2026-12-25: a função do bilhete final do Pyotor, com a primeira volta dele às claras, em outubro, mostrada só no Retorno pós-clímax, pela decisão do líder de 25/12/2026 sobre o Pyotor (Documento 19); o Almagre pelo nome do inventário de personagens, Padim Tércio Almagre (Documento 16). Revisão anterior: 2026-05-16. Canônico (expansão Bloco G + Bloco H viralizado). Atualizações exigem aprovação do criador supremo.

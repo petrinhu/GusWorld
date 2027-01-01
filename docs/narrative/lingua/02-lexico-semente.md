@@ -1,6 +1,6 @@
 # Sylvarin - Lexico-semente (47 raizes)
 
-Status: as 3 raizes canon (sylva/vyr/tavus) e a abordagem APROVADAS pelo lider 2026-06-23. As 10 raizes seguintes e as derivacoes originais sao PROPOSTA aguardando validacao. As 4 raizes 14-17 (secao propria abaixo) sao PROPOSTA nova, cunhada para a inscricao da porta do `D23` (item da tabela de pendencias), mesmo status de pendencia das 10 anteriores ate o lider validar - `00-arquitetura.md:48` fixa que a lingua nao canoniza sem essa etapa ("Nada de narrative-writer autonomo"). Segue a fonologia de `01-fonologia.md` (equilibrio elfico + PT, silaba aberta, acento paroxitono); as 4 raizes novas foram checadas contra a regra de 01-fonologia.md:29 (alofone nunca inicia raiz nova) e contra gemeo em todo o corpus (`varen-`, `rodh-`, `fenh-`, `teir-` sem ocorrencia previa; um candidato descartado, `tess-`, colidia com o sobrenome canonico "Tessar" e com o motivo visual recorrente "tesselado").
+Status: as 3 raizes canon (sylva/vyr/tavus) e a abordagem APROVADAS pelo lider 2026-06-23. As 10 raizes seguintes e as derivacoes originais sao PROPOSTA aguardando validacao. As 4 raízes 14-17 (seção própria abaixo) são CANON, aprovadas pelo líder em 01/01/2027, 16:38 (`D23`, item da tabela de pendências); a etapa de validação que `00-arquitetura.md:48` exige para canonizar a língua está cumprida para elas. Segue a fonologia de `01-fonologia.md` (equilibrio elfico + PT, silaba aberta, acento paroxitono); as 4 raizes novas foram checadas contra a regra de 01-fonologia.md:29 (alofone nunca inicia raiz nova) e contra gemeo em todo o corpus (`varen-`, `rodh-`, `fenh-`, `teir-` sem ocorrencia previa; um candidato descartado, `tess-`, colidia com o sobrenome canonico "Tessar" e com o motivo visual recorrente "tesselado").
 
 Total de raizes: **47** (13 originais + 4 do `D23` + 30 dos nomes das entradas das dungeons extras, raizes 18-47, aprovadas pelo lider em 30/12/2026, secao propria abaixo). Cada raiz gera familias de palavras por sufixo.
 Desde 06/09/2026, a raiz 8 (`rime-`) tambem gera um pequeno sistema de numerais cardinais e
@@ -25,7 +25,7 @@ nova de raiz ja existente.
 | 12 | **lhin-** | canto, fala, som | a propria lingua; tradicao oral |
 | 13 | **anh-** | tempo, ciclo lunar | medida de tempo Era 1 (ciclo lunar, in-world-docs) |
 
-## Raizes 14-17 (PROPOSTA nova, D23 - inscricao da porta)
+## Raízes 14-17 (canon desde 01/01/2027, 16:38; D23 - inscrição da porta)
 
 Cunhadas so pelo que a inscricao da Kola-SG3-12262 exige (decisao do lider registrada no item `D23`
 da tabela de pendencias: crescer o Sylvarin so o bastante para essa frase, sem abrir projeto de
@@ -70,7 +70,7 @@ continuam **pendentes** (ver "Pendente" no fim deste documento), e esta frase na
 arcaica (Sylvarin de antes da gramatica formal) e a licenca narrativa que evita inventar esse sistema
 so para uma inscricao.
 
-## Numerais cardinais e potencias decimais (PROPOSTA nova, D23)
+## Numerais cardinais e potências decimais (canon desde 01/01/2027, 16:38; D23)
 
 Cunhados so pelo que a datacao exata da inscricao da porta da Kola-SG3-12262 exige (decisao do
 lider, 06/09/2026: o ano do lancamento e a janela da queda passam a aparecer gravados na
@@ -133,8 +133,7 @@ Falharam (colidiram): 15. Aprovados sem colisao, inclusive como palavra composta
 (`Rime`+sufixo): `gan`, `tol`, `fur`, `gol`, `cur`, `nol`, `vaun`, e os compostos `furcur`,
 `golnol`, `ganvaun`.
 
-Status: PROPOSTA aguardando validacao do lider, mesmo estatuto das raizes 14-17 e de `imen`
-(`00-arquitetura.md:48`).
+Status: canon desde 01/01/2027, 16:38, aprovado pelo líder junto das raízes 14-17 e de `imen` (`D23`); a etapa de `00-arquitetura.md:48` está cumprida.
 
 ## Raízes 18-47 (nomes das entradas das dungeons extras, aprovadas em 30/12/2026)
 

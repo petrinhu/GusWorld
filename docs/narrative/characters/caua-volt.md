@@ -54,7 +54,7 @@
 | **Chamado** | Patrulha FIR ameaça inundar os túneis com efluente industrial. Disputa interna dos runners racha a comunidade. O Cauã, agora com o Gus, volta para conter. |
 | **Prova** | Combate vertical no laboratório FIR oculto. O Cauã quase se fere por impulsividade (puxa o cabo errado); o Gus resolve via cálculo. Lição: "rápido só vence se for **certo** rápido". |
 | **Payoff Subestação 7** | Passando pelos destroços, o Cauã enfim conta o que o lugar significa (o irmão, Davi Berenger), fechando a semente plantada em silêncio na abertura. |
-| **Retorno do arco** | Conjuro novo destravado aqui: **Pulso EM Concêntrico**. A disputa dos runners se resolve; o luto amadurece. |
+| **Retorno do arco** | Conjuro novo destravado no meio da fase, no Sho: **Pulso EM Concêntrico** (decisão do líder de 01/01/2027, 16:32: "No meio (Recomendado)"). A disputa dos runners se resolve; o luto amadurece. |
 
 ---
 
@@ -126,4 +126,4 @@ Cauã chega de noite. Inácia tá sentada à mesa. Caixa de zinco aberta na fren
 
 ---
 
-**Última revisão:** 2026-12-30: a escolha entre avisar a facção radical e tirar os menores do túnel (Mini-quest posterior), pela decisão do líder de 30/12/2026. Revisão anterior: 2026-12-30: a Inácia costura os bolsos novos do Gus, pela decisão do líder de 30/12/2026. Revisão anterior: 2026-12-25: na perda sem volta do arco, o Calixto morre no ataque e quem sobrou da facção radical vai embora dos túneis, sem voltar, pela decisão do líder de 25/12/2026 sobre a perda do Cauã (Mini-quest posterior). Revisão anterior: 2026-12-24: o bilhete do vilão na saída da missão de abertura, pela decisão do líder de 24/12/2026, com a reação calada do Cauã, como na proposta escolhida (Fase 1); a facção radical que vai embora dos túneis, a perda sem volta do arco, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos (Mini-quest posterior). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).
+**Última revisão:** 01/01/2027, 16:32 (o Pulso EM Concêntrico é destravado no meio do retorno aos Dutos, no Sho, e não no fim). Revisão anterior: 2026-12-30: a escolha entre avisar a facção radical e tirar os menores do túnel (Mini-quest posterior), pela decisão do líder de 30/12/2026. Revisão anterior: 2026-12-30: a Inácia costura os bolsos novos do Gus, pela decisão do líder de 30/12/2026. Revisão anterior: 2026-12-25: na perda sem volta do arco, o Calixto morre no ataque e quem sobrou da facção radical vai embora dos túneis, sem voltar, pela decisão do líder de 25/12/2026 sobre a perda do Cauã (Mini-quest posterior). Revisão anterior: 2026-12-24: o bilhete do vilão na saída da missão de abertura, pela decisão do líder de 24/12/2026, com a reação calada do Cauã, como na proposta escolhida (Fase 1); a facção radical que vai embora dos túneis, a perda sem volta do arco, pela decisão do líder de 24/12/2026 sobre as perdas dos arcos (Mini-quest posterior). Revisão anterior: 2026-05-15. Canônico (expansão Bloco G).

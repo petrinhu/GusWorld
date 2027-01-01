@@ -6784,3 +6784,73 @@ Entre aspas, a resposta do líder, por AskUserQuestion. Nada aqui foi implementa
   - Tipo em cada caixa: a chave `gw.zone` sai da proposta de 23/12/2026; os papéis viram tipos de caixa, e um objeto pode ter vários (decisão do líder no editor de mapas, 27/12/2026: "Tipo em cada caixa (Recomendado)"). Recusado: manter as duas formas.
   - Esquema das chaves: a sala não é conferida contra ele agora; `player_start` entra na fonte do `E13`.
 - **Dado dos outros projetos (não é ordem):** o editor de mapas e o GlintFx responderam com a ordem de cada um (barramento, `20270101-1339-mapeditor-ordem-primeira-sala.md` e `20270101-1426-glintfx-primeira-sala-ordem-e-decisoes.md`). Nenhum deu data.
+
+
+## 2027-01-01, 16:17 a 17:18, respostas da tarde: história, save e dungeon, mapa, mão e cartas, comida, pais
+
+Entre aspas, a resposta do líder, como está no rascunho de respostas de 01/01/2027, que fica fora do repositório (linhas 369 a 403). As linhas de conferência feitas sem pergunta não são respostas do líder e ficam de fora. Nada aqui foi implementado no código.
+
+- Área cifrada (GW-42), com as horas: 01/01/2027, 16:17, 16:18, 16:20, 16:22, 16:25, 16:26, 16:30, 16:32, 16:34, 16:38, 16:56 e 17:18. Parte delas aparece só como "respondido em 01/01/2027; detalhe na área cifrada", em `docs/narrative/misterios.md` e `docs/narrative/caminho-do-jogador.md`.
+
+### História
+
+- **16:22, vilarejo que não lembra de ter se mudado (MI-43):** "Confirmo, a floresta cresceu (Recomendado)". Aplicado em `docs/narrative/misterios.md`.
+- **16:25, convite do Faraday (MI-76):** "Para o Maxwell (Recomendado)". Aplicado em `docs/narrative/misterios.md`.
+- **16:25, mural do Bastiat (MI-81):** "Um morador, pela recompensa (Recomendado)". Aplicado em `docs/narrative/misterios.md`.
+- **16:30, destino do Cardoso (MI-87; CJ-AB24):** "Vai embora para outra cidade". Aplicado em `docs/narrative/caminho-do-jogador.md` e `docs/narrative/misterios.md`.
+- **16:32, ano do mapa do Haineck (MI-79):** "Ano -55 (Recomendado)". Aplicado em `docs/narrative/misterios.md`, onde a linha fica fechada.
+- **16:32, Pulso EM Concêntrico do Cauã:** "No meio (Recomendado)". Aplicado em `docs/narrative/characters/caua-volt.md`, `docs/narrative/deep/characters/caua-volt.md` e `docs/design/gus-abertura.md`.
+- **16:32, ordem dos sete arcontes (P20):** "De Saturno até a Lua (Recomendado)". Aplicado em `docs/narrative/deep/antagonists/arcontes.md`.
+- **16:38, quem tem rotina (PA-30) e hábitos no Diário (PA-32):** "Suspeitos, comuns e grupos (Recomendado)" e "Só o que o jogador viu (Recomendado)". Ainda não aplicado em arquivo aberto.
+- **16:51, Brunus no Livro de Visitas:** "Assina no Ato 2, seco (Recomendado)". Aplicado em `docs/narrative/biblioteca-cintilante.md`.
+- **16:51, brilho da placa nos lugares secretos (PA-64):** "Sim, visto de um ponto só (Recomendado)". Ainda não aplicado em arquivo aberto.
+- **16:51, lista da Sterling (PA-65):** "Diz, com o apelido do lugar (Recomendado)". Ainda não aplicado em arquivo aberto.
+- **16:53, soldas (MI-58 e MI-60):** "Dante vê a da mãe, Gus a da mãe (Recomendado)". Aplicado em `docs/narrative/misterios.md`, `docs/narrative/caminho-do-jogador.md`, `docs/narrative/arco-principal.md`, `docs/narrative/characters/dante-grid.md` e `docs/narrative/deep/characters/dante-grid.md`.
+- **16:53, portão do documento 15 (MI-34):** "75%, igual ao Ouro (Recomendado)". Aplicado em `docs/narrative/in-world-docs.md`, `docs/narrative/foreshadowing.md`, `docs/narrative/diary/foreshadow-links.md`, `docs/narrative/diary/entries-docs-descobriveis.md` e `docs/narrative/misterios.md`.
+
+### Save e dungeon
+
+- **16:41, Hardcore, fechar o jogo na luta (save-por-local §6, item 6):** "Volta para a mesma luta (Recomendado)". Aplicado em `docs/design/mecanicas/save-por-local.md` e `docs/design/mecanicas/modos-morte.md`.
+- **16:41, ponto fixo da área perigosa (item 7):** "Sim, salva sozinho (Recomendado)". Aplicado em `docs/design/mecanicas/save-por-local.md`.
+- **16:41, gasto de bateria ao salvar e no mapa (item 8):** "Só na dungeon (Recomendado)". Aplicado em `docs/design/mecanicas/save-por-local.md`.
+- **16:43, qual mapa gasta bateria na dungeon (item 8):** "Os dois. Quando fechar o pequeno com tab ele para de gastar". Aplicado em `docs/design/mecanicas/save-por-local.md`.
+- **16:43, Gaiola equipada (item 8):** "Pode ligar e desligar (Recomendado)". Aplicado em `docs/design/mecanicas/save-por-local.md`.
+- **16:43, aparato da abertura (item 9):** "A das passagens (Recomendado)". Aplicado em `docs/design/gus-abertura.md`, `docs/design/mecanicas/save-por-local.md` e `docs/design/primeira-fatia-jogavel.md`.
+- **16:48, Gaiola na câmara do Faraday (item 10):** "Funcionam (Recomendado)". Aplicado em `docs/design/mecanicas/save-por-local.md`.
+- **16:48, fonte nas sete extras (item 11):** "Opção um. Não tem segredo mas pode ter desafio além de lutas, como puzzle". Aplicado em `docs/design/mecanicas/save-por-local.md`.
+- **16:56, bateria zerada sem o Emissor (§2.3 e §6, item 8):** "Só vela, reserva ou memória (Recomendado)". Aplicado em `docs/design/mecanicas/save-por-local.md`.
+
+### Mapa
+
+- **16:48, mapa no Fácil (mini-mapa §8, item 2):** "Precisa do módulo (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md`.
+- **16:48, caminho feito antes do módulo (mini-mapa §8, item 1):** "Só dali em diante (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md`.
+- **16:56, mapa grande com a Gaiola ligada (item 4):** "Limpa os dois (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md` e `docs/design/mecanicas/save-por-local.md`.
+- **16:57, rastro com a interferência ligada (item 4):** "Não grava (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md`.
+- **16:57, aba de mapas do Diário (item 12):** "O mesmo mapa (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md`.
+- **16:57, Tab com o mini-mapa desligado nas opções (item 5):** "Pula o pequeno (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md`.
+- **16:58, mapa grande na dungeon (digitado):** "O mapa grande na dungeon mostra o mapa da dungeon por onde se passou depois de usar a carta faraday. Também fica com ruído durante a interferência. Apenas alterna com mais toque no tab". Aplicado em `docs/design/mecanicas/mini-mapa.md` (§6). A leitura que a fonte junta a esta resposta não entra aqui: é do orquestrador, não do líder.
+- **17:00, ordem do Tab (digitado):** "Tab; mapa pequeno, grande do mundo, grande do dungeon se estiver em uma e nada". Aplicado em `docs/design/mecanicas/mini-mapa.md`.
+- **17:02, o que o mapa grande do mundo mostra primeiro:** "A área onde o Gus está (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md`.
+- **17:02, mapa do mundo dentro da dungeon, com interferência e sem a Gaiola:** "Também fica (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md`.
+- **17:02, gravação do caminho depois de destruída a fonte, sem a Gaiola:** "Sim, passa a gravar (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md` e `docs/design/mecanicas/save-por-local.md`.
+
+### Mão e cartas
+
+- **16:41, Inácia e os bolsos (55 e 89):** "1+3". Aplicado em `docs/design/mecanicas/deck-mao-sistema.md`.
+- **16:43, trocar a mão na dungeon (item 8):** "Só nos pontos de descanso (Recomendado)". Aplicado em `docs/design/mecanicas/deck-mao-sistema.md`.
+
+### Comida
+
+- **16:51, espaguete e pizza de atum (§5.5.1h, item 3):** "Dura até o segundo descanso (Recomendado)". Aplicado em `docs/design/mecanicas/comidas-ingredientes-craft.md`.
+- **16:53, bilhetes do Pyotor no caderno de receitas (§5.5.6, lacuna 4):** "Não, é só história (Recomendado)". Aplicado em `docs/design/mecanicas/comidas-ingredientes-craft.md`.
+- **16:53, receitas depois dos três retornos (lacuna 5):** "Uma por visita (Recomendado)". Aplicado em `docs/design/mecanicas/comidas-ingredientes-craft.md`.
+
+### Pais
+
+- **16:57, aviso na tela da trava dos pais:** "Sim, em uma linha (Recomendado)", com o texto aprovado "Inclui contos antigos com desenhos fortes". Aplicado em `docs/design/mecanicas/trava-dos-pais.md`.
+
+### Outros
+
+- **16:22, fonte de emojis:** "Noto Color Emoji (Recomendado)". Aplicado em `THIRD-PARTY-LICENSES.md`. Falta avisar o GlintFx.
+
+Itens do TODO que estas respostas tocam: `D23` (ficou em 🔍 Pendente verificação e destravou o `D24`), `D70` (nota, sem mudar o ✅), `D116`, `D120`, `D128`, `D165`, `D166`, `D169` e `D177`. O `D178`, da roda de período do combate, vem da decisão de 30/12/2026, não de hoje.

@@ -10,6 +10,7 @@ Este arquivo lista as dependências de terceiros do GusWorld e suas licenças.
 | Dialogue Manager (4 imagens em `resources/images/legado/`, sem uso) | MIT | Nathan Hoad e contribuidores do Dialogue Manager | https://github.com/nathanhoad/godot_dialogue_manager |
 | Kenney "Sci-Fi Sounds", "Digital Audio" e "Interface Sounds" (3 SFX em `assets/sfx/`: `hit_digital_provisorio.wav`, `hit_digital_alt_provisorio.wav`, `ui_confirm_provisorio.wav`) | CC0 1.0 (domínio público) | Kenney Vleugels (kenney.nl) | https://kenney.nl/assets/sci-fi-sounds |
 | "Pondering the Cosmos" (`assets/music/cidade_tema_provisorio.mp3`) | CC0 1.0 (domínio público) | Ruskerdax (OpenGameArt.org) | https://opengameart.org/content/pondering-the-cosmos |
+| Noto Color Emoji (fonte de emojis; prevista para uso, ainda não está no repositório) | SIL Open Font License 1.1 | a confirmar no arquivo `fonts/LICENSE` do projeto Noto Emoji (não obtido por WebFetch) | https://github.com/googlefonts/noto-emoji |
 
 Gravações históricas de terceiros (detalhe na área cifrada) entram no jogo sob a licença de uso não comercial de cada titular, com crédito no fim do jogo; é a única exceção à regra de direitos reservados da GW-08 (`GODS_LAWS.md`, emenda de 01/01/2027), e ficam fora do pacote lacrado.
 
@@ -22,6 +23,10 @@ O GusWorld assenta sobre o framework GlintFx (ver `GODS_LAWS.md`, Lei Zero). O e
 **CC0 é dedicação ao domínio público**, então a fonte pode ser distribuída junto com o jogo sem conflito com a AGPL-3.0-or-later do código nem com o regime de asset reservado. **A atribuição não é exigida pela CC0** — está aqui porque creditar quem fez é o certo, não porque a licença obrigue.
 
 Ela **já era canon deste projeto antes de existir no repositório**: `docs/design/mecanicas/terminal-estetica.md` decide quais glifos usar com base no que a `PixelOperatorMono` tem, e descarta a substituição por outra face porque *"o glifo viria com o desenho de OUTRA fonte, e para box-drawing isso quebra a grade pixel"*.
+
+## Nota sobre a fonte de emojis prevista
+
+A Noto Color Emoji ainda não está no repositório; o uso dela é previsto. A página do projeto `googlefonts/noto-emoji` declara a licença das fontes de emoji como SIL Open Font License, versão 1.1, e a das imagens de apoio como Apache License, versão 2.0. A linha da tabela acima cobre a **fonte**. Quando ela entrar no repositório, entram junto o arquivo de licença da fonte e a linha de copyright conferida nele.
 
 ## Nota sobre o 8values
 
