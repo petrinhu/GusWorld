@@ -143,11 +143,9 @@ causal circular entre carta e espelho.
    suportar a descida. Nenhum dos dois consegue sozinho ("isso é muito complexo, não consigo fazer
    sozinho"); Gus conclui que os dois juntos formam a peça. Especificação completa da cena, do item e
    da divisão de trabalho entre o alquimista/químico (Brunus) e o tecnicista (Tusk): `D25`.
-   **Resposta do líder (30/12/2026): o Brunus reaparece antes deste passo, e o Tusk vem atrás dele (Recomendado).** O passo fica com essa ordem. O corpus não registra que Brunus e Helion Tusk já se
-   conheçam ou já tenham colaborado (`docs/_secret/dungeons/conferencia-canon-espelho-obsidiana.md`,
+   **Resposta do líder (30/12/2026): o Brunus reaparece antes deste passo, e o Tusk vem atrás dele (Recomendado).** O passo fica com essa ordem. O corpus aberto não registra que Brunus e Helion Tusk já se conheçam ou já tenham colaborado (respondido em 01/01/2027; detalhe na área cifrada) (`docs/_secret/dungeons/conferencia-canon-espelho-obsidiana.md`,
    secão 5, "Brunus e Helion já se conhecem?"); esta cena é a primeira vez que os dois trabalham
-   juntos, e isso precisa ser escrito como início de relação, não como continuação de uma já
-   estabelecida.
+   juntos (respondido em 01/01/2027; detalhe na área cifrada).
 3. **Segunda descida, equipada.** Com o traje térmico (`D25`), a party volta ao fundo da
    Kola-SG3-12262. Os inimigos já enfrentados podem reaparecer, mas **o combate deixa de ser
    obrigatório** neste retorno (líder, verbatim, item da captura-bruta). A party encontra uma porta
@@ -220,9 +218,7 @@ líder já registradas, e a 1 fechou em 06/09 (triagem D66 de 22/12/2026, a rati
    (`docs/design/roster-analogos/21-helion-tusk.md`), que já tem a própria cadeia de acesso (as 20
    cartas) e o próprio esconderijo deliberadamente em aberto. As duas missões competem pela mesma
    figura rara e pela mesma região geográfica ampla (Selve Profunda / Selve Sombria).
-3. **Relação prévia entre Brunus Vetorial e Helion Tusk.** Não há registro de que já se conheçam;
-   o corpus só os liga por arquétipo temático (herói de inteligência que abre mão de crédito por
-   ética), nunca por biografia ou cronologia compartilhada. Ver secão 3, beat 2.
+3. **Brunus Vetorial e Helion Tusk.** Respondido em 01/01/2027; detalhe na área cifrada. Ver secão 3, beat 2.
 4. **Nome in-world em Sylvarin do conceito TechnoMagik.** Segue "A DEFINIR"
    (`docs/design/technomagik.md:18,73`); só relevante se a inscrição da porta (`D23`) precisar do
    termo em Sylvarin, não em português/meta.

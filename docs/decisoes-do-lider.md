@@ -6854,3 +6854,12 @@ Entre aspas, a resposta do líder, como está no rascunho de respostas de 01/01/
 - **16:22, fonte de emojis:** "Noto Color Emoji (Recomendado)". Aplicado em `THIRD-PARTY-LICENSES.md`. Falta avisar o GlintFx.
 
 Itens do TODO que estas respostas tocam: `D23` (ficou em 🔍 Pendente verificação e destravou o `D24`), `D70` (nota, sem mudar o ✅), `D116`, `D120`, `D128`, `D165`, `D166`, `D169` e `D177`. O `D178`, da roda de período do combate, vem da decisão de 30/12/2026, não de hoje.
+
+### Roteiros das cenas curtas e os adultos da porta (17:18 a 17:41)
+
+- **17:27, adultos que seguram a porta na Cúpula, em todos os caminhos, além do Yakov:** "A Gargi e a Inácia (Recomendado)". Aplicado em `docs/narrative/caminho-do-jogador.md` (CJ3.12 e CJ-AB26, fechado) e em `docs/narrative/arco-principal.md`.
+- **17:35, roteiro da praça do mural do Bastiat:** "Aprovo (Recomendado)"; onde fica a praça: "Ferrovelhos (Recomendado)"; recebeu as moedas: "Não recebeu (Recomendado)". Roteiro em `docs/narrative/roteiros-das-cenas-curtas.md`; faltam a fala e o nome do morador.
+- **17:35, roteiro da partida do Cardoso:** "Aprovo (Recomendado)"; quando: "No Ato 3, no fim da busca (Recomendado)"; nome da cidade: "Não diz (Recomendado)". Roteiro em `docs/narrative/roteiros-das-cenas-curtas.md`; falta a fala.
+- **17:36, roteiro do convite do Faraday:** "Aprovo (Recomendado)"; quando dá para ler o nome: "Depois de achar o Maxwell (Recomendado)"; como o nome foi parar ali: "Escreveu e não mandou (Recomendado)". Roteiro em `docs/narrative/roteiros-das-cenas-curtas.md`; falta o texto do convite, palavra por palavra.
+- **17:39, roteiro das duas costuras da Inácia:** "Aprovo (Recomendado)"; material: "Cinto de carro e lona (Recomendado)"; sotaque da Inácia: "Mineiro leve (Recomendado)". Roteiro em `docs/narrative/roteiros-das-cenas-curtas.md`; faltam as falas.
+- **Respostas cifradas de 17:18, 17:21, 17:27, 17:32, 17:38, 17:40 e 17:41:** detalhe na área cifrada.

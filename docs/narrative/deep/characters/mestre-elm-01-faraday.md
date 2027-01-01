@@ -38,4 +38,6 @@ O mundo esqueceu de quem foi a mão que trançou o primeiro fio. A malha, não. 
 
 ---
 
+**Nota de ligação (decisão do líder de 01/01/2027, 17:36):** já velho, o Faraday conheceu o Maxwell moço e escreveu a ele um convite, que não mandou. Nunca soube que o outro terminou o trabalho. Ver `docs/narrative/roteiros-das-cenas-curtas.md`, cena 3.
+
 **Grounding de pesquisa** (consolidado pelo orquestrador a partir do design doc `01-faraday.md`, sem necessidade de novas queries RAG nesta sessão): origem humilde e formação de aprendiz autodidata (encadernador que lia o que passava pelas mãos antes de devolver); rotações eletromagnéticas e indução; a gaiola de Faraday (1836, blindagem eletrostática por redistribuição de carga na casca condutora); linhas de força desenhadas por intuição espacial em vez de cálculo formal; recusa histórica ao título de cavaleiro e à presidência da Royal Institution ("permaneço apenas Michael Faraday"); recusa a trabalho de arma química por consciência; ensino público gratuito (Palestras de Natal, Discursos de Sexta-Feira). Transposto sem religião real: a ascese vira integridade laica de artesão independente, a recusa de honra vira recusa de título/facção dentro da Ordem Recursiva, "deixar a natureza falar por si" vira disciplina do Pillar 2 aplicada à própria consciência do personagem.

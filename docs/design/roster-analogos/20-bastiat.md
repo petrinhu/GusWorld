@@ -41,7 +41,7 @@ Carta-tema: revelar o oculto, o custo/armadilha de segunda ordem que a ação ó
 
 ## 4. Descoberta (missão/puzzle)
 
-Numa praça de vilarejo-fronteira onde um edital recém-afixado promete recompensa imediata (um baú visível, brilhante, trancado atrás de uma alavanca óbvia, "ajude a fechar esta passagem e ganhe o tesouro"), o Gus encontra um mural rasgado com a caligrafia irregular de Bastiat por baixo do edital oficial, sátira dele mesmo denunciando aquela "proteção". **Puzzle:** o jogador precisa chegar ao registro de Bastiat. **A solução é área cifrada:** `docs/_secret/dungeons/mestre-bastiat-edital-e-bau-solucao.md`. A alavanca se desfaz (decisão do líder de 25/12/2026, entrada das 17:58); o jeito de desfazer: em aberto, aguarda o líder. Gate médio (carta de utilidade transversal exploração+combate).
+Numa praça dos Ferrovelhos onde um edital recém-afixado promete recompensa imediata (um baú visível, brilhante, trancado atrás de uma alavanca óbvia, "ajude a fechar esta passagem e ganhe o tesouro"), o Gus encontra um mural rasgado com a caligrafia irregular de Bastiat por baixo do edital oficial, sátira dele mesmo denunciando aquela "proteção". **Puzzle:** o jogador precisa chegar ao registro de Bastiat. **A solução é área cifrada:** `docs/_secret/dungeons/mestre-bastiat-edital-e-bau-solucao.md`. A alavanca se desfaz (decisão do líder de 25/12/2026, entrada das 17:58); o jeito de desfazer: em aberto, aguarda o líder. Gate médio (carta de utilidade transversal exploração+combate).
 
 ## 5. Dica-pro-Tusk (gravada no diário do Gus ao descobrir Bastiat)
 

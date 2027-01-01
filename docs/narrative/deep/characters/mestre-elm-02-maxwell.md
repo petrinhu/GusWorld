@@ -40,4 +40,6 @@ O mundo esqueceu o caderno de folhas soltas onde as quatro linhas fecharam pela 
 
 ---
 
+**Nota de ligação (decisão do líder de 01/01/2027, 17:36):** já velho, o Faraday conheceu o Maxwell moço e escreveu a ele um convite, que nunca foi enviado. Maxwell não o recebeu. Ver `docs/narrative/roteiros-das-cenas-curtas.md`, cena 3.
+
 **Grounding de pesquisa** (consolidado pelo orquestrador, sem necessidade de novas queries RAG nesta sessão): equações de Maxwell (1861-65) e a unificação elétrico-magnético-luz; teoria cinética dos gases e distribuição de velocidades; demônio de Maxwell (1867) e a resolução termodinâmica via custo de processamento de informação (Szilard/Landauer/Bennett); primeira fotografia colorida durável (fita tartan, 1861, síntese aditiva RGB); caráter histórico sereno, analítico, avesso ao reducionismo materialista, com reverência pela ordem matemática profunda e virtude conservadora de zelador/administrador, transposto sem nenhuma referência religiosa real (Pillar 2 + metafísica TechnoMagik fazem as vezes de "fé").
