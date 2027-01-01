@@ -139,7 +139,7 @@ A diferença é o comportamento menos a autoimagem: o sinal positivo quer dizer 
 
 ## Como isso aparece
 
-O perfil mede o Dee do último momento do canon. Ele não tem uma frase dita em voz direta em fonte nenhuma: a única apresentação que ele recebe é de outra mão, "o cifrador do espelho negro", anotada à margem de um catálogo (deep §1), e a voz dele se reduz ao que ele escreve: o catálogo de símbolo e efeito (deep §2), a hora, o ângulo e o resultado de cada consulta (deep §3), as perguntas ao espelho (deep §4) e a nota "sem rodeio" sobre a caligrafia (deep §5). A cena que mais pede este perfil é o encontro com o Tavus-Eco, em que ele aparece uma última vez, aponta o glifo que faltava no catálogo e entrega a carta pela própria mão, com o rádio do padre Landell sintonizado (deep §6). O que o eco sabe é só o que ele gravou de si, e este perfil é o do homem que gravou.
+O perfil mede o Dee do último momento do canon. Ele não tem uma frase dita em voz direta em fonte nenhuma: a única apresentação que ele recebe é de outra mão, "o cifrador do espelho negro", anotada à margem de um catálogo (deep §1), e a voz dele se reduz ao que ele escreve: o catálogo de símbolo e efeito (deep §2), a hora, o ângulo e o resultado de cada consulta (deep §3), as perguntas ao espelho (deep §4) e a nota "sem rodeio" sobre a caligrafia (deep §5). A cena que mais pede este perfil é o encontro com o Tavus-Eco, em que ele aparece uma última vez, aponta o glifo que faltava no catálogo e estende a mão, e a carta se forma na mão do Gus, com um formigamento, com o rádio do padre Landell sintonizado (deep §6). O que o eco sabe é só o que ele gravou de si, e este perfil é o do homem que gravou.
 
 ### Na fala
 

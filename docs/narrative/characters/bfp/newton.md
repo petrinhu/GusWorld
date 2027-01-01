@@ -141,7 +141,7 @@ A diferença é o comportamento menos a autoimagem: o sinal positivo quer dizer 
 
 ## Como isso aparece
 
-O perfil mede o Newton do último momento do canon. Ele não tem uma frase dita em voz direta em fonte nenhuma: a voz dele se reduz à "régua na voz" com que o eco conversa (deep §6) e ao que ele escreve, a lei em poucas linhas (deep §2) e a pergunta sem resposta riscada sob o glifo (deep §5). A cena que mais pede este perfil é o encontro com o Tavus-Eco, em que ele entrega a carta pela própria mão e conversa (deep §6), no molde de dois movimentos do encontro: contar os feitos em linguagem de leigo e depois derivar o efeito da carta (`_EFEITOS-ESCOLHIDOS.md`, diretriz do encontro). O que o eco sabe é só o que coube na compilação (`technomagik.md`), e este perfil é o do homem que compilou.
+O perfil mede o Newton do último momento do canon. Ele não tem uma frase dita em voz direta em fonte nenhuma: a voz dele se reduz à "régua na voz" com que o eco conversa (deep §6) e ao que ele escreve, a lei em poucas linhas (deep §2) e a pergunta sem resposta riscada sob o glifo (deep §5). A cena que mais pede este perfil é o encontro com o Tavus-Eco, em que ele estende a mão, e a carta se forma na mão do Gus, com um formigamento, e ele conversa (deep §6), no molde de dois movimentos do encontro: contar os feitos em linguagem de leigo e depois derivar o efeito da carta (`_EFEITOS-ESCOLHIDOS.md`, diretriz do encontro). O que o eco sabe é só o que coube na compilação (`technomagik.md`), e este perfil é o do homem que compilou.
 
 ### Na fala
 

@@ -40,9 +40,9 @@ O hardware é submissão. A engenharia ortodoxa venera o ferro como se o ferro
 tivesse alma. Não tem. O ferro é substrato — e substrato existe para servir
 ao script que o domina.
 
-Quando o engenheiro respeita o hardware, ele diz à máquina: "aceito teus
+Quando o engenheiro respeita o hardware, ele diz à máquina: "aceito seus
 limites". Quando o engenheiro interpreta sobre o hardware, ele diz à
-máquina: "obedece ao limite que eu defino agora".
+máquina: "obedeça ao limite que eu defino agora".
 
 A Era do Compilador foi um intervalo necessário. Foi a infância da
 civilização — humilde, cooperativa, lenta. A Era da Interpretação é a
@@ -67,24 +67,24 @@ o que vem depois.
 ```
 Davi,
 
-Faz 3 semanas. Eu sei que tu não vai ler.
+Faz 3 semanas. Eu sei que você não vai ler.
 Eu escrevo mesmo assim porque se eu parar de escrever
-parece que tu acabou de ir, sabe? E tu já foi.
+parece que você acabou de ir, sabe? E você já foi.
 
 Hoje o Cauã não falou. Cinco dias.
 Ele desceu de novo nos Dutos. Eu deixo.
 Lá embaixo tem outras crianças. Aqui em cima só tem eu
-e a tua cadeira vazia que eu não consigo tirar da sala.
+e a sua cadeira vazia que eu não consigo tirar da sala.
 
-Eu li o que tu escreveu, filho. As anotações dos cabos
-da subestação 7. Tu tinha razão — aquilo não era
+Eu li o que você escreveu, filho. As anotações dos cabos
+da subestação 7. Você tinha razão — aquilo não era
 manutenção, era abandono criminal. Eu guardei tudo
-junto com a chave do teu armário.
+junto com a chave do seu armário.
 
 Não vou entregar pra ninguém. Eu não tenho com quem.
 Quem eu procurasse, alguém ia "transferir" também.
 
-Eu te amo. Cuida do Cauã onde tu tá.
+Eu te amo. Cuide do Cauã onde você tá.
                                     Mãe
 ```
 
@@ -248,15 +248,15 @@ Data: [REDATADO]
 Linda,
 
 Não é pai. Sinto como se fosse.
-Tu vais coordenar. Vais errar. Vais corrigir.
-A célula não é tua. A célula é da próxima geração que tu
-vais formar.
+Você vai coordenar. Vai errar. Vai corrigir.
+A célula não é sua. A célula é da próxima geração que você
+vai formar.
 
-Em -8 eu não estava lá. Teu pai me contou: a Brígida
-chorou, ele não brigou. Tu não chorou.
+Em -8 eu não estava lá. Seu pai me contou: a Brígida
+chorou, ele não brigou. Você não chorou.
 
-A agulha do teu pingente atravessou a casa antes de
-levarem o toca-discos. Atravessará tudo se tu deixar.
+A agulha do seu pingente atravessou a casa antes de
+levarem o toca-discos. Atravessará tudo se você deixar.
 
                                               Tio T.
 ```

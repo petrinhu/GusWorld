@@ -6,7 +6,7 @@
 >
 > **Duas leituras:** a **autoimagem** responde como ele se vê, de boa-fé, diante do fim; o **comportamento** responde pelo que o canon mostra que ele fez, como registraria um observador atento que o conhecesse bem. Ele não tem ficha nem antologia, e o canon dele é um deep curto e uma linha do inventário: 61 das 120 frases foram respondidas pela inclinação mais plausível, marcadas "canon silencioso", e em todas elas as duas leituras coincidem. A distância entre as leituras é pequena e tem um nome só, a escala: ele mede a própria obra pela régua do copista de boletim, e o observador, pelo método que atravessou as praças sem falhar. O instrumento é o IPIP-NEO-120, um questionário de domínio público do modelo dos cinco grandes fatores da personalidade, o Big Five: 120 frases, cada uma avaliada de 1 a 5, somadas em 30 facetas e 5 domínios.
 >
-> **Para que serve aqui:** o eco que a party encontra na Era 3, que entrega a carta "pela própria mão" e conversa (deep §6), foi comprimido de si justamente no momento medido. O perfil é, portanto, o temperamento do eco.
+> **Para que serve aqui:** o eco que a party encontra na Era 3, que estende a mão, e a carta se forma na mão do Gus, com um formigamento, e ele conversa (deep §6), foi comprimido de si justamente no momento medido. O perfil é, portanto, o temperamento do eco.
 
 ---
 
@@ -109,7 +109,7 @@ A Amabilidade é alta e a soma não se move, mas por dentro duas facetas andam e
 
 A Cooperação (19 e 18) desce um ponto. Ele diria que defendeu uma dedução, e não que buscou briga, e "Adoro uma boa briga" recebe 2; o observador vê uma disputa "dura" que "nunca se fechou por completo" e que ele não largou (deep §3), e a frase sobe para 3. Nenhuma fonte o mostra gritando, insultando ou dando o troco.
 
-O Altruísmo (13 e 14) sobe o mesmo ponto. Ele chamaria de método o que deixou; o observador vê o eco que espera quem prove ter entendido, para entregar a carta "pela própria mão" e conversar (deep §6), e "Adoro ajudar os outros" sobe de 3 para 4. A Confiança (13 e 13) é a do princípio de que "todo comerciante age no próprio interesse" e de que "nenhum comerciante conhece o quadro completo" (deep §3): realismo, e não desconfiança. A Compaixão (14 e 14) vem quase toda da inclinação.
+O Altruísmo (13 e 14) sobe o mesmo ponto. Ele chamaria de método o que deixou; o observador vê o eco que espera quem prove ter entendido, para estender a mão (a carta se forma na mão do Gus, com um formigamento) e conversar (deep §6), e "Adoro ajudar os outros" sobe de 3 para 4. A Confiança (13 e 13) é a do princípio de que "todo comerciante age no próprio interesse" e de que "nenhum comerciante conhece o quadro completo" (deep §3): realismo, e não desconfiança. A Compaixão (14 e 14) vem quase toda da inclinação.
 
 ### Conscienciosidade (105 e 108): da lista ao tratado
 

@@ -6912,7 +6912,7 @@ Entre aspas, as respostas abertas, verbatim, com a hora. O texto das falas fica 
 - **19:20, falas antigas do Gus, partes 1 a 3:** "Aprovo (Recomendado)" em cada parte.
 - **19:20, pompa do "subiremos" (cena 1):** "Essa pompa é de propósito?" "Sim, deixa como está (Recomendado)".
 
-## 2027-01-01, 18:03 a 19:46, roteiros das cenas antigas, lei GW-45 e respostas do fim da tarde
+## 2027-01-01, 18:03 a 20:02, roteiros das cenas antigas, lei GW-45 e respostas do fim da tarde
 
 Entre aspas, a resposta do líder, verbatim, com a hora. As cenas cifradas aparecem só como "detalhe na área cifrada". Os roteiros abertos estão em `docs/narrative/roteiros-das-cenas-curtas.md` (roteiros 5 a 15), com a numeração de cada arquivo; os cifrados, em `docs/_secret/roteiros-das-cenas-curtas.md`.
 
@@ -6939,3 +6939,36 @@ Entre aspas, a resposta do líder, verbatim, com a hora. As cenas cifradas apare
 - **19:43, textos muito antigos (GW-45):** "Exceção: antigos ficam com "tu" (Recomendado)". Vale para o Vyr, os cronistas e as cartas da primeira era, e não para personagem vivo no tempo do jogo.
 - **19:43, arconte e Demiurgo:** ""Onde está o seu irmão?", e o resto igual (Recomendado)". Aplicado em `docs/narrative/deep/antagonists/arcontes.md`; a frase do Demiurgo fica como está.
 - **19:46, emenda da GW-45:** "Confirmo (Recomendado)", sobre o "tu" só nos textos muito antigos. Já está em `GODS_LAWS.md` §GW-45 e em `docs/narrative/guia-dialogos.md` §13.8, regra 4.
+
+Falas das cenas antigas, em aberto (roteiros 5 a 15, no arquivo aberto), com as respostas do líder, verbatim, com a hora. As falas das cenas cifradas ficam só como "respostas da área cifrada".
+
+- **19:48, roteiro 5 (Cúpula), textos 1.1 a 1.14:** "Aprovo (Recomendado)" (nota da v2: no Dragon Victory, se os adultos forem outros, o texto da porta muda os nomes).
+- **19:48, roteiro 5, fala do Gus, com a marca de lama:** "Ih, a gente sujou o chão." (Recomendado).
+- **19:48, roteiro 6 (programa Pythia), falas do Cauã:** "Aprovo (Recomendado)".
+- **19:48, roteiro 6, fala do Gus:** "São vinte e uma linhas. Eu tô na treze." (Recomendado).
+- **19:51, roteiro 6, fala do Gus ao conferir:** "Tá, é rápido. Mas eu vou conferir de novo." (Recomendado).
+- **19:51, roteiro 7 (volta ao esconderijo do Dante), falas, com a data:** "Aprovo (Recomendado)" (a data é o dia em que o conserto aconteceu no jogo de cada um).
+- **19:51, roteiro 7, papel da empresa 4.3:** "Aprovo, com o nome riscado (Recomendado)" (tarja preta no lugar do nome; motivo: "o paciente passa a depender de GRID-A (ALENCAR, Dante)").
+- **19:51, roteiro 7, fala do Gus:** "Eu fiquei bravo com o doutor esse tempo todo." (Recomendado).
+- **19:53, roteiro 8 (Zaqueu Candeia), falas dos outros:** "Aprovo (Recomendado)".
+- **19:53, roteiro 8, fala do Gus:** "Pode aumentar um pouquinho?" (Recomendado).
+- **19:53, roteiro 8, fala do Gus, no riso:** (ri) "Desculpa. É que... fantasma?" (Recomendado).
+- **19:53, roteiro 8, fala do Gus, na volta:** "Sua mãe tava certa. Meio certa." (Recomendado).
+- **19:54, roteiro 9 (labirinto dos Ferrovelhos), falas dos outros:** "Aprovo (Recomendado)" (a porta verde tem de estar no cenário).
+- **19:54, roteiro 9, fala do Gus:** "Aquela ali é a sua porta?" (Recomendado).
+- **19:54, roteiro 10 (robôs "Mãos"), falas dos outros:** "Aprovo (Recomendado)" (55 e 89 pessoas; a corrente que era para trocar ontem; um saiu e abriu padaria).
+- **19:54, roteiro 10, fala do Gus:** "É. E elas roubam?" (Recomendado).
+- **19:56, roteiro 11 (Dona Marinalva), falas dos outros:** "Aprovo (Recomendado)".
+- **19:56, roteiro 11, fala do Gus:** "Ele puxava mais que a senhora?" (Recomendado).
+- **19:56, roteiro 12 (reencontro com o Faraday), falas dos outros, com os gestos:** "Aprovo (Recomendado)".
+- **19:56, roteiro 12, fala do Gus:** "Eu ouvi tudo, da outra vez. Só não dava pra responder." (Recomendado).
+- **19:57, eco de todos os Mestres:** "Sim, nenhum encosta (Recomendado)" (o eco estende a mão, e a carta se forma na mão do Gus, com um formigamento).
+- **19:57, roteiro 13 (Dia do Tomo), falas dos outros:** "Aprovo (Recomendado)".
+- **19:57, roteiro 13, fala do Gus:** "Gente, eu só preciso de um jeito. Qualquer um." (Recomendado).
+- **19:57, roteiro 14 (Vigília Neo-Sylvania), com o texto do pão:** "Aprovo (Recomendado)".
+- **19:57, roteiro 14, nome que a criança acerta:** "Silvanus." (Recomendado).
+- **19:59, roteiro 15 (Dia das Sementes), falas dos outros:** "Aprovo (Recomendado)".
+- **19:59, roteiro 15, gesto do Gus:** "Sem fala, só o gesto (Recomendado)" (segura a lamparina firme e olha para o outro lado).
+- **19:59, respostas da área cifrada.**
+- **20:01, respostas da área cifrada.**
+- **20:02, respostas da área cifrada.**

@@ -135,7 +135,7 @@ A diferença é a soma do comportamento descontada a da autoimagem: o sinal posi
 
 ## Como isso aparece
 
-O perfil mede o Gödel do fim da vida. O canon não dá nenhuma fala dele entre aspas além da própria sentença, "esta afirmação não pode ser provada dentro deste sistema" (godel:15), e é nela que a voz começa. Ele aparece no jogo só como Tavus-Eco, a compilação que ele fez de si diante do fim e que, resolvido o puzzle e com o rádio do padre Landell sintonizado, entrega a carta pela própria mão e conversa (godel:41; `CHARS.md`:252).
+O perfil mede o Gödel do fim da vida. O canon não dá nenhuma fala dele entre aspas além da própria sentença, "esta afirmação não pode ser provada dentro deste sistema" (godel:15), e é nela que a voz começa. Ele aparece no jogo só como Tavus-Eco, a compilação que ele fez de si diante do fim e que, resolvido o puzzle e com o rádio do padre Landell sintonizado, estende a mão, e a carta se forma na mão do Gus, com um formigamento, e ele conversa (godel:41; `CHARS.md`:252).
 
 ### Na fala
 

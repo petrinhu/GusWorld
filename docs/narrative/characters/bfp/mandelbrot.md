@@ -133,7 +133,7 @@ Diferença positiva quer dizer que ele mostra no comportamento mais do traço do
 
 ## Como isso aparece
 
-O perfil mede o Kernbrot diante do fim, o mesmo momento de onde sai o eco que ele sela junto da carta (deep §6). Por isso o perfil serve também para o encontro da Era 3, em que o eco "aparece uma última vez, entrega a carta pela própria mão e conversa" (deep §6; `CHARS.md` §8d). O canon não dá nenhuma fala direta dele; a voz que existe é a do narrador sobre ele: "hipótese sem prova, pra ele, não valia o papel gasto pra escrevê-la" (deep §4), "régua que se dobra deixa de ser régua, vira opinião com escala desenhada em cima" (deep §4) e "Kernbrot media pra confirmar o que a régua dizia, não pra provar o que já queria ouvir" (deep §6).
+O perfil mede o Kernbrot diante do fim, o mesmo momento de onde sai o eco que ele sela junto da carta (deep §6). Por isso o perfil serve também para o encontro da Era 3, em que o eco "aparece uma última vez, estende a mão, e a carta se forma na mão do Gus, com um formigamento, e ele conversa" (deep §6; `CHARS.md` §8d). O canon não dá nenhuma fala direta dele; a voz que existe é a do narrador sobre ele: "hipótese sem prova, pra ele, não valia o papel gasto pra escrevê-la" (deep §4), "régua que se dobra deixa de ser régua, vira opinião com escala desenhada em cima" (deep §4) e "Kernbrot media pra confirmar o que a régua dizia, não pra provar o que já queria ouvir" (deep §6).
 
 ### Na fala
 

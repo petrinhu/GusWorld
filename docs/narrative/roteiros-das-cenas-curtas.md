@@ -1,10 +1,10 @@
 # Roteiros das cenas curtas
 
-> **Arquivo aberto.** Cada roteiro é uma batida de cena: quem está, o que cada um quer, o que atrapalha, e como a cena termina. Ainda não há falas.
+> **Arquivo aberto.** Cada roteiro é uma batida de cena: quem está, o que cada um quer, o que atrapalha, e como a cena termina. As falas estão no bloco Falas de cada cena.
 > **Dono:** o líder, que aprova; a redação é do agente de documentação.
 > **Última revisão:** 2027-01-01.
-> **Versão:** 3. Quinze roteiros abertos. Os roteiros 1 a 4 têm falas aprovadas em 01/01/2027; os roteiros 5 a 15 têm roteiro aprovado em 01/01/2027, com as falas a aprovar.
-> **Falas:** dos roteiros 1 a 4, aprovadas pelo líder em 01/01/2027, no bloco Falas de cada cena. Dos roteiros 5 a 15, a aprovar. Quando há gesto que o sprite não anima, ele entra entre parênteses, como no teatro (GW-44).
+> **Versão:** 4. Quinze roteiros abertos. Os roteiros 1 a 4 têm falas aprovadas em 01/01/2027 (entre 18:26 e 18:48); os roteiros 5 a 15 têm falas aprovadas em 01/01/2027, entre 19:48 e 19:59.
+> **Falas:** dos roteiros 1 a 4, aprovadas pelo líder em 01/01/2027, no bloco Falas de cada cena. Dos roteiros 5 a 15, aprovadas pelo líder em 01/01/2027, entre 19:48 e 19:59, no mesmo bloco. Quando há gesto que o sprite não anima, ele entra entre parênteses, como no teatro (GW-44).
 
 ---
 
@@ -244,7 +244,7 @@ Gus (bate na lona com os dedos): "Agora essa bolsa aguenta mais peso que eu."
 
 ## 5. A Cúpula, sede da Sterling Corp
 
-**Status:** roteiro aprovado em 01/01/2027, 18:03; falas: a aprovar.
+**Status:** roteiro aprovado em 01/01/2027, 18:03. **Falas:** aprovadas em 01/01/2027, 19:48.
 
 - **Onde e quando:** Cúpula Sterling, Ato 3, CJ3.12 em diante. É a arena das duas últimas lutas.
 - **Quem está:** o grupo, o Sterling e, depois, o Patch-Zero. Na borda, os adultos seguram a porta: Yakov, Gargi e Inácia.
@@ -255,16 +255,57 @@ Gus (bate na lona com os dedos): "Agora essa bolsa aguenta mais peso que eu."
 - **Batida 4, a virada:** depois da primeira luta, a arena vira floresta. Raiz abre o cromo, e pedaços de espelho passam a refletir folha.
 - **Batida 5, as três saídas:** abrem depois da segunda luta. A leste desce, com mata rala, pouca luz e trilha clara. A norte sobe, muito iluminada, com formas cada vez mais tortas e sem volta à vista. A oeste vai de lado, em espiral, com luz dourada, coberta de mata.
 - **Batida 6, as pedras:** em cada saída aberta brota o desenho da pedra em que aquela trilha começa no Núcleo Kernbrot. Nenhum texto diz qual é a melhor.
-- **O jogador:** luta, anda pela arena e sai por uma das saídas abertas. **Fala do Gus:** a aprovar, com o líder, se houver.
+- **O jogador:** luta, anda pela arena e sai por uma das saídas abertas. **Fala do Gus:** ver o bloco Falas.
 - **Fica sem dizer:** o que há no aquário, e que a saída decide o final. Se o jogador examina a mata da saída oeste, o texto só descreve, sem dica.
 - **Como termina:** o grupo passa pela saída, e a luz dela toma a tela.
 - **Opcional?** Não.
+- **Adultos no Dragon Victory:** se os adultos forem outros, o texto da porta muda os nomes (resposta de 01/01/2027, 19:48). Essa versão ainda não existe.
+
+### Falas
+
+Aprovadas pelo líder em 01/01/2027. Transcrição fiel da versão aprovada; gesto entre parênteses, condição em itálico antes da linha (GW-44).
+
+(O grupo sai da drenagem. Atrás é sujeira, na frente é tudo branco.)
+
+Texto, na chegada: "A drenagem acaba numa sala branca. As paredes são retas, todas iguais."
+
+Texto, nos servidores: "Uma fileira de servidores. Nenhum faz barulho."
+
+Texto, no chão: "O chão parece espelho. O grupo aparece nele de cabeça para baixo."
+
+Texto, na marca de lama: "Lama da drenagem. Veio no sapato de alguém."
+
+Gus: "Ih, a gente sujou o chão."
+
+(O Sterling está parado no meio da sala, diante do aquário.)
+
+Texto, no aquário: "Um aquário, bem no centro. A luz bate no vidro, e daqui não dá para ver dentro."
+
+Texto, na porta: "A Gargi, a Inácia e o Yakov seguram a porta. Estão de costas para cá."
+
+*Depois da primeira luta.* (O chão racha. A raiz sobe pelo cromo.)
+
+Texto, na raiz: "Uma raiz abriu o chão. Ainda tem terra nela."
+
+Texto, no espelho quebrado: "Um pedaço de espelho, preso na raiz. Agora só aparece folha."
+
+*Depois da segunda luta, nas saídas que estiverem abertas.* Texto, na saída leste: "O caminho desce. Tem pouca árvore e pouca luz, mas dá para ver bem a trilha."
+
+Texto, na saída norte: "O caminho sobe, muito iluminado. Mais à frente as formas vão entortando, uma mais que a outra. Não dá para ver o caminho de volta."
+
+Texto, na saída oeste: "O caminho vai de lado, em espiral. A luz é dourada, e a mata cobre tudo."
+
+Texto, na mata da saída oeste: "Folha em cima de folha."
+
+Texto, no desenho de cada saída: "Brotou um desenho aqui no chão. É de uma pedra."
+
+(O grupo passa pela saída. A luz dela toma a tela.)
 
 ---
 
 ## 6. O adaptador Pythia
 
-**Status:** roteiro aprovado em 01/01/2027, 18:03; falas: a aprovar.
+**Status:** roteiro aprovado em 01/01/2027, 18:03. **Falas:** aprovadas em 01/01/2027, 19:48 e 19:51.
 
 - **Cuidado com o nome:** aqui é o programa que o Gus instala no Tavus-Drive (CJ-AB33). Não é a Estação Pythia Bio, da Selve.
 - **Onde e quando:** bancada do Gus, em casa, no começo do Ato 2, logo depois de o rádio ligar (CJ2.00a).
@@ -272,19 +313,67 @@ Gus (bate na lona com os dedos): "Agora essa bolsa aguenta mais peso que eu."
 - **Cauã quer** que o Gus use a linguagem de que ele gosta. **Esconde** que não sabe explicar por que o aparelho dele funciona: quem mexeu nele foi a Vespa.
 - **Gus quer** o programa funcionando e **não quer** admitir que precisa dele. O que atrapalha: o Tavus dele não entende Pythia sozinho.
 - **Batida 1:** o Cauã faz no aparelho dele, em segundos, uma coisa que o Gus tenta há um tempo (gira o aparelho no dedo). Intenção: provocar com carinho.
-- **Batida 2:** o Gus abre o programa e lê linha por linha. O Cauã diz que ninguém lê aquilo (deita a cabeça na bancada). Intenção: apressar. **Fala do Gus:** a aprovar, com o líder.
+- **Batida 2:** o Gus abre o programa e lê linha por linha. O Cauã diz que ninguém lê aquilo (deita a cabeça na bancada). Intenção: apressar. **Fala do Gus:** ver o bloco Falas.
 - **Batida 3:** a primeira tentativa falha. O Cauã faz uma sugestão sem pensar, e ela serve (levanta a cabeça, surpreso). Intenção: ajudar sem fazer pose.
-- **Batida 4:** a tela mostra as duas linguagens, uma ao lado da outra. O Cauã comemora. O Gus confere tudo de novo. **Fala do Gus:** a aprovar, com o líder.
+- **Batida 4:** a tela mostra as duas linguagens, uma ao lado da outra. O Cauã comemora. O Gus confere tudo de novo. **Fala do Gus:** ver o bloco Falas.
 - **O jogador:** escolhe instalar no menu do Tavus-Drive. Vê o programa novo na lista.
 - **Fica sem dizer:** que a Jaci também usa Pythia. O jogador liga isso sozinho. O Cauã não diz quem mexeu no aparelho dele; só desconversa.
 - **Como termina:** o Cauã pede para ver "só uma coisa" no aparelho, e o Gus puxa o braço de volta. Corta.
 - **Opcional?** Não, mas é curta: no máximo um minuto.
 
+### Falas
+
+Aprovadas pelo líder em 01/01/2027. Transcrição fiel da versão aprovada; gesto entre parênteses, condição em itálico antes da linha (GW-44).
+
+(Bancada do Gus, em casa. O rádio acabou de ligar. O Gus tenta a mesma conta no aparelho dele há um tempo.)
+
+Cauã (faz a mesma conta no dele, em segundos, e gira o aparelho no dedo): "Pronto."
+
+Cauã (espia a tela do Gus): "Mano, você ainda tá nisso? Eu cheguei, comi, e você tá nisso."
+
+Cauã: "O meu já fez. Não tô falando nada. Só tô falando."
+
+(O Gus olha o aparelho do Cauã, olha o dele e abre o programa Pythia.)
+
+Cauã (chega o banco para perto): "Olha ele, vai instalar! Aperte aí, vai."
+
+(O Gus não aperta. Lê linha por linha.)
+
+Cauã (deita a cabeça na bancada): "Ninguém lê isso, mano. Ninguém. Nem o cara que escreveu leu."
+
+Gus: "São vinte e uma linhas. Eu tô na treze."
+
+Cauã (com a bochecha na bancada): "Quando acabar, você me acorda."
+
+(O Gus manda instalar. A tela apaga, volta e mostra um erro.)
+
+Cauã (sem levantar a cabeça): "Deu ruim? Sei lá, desligue o rádio. Vai que um tá brigando com o outro."
+
+(O Gus desliga o rádio e tenta de novo. Instala.)
+
+Cauã (levanta a cabeça): "Foi? Sério? Eu falei por falar!"
+
+(A tela mostra as duas linguagens, uma ao lado da outra.)
+
+Cauã (de pé, com os braços para cima): "Aí, ó! A minha e a sua, juntinhas! Compila e roda, mano!"
+
+(O Gus confere tudo desde o começo.)
+
+Gus: "Tá, é rápido. Mas eu vou conferir de novo."
+
+(O Gus aponta com o queixo para o aparelho do Cauã, todo mexido por dentro.)
+
+Cauã (guarda o aparelho no bolso): "O meu? Ah, o meu é assim mesmo. Tem alguma coisa pra comer aí?"
+
+Cauã (já esticando a mão para o braço do Gus): "Agora deixa eu ver uma coisa no seu. Só uma coisa."
+
+(O Gus puxa o braço de volta. Corta.)
+
 ---
 
 ## 7. A volta ao esconderijo do Dante
 
-**Status:** roteiro aprovado em 01/01/2027, 18:04; falas: a aprovar.
+**Status:** roteiro aprovado em 01/01/2027, 18:04. **Falas:** aprovadas em 01/01/2027, 19:51.
 
 - **Onde e quando:** reduto do Dante, nos Ferrovelhos, Ato 3, depois da noite do Gus (CJ3.03), na manhã seguinte e antes da cena do Almagre (CJ3.04), em todos os ramos.
 - **Quem está:** Gus e o grupo. A FIR ocupa o lugar. O Dante, se voltou como aliado, fica do lado de fora e não explica nada.
@@ -293,18 +382,71 @@ Gus (bate na lona com os dedos): "Agora essa bolsa aguenta mais peso que eu."
 - **Batida 1, a chegada:** tudo está igual à primeira visita. O banco em que o grupo se sentou continua lá. Ninguém se senta. Não há piada neste trecho.
 - **Batida 2, a arena:** a FIR ataca em ondas, e o grupo chega ao fundo. (O Cauã limpa as mãos na calça e não diz nada.)
 - **Batida 3, a bancada:** ferramentas em ordem. Ao lado, registros do aparelho do Gus, com datas. O Bento lê uma data em voz alta e para. Intenção: ter certeza antes de acusar.
-- **Batida 4, o papel da empresa:** ele mostra que o doutor do aparelho foi afastado para o Gus precisar do Dante. Não diz onde o doutor está. (O Gus leva a mão ao queixo.) **Fala do Gus:** a aprovar, com o líder.
+- **Batida 4, o papel da empresa:** ele mostra que o doutor do aparelho foi afastado para o Gus precisar do Dante. Não diz onde o doutor está. (O Gus leva a mão ao queixo.) **Fala do Gus:** ver o bloco Falas.
 - **Batida 5:** a Linda pergunta se levam os papéis. A Iara diz que sim. Intenção: dar às mãos alguma coisa para fazer.
 - **O jogador:** luta, examina as provas em qualquer ordem e pode derrubar a parede de sucata, que é luta opcional.
 - **Fica sem dizer:** por que ele fez. Ninguém pergunta alto, e nada ali sugere uma ameaça.
 - **Como termina:** o último a sair apaga a luz da oficina. O nome do lugar muda no mapa: de casa de amigo para lugar das provas.
+- **Papel da empresa:** o nome do médico aparece riscado por tarja preta (resposta de 01/01/2027, 19:51).
+- **Data:** a data entre colchetes é o dia em que o conserto aconteceu na partida de cada jogador (resposta de 01/01/2027, 19:51).
 - **Opcional?** Não. Só a parede de sucata é opcional. Quem não está no grupo não fala: a linha passa para o Cauã.
+
+### Falas
+
+Aprovadas pelo líder em 01/01/2027. Transcrição fiel da versão aprovada; gesto entre parênteses, condição em itálico antes da linha (GW-44).
+O nome do médico aparece riscado por tarja preta. A data entre colchetes é o dia em que o conserto aconteceu na partida de cada jogador.
+
+(Tudo igual à primeira visita. O banco em que o grupo se sentou continua lá. Ninguém se senta.)
+
+(Depois da luta, o Cauã limpa as mãos na calça e não diz nada.)
+
+(No fundo, a bancada. As ferramentas estão em ordem. Ao lado, uma pilha de folhas.)
+
+*Se o Bento está no grupo.* Bento (lê a folha de cima): "'[data do primeiro conserto]. Aparelho do Gus, aberto e fechado.' Embaixo está outra data. E depois..."
+
+(Ele para de ler.)
+
+*Se o Bento não está.* Cauã (lê a folha de cima): "'[data do primeiro conserto]. Aparelho do Gus, aberto e fechado.' Tem outra embaixo. Tem..."
+
+(Ele para de ler.)
+
+Papel da empresa, com o nome do médico riscado por tarja preta:
+
+```text
+STERLING CORP
+Movimentação de pessoal. Conferência de registro.
+
+Nome: ██████████████
+Função: ajuste do aparelho de VANCE, Gustaf
+Movimento: afastado do paciente
+Motivo: o paciente passa a depender de GRID-A (ALENCAR, Dante)
+Destino: não consta
+Situação: cumprido. Arquivar.
+```
+
+(O Gus leva a mão ao queixo.)
+
+Gus: "Eu fiquei bravo com o doutor esse tempo todo."
+
+*Se a Linda está no grupo.* Linda (com os fones no pescoço): "A gente leva os papéis?"
+
+*Se a Linda não está.* Cauã (baixo): "A gente leva isso?"
+
+*Se a Iara está no grupo.* Iara (já juntando as folhas): "Leva. Me passe aquelas ali também, na ordem em que estão. (sussurra) Na ordem."
+
+*Se a Iara não está e a Linda está.* Cauã (já juntando as folhas): "Leva."
+
+*Se nenhuma das duas está.* (Ninguém responde. O Cauã junta as folhas.)
+
+*Se o Dante voltou como aliado.* (Ele fica do lado de fora, calado. Se o jogador fala com ele, ele olha para o chão e não responde.)
+
+(O último a sair apaga a luz da oficina. O nome do lugar muda no mapa.)
 
 ---
 
 ## 8. O Zaqueu Candeia e a lenda do rádio
 
-**Status:** roteiro aprovado em 01/01/2027, 18:24; falas: a aprovar.
+**Status:** roteiro aprovado em 01/01/2027, 18:24. **Falas:** aprovadas em 01/01/2027, 19:53.
 
 - **Onde e quando:** rua dos Distritos Inferiores, no caminho da primeira dungeon. Ato 1, CJ1.06. O jogador pode voltar lá depois da dungeon dos Dutos.
 - **Quem está:** Zaqueu, dois ou três vizinhos e o Gus, sozinho. Os moradores têm sotaque paulistano.
@@ -313,7 +455,7 @@ Gus (bate na lona com os dedos): "Agora essa bolsa aguenta mais peso que eu."
 - **Batida 1:** o Zaqueu mexe num radinho que não pega nada (bate de leve na caixa). Chama o menino com uma pergunta sobre a antena dele. Intenção: achar alguém que entenda de rádio.
 - **Batida 2:** ele conta que rádio fora de sintonia pega voz de fantasma (abaixa o volume, como se alguém pudesse ouvir). Intenção: ser levado a sério.
 - **Batida 3:** um vizinho ri por dentro e espera a reação do Gus (cruza os braços). Intenção: puxar o menino para o lado dele.
-- **Batida 4, a escolha:** ouvir até o fim aproxima. Rir na frente dos vizinhos machuca: todos riem, um vizinho conta um detalhe do bairro, e o Zaqueu desliga o rádio. **Fala do Gus:** a aprovar, com o líder.
+- **Batida 4, a escolha:** ouvir até o fim aproxima. Rir na frente dos vizinhos machuca: todos riem, um vizinho conta um detalhe do bairro, e o Zaqueu desliga o rádio. **Fala do Gus:** ver o bloco Falas.
 - **Batida 5, a volta:** depois dos Dutos, o jogador pode contar o que ouviu no rádio. O Zaqueu não comemora: puxa um caixote para o Gus se sentar. Intenção: fazer as pazes sem dizer.
 - **O jogador:** ouve, ri ou vai embora. Ir embora não machuca.
 - **Detalhe que o vizinho conta a quem ri:** por que um poste da rua acende de dia.
@@ -322,38 +464,123 @@ Gus (bate na lona com os dedos): "Agora essa bolsa aguenta mais peso que eu."
 - **Como termina:** o chiado do radinho continua depois que o Gus sai.
 - **Opcional?** A conversa é opcional. Mas a fala do Gus no fim dos Dutos lembra a lenda: quem passa direto ouve o Zaqueu contar a outro, de longe.
 
+### Falas
+
+Aprovadas pelo líder em 01/01/2027. Transcrição fiel da versão aprovada; gesto entre parênteses, condição em itálico antes da linha (GW-44).
+
+(Rua dos Distritos Inferiores. O Zaqueu, sentado, bate de leve na caixa de um radinho. Dois vizinhos estão perto.)
+
+Zaqueu: "Ô, moleque! Essa antena aí pega o quê?"
+
+(O Gus para.)
+
+Zaqueu: "Porque o meu não pega nada. Já troquei a pilha, já xinguei. Nada."
+
+Zaqueu (abaixa o volume e olha para os lados): "Mas você sabe o que é esse chiado, né? Rádio fora de sintonia pega voz de fantasma."
+
+Zaqueu: "Quem me contou foi minha mãe. Ela consertava rádio, a rua inteira levava pra ela. De noite ela não deixava ligar nenhum."
+
+Vizinho (cruza os braços, segurando o riso): "Ih, lá vem ele de novo. E aí, você acredita nisso?"
+
+*O jogador escolhe: ouvir, rir ou ir embora.*
+
+*Se ouve.* Gus: "Pode aumentar um pouquinho?"
+
+Zaqueu (aumenta um pouquinho o volume): "Uma vez ela ouviu uma conversa inteirinha. Ficou parada, com o ferro de solda na mão, até ele esfriar."
+
+Zaqueu: "Eu perguntei o que era. Ela disse que não contava, que era conversa dos outros."
+
+*Se ri.* Gus (ri): "Desculpa. É que... fantasma?"
+
+(Os vizinhos caem na risada.)
+
+Vizinha (aponta o outro lado da rua): "Fantasma mesmo é aquele poste ali, que acende de dia! A força cai, volta, e ele acha que anoiteceu."
+
+Zaqueu (desliga o radinho): "É. Deve ser só chiado mesmo."
+
+*Se vai embora.* Zaqueu (já mexendo no radinho de novo): "Vá com cuidado, viu? O farol da esquina tá quebrado."
+
+(Fora da risada, o chiado continua depois que o Gus sai.)
+
+*Se o jogador passa direto, sem falar com ele.* Zaqueu (de longe, para outra pessoa): "...fora de sintonia, tô falando! Pega voz de fantasma! Minha mãe ouviu!"
+
+*Na volta, depois dos Dutos, se o jogador quiser contar.* Gus: "Sua mãe tava certa. Meio certa."
+
+(O Zaqueu não diz nada. Puxa um caixote para o lado dele.)
+
+Zaqueu: "Sente aí."
+
+*Se o Gus tinha rido.* Zaqueu (liga o radinho, baixinho, e não olha para ele): "Pode mexer no botão. Devagar, que ele é velho."
+
+(O chiado continua depois que o Gus sai.)
+
 ---
 
 ## 9. O labirinto dos Ferrovelhos
 
-**Status:** roteiro aprovado em 01/01/2027, 19:25; falas: a aprovar.
+**Status:** roteiro aprovado em 01/01/2027, 19:25. **Falas:** aprovadas em 01/01/2027, 19:54.
 
 - **O que é:** a dungeon 14 (`mundo-topologia.md`, §4). É um lugar sem conceito escrito, e não uma conversa. Este é só o roteiro da chegada e da saída. Ímãs e guindastes já estão decididos.
 - **Onde e quando:** Ferrovelhos, aberta no Ato 2, por exploração. Não tem área secreta.
+- **Cenário:** a porta verde precisa existir no cenário, como a Loiva diz nas falas (resposta de 01/01/2027, 19:54).
 - **Quem está:** Gus, quem anda com ele e a operadora de guindaste Loiva, adulta, de sotaque gaúcho.
 - **Loiva quer** terminar o turno sem perder carga. **Esconde** que perdeu o caminho de saída também.
 - **Gus quer** entender por que o corredor de ontem não está mais lá.
 - **Batida 1:** o grupo entra por um corredor de carros empilhados. Um ímã passa por cima e leva uma parede embora (todos se abaixam). O caminho de volta mudou.
 - **Batida 2:** a operadora grita lá de cima que ali não se anda a pé. Intenção: assustar para proteger. Depois pergunta se eles viram a porta dela (coça a cabeça).
 - **Batida 3:** ela deixa o grupo usar um comando parado, com uma condição: tudo que sai de um lado faz falta no outro. É a ideia da área: todo ganho custa algo a alguém. Ela não explica como usar.
-- **Batida 4, a saída:** o grupo chega ao outro lado. A operadora desce e anda pelo caminho que eles abriram (bate no capacete, em agradecimento). Intenção: agradecer sem dizer que estava perdida. **Fala do Gus:** a aprovar, com o líder, se houver.
+- **Batida 4, a saída:** o grupo chega ao outro lado. A operadora desce e anda pelo caminho que eles abriram (bate no capacete, em agradecimento). Intenção: agradecer sem dizer que estava perdida. **Fala do Gus:** ver o bloco Falas.
 - **O jogador:** move paredes de sucata com ímã e guindaste até abrir o caminho.
 - **Fica sem dizer:** qualquer pista da solução. Nada liga o lugar ao Dante em voz alta.
 - **Como termina:** o ímã volta a passar, e o labirinto fica diferente de novo, atrás deles.
 - **Opcional?** Sim. Quem não a faz ouve a conversa 12 do grupo antes da última preparação, como já decidido.
 
+### Falas
+
+Aprovadas pelo líder em 01/01/2027. Transcrição fiel da versão aprovada; gesto entre parênteses, condição em itálico antes da linha (GW-44).
+
+(Um corredor de carros empilhados. Um ímã passa por cima e leva uma parede embora. Todos se abaixam.)
+
+Cauã (com as mãos na cabeça): "Mano! Levaram a parede!"
+
+Loiva (grita lá de cima, da cabine do guindaste): "Ô, gurizada! Ninguém anda a pé aqui, tchê! Querem virar lata?"
+
+Cauã (grita de volta): "A gente já ia embora! Só que a saída era ali!"
+
+Loiva (coça a cabeça por baixo do capacete): "Bah... e vocês não viram uma porta por aí? Uma verde?"
+
+Cauã (baixo, para o Gus): "Ela perdeu a porta?"
+
+Loiva: "Eu ouvi! Não perdi nada. Mudaram ela de lugar."
+
+Loiva (aponta um comando parado): "Viram aquele comando ali, sem ninguém? Podem usar. Só que tudo o que sai de um lado faz falta do outro. Depois não venham reclamar comigo!"
+
+*Se o jogador fala com ela de novo.* Loiva: "Não vou ensinar, guri, eu tô no meio do turno! E se acharem a porta, gritem!"
+
+*Na saída.* (O grupo chega ao outro lado. A Loiva desce e vem andando pelo caminho que eles abriram.)
+
+Loiva (olha para um lado, olha para o outro): "Ficou tri bom, esse caminho. Eu... eu ia passar por aqui mesmo."
+
+Gus: "Aquela ali é a sua porta?"
+
+Loiva (bate no capacete com os dedos): "Valeu, gurizada. Agora andem, que lá vem ele de novo."
+
+(O ímã passa. Atrás deles, o labirinto já é outro.)
+
+Cauã (olha para trás): "Alguém esqueceu alguma coisa lá dentro? Não? Ainda bem."
+
 ---
 
 ## 10. Os robôs "Mãos"
 
-**Status:** roteiro aprovado em 01/01/2027, 19:25; falas: a aprovar.
+**Status:** roteiro aprovado em 01/01/2027, 19:25. **Falas:** aprovadas em 01/01/2027, 19:54.
 
 - **O que já existe:** os oito passos do encontro com o Tusk, em `21-helion-tusk.md:148-156`. Este roteiro só dá corpo ao passo em que o robô salva alguém.
 - **Onde e quando:** linha de montagem da Montadora Confluência, na borda da Selve Profunda. Manhã cedo, Ato 2, fim da parte 1 da busca (CJX.09).
 - **Quem está:** o grupo, o Tusk, trabalhadores adultos e as "Mãos". Os moradores têm sotaque curitibano.
 - **Tusk quer** voltar ao trabalho. **Esconde** o cansaço e que a acusação do Cardoso doeu. **O grupo quer** saber se o Cardoso tem razão.
 - **Batida 1:** o grupo acha o Tusk dormindo no chão. Ele acorda sem saber onde está (procura a caneta atrás da orelha). Intenção: parecer acordado.
-- **Batida 2:** ele diz qual é a acusação antes que alguém a diga. Intenção: poupar o rodeio. (O Gus olha para as máquinas, e não para ele.) **Fala do Gus:** a aprovar, com o líder.
+- **Batida 2:** ele diz qual é a acusação antes que alguém a diga. Intenção: poupar o rodeio. (O Gus olha para as máquinas, e não para ele.) **Fala do Gus:** ver o bloco Falas.
 - **Batida 3:** uma corrente cede, e uma carga desce sobre um trabalhador. Uma Mão entra na frente e segura o peso. O homem sai andando, sem se ferir. Ninguém grita.
 - **Batida 4:** o trabalhador dá dois tapinhas na Mão, como num colega, e volta ao posto. É esse gesto que responde ao Cardoso, e não um discurso.
 - **Batida 5:** o Tusk corrige a acusação com fatos curtos (confere a corrente enquanto fala). Conta que também veio de Polis-Vermelha. Intenção: ser exato, e não ganhar a discussão.
@@ -365,11 +592,59 @@ Gus (bate na lona com os dedos): "Agora essa bolsa aguenta mais peso que eu."
 - **Quem manda a Mão agir:** ninguém; ela age sozinha.
 - **O trabalhador:** não tem nome; é só a função.
 
+### Falas
+
+Aprovadas pelo líder em 01/01/2027. Transcrição fiel da versão aprovada; gesto entre parênteses, condição em itálico antes da linha (GW-44).
+
+(Linha de montagem da Montadora Confluência, de manhã cedo. O Tusk dorme no chão. O grupo chega perto, e ele acorda.)
+
+Tusk (procura a caneta atrás da orelha): "Tô acordado. Já é o turno da manhã?"
+
+Tusk (acha a caneta na outra orelha): "Tava aqui."
+
+Tusk (levanta e olha para o grupo): "Vocês vieram por causa do Cardoso, né? Ele fala pra todo mundo que as Mãos roubam o sustento de quem trabalha."
+
+(O Gus olha para as máquinas, e não para ele.)
+
+Gus: "É. E elas roubam?"
+
+Tusk: "Olha, o que acontece é..."
+
+(Uma corrente estala e cede. Uma carga desce sobre um trabalhador. Uma Mão entra na frente e segura o peso. Ninguém mandou. O homem sai de baixo andando. Ninguém grita.)
+
+(O trabalhador dá dois tapinhas na Mão.)
+
+Trabalhador: "Valeu, piá."
+
+(Ele volta ao posto.)
+
+Tusk (já na corrente, passando elo por elo): "Foi esse aqui que abriu. Era pra eu ter trocado ontem."
+
+Tusk (sem parar de conferir): "Antes das Mãos, a gente era em cinquenta e cinco aqui. Agora é em oitenta e nove."
+
+Tusk: "Ele fala que eu mandei gente embora. Saiu um. Abriu uma padaria."
+
+Tusk (testa outro elo): "Eu vim de Polis-Vermelha também. Igual a ele."
+
+Voz (da outra ponta): "Tusk! Parou de novo!"
+
+Tusk (já indo): "Se perguntarem dessa corrente, falem que eu já vou..."
+
+(Ele some no meio da linha.)
+
+*Se o jogador fala com o trabalhador.* Trabalhador (sem parar de apertar um parafuso): "Susto? Levei, né. Mas ela tá sempre aqui do lado. Dá um passinho pra trás? Essa peça espirra óleo."
+
+*Se o jogador examina a Mão.* Texto: "A Mão voltou para o lugar e está parada. Tem um amassado novo."
+
+*Se o Dante está no grupo.* Trabalhador mais velho (tira a luva para cumprimentar): "Ô, piá, como você cresceu! Ainda traz sucata pra cá?"
+
+Dante (baixo): "Não. Faz tempo."
+
 ---
 
 ## 11. A Dona Marinalva e o espaguete
 
-**Status:** roteiro aprovado em 01/01/2027, 19:24; falas: a aprovar.
+**Status:** roteiro aprovado em 01/01/2027, 19:24. **Falas:** aprovadas em 01/01/2027, 19:56.
 
 - **Onde e quando:** barraca de peixe na Orla Recursiva, Ato 2, em exploração (TODO D176).
 - **Quem está:** Marinalva, com uns 60 anos e sotaque curitibano, o Gus e quem anda com ele.
@@ -378,7 +653,7 @@ Gus (bate na lona com os dedos): "Agora essa bolsa aguenta mais peso que eu."
 - **Batida 1:** ela chama o Gus de "meu filho", como faz com todos (descasca camarão sem olhar). Intenção: segurar o freguês.
 - **Batida 2:** ela conta a pescaria. Um freguês paga e sai no meio. Ela não se ofende, só descasca mais rápido.
 - **Batida 3:** o peixe fica maior do que na vez anterior (abre mais os braços, com um camarão em cada mão). Se o Cauã está ali, ele começa a fazer a conta do tamanho. Intenção dela: ver quem fica.
-- **Batida 4, a escolha:** ouvir até o fim ou sair. Quem sai pode voltar, e o peixe estará maior. **Fala do Gus:** a aprovar, com o líder.
+- **Batida 4, a escolha:** ouvir até o fim ou sair. Quem sai pode voltar, e o peixe estará maior. **Fala do Gus:** ver o bloco Falas.
 - **Batida 5:** ela percebe que a história acabou e que ele ainda está lá (para de descascar pela primeira vez). Resolve ensinar o espaguete com camarão. Intenção: agradecer com o que tem.
 - **Batida 6:** ela dita, e ele anota no caderno da mãe. A receita é a ditada pelo líder, sem trocar nada. Ela confere a página de longe e corrige só o alho. **Receita:** a grafia corrigida está em `docs/design/mecanicas/comidas-ingredientes-craft.md`, §5.5.1h.
 - **O jogador:** ouve, sai ou volta. Aprende a receita no fim.
@@ -387,17 +662,73 @@ Gus (bate na lona com os dedos): "Agora essa bolsa aguenta mais peso que eu."
 - **Como termina:** outro freguês chega, e ela recomeça. O peixe cresceu de novo.
 - **Opcional?** Sim.
 
+### Falas
+
+Aprovadas pelo líder em 01/01/2027. Transcrição fiel da versão aprovada; gesto entre parênteses, condição em itálico antes da linha (GW-44).
+
+(Barraca de peixe, na Orla Recursiva. Ela descasca camarão sem olhar.)
+
+Marinalva: "Ô, meu filho, chegue aqui! Esse peixe não morde mais."
+
+(O Gus aponta um peixe.)
+
+Marinalva: "Já te vendo, já te vendo. Mas antes eu preciso contar do dia que eu saí pra pescar sozinha."
+
+Marinalva: "Era cedo, um frio de doer. Joguei a linha e nada. Comi meu pão com vina, e nada. Aí o barco andou."
+
+(Um freguês deixa o dinheiro no balcão e sai no meio.)
+
+Marinalva (para o freguês, descascando mais rápido): "Obrigada, meu filho! Então. O barco andou. Pra trás!"
+
+Marinalva (abre os braços, com um camarão em cada mão): "E quando o bicho subiu, era assim, ó."
+
+Marinalva (abre mais): "Não, minto. Assim."
+
+*Se o Cauã está com o Gus.* Cauã (medindo no ar com os dedos): "Calma, dona. Então ele era maior que o barco?"
+
+Marinalva: "Pois é! Imagine o trabalho que me deu!"
+
+*O jogador escolhe: ficar ou sair.*
+
+*Se fica.* Gus: "Ele puxava mais que a senhora?"
+
+Marinalva: "E a gente ficou nessa até clarear. Eu puxava, ele puxava. Uma hora ele cansou. Ou fui eu, nem sei mais."
+
+Marinalva: "No fim eu soltei. Não ia caber na panela."
+
+(Silêncio. Ela para de descascar pela primeira vez e olha para ele.)
+
+Marinalva: "Acabou, meu filho. E você ainda tá aí."
+
+Marinalva (limpa a mão no pano): "Tem onde escrever? Então escreva, que eu vou te ensinar meu espaguete com camarão."
+
+(O Gus abre o caderno da mãe.)
+
+Marinalva (dita): "Espaguete passado no alho refogado na manteiga e azeite, com camarões sem casca nem cabeça, servido com queijo parmesão ralado, um raminho de manjericão, orégano, pimenta preta moída na hora e um fio de azeite."
+
+Marinalva (olha a página de longe): "O alho, ali. Você escreveu 'frito'. É refogado."
+
+(Outro freguês chega.)
+
+Marinalva (já com o camarão na mão): "Ô, meu filho, chegue! Eu já contei do dia que eu saí pra pescar?"
+
+(Ela abre os braços. O peixe cresceu de novo.)
+
+*Se o Gus sai no meio.* Marinalva (sem parar de descascar): "Vá, meu filho, vá. Depois eu conto o resto."
+
+*Se ele volta.* Marinalva (abre os braços até onde dá): "Voltou! Então, o bicho era assim, ó. Não dá nem pra mostrar direito, me falta braço."
+
 ---
 
 ## 12. O reencontro com o Faraday
 
-**Status:** roteiro aprovado em 01/01/2027, 19:24; falas: a aprovar.
+**Status:** roteiro aprovado em 01/01/2027, 19:24. **Falas:** aprovadas em 01/01/2027, 19:56 e 19:57 (o gesto do eco, decidido às 19:38).
 
 - **Onde e quando:** câmara do Faraday, no fim da primeira dungeon, nos Dutos. Ato 2, depois de o rádio ligar (CJ2.00a).
 - **Quem está:** Gus, Faraday (como eco) e quem anda com o Gus.
 - **Faraday quer** saber se a carta está sendo bem usada. **Esconde** que se alegra com a visita; só as perguntas mostram.
 - **Gus quer** responder, enfim. Da outra vez ele só ouvia.
-- **Batida 1:** o Gus aperta o botão do rádio e fala. O chiado para. Há um silêncio do outro lado. **Fala do Gus:** a aprovar, com o líder.
+- **Batida 1:** o Gus aperta o botão do rádio e fala. O chiado para. Há um silêncio do outro lado. **Fala do Gus:** ver o bloco Falas.
 - **Batida 2:** o Faraday aparece, pela primeira e única vez (ajeita uma vela da mesa). Intenção: confirmar que agora ouve. Ele não faz festa.
 - **Batida 3:** ele pede para ver a carta. Confere a carta na mão do Gus, sem pegar nem encostar, como aparelho que voltou à oficina (olha a borda, procura desgaste). Pergunta onde falhou. Intenção: aprender com o uso.
 - **Batida 4:** ele conta em palavras simples o que fez na vida, pelo método, sem se elogiar. Diz o custo de toda proteção. É a lição que as outras cartas dão na entrega.
@@ -408,18 +739,68 @@ Gus (bate na lona com os dedos): "Agora essa bolsa aguenta mais peso que eu."
 - **Como termina:** a figura se apaga. As velas continuam acesas.
 - **Opcional?** A visita é opcional. Vale como primeiro contato do rádio ou depois de outro Mestre: muda só a surpresa do grupo na batida 2.
 
+### Falas
+
+Aprovadas pelo líder em 01/01/2027. Transcrição fiel da versão aprovada; gesto entre parênteses, condição em itálico antes da linha (GW-44).
+
+(Câmara do Faraday, nos Dutos. Há velas na mesa. O rádio chia. O Gus aperta o botão.)
+
+Gus: "Eu ouvi tudo, da outra vez. Só não dava pra responder."
+
+(O Gus solta o botão. O chiado para. Silêncio.)
+
+(O Faraday aparece do outro lado da mesa. Vê uma vela torta e faz o gesto de ajeitar. A vela continua torta.)
+
+Faraday: "Agora eu ouvi você. Ouvi muito bem."
+
+*Se é o primeiro Mestre que o grupo vê.* Cauã (olha a figura, olha o Gus, cochicha): "Era isso, mano? Naquele dia que você ficou parado aqui?"
+
+*Se o grupo já viu outro.* Cauã (cochicha): "Mais um. Foi esse que você ouviu aqui, naquele dia?"
+
+Faraday: "Você trouxe a carta? Me mostre, por favor."
+
+(O Gus estende a carta. O Faraday se inclina sobre ela, sem encostar, e gira os dedos no ar. O Gus entende e vira a carta. O Faraday olha a borda, procurando desgaste.)
+
+Faraday: "A borda já está gasta. Então ela sai do bolso. Muito bem!"
+
+Faraday: "E onde foi que ela falhou?"
+
+(O Gus mostra a bateria do Tavus-Drive, quase no fim.)
+
+Faraday: "Pois é. Isso eu também não consegui resolver."
+
+Faraday: "Eu comecei como aprendiz, numa oficina de conserto. Não sabia fazer as contas, então desenhava o que via e experimentava."
+
+Faraday: "Um dia forrei um quartinho com malha de cobre. Liguei a força por fora e entrei, com um medidor na mão. Lá dentro, o ponteiro não se mexeu."
+
+Faraday: "Achei que o medidor estava quebrado. Saí, conferi, entrei de novo."
+
+Faraday (olha a vela): "Pra proteger uma coisa, a gente sempre gasta outra. Ali foi o cobre de muitos consertos. Com a carta, é a sua bateria."
+
+(Ele fecha a própria mão no ar, devagar, acima da mão do Gus. Não encosta. O Gus sente um formigamento, e a mão dele fecha sozinha em volta da carta.)
+
+Faraday: "Continue usando. Guardada na gaveta, ela não serve pra nada."
+
+(A figura se apaga. As velas continuam acesas.)
+
+*Se o jogador examina a mesa, antes ou depois.* Texto, na cadeira: "Uma cadeira vazia, virada para a mesa."
+
+Texto, no envelope: "Um envelope fechado. Não dá para ler o nome."
+
+*Depois do encontro com o Maxwell, vale a cena do convite, já aprovada.*
+
 ---
 
 ## 13. O Dia do Tomo (festa de data fixa)
 
-**Status:** roteiro aprovado em 01/01/2027, 18:16; falas: a aprovar.
+**Status:** roteiro aprovado em 01/01/2027, 18:16. **Falas:** aprovadas em 01/01/2027, 19:57.
 
 - **Onde e quando:** Praça da Compilação, 13 de março, CJX.10. No mesmo dia, o Cardoso discursa ali (CJX.09).
 - **Versões:** a curta acaba na batida 3. A completa vai até a batida 4, com a Linda.
 - **Quem está:** Gus, técnicos do bairro, aposentados que jogam dominó e, na completa, a Linda.
 - **A praça quer** resolver os problemas do ano. **Gus quer** resposta para um e **esconde** que acha o dele bobo.
 - **Batida 1:** bancadas por toda a praça, café-de-neurônio e biscoito-de-loop. Uma técnica pede o problema dele antes do nome (empurra o prato de biscoito). Intenção: fazer o menino se sentir de casa.
-- **Batida 2:** o Gus mostra o problema. Dois técnicos discordam entre si e esquecem dele (um tira o lápis da mão do outro). **Fala do Gus:** a aprovar, com o líder.
+- **Batida 2:** o Gus mostra o problema. Dois técnicos discordam entre si e esquecem dele (um tira o lápis da mão do outro). **Fala do Gus:** ver o bloco Falas.
 - **Batida 3:** a praça elege a pergunta mais boba do ano. A pessoa premiada recebe o Selo da Pergunta Pequena com orgulho.
 - **Batida 4, só na completa:** a Linda leva o Gus para o lado, onde voluntários consertam de graça os terminais de quem não pode pagar. Os dois ajudam em um. Intenção: mostrar por que a festa importa.
 - **O jogador:** escolhe que problema levar. Conforme a resposta, ganha um token raro.
@@ -427,11 +808,63 @@ Gus (bate na lona com os dedos): "Agora essa bolsa aguenta mais peso que eu."
 - **Como termina:** o dominó continua, e o bule volta a encher.
 - **Opcional?** Aparece pela data; levar o problema é opcional.
 
+### Falas
+
+Aprovadas pelo líder em 01/01/2027. Transcrição fiel da versão aprovada; gesto entre parênteses, condição em itálico antes da linha (GW-44).
+
+(Praça da Compilação, 13 de março. Bancadas por toda parte, dominó, bule de café-de-neurônio.)
+
+Técnica (empurra o prato de biscoito-de-loop): "Oi, menino! Pegue um biscoito. Qual é o problema?"
+
+(O Gus abre a boca.)
+
+Técnica: "O nome você diz depois. Primeiro o problema, viu?"
+
+(O Gus mostra o problema.)
+
+Técnico (pega o lápis): "Oxe, isso é fácil. Começa por aqui, ó."
+
+Outro técnico (tira o lápis da mão dele): "Por aí, não! Por aí trava. Me dê aqui."
+
+Técnico: "Trava não."
+
+Outro técnico: "Trava, sim! Comigo travou!"
+
+(Os dois viram de costas para o Gus, com a folha no meio.)
+
+Gus: "Gente, eu só preciso de um jeito. Qualquer um."
+
+Técnica (sobe num banco): "Gente, gente! Quem trouxe a pergunta mais boba do ano?"
+
+Senhor do dominó (levanta a mão, ainda com uma pedra nela): "Fui eu! Dois dias pra descobrir por que meu terminal não ligava. Tava fora da tomada!"
+
+(A praça inteira bate palma.)
+
+Técnica (prende a medalha de latão na camisa dele): "Selo da Pergunta Pequena! O senhor mereceu, viu?"
+
+Senhor do dominó (mostra a medalha para a mesa): "Agora ninguém joga antes de olhar pra ela, não."
+
+*Versão curta: acaba aqui.* (O dominó continua, e o bule volta a encher.)
+
+*Versão completa, só se a Linda já entrou.*
+
+Linda (puxa o Gus pela manga): "Vem cá. Ali tem menos barulho."
+
+Linda (mostra uma fila de bancadas): "Conserto de graça. Pra quem não pode pagar. Eu venho desde pequena."
+
+Linda (encosta o ouvido num terminal): "Tem coisa solta aí dentro. Segure a tampa."
+
+(Os dois abrem o terminal. Ele liga.)
+
+Dona do terminal (com a mão na boca): "Oxente, voltou! E eu já tinha até me despedido dele!"
+
+(O dominó continua, e o bule volta a encher.)
+
 ---
 
 ## 14. A Vigília Neo-Sylvania
 
-**Status:** roteiro aprovado em 01/01/2027, 18:03; falas: a aprovar.
+**Status:** roteiro aprovado em 01/01/2027, 18:03. **Falas:** aprovadas em 01/01/2027, 19:57.
 
 - **Onde e quando:** Catedrais, noite de 21 de março, CJX.11.
 - **Versões:** a curta sai depois da batida 3. A completa inclui a batida 4, com o Bento.
@@ -447,11 +880,35 @@ Gus (bate na lona com os dedos): "Agora essa bolsa aguenta mais peso que eu."
 - **Como termina:** o canto começa (som de instrumento, sem voz), e a cena fecha antes do fim dele.
 - **Opcional?** Aparece pela data.
 
+### Falas
+
+Aprovadas pelo líder em 01/01/2027. Transcrição fiel da versão aprovada; gesto entre parênteses, condição em itálico antes da linha (GW-44).
+
+(Catedrais, noite de 21 de março. Uma porteira entrega ao Gus um pedaço de pão-de-engrenagem e leva o dedo à boca.)
+
+Texto, no pão: "Pão-de-engrenagem. Ainda está quente."
+
+(Doze mestres acendem doze lamparinas, uma por vez. Só se ouvem os cronômetros.)
+
+(O mestre mais velho recita os nomes antigos. Eles aparecem na tela, um a um, cada um com um toque de sino. Um adulto do lado do Gus acompanha, baixinho, e trava.)
+
+Criança (baixinho, para o adulto): "Silvanus."
+
+(O adulto sorri e continua.)
+
+*Versão curta: o jogador pode sair daqui em diante.*
+
+*Versão completa, só se o Bento já entrou.*
+
+(O Bento acompanha os nomes sem voz. Depois do último, todos levantam a cabeça. Ele demora mais um pouco. O Gus percebe e não pergunta.)
+
+(O canto começa, só de instrumento. A cena fecha antes do fim dele.)
+
 ---
 
 ## 15. O Dia das Sementes
 
-**Status:** roteiro aprovado em 01/01/2027, 18:04; falas: a aprovar.
+**Status:** roteiro aprovado em 01/01/2027, 18:04. **Falas:** aprovadas em 01/01/2027, 19:59.
 
 - **Onde e quando:** Pelicano Branco, pôr do sol de 22 de junho, CJX.12.
 - **Versões:** a curta acaba na batida 3. A completa inclui a batida 4, com a Jaci.
@@ -461,8 +918,52 @@ Gus (bate na lona com os dedos): "Agora essa bolsa aguenta mais peso que eu."
 - **Batida 1:** a Mariana escolhe as sementes, uma por bebê nascido no ano. A décima terceira fica no cesto (ela cobre com o pano). Ninguém pergunta.
 - **Batida 2:** as crianças plantam, e os velhos mostram com a mão. Um velho corrige o buraco do Gus, fundo demais (mede com o dedo). Intenção: ensinar sem falar.
 - **Batida 3:** todos tomam a sopa-de-7-raízes da mesma panela.
-- **Batida 4, só na completa:** a Jaci e a Mariana plantam uma semente juntas, afastadas do resto. É em nome da Lia, e só quem conhece a história percebe. O Gus segura a lamparina. **Fala do Gus:** a aprovar, com o líder, ou silêncio.
+- **Batida 4, só na completa:** a Jaci e a Mariana plantam uma semente juntas, afastadas do resto. É em nome da Lia, e só quem conhece a história percebe. O Gus segura a lamparina. **Fala do Gus:** ver o bloco Falas.
 - **O jogador:** planta uma semente. Quem participa do plantio ganha o Cristal-de-Colheita.
 - **Fica sem dizer:** a décima terceira, e de quem é a semente da batida 4.
 - **Como termina:** as mães dos bebês se sentam ao lado dos canteiros para passar a noite. A mata em volta fica quieta e brilha mais.
 - **Opcional?** Aparece pela data; plantar é opcional.
+
+### Falas
+
+Aprovadas pelo líder em 01/01/2027. Transcrição fiel da versão aprovada; gesto entre parênteses, condição em itálico antes da linha (GW-44).
+
+(Pelicano Branco, pôr do sol de 22 de junho. A Mariana está com um cesto no colo. As crianças fazem fila.)
+
+Mariana (põe uma semente na mão de uma criança): "Essa é do seu irmãozinho. Mecê segura bem, que ela é miúda."
+
+Mariana (para a seguinte): "E essa é da menina que nasceu na chuva."
+
+(Sobra uma no cesto. Ela cobre com o pano. Ninguém pergunta.)
+
+Mariana (levanta devagar): "Agora vão, que o sol não espera."
+
+(As crianças plantam. O Gus cava o buraco dele. Um velho chega, mede com o dedo, balança a cabeça e põe um pouco da terra de volta.)
+
+Criança (espia o buraco do Gus): "Mecê fez foi um poço!"
+
+(O Gus planta a semente.)
+
+(Todos se juntam em volta de uma panela só.)
+
+Moradora (com a concha na mão): "Boa raiz! Cadê a cuia? Mecê come beterraba?"
+
+Criança (mostra a língua roxa): "Eu como!"
+
+*Versão curta: acaba aqui.* (As mães dos bebês se sentam ao lado dos canteiros, para passar a noite. A mata fica quieta e brilha mais.)
+
+*Versão completa, só se a Jaci já entrou.*
+
+(A Mariana se afasta do resto. A Jaci vai atrás, com uma semente na mão. O Gus segura a lamparina.)
+
+Mariana (ajoelha com dificuldade): "Aqui tá bom. A terra é fofa."
+
+Jaci (para o Gus, sem olhar): "Mais pra baixo um pouquinho, a luz. Isso."
+
+(O Gus segura a lamparina firme e olha para o outro lado.)
+
+(As duas cobrem a semente juntas.)
+
+Jaci (com a mão na terra, baixinho): "Boa raiz."
+
+(As mães dos bebês se sentam ao lado dos canteiros, para passar a noite. A mata fica quieta e brilha mais.)
