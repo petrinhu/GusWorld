@@ -6886,3 +6886,16 @@ Entre aspas, a resposta do líder, como está no rascunho de respostas de 01/01/
 - **18:00, exemplos:** "O tom é esse (Recomendado)". Os exemplos aprovados são de cena cifrada: detalhe na área cifrada.
 - **18:00, figuras de fala séria:** "Só tirar o jeito lusitano (Recomendado)". Aplicado em `docs/narrative/guia-dialogos.md` (§13.8).
 - **18:00, aprovação das antigas:** "Só as que mudam de verdade (Recomendado)". Aplicado em `docs/narrative/guia-dialogos.md` (§13.8).
+
+
+## 2027-01-01, 17:51 a 18:49, falas das onze cenas curtas
+
+Entre aspas, as respostas abertas, verbatim, com a hora. As falas das cenas cifradas ficam na área cifrada; aqui só a hora e "detalhe na área cifrada". Os textos estão em `docs/narrative/roteiros-das-cenas-curtas.md` (cenas abertas) e em `docs/_secret/roteiros-das-cenas-curtas.md` (cenas cifradas).
+
+- **Cenas cifradas (1 a 4, 8, 10 e 11), 17:51 a 18:49:** falas aprovadas; detalhe na área cifrada.
+- **18:26, cena 5 (mural do Bastiat):** "Aprovo (Recomendado)" (inclui preço, dia e cola, e o pedaço na gaveta do guri). Fala do Gus, com o dedo na letra: "Essa perna aqui é do A. Ela vai pra baixo." (Recomendado).
+- **18:26, cena 6 (partida do Cardoso):** "Aprovo (Recomendado)" (inclui os pombos). Troca aprovada na fala 6.1: "Ô, meninos, cheguem pra cá! O ponto é novo, mas o café é o mesmo. Três créditos!"
+- **18:46, cena 6, fala do Gus:** "Ele deixou o caixote aí." (Recomendado).
+- **18:46, cena 7 (convite do Faraday):** "Aprovo (Recomendado)", com o texto do convite. Fala do Gus, em voz baixa: "Maxwell." (Recomendado).
+- **18:46, cena 9 (costuras da Inácia):** "Aprovo (Recomendado)" nas duas costuras. Fala do Gus na costura 1: "Ainda não achei o fundo." (Recomendado). Troca aprovada na fala 9.13: "E eu preciso de um chassi de toca-discos. Tá lá no pátio do Distrito 4. Apex-Data, 1147. A FIR vai limpar aquilo tudo hoje de noite."
+- **18:48, cena 9, fala do Gus na costura 2:** "Agora essa bolsa aguenta mais peso que eu." (Recomendado).

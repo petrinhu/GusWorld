@@ -3,7 +3,7 @@
 Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para nada ficar sem lógica. Pedido do líder em 25/12/2026, 20:27 (verbatim): "sim e aponte pra ela pra nao esquecer". A ordem dele que vale para tudo aqui: "tudo entra na linha do tempo do jogo e temos de discutir momento e local, nao pode ficar nada de fora e sem lógica na historia".
 
 - **Revisão de 01/01/2027, 17:18 a 17:41 (roteiros das cenas curtas):** as cenas abertas ganham roteiro em `docs/narrative/roteiros-das-cenas-curtas.md` (MI-76, MI-81 e MI-87); a praça do mural fica nos Ferrovelhos, e não no vilarejo-fronteira (MI-81). MI-76, MI-81 e MI-87 passam de falta momento a fechado, porque já têm momento e roteiro; as falas são texto (GW-43) e não mudam o estado.
-- **Revisão de 01/01/2027, à tarde, depois das respostas de 16:17 a 17:18 (correção e fechamento):** a MI-79 passa de contradição a fechado: as duas lacunas da pista de 19:39 são o ano do mapa e o ano presente, e a resposta de 16:32 preenche as duas (-55 e 0), como na própria fala: "mas este mapa é do ano -55 e estamos no ano 0". A MI-56 deixa de dizer o conteúdo da resposta e passa a dizer só "parte respondida em 01/01/2027; detalhe na área cifrada", porque este arquivo é público (GW-42). Contagem por comando sobre a coluna Estado: 34 fechado (33 linhas "fechado", contando a MI-79, mais a linha "fechado (26/12 08:35 e 30/12/2026)"), 1 respondido (MI-104), 55 falta momento, 16 falta resposta e 2 contradição (MI-25 e MI-60), soma 108. O número anterior de fechado, 33, não contava a MI-79.
+- **Revisão de 01/01/2027, à tarde, depois das respostas de 16:17 a 17:18 (correção e fechamento):** a MI-79 passa de contradição a fechado: as duas lacunas da pista de 19:39 são o ano do mapa e o ano presente, e a resposta de 16:32 preenche as duas (-55 e 0), como na própria fala: "mas este mapa é do ano -55 e estamos no ano 0". A MI-56 deixa de dizer o conteúdo da resposta e passa a dizer só "parte respondida em 01/01/2027; detalhe na área cifrada", porque este arquivo é público (GW-42). A contagem atual está na seção Contagem, no fim do arquivo.
 - **Revisão de 01/01/2027 (respostas do líder de 01/01/2027, 16:17 a 16:57):** as respostas abertas entram com data, hora e o texto da opção, verbatim: MI-43 (16:22, "Confirmo, a floresta cresceu (Recomendado)"); MI-76 (16:25, "Para o Maxwell (Recomendado)"); MI-81 (16:25, "Um morador, pela recompensa (Recomendado)"); MI-87 (16:30, "Vai embora para outra cidade"); MI-79 (16:32, "Ano -55 (Recomendado)"); MI-58 e MI-60 (16:53, "Dante vê a da mãe, Gus a da mãe (Recomendado)"); MI-34 (16:53, "75%, igual ao Ouro (Recomendado)"). As respostas da área cifrada (GW-42) entram só como "respondido em 01/01/2027; detalhe na área cifrada", sem conteúdo: MI-07, MI-13, MI-30, MI-31, MI-35, MI-49, MI-53, MI-55, MI-56, MI-66, MI-83, MI-86 e MI-91. Estados: MI-43, MI-76, MI-81, MI-87, MI-07, MI-30, MI-31, MI-35, MI-49, MI-53 e MI-55 passam para "falta momento", porque a resposta existe e não tem lugar nem gatilho no jogo, e a fala ou a cena pede roteiro (GW-43). MI-13 e MI-66 passam para "fechado", porque o lugar já está na linha. MI-58 e MI-34 passam para "fechado". MI-79 passa para "contradição": o mapa do ano -55 contradiz os dois anos da pista de 19:39; não resolvido (GW-13). MI-60 passa a "fechado" em 01/01/2027, 17:42 (ver a revisão seguinte). MI-83 passa para "falta momento", porque o texto do cartão está aprovado na área cifrada e falta o momento em que ele aparece (GW-41). MI-56, MI-86 e MI-91 seguem "falta resposta", porque a resposta cobre só parte da linha. Fonte: as respostas de 01/01/2027 de `~/gusworld-rascunhos/gusworld-respostas-revisao-ciclo.md`, linhas 369 a 399; a área cifrada foi lida, e nada dela foi copiado.
 - **Revisão de 31/12/2026 (respostas já dadas que ainda apareciam como "falta resposta"):** MI-06, MI-08, MI-100 e MI-102 passam para "falta momento", porque a resposta existe na área cifrada e falta o lugar no jogo (MI-06 espera CJ-AB31; MI-08 espera o lugar do objeto; MI-100 e MI-102 esperam o texto dos livros 45 e 43). MI-31 segue "falta resposta", porque não há resposta para o destino do Bartolo Penkin. MI-49, MI-103, MI-105 e MI-107 seguem "falta resposta": a resposta não está na fonte.
 - **Revisão de 30/12/2026 (detalhes dos livros do primeiro andar):** pelas decisões do líder de 30/12/2026 sobre cada livro, a MI-37 ganha o motivo, que fica na parte cifrada, e o lugar, a página 156 do diário da Lia, e passa de "falta resposta" para "fechado"; e a MI-01, a MI-43, a MI-49, a MI-50 e a MI-90 ganham pista num livro da Biblioteca, com o mesmo estado.
@@ -297,7 +297,7 @@ O lugar já existe ou não depende de escolha: falta o texto, do líder ou de pr
 
 ## Momentos a propor
 
-As linhas em "falta momento" pedem lugar e gatilho. A proposta é levá-las ao líder em lote, por área, cada uma com o lugar, o gatilho e o nó do caminho do jogador: MI-02, 03, 07, 09, 14, 15, 19, 20, 21, 24, 26, 27, 29, 30, 31, 32, 33, 35, 36, 38, 43, 44, 45, 47, 49, 50, 51, 52, 53, 54, 55, 57, 61, 62, 63, 64, 71, 74, 76, 81, 83, 87, 90, 92, 93, 94, 95, 96, 97, 98 e 101. (MI-58 saiu, porque ficou fechada em 01/01/2027.) As da família do Gus (a 19 e as de 50 a 61) vão direto ao líder.
+As linhas em "falta momento" pedem lugar e gatilho. A proposta é levá-las ao líder em lote, por área, cada uma com o lugar, o gatilho e o nó do caminho do jogador: MI-02, 03, 06, 07, 08, 09, 14, 15, 19, 20, 21, 24, 26, 27, 29, 30, 31, 32, 33, 35, 36, 38, 43, 44, 45, 47, 49, 50, 51, 52, 53, 54, 55, 57, 61, 62, 63, 64, 71, 74, 83, 90, 92, 93, 94, 95, 96, 97, 98, 100, 101 e 102. (MI-58 saiu, porque ficou fechada em 01/01/2027.) As da família do Gus (a 19 e as de 50 a 61) vão direto ao líder.
 
 ## O que este levantamento não cobriu
 
@@ -309,15 +309,11 @@ As linhas em "falta momento" pedem lugar e gatilho. A proposta é levá-las ao l
 
 | Estado | Linhas |
 |---|---|
-| fechado | 34 |
+| fechado | 38 |
 | respondido (MI-104) | 1 |
-| falta momento | 55 |
+| falta momento | 52 |
 | falta resposta | 16 |
-| contradição | 2 |
+| contradição | 1 |
 | **Total** | **108** |
-
-Contagem refeita em 31/12/2026 pelas linhas da tabela (não pela leitura): a versão anterior dizia 36 em "falta resposta" e 40 em "falta momento", e a soma não fechava com a MI-104 contada à parte.
-
-Contagem refeita em 01/01/2027 pelas linhas da tabela (contagem por comando, sobre a coluna Estado): 33 fechado, 1 respondido (MI-104), 55 falta momento, 16 falta resposta e 3 contradição, com soma 108. Mudaram: MI-13, MI-34, MI-58 e MI-66 viraram fechado; MI-07, MI-30, MI-31, MI-35, MI-43, MI-49, MI-53, MI-55, MI-76, MI-81, MI-83 e MI-87 viraram falta momento; MI-79 virou contradição. As linhas que têm resposta só na área cifrada e ficaram com o estado antigo (MI-56, MI-86 e MI-91) estão marcadas no texto da linha.
 
 Contagem refeita em 01/01/2027, pela coluna Estado, por comando sobre as 108 linhas de MI: 38 fechado (um com data no campo, MI-11), 1 respondido (MI-104), 52 falta momento, 16 falta resposta e 1 contradição (MI-25), soma 108.
