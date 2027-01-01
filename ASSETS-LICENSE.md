@@ -43,6 +43,8 @@ Cobre:
 - Texto de sabor, descrição e qualquer prosa de carta
 - Textos in-game (diálogos, lore exibida no jogo, descrições, UI)
 
+**Exceção única (decidida pelo líder em 01/01/2027):** as gravações históricas de terceiros, listadas na área cifrada, seguem a licença de uso não comercial de cada titular, com crédito no fim do jogo; ficam fora do pacote lacrado e saem se o jogo for vendido (`GODS_LAWS.md`, GW-08).
+
 Parte destes assets nasce de ferramentas de IA generativa de terceiro (PixelLab, Tripo3D, Suno, Gemini/Grok); nesses casos, os direitos reservados acima valem na medida em que os Termos de Serviço daquela ferramenta cedem a titularidade do conteúdo gerado ao criador.
 
 O que o projeto anterior publicou sob a licença Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0), até 31/07/2026, continua sob essa licença para quem o recebeu, nos termos dela, porque ela não pode ser revogada; esta frase só reconhece essa oferta passada e não concede licença nova: todo asset novo, publicado depois dessa data, e toda versão nova de um asset antigo ficam sob os direitos reservados acima.

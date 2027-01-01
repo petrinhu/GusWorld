@@ -132,6 +132,16 @@ path = ["docs/_secret/**", "docs/narrative/deep/stinger/**"]
 SPDX-FileCopyrightText = "2026 Petrus Alves da Silva Costa"
 SPDX-License-Identifier = "LicenseRef-GusWorld-Assets-Reserved"
 
+# Gravações históricas de terceiros (detalhe na área cifrada), em
+# docs/_secret/gravacoes/ (GODS_LAWS.md GW-08, exceção única, emenda de
+# 01/01/2027). Não são asset reservado do titular: seguem a licença de uso
+# não comercial de cada titular, com crédito no fim do jogo. Vem DEPOIS de
+# docs/_secret/** para vencer (última que casa vence, REUSE Spec 3.3).
+[[annotations]]
+path = "docs/_secret/gravacoes/*.mp3"
+SPDX-FileCopyrightText = "Terceiros, listados na área cifrada"
+SPDX-License-Identifier = "LicenseRef-Terceiros-Nao-Comercial"
+
 # Obra criativa em docs/ (decisao do lider, 22/08/2026; GODS_LAWS.md
 # GW-08): lore, narrativa, fichas de personagem e worldbuilding sao a
 # obra, nao documentacao de projeto. Inclui a antologia em

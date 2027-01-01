@@ -1,0 +1,13 @@
+LicenseRef-Terceiros-Nao-Comercial
+
+Gravações históricas de terceiros (detalhe na área cifrada).
+
+Estes arquivos não são asset reservado do GusWorld e não estão sob a
+AGPL-3.0-or-later. Os titulares das gravações as publicaram sob licença de
+uso não comercial; o uso no jogo segue essa licença.
+
+O crédito aparece no fim do jogo, com a fonte e a licença. O endereço
+da licença do titular e o detalhe da fonte ficam na área cifrada do projeto.
+
+Os arquivos ficam fora do pacote lacrado do jogo e saem do jogo se ele for
+vendido (GODS_LAWS.md, GW-08, exceção única de 01/01/2027).

@@ -27,7 +27,7 @@ These decisions are the leader's and have their body in `GODS_LAWS.md`; take any
 - card progression through narrative progress and through crafting;
 - a long campaign by design, on the order of months of play, with no fixed number of hours (`C-15`, raised by Gus Dragon in issue 11 of the bus); the complete fence of what the game is **not** (14 cuts, `C-01` to `C-16`, without reusing `C-03` and `C-13`) is in GW-29;
 - five platforms in CI from the first commit (GW-09, GW-20), a five-layer spine `core/ → content/ → domain/ → app/ → present/` with a CI gate (GW-17), data in a sealed binary envelope and never in text (GW-18, GW-25), and the rule core in TDD before the `present/` layer (GW-06);
-- code under AGPL-3.0-or-later; assets and lore with all rights reserved to Petrus Alves da Silva Costa, with a carve-out for trademark and non-commercial fan content (GW-08);
+- code under AGPL-3.0-or-later; assets and lore with all rights reserved to Petrus Alves da Silva Costa, with a carve-out for trademark and non-commercial fan content (GW-08); one exception, decided by the leader on 2027-01-01: the historical recordings listed in the encrypted area are third-party works under their own non-commercial licence, with credit at the end of the game, and they stay outside the sealed package (GW-08);
 - the **largest** bigtech size tier: the 12-phase pipeline with the whole C-level constellation available, calling the C-level whose subject appears and, in doubt, calling it (GW-10).
 
 ## Document authority

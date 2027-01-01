@@ -11,6 +11,8 @@ Este arquivo lista as dependências de terceiros do GusWorld e suas licenças.
 | Kenney "Sci-Fi Sounds", "Digital Audio" e "Interface Sounds" (3 SFX em `assets/sfx/`: `hit_digital_provisorio.wav`, `hit_digital_alt_provisorio.wav`, `ui_confirm_provisorio.wav`) | CC0 1.0 (domínio público) | Kenney Vleugels (kenney.nl) | https://kenney.nl/assets/sci-fi-sounds |
 | "Pondering the Cosmos" (`assets/music/cidade_tema_provisorio.mp3`) | CC0 1.0 (domínio público) | Ruskerdax (OpenGameArt.org) | https://opengameart.org/content/pondering-the-cosmos |
 
+Gravações históricas de terceiros (detalhe na área cifrada) entram no jogo sob a licença de uso não comercial de cada titular, com crédito no fim do jogo; é a única exceção à regra de direitos reservados da GW-08 (`GODS_LAWS.md`, emenda de 01/01/2027), e ficam fora do pacote lacrado.
+
 O GusWorld assenta sobre o framework GlintFx (ver `GODS_LAWS.md`, Lei Zero). O executável final do GusWorld, ao linkar com o GlintFx, é obra combinada sob os termos da AGPL-3.0 (ver `GODS_LAWS.md` GW-08 e `ASSETS-LICENSE.md`).
 
 ## Nota sobre a fonte

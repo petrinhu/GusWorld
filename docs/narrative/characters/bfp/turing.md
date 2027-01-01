@@ -135,7 +135,7 @@ A diferença é o comportamento menos a autoimagem: o sinal positivo quer dizer 
 
 ## Como isso aparece
 
-O perfil mede o Turing diante do fim, que é exatamente o que o Tavus-Eco dele guarda: "a descoberta, a voz, a lição", sem aprender nada depois e sem saber mais do que sabia (technomagik, seção Tavus-Eco). O canon não traz nenhuma fala dele entre aspas. A voz está toda por escrever, e o perfil é o que há.
+O perfil mede o Turing diante do fim, que é exatamente o que o Tavus-Eco dele guarda: "a descoberta, a voz, a lição", sem aprender nada com a party e sem saber mais do que sabia (technomagik, seção Tavus-Eco; a regra de 2027-01-01 abre a voz pelo rádio em momentos aprovados pelo líder). O canon não traz nenhuma fala dele entre aspas. A voz está toda por escrever, e o perfil é o que há.
 
 ### Na fala
 
