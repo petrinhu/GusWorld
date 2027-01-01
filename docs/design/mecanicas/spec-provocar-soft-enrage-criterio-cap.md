@@ -506,8 +506,9 @@ invariante a vigiar em toda carta nova de defesa.
   comentário que os previews espelhem a fórmula real. **Se o preview não enxergar o enrage, o
   jogo mente para o jogador na tela de mira**, e isso é pior que não ter enrage.
 - **Serialização:** o bônus é derivado de `round_index`, que já é estado da luta. Nada novo
-  precisa entrar no save (combate não persiste no meio). Registrar isso explicitamente evita
-  que alguém adicione campo por precaução.
+  precisa entrar no save: o estado da luta não é escrito em modo nenhum. No Hardcore, a luta
+  reabre refeita pelos comandos (`ADR-028`, ponto 5), e o `round_index` sai dessa repetição.
+  Registrar isso explicitamente evita que alguém adicione campo por precaução.
 
 ### 3.7. Telegrafar e log (não negociável)
 
@@ -1096,7 +1097,7 @@ Regra: exclusividade Provocar × Defender (nível de AÇÃO, memória de turno)
         passa pelo predicado. O harness chama produção, nunca reimplementa (o mesmo
         contrato que a paridade da mira já protege, §2.5).
 - Estado: flag turn-local no contexto de turno do ator. NÃO é StatusEffect, NÃO entra no
-  save (combate não persiste no meio), zera no fim do turno. A alternativa "bloquear por
+  save, nem no Hardcore, onde a luta reabre refeita pelos comandos (`ADR-028`, ponto 5); zera no fim do turno. A alternativa "bloquear por
   status" foi rejeitada: o Shield não rastreia origem (ação × carta), e as cartas têm de
   ficar isentas (E10).
 - Log diegético (regra "todo efeito loga"), na rejeição e no tooltip:

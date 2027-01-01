@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Status** | Proposed (decisão técnica do CTO de 23/12/2026, a ratificar pelo líder; `docs/decisoes-do-lider.md`, entrada "Save do perfil em seções seladas em separado"). Os pontos da revisão de segurança de 23/12/2026 vão junto na ratificação. |
-| **Data** | 2026-12-23 |
+| **Data** | 2026-12-23; emendado em 2027-01-01 (seção "Emenda de 01/01/2027", a ratificar pelo líder) |
 | **Decisor** | CTO (Caetano), com ratificação do líder pendente; redação do software-architect |
 | **Reversibilidade** | Hybrid. Two-way door até o primeiro save de jogador: reverter custa reescrever o §2.3 de `docs/design/mecanicas/modos-morte.md` e este ADR. One-way door depois: reverter pede um migrador de formato. |
 
@@ -71,7 +71,7 @@ chave.
 
 - **Cabeçalho do arquivo:** identifica o formato e a versão.
 - **Índice selado:** guarda a identidade do perfil e lista as seções, com o slot, o tipo, a geração
-  e a posição de cada uma. O perfil tem no máximo uma seção Hardcore.
+  e a posição de cada uma. O perfil tem no máximo uma seção Hardcore. Emendado em 01/01/2027: o índice também leva o registro do dia (ver a emenda).
 - **N seções**, uma por espaço de save. Cada seção é um envelope próprio, o envelope do item `E1`
   (magia, versão, tipo, nonce, dado e selo), com nonce e selo só dela. Cada seção começa num
   múltiplo de 4 KiB, contado do início do arquivo, e nenhum bloco de 4 KiB guarda bytes de duas
@@ -169,6 +169,8 @@ Hardcore continua presa à chave de máquina e à âncora depois dela.
   dele, e as outras seções dos backups ficam como estão.
 
 ### Hardcore
+
+Emendado em 01/01/2027: a seção Hardcore pode levar o bloco da luta (ver a emenda).
 
 - **Chave de máquina só na seção Hardcore.** O selo da seção Hardcore incorpora uma chave derivada
   da máquina, ainda por KDF (T2.2). O índice e as seções normais usam a chave comum do selo, que não
@@ -316,6 +318,11 @@ Hybrid. Two-way door até o primeiro save de jogador: hoje, reverter custa reesc
 `modos-morte.md` e este ADR. One-way door depois: reverter pede um migrador de formato, função pura
 de uma versão para a seguinte (`ADR-028`, ponto 7).
 
+## Emenda de 01/01/2027 (CTO, a ratificar pelo líder)
+
+- **Registro do dia, no índice selado.** Decisão do líder de 30/12/2026, verbatim: "fica no save e entra no calculo do hash". A forma técnica é do CTO, a ratificar: a data, o tempo jogado no dia, o limite, a liberação em curso e um número que sobe a cada mudança do limite ficam no índice selado, e toda gravação de seção leva uma cópia dele dentro do selo. Na carga, o jogo lê o índice, as seções e os três backups e fica com a data mais nova; nela, com o maior tempo; e, para o limite e a liberação, com o maior número de mudança. A regravação a cada minuto troca só o índice, pela escrita atômica, passa as seções byte a byte e não empurra a cadeia de backups. Pergunta em aberto: se "save" do líder é o arquivo do perfil ou o jogo salvo (`docs/design/mecanicas/trava-dos-pais.md` §13).
+- **Bloco da luta no Hardcore.** Decisão do líder de 01/01/2027, 16:41, verbatim: "Volta para a mesma luta (Recomendado)". A forma técnica é do CTO, a ratificar. Durante uma luta, o corpo da seção Hardcore leva, além do último save, o bloco da luta do `ADR-028`, ponto 5. Cada comando grava a seção pela ordem da gravação normal. O bloco sai na primeira gravação depois da luta. Seção normal com bloco da luta é recusada como dado inválido.
+
 ## Cross-refs
 
 - `ADR-007` (T1.1, T1.2 e T2.2, em vigor e sem edição).
@@ -350,4 +357,4 @@ de uma versão para a seguinte (`ADR-028`, ponto 7).
   Troca de um arquivo por outro no Windows, uma das cinco plataformas da escrita atômica. Citada na
   decisão do CTO.
 
-**Última revisão:** 23/12/2026: criação, pela decisão técnica do CTO de 23/12/2026 e pela revisão de segurança do mesmo dia, a ratificar pelo líder.
+**Última revisão:** 01/01/2027: emenda do registro do dia no índice selado e do bloco da luta no Hardcore, pela forma técnica do CTO, a ratificar pelo líder. **Revisão anterior:** 23/12/2026: criação, pela decisão técnica do CTO de 23/12/2026 e pela revisão de segurança do mesmo dia, a ratificar pelo líder.

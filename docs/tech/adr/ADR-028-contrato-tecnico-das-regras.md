@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Status** | Accepted (ratificado pelo líder em 23/12/2026, ponto a ponto, `docs/decisoes-do-lider.md`, entradas de 23/12/2026 das 11:00 às 11:04 e das 11:29; o ponto 5 na opção que guarda também dados de apoio no save; quais dados de apoio, e a comparação da luta pela lista de acontecimentos, nas entradas da revisão técnica de 23/12/2026 das 12:23 e das 12:28). Decisões técnicas do CTO de 07/12/2026 em `docs/decisoes-do-lider.md`, linhas 79 a 86 e 89 a 90 |
-| **Data** | 2026-12-22 (ratificação: 2026-12-23) |
+| **Data** | 2026-12-22 (ratificação: 2026-12-23); emendado em 2027-01-01 (seção "Emenda de 01/01/2027", a ratificar pelo líder) |
 | **Decisor** | Software-architect (redação), a partir das decisões técnicas do CTO (Caetano) de 07/12/2026; ratificado pelo líder em 23/12/2026 |
 | **Reversibilidade** | One-way door nos pontos de estado por valor, formato de id, enum e save, e saída das regras por eventos. Two-way door nas ferramentas de depuração e no orçamento de desempenho, que trocam sem mudar o contrato. |
 
@@ -59,7 +59,7 @@ apoio no save. Nenhum muda a regra de jogo; todos fixam como o código a impleme
    nunca lido pelas regras, e valores calculados das regras, jogados fora e recalculados sempre que
    a versão do jogo muda. A luta em andamento não entra, e são transitórios o estado inteiro
    do combate, a prévia de intenção e tudo de `present/`. Teste de fronteira: salvar, carregar e
-   salvar de novo dá os mesmos bytes.
+   salvar de novo dá os mesmos bytes. Emendado em 01/01/2027 (ver "Emenda de 01/01/2027" antes de "Cross-refs").
 6. **Três classes de falha.** (a) Comando inválido do jogador é situação de jogo: o estado fica
    inalterado e um evento de recusa tipado entra no replay. (b) Dado externo inválido volta como
    resultado com erro e nunca derruba o jogo. (c) Invariante interna violada falha na hora, com
@@ -77,7 +77,7 @@ apoio no save. Nenhum muda a regra de jogo; todos fixam como o código a impleme
    do executável do jogador. A luta, que nunca entra no save, se compara pela lista completa de
    acontecimentos (quem agiu, em que ordem, quanto de dano, que estado entrou) contra a lista
    esperada, guardada no próprio teste, igual nas nove combinações de sistema e compilador do CI;
-   esse teste de repetição nasce com a primeira regra que sorteia (decisão do líder de 23/12/2026).
+   esse teste de repetição nasce com a primeira regra que sorteia (decisão do líder de 23/12/2026). Emendado em 01/01/2027, ponto 8 (ver a emenda).
 9. **Orçamento de desempenho só com medição.** Nenhum número de quadros, entidades ou partículas
    antes de existir cena jogável para medir, com instrumento desde a primeira cena. Número medido
    entra na tabela de parâmetros, em Fibonacci; limite que restrinja conteúdo sobe ao líder. Valem
@@ -130,6 +130,13 @@ One-way door nos pontos 1, 3, 4, 5, 7 e 8, porque o formato do save e do catálo
 devolver estado viram contrato de todas as camadas de cima. Two-way door nos pontos 2, 9 e 10: a
 ferramenta de simulação, o orçamento e a ferramenta de depuração trocam sem mudar o contrato.
 
+## Emenda de 01/01/2027 (CTO, a ratificar pelo líder)
+
+Esta emenda trata a luta no Hardcore, que é gravada a cada turno (decisão do líder de 01/01/2027, 16:41, verbatim: "Volta para a mesma luta (Recomendado)"). A forma técnica é do CTO e fica a ratificar. O texto original dos pontos 5 e 8 fica acima, sem apagar; o que segue o substitui onde diz o mesmo.
+
+- **Ponto 5, exceção do Hardcore.** A luta em andamento não entra no save, e são transitórios o estado inteiro do combate, a prévia de intenção e tudo de `present/`. Exceção única, o Hardcore: a seção dele guarda um bloco da luta com o estado de quando ela começou, a semente, a versão das regras e a lista dos comandos já dados, e a carga refaz a luta por essa lista. O estado do combate em si não é escrito nem ali. Cada comando vai ao disco antes de o resultado aparecer na tela. Se a versão das regras mudou desde a gravação, a luta reabre do começo dela, com a mesma semente e os mesmos inimigos.
+- **Ponto 8.** Onde se lê "A luta, que nunca entra no save, se compara", leia-se "A luta, cujo estado não entra no save, se compara". O resto do ponto vale.
+
 ## Cross-refs
 
 - `ADR-017` (relógio de ação, emendado pelo alinhamento de 22/12/2026 com `combat.md` §3 e §4).
@@ -141,4 +148,4 @@ ferramenta de simulação, o orçamento e a ferramenta de depuração trocam sem
   11:04 e das 11:29 (ratificação).
 - `TODO.md`, item `D78`.
 
-**Última revisão:** 23/12/2026: os dados de apoio do ponto 5 e a comparação da luta do ponto 8, pelas decisões do líder na revisão técnica do CTO (pontos 12 e 5).
+**Última revisão:** 01/01/2027: emenda do Hardcore (bloco da luta no ponto 5, ponto 8), a ratificar pelo líder. **Revisão anterior:** 23/12/2026: os dados de apoio do ponto 5 e a comparação da luta do ponto 8, pelas decisões do líder na revisão técnica do CTO (pontos 12 e 5).

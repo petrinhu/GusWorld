@@ -488,7 +488,7 @@ Convenção: `frase de cast` = o texto técnico da tela de conjuração (registr
 - **Stats:** mantém **Def -6 / 4 turnos** (inalterado).
 - **APARTE DO GUS (canon aprovado, verbatim):**
 
-> "Tu tinha a pureza do Asmódico no core... e enfiou um executor Pythia em cima. Até Óxido é melhor que essa gambiarra. Estragou teu próprio projeto, Bento."
+> "Você tinha a pureza do Asmódico no core... e enfiou um executor Pythia em cima. Até Óxido é melhor que essa gambiarra. Estragou seu próprio projeto, Bento."
 
 **Nota de voz:** raríssimo e valioso. É o **único aparte em que o Gus DEFENDE o Asmódico** ("a pureza do Asmódico no core") e o **único em que ele elogia o Óxido**, mesmo que só como pau pra bater ("até Óxido é melhor"). Rima com o **A15** (*"esses cantinhos são MESMO seus, eu não saberia fazer"*), o aparte em que o Bento quase sorri. Aqui a implicância é **de engenheiro pra engenheiro**: ele não está zoando o Bento por usar Asmódico, está indignado porque o Bento **sujou** o Asmódico. Isso é respeito disfarçado de bronca, e é a relação Gus x Bento (`party.md`: "Modernidade vs tradição") no melhor momento dela. **Alvo:** Bento.
 
@@ -521,9 +521,9 @@ O jogador **espera** que o jab seja rápido. O Cauã **jura** que a Pythia dele 
 - **Frase de cast:** Pythia interpretada padrão (`> abrindo env... > parse: montando AST... > interpretando... > abstraindo... -> EVAL`). **Sem prompt de REPL, sem `>>>`, sem atalho**: o hook morreu e não deixa resíduo visual.
 - **APARTE DO GUS (canon aprovado, verbatim):**
 
-> "Isso aí que tu jura que é 'rápido, sólido e eficiente'? Tá esperando até agora. Em C-Arcane já tinha acabado, tomado banho e voltado."
+> "Isso aí que você jura que é 'rápido, sólido e eficiente'? Tá esperando até agora. Em C-Arcane já tinha acabado, tomado banho e voltado."
 
-**Nota de voz:** o *"tu jura"* é o detalhe que faz a frase. O Gus não está atacando a Pythia em abstrato, está cobrando **a propaganda que o Cauã faz dela**. É a distinção da régua dos apartes funcionando perfeitamente: **fato** (Python interpretado é lento, verdade) + **juízo** (que isso é vexame, opinião) + **queixa real** (a fama de lentidão do Python existe de verdade no mundo). *"Tomado banho e voltado"* é exagero cômico de criança de 11 anos, **não** é afirmação factual de tempo, então não viola a régua. **Alvo:** Cauã.
+**Nota de voz:** o *"você jura"* é o detalhe que faz a frase. O Gus não está atacando a Pythia em abstrato, está cobrando **a propaganda que o Cauã faz dela**. É a distinção da régua dos apartes funcionando perfeitamente: **fato** (Python interpretado é lento, verdade) + **juízo** (que isso é vexame, opinião) + **queixa real** (a fama de lentidão do Python existe de verdade no mundo). *"Tomado banho e voltado"* é exagero cômico de criança de 11 anos, **não** é afirmação factual de tempo, então não viola a régua. **Alvo:** Cauã.
 
 ---
 

@@ -102,7 +102,7 @@ Os três passam juntos, ou a fatia não está aceita.
 - Dado um jogo novo em Médio, quando o jogador vai do começo da fatia até a dupla vencer o primeiro combate e sair dos Dutos, então o jogo não fecha sozinho, não congela e não deixa o Gus num ponto de onde não se avança.
 - Dado que o Gus morreu no Médio, quando ele acorda, então o jogador consegue voltar aos Dutos e terminar a missão.
 - Dado que o jogador fechou o jogo no meio da luta, quando reabre, então volta ao último save feito antes dela, e o save não traz nada da luta.
-- Dado que o jogador salvou dentro dos Dutos, quando carrega esse save, então volta à entrada dos Dutos. Este critério, diante da interferência que tira o save de dentro da dungeon de abertura (§5.1, item 5): em aberto, aguarda o líder.
+- Dado que o jogador salvou na porta dos Dutos, quando carrega esse save, então volta à porta. Dado que salvou na câmara do Faraday, com a Gaiola ligada, então volta ao ponto onde salvou (`docs/design/mecanicas/save-por-local.md` §1.3 e §2.2).
 
 Quem confere: o `qa-engineer`, que não implementou a fatia, em ambiente isolado (GW-35), em cada plataforma em que um testador vai jogar, cada uma conferida por si (GW-09). Depois, a própria sessão com a família.
 
