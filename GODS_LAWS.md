@@ -222,10 +222,11 @@ Protect the CONTENT, never the POSITION: qualify as a protected footer only the 
 
 ## GW-25
 
-**Data:** emenda de 24/12/2026, pela LEI DAS LEIS, aprovada pelo líder às 15:44 com o texto mostrado, para o apagamento do Hardcore por sobrescrita, exceção à gravação atômica que ele aceitou em 24/12/2026, só para esse caso. A redação é do agente.
+**Data:** emenda de 24/12/2026, pela LEI DAS LEIS, aprovada pelo líder às 15:44 com o texto mostrado, para o apagamento do Hardcore por sobrescrita, exceção à gravação atômica que ele aceitou em 24/12/2026, só para esse caso. A redação é do agente. Emenda de 01/01/2027, pela LEI DAS LEIS, depois do argumento contra, confirmada pelo líder por AskUserQuestion com o texto mostrado, verbatim "Confirmo o texto (Recomendado)", depois de "Sim, só na nossa versão (Recomendado)": exceção única para o mapa de trabalho na versão de desenvolvimento. A redação é do agente.
 
 - Promise in public communication only reliable detection of tampering in save, configuration, map or catalog, never the impossibility of editing, recovering or cheating.
 - Put those four kinds of data in a single binary envelope with a cryptographic seal, versioned binary serialization, atomic writing with a chain of backups and two-level validation (seal and semantic validator) on load. The only write outside atomic writing is the in-place overwrite that wipes the Hardcore slot when its run dies.
+- Single exception, decided by the leader on 2027-01-01: the development build, used only inside the project, may open a working map with no signature and no seal, always with the "mapa de trabalho" notice on screen. The build delivered to testers or players does not contain that path, and packaging refuses a package that contains it. The exception covers maps only, never saves, configuration or cards.
 - Advance the protection phases in order (sealed envelope; compiled catalog with a hybrid save verifiable by re-execution; anti-rollback anchor through the hardware security chip, optional), and do not let any of them keep the game from running without that chip.
 - Do not take content text into distribution: keep the source in structured text inside the repository, read only by the generator at build time.
 - Bind only the Hardcore slot to the machine.

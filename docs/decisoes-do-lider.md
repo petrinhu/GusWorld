@@ -2495,7 +2495,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 ---
 
 
-### 2026-12-24 15:44 -0300 | Chaves de mapa: seis escolhas técnicas do CTO (a ratificar)
+### 2026-12-24 15:44 -0300 | Chaves de mapa: seis escolhas técnicas do CTO
 - A montagem não tira nada do mapa selado.
 - Lista de áreas e esquema das chaves num arquivo só, somente leitura para o editor.
 - Código de área zero reservado como não definida.
@@ -2503,6 +2503,7 @@ Nota GW-31 e GW-34: o pedido é ideia do Gus Dragon. Nada aqui aprova nem recusa
 - Obstáculo de navegação não pede nada do jogo além do GlintFx.
 - O validador recusa marca de anotação que deixaria chave do jogo fora da assinatura.
 - Decidiu: o CTO. Pesquisa abaixo das dez fontes pedidas.
+- Ratificado pelo líder em 01/01/2027.
 
 ---
 
@@ -6768,3 +6769,18 @@ Entre aspas, a resposta dele. Parte da decisão toca conteúdo cifrado; aqui fic
 - **Regra da voz dos ecos (confirmada pelo líder: "Confirmo (Recomendado)"; justificativa verbatim: "Exceção que abre oportunidade para eles voltarem outros momentos"):** Depois de entregar a carta, a figura do Mestre se apaga e não volta. A voz pode voltar pelo rádio, em momentos especiais, cada um aprovado pelo líder. O primeiro é o Newton (momento na área cifrada). Enquanto estão em silêncio, os ecos conversam entre si e trocam ideias. Aplicado em `docs/design/technomagik.md` (Tavus-Eco: "Comportamento" e passo 5), `docs/narrative/characters/bfp/turing.md` e `docs/narrative/characters/bfp/volta.md`.
 - **Cena de 01/01/2027 (passo 4 da masmorra):** respostas da área cifrada. Nada dela aparece aqui.
 - **Primeira sala jogável (ordem verbatim, enviada às 10:36):** "mande ao glintfx e gwme agora tudo o que voce precisa de um framework 2d de grande porte para abrir um menu clicavel com texto de opções uma janela tela cheia ou restaurada no desktop, o menu iniciar o jogo e eu ter um sprite ou um placeholder andando numa sala pequena com paredes, chao simples, paredes que detem o personagem e musica de fundo. Essas necessidades se ainda nao prontas serão as prioridades. Flintfx e gwme devem calcular a ordem de fazer cada um por metodologia ja da tabela de pendências. O texto deve ter opcao de negrito italico e sublinhado e emojis coloridos da tabela mais atual e deve ser atualizável quando a tabela padrao de emojis crescer." Enviada pelo barramento aos dois projetos; o GlintFx confirmou o recebimento. Aplicado em `TODO.md` (D177).
+
+## 2027-01-01, início da tarde, etiquetas do mapa, passagens e mapa de trabalho
+
+Entre aspas, a resposta do líder, por AskUserQuestion. Nada aqui foi implementado.
+
+- **Etiquetas do mapa:** "Aprovar tudo (Recomendado)". Ratifica a proposta de nomes de chave de 23/12/2026 (barramento, `20261223-2135-gusworld-nomes-de-chave-atualizados.md`), inclusive o tipo `passage`, saída aberta sem porta; as seis escolhas técnicas do CTO de 24/12/2026, 15:44; e as decisões do CTO de hoje, abaixo.
+- **Passagens:** "Só de pisar (Recomendado)". Porta, alçapão, escada e saída aberta levam ao destino quando o personagem pisa nelas, sem botão. Consequência aceita: na porta de masmorra, o jogador salva antes de pisar.
+- **Mapa de trabalho sem assinatura:** "Sim, só na nossa versão (Recomendado)" e, para o texto da emenda, "Confirmo o texto (Recomendado)". O argumento contrário foi apresentado antes. Aplicado na GW-25.
+- **Decisões técnicas do CTO (Caetano) de 01/01/2027, ratificadas na mesma resposta:**
+  - Ponto de partida: marcador com `gw.kind` = `player_start`. O nome `gw.entry` fica reservado para mapas com várias entradas; o marcador sem ele é a entrada padrão. Recusado: `spawn` sem `gw.foe`, porque uma chave esquecida num inimigo viraria ponto de partida em silêncio.
+  - Peças provisórias da primeira sala: só cor de célula para chão e parede, dada pelo catálogo do jogo. Recusado: objetos provisórios, que fariam a sala esperar a caixa de colisão do GlintFx. O objeto provisório segue valendo para o cenário dos próximos mapas.
+  - Valores de célula: 0 vazio, 1 chão simples, 2 parede simples, fixos. A parede liga os três bloqueios nativos (andar, caminho e visão). Recusado: esperar o catálogo de peças.
+  - Tipo em cada caixa: a chave `gw.zone` sai da proposta de 23/12/2026; os papéis viram tipos de caixa, e um objeto pode ter vários (decisão do líder no editor de mapas, 27/12/2026: "Tipo em cada caixa (Recomendado)"). Recusado: manter as duas formas.
+  - Esquema das chaves: a sala não é conferida contra ele agora; `player_start` entra na fonte do `E13`.
+- **Dado dos outros projetos (não é ordem):** o editor de mapas e o GlintFx responderam com a ordem de cada um (barramento, `20270101-1339-mapeditor-ordem-primeira-sala.md` e `20270101-1426-glintfx-primeira-sala-ordem-e-decisoes.md`). Nenhum deu data.
