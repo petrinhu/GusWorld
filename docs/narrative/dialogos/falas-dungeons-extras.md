@@ -493,7 +493,7 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 ### Tartaruga-Fractal (gaúcho; textos novos, aprovados em 30/12/2026)
 
 - **Animada:** "Colhi a primeira bergamota do pé, Gus, tá um mel! Fale!" (texto novo)
-- **Neutra:** "Oi, guri. Te acomoda aí e fala com calma." (texto novo)
+- **Neutra:** "Oi, guri. Se acomode aí e fale com calma." (texto novo)
 - **Desanimada:** "Eu comecei o dia cedo, Gus, mas o dia não começou comigo. Fale." (texto novo)
 - **Irônica:** "Já te dou atenção, Gus. Já, já. Quase... pronto. Fale." (texto novo)
 - **Irritada:** "Hoje já me apressaram, Gus. Antes do almoço! Fale, mas sem me apressar." (texto novo)

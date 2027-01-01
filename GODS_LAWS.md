@@ -364,11 +364,13 @@ Write dialogue scenes as stage script. When a character makes a gesture that the
 
 ## GW-45
 
-**Data:** ordem do líder, 01/01/2027. **Verbatim:** *"torne lei essa forma de escrita brasileira informal como decidido antes"*; e a ordem que ela torna lei, do mesmo dia: *"Seu português é muito formal e lusitano. Seja mais informal e brasileiro. Exemplo: “Entra!” Troque por “Entre!”"*. Texto aprovado pelo líder por AskUserQuestion, com o texto mostrado, verbatim: *"Está certo (Recomendado)"*; e, sobre os textos de tela: *"Só tirar o jeito de Portugal (Recomendado)"*. A redação é do agente.
+**Data:** ordem do líder, 01/01/2027. **Verbatim:** *"torne lei essa forma de escrita brasileira informal como decidido antes"*; e a ordem que ela torna lei, do mesmo dia: *"Seu português é muito formal e lusitano. Seja mais informal e brasileiro. Exemplo: “Entra!” Troque por “Entre!”"*. Texto aprovado pelo líder por AskUserQuestion, com o texto mostrado, verbatim: *"Está certo (Recomendado)"*; e, sobre os textos de tela: *"Só tirar o jeito de Portugal (Recomendado)"*. Emenda do mesmo dia, pela LEI DAS LEIS, sobre o "tu" dos textos muito antigos, verbatim: *"Confirmo (Recomendado)"*. A redação é do agente.
 
-Write every Portuguese line in informal Brazilian speech, never in formal or European Portuguese. Follow section 13.8 of docs/narrative/guia-dialogos.md, which holds the rules the leader approved: requests in the `você` form (`entre`, `espere`, `olhe`), with the fixed expressions everybody says (`deixa eu`, `vem cá`, `olha só`, `peraí`); `tá`, `tô`, `pra`, `pro`, `cadê`, `né` and `a gente`; the pronoun before the verb; `seu` and `sua`, never `tu`, `teu` or `tua`, in any place of the game; the everyday word instead of the bookish one. Do not change meaning, clue, gesture or accent to get there.
+Write every Portuguese line in informal Brazilian speech, never in formal or European Portuguese. Follow section 13.8 of docs/narrative/guia-dialogos.md, which holds the rules the leader approved: requests in the `você` form (`entre`, `espere`, `olhe`), with the fixed expressions everybody says (`deixa eu`, `vem cá`, `olha só`, `peraí`); `tá`, `tô`, `pra`, `pro`, `cadê`, `né` and `a gente`; the pronoun before the verb; `seu` and `sua`, never `tu`, `teu` or `tua`, in any place of the game, with the single exception below; the everyday word instead of the bookish one. Do not change meaning, clue, gesture or accent to get there.
 
 Keep the serious tone, and remove only the European phrasing, for the historical Masters, Bento in the liturgy, Patch-Zero, Sterling in public, and books, old letters and company papers. Bento and Iara say `está` and `estou` in full.
+
+Only the very old texts (Vyr, the chroniclers and the letters of the first era) may use the solemn `tu`. No character alive in the time of the game uses `tu`.
 
 In screen text that nobody speaks (menus, buttons, warnings, card descriptions), remove only the European phrasing and keep it plain and clear.
 

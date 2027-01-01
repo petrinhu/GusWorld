@@ -363,7 +363,7 @@ Gus (olhando por cima dos ombros de Cauã): "É, deve ser isso."
   1. Pedido e ordem na forma de "você": entre, espere, fique, bata, olhe. Ficam as expressões que todo mundo fala assim: "deixa eu", "vem cá", "olha só", "peraí".
   2. Usar "tá", "tô", "pra", "pro", "cadê", "né" e "a gente".
   3. Pronome antes do verbo: "me carregando", nunca "carregando-me".
-  4. "seu" e "sua", nunca "teu" e "tua". Nenhum lugar usa "tu".
+  4. "seu" e "sua", nunca "teu" e "tua". Nenhum lugar usa "tu", com uma só exceção: os textos muito antigos (o Vyr, os cronistas e as cartas da primeira era) podem usar o "tu" solene. Nenhum personagem vivo no tempo do jogo usa "tu" (emenda da GW-45, 01/01/2027, "Confirmo (Recomendado)").
   5. Palavra de conversa no lugar da palavra de livro.
   6. O sentido, a pista, o gesto e o sotaque de cada um não mudam.
 - **Exceção:** as figuras que falam de um jeito mais sério de propósito perdem só o jeito lusitano, e o tom sério fica. São elas: os Mestres históricos, o Bento na liturgia, o Patch-Zero, o Sterling em público, e os livros, cartas antigas e papéis da empresa (verbatim do líder, 01/01/2027: "Só tirar o jeito lusitano (Recomendado)").

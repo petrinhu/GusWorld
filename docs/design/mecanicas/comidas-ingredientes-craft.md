@@ -214,6 +214,8 @@ no alho refogado na manteiga e azeite com camaroes sem casca nem cabeça servido
 ralado, um raminho de majericao, orégano, pimenta preta moide na hora e um fio de azeite". Ele disse
 então que o efeito e a forma de descobrir estavam por decidir, e decidiu em seguida.
 
+**Texto exibido ao jogador, com a grafia corrigida pelo líder em 01/01/2027, 19:38** (resposta verbatim: "Pode corrigir (Recomendado)"): "Espaguete passado no alho refogado na manteiga e azeite, com camarões sem casca nem cabeça, servido com queijo parmesão ralado, um raminho de manjericão, orégano, pimenta preta moída na hora e um fio de azeite."
+
 **O efeito:** "Dobra a duração do próximo efeito bom que o grupo receber (Recomendado)". O líder
 escolheu a opção que a equipe recomendou, e a equipe a recomendou porque o prato pede muitos
 ingredientes e por isso merece ser forte.
@@ -356,8 +358,8 @@ cabeçalho deste documento citam. Se o líder quiser a lista de doze, é decisã
 |---|---|---|---|---|
 | Espaguete | "espaguete passado no alho" | por decidir (a equipe lê **Cozinhar**: é a base do prato) | por decidir (§5.5.2a vale como proposta) | por decidir |
 | Azeite | "refogado na manteiga e azeite" e "um fio de azeite" | por decidir (a equipe lê **Cozinhar**; o fio no fim é de tempero, o que sugere papel duplo) | por decidir | por decidir |
-| Manjericão | "um raminho de majericao" | por decidir (a equipe lê **Temperar**) | por decidir; a Periferia tem uma horta com manjericão (`docs/narrative/environments/06-periferia.md`), que pode ser uma fonte | por decidir |
-| Pimenta-do-reino | "pimenta preta moide na hora" | por decidir (a equipe lê **Temperar**) | por decidir | por decidir |
+| Manjericão | "um raminho de manjericão" | por decidir (a equipe lê **Temperar**) | por decidir; a Periferia tem uma horta com manjericão (`docs/narrative/environments/06-periferia.md`), que pode ser uma fonte | por decidir |
+| Pimenta-do-reino | "pimenta preta moída na hora" | por decidir (a equipe lê **Temperar**) | por decidir | por decidir |
 
 Conferido em 2026-12-30: nenhum dos quatro está no catálogo deste documento, nem no das comidas, nem
 no dos 18 ingredientes de Poções e Implantes (`economia.md` §7.8). A leitura de papel é da equipe, e

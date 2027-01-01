@@ -6911,3 +6911,26 @@ Entre aspas, as respostas abertas, verbatim, com a hora. O texto das falas fica 
 - **19:19, cena 15 ("Pergunta amanhã"):** "Muda a fala, o título fica (Recomendado)".
 - **19:20, falas antigas do Gus, partes 1 a 3:** "Aprovo (Recomendado)" em cada parte.
 - **19:20, pompa do "subiremos" (cena 1):** "Essa pompa é de propósito?" "Sim, deixa como está (Recomendado)".
+
+## 2027-01-01, 18:03 a 19:38, roteiros das cenas antigas, lei GW-45 e respostas do fim da tarde
+
+Entre aspas, a resposta do líder, verbatim, com a hora. As cenas cifradas aparecem só como "detalhe na área cifrada". Os roteiros abertos estão em `docs/narrative/roteiros-das-cenas-curtas.md` (roteiros 5 a 15), com a numeração de cada arquivo; os cifrados, em `docs/_secret/roteiros-das-cenas-curtas.md`.
+
+- **18:03, roteiro da Cúpula:** "Aprovo (Recomendado)". Roteiro 5; ponteiro em CJ3.12.
+- **18:03, roteiro do programa Pythia:** "Aprovo (Recomendado)"; quando: "Começo do Ato 2 (Recomendado)". Roteiro 6; ponteiro em CJ2.00a.
+- **18:03, roteiro da Vigília:** "Aprovo (Recomendado)". Roteiro 14; ponteiro em CJX.11.
+- **18:04, roteiro da volta ao esconderijo do Dante:** "Aprovo (Recomendado)"; ordem em relação à noite do Gus: "Depois, na manhã seguinte (Recomendado)"; Dante aliado: "Fica do lado de fora, calado (Recomendado)". Roteiro 7. Aplicado em `docs/narrative/caminho-do-jogador.md` (CJ3.01a, CJ3.03, CJ3.04, CJ3.06 e CJ-AB34).
+- **18:04, roteiro das Sementes:** "Aprovo (Recomendado)". Roteiro 15; ponteiro em CJX.12.
+- **18:16, roteiro do Dia do Tomo:** "Aprovo (Recomendado)". Roteiro 13; ponteiro em CJX.10.
+- **18:24, Dia do Tomo, versão completa:** "A Linda (Recomendado)".
+- **18:24, roteiro do Zaqueu:** "Aprovo (Recomendado)"; detalhe que o vizinho conta: "Por que um poste acende de dia (Recomendado)"; de quem ouviu a lenda: "Da mãe, que consertava rádio (Recomendado)". Roteiro 8; ponteiro em CJ1.06.
+- **19:24, roteiro do reencontro com o Faraday:** "Aprovo (Recomendado)"; companheiros: "Ouvem, pelo rádio (Recomendado)". Roteiro 12; ponteiro em CJ2.00a.
+- **19:24, roteiro da Dona Marinalva:** "Aprovo (Recomendado)"; vezes: "Uma, inteira (Recomendado)". Roteiro 11. Sem nó no caminho.
+- **19:25, roteiro do labirinto dos Ferrovelhos:** "Aprovo (Recomendado)"; operadora: "Sim, autorizo a operadora (Recomendado)". Roteiro 9.
+- **19:25, roteiro dos robôs "Mãos":** "Aprovo (Recomendado)"; quem manda: "Ninguém, ele age sozinho (Recomendado)"; trabalhador tem nome: "Não, só a função (Recomendado)". Roteiro 10; ponteiro em CJX.09.
+- **18:16, 19:25, 19:26 e 19:27, cenas cifradas (roteiros 12 a 15):** detalhe na área cifrada.
+- **19:27, nomes da operadora e do morador:** "Loiva (Recomendado)"; "Seu Adelar (Recomendado)". Os dois em `CHARS.md`, §7.
+- **19:28, lei GW-45:** texto: "Está certo (Recomendado)"; textos de tela: "Só tirar o jeito de Portugal (Recomendado)". Aplicado em `GODS_LAWS.md` §GW-45.
+- **19:38, eco do Faraday (roteiro 12, batidas 3 e 5):** "Não encosta, só faz o gesto (Recomendado)" (o Gus sente um formigamento, e a mão fecha sozinha). Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 12.
+- **19:38, receita do espaguete, grafia:** "Pode corrigir (Recomendado)"; grafia: "Espaguete passado no alho refogado na manteiga e azeite, com camarões sem casca nem cabeça, servido com queijo parmesão ralado, um raminho de manjericão, orégano, pimenta preta moída na hora e um fio de azeite." Aplicado em `docs/design/mecanicas/comidas-ingredientes-craft.md` §5.5.1h, no texto exibido ao jogador.
+- **19:38, cena cifrada:** detalhe na área cifrada.

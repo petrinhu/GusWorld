@@ -1,6 +1,6 @@
 # Apartes de fanboy do Gus (C-Arcane)
 
-> **APROVADO pelo líder, uma a uma, 2026-07-17. CANON.**
+> **APROVADO pelo líder, uma a uma, 2026-07-17. CANON.** Falas ajustadas para brasileiro informal com aprovação do líder em 01/01/2027 (GW-45).
 > Qualquer mudança futura exige nova autorização explícita dele (regra: tudo que define o Gus original passa por ele). Não misturar com o conteúdo já aprovado de `comic-reliefs.md`.
 
 **Momento:** party andando pelo mapa, fora de combate, sem inimigo à vista. O Gus, entediado, solta "do nada". Só acontece **entre amigos** (com estranhos ele fica quieto, `vozes-party.md` §GUS); **exceção: em combate ele solta mesmo com inimigo presente** (é o "Dragon", a face de líder). Detalhe completo em "Regras de disparo" abaixo.
@@ -88,7 +88,7 @@ Decisões do líder, 2026-07-17.
 **Reação:** Iara. **Fato:** Rust não garante layout estável (`repr(Rust)`: "Type layout can be changed with each compilation"), e o `repr(C)` existe explicitamente para interoperar com a linguagem C. **Fonte:** The Rust Reference, "Type Layout".
 
 ### A9
-> "O Óxido tem um modo especial pra falar C-Arcane. C-Arcane não tem modo especial pra falar Óxido. Pensa nisso com carinho, Linda."
+> "O Óxido tem um modo especial pra falar C-Arcane. C-Arcane não tem modo especial pra falar Óxido. Pense nisso com carinho, Linda."
 
 **Reação:** Linda. **Fato:** `repr(C)` é a ponte de FFI do Rust; a ABI do C é a interface comum entre linguagens, e não existe recíproca em C. **Fonte:** The Rust Reference, "Type Layout" ("The `C` representation is designed... for creating types that are interoperable with the C Language").
 
@@ -111,7 +111,7 @@ Decisões do líder, 2026-07-17.
 
 ## Óxido, lote 2: sintaxe e ergonomia
 
-> **APROVADO pelo líder, uma a uma, 2026-07-17. CANON.**
+> **APROVADO pelo líder, uma a uma, 2026-07-17. CANON.** Falas ajustadas para brasileiro informal com aprovação do líder em 01/01/2027 (GW-45).
 > Lote pedido pelo líder com a régua afrouxada: aqui o Gus implica com **sintaxe e ergonomia**, e implicar com sintaxe é **opinião**. Toda queixa abaixo existe de verdade no mundo real (é reclamação conhecida ou documentada); o veneno é do Gus.
 
 ### A22
@@ -129,12 +129,12 @@ Decisões do líder, 2026-07-17.
 
 Iara abre a boca.
 
-> "Não. Não me explica. Eu SEI que tem motivo. Texto é texto. Escreve a palavra e vai viver."
+> "Não. Não me explique. Eu SEI que tem motivo. Texto é texto. Escreva a palavra e vá viver."
 
 **Reação:** Iara. **Fato (verdadeiro):** Rust tem `String` (dona, na heap) e `&str` (empréstimo, fatia); a conversão entre os dois é frequente e apoiada por deref coercion. **Fonte:** The Rust Programming Language, cap. 4.3 "The Slice Type" ("The type of `s` here is `&str`: It's a slice pointing to that specific point of the binary"; passagem sobre deref coercion permitir passar `&String` onde se espera `&str`). **Queixa real que sustenta:** `String` vs `&str` é a dor clássica número 1 de iniciante em Rust. **OPINIÃO do Gus:** que uma coisa só deveria ter um tipo só. (E sim, o Gus tem `char*`, `const char*` e array de char. Ele não vê problema nenhum nisso. Ninguém aponte.)
 
 ### A25
-> "Linda, eu vi o teu feitiço por cima do teu ombro. É um tipo dentro de outro tipo dentro de outro tipo. Parece aquela bonequinha russa que abre e tem outra dentro." (pausa) "Eu abri três camadas e ainda não tinha chegado no número. Ele tava lá no fundo. Um número. Sozinho. Com medo."
+> "Linda, eu vi o seu feitiço por cima do seu ombro. É um tipo dentro de outro tipo dentro de outro tipo. Parece aquela bonequinha russa que abre e tem outra dentro." (pausa) "Eu abri três camadas e ainda não tinha chegado no número. Ele tava lá no fundo. Um número. Sozinho. Com medo."
 
 **Reação:** Linda. **Fato (verdadeiro):** para compartilhar um valor mutável entre threads, o padrão do livro oficial é literalmente `Arc<Mutex<T>>`, com `Arc::new(Mutex::new(0))` e acesso via `counter.lock().unwrap()`. **Fonte:** The Rust Programming Language, cap. 16.3 "Shared-State Concurrency" (exemplo do contador com `Arc<Mutex<i32>>`). **Queixa real que sustenta:** o empilhamento de tipos aninhados é meme conhecido na comunidade. **OPINIÃO do Gus:** que embrulho demais é desconfiança do próprio código.
 
@@ -143,7 +143,7 @@ Iara abre a boca.
 
 Iara, sem levantar os olhos do painel:
 
-> "É macro. A exclamação existe porque ele confere o que você escreveu ANTES de compilar. O teu deixa você mentir o formato e só descobre na cara do usuário."
+> "É macro. A exclamação existe porque ele confere o que você escreveu ANTES de compilar. O seu deixa você mentir o formato e só descobre na cara do usuário."
 
 Silêncio de três passos.
 
@@ -152,7 +152,7 @@ Silêncio de três passos.
 **Reação:** Iara (é dela o único aparte em que ela devolve e ganha). **Fato (verdadeiro), os dois lados:** `println!` é macro e usa a mesma sintaxe de `format!`, o que permite validar a string de formato e os argumentos em tempo de compilação (impossível numa função comum). Do outro lado, em C, se a especificação de conversão do `printf` não casa com o argumento, o comportamento é indefinido pelo padrão da linguagem; a checagem existe só como extensão do compilador (`-Wformat` no GCC/Clang), não como garantia da linguagem. **Fonte:** Rust std docs, `std::println!` ("This macro uses the same syntax as `format!`"); padrão C (comportamento indefinido em conversão incompatível no `printf`) e a flag `-Wformat` do GCC/Clang. **Nota de tom:** este é o irmão do A12 e do A15. O Gus dá o braço a torcer quando o argumento é bom, e é isso que impede o personagem de virar chato.
 
 ### A27
-> "Linda, vocês têm uma EXPRESSÃO pronta pra isso. 'Brigar com o verificador'. Brigar. Com a ferramenta. A tua ferramenta é adversária, ela tem que ser CONVENCIDA a deixar você trabalhar." (pausa) "O meu nunca brigou comigo. O meu nem tá olhando. O meu confia em mim."
+> "Linda, vocês têm uma EXPRESSÃO pronta pra isso. 'Brigar com o verificador'. Brigar. Com a ferramenta. A sua ferramenta é adversária, ela tem que ser CONVENCIDA a deixar você trabalhar." (pausa) "O meu nunca brigou comigo. O meu nem tá olhando. O meu confia em mim."
 
 Três passos.
 
@@ -277,7 +277,7 @@ Requisito do líder (não sugestão): frases longas dos apartes precisam aparece
 
 # Revides
 
-> **APROVADO pelo líder, um a um, 2026-07-17. CANON.**
+> **APROVADO pelo líder, um a um, 2026-07-17. CANON.** Falas ajustadas para brasileiro informal com aprovação do líder em 01/01/2027 (GW-45).
 > Os 13 revides abaixo foram aprovados frase a frase, igual aos apartes. Qualquer mudança futura exige nova autorização explícita dele (regra: tudo que define o Gus original e a party passa por ele).
 
 **O que é:** a resposta do alvo quando ele decide não engolir.
@@ -312,7 +312,7 @@ Requisito do líder (não sugestão): frases longas dos apartes precisam aparece
 >
 > (pausa)
 >
-> "Aí eu subo no teu chão e faço em cinco linhas o que você faz em cinquenta. Você construiu a escada e ficou embaixo dela, segurando, pra ninguém subir errado."
+> "Aí eu subo no seu chão e faço em cinco linhas o que você faz em cinquenta. Você construiu a escada e ficou embaixo dela, segurando, pra ninguém subir errado."
 
 **Reação do Gus (teima e revida de novo):**
 
@@ -336,7 +336,7 @@ Gus abre a boca. Fecha. Passa o resto do corredor montando a resposta perfeita, 
 >
 > (pausa)
 >
-> "O meu teria parado na hora e falado 'não tem'. Com o nome do arquivo e a linha. O teu te entregou o que tava do lado. Não avisou nada. Você usou aquilo."
+> "O meu teria parado na hora e falado 'não tem'. Com o nome do arquivo e a linha. O seu te entregou o que tava do lado. Não avisou nada. Você usou aquilo."
 
 **Reação do Gus (quase pede desculpa):**
 
@@ -380,7 +380,7 @@ Gus fica ofendido pelo C-Arcane, não por ele. É diferente. Ele explica isso pr
 
 (pausa longa. Uns oito passos. O Gus já tinha achado que acabou.)
 
-> "Quando você voltar, quem escolheu cada passo do teu feitiço vai ter sido ele. Não você."
+> "Quando você voltar, quem escolheu cada passo do seu feitiço vai ter sido ele. Não você."
 
 **Reação do Gus (respeita e cala):**
 
@@ -396,7 +396,7 @@ Ele não responde. Olha pro chão, anda mais três passos, e não solta mais nen
 
 (pausa)
 
-> "E no começo. Antes do teu primeiro comando rodar, alguém já entrou, arrumou a casa e chamou o teu feitiço pelo nome."
+> "E no começo. Antes do seu primeiro comando rodar, alguém já entrou, arrumou a casa e chamou o seu feitiço pelo nome."
 
 (pausa)
 
@@ -440,7 +440,7 @@ Ele não responde. Anda mais rápido que o normal por uns dez segundos, e ningu�
 
 (pausa)
 
-> "Você ouviu o que você falou? A tua defesa começa com um 'se'."
+> "Você ouviu o que você falou? A sua defesa começa com um 'se'."
 
 (pausa)
 
@@ -478,11 +478,11 @@ E ele muda de assunto rápido demais, o que entrega tudo.
 
 Gus abre a boca.
 
-> "Eu sei. A parte de baixo da caixa é tua. Eu SEI, Gus."
+> "Eu sei. A parte de baixo da caixa é sua. Eu SEI, Gus."
 
 (pausa)
 
-> "Eu só queria que uma vez você contasse a história inteira. Não só a tua parte."
+> "Eu só queria que uma vez você contasse a história inteira. Não só a sua parte."
 
 **Reação do Gus (quase pede desculpa, e desta vez pede):**
 
@@ -512,7 +512,7 @@ E ele fica quieto por muito tempo. É a maior pausa de aparte do jogo.
 
 (pausa)
 
-> "O teu ainda tem o buraco, Gus. O meu não tem."
+> "O seu ainda tem o buraco, Gus. O meu não tem."
 
 **Reação do Gus (engole seco):**
 
@@ -526,15 +526,15 @@ A conta fecha.
 
 **Revida:** Iara.
 
-> "Enfiamos um peixe, sim. Porque o meu não sabia se aquele sinalzinho era 'menor que' ou não. A gente resolveu, deu nome, e ri da gente mesma. Tá tudo escrito."
+> "A gente enfiou um peixe, sim. Porque o meu não sabia se aquele sinalzinho era 'menor que' ou não. A gente resolveu, deu nome, e ri da gente mesma. Tá tudo escrito."
 
 (pausa)
 
-> "O teu não sabe se uma PALAVRA é um nome ou um tipo, Gus. Ele tem que ir consultar uma tabela antes de conseguir LER a frase."
+> "O seu não sabe se uma PALAVRA é um nome ou um tipo, Gus. Ele tem que ir consultar uma tabela antes de conseguir LER a frase."
 
 (pausa)
 
-> "A gente pôs um peixe. Vocês puseram uma gambiarra. E não é apelido meu, não. É o nome que os TEUS deram."
+> "A gente pôs um peixe. Vocês puseram uma gambiarra. E não é apelido meu, não. É o nome que a SUA turma deu."
 
 **Reação do Gus (engole seco):**
 
@@ -552,7 +552,7 @@ A conta fecha.
 
 (pausa)
 
-> "Dois feitiços teus mexendo no mesmo número na mesma hora compilam liso. Ficam bonitos. Rodam certo mil vezes. Na milésima primeira, não."
+> "Dois feitiços seus mexendo no mesmo número na mesma hora compilam liso. Ficam bonitos. Rodam certo mil vezes. Na milésima primeira, não."
 
 (pausa)
 
@@ -586,7 +586,7 @@ E ele guarda. A Linda lê rápido: ela já sabia que ia ganhar essa antes de abr
 
 (pausa)
 
-> "No teu, dá errado e a linha fica igualzinha. Ninguém abriu nada. Ninguém viu nada. O feitiço segue andando com o erro dentro, feliz da vida, até bater em alguém."
+> "No seu, dá errado e a linha fica igualzinha. Ninguém abriu nada. Ninguém viu nada. O feitiço segue andando com o erro dentro, feliz da vida, até bater em alguém."
 
 **Reação do Gus (engole seco):**
 
@@ -604,15 +604,15 @@ Mas no próximo conjuro, ele confere o retorno. Ninguém comenta.
 
 (pausa)
 
-> "A tua sorteia."
+> "A sua sorteia."
 
 (pausa)
 
-> "E o manual da TUA sorte, Gus, o teu, escrito pelos teus, diz com todas as letras: não usa isso quando você precisar de sorte boa."
+> "E o manual da SUA sorte, Gus, o seu, escrito pela sua turma, diz com todas as letras: não use isso quando você precisar de sorte boa."
 
 (pausa)
 
-> "Tá lá. Vai ler. Você que gosta de manual."
+> "Tá lá. Vá ler. Você que gosta de manual."
 
 **Reação do Gus (perde o CONTROLE da conversa, AMB-06 canon):**
 
@@ -658,7 +658,7 @@ Uns oito passos de silêncio.
 
 # A30 (diálogo: o gato e o peixe)
 
-> **APROVADO pelo líder 2026-07-17, CANON.**
+> **APROVADO pelo líder 2026-07-17, CANON.** Falas ajustadas para brasileiro informal com aprovação do líder em 01/01/2027 (GW-45).
 > Diferente de A1-A29 (fala solo do Gus, sem resposta obrigatória): este é um **aparte-DIÁLOGO**, uma troca de duas falas entre Linda e Gus. Conecta com o **A22** (o turbofish, "o peixe"): os dois operadores citados aqui têm apelido real de bicho, e o Gus fecha a piada com a lealdade tribal da família C (ver nota de canon abaixo).
 
 **Linda** (Óxido):

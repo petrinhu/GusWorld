@@ -151,6 +151,8 @@
 | Zulmira, a Zeladoria | — | Porteira da Biblioteca Cintilante; ficha na área cifrada | `narrative/biblioteca-cintilante.md` §4 (quadro "A Zeladoria", livro 1) | ✅ canônico (nome aprovado em 30/12/2026) |
 | Dona Marinalva | — | Cerca de 60 anos, barraca de peixe na Orla Recursiva; chama todos de "meu filho", descasca camarão sem olhar, conta a história de pescaria com o peixe maior a cada vez. Ensina a receita do espaguete com camarão | `design/mecanicas/comidas-ingredientes-craft.md` §5.5.1h | ✅ canônico (aprovada em 30/12/2026, 22:30) |
 | Técnico Vlado Caspar | — | 34 anos, Sterling Corp Departamento de Aquisições, extrator em campo na borda de anomalia GRE, na Selve Sombria. Não-violento em interação casual: cumpre cota, não procura confronto. Ambíguo do regime, sinaliza que nem todo funcionário Sterling é convertido ideológico | `environments/02-selve-sombria.md` | ⚪ ambient |
+| Loiva | — | Operadora de guindaste adulta, de sotaque gaúcho, no labirinto dos Ferrovelhos (dungeon 14). Nome autorizado pelo líder em 01/01/2027, 19:27 | `docs/narrative/roteiros-das-cenas-curtas.md` (roteiro 9) | ⚪ ambient |
+| Seu Adelar | — | Morador gaúcho dos Ferrovelhos que rasgou o mural do Bastiat para colar o edital e ganhar umas moedas. Nome autorizado pelo líder em 01/01/2027, 19:27 | `docs/narrative/roteiros-das-cenas-curtas.md` (roteiro 1) | ⚪ ambient |
 
 ## 8a. Ordem Recursiva Era 1 (Pré-Código Neo-Sylvania, deep-lore §6)
 

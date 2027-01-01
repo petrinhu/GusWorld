@@ -4,7 +4,7 @@
 > **O que é:** índice denso do percurso do jogador, sem canon novo. Não substitui `docs/narrative/timeline.md` (cronologia do mundo) nem `docs/narrative/arco-principal.md` (espinha da história) e não repete a prosa deles.
 > **Precedência:** `docs/decisoes-do-lider.md` vence tudo; o documento de referência citado em cada nó vence este índice. Onde fontes divergem, o caso fica em §7, sem resolução.
 > **Quando atualizar:** a cada entrada nova de `docs/decisoes-do-lider.md` ou edição de documento de referência que mude ordem, condição de entrada, ramo ou final; ao fechar um item de §6 ou de §7, retire-o daqui e aponte a decisão. Os IDs são estáveis: não renumere; nó novo entre dois existentes ganha sufixo de letra.
-> **Estado:** atualizado em 01/01/2027 nos itens CJX.08, CJX.09, CJX.13, CJ1.05a, CJ2.00a, CJ2.HUB, CJ2.CAU, CJ2.BEN, CJ2.99, CJ3.06, CJ3.12, CJ-AB24, CJ-AB26, CJ-AB32 e nas cenas de soldas (CJ2.DAN e CJ3.03); as cenas curtas de 01/01/2027 estão em `docs/narrative/roteiros-das-cenas-curtas.md` (as abertas) e na área cifrada (as demais);
+> **Estado:** atualizado em 01/01/2027 nos itens CJX.08, CJX.09, CJX.13, CJ1.05a, CJ2.00a, CJ2.HUB, CJ2.CAU, CJ2.BEN, CJ2.99, CJ3.06, CJ3.12, CJ-AB24, CJ-AB26, CJ-AB32 e nas cenas de soldas (CJ2.DAN e CJ3.03), em CJ3.01a e CJ-AB34, e nos ponteiros para os roteiros das cenas antigas; as cenas curtas de 01/01/2027 estão em `docs/narrative/roteiros-das-cenas-curtas.md` (as abertas) e na área cifrada (as demais);
 > **Uso:** fonte da página HTML da linha do tempo que o líder guarda fora do repositório (`docs/decisoes-do-lider.md`, entrada de 25/12/2026 01:15).
 > **Fontes conferidas:** `docs/narrative/arco-principal.md`, `docs/narrative/timeline.md`, `docs/narrative/diary/knowledge-gates.md`, `docs/design/gus-abertura.md`, as fichas de `docs/narrative/characters/` (Cauã, Iara, Bento, Linda, Dante, Jaci, Patch-Zero, Sterling, Brunus, Bertoldo), `docs/narrative/deep/characters/dante-grid.md`, `docs/narrative/deep/dragon-victory-deep.md`, `docs/narrative/environments/` (06, 07, 08 e o índice), `docs/narrative/factions.md`, `sinopse.md`, `docs/narrative/foreshadowing.md`, `docs/design/mecanicas/modos-morte.md`, `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md`, `docs/design/dungeons/subsolo-vance-disco-de-ouro.md`, `docs/design/mundo-topologia.md`, `docs/design/mecanicas/radio-padre-landell.md`, `docs/design/mecanicas/cronovisor.md`, `docs/design/roster-analogos/21-helion-tusk.md`.
 > **Leis que governam este texto:** GW-13 (contradição se registra, não se resolve), GW-24, GW-29, GW-37 (nenhuma fala nova do Gus), GW-38, L-32, L-76.
@@ -17,7 +17,7 @@
 - **Campos de cada nó, nesta ordem:** Entrada; Posição (só quando a ordem não está decidida); Acontece; Variáveis (só quando o nó lê ou grava uma); Próximos; Ref.
 - **Ponteiro:** caminho a partir da raiz do repositório, `§` e o título exato da seção entre aspas. Título com travessão, crase ou negrito é citado pelo número. Decisão do líder é citada como "entrada de DD/MM/AAAA HH:MM" de `docs/decisoes-do-lider.md`.
 - **Sem fala:** diálogo, bilhete e frases internas ficam só nos documentos de referência.
-- **Tronco, em ordem:** CJ1.01 a CJ1.09; CJ2.00; CJ2.00a; CJ2.HUB com os seis slots; CJ2.99; CJ3.01; um entre CJ3.02a, CJ3.02b e CJ3.02c; CJ3.01a, num ponto ainda não escolhido depois da traição (CJ-AB34); CJ3.03; CJ3.04 e CJ3.05 só com V-ALMAGRE = contar; CJ3.06; CJ3.07; CJ3.08 e CJ3.09 só na redenção com sucesso; CJ3.10 a CJ3.15; CJ3.16 só na captura e na redenção com falha; um entre CJF.BR, CJF.PR e CJF.OU; CJF.00 em todos; o epílogo bônus só no Ouro (CJF.OU); CJP.0 a CJP.3 (entradas de 25/12/2026 01:01 e 05:56).
+- **Tronco, em ordem:** CJ1.01 a CJ1.09; CJ2.00; CJ2.00a; CJ2.HUB com os seis slots; CJ2.99; CJ3.01; um entre CJ3.02a, CJ3.02b e CJ3.02c; CJ3.03; CJ3.01a, na manhã seguinte à noite do Gus (CJ-AB34); CJ3.04 e CJ3.05 só com V-ALMAGRE = contar; CJ3.06; CJ3.07; CJ3.08 e CJ3.09 só na redenção com sucesso; CJ3.10 a CJ3.15; CJ3.16 só na captura e na redenção com falha; um entre CJF.BR, CJF.PR e CJF.OU; CJF.00 em todos; o epílogo bônus só no Ouro (CJF.OU); CJP.0 a CJP.3 (entradas de 25/12/2026 01:01 e 05:56).
 - **Fins de capítulo:** são 13, em CJ1.09, CJ2.00a, nos seis slots do Ato 2, em CJ2.99, CJ3.03, CJ3.06, CJ3.07 e CJ3.10; a pergunta que cada um fecha e a que abre estão em `docs/design/gdd.md` § "7.2 Os 13 fins de capítulo (decisões do líder de 30/12/2026)".
 - **Lugar que muda de sentido:** cada área tem um, e a lista está em `docs/design/mundo-topologia.md` § "13.2 O lugar que muda de sentido".
 - **Modo protegido e modo aberto:** 19 cenas e textos têm versão suave, conforme a trava dos pais. Muda só o jeito de contar: a ordem, os ramos e os finais deste índice são os mesmos nos dois modos (decisões do líder de 30/12/2026). A lista está em `docs/design/mecanicas/trava-dos-pais.md` § 5.
@@ -103,6 +103,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 - **Entrada:** CJ1.05; o Gus desce pela escada do Edifício Vance, com a volta sempre aberta.
 - **Acontece:** os aparatos dos vizinhos agem como possuídos; aonde o scan e a triangulação levam é área cifrada, `docs/_secret/investigacao-da-abertura-solucao.md`. No caminho da primeira dungeon, um morador conta na rua a lenda do rádio que pega voz de fantasma, de que o Gus se lembra depois da fala do Faraday (decisão do líder de 30/12/2026). Ele se chama Zaqueu Candeia e lembra do que o Gus faz com a lenda dele (decisão do líder de 30/12/2026; `docs/design/mecanicas/pessoas-que-lembram.md` §5); a fala dele não está escrita.
+- **Roteiro:** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 8.
 - **Próximos:** CJ1.07.
 - **Ref:** `docs/design/gus-abertura.md` § "13.3. Espinha da missão (8 passos)" (passos 1 a 5) e §13.4; `docs/narrative/dialogos/chiado-e-fala-do-faraday.md` §1.
 
@@ -141,6 +142,8 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 - **Entrada:** CJ2.00.
 - **Acontece:** o rádio abre o Ato 2: o Gus acha o blueprint e as cinco peças e monta o rádio sobre o Tavus-Drive. Uma das cinco, a bobina, está no fim da primeira dungeon da Zona do Silêncio, como prêmio, e por isso a primeira visita à Zona fica mais fácil: as patrulhas mais fortes só chegam no arco da Linda (CJ2.LIN), e os enigmas ficam iguais (decisões do líder de 30/12/2026). Quando o rádio liga, fala primeiro o artefato a cujo lugar o jogador voltar primeiro (entrada de 25/12/2026 19:27). O Faraday, que já entregou a carta no Ato 1, no reencontro a confere na mão do jogador, como quem revisa um aparelho que voltou à oficina (decisão do líder de 30/12/2026); a cena não está escrita. Sem o rádio, nenhuma carta especial existe.
 - **Cena curta, aberta:** a câmara do Faraday tem a cena do convite (`docs/narrative/roteiros-das-cenas-curtas.md`, cena 3). O envelope está na mesa desde o Ato 1; o nome só se lê numa visita depois do encontro com o Maxwell (CJX.13). O texto do convite está por aprovar.
+- **Roteiro (Pythia):** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 6.
+- **Roteiro (reencontro com o Faraday):** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 12.
 - **Próximos:** CJ2.HUB.
 - **Ref:** `docs/design/mecanicas/radio-padre-landell.md` § "3. Gate: obrigatório, abre o Ato 2" e § "7. O primeiro contato"; entradas de 25/12/2026 17:53 e 19:27.
 
@@ -270,6 +273,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 - **Entrada:** Ato 3; momento sem dado.
 - **Acontece:** um documento do caminho normal faz o jogador reler "deprecar", e o nível Ouro de Knowledge ganha a lista completa; o catálogo de crianças da empresa mostra a capa e a página do Dante no caminho normal e todas as páginas no nível Ouro de Knowledge. Chega a resposta sobre a visita à casa dos Vance (CJX.04). No nível Ouro de Knowledge, e com a permissão da Jaci, o jogador lê a página 156 do diário da Lia, a última que ela escreveu, e sabe por que ela resistiu mais tempo no surto (decisão do líder de 30/12/2026); a página e a cena da permissão não estão escritas (CJ-AB36).
 - **Cena curta (detalhe na área cifrada).**
+- **Roteiro:** detalhe na área cifrada.
 - **Próximos:** volta ao nó em curso.
 - **Ref:** `docs/narrative/arco-principal.md` § "O que o Ato 3 revela fora das lutas"; entrada de 25/12/2026 01:00 (o catálogo); `docs/narrative/misterios.md`, MI-37 (a Lia).
 
@@ -278,6 +282,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 - **Entrada:** na busca da última carta, a missão do Helion Tusk, quando a party ouve o Vitório Cardoso discursar na Praça da Compilação, no Dia do Tomo; o discurso se repete até ser ouvido (entrada de 25/12/2026 19:27).
 - **Acontece:** o Vitório Cardoso é antagonista só desta busca, fora do arco principal e dos seis slots (entrada de 25/12/2026 15:50). A busca é obrigatória, em duas partes: a parte 1, do discurso até achar o Tusk dormindo na Montadora, conta para a lista do Ato 2; a parte 2, o encaixe dos vinte nós e a carta 21, para a do Ato 3 (entrada de 25/12/2026 17:53). Quem recusa volta ao caminho comum e pode retomar (entrada de 25/12/2026 17:58), e o bloqueio do Cardoso nunca tira acesso ao que um ato exige (entrada de 25/12/2026 19:41). No fim da parte 1, na linha dos robôs "Mãos", que o orador acusa de tirar o trabalho das pessoas, o jogador vê um robô salvar quem trabalha ali (decisão do líder de 30/12/2026); a cena não está escrita. O destino dele: "Vai embora para outra cidade" (decisão do líder de 01/01/2027, 16:30); um morador conta que ele partiu com o mesmo discurso, e a fala pede roteiro (falta o roteiro, GW-43).
 - **Cena curta, aberta:** a partida do Cardoso, contada pela Vanda do Café, no fim da busca (`docs/narrative/roteiros-das-cenas-curtas.md`, cena 2).
+- **Roteiro:** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 10.
 - **Próximos:** volta ao nó em curso.
 - **Ref:** `docs/design/roster-analogos/21-helion-tusk.md` § "O antagonista Vitório Cardoso: exilado de Polis-Vermelha, espelho invertido do Tusk" e § "Fluxo da missão (beat a beat)"; `CHARS.md` § "3. Antagonistas".
 
@@ -285,6 +290,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 - **Entrada:** quando o calendário do jogo chega a 13 de março (entradas de 25/12/2026 07:05 e 15:52).
 - **Acontece:** cena por data, na versão curta ou completa conforme o companheiro já tenha entrado; nenhum texto diz qual companheiro decide a versão do Dia do Tomo (o único que liga a festa a companheiros diz que o Cauã e a Linda costumam ir juntos, depois do arco da Linda), e o texto das duas versões está a escrever (CJ-AB25). A atividade jogável do dia fica: o Gus pode levar um problema técnico à praça e, conforme o problema e a resposta da Pilha, ganha um token raro (entrada de 25/12/2026 06:39).
+- **Roteiro:** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 13.
 - **Próximos:** volta ao nó em curso.
 - **Ref:** `docs/narrative/tradicoes-cultura.md` § "2. Dia do Tomo (13 março)"; `docs/narrative/timeline.md` § "Calendário in-world".
 
@@ -292,6 +298,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 - **Entrada:** quando o calendário do jogo chega a 21 de março, o equinócio de outono (entrada de 25/12/2026 15:52).
 - **Acontece:** cena por data, completa se o Bento já entrou na party e curta se ainda não; o texto das duas versões está a escrever (CJ-AB25).
+- **Roteiro:** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 14.
 - **Próximos:** volta ao nó em curso.
 - **Ref:** `docs/narrative/tradicoes-cultura.md` § "3. Vigília Neo-Sylvania (21 março, equinócio outono)"; `docs/narrative/timeline.md` § "Calendário in-world".
 
@@ -299,6 +306,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 - **Entrada:** quando o calendário do jogo chega a 22 de junho, o solstício de inverno (entrada de 25/12/2026 15:52).
 - **Acontece:** cena por data, completa se a Jaci já entrou na party e curta se ainda não; o texto das duas versões está a escrever (CJ-AB25).
+- **Roteiro:** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 15.
 - **Próximos:** volta ao nó em curso.
 - **Ref:** `docs/narrative/tradicoes-cultura.md` § "4. Dia das Sementes (22 junho, solstício inverno)"; `docs/narrative/timeline.md` § "Calendário in-world".
 
@@ -332,15 +340,16 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 - **Entrada:** CJ2.99.
 - **Acontece:** na entrada das Catedrais de Silício o Dante se oferece para o hack, e a mão modular dele opera em padrão Sterling; o Patch-Zero confirma no Diário, em tempo real. No mini-boss, o Gus desinstala o rootkit em três turnos enquanto a party cobre, e ao fim vem o ponto #5. Depois da revelação, dois lugares já vistos mudam de sentido, sem ninguém comentar: a antena do quintal dos Penkin era a escuta que vigiava o Gus, e o trecho da Área faraday em que todo aparelho se apaga era o único lugar em que ninguém o escutava (decisões do líder de 30/12/2026).
 - **Variáveis:** V-DANTE (insumos: Knowledge alta; V-HILARIO).
-- **Próximos:** CJ3.02a, CJ3.02b ou CJ3.02c; em todos, CJX.07 e, depois, CJ3.01a.
+- **Próximos:** CJ3.02a, CJ3.02b ou CJ3.02c; em todos, CJX.07 e, depois, CJ3.03.
 - **Ref:** `docs/narrative/arco-principal.md` § "Cena de reveal" e § "Etapa 1: Catedrais de Silício, mini-boss Dante"; `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante".
 
 #### CJ3.01a O reduto do Dante depois da traição
 
-- **Entrada:** depois de CJ3.01 e do ramo de V-DANTE, em todos os ramos.
-- **Posição:** depois da traição; se cai antes ou depois da noite do Gus (CJ3.03) não está decidido (CJ-AB34).
+- **Entrada:** depois de CJ3.03 (a noite do Gus), na manhã seguinte, em todos os ramos.
+- **Posição:** depois da noite do Gus, na manhã seguinte, e antes da cena do Almagre (CJ3.04). Decidido pelo líder em 01/01/2027, 18:04 (CJ-AB34).
 - **Acontece:** o grupo volta ao reduto do Dante, nos Ferrovelhos, que o jogador conheceu como casa de amigo, e acha as provas do que ele fazia (decisão do líder de 26/12/2026, entrada das 13:54). Entre elas há um papel da empresa que mostra que o doutor do aparelho do Gus foi afastado para o Gus precisar do Dante; o papel não diz onde o doutor está (decisão do líder de 30/12/2026). O porquê do Dante não entra aqui: a ameaça à mãe só se revela na Caverna (CJ3.08 ou CJ3.16). A cena e o texto do papel não estão escritos.
-- **Próximos:** volta ao tronco.
+- **Próximos:** CJ3.04, com V-ALMAGRE = contar; CJ3.06, com V-ALMAGRE = calar.
+- **Roteiro:** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 7.
 - **Ref:** `docs/design/mundo-topologia.md` §4, item 5, e § "13.2 O lugar que muda de sentido"; `docs/narrative/misterios.md`, MI-59.
 
 #### CJ3.02a Captura
@@ -368,12 +377,12 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 - **Entrada:** logo depois de CJ3.01 e do ramo de V-DANTE, em todos os ramos, antes da masmorra final (entrada de 25/12/2026 01:01).
 - **Acontece:** cena solo do Gus, à noite, no apartamento da família Vance, sem combate, sem o cordão e sem a escolha de perdão; sem fala, o Gus desmonta a peça do aparelho na mesa do quarto e acha a solda que não é do Dante, a da Gargi, a mãe dele, intacta sob o conserto do Dante (entrada de 25/12/2026 15:41; decisão do líder de 01/01/2027, 16:53: "Dante vê a da mãe, Gus a da mãe (Recomendado)").
-- **Próximos:** CJ3.04, com V-ALMAGRE = contar; CJ3.06, com V-ALMAGRE = calar.
+- **Próximos:** CJ3.01a, na manhã seguinte, em todos os ramos; depois, CJ3.04, com V-ALMAGRE = contar; CJ3.06, com V-ALMAGRE = calar.
 - **Ref:** `docs/narrative/arco-principal.md` § "Caverna dos Perdidos (sem número: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax)"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 24/12/2026 22:30 e 23:24 e de 25/12/2026 06:39 e 15:41.
 
 #### CJ3.04 Cena do Almagre
 
-- **Entrada:** V-ALMAGRE = contar, quando o Gus volta à casa do Almagre depois de CJ3.03. Com V-ALMAGRE = calar, a cena não existe.
+- **Entrada:** V-ALMAGRE = contar, quando o Gus volta à casa do Almagre depois de CJ3.01a. Com V-ALMAGRE = calar, a cena não existe.
 - **Acontece:** na casa do Almagre, o Gus conta a traição; o Almagre se cala, agradece e fecha a porta da oficina dos fundos.
 - **Variáveis:** V-ALMAGRE.
 - **Próximos:** CJ3.05.
@@ -389,9 +398,10 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 
 #### CJ3.06 Masmorra final
 
-- **Entrada:** CJ3.05, com os três dias do Almagre ainda correndo, quando V-ALMAGRE = contar; CJ3.03, quando V-ALMAGRE = calar; a cadeia de missões é a única trava de acesso do jogo (C-02), e as listas por ato são travas de história (CJX.13).
+- **Entrada:** CJ3.05, com os três dias do Almagre ainda correndo, quando V-ALMAGRE = contar; CJ3.01a, quando V-ALMAGRE = calar; a cadeia de missões é a única trava de acesso do jogo (C-02), e as listas por ato são travas de história (CJX.13).
 - **Acontece:** cadeia de missões no coração da Selve Profunda, fim da viagem; uma parada é a masmorra de oito níveis sob o Subsolo do Edifício Vance, pelo alçapão sob o tapete da bancada pesada, no próprio subsolo, e outra é a Biblioteca Cintilante, aonde o grupo leva o disco de ouro (CJX.15). O motivo da fuga do Brunus se revela aqui, e o Brunus reaparece no Ato 3 em todos os caminhos; o desfecho da cadeia fica fora deste índice.
 - **Cena curta (detalhe na área cifrada).**
+- **Roteiro:** detalhe na área cifrada.
 - **Próximos:** CJ3.07.
 - **Ordem da Kola (decisão do líder, 30/12/2026: "O Brunus reaparece antes, e o Tusk vem atrás dele (Recomendado)"):** o Brunus reaparece antes do passo 2 do traje (`docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` §3), e o Tusk vem atrás dele. A cadeia de missões segue na mesma ordem.
 - **Ref:** `docs/narrative/arco-principal.md` § "Etapa 2: Masmorra final, no coração da Selve Profunda"; `docs/design/dungeons/kola-sg3-12262-espelho-obsidiana.md` § "3. Cadeia de missão (beat sheet estrutural)"; `docs/design/dungeons/subsolo-vance-disco-de-ouro.md` § "2. Conceito".
@@ -439,6 +449,8 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 - **Variáveis:** V-JANELA (com eco pequeno depois, a escrever, CJ-AB23); V-PERDAO; V-PZ2 (bônus no diálogo final com o Sterling, se recusou).
 - **Cena curta (detalhe na área cifrada).**
 - **Adultos da porta:** o Yakov, a Gargi e a Inácia (CJ-AB26, respondido em 01/01/2027, 17:27).
+- **Roteiro:** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 5.
+- **Roteiro:** detalhe na área cifrada.
 - **Próximos:** CJ3.13.
 - **Ref:** `docs/narrative/arco-principal.md` § "Etapa 5: Cúpula, luta 1, Sterling (chão de cidade)"; `docs/narrative/characters/sterling-locke.md` § "A luta do Sterling: a primeira das duas lutas seguidas da Cúpula"; `docs/narrative/characters/brunus-vetorial.md` § "Arco no clímax (Dragon Victory), exclusivo do branch do perdão a Dante"; `docs/narrative/deep/dragon-victory-deep.md` § "§1. Codinome e linhagem".
 
@@ -581,7 +593,7 @@ flowchart TD
   EPI --> CJP
 ```
 
-Fora do diagrama: os transversais CJX, a visita ao tio Yakov (CJ1.05a) e a volta ao reduto do Dante (CJ3.01a), que esperam posição. As sete dungeons extras, a masmorra opcional do Ato 3, na Selve Profunda, e a do Novo Jogo+ não têm nó, porque a história não passa por elas; a conta está em `docs/design/mundo-topologia.md` § 4, e o detalhe da opcional, na área cifrada (decisão do líder de 30/12/2026).
+Fora do diagrama: os transversais CJX e a visita ao tio Yakov (CJ1.05a), que esperam posição; a volta ao reduto do Dante (CJ3.01a) já tem posição, depois de CJ3.03, e fica fora do diagrama. As sete dungeons extras, a masmorra opcional do Ato 3, na Selve Profunda, e a do Novo Jogo+ não têm nó, porque a história não passa por elas; a conta está em `docs/design/mundo-topologia.md` § 4, e o detalhe da opcional, na área cifrada (decisão do líder de 30/12/2026).
 
 ---
 
@@ -645,7 +657,7 @@ Nada aqui é decisão; cada item espera o líder ou o documento de referência.
 - **CJ-AB31.** O momento da fala em que o jogador ouve o nome da força antiga, Orvela, e que é cortada antes do motivo (decisão do líder de 30/12/2026; `docs/narrative/misterios.md`, MI-06): o momento já está decidido (detalhe na área cifrada); o lugar e o nó seguem em aberto, e as falas não estão escritas. O detalhe é área cifrada. Em aberto, aguarda o líder.
 - **CJ-AB32 (respondido em 01/01/2027; detalhe na área cifrada).** O ponto do Ato 1 em que cai a visita ao tio Yakov, e se ela é obrigatória (CJ1.05a).
 - **CJ-AB33.** A cena em que o Gus instala o adaptador Pythia, um programa do Tavus-Drive, num momento com o Cauã (decisão do líder de 30/12/2026): o ato, o lugar e o nó não estão escolhidos, e a cena não está escrita. Em aberto, aguarda o líder.
-- **CJ-AB34.** O ponto exato da volta ao reduto do Dante (CJ3.01a), em relação à noite do Gus (CJ3.03) e à cena do Almagre (CJ3.04), e a cena. Em aberto, aguarda o líder.
+- **CJ-AB34 (respondido em 01/01/2027, 18:04).** O ponto da volta ao reduto do Dante (CJ3.01a): depois da noite do Gus (CJ3.03), na manhã seguinte, e antes da cena do Almagre (CJ3.04). A cena está no roteiro 7 de `docs/narrative/roteiros-das-cenas-curtas.md`.
 - **CJ-AB35 (respondido em 30/12/2026, 22:11).** A Biblioteca Cintilante (CJX.15): o boato do Ato 1 é da Vanda do Café, na Praça da Compilação; o segundo andar abre no Ato 2, depois de CJ2.00a, com a primeira parte do arquivo que o rádio traz. Quem reabriu a Biblioteca aparece no livro 31 (`docs/narrative/misterios.md`, MI-89). Segue em aberto só o detalhe dos livros 22 a 34 e o texto de todos (`docs/narrative/biblioteca-cintilante.md` § "10. Em aberto, com o líder").
 - **CJ-AB36.** A página 156 do diário da Lia (CJX.08; `docs/narrative/misterios.md`, MI-37): o texto dela, a cena em que a Jaci dá a permissão e o ponto do Ato 3 em que ela acontece. Em aberto, aguarda o líder.
 
