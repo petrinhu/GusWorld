@@ -153,7 +153,7 @@ Trocar "linguagem" por "ferramenta" é o esvaziamento inteiro do Asmódico numa 
 >
 > **GUS:** "Tá funcionando."
 >
-> **DANTE:** "Está. Eu confiro mesmo assim." *(olha pro lado)*
+> **DANTE:** "Tá. Eu confiro mesmo assim." *(olha pro lado)*
 
 Aqui não vaza vocabulário, vaza **comportamento**: o Tavus-Drive é a única coisa que ele nunca deixa de conferir. Na superfície é zelo de mecânico, e é zelo de verdade, porque a competência e o cuidado dele são reais. É isso que faz a traição cortar.
 

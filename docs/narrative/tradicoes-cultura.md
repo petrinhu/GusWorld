@@ -305,7 +305,7 @@ Costumes não-festivos do dia a dia em GusWorld. Apareciam em ambient, dialogue 
 
 - **Cidade (Núcleo Metropolitano):** "**Compila bem.**" (versão coloquial: "tá compilando aí?"). Resposta padrão: "**Roda firme.**" Curto, eficiente.
 - **Periferia Industrial:** "**E aí, mano.**" / "**Tá no fio.**" (referência a estar conectado/seguro). Variação Cauã: "**Tá no volt.**"
-- **Catedrais:** "**A engrenagem te guie.**" Resposta: "**E a tua também.**" Solene mas afetuoso.
+- **Catedrais:** "**A engrenagem te guie.**" Resposta: "**E a sua também.**" Solene mas afetuoso.
 - **Pelicano Branco:** "**Boa raiz.**" / "**Boa colheita.**" (cumprimento por estação).
 - **Zona do Silêncio:** **gesto** (dois dedos tocando a orelha, saudação silenciosa). Verbal: "**Frequência boa.**" Resposta: "**Sem ruído.**"
 - **Setor Mirage:** "**Brilhe bem.**" / "**Cores firmes.**" Cult Mirage adoptado oficialmente em -5; alguns artistas independentes resistem usando saudação Cidade.

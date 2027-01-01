@@ -80,7 +80,7 @@ Sympathizers. **Inácia Berenger**, quarenta e cinco, mãe de Cauã, não-membro
 >
 > *Interceptei doze chamadas hostis nas últimas seis noites, todas em portadora baixa, todas curtas. Padrão de varredura corporativa não, varredura privada. Alguém quer mapear sem deixar fatura administrativa. Anotei.*
 >
-> *Falo da Casa por um momento. Sei que vocês já sabem, mas o silêncio dela não me deixou esta semana. Sebastião não voltou. Foi um dos oito. Aprendi a operar amplificador com Sebastião, e Sebastião aprendeu a ouvir comigo. Quando você aprende dos dois lados do mesmo cabo, a falta dele fica em ambos os ouvidos. Não estou pedindo memória pública. Estou dizendo que o motivo de eu ainda estar aqui é que Sebastião não está.*
+> *Falo da Casa por um momento. Sei que vocês já sabem, mas o silêncio dela não me deixou esta semana. Sebastião não voltou. Foi um dos oito. Aprendi a operar amplificador com Sebastião, e Sebastião aprendeu a ouvir comigo. Quando você aprende dos dois lados do mesmo cabo, a falta dele fica em ambos os ouvidos. Não tô pedindo memória pública. Tô dizendo que o motivo de eu ainda estar aqui é que Sebastião não tá.*
 >
 > *Repito o protocolo, com calma. Não respondam a portadora baixa antes de checar três variações de modulação. Quem responde primeiro entrega faixa. Quem responde devagar guarda faixa. Joaquim entregou o gira-discos com braço novo; mandem confirmação por canal acessório quando chegar, em padrão Óxido curto, três bits, sem ornamento. A Linda quer aumentar volume da resposta às Gêmeas. Ela está certa em parte. Vamos conversar.*
 >

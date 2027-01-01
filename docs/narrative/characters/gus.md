@@ -91,7 +91,7 @@ Verbatim do líder: *"É quase palpável que ele está incomodado, mas permanece
 
 As duas vozes antagônicas na cabeça dele, também verbatim:
 
-- **"isso aqui está chato DEMAIS, quero sair daqui logo"**
+- **"isso aqui tá chato DEMAIS, quero sair daqui logo"**
 - **versus** **"eu não posso incomodar, as pessoas detestam criança chata, até eu não suporto criança chata, mesmo sendo uma"**
 
 **O motor do disfarce é EMPATIA, não autocontrole.** Ele entende que criança impaciente incomoda o ambiente inteiro, e por isso se fecha em si mesmo, disfarçando "muito melhor que crianças da mesma idade". A frase "até eu não suporto criança chata, mesmo sendo uma" é a camada mais dura do personagem: ele aplica a si o julgamento que teme dos outros, e essa camada é **interna**, nunca dita em voz alta.

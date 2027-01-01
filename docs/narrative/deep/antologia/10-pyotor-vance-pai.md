@@ -88,11 +88,11 @@ Eu sorri sozinho, em cima do telhado. Espiral horária é a espiral do caracol c
 
 "Yakov, e a Gargi? Câmbio."
 
-"Tá bem. Trabalhando demais. Mandou lembrança. Disse que se tu passar por aqui no próximo circuito, ela quer te mostrar uma coisa nova que ela compilou. Algo com cifra simétrica, eu não entendi muito. Câmbio."
+"Tá bem. Trabalhando demais. Mandou lembrança. Disse que, se você passar por aqui no próximo circuito, ela quer te mostrar uma coisa nova que ela compilou. Algo com cifra simétrica, eu não entendi muito. Câmbio."
 
 "Eu passo dia oito do mês que vem. Câmbio."
 
-"Anotado. Câmbio e desligo, irmãozinho. Vai dormir. Tu nunca dorme. Câmbio final."
+"Anotado. Câmbio e desligo, irmãozinho. Vá dormir. Você nunca dorme. Câmbio final."
 
 "Câmbio final, Yakov."
 
@@ -104,20 +104,20 @@ Desci do telhado. Acendi a lamparina (o gerador eu desliguei pra economizar dies
 
 > Gustaf,
 >
-> Hoje atendi a Mariana Vanderbist em Pelicano Branco. Ela tem oitenta e nove anos e um câncer que vai matá-la antes do próximo solstício. Eu te conto isso porque tu vai ouvir muita gente, ao longo da tua vida, dizer que médico não deve se apegar. Não acredita. Médico que não se apega vira técnico, e técnico cura órgão, não cura pessoa. Tu, que ainda não escolheu profissão, vai ter que decidir, em algum momento, em qual lado dessa linha tu fica. Eu não vou empurrar tu pra nenhum lado. Só te digo que o lado em que eu fico exige que se chore sozinho, depois, no telhado, debaixo de uma antena.
+> Hoje atendi a Mariana Vanderbist em Pelicano Branco. Ela tem oitenta e nove anos e um câncer que vai matar ela antes do próximo solstício. Eu te conto isso porque você vai ouvir muita gente, ao longo da sua vida, dizer que médico não deve se apegar. Não acredite. Médico que não se apega vira técnico, e técnico cura órgão, não cura pessoa. Você, que ainda não escolheu profissão, vai ter que decidir, em algum momento, em qual lado dessa linha você fica. Eu não vou te empurrar pra nenhum lado. Só te digo que o lado em que eu fico exige que se chore sozinho, depois, no telhado, debaixo de uma antena.
 >
-> Hoje também pensei no nosso nome. Tu é o sétimo Gustaf. O primeiro foi um topógrafo que atravessou os Dutos Infernais com vinte e uma famílias e desenhou um quadrilátero no chão. Eu te conto a história inteira quando tu tiver doze. Por enquanto, fica sabendo que o nome carrega peso, e que o peso não é punição, é convite. Quem aceita o convite, anda mais devagar pelo mundo, porque o mundo precisa de gente que anda devagar.
+> Hoje também pensei no nosso nome. Você é o sétimo Gustaf. O primeiro foi um topógrafo que atravessou os Dutos Infernais com vinte e uma famílias e desenhou um quadrilátero no chão. Eu te conto a história inteira quando você tiver doze. Por enquanto, fique sabendo que o nome carrega peso, e que o peso não é punição, é convite. Quem aceita o convite, anda mais devagar pelo mundo, porque o mundo precisa de gente que anda devagar.
 >
-> Eu escolhi continuar me chamando Pyotor, em vez de Gustaf, como teria sido o costume. Escolhi por homenagem ao Pyotor I Draco, que viveu na Era 1 e fundou a primeira linha Vance. Foi uma escolha minha, e eu te explico um dia, com calma. Tu também vai poder escolher. Nome de família não é cela. É porta. Tu abre se quiser.
+> Eu escolhi continuar me chamando Pyotor, em vez de Gustaf, como teria sido o costume. Escolhi por homenagem ao Pyotor I Draco, que viveu na Era 1 e fundou a primeira linha Vance. Foi uma escolha minha, e eu te explico um dia, com calma. Você também vai poder escolher. Nome de família não é cela. É porta. Você abre se quiser.
 >
-> Tua mãe me contou que tu tá lendo um livro de lógica proposicional que eu não conheço. Mande o título no próximo encontro. Quero ler junto contigo.
+> Sua mãe me contou que você tá lendo um livro de lógica proposicional que eu não conheço. Mande o título no próximo encontro. Quero ler junto com você.
 >
-> Cuida da Gargi. Ela é mais forte do que parece, mas a força dela é a do bambu, que verga sem quebrar, e bambu que verga muito tempo pede descanso. Tu, que mora com ela três semanas por mês, é o descanso dela mais do que tu imagina.
+> Cuide da Gargi. Ela é mais forte do que parece, mas a força dela é a do bambu, que verga sem quebrar, e bambu que verga muito tempo pede descanso. Você, que mora com ela três semanas por mês, é o descanso dela mais do que imagina.
 >
 > Beijo no alto da cabeça,
-> Teu pai, Pyotor.
+> Seu pai, Pyotor.
 >
-> P.S.: o acaceiro da praça aqui em Pelicano Branco floresceu cedo este ano. Tronco vermelho como sempre, flores brancas pequenas. Eu cortei um galho seco que tinha caído sozinho e tô guardando pra ti, pra tu fazer aquele projeto de cabo de bisturi de madeira que tu me prometeu. Não esquece.
+> P.S.: o acaceiro da praça aqui em Pelicano Branco floresceu cedo este ano. Tronco vermelho como sempre, flores brancas pequenas. Eu cortei um galho seco que tinha caído sozinho e tô guardando pra você, pra você fazer aquele projeto de cabo de bisturi de madeira que me prometeu. Não esqueça.
 
 Dobrei a carta em três. Selei com o mesmo Glyph-vyr de cera vermelha que eu uso nas ampolas. Coloquei no envelope, anotei o endereço (apartamento vinte e um, bloco quinze, GusWorld City, Núcleo Metropolitano), e deixei na pilha pra entregar quando eu passasse na agência de Garça-Preta-Nova, daqui a três dias.
 
@@ -131,7 +131,7 @@ Cheguei em Garça-Preta-Nova com o sol já alto. O dispensário daqui é uma cas
 
 Eu desci do veículo, abri a mochila, dispus os cinco instrumentos sobre o pano azul, sempre na mesma ordem. Lavei as mãos. Olhei pra menina, sorri, e disse, na voz cálida que eu reservo pra criança, a voz que aprendi imitando a maneira como o Gustaf, meu Gustaf, fala com bichos pequenos:
 
-"Senta aqui, mocinha. Vai doer um pouquinho no começo, mas depois passa. Eu te prometo. Como é teu nome?"
+"Sente aqui, mocinha. Vai doer um pouquinho no começo, mas depois passa. Eu te prometo. Como é seu nome?"
 
 Ela disse o nome. Eu anotei no caderno de campo. Mais um nome na lista. Mais uma manhã. O dia inteiro pela frente, e depois o circuito, e depois a volta pra GusWorld City no fim do mês, e depois o abraço no Gustaf, que vai estar mais alto do que da última vez (criança de onze anos cresce menos de meio centímetro a cada cinco semanas, mas a mim parece que cresce três, e eu meço sempre, na parede do corredor, com lápis), e depois o jantar com a Gargi, em casas separadas mas com porta de cozinha aberta de uma pra outra, e depois a noite seguinte no telhado, na antena, conversando com o Yakov, e depois outra manhã, e outro vilarejo, e outro paciente.
 

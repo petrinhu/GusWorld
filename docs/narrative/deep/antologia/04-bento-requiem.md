@@ -32,7 +32,7 @@ Velhusto é Mestre-Hierofante da Catedral de São Camilo. Tem (segundo se calcul
 
 Ele parou a três passos de mim e me olhou em silêncio o tempo de catorze tiques do meu cronômetro.
 
-Depois disse: "Bento. Vem comigo. Hoje você desce."
+Depois disse: "Bento. Venha comigo. Hoje você desce."
 
 Eu não perguntei aonde. Quem desce em São Camilo desce, e a pergunta certa não é "aonde" mas "quantos". Velhusto disse, antes que eu pudesse pensar a pergunta. "Quinze degraus. Três, depois cinco, depois sete."
 

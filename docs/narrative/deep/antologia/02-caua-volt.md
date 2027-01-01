@@ -116,7 +116,7 @@ Pego o nó. Pesa quase nada. Pesa tudo.
 
 "Obrigado, Vespa."
 
-"De nada, Volt. Anda. Tua mãe te quer pra almoço."
+"De nada, Volt. Ande. Sua mãe te quer pra almoço."
 
 Ela some na multidão antes que eu pense em responder. Vespa some bem. É treino.
 
@@ -148,7 +148,7 @@ Salvo o script com o nome `volt_oscila_89.pyt`. Backup duplo, pendrive físico e
 
 ## IX
 
-Antes de fechar o terminal, abro uma gaveta lateral. Tem ali uma chave-fenda velha do Salvador, de cabo de madeira escurecida, lâmina de aço-carbono. A Inácia me passou faz uns três anos, sem cerimônia, dizendo "ferramenta tua, sempre foi". Eu nunca questionei a procedência exata. O cabo de madeira tem entalhes, uns vinte e poucos, distribuídos em padrão de grade três por três, com marcas internas: ponto, traço, ponto, espaço, traço. Eu sempre achei que eram marcas aleatórias, decoração de feira.
+Antes de fechar o terminal, abro uma gaveta lateral. Tem ali uma chave-fenda velha do Salvador, de cabo de madeira escurecida, lâmina de aço-carbono. A Inácia me passou faz uns três anos, sem cerimônia, dizendo "ferramenta sua, sempre foi". Eu nunca questionei a procedência exata. O cabo de madeira tem entalhes, uns vinte e poucos, distribuídos em padrão de grade três por três, com marcas internas: ponto, traço, ponto, espaço, traço. Eu sempre achei que eram marcas aleatórias, decoração de feira.
 
 Hoje, com o conector C-89 do pai no bolso e o nó da Vespa no outro, eu olho de novo. Reorganizo mentalmente. Grade três por três, marcas por célula. Não é decoração. É um alfabeto cifrado, daqueles que a subcultura do Pelicano Branco usava nos anos da clandestinidade, faz noventa anos atrás, anterior à fundação oficial da Catedral Asmódica. Cripto-glifo residual, dos mais antigos. Cada célula da grade representa uma letra, e os pontos internos modificam a leitura.
 
@@ -168,7 +168,7 @@ Eu olho a cidade. Vento alto bate em compasso que eu não consigo identificar de
 
 Eu digo em voz baixa, pra ninguém ouvir, pra mim mesmo:
 
-"Poxa, Davi, esse aqui ia ser teu lugar."
+"Poxa, Davi, esse aqui ia ser seu lugar."
 
 Não é frase grande. Não é frase pequena. É a frase do dia. Cataloguei, soltei, segui.
 

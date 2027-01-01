@@ -146,8 +146,8 @@ A química antinatural cobra o preço depois da vitória. Brunus sucumbe, não e
 - "Conheci um Vance, faz tempo. Você puxou a ele mais do que imagina." (ao Gus, foreshadow)
 - "Eu destruí. Tudo. As notas também. Não pergunte mais." (única vez que a voz endurece)
 - "Um amigo não me copia. Um amigo segue de onde eu paro." (sobre Pyotor I, desfaz a suspeita de clone)
-- "O tempo não me poupou por bondade. Me deixou para trás. Aprende com isso: gasta o teu tempo com quem importa, enquanto ele importa." (ao Gus)
-- "Seu pai mandou notícia. Está bem. Está cansado. Está orgulhoso e não sabe dizer. Isso eu reconheço de longe."
+- "O tempo não me poupou por bondade. Me deixou para trás. Aprenda com isso: gaste o seu tempo com quem importa, enquanto ele importa." (ao Gus)
+- "Seu pai mandou notícia. Tá bem. Tá cansado. Tá orgulhoso e não sabe dizer. Isso eu reconheço de longe."
 - "Setecentos anos sem pressa. Hoje eu tenho." (clímax, Arco Dragon, única vez que ele corre)
 - "Você me contou de um amigo, uma vez. Não sabia que ia ser eu a terminar a frase dele." (Pyotor Vance, velando Brunus no pós-clímax)
 

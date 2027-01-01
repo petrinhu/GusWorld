@@ -78,7 +78,7 @@ Gus + Dante neutralizam patrulha FIR. Dante demonstra habilidade técnica. Cena 
 
 **Crise:** Diretor Cassiano Vorto da FIR convoca Dante para "ajuste de contas"; Dante precisa visitar bunker FIR para "saquear ferramentas" (cobertura). Gus pode acompanhar opcionalmente.
 
-**Reflexão filosófica falsa:** Dante encena dúvida: "será que estou no caminho certo? a oficina é tudo?" Gus responde sinceramente. Dante absorve sem internalizar. **Player de Knowledge alta percebe a falsidade**; player normal não.
+**Reflexão filosófica falsa:** Dante encena dúvida: "será que tô no caminho certo? a oficina é tudo?" Gus responde sinceramente. Dante absorve sem internalizar. **Player de Knowledge alta percebe a falsidade**; player normal não.
 
 **Resolução:** vitória aparente. Dante volta. **Telemetria do Gus sobe para ~50% espelhada.** Os 100% e a degradação visível dos stats (B.7 mecânico) chegam três recrutamentos depois da entrada do Dante ou no fim do último arco do Ato 2, o que vier primeiro.
 
@@ -148,7 +148,7 @@ Rootkit progride em ondas:
 ## Pulled quotes
 
 - "Histórico é peso morto." (Cena 4)
-- "Force push, mais limpo. O histórico fica limpo." (Cena 4)
+- "Push forçado, mais limpo. O histórico fica limpo." (Cena 4)
 - "Pode mexer aí. Eu seguro o passo." (operacional)
 - "Bento se preocupa demais com tradição." (Cena 4, passing comment, foreshadow)
 - (climax) "Eu não pedi pra você confiar."

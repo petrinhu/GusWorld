@@ -108,7 +108,7 @@ A mistura fina (Hz exatos, camadas, mixagem) se fecha de ouvido (`docs/narrative
 ## 6. NPCs ambientais
 
 **Tipos genéricos:**
-- **Monges da Ordem Recursiva** (4-6 vistos circulando a qualquer momento): vestes de latão envelhecido + preto-titânio + branco-osso. Saudação canônica: "A engrenagem te guie." Resposta: "E a tua também." Quietos, deliberados, observam mais que falam.
+- **Monges da Ordem Recursiva** (4-6 vistos circulando a qualquer momento): vestes de latão envelhecido + preto-titânio + branco-osso. Saudação canônica: "A engrenagem te guie." Resposta: "E a sua também." Quietos, deliberados, observam mais que falam.
 - **Aprendizes** (3-5 entre 8-16 anos): versão simplificada das vestes mestres, sem detalhes em latão. Carregam ferramentas miniaturas. Fazem perguntas. Sincronizam cronômetros secundários sob supervisão.
 - **Peregrinos urbanos** (1-3 visitantes do Núcleo Metropolitano por dia): pessoas que vêm pra Vigília ou pra contemplação curta. Vestuário cidade. Comportam-se com etiqueta silente. Alguns deixam pequenas oferendas no altar lateral.
 - **Scholars dissidentes** (raros, 1-2 em todo o jogo): acadêmicos Era 2 expulsos das universidades públicas por defenderem C-Arcane antigo contra DRE Sterling. Vivem temporariamente na catedral, em troca de catalogação de cripto-glifos. Roupas civis surradas.

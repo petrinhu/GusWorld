@@ -147,7 +147,7 @@ No bairro em que a sucata some de um dia para o outro, ninguém tira nada da ban
 
 - **As duas ofertas:** a peça aceita fica à vista; a recusada, virada para a parede.
 - **O campo:** o terreno baldio atrás do portão.
-- **"Onde está o teu irmão?":** o posto parado. Ninguém pergunta em voz alta; quem pergunta é o jogador.
+- **"Onde está o seu irmão?":** o posto parado. Ninguém pergunta em voz alta; quem pergunta é o jogador.
 - **O chão que não dá mais fruto a Caim:** o único terreno do bairro onde o mato não nasce.
 - **O sinal que protege Caim:** o risco na madeira, e o bairro que depena tudo e não toca na bancada.
 - **A errância:** depois da cena, Caim nunca mais é visto; o posto dele trabalha sem ele à vista.

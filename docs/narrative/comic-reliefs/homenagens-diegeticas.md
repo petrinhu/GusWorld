@@ -277,7 +277,7 @@ Na margem do Rio Lentíssimo, dentro da Orla Recursiva, Gus encontra um velho ma
 > "Comi uma coisa, uma vez. Ganhei força. Perdi o mar pra sempre, não boio mais, nem tentando. Engraçado o preço que a gente paga sem ler o rótulo antes."
 
 Ele nunca entra na água, nem se Gus oferecer ajudar. Se Gus se oferece pra consertar o barco encalhado, ele recusa:
-> "Esse aí não sai mais do lugar. Mas o mapa sai. Leva um pedaço, se quiser sonhar também."
+> "Esse aí não sai mais do lugar. Mas o mapa sai. Leve um pedaço, se quiser sonhar também."
 
 Dá ao jogador um **Fragmento-de-Rota** (item de lore, sem função mecânica; desbloqueia entrada de Diário sobre um mar que ninguém no mundo GusWorld já viu de verdade).
 

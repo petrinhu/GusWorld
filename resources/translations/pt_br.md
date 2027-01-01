@@ -557,7 +557,7 @@ O desenho ali não fecha. Tem um padrão, eu sei que tem.
 (Só aceno e sigo andando.)
 
 ## DIALOGUE_NPC_INTRO_N2A_CURIOSO
-Se eu contasse, estragava a graça. Olha direito, moço.
+Se eu contasse, estragava a graça. Olhe direito, moço.
 
 ## DIALOGUE_NPC_INTRO_N2B_PRAGMATICO
 Perigo tem em toda esquina. Segue reto que o resto se mostra.
@@ -779,7 +779,7 @@ Então sente direito, que é longo.
 # de chapa uma bateria de carga baixa; ensina sem explicar que mana e carga de
 # bateria são o mesmo recurso (C-16).
 ## DIALOGUE_INACIA_BATERIA_N01_POUCOMANA
-Essa bateria tá com pouco mana. Põe pra carregar.
+Essa bateria tá com pouco mana. Ponha pra carregar.
 
 ## §7. Errors + mensagens sistema
 

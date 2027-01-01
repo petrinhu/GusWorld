@@ -66,7 +66,7 @@ Cripto-glifos espiralados gravados nos doze pilares de nave principal resistem �
 >
 > *Faltam mestres ativos. Ardenia adiantaria meio passo de nós em decifragem fina de pilar três, e Cândido pegaria o erro de transcrição da linha quatorze antes de o copista chegar à linha quinze. Os dois discordariam de mim sobre São Vargas, e os dois defenderiam a decisão que tomamos depois de discordar dela, porque foi isso que nos ensinaram a fazer. Felippe leu errado o que estava escrito certo, e morreu por leitura errada, e a Ordem não vai escrever isso em fólio público nem deveria. Há perdas que pedem para ficar audíveis, escreveu Beatriz na margem de Bento a semana passada, sobre o cronômetro do rapaz que adianta meio segundo por semana desde o funeral. Eu não recalibraria também.*
 >
-> *Atelaiá fechava cada caderno com a fórmula a engrenagem te guie. Eu respondo, em latim, em voz baixa, sozinho nesta sala que cheira a ashlar polido recém-lavado: e a tua também. O que dura, dura.*
+> *Atelaiá fechava cada caderno com a fórmula a engrenagem te guie. Eu respondo, em latim, em voz baixa, sozinho nesta sala que cheira a ashlar polido recém-lavado: e a sua também. O que dura, dura.*
 
 ## 7. Sombra e ambiguidade
 

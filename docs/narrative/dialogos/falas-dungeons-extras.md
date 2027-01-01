@@ -191,8 +191,8 @@ Decisão do líder de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de 28/12/
 - **Animadas:** SAU-01 "Oi, Gus! Que alegria encontrar você."; SAU-02 "E aí, Gus! Que bom te ver!"; SAU-03 "Oi, Gus! Hoje eu acordei cantando."; SAU-04 "Olá, Gus! Fico feliz quando alguém vem falar comigo."; SAU-05 "Oi, Gus! Se eu soubesse que você vinha, tinha feito bolo."
 - **Neutras:** SAU-06 "Oi, Gus..."; SAU-07 "Oi, Gus. Fique à vontade."; SAU-08 "Oi, Gus. Tá de passagem, né?"; SAU-09 "Oi, Gus. Hum, por onde eu começo..."; SAU-10 "Ô, Gus, escuta só..."
 - **Desanimadas:** SAU-11 "Ah... oi, Gus."; SAU-12 "Olá, Gus. Ando meio sem ânimo..."; SAU-13 "Oi, Gus. Estou com preguiça até de dizer oi..."; SAU-14 "Ah, Gus. Nenhuma novidade, como sempre..."; SAU-15 "Oi, Gus. Hoje não é o meu dia..."
-- **Irônicas:** SAU-16 "Olha só, Gus. Pode chegar, que não tem fila pra conversar."; SAU-17 "Olá, Gus. Por aqui, a emoção não para..."; SAU-18 "Oi, Gus. Prometo não falar do tempo."; SAU-19 "Oi, Gus. Pode relaxar, hoje eu estou de bom humor. Acho."; SAU-20 "Oi, Gus. Se procura alguém de bom papo, achou. Mais ou menos."
-- **Irritadas:** SAU-21 "Não sei por que desejam bom dia, ultimamente tudo está ruim. Mas com você eu falo..."; SAU-22 "Grr... Desculpa, Gus, não é com você. É com o resto."; SAU-23 "Hoje tudo me irrita. Menos você, Gus. Por enquanto..."; SAU-24 "Não me pergunta como estou, Gus, que a resposta é feia."; SAU-25 "Oi, Gus. Reclamação eu tenho de sobra, mas vou falar de outra coisa."
+- **Irônicas:** SAU-16 "Olha só, Gus. Pode chegar, que não tem fila pra conversar."; SAU-17 "Olá, Gus. Por aqui, a emoção não para..."; SAU-18 "Oi, Gus. Prometo não falar do tempo."; SAU-19 "Oi, Gus. Pode relaxar, hoje eu tô de bom humor. Acho."; SAU-20 "Oi, Gus. Se procura alguém de bom papo, achou. Mais ou menos."
+- **Irritadas:** SAU-21 "Não sei por que desejam bom dia, ultimamente tudo tá ruim. Mas com você eu falo..."; SAU-22 "Grr... Desculpa, Gus, não é com você. É com o resto."; SAU-23 "Hoje tudo me irrita. Menos você, Gus. Por enquanto..."; SAU-24 "Não me pergunte como tô, Gus, que a resposta é feia."; SAU-25 "Oi, Gus. Reclamação eu tenho de sobra, mas vou falar de outra coisa."
 
 - **Segunda conversa, depois da visita:** o morador solta uma saudação sorteada do lugar antes da fala (resposta do líder: "Sauda antes (Recomendado)"). A regra vale para os 18 lugares do sorteio (decisão do líder de 30/12/2026, verbatim: "Vale para os 18 (Recomendado)"). Quem cuida do jardim na Zona do Silêncio continua só com o gesto antes da fala.
 
@@ -288,12 +288,12 @@ Aprovadas pelo líder: 1 a 27 em 28/12/2026 ("Aprovo as três" em cada lugar) e 
 
 - **Pós-visita 22**, quem planta milho, de enxada no ombro: "Nunca vi coisa igual na vida, você indo lá. Agora olha essa parada, o maior truque do mundo: a espiga em pé na ponta do dedo... peraí... peraí... caiu. Mas foi quase. Quase mesmo."
 - **Pós-visita 23**, criança do recorde, com soluço: "Você bateu o recorde... hic... maneiro demais. Faz uma careta pra mim? Rindo passa. Mais feia... mais... hic. Não passou."
-- **Pós-visita 24**, quem debulha milho na varanda, com a bacia no colo: "Sabe quem foi lá? Você. E sabe onde foi parar o meu chinelo? No chão, claro. Pega pra mim? Se eu levanto, essa parada vira e é milho pra todo lado."
+- **Pós-visita 24**, quem debulha milho na varanda, com a bacia no colo: "Sabe quem foi lá? Você. E sabe onde foi parar o meu chinelo? No chão, claro. Pegue pra mim? Se eu levanto, essa parada vira e é milho pra todo lado."
 
 ### Margem-do-Pelicano (paulistano)
 
 - **Pós-visita 25**, criança: "Duvido... tá, foi. Então duvido você me pegar no pega-pega, e olha que eu tô com a mão cheia de mexerica. Duvido, duvido!"
-- **Pós-visita 26**, quem planta batata, de joelhos na terra: "Olha ele, que entrou ali. Agora me ajude aqui, moleque: tem uma minhoca nessa batata... com licença, dona minhoca... põe ela de volta na terra pra mim? Com cuidado. Desculpa o incômodo, dona minhoca."
+- **Pós-visita 26**, quem planta batata, de joelhos na terra: "Olha ele, que entrou ali. Agora me ajude aqui, moleque: tem uma minhoca nessa batata... com licença, dona minhoca... ponha ela de volta na terra pra mim? Com cuidado. Desculpa o incômodo, dona minhoca."
 - **Pós-visita 27**, quem sabe da vida de todo mundo: "Você não sabe da maior, moleque... você entrou ali! E eu, que sei da vida de todo mundo, fiquei sabendo agora. Isso não fica assim, viu."
 
 ### Selve-do-Norte (brasiliense)
@@ -412,7 +412,7 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 
 ### Vale Ferraz (carioca; textos novos, aprovados em 30/12/2026)
 
-- **Animada:** "Oi, Gus! Bom demais ter visita. Chega mais!" (texto novo)
+- **Animada:** "Oi, Gus! Bom demais ter visita. Chegue mais!" (texto novo)
 - **Neutra:** "Oi, Gus. Tô aqui, como sempre. O que manda?" (texto novo)
 - **Desanimada:** "Hoje o corpo tá doendo até no cabelo, Gus. Mas diga." (texto novo)
 - **Irônica:** "Chegou bem na hora do biscoito, Gus... só que eu já comi tudo. O que é que você conta?" (texto novo)

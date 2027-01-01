@@ -208,7 +208,7 @@ Cor institucional: latão oxidado + preto-titânio + branco-osso.
 ### Tradições internas
 
 - **Sinal do compilador:** cruz no peito sobre o cronômetro mecânico. Mestres + aprendizes. Bento ([[comic-reliefs/cena-01-sexta-feira-cinco-da-tarde|comic-reliefs cena 1]]).
-- **Cumprimento canônico:** "A engrenagem te guie." / "E a tua também."
+- **Cumprimento canônico:** "A engrenagem te guie." / "E a sua também."
 - **Pão-de-engrenagem:** alimento cerimonial em Vigílias e aniversários ([[tradicoes-cultura]] §3, §9).
 - **Sincronização ritual dos cronômetros:** todos os cronômetros mecânicos pessoais dos mestres são sincronizados ritualmente uma vez por ano (Vigília Neo-Sylvania). Cronômetro fora de sincronia indica "negligência ou apostasia".
 - **Recitação dos nomes Neo-Sylvania:** lista de ~40 nomes preservados em cripto-glifos é recitada anualmente em latim litúrgico. Crianças da Ordem aprendem por exposição.
@@ -274,7 +274,7 @@ Dante entrou na FIR aos 8 anos como aprendiz técnico subsidiado e passou à ope
 
 ### Símbolo visual
 
-**Triângulo amarelo de reciclagem ironicamente subvertido**: três setas que parecem girar mas, em close, **giram para fora**, não em ciclo. Detalhe sutil que NPCs comentam: "olha bem, não é o triângulo de verdade." Aparece em:
+**Triângulo amarelo de reciclagem ironicamente subvertido**: três setas que parecem girar mas, em close, **giram para fora**, não em ciclo. Detalhe sutil que NPCs comentam: "olhe bem, não é o triângulo de verdade." Aparece em:
 
 - Caminhões da frota.
 - Uniformes de soldados-técnicos.

@@ -83,7 +83,7 @@ Contraponto ao Gus/"Dragon" (líder frio e calculista em batalha): o Cauã é o 
 - EN: "We're solid, bro. I'm taking point."
 
 **Descarregar o EMP**
-- PT: "Toma essa carga!" (soco no ar, onda cyan expande dos nós acumuladores)
+- PT: "Tome essa carga!" (soco no ar, onda cyan expande dos nós acumuladores)
 - EN: "Eat this charge!"
 - PT: "Descarregando... AGORA!"
 - EN: "Discharging... NOW!"
@@ -1145,7 +1145,7 @@ Regra de voz (decisão do líder, ponto 2): a frieza de Dante não é um estado 
 
 Nesta fase Dante soa quase como o Bento júnior, o vocabulário Asmódico ainda não denuncia vazio nenhum pra quem não sabe procurar.
 
-- DANTE (PT): "Chega mais. Deixa eu ver esse fio." (ajusta o estilete, sem pressa) "Não é nada. Eu resolvo rápido."
+- DANTE (PT): "Chegue mais. Deixa eu ver esse fio." (ajusta o estilete, sem pressa) "Não é nada. Eu resolvo rápido."
 - DANTE (EN): "Come here. Let me see that wire." (adjusts the tool, unhurried) "It's nothing. I'll fix it quick."
 - *Camada oculta:* calor genuíno na entrega (é a Strength real dele, ele ajuda de verdade); o glance de 1s já está ativo, mas curto e raro o bastante pra passar despercebido numa primeira leitura.
 

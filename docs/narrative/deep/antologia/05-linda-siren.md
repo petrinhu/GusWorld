@@ -62,7 +62,7 @@ Mara cantou. Eu fechei os olhos. Tentei pegar a linha dela em cima do ruído.
 
 A gente fez isso por uns quinze minutos. Eu errava menos com o tempo. O ruído branco da caixinha empurrava a melodia da Mara pra dentro de um vidro, e eu tinha que enxergar o vidro pra extrair o que estava dentro. No fim ela desligou, e o silêncio do Posto 7 entrou de volta como água em recipiente. Eu sempre esqueço como é cheio o silêncio depois do ruído.
 
-"Você está pronta pra escutar uma coisa que sua mãe escutou aos vinte e dois", ela disse.
+"Você tá pronta pra escutar uma coisa que sua mãe escutou aos vinte e dois", ela disse.
 
 ---
 
@@ -80,7 +80,7 @@ Ela me cumprimentou com a cabeça. A Brígida cumprimenta com a cabeça porque, 
 
 A Brígida sentou na pedra bruta, do lado da Mara que estava na pedra polida. Pousou o leitor de microfilme no colo. Apertou um botão. A luz cyan virou uma página projetada no chão, a página tinha caracteres que eu nunca tinha visto, formas em cunha, traços que pareciam plantadas de cima pra baixo. Sumeriano arcaico, ela disse. Eu repeti em voz baixa só pra sentir. Su-mé-rio-ar-cai-co. Cinco sílabas. Eu gosto de cinco sílabas.
 
-"Esse é o Tablete da Pancada de Neve", a Brígida falou. "A Camila Neumann, sua bisavó-tia, traduziu pela primeira vez vinte e um anos atrás. Eu revisei treze anos atrás. Você está vendo a página oito. É a única que eu deixo você ver hoje. As outras vão chegando."
+"Esse é o Tablete da Pancada de Neve", a Brígida falou. "A Camila Neumann, sua bisavó-tia, traduziu pela primeira vez vinte e um anos atrás. Eu revisei treze anos atrás. Você tá vendo a página oito. É a única que eu deixo você ver hoje. As outras vão chegando."
 
 Eu não fiz pergunta. Aprendi com a Mara a esperar.
 
@@ -112,7 +112,7 @@ Três. Cinco. Oito. Eu guardei.
 
 A Brígida olhou pra Mara. A Mara mexeu no cordão de oitenta e nove nós, deslizou o polegar por uns sete ou oito nós seguidos, e parou.
 
-"Tem", a Brígida disse. "E a gente está aprendendo a contra-cantar. Não pra falar a língua, pra impedir que a língua entre. É pra isso que serve o Underground. É pra isso que serve a Zona. Você achou que era música. É música também, mas é também antídoto. Por isso a Câmara do Equinócio Acústico existe."
+"Tem", a Brígida disse. "E a gente tá aprendendo a contra-cantar. Não pra falar a língua, pra impedir que a língua entre. É pra isso que serve o Underground. É pra isso que serve a Zona. Você achou que era música. É música também, mas é também antídoto. Por isso a Câmara do Equinócio Acústico existe."
 
 A Câmara do Equinócio Acústico. Joaquim Bartolomeu decifrou três anos atrás, no equinócio. Eu nunca entrei. Sei a porta. Sei onde fica. Sei o que se diz dela em rodinha de iniciados, e o que se diz é pouco, mas é o suficiente: lá dentro, qualquer som emitido encontra um cancelamento orgânico que vem da própria geometria da câmara, e quem canta lá canta contra si mesmo, e quem sobrevive ao próprio cancelamento sai sabendo coisas. Joaquim não saiu inteiro. Saiu o suficiente. A Mara diz que um dia eu entro. A Brígida não fala disso.
 

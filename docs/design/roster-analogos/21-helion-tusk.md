@@ -148,7 +148,7 @@ Helion Tusk é **imigrante da mesma Polis-Vermelha**. É o espelho estrutural de
 8. **"Tusk achado DORMINDO no chão"** (revelação em 8 beats, no início da manhã, na própria linha de montagem):
    1. acorda grogue, desorientado;
    2. nomeia a acusação de Cardoso diretamente, sem se fazer de vítima;
-   3. mostra ao vivo uma "Mão" (autômato) salvando um trabalhador de um acidente, prova física contra a acusação;
+   3. mostra ao vivo uma "Mão" (autômato) salvando um trabalhador de um acidente, prova física contra a acusação; a Mão age sozinha, ninguém manda nela;
    4. corrige Cardoso **com fatos**, não com gritos nem discurso: tom oposto ao de Cardoso;
    5. revela a própria origem em Polis-Vermelha (espelho de Cardoso, agora explícito pro jogador);
    6. deixa claro que fazer o bem, pra ele, é melhorar a **TechnoMagik**: mostrado (a "Mão" salvando alguém), não sistemas assistencialistas/coletivistas/paternalistas;

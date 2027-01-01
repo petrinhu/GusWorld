@@ -32,7 +32,7 @@ Plataforma elevada na entrada do nível 1, descendo do Núcleo Metropolitano. Ca
 
 **Função narrativa:** estabelece controle oficial FIR. Cauã sabe rotas que contornam (acesso pela brecha do setor 4-norte; ver §2.4). Tensão silenciosa: oficialmente o lugar é da FIR; operacionalmente, qualquer um que conhece os Dutos passa por baixo.
 **Primeira impressão:** câmera abre na cabine de longe. Dois guardas conversando entediados. Drone cortando o ar. Player vê a opção legítima e a impossibilidade de usá-la sem credencial.
-**Gancho exploratório:** primeira aproximação ao arco Cauã. Sub-quest opcional Knowledge Bronze: Gus pode hackear o painel da catraca diretamente (puzzle C-Arcane vs sistema FIR). Cauã, se já recrutado: "compila e roda. eu te mostrava o atalho, mas se tu quer abrir a porta pela cara, eu adoro."
+**Gancho exploratório:** primeira aproximação ao arco Cauã. Sub-quest opcional Knowledge Bronze: Gus pode hackear o painel da catraca diretamente (puzzle C-Arcane vs sistema FIR). Cauã, se já recrutado: "compila e roda. eu te mostrava o atalho, mas se você quer abrir a porta pela cara, eu adoro."
 
 ### 2.3 Quartel-General dos Runners (nível 3, setor 4-leste)
 
@@ -77,7 +77,7 @@ Nível 5, profundidade 80m. Pilar de pedra escura, dois metros de diâmetro, cra
 | **Caderno de Bel Galvão** | Em cima da mesa-placa | Bel anota observações táticas de combate. Letra grande, blocada, organizada. Cauã consulta antes de plano grande. |
 | **Pichação Pythia rebelde nos corredores 4-leste** | Paredes do nível 3 | Letras gigantes em verde-LED-spray: "while alive: roda", slogan do scripter rebelde Vespa (ver §6). |
 | **Cano de cobre rachado (Era 2)** | Nível 4, lateral direita | Vaza vapor lento permanentemente. Os runners chamam de "respiração do duto". Som de fundo característico do nível 4. Reparo pendente há 8 anos. |
-| **Sensor Sterling Corp parafusado no teto nível 2** | Quatro pontos no teto do núcleo operacional | Cada sensor monitora fluxo térmico. Cabo desce até caixa de transmissão que envia dados pra Sterling. Instalados em -2. Cauã queria arrancar; Inácia disse "deixa, eles te procuram se sumir". Sensores ficam. Provocação visível. |
+| **Sensor Sterling Corp parafusado no teto nível 2** | Quatro pontos no teto do núcleo operacional | Cada sensor monitora fluxo térmico. Cabo desce até caixa de transmissão que envia dados pra Sterling. Instalados em -2. Cauã queria arrancar; Inácia disse "deixe, eles te procuram se sumir". Sensores ficam. Provocação visível. |
 | **Lápide informal Davi Berenger (mural lateral)** | Túnel curto que conecta QG ao corredor da subestação 7 antiga | Mural feito por Cauã aos 11 anos: nome riscado com fio queimado direto na parede. "Davi B. 16. desligaram a luz dele." Sem mais texto. Cauã passa de cabeça baixa toda vez. Pillar 4. |
 | **Cubo de sucata (jogo Cubo do Cauã)** | Canto do QG, esquerda | Brincadeira regional ([[tradicoes-cultura]] §Brincadeiras infantis). Cauã campeão histórico. Crianças desafiam Gus a brincar; opcional, Pillar 4 fun. |
 | **Carcaça de drone Sterling derrubado** | Pendurada como troféu acima da entrada QG | Pirilampo e Bel derrubaram em -1. Único drone Sterling efetivamente capturado por runners até hoje. Olho-vermelho do drone foi quebrado deliberadamente; placa de identificação raspada. |
@@ -169,7 +169,7 @@ Eles correm pra escada. Sobem nível 3 → 2. Calor explodindo (turbina parou de
 
 Cauã chega no terminal 2. Olha pra tela. Linhas Pythia rolando em vermelho: erro em cascata. Sub-rotina de regulagem térmica entrou em loop infinito porque um sensor Sterling no teto deu leitura espúria (sensor falho ou sabotado pelo próprio Sterling pra forçar reset operacional; Knowledge alta destrava resposta).
 
-Hosvaldo grita do outro lado: "GAROTO. TEU SCRIPT DE EMERGÊNCIA."
+Hosvaldo grita do outro lado: "GAROTO. SEU SCRIPT DE EMERGÊNCIA."
 
 Cauã não responde. Mãos no teclado. Escreve seis linhas em quinze segundos. Compila. Compila de novo. Roda. Tela vai de vermelho pra amarelo.
 

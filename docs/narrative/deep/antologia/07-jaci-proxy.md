@@ -42,11 +42,11 @@ Ficou em pé. Esperou. Eu sabia que ela estava esperando porque tinha vindo dize
 
 Esperei.
 
-"É sobre tua mãe."
+"É sobre sua mãe."
 
 Eu não disse nada. Apertei a alça da bolsa.
 
-"Não é coisa nova nova. É coisa que a gente sabia em parte e que a gente vai te entregando aos pedaços porque tu já tem idade pra escutar o pedaço de hoje. A vó concordou. Eu ofereci."
+"Não é coisa nova nova. É coisa que a gente sabia em parte e que a gente vai te entregando aos pedaços porque você já tem idade pra escutar o pedaço de hoje. A vó concordou. Eu ofereci."
 
 "Tá."
 
@@ -72,7 +72,7 @@ Eu agachei de novo. Olhei o fungo de pertinho. Os sete anéis concêntricos. Um,
 
 A Tatauín ajoelhou do lado. Não tocou no fungo. A gente respeita. Ficou um tempo olhando.
 
-"Eu não vim te entregar isso pra te machucar, Jaci. Vim pra te entregar porque tu já tem idade pra colocar a peça no caderno. Tua mãe leu o que a gente só leu oito anos depois. Não foi descuido. Foi cedo demais. A gente lê cedo demais às vezes. Não é falha. É a hora de quem leu."
+"Eu não vim te entregar isso pra te machucar, Jaci. Vim pra te entregar porque você já tem idade pra colocar a peça no caderno. Sua mãe leu o que a gente só leu oito anos depois. Não foi descuido. Foi cedo demais. A gente lê cedo demais às vezes. Não é falha. É a hora de quem leu."
 
 Eu pensei na vó dobrando o relato da Tatauín em três e guardando no bolso interno do manto. Pensei na Lia anotando cinco e pausa na carta pro Bartolomeu, três meses antes. Pensei em quantos cadernos-semente atrás de quantas anciãs guardavam quantos relatos dobrados em três. Não chorei. Anotei na cabeça pra anotar no caderno depois.
 
@@ -88,7 +88,7 @@ A vó estava na bancada quando eu cheguei. Tinha uma ampola hermética antiga na
 
 "Vó."
 
-"Senta."
+"Sente."
 
 Sentei no banquinho do lado dela. O banquinho tinha cinco pés de madeira porque a vó dizia que tripé é instável e quatro pés sempre desnivela em chão de terra batida, mas cinco pés acomoda. O banquinho era do bisavô. Tinha mais de cem anos. Eu já tinha contado os anéis da madeira do tampo uma vez, com cuidado, em luz oblíqua, e tinha desistido entre o oitenta e três e o oitenta e nove porque o anel mais externo se confundia com a borda. Sempre que sentava nele, eu pensava em parar de contar antes do oitenta e nove na próxima vez. Nunca conseguia.
 
@@ -114,7 +114,7 @@ A vó sorriu. Foi um sorriso seco, o tipo que ela dá quando vai me ensinar uma 
 
 "Por que hoje?"
 
-"Por que cinco e pausa, há oito anos, leu sua mãe. Por que quatro e pausa, hoje, lê você. Por que a Tatauín te contou. Por que tu agachou três vezes pra confirmar o fungo. Por que tu reconheceu a sequência sem precisar repetir o nome dela. Tu já tá pronta pra plantar uma semente que ficou noventa e dois anos esperando."
+"Por que cinco e pausa, há oito anos, leu sua mãe. Por que quatro e pausa, hoje, lê você. Por que a Tatauín te contou. Por que você agachou três vezes pra confirmar o fungo. Por que você reconheceu a sequência sem precisar repetir o nome dela. Você já tá pronta pra plantar uma semente que ficou noventa e dois anos esperando."
 
 Eu não falei. Peguei a ampola. O vidro era frio.
 

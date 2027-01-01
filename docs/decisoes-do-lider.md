@@ -6912,7 +6912,7 @@ Entre aspas, as respostas abertas, verbatim, com a hora. O texto das falas fica 
 - **19:20, falas antigas do Gus, partes 1 a 3:** "Aprovo (Recomendado)" em cada parte.
 - **19:20, pompa do "subiremos" (cena 1):** "Essa pompa é de propósito?" "Sim, deixa como está (Recomendado)".
 
-## 2027-01-01, 18:03 a 19:38, roteiros das cenas antigas, lei GW-45 e respostas do fim da tarde
+## 2027-01-01, 18:03 a 19:46, roteiros das cenas antigas, lei GW-45 e respostas do fim da tarde
 
 Entre aspas, a resposta do líder, verbatim, com a hora. As cenas cifradas aparecem só como "detalhe na área cifrada". Os roteiros abertos estão em `docs/narrative/roteiros-das-cenas-curtas.md` (roteiros 5 a 15), com a numeração de cada arquivo; os cifrados, em `docs/_secret/roteiros-das-cenas-curtas.md`.
 
@@ -6934,3 +6934,8 @@ Entre aspas, a resposta do líder, verbatim, com a hora. As cenas cifradas apare
 - **19:38, eco do Faraday (roteiro 12, batidas 3 e 5):** "Não encosta, só faz o gesto (Recomendado)" (o Gus sente um formigamento, e a mão fecha sozinha). Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 12.
 - **19:38, receita do espaguete, grafia:** "Pode corrigir (Recomendado)"; grafia: "Espaguete passado no alho refogado na manteiga e azeite, com camarões sem casca nem cabeça, servido com queijo parmesão ralado, um raminho de manjericão, orégano, pimenta preta moída na hora e um fio de azeite." Aplicado em `docs/design/mecanicas/comidas-ingredientes-craft.md` §5.5.1h, no texto exibido ao jogador.
 - **19:38, cena cifrada:** detalhe na área cifrada.
+- **19:43, carta do Pyotor (`docs/narrative/deep/antologia/10-pyotor-vance-pai.md`, §VI):** "Aprovo (Recomendado)", com o texto completo mostrado. Verbatim do arquivo de respostas: "só tu→você, teu→seu e as formas que vêm junto, e mais: "matá-la" → "matar ela"; "Eu não vou empurrar tu pra nenhum lado" → "Eu não vou te empurrar pra nenhum lado"; "contigo" → "com você"; "é o descanso dela mais do que tu imagina" → "é o descanso dela mais do que imagina"; "pra ti, pra tu fazer ... que tu me prometeu" → "pra você, pra você fazer ... que me prometeu"; "Não acredita" → "Não acredite"; "fica sabendo" → "fique sabendo"; "Cuida da Gargi" → "Cuide da Gargi"; "Não esquece" → "Não esqueça"."
+- **19:43, Yakov no rádio e frase do Gus na ficha:** "Aprovo (Recomendado)": "Disse que, se você passar por aqui no próximo circuito, ela quer te mostrar uma coisa nova que ela compilou."; "Vá dormir. Você nunca dorme. Câmbio final."; "isso aqui tá chato DEMAIS, quero sair daqui logo". Aplicado nas linhas 91 e 95 do mesmo arquivo; a frase do Gus está em `docs/narrative/characters/gus.md`.
+- **19:43, textos muito antigos (GW-45):** "Exceção: antigos ficam com "tu" (Recomendado)". Vale para o Vyr, os cronistas e as cartas da primeira era, e não para personagem vivo no tempo do jogo.
+- **19:43, arconte e Demiurgo:** ""Onde está o seu irmão?", e o resto igual (Recomendado)". Aplicado em `docs/narrative/deep/antagonists/arcontes.md`; a frase do Demiurgo fica como está.
+- **19:46, emenda da GW-45:** "Confirmo (Recomendado)", sobre o "tu" só nos textos muito antigos. Já está em `GODS_LAWS.md` §GW-45 e em `docs/narrative/guia-dialogos.md` §13.8, regra 4.

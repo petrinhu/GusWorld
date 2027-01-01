@@ -123,7 +123,7 @@ Para quem escreve: o Bertoldo ajuda quem para, de graça, respeita quem não que
 
 A Conscienciosidade reúne sentir-se capaz, manter a ordem, cumprir o dever, trabalhar duro, começar sem adiar e pensar antes de agir. É o domínio em que o perfil diz menos: 22 das 24 frases não têm base, e quatro facetas, a Autoeficácia, a Organização, o Esforço por realização e a Autodisciplina, ficam vazias. O canon não diz como ele trabalhava nem como dá conta do que faz hoje, aposentado; o armário diz que ele guarda coisa antiga, e não que arruma.
 
-As duas frases com base vêm do ramo curioso. Ele manda o menino olhar direito antes de concluir ("Olha direito, moço."), e "Eu me jogo nas coisas sem pensar" recebe 2 nas duas leituras. E cala o que estragaria a graça ("Se eu contasse, estragava a graça."): na autoimagem, isso é não mentir, e "Digo a verdade" recebe 4; no comportamento, é reter o que sabe, e a frase fica em 3.
+As duas frases com base vêm do ramo curioso. Ele manda o menino olhar direito antes de concluir ("Olhe direito, moço."), e "Eu me jogo nas coisas sem pensar" recebe 2 nas duas leituras. E cala o que estragaria a graça ("Se eu contasse, estragava a graça."): na autoimagem, isso é não mentir, e "Digo a verdade" recebe 4; no comportamento, é reter o que sabe, e a frase fica em 3.
 
 O 74 e o 73 são, quase inteiros, o neutro de 22 frases. Este domínio não sustenta escolha de cena antes que a ficha ganhe as cenas que faltam.
 
@@ -163,7 +163,7 @@ O perfil mede o Bertoldo do primeiro encontro, e o canon dele quase termina ali:
 
 ### Na fala
 
-O registro é o que a árvore de diálogo fixa: velho técnico de praça, seco e afetuoso, que fala em meia-frase, trata o Gus como adulto pequeno, respeitando a inteligência dele, sem infantilizá-lo, e sabe mais do que diz. As seis falas mostram o desenho: frases curtas, poucas por fala, o tratamento "moço", uma reticência na saudação e, nos ramos e na despedida, uma ordem curta que aponta e não conduz ("Olha direito, moço.", "Segue reto que o resto se mostra.", "Vai.", "Vai andando.").
+O registro é o que a árvore de diálogo fixa: velho técnico de praça, seco e afetuoso, que fala em meia-frase, trata o Gus como adulto pequeno, respeitando a inteligência dele, sem infantilizá-lo, e sabe mais do que diz. As seis falas mostram o desenho: frases curtas, poucas por fala, o tratamento "moço", uma reticência na saudação e, nos ramos e na despedida, uma ordem curta que aponta e não conduz ("Olhe direito, moço.", "Segue reto que o resto se mostra.", "Vai.", "Vai andando.").
 
 O orçamento também vem da árvore: a visita de estreia tem de cinco a seis linhas curtas no total, sem bloco de história do mundo na boca dele. A história mora no ponto do cenário que o jogador decifra, e não na fala: "Se a fala precisar explicar o mundo, está errada" (árvore de diálogo, orçamento de tempo). É regra de desenho, e não traço, mas casa com o perfil.
 
@@ -186,7 +186,7 @@ Cada passo da conversa tem um traço do perfil que o conduz. O jogador ouve a sa
 
 - **A saudação.** O menino para, e é ele quem abre a conversa: "Cedo pra rua, moço. Essa cidade... nunca soube dormir direito." É a Cordialidade de quem fica à vontade com gente, sem desconforto diante de um desconhecido (Embaraço), e o peso posto na cidade, e não em si (Depressão).
 - **O gancho.** "Aquilo ali, ninguém mais para pra olhar. Você parou. Isso já diz alguma coisa sobre você." Ele aponta o que ninguém olha e lê o menino pelo gesto de parar, sem dizer o que é nem como decifrar (Interesses artísticos no alto; Emotividade).
-- **O ramo curioso.** "Se eu contasse, estragava a graça. Olha direito, moço." Devolve enigma, e não resposta: não mente, mas retém, e pede que o menino olhe antes de concluir (Senso de dever e Cautela); quem observa vê ali o gosto do jogo (Alegria, no comportamento).
+- **O ramo curioso.** "Se eu contasse, estragava a graça. Olhe direito, moço." Devolve enigma, e não resposta: não mente, mas retém, e pede que o menino olhe antes de concluir (Senso de dever e Cautela); quem observa vê ali o gosto do jogo (Alegria, no comportamento).
 - **O ramo pragmático.** "Perigo tem em toda esquina. Segue reto que o resto se mostra." Perigo como constatação, sem alarme, e a direção sem condução (Ansiedade e Vulnerabilidade; Assertividade baixa).
 - **O ramo seco.** "Também não sou de conversa fiada. Vai." Respeita o silêncio de quem só acena e fecha curto, sem impaciência (Altruísmo e Raiva), e diz de si a frase do ponto cego (Imoderação).
 - **A despedida.** "Vai andando. Essa praça já viu gente demais sair, e não voltar do jeito que foi." Memória para ele, aviso para quem ouve (Ansiedade, no comportamento), e lamento pela gente que não voltou (Compaixão).
@@ -197,7 +197,7 @@ O canon não põe o Bertoldo em combate nem em cena de pressão: ele é personag
 
 ### Diretrizes para quem escreve as falas dele
 
-1. **Aponta, não conduz.** Ele mostra para onde olhar e por onde seguir, e para aí. A ordem dele é indicação, como em "Segue reto", "Olha direito" e "Vai": nada de tomar a frente nem de ensinar (Assertividade baixa nas duas leituras; árvore de diálogo).
+1. **Aponta, não conduz.** Ele mostra para onde olhar e por onde seguir, e para aí. A ordem dele é indicação, como em "Segue reto", "Olhe direito" e "Vai": nada de tomar a frente nem de ensinar (Assertividade baixa nas duas leituras; árvore de diálogo).
 2. **Frase curta diante do menino.** Na estreia, meia-frase e poucas linhas, sem bloco de história do mundo. A fama de falador é do bairro, e ele não a reconhece: não o faça admitir que fala demais nem o escreva em monólogo no primeiro encontro (Imoderação e Intelecto, as distâncias do ponto cego; conflito 3).
 3. **O valor está no que ninguém olha.** Ele aponta o que os outros não veem e dá à placa da Era 2 um valor que os mais novos não alcançam. A nostalgia é dele, e o sentimento fica por baixo da frase seca (Interesses artísticos no alto; Emotividade no médio).
 4. **Sabe mais do que diz, e não mente.** Ele cala o que estragaria a graça e devolve enigma em vez de resposta. Não preencha o que ele cala com o Timeu nem com o Demiurgo: no primeiro encontro ele ainda não tem esse saber (Senso de dever; conflito 2).
