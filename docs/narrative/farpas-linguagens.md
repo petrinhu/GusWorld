@@ -1,6 +1,6 @@
 # Farpas de disputa de linguagem (barks disparados por evento)
 
-> **CANON. Aprovadas UMA A UMA pelo criador em 2026-07-26.** Qualquer mudança futura, inclusive de uma palavra, exige nova autorização explícita dele.
+> **CANON. Aprovadas UMA A UMA pelo criador em 2026-07-26.** Qualquer mudança futura, inclusive de uma palavra, exige nova autorização explícita dele. Trocas simples de 01/01/2027, autorizadas pelo líder às 18:00 ([decisões do líder](../decisoes-do-lider.md); [guia de diálogos](guia-dialogos.md), §13.8).
 
 **O que é este arquivo.** Vinte e duas falas curtas de **par**, disparadas por **evento de jogo** (cast lento, dano alto, loot, colisão de efeitos, vitória sem baixas). É formato distinto do que vive em [`vozes-party.md`](vozes-party.md), que guarda **banter de caminhada e descanso**, mais longo e não disparado por evento. Ali estão as vozes; aqui está o que dispara.
 
@@ -61,7 +61,7 @@ O que falta às sete acima (que já tinham trava temporal) e às duas travas de 
 
 > **GUS:** "Ela está lendo o teu feitiço agora, Cauã. Enquanto ele acontece. Uma linha de cada vez."
 >
-> **CAUÃ:** "Está lendo com atenção. Diferente de você, que já saiu correndo."
+> **CAUÃ:** "Tá lendo com atenção. Diferente de você, que já saiu correndo."
 
 Versão de evento do aparte A4, que é de caminhada. Dispara quando a lentidão está visível na tela, que é onde a piada tem lastro. O Cauã devolve transformando lentidão em atenção.
 
@@ -81,11 +81,11 @@ Versão de evento do aparte A4, que é de caminhada. Dispara quando a lentidão 
 
 ### F03 · gatilho: descanso ou menu · trégua
 
-> **CAUÃ:** "Enquanto você monta o teu, eu já tentei três jeitos diferentes do meu."
+> **CAUÃ:** "Enquanto você monta o seu, eu já tentei três jeitos diferentes do meu."
 >
 > **GUS:** "E dois estavam errados."
 >
-> **CAUÃ:** "E um estava certo. Eu só precisava de um."
+> **CAUÃ:** "E um tava certo. Eu só precisava de um."
 
 Único respiro de um par cujas seis trocas canônicas são todas disputa. O Cauã fecha, e fecha com razão: iteração barata é a vantagem real dele, e o eixo da execução não é tocado aqui.
 
@@ -111,7 +111,7 @@ Resposta que faltava ao aparte A7, provocativo e sem réplica desde que os 29 ap
 >
 > **GUS:** "Ela estava ali."
 >
-> **IARA:** "Estava ali. Não era tua."
+> **IARA:** "Estava ali. Não era sua."
 
 Versão curta e de combate do revide R-06. **Não repete o número** do R-06 de propósito: estatística em fala de duas linhas vira locutor de rádio. Ela não corrige o fato, corrige a posse.
 
@@ -149,7 +149,7 @@ Trocar "linguagem" por "ferramenta" é o esvaziamento inteiro do Asmódico numa 
 
 ### F08 · fase intermediária · gatilho: o Gus toma dano alto
 
-> **DANTE:** "Deixa eu ver o teu Drive."
+> **DANTE:** "Deixa eu ver o seu Drive."
 >
 > **GUS:** "Está funcionando."
 >
@@ -161,7 +161,7 @@ Aqui não vaza vocabulário, vaza **comportamento**: o Tavus-Drive é a única c
 
 ### F09 · fase tardia · gatilho: conserto sob pressão
 
-> **DANTE:** "Segue o ponteiro." *(pausa)* "O **endereço**. Segue o endereço." *(olha pro lado, mais longo que o normal)*
+> **DANTE:** "Siga o ponteiro." *(pausa)* "O **endereço**. Siga o endereço." *(olha pro lado, mais longo que o normal)*
 >
 > **GUS:** "O endereço." *(volta pro que estava fazendo)*
 
@@ -173,7 +173,7 @@ Aqui não vaza vocabulário, vaza **comportamento**: o Tavus-Drive é a única c
 
 ### F10 · fase tardia · gatilho: manutenção do aparelho ortodôntico
 
-> **DANTE:** "Fica parado. Não vai doer."
+> **DANTE:** "Fique parado. Não vai doer."
 >
 > **GUS:** "Nunca doeu."
 >
@@ -205,7 +205,7 @@ Ela não nega a velocidade dele. Conta os erros.
 
 > **IARA:** "Ela está pensando."
 >
-> **CAUÃ:** "Ela está CARREGANDO."
+> **CAUÃ:** "Ela tá CARREGANDO."
 >
 > **IARA:** "Do lado de fora é a mesma coisa."
 
@@ -231,7 +231,7 @@ A Iara **reivindica a carta** para o lado compilado, e a pausa é o reconhecimen
 >
 > **IARA:** "Quanto tempo até ele entender por que funciona?"
 >
-> **CAUÃ:** "O bloco dele já está protegido. Ele entende depois."
+> **CAUÃ:** "O bloco dele já tá protegido. Ele entende depois."
 
 Única do par em que a disputa é sobre o **uso**, não sobre a linguagem. A objeção dela é legítima (acessível demais significa gente operando o que não entende) e ele fecha com o goal canônico dele. Eco deliberado: o mesmo moleque de oito anos que dá razão a ele aqui é quem o desmonta com uma pergunta na Cena 15.
 
@@ -251,7 +251,7 @@ Dispara quando o jogador **acabou de ver dois efeitos brigarem**. Ele descreve o
 
 ### F16 · gatilho: loot de carta nova
 
-> **CAUÃ:** "Por que a tua carta é tão pesada?"
+> **CAUÃ:** "Por que a sua carta é tão pesada?"
 >
 > **IARA:** "Porque ela chega inteira em qualquer lugar."
 >
@@ -275,7 +275,7 @@ Mesma pergunta da F04, sem o Gus: com ele ela sussurrou uma preferência, com o 
 
 > **LINDA:** "Três, dois, um."
 >
-> **JACI:** "Espera. Deixa eu contar de novo."
+> **JACI:** "Espere. Deixa eu contar de novo."
 >
 > **LINDA:** "Eu já contei."
 >
@@ -317,7 +317,7 @@ Quem enuncia a lei aqui é a própria Jaci, sobre a própria carta, **sem ressen
 
 ### F21 · gatilho: distribuição de itens antes de uma missão · **ECO PÓS-CENA 17**
 
-> **LINDA:** "Decide agora quem fica com a última."
+> **LINDA:** "Decida agora quem fica com a última."
 >
 > **JACI:** "Eu não sei quem vai precisar antes de abrir a caixa."
 >

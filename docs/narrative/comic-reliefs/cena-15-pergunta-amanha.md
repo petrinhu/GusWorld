@@ -18,7 +18,7 @@
  moleques sentados em caixotes. O menor deles não desgruda.]
 
 CAUÃ
-Escreve o passo. Fala o que você quer. Ela entende.
+Escreva o passo. Fale o que você quer. Ela entende.
 
 MOLEQUE
 E se eu escrever errado?
@@ -45,7 +45,7 @@ Tudo.
 
 CAUÃ
 [pausa]
-Apaga o "tudo".
+Apague o "tudo".
 
 [Os outros moleques riem. O menor não acha graça nenhuma e
  apaga com muita seriedade.]
@@ -127,7 +127,7 @@ CAUÃ
 Preciso perguntar uma parada.
 
 BENTO
-Pergunta.
+Pergunte.
 
 [CAUÃ não pergunta. BENTO continua limpando a engrenagem. Não
  ajuda. Passam uns bons segundos, e o eco não devolve nada,
@@ -185,7 +185,7 @@ CAUÃ
 Promessa de quê?
 
 BENTO
-De que um dia a palavra vai ser verdade na tua boca.
+De que um dia a palavra vai ser verdade na sua boca.
 
 [pausa]
 
@@ -262,7 +262,7 @@ MOLEQUE
 [CAUÃ senta ao lado dele no caixote.]
 
 CAUÃ
-Então senta direito, que é longo.
+Então sente direito, que é longo.
 ```
 
 **Payoff:** o Cauã não perde nada. Ele termina com a palavra que sempre disse, e desta vez ela é verdade, ganha e não emprestada. O beat inteiro roda em cima de mecânica que já era canônica dele (o bordão some quando a hora pesa, `vozes-party.md:181-183`), então nenhuma reação nova precisou ser inventada. A resposta à pergunta do moleque **nunca é mostrada**, porque a cena não é sobre a resposta. É sobre um garoto de treze anos descobrir que ensinou uma palavra que ele não tinha, e ir buscá-la.

@@ -18,7 +18,7 @@ Nenhuma das dez falas confirma nem nega a presença de algo no lugar. A fala de 
 ## Conjunto B: quem menospreza
 
 1. Você tá tenso por causa dessas catedrais, é normal.
-2. Para com isso. Todo mundo fica assim aqui dentro, é o lugar.
+2. Pare com isso. Todo mundo fica assim aqui dentro, é o lugar.
 3. Deve ser cansaço. A gente anda há horas, a cabeça fica esquisita.
 4. Nervosismo, cara. Catedral impressiona, a gente sente coisa à toa.
 5. Impressão sua. Escuro e silêncio mexem com a cabeça de qualquer um.

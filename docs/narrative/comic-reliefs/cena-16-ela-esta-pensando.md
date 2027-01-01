@@ -29,10 +29,10 @@ Uma eu acertei. Eu só precisava de uma.
 [IARA continua montando. CAUÃ senta na beirada da bancada.]
 
 CAUÃ
-Usa a minha. Vai. Empresto.
+Use a minha. Vai. Empresto.
 
 IARA
-Usa você.
+Use você.
 
 CAUÃ
 [levanta a carta, declama]
@@ -44,7 +44,7 @@ IARA
 Ela está pensando.
 
 CAUÃ
-Ela está CARREGANDO.
+Ela tá CARREGANDO.
 
 IARA
 Do lado de fora é a mesma coisa.
@@ -91,10 +91,10 @@ CAUÃ
 É.
 
 IARA
-Você acabou de dar razão ao Gus.
+Você acabou de dar razão pro Gus.
 
 CAUÃ
-Eu não dei razão a ninguém.
+Eu não dei razão pra ninguém.
 
 IARA
 Você fez questão de dizer "de verdade". Ninguém diz "de

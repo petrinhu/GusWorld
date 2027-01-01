@@ -26,7 +26,7 @@ Cada lugar tem três falas, numeradas em ordem:
 
 Do cânone: a voz não vai longe e se fala de perto; o cumprimento "Frequência boa."; o Vetor do Cego, brincadeira em que uma criança vendada anda guiada pelas outras; o rádio analógico; as famílias que cuidam de jardim. Proposta: a regra da brincadeira de nunca mandar a criança vendada para a entrada.
 
-1. **Convite**, uma criança do bairro: "Psiu, chega perto. No Vetor do Cego, a regra é nunca mandar quem está vendado pro lado daquela entrada. Égua, mas você não está vendado. Vai lá?"
+1. **Convite**, uma criança do bairro: "Psiu, chegue perto. No Vetor do Cego, a regra é nunca mandar quem tá vendado pro lado daquela entrada. Égua, mas você não tá vendado. Vai lá?"
 2. **Medo**, quem mexe com rádio: "Frequência boa. Meu rádio pega qualquer estação, mas, égua, é só pôr ele pra dentro daquela entrada que ele chia. Aqui ninguém vai aonde o rádio não vai."
 3. ~~**Enigma**, quem cuida de um jardim: "Aqui a voz não vai longe. Quem pergunta 'tem alguém aí?' nunca chega a ser ouvido. Por isso ninguém sabe quem está ali dentro. Nem se tem alguém."~~ **Retirada (decisão do líder de 28/12/2026: "Sem enigma!").** Quem cuida de um jardim não tem fala de enigma. Na 1ª conversa, a caixa mostra o gesto: "... (apenas faz saudação com 2 dedos na orelha)". Antes de o Gus visitar a dungeon, toda conversa repete o gesto ("Repete o gesto (Recomendado)"). Depois da visita, a fala de pós-visita, aprovada (seção "Falas de depois da visita").
 
@@ -42,8 +42,8 @@ Do cânone: a dobradiça, onde o concreto encontra a flora fractal e a planta in
 
 Do cânone: o caçador-coletor do Pelicano Branco em trânsito, que leva cesto e cumprimenta com "Boa raiz"; o mestre da Ordem em expedição, que anota numa caderneta (o tipo genérico, e não um dos vinte Mestres); as placas de latão da Trilha dos Pioneiros, algumas com a placa menor "não retornou"; a floresta que pisca.
 
-7. **Convite**, uma caçadora em viagem: "Boa raiz. Eu já segui rastro de bicho por esta floresta inteirinha, mas naquela entrada nunca entrei. Quer deixar o seu rastro lá dentro?"
-8. **Medo**, um mestre da Ordem em expedição, que anota tudo numa caderneta: "Já anotei cada pedrinha desta floresta, menos aquela entrada. Tem placa na trilha escrita 'não retornou', e ninguém aqui quer virar placa."
+7. **Convite**, uma caçadora em viagem: "Boa raiz. Eu já segui rastro de bicho por essa floresta inteirinha, mas naquela entrada nunca entrei. Quer deixar o seu rastro lá dentro?"
+8. **Medo**, um mestre da Ordem em expedição, que anota tudo numa caderneta: "Já anotei cada pedrinha dessa floresta, menos aquela entrada. Tem placa na trilha escrita 'não retornou', e ninguém aqui quer virar placa."
 9. **Enigma**, quem volta da coleta com o cesto cheio: "Aqui a floresta pisca pra contar o que tem em cada cantinho. Lá dentro é tudo escuro, então ninguém sabe. Vai ver não tem ninguém. Ou vai ver tem."
 
 ### Catedrais Neo-Sylvania
@@ -58,8 +58,8 @@ Do cânone: o cumprimento "A engrenagem te guie."; o aprendiz que acerta os cron
 
 Do cânone: a bio-hacker jovem, a caçadora do vilarejo e o guardião da Ordem que fica de guarda. Proposta: a floresta lida como livro; a coragem esquecida em casa.
 
-13. **Convite**, uma bio-hacker jovem: "Eu ia lá agora mesmo, mas esqueci minha coragem em casa. Vai você na frente, que eu vou logo atrás. Talvez."
-14. **Medo**, uma caçadora do vilarejo: "A gente lê esta floresta feito livro, de bubuia. Aquela entrada é a página que ninguém quis virar."
+13. **Convite**, uma bio-hacker jovem: "Eu ia lá agora mesmo, mas esqueci minha coragem em casa. Vá você na frente, que eu vou logo atrás. Talvez."
+14. **Medo**, uma caçadora do vilarejo: "A gente lê essa floresta feito livro, de bubuia. Aquela entrada é a página que ninguém quis virar."
 15. **Enigma**, um guardião da Ordem: "Faz anos que eu fico de guarda aqui perto, apanhando de carapanã, e nunca vi ninguém entrar ali, nem sair. Ou não tem ninguém, ou tem alguém com paciência de sobra."
 
 ## 2. Os vilarejos
@@ -77,7 +77,7 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 - Do cânone: a madeira resistente do lugar (`PLACES.md` §4; `docs/narrative/deep/eras/era-1-pre-codigo/capitulo-09-02-vestigios-biologicos-sementes-fungos-flora.md`).
 - Meu: quem sabe de cor a história das famílias; a criança que pede uma história nova.
 
-19. **Convite**, uma criança: "Você vai entrar lá? Então me traz uma história de lá de dentro. Aqui todo mundo só conta as mesmas."
+19. **Convite**, uma criança: "Você vai entrar lá? Então me traga uma história de lá de dentro. Aqui todo mundo só conta as mesmas."
 20. **Medo**, quem trabalha a madeira: "A madeira daqui aguenta chuva maceta, frio e cupim. A gente não aguenta nem chegar perto daquela entrada."
 21. **Enigma**, quem sabe de cor as histórias do vilarejo: "Eu sei de cor a história de cada família daqui. Daquela entrada, não sei nem o começo: se é história de alguém, de alguma coisa ou de ninguém."
 
@@ -86,7 +86,7 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 - Do cânone: o milho ferraz (`PLACES.md` §4).
 - Meu: o recorde das crianças; a galinha da vizinha.
 
-22. **Convite**, quem planta milho: "Eu ia lá ver, mas essa parada aqui não se colhe sozinha. Você não tem milho pra colher, tem? Então vai."
+22. **Convite**, quem planta milho: "Eu ia lá ver, mas essa parada aqui não se colhe sozinha. Você não tem milho pra colher, tem? Então vá."
 23. **Medo**, uma criança: "O recorde daqui é encostar a mão na beirada daquela entrada. Quem conseguiu voltou correndo e até hoje não sabe dizer por quê."
 24. **Enigma**, quem debulha milho na varanda: "A galinha da vizinha sumiu perto daquela entrada e voltou no outro dia, calminha. Quem será que ela encontrou lá dentro? Se é que encontrou alguém."
 
@@ -95,9 +95,9 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 - Do cânone: a batata-de-margem; o vilarejo sob proteção do Pelicano Branco (`PLACES.md` §4).
 - Meu: o resto.
 
-25. **Convite**, uma criança: "Você é de fora, né, moleque? Quem é de fora tem mais coragem. Entra lá e me diz se é tão escuro quanto parece."
+25. **Convite**, uma criança: "Você é de fora, né, moleque? Quem é de fora tem mais coragem. Entre lá e me diga se é tão escuro quanto parece."
 26. **Medo**, quem planta batata-de-margem: "Batata a gente arranca do escuro da terra sem medo nenhum, moleque. Agora, o escuro daquela entrada ninguém aqui encara."
-27. **Enigma**, quem sabe da vida de todo mundo: "Aqui, moleque, todo mundo sabe da vida de todo mundo. Mas da vida de quem está lá dentro, ninguém sabe nada. Se é que tem alguém."
+27. **Enigma**, quem sabe da vida de todo mundo: "Aqui, moleque, todo mundo sabe da vida de todo mundo. Mas da vida de quem tá lá dentro, ninguém sabe nada. Se é que tem alguém."
 
 ### Selve-do-Norte
 
@@ -106,7 +106,7 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 
 28. **Convite**, quem racha lenha: "Você veio de longe até aqui no norte. Quem anda tanto assim não tem medo de entrar ali, tem?"
 29. **Medo**, quem colhe raiz-amarga: "Aqui a gente come raiz-amarga sem fazer careta. Perto daquela entrada, todo mundo faz. Por isso ninguém entrou."
-30. **Enigma**, uma criança: "A gente fala 'quem está lá dentro'. Mas ninguém sabe se é quem ou se é o quê."
+30. **Enigma**, uma criança: "A gente fala 'quem tá lá dentro'. Mas ninguém sabe se é quem ou se é o quê."
 
 ### Pedra-Cantante
 
@@ -149,9 +149,9 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 - Do cânone: a borda da Selve Sombria (`PLACES.md` §5b).
 - Meu: tudo.
 
-43. **Convite**, uma criança: "Eu dou a ideia, você dá os passos. Combinado? Entra lá e volta pra me contar."
+43. **Convite**, uma criança: "Eu dou a ideia, você dá os passos. Combinado? Entre lá e volte pra me contar."
 44. **Medo**, quem cozinha para a casa toda: "Minha avó dizia pra ninguém ir lá, e ninguém foi. Ela nunca disse por quê. É isso que dá mais medo."
-45. **Enigma**, quem varre a frente de casa: "Uns dizem que lá dentro tem alguém fazendo companhia pro escuro. Outros dizem que o escuro está lá sozinho."
+45. **Enigma**, quem varre a frente de casa: "Uns dizem que lá dentro tem alguém fazendo companhia pro escuro. Outros dizem que o escuro tá lá sozinho."
 
 ### Tucano-Cinza
 
@@ -160,16 +160,16 @@ Do cânone: o cumprimento "Boa raiz"; o plantio comunitário e o bordado que as 
 
 46. **Convite**, um jovem do clã: "O tucano enfia o bico em tudo. Naquela entrada, ninguém daqui enfiou nem a ponta do nariz. Que tal você?"
 47. **Medo**, quem cuida de quem fica doente: "Remédio pra medo a gente ainda não inventou. No dia que inventar, a gente entra ali."
-48. **Enigma**, quem conta história à noite: "Quem está lá dentro? Uns dizem que é gente, outros dizem que é ninguém. Eu é que não vou lá perguntar."
+48. **Enigma**, quem conta história à noite: "Quem tá lá dentro? Uns dizem que é gente, outros dizem que é ninguém. Eu é que não vou lá perguntar."
 
 ### Pelicano Roxo
 
 - Do cânone: o mais isolado, a oeste (`factions.md`, aldeias-fronteira). Entra como vilarejo com mapa e no sorteio das dungeons extras (decisão do líder de 28/12/2026).
 - Meu: o resto.
 
-49. **Convite**, quem recebe as visitas: "Aqui quase não vem visita. Já que você veio, faz o favor de entrar ali e acabar com a nossa curiosidade."
+49. **Convite**, quem recebe as visitas: "Aqui quase não vem visita. Já que você veio, faça o favor de entrar ali e acabar com a nossa curiosidade."
 50. **Medo**, uma criança: "Ninguém daqui nunca entrou. Não é falta de coragem, é sobra de juízo. Pelo menos é o que os grandes dizem."
-51. **Enigma**, quem fica na janela: "A gente mora longe de tudo e acha que é o vilarejo mais sozinho do mundo. Vai ver quem está lá dentro acha a mesma coisa. Se tiver alguém."
+51. **Enigma**, quem fica na janela: "A gente mora longe de tudo e acha que é o vilarejo mais sozinho do mundo. Vai ver quem tá lá dentro acha a mesma coisa. Se tiver alguém."
 
 ### Tartaruga-Fractal
 
@@ -186,7 +186,7 @@ Decisão do líder de 28/12/2026 (`docs/decisoes-do-lider.md`, entrada de 28/12/
 
 - **Regra do nome:** na primeira conversa com cada morador, a saudação diz "estranho" no lugar de "Gus" (ex.: "Oi, estranho! Que alegria encontrar você."). Da segunda conversa em diante, diz "Gus".
 - **Escolha da saudação (por lugar):** cada lugar tem as próprias saudações, no sotaque dele, e o jogo sorteia só entre as do lugar. São 5 por lugar, para os 18 lugares com moradores que saúdam (decisões do líder de 28/12/2026, `docs/decisoes-do-lider.md`, entrada de mesma data). Esta regra substitui a anterior de sortear entre as 25 de qualquer lugar. Por isso o humor do morador muda de uma conversa para outra. Os 18 lugares já têm as suas (seção "Saudações por lugar"), e as 25 desta seção, que serviam de base até lá, saem do sorteio.
-- **Falas que já cumprimentam:** as falas 1, 2, 7, 11 e 17 já começam com cumprimento ("Psiu, chega perto", "Frequência boa", "Boa raiz", "A engrenagem te guie", "Boa raiz"). Nelas não sai saudação antes da fala (resposta do líder: "Sem saudação (Recomendado)"). As outras 49 falas recebem a saudação antes.
+- **Falas que já cumprimentam:** as falas 1, 2, 7, 11 e 17 já começam com cumprimento ("Psiu, chegue perto", "Frequência boa", "Boa raiz", "A engrenagem te guie", "Boa raiz"). Nelas não sai saudação antes da fala (resposta do líder: "Sem saudação (Recomendado)"). As outras 49 falas recebem a saudação antes.
 - **Zona do Silêncio, fala 3:** o cumprimento do povo ali é um gesto silencioso (dois dedos na orelha), sem palavras e sem animação no jogo nem no framework (decisão do líder de 28/12/2026, que substitui o registro anterior do gesto). Na 1ª conversa, a caixa de diálogo mostra só "... (apenas faz saudação com 2 dedos na orelha)". A fala 3 foi retirada como enigma (decisão do líder de 28/12/2026, `docs/decisoes-do-lider.md`, entrada de mesma data, "Sem enigma!"). Antes de o Gus visitar a dungeon, toda conversa com esse morador repete o gesto (resposta do líder: "Repete o gesto (Recomendado)"). Depois da visita, a fala é a de pós-visita 3 (seção "Falas de depois da visita").
 - **Animadas:** SAU-01 "Oi, Gus! Que alegria encontrar você."; SAU-02 "E aí, Gus! Que bom te ver!"; SAU-03 "Oi, Gus! Hoje eu acordei cantando."; SAU-04 "Olá, Gus! Fico feliz quando alguém vem falar comigo."; SAU-05 "Oi, Gus! Se eu soubesse que você vinha, tinha feito bolo."
 - **Neutras:** SAU-06 "Oi, Gus..."; SAU-07 "Oi, Gus. Fique à vontade."; SAU-08 "Oi, Gus. Tá de passagem, né?"; SAU-09 "Oi, Gus. Hum, por onde eu começo..."; SAU-10 "Ô, Gus, escuta só..."
@@ -245,32 +245,32 @@ Aprovadas pelo líder: 1 a 27 em 28/12/2026 ("Aprovo as três" em cada lugar) e 
 ### Zona do Silêncio (paraense)
 
 - **Pós-visita 1**, criança do bairro: "Você foi e voltou, pai d'égua, vem, vem, agora você guia, segura a mão de quem tá vendado e vai levando pela rua, devagar, sem soltar, né?"
-- **Pós-visita 2**, quem mexe com rádio: "Égua, você entrou ali. Agora segura essa antena pra mim, mais pra cima... aí. Câmbio... quer dizer, valeu."
+- **Pós-visita 2**, quem mexe com rádio: "Égua, você entrou ali. Agora segure essa antena pra mim, mais pra cima... aí. Câmbio... quer dizer, valeu."
 - **Pós-visita 3**, quem cuida do jardim (só o gesto antes da fala): "O pé... tá na muda nova. Deixar pisar? Mas quando. Calma, coitadinha, é o menino que foi lá, ele já tira."
 
 ### Orla Recursiva (curitibano)
 
 - **Pós-visita 4**, quem cruza a Orla todo dia: "Olha... a planta fechou a rua de sempre e eu nem comi meu pão com vina de tanto dar volta... ué, você entrou lá? Coisa de doido. Tô em cima da hora."
-- **Pós-visita 5**, quem mora no prédio tomado pela planta: "Piá, você que entra em qualquer lugar, olha lá pra cima pra mim: a planta já chegou no telhado? Daqui eu só vejo folha. Ô, vida... já tem folha até dentro da panela."
+- **Pós-visita 5**, quem mora no prédio tomado pela planta: "Piá, você que entra em qualquer lugar, olhe lá pra cima pra mim: a planta já chegou no telhado? Daqui eu só vejo folha. Ô, vida... já tem folha até dentro da panela."
 - **Pós-visita 6**, criança da Orla: "Ô, ô, vem cá! Você saiu de lá, que demais! Olha essa folha que eu peguei na calçada... é esquisita? É esquisita demais. Vou pôr no meu penal."
 
 ### Selve Sombria (florianopolitano)
 
-- **Pós-visita 7**, caçadora em viagem: "Eu vi você saindo de lá, vi sim... ó... fica paradinho, que o bichinho que eu tô seguindo tá perto da raiz."
+- **Pós-visita 7**, caçadora em viagem: "Eu vi você saindo de lá, vi sim... ó... fique paradinho, que o bichinho que eu tô seguindo tá perto da raiz."
 - **Pós-visita 8**, mestre da Ordem com a caderneta: "Então você foi lá. Muito bem. Deixa eu só terminar aqui, um minutinho... 'cogumelo perto da trilha, cheiro de'... quebrou a pontinha. Você tem um lápis pra me emprestar?"
 - **Pós-visita 9**, quem volta da coleta com o cesto cheio: "Ai, ai... e eu achando que ninguém ia lá. Olha esse cesto, cheinho, tudo que eu... ufa... tudo que eu catei hoje."
 
 ### Catedrais Neo-Sylvania (caipira)
 
 - **Pós-visita 10**, aprendiz dos cronômetros, agachado: "Desculpa, desculpa... caiu um parafuso. E nem dei os parabéns por mecê ter ido lá, desculpa. Me ajuda a procurar? É bem miúdo."
-- **Pós-visita 11**, monge da Ordem, num banco, tomando sopa: "Peraí... deixa eu engolir... pronto. Mecê entrou ali, gostei de ver. Agora me deixa acabar a sopa, que ela esfria, e aí a gente conversa."
+- **Pós-visita 11**, monge da Ordem, num banco, tomando sopa: "Peraí... deixa eu engolir... pronto. Mecê entrou ali, gostei de ver. Agora me deixe acabar a sopa, que ela esfria, e aí a gente conversa."
 - **Pós-visita 12**, peregrino da cidade, de chapéu novo: "Mecê foi lá dentro! Opa, falei alto... mecê foi lá dentro, que coisa. E o chapéu, ficou bom? É novo."
 
 ### Selve Profunda (manauara)
 
-- **Pós-visita 13**, bio-hacker jovem, com a planta que modificou: "Tipo, você foi mesmo, que doideira. Cheira isso aqui, tipo, eu mexi nessa planta pra espantar carapanã. Fede? Tipo, fede muito?"
-- **Pós-visita 14**, caçadora do vilarejo, deitada na rede: "Ah... senta aí, de bubuia. Já que você vai aonde ninguém vai, aprende também a chamar passarinho. Assobia baixo, bem comprido... assim. Agora escuta."
-- **Pós-visita 15**, guardião da Ordem, no posto: "Em serviço, eu não converso... tá bom, só um pouco. Entrar ali não é pra qualquer um, viu. Me faz um favor? Coça aqui nas costas pra mim, que tem uma picada maceta bem onde a mão não chega."
+- **Pós-visita 13**, bio-hacker jovem, com a planta que modificou: "Tipo, você foi mesmo, que doideira. Cheire isso aqui, tipo, eu mexi nessa planta pra espantar carapanã. Fede? Tipo, fede muito?"
+- **Pós-visita 14**, caçadora do vilarejo, deitada na rede: "Ah... sente aí, de bubuia. Já que você vai aonde ninguém vai, aprenda também a chamar passarinho. Assobie baixo, bem comprido... assim. Agora escute."
+- **Pós-visita 15**, guardião da Ordem, no posto: "Em serviço, eu não converso... tá bom, só um pouco. Entrar ali não é pra qualquer um, viu. Me faz um favor? Coce aqui nas costas pra mim, que tem uma picada maceta bem onde a mão não chega."
 
 ### Pelicano Branco (caipira)
 
@@ -280,7 +280,7 @@ Aprovadas pelo líder: 1 a 27 em 28/12/2026 ("Aprovo as três" em cada lugar) e 
 
 ### Acaceiro Antigo (manauara)
 
-- **Pós-visita 19**, criança, encostada na parede de madeira: "Ei, você foi lá! Encosta aqui na parede, que eu marco sua altura do lado da minha. A parede tá até o tucupi de marca, mas cabe. Pronto. Na ponta do pé? Eu? Juro que não."
+- **Pós-visita 19**, criança, encostada na parede de madeira: "Ei, você foi lá! Encoste aqui na parede, que eu marco sua altura do lado da minha. A parede tá até o tucupi de marca, mas cabe. Pronto. Na ponta do pé? Eu? Juro que não."
 - **Pós-visita 20**, quem trabalha a madeira, lixando uma tábua: "Quem entra ali é madeira de lei. Sopra aqui pra mim? Tô com as mãos ocupadas nessa tábua maceta. Mais forte... isso. Agora aparece o veio."
 - **Pós-visita 21**, quem sabe de cor as histórias, numa cadeira de balanço: "No meu tempo, quem falava em entrar ali levava bronca... e você foi e entrou. Vê só. Me dá um empurrão nessa cadeira, pra eu balançar de bubuia? No meu tempo o pé dava conta."
 
@@ -293,38 +293,38 @@ Aprovadas pelo líder: 1 a 27 em 28/12/2026 ("Aprovo as três" em cada lugar) e 
 ### Margem-do-Pelicano (paulistano)
 
 - **Pós-visita 25**, criança: "Duvido... tá, foi. Então duvido você me pegar no pega-pega, e olha que eu tô com a mão cheia de mexerica. Duvido, duvido!"
-- **Pós-visita 26**, quem planta batata, de joelhos na terra: "Olha ele, que entrou ali. Agora me ajuda aqui, moleque: tem uma minhoca nessa batata... com licença, dona minhoca... põe ela de volta na terra pra mim? Com cuidado. Desculpa o incômodo, dona minhoca."
+- **Pós-visita 26**, quem planta batata, de joelhos na terra: "Olha ele, que entrou ali. Agora me ajude aqui, moleque: tem uma minhoca nessa batata... com licença, dona minhoca... põe ela de volta na terra pra mim? Com cuidado. Desculpa o incômodo, dona minhoca."
 - **Pós-visita 27**, quem sabe da vida de todo mundo: "Você não sabe da maior, moleque... você entrou ali! E eu, que sei da vida de todo mundo, fiquei sabendo agora. Isso não fica assim, viu."
 
 ### Selve-do-Norte (brasiliense)
 
-- **Pós-visita 28**, quem racha lenha, sentado no toco: "Véi, você foi mesmo? Então senta e puxa um assunto, bem comprido. Enquanto eu tô ouvindo, ninguém me manda rachar lenha."
-- **Pós-visita 29**, quem colhe raiz-amarga, com um pedaço de raiz na mão: "Prova essa raiz aqui. É doce, de rocha. Não? Tá... amarga um pouco. Pensei que quem entra lá nem ia notar."
-- **Pós-visita 30**, criança, com o dedo no dente mole: "Boto fé que você foi. Então puxa meu dente, que tá mole, ó. Vai... não, não, não puxa! Era só pra olhar."
+- **Pós-visita 28**, quem racha lenha, sentado no toco: "Véi, você foi mesmo? Então sente e puxe um assunto, bem comprido. Enquanto eu tô ouvindo, ninguém me manda rachar lenha."
+- **Pós-visita 29**, quem colhe raiz-amarga, com um pedaço de raiz na mão: "Prove essa raiz aqui. É doce, de rocha. Não? Tá... amarga um pouco. Pensei que quem entra lá nem ia notar."
+- **Pós-visita 30**, criança, com o dedo no dente mole: "Boto fé que você foi. Então puxe meu dente, que tá mole, ó. Vai... não, não, não puxe! Era só pra olhar."
 
 ### Pedra-Cantante (florianopolitano)
 
 - **Pós-visita 31**, quem colhe erva-de-pedra, puxando um pé de erva preso na pedra: "Você deu conta de entrar lá, e eu não dou conta dessa ervinha. Puxo, puxo, e ela nem se mexe. Deixa que eu tiro, hein? Agora virou pessoal."
 - **Pós-visita 32**, quem faz instrumento de madeira, com a mão grudada numa viola: "Quem entra lá merece um aperto de mão. Só que a minha tá coladinha na viola, ó. Cola boa, essa. Boa até demais."
-- **Pós-visita 33**, criança que pergunta tudo: "Só uma perguntinha: por que peixe não pisca? E por que cachorro roda antes de deitar? E por que você foi lá? Mas responde a do peixe primeiro."
+- **Pós-visita 33**, criança que pergunta tudo: "Só uma perguntinha: por que peixe não pisca? E por que cachorro roda antes de deitar? E por que você foi lá? Mas responda a do peixe primeiro."
 
 ### Vale Boroshova (baiano)
 
 - **Pós-visita 34**, criança, sentada ao lado de uma pedra: "Que barril, você foi! Eu não posso, eu tenho responsabilidade. Tá vendo essa pedra? Se eu saio de perto, ela apronta."
 - **Pós-visita 35**, quem sobe o morro todo dia, chegando no alto com um saco nas costas: "Meu rei, você... calma, que o meu fôlego ficou lá embaixo. Ele vem vindo. Quando chegar, eu te dou os parabéns por ter entrado lá."
-- **Pós-visita 36**, quem estende roupa no varal, com a última meia na mão: "Ó paí, ó. Foi eu pendurar a última meia e a nuvem apareceu. Olha feio pra ela, vai. Quem entra lá deve botar medo até em nuvem."
+- **Pós-visita 36**, quem estende roupa no varal, com a última meia na mão: "Ó paí, ó. Foi eu pendurar a última meia e a nuvem apareceu. Olhe feio pra ela, vai. Quem entra lá deve botar medo até em nuvem."
 
 ### Garça-Preta-Nova (baiano)
 
-- **Pós-visita 37**, quem vende bolo na praça, gritando para a freguesia: "Olha o bolo, olha o bolo! O menino que entrou lá só come do meu! Meu rei, finge que tá mastigando."
+- **Pós-visita 37**, quem vende bolo na praça, gritando para a freguesia: "Olha o bolo, olha o bolo! O menino que entrou lá só come do meu! Meu rei, finja que tá mastigando."
 - **Pós-visita 38**, quem mora na casa mais perto da floresta, com as crianças em volta: "Que coisa feia, entrar lá! Que mau exemplo! ... As crianças já foram? Já? Então parabéns, meu rei. Mas eu nunca disse isso, viu?"
-- **Pós-visita 39**, criança, pulando atrás da própria sombra: "Tô tentando pisar na cabeça da minha sombra, e é barril, viu? Eu pulo, ela pula. Já que você foi até lá, segura ela pra mim."
+- **Pós-visita 39**, criança, pulando atrás da própria sombra: "Tô tentando pisar na cabeça da minha sombra, e é barril, viu? Eu pulo, ela pula. Já que você foi até lá, segure ela pra mim."
 
 ### Caracará-Cinza (brasiliense)
 
 - **Pós-visita 40**, quem cuida da roça, de mão vazia, olhando para cima: "Parabéns, véi, você entrou lá e tudo... e aquele caracará ali levou o pão da minha mão. Da minha mão! Agora tá comendo e olhando pra mim."
 - **Pós-visita 41**, criança que passa correndo na frente da entrada: "Hoje eu passei ali na frente andando. Andando rápido. Tá, correndo. Mas de olho aberto! Você entrou, né? De rocha? É quase a mesma coisa."
-- **Pós-visita 42**, quem conserta cerca, com o martelo na mão: "Você entrando lá, e eu aqui, pregando cerca. Olha daí, véi: tá torta? Hein? Deixa. Melhor eu não saber, já preguei tudo."
+- **Pós-visita 42**, quem conserta cerca, com o martelo na mão: "Você entrando lá, e eu aqui, pregando cerca. Olhe daí, véi: tá torta? Hein? Deixa. Melhor eu não saber, já preguei tudo."
 
 ### Sabiá-de-Bronze (florianopolitano)
 
@@ -334,13 +334,13 @@ Aprovadas pelo líder: 1 a 27 em 28/12/2026 ("Aprovo as três" em cada lugar) e 
 
 ### Tucano-Cinza (carioca)
 
-- **Pós-visita 46**, jovem do clã, olhando para os lados: "Maneiro, você entrou lá. Escuta: se a minha tia perguntar, eu tava com você a manhã toda. Lá dentro, não. Na porta. Lá dentro ela não ia acreditar."
+- **Pós-visita 46**, jovem do clã, olhando para os lados: "Maneiro, você entrou lá. Escute: se a minha tia perguntar, eu tava com você a manhã toda. Lá dentro, não. Na porta. Lá dentro ela não ia acreditar."
 - **Pós-visita 47**, quem cuida de quem fica doente, longe do pote de xarope: "Eu curo febre, tosse, dor de barriga. Aranha, não. Tem uma no meu pote de xarope, e você, que entrou lá, bem podia tirar. Ai, a parada andou. Andou!"
 - **Pós-visita 48**, quem conta história à noite, ensaiando a de hoje: "Você agora tá na minha história, porque entrou lá. Só mudei umas paradas: você tem bigode e chega montado num tucano. Fora isso, é tudo verdade."
 
 ### Pelicano Roxo (mineiro)
 
-- **Pós-visita 49**, quem recebe as visitas, com a broa pronta: "Uai, foi lá e já quer ir embora? De jeito nenhum, sô. Eu fiz broa pra dez, e visita só tem você. Come."
+- **Pós-visita 49**, quem recebe as visitas, com a broa pronta: "Uai, foi lá e já quer ir embora? De jeito nenhum, sô. Eu fiz broa pra dez, e visita só tem você. Coma."
 - **Pós-visita 50**, criança que ouve a conversa dos grandes: "Os grandes dizem que quem entra lá não tem juízo. Eu te defendi, uai. Falei que você tem, só não usa."
 - **Pós-visita 51**, quem fica na janela, com os cotovelos no peitoril: "Arreda um pouco, que você tá tampando a janela. Eu vi você indo lá, coisa mais linda, mas agora é a hora da vaca passar. Essa eu não perco."
 
@@ -356,31 +356,31 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 
 ### Zona do Silêncio (paraense; sem exclamação, porque ali a voz não vai longe)
 
-- **Animada:** "Oi, Gus, que bom te ver... chega mais perto, que eu tenho coisa pra contar." (base: SAU-02)
+- **Animada:** "Oi, Gus, que bom te ver... chegue mais perto, que eu tenho coisa pra contar." (base: SAU-02)
 - **Neutra:** "Frequência boa, Gus. Hum... por onde eu começo..." (base: SAU-09)
-- **Desanimada:** "Oi, Gus... hoje é preguiça até de falar. Mas vai, diz." (base: SAU-13)
+- **Desanimada:** "Oi, Gus... hoje é preguiça até de falar. Mas vai, diga." (base: SAU-13)
 - **Irônica:** "Oi, Gus. Hoje eu não vou reclamar, prometido. Eu, reclamar? Mas quando... bom, vamos ao que interessa." (base: SAU-18)
 - **Irritada:** "Égua, que dia... desculpa, Gus, não é com você. Deixa eu respirar e a gente conversa." (base: SAU-22)
 
 ### Orla Recursiva (curitibano)
 
-- **Animada:** "Oi, Gus! Se eu soubesse que você vinha, tinha arrumado a casa. Senta aí mesmo!" (base: SAU-05)
-- **Neutra:** "Opa, piá! Tá de passagem? Então fala rápido, que eu também tô." (base: SAU-08)
+- **Animada:** "Oi, Gus! Se eu soubesse que você vinha, tinha arrumado a casa. Sente aí mesmo!" (base: SAU-05)
+- **Neutra:** "Opa, piá! Tá de passagem? Então fale rápido, que eu também tô." (base: SAU-08)
 - **Desanimada:** "Ah, oi, Gus. Dia comprido hoje, viu... mas manda." (base: SAU-14)
 - **Irônica:** "Olha só, Gus. Pode chegar, que fila aqui só se for de planta. E então?" (base: SAU-16)
 - **Irritada:** "Ô, Gus, nem me fala... hoje até o café queimou. Mas vá lá, o que foi?" (base: SAU-25)
 
 ### Selve Sombria (florianopolitano)
 
-- **Animada:** "Oi, Gus! Fico feliz quando alguém aparece por esses caminhos. Vem, senta um pouquinho!" (base: SAU-04)
-- **Neutra:** "Ô, Gus, chega aqui rapidinho, escuta só..." (base: SAU-10)
-- **Desanimada:** "Ah, oi, Gus... hoje tô devagar quase parando. Mas conta." (base: SAU-12)
+- **Animada:** "Oi, Gus! Fico feliz quando alguém aparece por esses caminhos. Venha, sente um pouquinho!" (base: SAU-04)
+- **Neutra:** "Ô, Gus, chegue aqui rapidinho, escute só..." (base: SAU-10)
+- **Desanimada:** "Ah, oi, Gus... hoje tô devagar quase parando. Mas conte." (base: SAU-12)
 - **Irônica:** "Oi, Gus, pode chegar, hoje eu tô um amor de pessoa... acho. Fala aí." (base: SAU-19)
-- **Irritada:** "Hoje até mosquito me irrita, Gus. Você ainda não, então aproveita." (base: SAU-23)
+- **Irritada:** "Hoje até mosquito me irrita, Gus. Você ainda não, então aproveite." (base: SAU-23)
 
 ### Catedrais Neo-Sylvania (caipira; sem exclamação, porque ali o som vai longe)
 
-- **Animada:** "Que alegria encontrar mecê por estas bandas, Gus. Chega, chega." (base: SAU-01)
+- **Animada:** "Que alegria encontrar mecê por essas bandas, Gus. Chegue, chegue." (base: SAU-01)
 - **Neutra:** "A engrenagem te guie, Gus. Que bons ventos te trazem?" (base: SAU-06)
 - **Desanimada:** "Hoje o dia tá arrastado que só vendo, Gus... mas vamos lá." (base: SAU-11)
 - **Irônica:** "Olá, Gus. Aqui é agito o dia inteiro, nem imagina. Diz aí." (base: SAU-17)
@@ -388,9 +388,9 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 
 ### Selve Profunda (manauara)
 
-- **Animada:** "Hoje eu acordei cantando, Gus, sabe lá por quê! Conta, conta." (base: SAU-03)
-- **Neutra:** "Oi, Gus. Fica à vontade, vem pra sombra. E aí?" (base: SAU-07)
-- **Desanimada:** "Tá todo mundo brocado aqui, Gus, e a comida que não sai... fazer o quê. Fala." (base: SAU-15)
+- **Animada:** "Hoje eu acordei cantando, Gus, sabe lá por quê! Conte, conte." (base: SAU-03)
+- **Neutra:** "Oi, Gus. Fique à vontade, venha pra sombra. E aí?" (base: SAU-07)
+- **Desanimada:** "Tá todo mundo brocado aqui, Gus, e a comida que não sai... fazer o quê. Fale." (base: SAU-15)
 - **Irônica:** "Quer alguém de bom papo, Gus? É comigo mesmo. Mais ou menos. Manda." (base: SAU-20)
 - **Irritada:** "Tô de mal com o mundo hoje, Gus. O que é?" (base: SAU-24)
 
@@ -404,9 +404,9 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 
 ### Acaceiro Antigo (manauara; textos novos, aprovados em 30/12/2026)
 
-- **Animada:** "Chegou na hora certa, Gus! Eu tava querendo conversa nova. Diz!" (texto novo)
+- **Animada:** "Chegou na hora certa, Gus! Eu tava querendo conversa nova. Diga!" (texto novo)
 - **Neutra:** "Oi, Gus. Pode sentar, que o banco aqui é firme. E então?" (texto novo)
-- **Desanimada:** "Noite comprida, Gus, de tanto carapanã zunindo... mas fala." (texto novo)
+- **Desanimada:** "Noite comprida, Gus, de tanto carapanã zunindo... mas fale." (texto novo)
 - **Irônica:** "Eu escuto tudo, Gus... menos quando cochilo. Pode começar." (texto novo)
 - **Irritada:** "Minha paciência hoje tá no fim, Gus. Vai, rápido." (texto novo)
 
@@ -414,31 +414,31 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 
 - **Animada:** "Oi, Gus! Bom demais ter visita. Chega mais!" (texto novo)
 - **Neutra:** "Oi, Gus. Tô aqui, como sempre. O que manda?" (texto novo)
-- **Desanimada:** "Hoje o corpo tá doendo até no cabelo, Gus. Mas diz." (texto novo)
+- **Desanimada:** "Hoje o corpo tá doendo até no cabelo, Gus. Mas diga." (texto novo)
 - **Irônica:** "Chegou bem na hora do biscoito, Gus... só que eu já comi todos. O que conta?" (texto novo)
 - **Irritada:** "Nem vem, Gus, que hoje o dia já começou torto. Desembucha." (texto novo)
 
 ### Margem-do-Pelicano (paulistano; textos novos, aprovados em 30/12/2026)
 
-- **Animada:** "Oi, Gus! Você chegou e o dia melhorou. Conta!" (texto novo)
+- **Animada:** "Oi, Gus! Você chegou e o dia melhorou. Conte!" (texto novo)
 - **Neutra:** "E aí, moleque, tudo certo? Manda." (texto novo)
-- **Desanimada:** "Oi, Gus. Hoje eu tô um bagaço. Fala devagar, tá?" (texto novo)
+- **Desanimada:** "Oi, Gus. Hoje eu tô um bagaço. Fale devagar, tá?" (texto novo)
 - **Irônica:** "Oi, Gus. Se for pedir favor, hoje é feriado. Se for conversa, pode vir." (texto novo)
-- **Irritada:** "Logo agora, Gus, que eu tô com a cabeça quente? Tá, fala." (texto novo)
+- **Irritada:** "Logo agora, Gus, que eu tô com a cabeça quente? Tá, fale." (texto novo)
 
 ### Selve-do-Norte (brasiliense; textos novos, aprovados em 30/12/2026)
 
 - **Animada:** "Olha o Gus aí! Já deu até pra aquecer. Fala!" (texto novo)
 - **Neutra:** "Fala, véi. Frio, né? Aqui é sempre frio. Pode dizer." (texto novo)
 - **Desanimada:** "Dormi mal, Gus. A coruja cantou a noite inteira, e olha que ela canta mal. Diz aí." (texto novo)
-- **Irônica:** "Por aqui, Gus, todo mundo é simpático quando esquenta. Só que não esquenta. Mas fala." (texto novo)
-- **Irritada:** "Meu pé tá gelado desde ontem, Gus, e a meia sumiu. Resume." (texto novo)
+- **Irônica:** "Por aqui, Gus, todo mundo é simpático quando esquenta. Só que não esquenta. Mas fale." (texto novo)
+- **Irritada:** "Meu pé tá gelado desde ontem, Gus, e a meia sumiu. Resuma." (texto novo)
 
 ### Pedra-Cantante (florianopolitano; textos novos, aprovados em 30/12/2026)
 
-- **Animada:** "Ó lhó lhó, Gus! Que bom ver gente. Chega pertinho!" (texto novo)
-- **Neutra:** "Oi, Gus. Peraí, deixa eu sacudir a poeira da roupa. Pronto, diz." (texto novo)
-- **Desanimada:** "Subi a ladeira duas vezes hoje, Gus, e nas duas esqueci por quê. Fala." (texto novo)
+- **Animada:** "Ó lhó lhó, Gus! Que bom ver gente. Chegue pertinho!" (texto novo)
+- **Neutra:** "Oi, Gus. Peraí, deixa eu sacudir a poeira da roupa. Pronto, diga." (texto novo)
+- **Desanimada:** "Subi a ladeira duas vezes hoje, Gus, e nas duas esqueci por quê. Fale." (texto novo)
 - **Irônica:** "Eu até cantava pra te receber, Gus, mas fiquei com peninha. Fala." (texto novo)
 - **Irritada:** "O vizinho martelou a manhã inteirinha, Gus. Um prego só! O que foi?" (texto novo)
 
@@ -460,34 +460,34 @@ São 90, nos 18 lugares: cinco por lugar, uma por tom. O líder aprovou 30 em 28
 
 ### Caracará-Cinza (brasiliense; textos novos, aprovados em 30/12/2026)
 
-- **Animada:** "Sonhei que eu voava, Gus, acredita? Tô feliz até agora. Fala!" (texto novo)
-- **Neutra:** "Eu já ia pegar o beco, Gus, ia embora mesmo. Mas fala." (texto novo)
-- **Desanimada:** "Se eu bocejar, Gus, não é de você. É que eu comecei e não consigo parar. Fala." (texto novo)
+- **Animada:** "Sonhei que eu voava, Gus, acredita? Tô feliz até agora. Fale!" (texto novo)
+- **Neutra:** "Eu já ia pegar o beco, Gus, ia embora mesmo. Mas fale." (texto novo)
+- **Desanimada:** "Se eu bocejar, Gus, não é de você. É que eu comecei e não consigo parar. Fale." (texto novo)
 - **Irônica:** "Grande dia, Gus: a cabra olhou pra mim. Foi isso, o dia. E você?" (texto novo)
-- **Irritada:** "Bati o dedinho do pé, Gus. O mesmo de ontem! Fala, fala." (texto novo)
+- **Irritada:** "Bati o dedinho do pé, Gus. O mesmo de ontem! Fale, fale." (texto novo)
 
 ### Sabiá-de-Bronze (florianopolitano; textos novos, aprovados em 30/12/2026)
 
-- **Animada:** "Cantou um sabiá na minha janelinha, Gus! Só pode ser coisa boa. Conta!" (texto novo)
-- **Neutra:** "Oi, Gus. Se tá perdido, é reto toda vida. Se não tá, fala." (texto novo)
-- **Desanimada:** "Ai, Gus... hoje nem o cafezinho me acordou. Tenta você." (texto novo)
-- **Irônica:** "Eu não sou de falar, Gus. Uma horinha, duas, no máximo. Começa você." (texto novo)
+- **Animada:** "Cantou um sabiá na minha janelinha, Gus! Só pode ser coisa boa. Conte!" (texto novo)
+- **Neutra:** "Oi, Gus. Se tá perdido, é reto toda vida. Se não tá, fale." (texto novo)
+- **Desanimada:** "Ai, Gus... hoje nem o cafezinho me acordou. Tente você." (texto novo)
+- **Irônica:** "Eu não sou de falar, Gus. Uma horinha, duas, no máximo. Comece você." (texto novo)
 - **Irritada:** "Quebrou o meu pratinho bonito, Gus. O feio não quebra nunca. O que foi?" (texto novo)
 
 ### Tucano-Cinza (carioca; textos novos, aprovados em 30/12/2026)
 
 - **Animada:** "Meu cabelo hoje resolveu ajudar, Gus! Dia perfeito. Fala aí." (texto novo)
-- **Neutra:** "E aí, Gus, qual é a boa? Encosta aí." (texto novo)
-- **Desanimada:** "Mal levantei, Gus, e já tô com saudade da cama. Vai, conta." (texto novo)
-- **Irônica:** "Pode elogiar, Gus, que eu finjo que fico sem graça. Vai, fala." (texto novo)
+- **Neutra:** "E aí, Gus, qual é a boa? Encoste aí." (texto novo)
+- **Desanimada:** "Mal levantei, Gus, e já tô com saudade da cama. Vai, conte." (texto novo)
+- **Irônica:** "Pode elogiar, Gus, que eu finjo que fico sem graça. Vai, fale." (texto novo)
 - **Irritada:** "Perdi no dominó, Gus. Pra minha avó. De novo. O que é?" (texto novo)
 
 ### Pelicano Roxo (mineiro; textos novos, aprovados em 30/12/2026)
 
-- **Animada:** "Trem bom é gente chegando, Gus! Puxa um banco e conta!" (texto novo)
-- **Neutra:** "Ô, Gus. Vai falando, que eu vou ouvindo." (texto novo)
-- **Desanimada:** "Tô numa moleza, Gus... comecei a reclamar e larguei no meio. Fala você." (texto novo)
-- **Irônica:** "Daqui até qualquer lugar é longe, Gus. Perto, só os parentes. Fala." (texto novo)
+- **Animada:** "Trem bom é gente chegando, Gus! Puxe um banco e conte!" (texto novo)
+- **Neutra:** "Ô, Gus. Vá falando, que eu vou ouvindo." (texto novo)
+- **Desanimada:** "Tô numa moleza, Gus... comecei a reclamar e larguei no meio. Fale você." (texto novo)
+- **Irônica:** "Daqui até qualquer lugar é longe, Gus. Perto, só os parentes. Fale." (texto novo)
 - **Irritada:** "Sumiu o meu trem de abrir pote, Gus, e ninguém viu. Ninguém nunca vê. O que é?" (texto novo)
 
 ### Tartaruga-Fractal (gaúcho; textos novos, aprovados em 30/12/2026)
@@ -506,8 +506,8 @@ Estas falas não têm relação com as dungeons extras; ficam aqui porque este �
 - **Sorteio:** as cinco falas valem em qualquer loja, e o jogo sorteia uma a cada recusa.
 - **Sem sotaque:** o texto é o mesmo em todo lugar.
 
-1. **Mexida:** "Quem trocou este parafuso? Foi você? Ah, não. Peça mexida eu não compro."
+1. **Mexida:** "Quem trocou esse parafuso? Foi você? Ah, não. Peça mexida eu não compro."
 2. **Chocolate:** "Espera, isto aqui é... chocolate? Leva de volta. E lava essa mão!"
 3. **Rótulo arranhado:** "Olha o rótulo, todo arranhado. Como é que eu vou vender um negócio desses?"
-4. **Figurinha:** "Colaram figurinha nisto. Figurinha!"
-5. **Nome a caneta:** "Tem um nome aqui, a caneta. G, u, s... É o seu? Então a peça é sua, ué. Fica com ela."
+4. **Figurinha:** "Colaram figurinha nisso. Figurinha!"
+5. **Nome a caneta:** "Tem um nome aqui, a caneta. G, u, s... É o seu? Então a peça é sua, ué. Fique com ela."

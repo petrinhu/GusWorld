@@ -64,13 +64,13 @@ Você vai medir o que você sabe medir.
  mais que o argumento.]
 
 BENTO
-Guarda a peça velha.
+Guarde a peça velha.
 
 DANTE
 Peça velha quebrou.
 
 BENTO
-Guarda a peça velha, Dante.
+Guarde a peça velha, Dante.
 
 DANTE
 Rápido resolve. Recusar não resolve nada, só atrasa.
@@ -114,7 +114,7 @@ GUS
 "Peça velha: guardada. Motivo: o Bento olhou pra mim."
 
 BENTO
-Escreve o resto.
+Escreva o resto.
 
 GUS
 Que resto?

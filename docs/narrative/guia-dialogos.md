@@ -356,6 +356,25 @@ Gus (olhando por cima dos ombros de Cauã): "É, deve ser isso."
 
 ---
 
+### 13.8 Fala brasileira e informal (líder, 01/01/2027)
+
+- **Verbatim do líder (01/01/2027):** "Seu português é muito formal e lusitano. Seja mais informal e brasileiro. Exemplo: “Entra!” Troque por “Entre!”"
+- **Regra:** as falas soam brasileiras e informais, não lusitanas. Valem estas seis regras de forma, aprovadas pelo líder em 01/01/2027:
+  1. Pedido e ordem na forma de "você": entre, espere, fique, bata, olhe. Ficam as expressões que todo mundo fala assim: "deixa eu", "vem cá", "olha só", "peraí".
+  2. Usar "tá", "tô", "pra", "pro", "cadê", "né" e "a gente".
+  3. Pronome antes do verbo: "me carregando", nunca "carregando-me".
+  4. "seu" e "sua", nunca "teu" e "tua", salvo no sotaque que usa "tu".
+  5. Palavra de conversa no lugar da palavra de livro.
+  6. O sentido, a pista, o gesto e o sotaque de cada um não mudam.
+- **Exceção:** as figuras que falam de um jeito mais sério de propósito perdem só o jeito lusitano, e o tom sério fica. São elas: os Mestres históricos, o Bento na liturgia, o Patch-Zero, o Sterling em público, e os livros, cartas antigas e papéis da empresa (verbatim do líder, 01/01/2027: "Só tirar o jeito lusitano (Recomendado)").
+- **Pares de troca:**
+  - "Ele caiu carregando-me." → "Ele caiu me carregando." (regra 3)
+  - "Fica parado dois segundos. Só dois." → "Fique parado dois segundos. Só dois." (regra 1)
+  - "Por que a tua carta pesa três vezes mais que a minha pra fazer a mesma coisa?" → "Por que a sua carta pesa o triplo da minha, se as duas fazem a mesma coisa?" (regras 4 e 5)
+- **Aplicação:** as trocas simples entram direto. Frase reescrita, e toda fala do Gus, vão ao líder com o antes e o depois (verbatim do líder, 01/01/2027: "Só as que mudam de verdade (Recomendado)"). GW-37 continua valendo para o Gus: nenhuma fala dele muda sem o líder ver.
+
+---
+
 ## 14. Termo "compilar" (regra do líder, 2026-12-30)
 
 - **Decisão do líder (30/12/2026, 21:49):** "Ficam as duas, com uma regra escrita (Recomendado)".

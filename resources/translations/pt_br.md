@@ -581,7 +581,7 @@ Vai andando. Essa praça já viu gente demais sair, e não voltar do jeito que f
 Os Dutos Infernais, no bloco em reconstrução. Andaime improvisado, cabo novo passado por cima do cabo queimado. Cauã ensina cinco moleques sentados em caixotes, e o menor deles não desgruda.
 
 ## DIALOGUE_CENA15_M1_N02_ESCREVE
-Escreve o passo. Fala o que você quer. Ela entende.
+Escreva o passo. Fale o que você quer. Ela entende.
 
 ## DIALOGUE_CENA15_M1_N03_ERRADO
 E se eu escrever errado?
@@ -611,7 +611,7 @@ Tudo o quê?
 Tudo.
 
 ## DIALOGUE_CENA15_M1_N12_APAGA
-Apaga o "tudo".
+Apague o "tudo".
 
 ## DIALOGUE_CENA15_M1_N13_RIEM
 Os outros moleques riem. O menor não acha graça nenhuma, e apaga com muita seriedade.
@@ -680,7 +680,7 @@ Cauã olha pros próprios pés. Dá um passo pro lado. Não melhora nada. Desist
 Preciso perguntar uma parada.
 
 ## DIALOGUE_CENA15_M2_N08_PERGUNTA
-Pergunta.
+Pergunte.
 
 ## DIALOGUE_CENA15_M2_N09_NAOPERGUNTA
 Cauã não pergunta. Bento continua limpando a engrenagem e não ajuda. Passam uns bons segundos, e o eco não devolve nada, porque ninguém falou.
@@ -734,7 +734,7 @@ Cauã senta no degrau, dois abaixo dele. Não pede licença. Bento não reclama.
 Promessa de quê?
 
 ## DIALOGUE_CENA15_M2_N26_VERDADE
-De que um dia a palavra vai ser verdade na tua boca.
+De que um dia a palavra vai ser verdade na sua boca.
 
 ## DIALOGUE_CENA15_M2_N27_NAODECIDO
 Não sou eu que decido quando.
@@ -770,7 +770,7 @@ Falei.
 Cauã senta ao lado dele no caixote.
 
 ## DIALOGUE_CENA15_M3_N06_ELONGO
-Então senta direito, que é longo.
+Então sente direito, que é longo.
 
 ### Inácia Berenger, Mercado da Sucata Honesta (D52)
 

@@ -167,7 +167,7 @@ O tom vem do perfil. A Busca de sensações no baixo e a Alegria no meio tiram d
 
 O corpo carrega a Ansiedade que ela não nomeia. Ela ajusta os fones o tempo todo e mantém o olhar lateral, sempre escaneando o ambiente sonoro (ficha, Voice), e toca a agulha do pingente com o indicador e o polegar, gesto que o deep chama de verificação de presença, e não de tique (deep §3).
 
-Nos momentos pesados, vale a regra mais própria dela no guia: o ritmo inteiro para. Ela tira os fones, a cadência some, o cantarolar some, e as frases ficam retas, sem metáfora de música (`vozes-party.md`, seção da Linda, §4 Momentos pesados). É a Vulnerabilidade e a Emotividade do comportamento passando pela contenção: o abalo que a autoimagem não admite sai como perda do próprio instrumento. Amostra do guia, fora da janela: (tira os fones, devagar) "Escuta." (pausa longa) "Só escuta."
+Nos momentos pesados, vale a regra mais própria dela no guia: o ritmo inteiro para. Ela tira os fones, a cadência some, o cantarolar some, e as frases ficam retas, sem metáfora de música (`vozes-party.md`, seção da Linda, §4 Momentos pesados). É a Vulnerabilidade e a Emotividade do comportamento passando pela contenção: o abalo que a autoimagem não admite sai como perda do próprio instrumento. Amostra do guia, fora da janela: (tira os fones, devagar) "Escute." (pausa longa) "Só escute."
 
 O que ela não diria na primeira aparição:
 

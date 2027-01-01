@@ -6862,4 +6862,27 @@ Itens do TODO que estas respostas tocam: `D23` (ficou em 🔍 Pendente verifica�
 - **17:35, roteiro da partida do Cardoso:** "Aprovo (Recomendado)"; quando: "No Ato 3, no fim da busca (Recomendado)"; nome da cidade: "Não diz (Recomendado)". Roteiro em `docs/narrative/roteiros-das-cenas-curtas.md`; falta a fala.
 - **17:36, roteiro do convite do Faraday:** "Aprovo (Recomendado)"; quando dá para ler o nome: "Depois de achar o Maxwell (Recomendado)"; como o nome foi parar ali: "Escreveu e não mandou (Recomendado)". Roteiro em `docs/narrative/roteiros-das-cenas-curtas.md`; falta o texto do convite, palavra por palavra.
 - **17:39, roteiro das duas costuras da Inácia:** "Aprovo (Recomendado)"; material: "Cinto de carro e lona (Recomendado)"; sotaque da Inácia: "Mineiro leve (Recomendado)". Roteiro em `docs/narrative/roteiros-das-cenas-curtas.md`; faltam as falas.
-- **Respostas cifradas de 17:18, 17:21, 17:27, 17:32, 17:38, 17:40 e 17:41:** detalhe na área cifrada.
+- **Respostas cifradas de 17:18, 17:21, 17:27, 17:32, 17:38, 17:40, 17:41, 17:46, 17:51 e 17:55:** detalhe na área cifrada.
+
+### Fim da tarde (17:42 a 18:00)
+
+Entre aspas, a resposta do líder, como está no rascunho de respostas de 01/01/2027, que fica fora do repositório (linhas 414 a 421). Nada aqui foi implementado no código.
+
+- **17:42, peça do aparelho (MI-60, CJ-CO13):** "São duas peças (Recomendado)". Aplicado em `docs/narrative/misterios.md`, `docs/narrative/caminho-do-jogador.md` e `docs/narrative/arco-principal.md`. Falta a frase da cena que diz que o aparelho tem mais de uma peça.
+- **17:42, Fácil, mapa grande dentro da dungeon (mini-mapa §8, item 13):** "Só o caminho andado (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md` (§6).
+- **17:42, outras cartas Híbridas:** "Só a Gaiola (Recomendado)". Aplicado em `docs/design/mecanicas/save-por-local.md` (§2.2).
+- **17:43, mapa grande, desenhos prontos (mini-mapa §8, item 6):** "Num botão próprio (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md` (§1.1).
+- **17:43, caneta e cursor pelas setas (item 7):** "Sim, os dois (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md` (§1.1).
+- **17:43, onde valem as anotações (item 9):** "Em todos os grandes (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md` (§1.1). Faltam o tamanho do texto e as letras da fonte.
+- **17:43, marcadores na dungeon com a Gaiola ligada (item 4):** "Só do que já foi visto (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md` (§6). A VRAM dentro da dungeon segue em aberto.
+- **17:45, o que o implante dá agora (mini-mapa §8, item 3):** "Um mini-mapa maior (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md` (§0).
+- **17:45, chip de VRAM no Fácil:** "Continua junto (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md` (§2).
+- **17:45, o que se perde ao vender o implante (item 10):** "Só o que o implante dá (Recomendado)". Aplicado em `docs/design/mecanicas/mini-mapa.md` (§7).
+- **17:45, trabalho da Gargi:** "Técnica de bancada (Recomendado)". Aplicado em `docs/narrative/deep/antologia/10-pyotor-vance-pai.md`. Falta avisar o livro.
+- **17:46, trabalho do Yakov:** "Vale a mineradora (Recomendado)". Aplicado em `docs/narrative/deep/antologia/10-pyotor-vance-pai.md`. Falta avisar o livro.
+- **17:46, como o defeito da máquina de passagens chega às casas (save-por-local §6, item 9):** "Pelos fios (Recomendado)". Aplicado em `docs/design/mecanicas/save-por-local.md`.
+- **17:46, Gaiola na área aberta perigosa (item 7):** "Não, só nos pontos fixos (Recomendado)". Aplicado em `docs/design/mecanicas/save-por-local.md` (§1.1 e §6).
+- **18:00, plano das falas mais brasileiras:** "Aprovo (Recomendado)". Aplicado em `docs/narrative/guia-dialogos.md` (§13.8).
+- **18:00, exemplos:** "O tom é esse (Recomendado)". Os exemplos aprovados são de cena cifrada: detalhe na área cifrada.
+- **18:00, figuras de fala séria:** "Só tirar o jeito lusitano (Recomendado)". Aplicado em `docs/narrative/guia-dialogos.md` (§13.8).
+- **18:00, aprovação das antigas:** "Só as que mudam de verdade (Recomendado)". Aplicado em `docs/narrative/guia-dialogos.md` (§13.8).

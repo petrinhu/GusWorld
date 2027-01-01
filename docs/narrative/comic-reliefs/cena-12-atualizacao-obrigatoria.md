@@ -9,7 +9,7 @@
 
 IARA
 [digitando rápido]
-Só preciso 10 segundos pra consultar a database.
+Só preciso de 10 segundos pra consultar a database.
 
 [TELA: "Atualização do Janelarum em progresso. Não
  desligue. 17% concluído."]

@@ -14,14 +14,14 @@ LINDA
 Três, dois, um.
 
 JACI
-Espera.
+Espere.
 
 LINDA
 [sem parar]
 Três, dois, um.
 
 JACI
-Espera. Deixa eu contar de novo.
+Espere. Deixa eu contar de novo.
 
 [LINDA para. Ajusta o fone. Olha.]
 
@@ -42,7 +42,7 @@ combinar.
  bastante tempo pra ela.]
 
 LINDA
-Então conta comigo. No meu compasso.
+Então conte comigo. No meu compasso.
 
 JACI
 No seu compasso eu perco a conta.
@@ -107,13 +107,13 @@ LINDA
 Depois.
 
 JACI
-Depois eu ainda estou aqui pra ler.
+Depois eu ainda tô aqui pra ler.
 
 [LINDA não responde na hora. Volta a marcar o cano com dois
  dedos, mais devagar do que antes.]
 
 LINDA
-Decide agora quem fica com a última.
+Decida agora quem fica com a última.
 
 JACI
 Eu não sei quem vai precisar antes de abrir a caixa.

@@ -17,7 +17,7 @@ Hmm. Posso usar espaços?
 
 BENTO
 [lento, perigoso]
-Repete.
+Repita.
 
 GUS
 Espaços. Em vez de tab. Quatro espaços por nível.
@@ -59,7 +59,7 @@ Eu ouvi. Use o que você quiser. Pythia te entende.
 
 CAUÃ
 [cochicho pra Gus; estala os dedos sem querer, faísca cyan]
-Ouvi, mano. Usa o que você quiser. Pythia te abraça.
+Ouvi, mano. Use o que você quiser. Pythia te abraça.
 ```
 
 **Payoff:** estabelece linguagem-conflito como recorrente. Jaci (ou o Cauã, na variante) aliada do Gus na flame war.

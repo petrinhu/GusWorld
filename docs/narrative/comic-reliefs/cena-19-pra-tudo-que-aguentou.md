@@ -161,7 +161,7 @@ Porque eu faço pra tudo que aguentou.
 [Silêncio. O tronco zumbe.]
 
 CAUÃ
-Então faz.
+Então faça.
 
 BENTO
 Não é de graça pra mim.
@@ -172,7 +172,7 @@ Eu sei que não é.
 [pausa]
 
 CAUÃ
-Faz mesmo assim.
+Faça mesmo assim.
 
 [BENTO faz o sinal do compilador sobre o cronômetro, na frente
  de uma emenda de fita, mangueira e gancho de cortina.]
@@ -184,7 +184,7 @@ CAUÃ
 Valeu.
 
 BENTO
-Não agradece. Não foi elogio.
+Não agradeça. Não foi elogio.
 
 CAUÃ
 Foi o quê então?
@@ -196,7 +196,7 @@ Foi contagem.
  país que a gente não conhece.]
 
 BENTO
-Me ensina.
+Me ensine.
 
 CAUÃ
 Ensinar o quê?
@@ -216,7 +216,7 @@ Eu quero saber o que segura o bloco onde meus aliados dormem.
  pro BENTO.]
 
 CAUÃ
-Segura aqui. Não solta.
+Segure aqui. Não solte.
 
 BENTO
 [segurando]

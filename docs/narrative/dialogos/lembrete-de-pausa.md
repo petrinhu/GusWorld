@@ -8,7 +8,7 @@
 
 ## Trava de conteúdo
 
-- As dez falas ficam palavra por palavra como estão aqui. As duas do Gus só mudam com autorização nova do líder (GW-37).
+- As dez falas ficam palavra por palavra como estão aqui. As duas do Gus só mudam com autorização nova do líder (GW-37). Trocas simples de 01/01/2027, autorizadas pelo líder às 18:00 ([decisões do líder](../../decisoes-do-lider.md); [guia de diálogos](../guia-dialogos.md), §13.8).
 - Ninguém dá conselho: cada um resolve um incômodo próprio, e quem estiver perto vai junto.
 - Nenhuma fala aponta resposta de enigma (GW-38), e a do Dante não dá pista da traição.
 
@@ -17,9 +17,9 @@
 | Nº | Quem | O que está acontecendo | Fala |
 |---|---|---|---|
 | 1 | Cauã | está com sede e só lembrou agora | "Mano, eu tô com sede faz um tempão e só lembrei agora. Vambora beber uma água?" |
-| 2 | Cauã | foi levantar, a perna dormiu, e ele não quer pagar mico sozinho | "Peraí, mano, minha perna dormiu. Deixa eu pular um pouco. Pula aí também, vai. Hora do intervalo!" |
+| 2 | Cauã | foi levantar, a perna dormiu, e ele não quer pagar mico sozinho | "Peraí, mano, minha perna dormiu. Deixa eu pular um pouco. Pule aí também, vai. Hora do intervalo!" |
 | 3 | Jaci | encheu um copo para cada um, e sobrou um | "Enchi um copo de água pra cada um e sobrou um. Deixa eu contar de novo... quem foi que não bebeu? Ah, foi você..." |
-| 4 | Jaci | vê o olho vermelho do Gus | "Hora do intervalo, seu olho tá vermelho. Olha pra longe um pouco, que passa. Mais longe... isso." |
+| 4 | Jaci | vê o olho vermelho do Gus | "Hora do intervalo, seu olho tá vermelho. Olhe pra longe um pouco, que passa. Mais longe... isso." |
 | 5 | Bento | não aguenta o peso da armadura e não quer a fama de quem pediu | "Garoto, esta armadura pesa mais do que eu costumo admitir. Vamos parar um pouco? Se perguntarem, a ideia foi sua." |
 | 6 | Iara | está com a vista cansada e fingiu que não | "Corta. Meus olhos pediram intervalo faz tempo, e eu fingi que não era comigo. Vou olhar pra longe um pouco... pode olhar também, se quiser." |
 | 7 | Linda | ouviu um som grave, e era a barriga dela | "Tá ouvindo esse ronco? É a minha barriga. Vou comer alguma coisa, vem." |
