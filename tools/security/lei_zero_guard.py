@@ -299,6 +299,113 @@ def eh_imagem(dados: bytes) -> bool:
     return False
 
 
+# Audio MPEG de verdade, pelo CONTEUDO. Cobre MPEG-1/2 Layer III (o que o projeto usa);
+# todo o resto cai na varredura de texto, que e o lado seguro.
+_QUADROS_MINIMOS = 8          # Fibonacci; o menor arquivo real do projeto tem 63 quadros
+_BITRATE_L3_MPEG1 = (0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320, 0)
+_BITRATE_L3_MPEG2 = (0, 8, 16, 24, 32, 40, 48, 56, 64, 80, 96, 112, 128, 144, 160, 0)
+_TAXA_MPEG1 = (44100, 48000, 32000, 0)
+_TAXA_MPEG2 = (22050, 24000, 16000, 0)
+
+
+def _quadro_mpeg(cab: bytes) -> tuple[int, int, int] | None:
+    """(tamanho, versao, taxa) do cabecalho de quadro MPEG-1/2 Layer III, ou None.
+
+    None quer dizer "nao e quadro": quem chama trata como texto (fail-secure). Campo
+    reservado ou proibido (versao 01, layer diferente de III, bitrate 0 ou 15, taxa 3,
+    enfase 10) nunca vira quadro.
+    """
+    if len(cab) < 4 or cab[0] != 0xFF or (cab[1] & 0xE0) != 0xE0:
+        return None
+    versao = (cab[1] >> 3) & 0b11              # 3 = MPEG-1, 2 = MPEG-2; 0 (2.5) fica fora
+    if versao not in (2, 3):
+        return None
+    if ((cab[1] >> 1) & 0b11) != 0b01:         # so Layer III
+        return None
+    if (cab[3] & 0b11) == 0b10:                # enfase reservada
+        return None
+    if versao == 3:
+        bitrate, taxa = _BITRATE_L3_MPEG1[cab[2] >> 4], _TAXA_MPEG1[(cab[2] >> 2) & 0b11]
+        base = 144000
+    else:
+        bitrate, taxa = _BITRATE_L3_MPEG2[cab[2] >> 4], _TAXA_MPEG2[(cab[2] >> 2) & 0b11]
+        base = 72000
+    if bitrate == 0 or taxa == 0:
+        return None
+    return base * bitrate // taxa + ((cab[2] >> 1) & 1), versao, taxa
+
+
+def _tem_nome_proibido(dados: bytes) -> bool:
+    """Nome proibido nos bytes de uma tag (ID3, APE). Tambem sem NUL, para pegar UTF-16."""
+    for texto in (dados.decode("latin-1"), dados.replace(b"\x00", b"").decode("latin-1")):
+        if any(p.search(texto) for p in _PADROES.values()):
+            return True
+    return False
+
+
+def _cauda_aceita(cauda: bytes) -> bool:
+    """Cauda depois do ultimo quadro: so zeros (padding), tag ID3v1 ou tag APE.
+
+    Medido nos 55 arquivos reais: nenhum tem cauda, o encadeamento vai ate o EOF exato.
+    Estas tres formas sao tolerancia declarada; o texto delas e varrido a parte.
+    """
+    if not cauda.strip(b"\x00"):
+        return True
+    if len(cauda) == 128 and cauda[:3] == b"TAG":
+        return True
+    if len(cauda) >= 32 and cauda[-32:-24] == b"APETAGEX":
+        tam = int.from_bytes(cauda[-20:-16], "little")
+        if tam == len(cauda) or (tam == len(cauda) - 32 and cauda[:8] == b"APETAGEX"):
+            return True
+    return False
+
+
+def eh_audio(dados: bytes) -> bool:
+    """Audio MPEG de verdade: tag ID3v2 (se houver), quadros encadeados ate o fim, cauda trivial.
+
+    Fail-secure: qualquer duvida ou erro devolve False, e o arquivo vai para a varredura
+    de texto. O conteudo dos quadros nao e inspecionado: e limite declarado, o mesmo da imagem.
+    """
+    try:
+        return _eh_audio(dados)
+    except Exception:  # noqa: BLE001 -- erro de leitura nunca vira "audio"
+        return False
+
+
+def _eh_audio(dados: bytes) -> bool:
+    inicio = 0
+    if dados[:3] == b"ID3":
+        if len(dados) < 10 or any(b & 0x80 for b in dados[6:10]):
+            return False                        # tamanho syncsafe invalido
+        tam = (dados[6] << 21) | (dados[7] << 14) | (dados[8] << 7) | dados[9]
+        inicio = 10 + tam + (10 if dados[5] & 0x10 else 0)
+        if inicio > len(dados) or _tem_nome_proibido(dados[:inicio]):
+            return False
+    primeiro = _quadro_mpeg(dados[inicio:inicio + 4])
+    if primeiro is None:
+        return False
+    _, versao, taxa = primeiro
+    pos, quadros = inicio, 0
+    while True:
+        q = _quadro_mpeg(dados[pos:pos + 4])
+        if q is None or q[1] != versao or q[2] != taxa:
+            break
+        if pos + q[0] > len(dados):
+            return False                        # quadro cortado no fim
+        pos += q[0]
+        quadros += 1
+    if quadros < _QUADROS_MINIMOS:
+        return False
+    cauda = dados[pos:]
+    if cauda and (not _cauda_aceita(cauda) or _tem_nome_proibido(cauda)):
+        return False
+    try:
+        dados.decode("utf-8")
+    except UnicodeDecodeError:
+        return True
+    return False
+
+
 def linhas_adicionadas(intervalo: str | None = None) -> list[tuple[str, int, str]]:
     """Modo GATE: so o que este commit ACRESCENTA.
 
@@ -632,10 +739,10 @@ def gate(intervalo: str | None = None, quiet: bool = False) -> int:
     for caminho, linha, _texto in adicionadas:
         por_arquivo.setdefault(caminho, set()).add(linha)
 
-    # Imagem de verdade nao e varrida como texto: o diff so a mostra como texto por
-    # causa do textconv do git-crypt. Decidido pelo conteudo novo, so nos arquivos
-    # com linha acrescentada. O NOME continua sendo checado (achados_de_nome, abaixo).
-    imagens: set[str] = set()
+    # Imagem e audio MPEG de verdade nao sao varridos como texto: o diff so os mostra
+    # como texto por causa do textconv do git-crypt. Decidido pelo conteudo novo, so nos
+    # arquivos com linha acrescentada. O NOME continua sendo checado (achados_de_nome).
+    midias: set[str] = set()
     for caminho in por_arquivo:
         if isento(caminho) or eh_cmake(caminho):
             continue
@@ -643,12 +750,12 @@ def gate(intervalo: str | None = None, quiet: bool = False) -> int:
             dados = conteudo_bruto(caminho, intervalo)
         except GitDiffError as e:
             return _bloqueio_de_diff(e)
-        if eh_imagem(dados):
-            imagens.add(caminho)
+        if eh_imagem(dados) or eh_audio(dados):
+            midias.add(caminho)
 
     violacoes: list[tuple[str, int, str, str]] = []
     for caminho, linha, texto in adicionadas:
-        if isento(caminho) or caminho in imagens:
+        if isento(caminho) or caminho in midias:
             continue
         for nome, padrao in _PADROES.items():
             if padrao.search(texto):
@@ -670,9 +777,9 @@ def gate(intervalo: str | None = None, quiet: bool = False) -> int:
     if not quiet:
         print(f"lei-zero-guard: {len(varridos)} arquivo(s) do diff "
               f"varrido(s), {len(violacoes)} violacao(oes).")
-        if imagens:
-            print(f"lei-zero-guard: {len(imagens)} imagem(ns) pulada(s) pelo conteudo "
-                  "(assinatura de imagem); o nome foi checado.")
+        if midias:
+            print(f"lei-zero-guard: {len(midias)} midia(s) pulada(s) pelo conteudo "
+                  "(assinatura de imagem ou quadros MPEG); o nome foi checado.")
 
     if not violacoes:
         return 0

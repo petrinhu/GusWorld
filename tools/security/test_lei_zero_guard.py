@@ -527,5 +527,186 @@ class TestImagemDeVerdadeNaoEhVarridaComoTexto(unittest.TestCase):
             self.assertIn("SDL", r.stdout + r.stderr, _saida(r))
 
 
+# --- audio MPEG (MP3) de verdade: decidido pelo CONTEUDO, nunca pela extensao ---------
+#
+# Quadro sintetico: MPEG-1 Layer III, 128 kbps, 44,1 kHz, sem padding = 417 bytes.
+# Cabecalho FF FB 90 00. Corpo com bytes nao-UTF-8 (0x80..0xFF), como audio real.
+
+_CAB_QUADRO_417 = b"\xff\xfb\x90\x00"
+_ENCHIMENTO = bytes(range(128, 256)) * 4
+
+
+def _quadro(corpo: bytes = b"") -> bytes:
+    """Um quadro de 417 bytes: cabecalho valido e corpo de tamanho exato."""
+    resto = 417 - len(_CAB_QUADRO_417) - len(corpo)
+    assert resto >= 0, "corpo maior que o quadro"
+    return _CAB_QUADRO_417 + corpo + _ENCHIMENTO[:resto]
+
+
+def _syncsafe(n: int) -> bytes:
+    return bytes([(n >> 21) & 0x7F, (n >> 14) & 0x7F, (n >> 7) & 0x7F, n & 0x7F])
+
+
+def _id3v2(corpo: bytes) -> bytes:
+    return b"ID3\x03\x00\x00" + _syncsafe(len(corpo)) + corpo
+
+
+def _mp3(quadros: int = 12, planta: bytes = b"", id3: bytes = b"", cauda: bytes = b"") -> bytes:
+    """MP3 sintetico: tag ID3 opcional, N quadros validos, cauda opcional.
+
+    `planta` vai no corpo do 3o quadro. Bytes de audio de verdade nao sao UTF-8.
+    """
+    lista = [_quadro() for _ in range(quadros)]
+    if planta and quadros >= 3:
+        lista[2] = _quadro(planta)
+    return id3 + b"".join(lista) + cauda
+
+
+def _id3v1_com(texto: bytes) -> bytes:
+    """Bloco ID3v1 de 128 bytes com `texto` no campo de comentario."""
+    bloco = (b"TAG" + b"Titulo".ljust(30, b"\x00") + b"Artista".ljust(30, b"\x00")
+             + b"Album".ljust(30, b"\x00") + b"2026" + texto.ljust(30, b"\x00") + b"\x00")
+    assert len(bloco) == 128
+    return bloco
+
+
+def _gate_sem_driver(arquivos: list[tuple[str, bytes]]):
+    """Repositorio como o CI: docs/_secret/** com atributo git-crypt e SEM driver.
+
+    Sem driver o git trata o blob como binario, e o guard nao recebe linha nenhuma.
+    Devolve (gate --staged, gate --range) do mesmo commit.
+    """
+    with tempfile.TemporaryDirectory() as tmp:
+        repo = Path(tmp)
+        repo_git_novo(repo)
+        (repo / ".gitattributes").write_bytes(b"docs/_secret/** diff=git-crypt\n")
+        git(repo, "add", "--", ".gitattributes")
+        git(repo, "commit", "-q", "-m", "fixture: atributos")
+        commitar(repo, "base.txt", "arquivo base\n")
+        base = git(repo, "rev-parse", "HEAD").stdout.strip()
+        for caminho, conteudo in arquivos:
+            alvo = repo / caminho
+            alvo.parent.mkdir(parents=True, exist_ok=True)
+            alvo.write_bytes(conteudo)
+            git(repo, "add", "--", caminho)
+        staged = rodar_guard(repo, "--staged")
+        git(repo, "commit", "-q", "-m", "c")
+        head = git(repo, "rev-parse", "HEAD").stdout.strip()
+        rng = rodar_guard(repo, "--range", f"{base} {head}")
+        return staged, rng
+
+
+class TestAudioMp3PeloConteudo(unittest.TestCase):
+    """MP3 de verdade passa; texto disfarcado de MP3 ou com texto colado continua barrado.
+
+    Passa so se: cabecalho MPEG valido, quadros encadeados exatamente pelo tamanho
+    calculado, ate o fim do arquivo, e a cauda e vazia, ID3v1, APE ou zeros.
+    """
+
+    def test_mp3_real_com_qt_no_quadro_passa_nos_dois_modos(self):
+        staged, rng = _gate_com_textconv([
+            ("docs/_secret/gravacoes/g01.mp3", _mp3(planta=b"\n Qt6 \n")),
+        ])
+        self.assertEqual(staged.returncode, 0, _saida(staged))
+        self.assertEqual(rng.returncode, 0, _saida(rng))
+
+    def test_mp3_com_tag_id3v2_e_qt_no_quadro_passa(self):
+        staged, rng = _gate_com_textconv([
+            ("docs/_secret/gravacoes/g02.mp3",
+             _mp3(planta=b"\n Qt6 \n", id3=_id3v2(b"\x00" * 16))),
+        ])
+        self.assertEqual(staged.returncode, 0, _saida(staged))
+        self.assertEqual(rng.returncode, 0, _saida(rng))
+
+    def test_mp3_sem_driver_git_crypt_passa_e_nao_falha(self):
+        # Repo do CI: blob cifrado (cabecalho git-crypt) e sem driver de textconv.
+        cifrado = b"\x00GITCRYPT\x00" + bytes(range(128, 256)) * 3 + b" Qt6 "
+        staged, rng = _gate_sem_driver([("docs/_secret/gravacoes/g03.mp3", cifrado)])
+        self.assertEqual(staged.returncode, 0, _saida(staged))
+        self.assertEqual(rng.returncode, 0, _saida(rng))
+        self.assertIn("varrido", staged.stdout + staged.stderr, _saida(staged))
+
+    def test_mp3_sem_driver_com_nome_proibido_reprova(self):
+        cifrado = b"\x00GITCRYPT\x00" + bytes(range(128, 256)) * 3
+        staged, rng = _gate_sem_driver([("docs/_secret/gravacoes/SDL_nota.mp3", cifrado)])
+        for r in (staged, rng):
+            self.assertEqual(r.returncode, 2, _saida(r))
+            self.assertIn("[SDL]", r.stdout + r.stderr, _saida(r))
+
+    def test_texto_disfarcado_de_mp3_reprova(self):
+        staged, rng = _gate_com_textconv([
+            ("docs/_secret/gravacoes/g05.mp3", b"linkamos contra a Qt para abrir\n"),
+        ])
+        self.assertEqual(staged.returncode, 2, _saida(staged))
+        self.assertEqual(rng.returncode, 2, _saida(rng))
+
+    def test_texto_depois_de_tag_id3v2_reprova(self):
+        staged, rng = _gate_com_textconv([
+            ("docs/_secret/gravacoes/g06.mp3",
+             _id3v2(b"\x00" * 16) + b"linkamos contra a Qt para abrir\n"),
+        ])
+        self.assertEqual(staged.returncode, 2, _saida(staged))
+        self.assertEqual(rng.returncode, 2, _saida(rng))
+
+    def test_alguns_quadros_seguidos_de_texto_com_qt_reprovam(self):
+        staged, rng = _gate_com_textconv([
+            ("docs/_secret/gravacoes/g07.mp3",
+             _mp3(quadros=12, cauda=b"\nlinkamos contra a Qt aqui\n")),
+        ])
+        self.assertEqual(staged.returncode, 2, _saida(staged))
+        self.assertEqual(rng.returncode, 2, _saida(rng))
+
+    def test_poucos_quadros_seguidos_de_texto_com_qt_reprovam(self):
+        staged, rng = _gate_com_textconv([
+            ("docs/_secret/gravacoes/g08.mp3",
+             _mp3(quadros=3, cauda=b"\nlinkamos contra a Qt aqui\n")),
+        ])
+        self.assertEqual(staged.returncode, 2, _saida(staged))
+        self.assertEqual(rng.returncode, 2, _saida(rng))
+
+    def test_quadro_truncado_no_fim_reprova(self):
+        staged, rng = _gate_com_textconv([
+            ("docs/_secret/gravacoes/g09.mp3",
+             _mp3(quadros=12, cauda=_CAB_QUADRO_417 + b" linkamos contra a Qt\n")),
+        ])
+        self.assertEqual(staged.returncode, 2, _saida(staged))
+        self.assertEqual(rng.returncode, 2, _saida(rng))
+
+    def test_cauda_id3v1_com_nome_proibido_no_comentario_reprova(self):
+        # A cauda ID3v1 e aceita como estrutura, mas o texto dela e varrido.
+        staged, rng = _gate_com_textconv([
+            ("docs/_secret/gravacoes/g10.mp3",
+             _mp3(quadros=12, cauda=_id3v1_com(b"linkamos Qt"))),
+        ])
+        self.assertEqual(staged.returncode, 2, _saida(staged))
+        self.assertEqual(rng.returncode, 2, _saida(rng))
+
+    def test_tag_id3v2_com_nome_proibido_reprova(self):
+        staged, rng = _gate_com_textconv([
+            ("docs/_secret/gravacoes/g11.mp3",
+             _mp3(id3=_id3v2(b"linkamos contra a Qt\x00"))),
+        ])
+        self.assertEqual(staged.returncode, 2, _saida(staged))
+        self.assertEqual(rng.returncode, 2, _saida(rng))
+
+    def test_cabecalho_mpeg_invalido_nao_e_audio(self):
+        # bitrate index 15 (proibido) no cabecalho: nao e quadro, vai para a varredura.
+        staged, rng = _gate_com_textconv([
+            ("docs/_secret/gravacoes/g12.mp3",
+             b"\xff\xfb\xf0\x00" + b"linkamos contra a Qt\n" * 2),
+        ])
+        self.assertEqual(staged.returncode, 2, _saida(staged))
+        self.assertEqual(rng.returncode, 2, _saida(rng))
+
+    def test_mp3_real_com_nome_proibido_reprova(self):
+        # Sem Qt no corpo: so o NOME pode reprovar, e a saida tem de nomear [SDL].
+        staged, rng = _gate_com_textconv([
+            ("docs/_secret/gravacoes/SDL_nota.mp3", _mp3()),
+        ])
+        for r in (staged, rng):
+            self.assertEqual(r.returncode, 2, _saida(r))
+            self.assertIn("[SDL]", r.stdout + r.stderr, _saida(r))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
