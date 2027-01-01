@@ -374,6 +374,14 @@ Gus (olhando por cima dos ombros de Cauã): "É, deve ser isso."
   - "Fica parado dois segundos. Só dois." → "Fique parado dois segundos. Só dois." (regra 1)
   - "Por que a tua carta pesa três vezes mais que a minha pra fazer a mesma coisa?" → "Por que a sua carta pesa o triplo da minha, se as duas fazem a mesma coisa?" (regras 4 e 5)
 - **Aplicação:** as trocas simples entram direto. Frase reescrita, e toda fala do Gus, vão ao líder com o antes e o depois (verbatim do líder, 01/01/2027: "Só as que mudam de verdade (Recomendado)"). GW-37 continua valendo para o Gus: nenhuma fala dele muda sem o líder ver.
+- **Inglês americano informal (líder, 01/01/2027, 20:13):** ordem, verbatim: "a traducao em inglês deve ser o informal americano". Emenda da GW-45, com o texto abaixo mostrado e aprovado ("Confirmo, com esse texto (Recomendado)"):
+
+  > Todo texto em inglês do jogo é inglês americano informal, do jeito que se fala: contrações (don't, gonna, it's), 'you guys', palavra do dia a dia e grafia americana (color, favorite). Nunca inglês britânico nem formal. A tradução recria o jeito da fala, e não copia palavra por palavra. Valem as mesmas exceções do português: os Mestres, a liturgia do Bento, os livros, as cartas antigas e os papéis da empresa ficam sérios, mas americanos. Os textos muito antigos podem soar solenes. Os menus ficam simples e claros. O sotaque americano de cada lugar continua valendo.
+
+  Os três exemplos aprovados:
+  - "Você dormiu essa noite?" = "You get any sleep last night?"
+  - "Gente, eu só preciso de um jeito. Qualquer um." = "Guys, I just need one way. Any way."
+  - "Ih, a gente sujou o chão." = "Uh-oh, we got the floor dirty."
 
 ---
 

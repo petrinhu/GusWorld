@@ -79,7 +79,7 @@ Cite these laws as GW-NN and those of the global GODS_LAWS as L-NN. Read a proje
 | [GW-42](#gw-42) | read, search or review lore, story, characters, cards, timeline or game design, or dispatch an agent to do it |
 | [GW-43](#gw-43) | write, propose, review or commission a line of character dialogue |
 | [GW-44](#gw-44) | write, propose or review a dialogue scene in which a character makes a gesture |
-| [GW-45](#gw-45) | write, rewrite, translate or review in Portuguese any line a character speaks or any text the player reads |
+| [GW-45](#gw-45) | write, rewrite, translate or review, in Portuguese or in English, any line a character speaks or any text the player reads |
 
 ---
 
@@ -364,7 +364,7 @@ Write dialogue scenes as stage script. When a character makes a gesture that the
 
 ## GW-45
 
-**Data:** ordem do líder, 01/01/2027. **Verbatim:** *"torne lei essa forma de escrita brasileira informal como decidido antes"*; e a ordem que ela torna lei, do mesmo dia: *"Seu português é muito formal e lusitano. Seja mais informal e brasileiro. Exemplo: “Entra!” Troque por “Entre!”"*. Texto aprovado pelo líder por AskUserQuestion, com o texto mostrado, verbatim: *"Está certo (Recomendado)"*; e, sobre os textos de tela: *"Só tirar o jeito de Portugal (Recomendado)"*. Emenda do mesmo dia, pela LEI DAS LEIS, sobre o "tu" dos textos muito antigos, verbatim: *"Confirmo (Recomendado)"*. A redação é do agente.
+**Data:** ordem do líder, 01/01/2027. **Verbatim:** *"torne lei essa forma de escrita brasileira informal como decidido antes"*; e a ordem que ela torna lei, do mesmo dia: *"Seu português é muito formal e lusitano. Seja mais informal e brasileiro. Exemplo: “Entra!” Troque por “Entre!”"*. Texto aprovado pelo líder por AskUserQuestion, com o texto mostrado, verbatim: *"Está certo (Recomendado)"*; e, sobre os textos de tela: *"Só tirar o jeito de Portugal (Recomendado)"*. Emenda do mesmo dia, pela LEI DAS LEIS, sobre o "tu" dos textos muito antigos, verbatim: *"Confirmo (Recomendado)"*. Emenda do mesmo dia, pela LEI DAS LEIS, sobre o inglês do jogo; ordem, verbatim: *"a traducao em inglês deve ser o informal americano"*; confirmação por AskUserQuestion, com o texto mostrado, verbatim: *"Confirmo, com esse texto (Recomendado)"*. A redação é do agente.
 
 Write every Portuguese line in informal Brazilian speech, never in formal or European Portuguese. Follow section 13.8 of docs/narrative/guia-dialogos.md, which holds the rules the leader approved: requests in the `você` form (`entre`, `espere`, `olhe`), with the fixed expressions everybody says (`deixa eu`, `vem cá`, `olha só`, `peraí`); `tá`, `tô`, `pra`, `pro`, `cadê`, `né` and `a gente`; the pronoun before the verb; `seu` and `sua`, never `tu`, `teu` or `tua`, in any place of the game, with the single exception below; the everyday word instead of the bookish one. Do not change meaning, clue, gesture or accent to get there.
 
@@ -373,5 +373,7 @@ Keep the serious tone, and remove only the European phrasing, for the historical
 Only the very old texts (Vyr, the chroniclers and the letters of the first era) may use the solemn `tu`. No character alive in the time of the game uses `tu`.
 
 In screen text that nobody speaks (menus, buttons, warnings, card descriptions), remove only the European phrasing and keep it plain and clear.
+
+Write every English text of the game in informal American English, the way people speak it: contractions (`don't`, `gonna`, `it's`), `you guys`, everyday words and American spelling (`color`, `favorite`). Never write British or formal English. Make the translation recreate the way of speaking, and do not copy it word for word. The same exceptions as in Portuguese apply: the Masters, Bento's liturgy, the books, the old letters and the company papers stay serious, but American. The very old texts may sound solemn. Menus stay simple and clear. The American accent of each place still applies.
 
 Apply a simple word swap to an existing line directly. Take a rewritten sentence, and every line by Gus, to the leader with the before and the after (GW-37). When you dispatch a writer, translator or reviewer, order it to follow this law.

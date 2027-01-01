@@ -1,12 +1,12 @@
 # en_intl.md, English translations (American spelling)
 
-> Inglês com grafia americana no texto de sistema e na narração; sotaque de personagem é traço de voz (decisão do líder, 23/12/2026). O identificador `en_intl` fica como está, porque os nomes internos atuais congelam (decisão do líder, 23/12/2026). Glossário e guia de estilo: `guia-de-estilo.md`, nesta pasta. **VALUES sendo preenchidos para a própria 1.0** (canon: dev em pt-br, en-intl entra no lançamento; corte `C-09` alterado pelo líder em 25/08/2026, `GODS_LAWS.md` GW-29; ver `docs/tech/contrato-i18n.md`).
+> Inglês americano informal, do jeito que se fala, com grafia americana; menus simples e claros (`GODS_LAWS.md` GW-45, emenda de 01/01/2027). Sotaque de personagem é traço de voz (decisão do líder, 23/12/2026). O identificador `en_intl` fica como está, porque os nomes internos atuais congelam (decisão do líder, 23/12/2026). Glossário e guia de estilo: `guia-de-estilo.md`, nesta pasta. **VALUES sendo preenchidos para a própria 1.0** (canon: dev em pt-br, en-intl entra no lançamento; corte `C-09` alterado pelo líder em 25/08/2026, `GODS_LAWS.md` GW-29; ver `docs/tech/contrato-i18n.md`).
 >
 > Paridade estrutural com pt_br.md obrigatória: toda key em pt_br.md MUST existir aqui (valor vazio aceito durante G1).
 >
 > Formato: `## CHAVE_UPPER_SNAKE` + valor abaixo.
 >
-> Última revisão: 2026-12-23.
+> Última revisão: 2027-01-01.
 
 ---
 
@@ -96,7 +96,7 @@ Controller (gamepad)
 Reduce motion
 
 ## A11Y_REDUCE_MOTION_DESC
-Turns off screen shake, motion blur and parallax. Reduces discomfort for players sensitive to motion.
+Turns off screen shake, motion blur, and parallax. Easier on players who are sensitive to motion.
 
 ## A11Y_SUBTITLES
 Subtitles
@@ -157,10 +157,10 @@ Save
 Load
 
 ## SAVE_SCREEN_SUBTITLE_SAVE
-{0} slots (list scrolls); overwriting asks for confirmation; the Auto slot is read-only
+{0} slots (list scrolls); you'll be asked before overwriting; the Auto slot is read-only
 
 ## SAVE_SCREEN_SUBTITLE_LOAD
-{0} slots (list scrolls); empty slots cannot be selected
+{0} slots (list scrolls); you can't select an empty slot
 
 ## SAVE_SCREEN_FOOTER_SAVE
 Up/Down to navigate (scroll wheel works too) · Enter saves here · Esc goes back
@@ -190,10 +190,10 @@ Cancel
 Game saved.
 
 ## SAVE_FAILED
-Save failed. Check your disk space.
+Couldn't save. Check your disk space.
 
 ## SAVE_CONFIRM_DELETE
-Delete this slot? This cannot be undone.
+Delete this slot? You can't undo this.
 
 ## SAVE_DELETE_CONFIRM_YES
 Yes, delete
@@ -208,13 +208,13 @@ Delete
 This save is damaged.
 
 ## SAVE_LOAD_WARN_VERSION
-This save is from a newer version and cannot be loaded in this version of the game.
+This save is from a newer version and can't be loaded in this version of the game.
 
 ## SAVE_LOAD_RECOVER_TRY
 Try to recover
 
 ## SAVE_LOAD_RECOVER_FAILED
-Recovery failed (no valid backup).
+Couldn't recover it (no valid backup).
 
 ## SAVE_LOAD_SLOT_DAMAGED_LABEL
 ! Damaged
@@ -226,7 +226,7 @@ Recovery failed (no valid backup).
 Cancel
 
 ## SAVE_LOAD_WARN_CONTROLS_DIFF
-The controls in this save differ from the current ones.
+The controls in this save are different from your current ones.
 
 ## SAVE_LOAD_CONTROLS_USE_SAVE
 Use the save's controls
@@ -235,16 +235,16 @@ Use the save's controls
 Keep current
 
 ## LOAD_CONFIRM
-Load this save? Unsaved progress will be lost.
+Load this save? You'll lose any unsaved progress.
 
 ## LOAD_SUCCESS
 Save loaded.
 
 ## LOAD_FAILED
-Failed to load the save. The file may be corrupted.
+Couldn't load the save. The file may be corrupted.
 
 ## LOAD_MIGRATION_REQUIRED
-Save from an earlier version. Migrating...
+This save is from an older version. Updating it...
 
 # forma em inglês decidida pelo líder em 23/12/2026 (contrato-i18n §7); PLACES.md traz só 'Praça da Compilação'
 ## LOCATION_PRACA_COMPILACAO
@@ -286,13 +286,13 @@ Cancel
 Choose difficulty
 
 ## SAVE_DIFFICULTY_HINT
-This choice is permanent for this save. To play differently, start a new save.
+This choice is permanent for this save. Want to play differently? Start a new save.
 
 ## SAVE_DIFFICULTY_FACIL_LABEL
 Easy
 
 ## SAVE_DIFFICULTY_FACIL_DESC
-A calm experience, just to enjoy the lore and the scenery.
+A laid-back experience, just to enjoy the lore and the scenery.
 
 ## SAVE_DIFFICULTY_MEDIO_LABEL
 Normal
@@ -316,7 +316,7 @@ Hardcore
 Something darker waits beyond Hard. Beat it to unlock.
 
 ## SAVE_DIFFICULTY_HARDCORE_DESC_UNLOCKED
-Only for the bravest, who risk everything on one life. There is NO SAVE here. Play at your own risk.
+Only for the bravest, the ones who risk it all on one life. There's NO SAVE here. Play at your own risk.
 
 ## SAVE_DIFFICULTY_HARDCORE_BADGE_LOCKED
 [LOCKED]
@@ -331,7 +331,7 @@ Play on Normal?
 Play on Hard?
 
 ## SAVE_DIFFICULTY_CONFIRM_BODY
-This applies to the whole save and never changes once you start. To play differently, just start a new save anytime.
+This goes for the whole save, and you can't change it once you start. Want to play differently? Just start a new save anytime.
 
 ## SAVE_DIFFICULTY_CONFIRM_YES_FACIL
 Yes, play on Easy
@@ -408,10 +408,10 @@ Rebooting in 3, 2...
 In chess, when the king falls, the game is over.
 
 ## COMBAT_FLEE
-Flee
+Run away
 
 ## COMBAT_FLEE_FAILED
-Escape failed.
+Couldn't get away.
 
 ## COMBAT_FLEE_SUCCESS
 Got away.
@@ -507,15 +507,15 @@ Choose:
 # decisão pendente do líder: fala original do Gus (GW-37); não traduzir nem alterar sem autorização nova do líder. Valor vazio cai para pt_br (contrato-i18n §3.2)
 ## DIALOGUE_GUS_INTRO_002
 
-### NPC Bertoldo (M7-DIALOGO, npc_intro): falas aprovadas pelo líder em 23/12/2026 (proposta do CPO, D19a)
+### NPC Bertoldo (M7-DIALOGO, npc_intro): falas aprovadas pelo líder em 23/12/2026 (proposta do CPO, D19a), com o tom ajustado em 01/01/2027 pela GW-45
 
 # provisórias como no pt_br (polimento de voz pelo narrative-writer); se o pt_br mudar, refazer o inglês junto
 ## DIALOGUE_NPC_INTRO_N0_GREET
-Early to be out, young man. This city... never did learn to sleep right.
+You're out early, young man. This city... never did learn to sleep right.
 
 # provisória como no pt_br; se o pt_br mudar, refazer o inglês junto
 ## DIALOGUE_NPC_INTRO_N1_HOOK
-That thing over there, nobody stops to look at it anymore. You stopped. That says something about you already.
+That thing over there, nobody stops to look at it anymore. You stopped. That already says something about you.
 
 # voz do Gus (GW-37): fica vazia até o líder decidir; enquanto isso, valor vazio cai para pt_br
 ## DIALOGUE_NPC_INTRO_N1_HOOK_CHOICE_CURIOSO
@@ -528,19 +528,19 @@ That thing over there, nobody stops to look at it anymore. You stopped. That say
 
 # provisória como no pt_br; se o pt_br mudar, refazer o inglês junto
 ## DIALOGUE_NPC_INTRO_N2A_CURIOSO
-If I told you, it'd spoil the fun. Take a proper look, young man.
+If I told you, it'd spoil the fun. Take a good look, young man.
 
 # provisória como no pt_br; se o pt_br mudar, refazer o inglês junto
 ## DIALOGUE_NPC_INTRO_N2B_PRAGMATICO
-There's danger on every corner. Keep straight on and the rest will show itself.
+There's danger on every corner. Keep going straight, and the rest'll show itself.
 
 # provisória como no pt_br; se o pt_br mudar, refazer o inglês junto
 ## DIALOGUE_NPC_INTRO_N2C_SECO
-I'm not one for idle talk either. Go on.
+I'm not much for small talk either. Go on.
 
 # provisória como no pt_br; se o pt_br mudar, refazer o inglês junto
 ## DIALOGUE_NPC_INTRO_N3_RECONVERGE
-Off you go. This square has seen too many people leave and not come back the way they went.
+Get going, now. This square's seen too many folks leave and not come back the way they left.
 
 ---
 
@@ -552,13 +552,13 @@ Off you go. This square has seen too many people leave and not come back the way
 > Três arquivos em `resources/dialogues/`: `cena15_m1_pergunta`, `cena15_m2_intervalo`, `cena15_m3_coda`.
 
 ## DIALOGUE_CENA15_M1_N01_ABERTURA
-The Infernal Ducts, in the block being rebuilt. Makeshift scaffolding, new cable run over the burnt one. Cauã is teaching five kids sitting on crates, and the smallest one won't leave his side.
+The Infernal Ducts, in the block being rebuilt. Makeshift scaffolding, new cable run over the burned one. Cauã is teaching five kids sitting on crates, and the smallest one won't leave his side.
 
 ## DIALOGUE_CENA15_M1_N02_ESCREVE
 Write the step. Say what you want. She gets it.
 
 ## DIALOGUE_CENA15_M1_N03_ERRADO
-And if I write it wrong?
+What if I write it wrong?
 
 ## DIALOGUE_CENA15_M1_N04_PERDOA
 She forgives. You fix it later.
@@ -573,7 +573,7 @@ Done.
 Cauã reads over his shoulder.
 
 ## DIALOGUE_CENA15_M1_N08_LIGATUDO
-You wrote "turn everything on".
+You wrote "turn everything on."
 
 ## DIALOGUE_CENA15_M1_N09_EQUEEUQUERO
 That's what I want.
@@ -585,19 +585,19 @@ Everything what?
 Everything.
 
 ## DIALOGUE_CENA15_M1_N12_APAGA
-Delete the "everything".
+Delete the "everything."
 
 ## DIALOGUE_CENA15_M1_N13_RIEM
-The other kids laugh. The smallest one doesn't find it funny at all, and erases it with great seriousness.
+The other kids laugh. The smallest one doesn't think it's funny at all, and he erases it, dead serious.
 
 ## DIALOGUE_CENA15_M1_N14_CONSERTAR
-And if I don't know how to fix it?
+What if I don't know how to fix it?
 
 ## DIALOGUE_CENA15_M1_N15_MECHAMA
 Then you call me.
 
 ## DIALOGUE_CENA15_M1_N16_NAOESTIVER
-And if you're not there?
+What if you're not there?
 
 ## DIALOGUE_CENA15_M1_N17_OLHABLOCO
 Cauã stops. He looks at the kid. Then he looks at the block around them, which two weeks ago had more people sitting in it.
@@ -606,7 +606,7 @@ Cauã stops. He looks at the kid. Then he looks at the block around them, which 
 Then you call someone else. There's always someone else.
 
 ## DIALOGUE_CENA15_M1_N19_ACEITA
-The kid accepts the answer right away, the way only an eight-year-old can. He goes back to writing. Cauã lets out his breath.
+The kid accepts the answer right away, the way only an eight-year-old can. He goes back to writing. Cauã lets out a breath.
 
 ## DIALOGUE_CENA15_M1_N20_CAUA
 Cauã.
@@ -630,22 +630,22 @@ The sentence doesn't continue.
 Ask me tomorrow.
 
 ## DIALOGUE_CENA15_M1_N27_SAIDA
-He puts the stylus away and leaves slowly. His hand stays still the whole way. None of the kids find that strange: Cauã always comes back.
+He puts the stylus away and walks off slowly. His hand stays still the whole way. None of the kids think that's weird: Cauã always comes back.
 
 ## DIALOGUE_CENA15_M2_N01_CATEDRAL
-The Cathedral of Neo-Sylvania, late afternoon. The echo gives every footstep back half a second later. Cauã walks in and hates the place immediately. Bento is sitting on a step, cleaning one of the shield's gears with a rag, and doesn't look up.
+The Cathedral of Neo-Sylvania, late afternoon. The echo gives every footstep back half a second later. Cauã walks in and hates the place right away. Bento is sitting on a step, cleaning one of the shield's gears with a rag, and doesn't look up.
 
 ## DIALOGUE_CENA15_M2_N02_MOSAICO
-You are standing on the mosaic.
+You're standing on the mosaic.
 
 ## DIALOGUE_CENA15_M2_N03_CHAOINTEIRO
-There's mosaic on the whole floor.
+The whole floor's a mosaic.
 
 ## DIALOGUE_CENA15_M2_N04_TEM
-There is.
+It is.
 
 ## DIALOGUE_CENA15_M2_N05_EPISANDO
-And you are standing on it.
+And you're standing on it.
 
 ## DIALOGUE_CENA15_M2_N06_PES
 Cauã looks down at his own feet. He takes a step to the side. It doesn't help. He gives up.
@@ -657,7 +657,7 @@ I gotta ask you something.
 Ask.
 
 ## DIALOGUE_CENA15_M2_N09_NAOPERGUNTA
-Cauã doesn't ask. Bento keeps cleaning the gear and doesn't help. A good few seconds go by, and the echo gives nothing back, because nobody spoke.
+Cauã doesn't ask. Bento keeps cleaning the gear and doesn't help. A few long seconds go by, and the echo gives nothing back, because nobody said anything.
 
 ## DIALOGUE_CENA15_M2_N10_MOLEQUE
 A kid asked me something yesterday.
@@ -744,13 +744,13 @@ It's tomorrow.
 Cauã sits down next to him on the crate.
 
 ## DIALOGUE_CENA15_M3_N06_ELONGO
-Then sit properly, because this takes a while.
+Then sit up straight, 'cause it's a long one.
 
 ### Inácia Berenger, Mercado da Sucata Honesta (D52)
 
-# D52, balcão da Inácia (Mercado da Sucata Honesta). Forma em inglês aprovada pelo líder em 23/12/2026: mana e battery na mesma frase ensinam que é o mesmo recurso (C-16)
+# D52, balcão da Inácia (Mercado da Sucata Honesta). Forma em inglês aprovada pelo líder em 23/12/2026, com o tom ajustado em 01/01/2027 pela GW-45: mana e battery na mesma frase ensinam que é o mesmo recurso (C-16)
 ## DIALOGUE_INACIA_BATERIA_N01_POUCOMANA
-This battery's low on mana. Put it on charge.
+This battery's low on mana. Put it on the charger.
 
 ## §7. Errors + system messages
 
@@ -764,7 +764,7 @@ File not found: {0}
 Invalid or corrupted save.
 
 ## ERROR_SAVE_VERSION_NEWER
-This save was created in a newer version of the game. Update the game to load it.
+This save was made in a newer version of the game. Update the game to load it.
 
 ## INFO_AUTOSAVE
 Autosave in {0} min.
@@ -907,7 +907,7 @@ System
 Paused
 
 ## MENU_PAUSE_HINT
-{0} confirms, {1} returns to the game
+{0} to confirm, {1} to go back to the game
 
 ## SETTINGS_MUSIC_VOLUME
 Music volume
@@ -922,7 +922,7 @@ Coming soon.
 Main menu
 
 ## MENU_TO_TITLE_CONFIRM_TITLE
-Return to the main menu? Unsaved progress may be lost.
+Go back to the main menu? You may lose unsaved progress.
 
 ## MENU_TO_TITLE_CONFIRM_YES
 Yes
@@ -998,7 +998,7 @@ urandom
 ### Controls screen (keyboard remap, M2)
 
 ## CONTROLS_HINT
-Select an action and press the new key · Esc cancels the capture
+Pick an action and press the new key · Esc to cancel
 
 ## CONTROLS_CAPTURE_PROMPT
 Press a key...
@@ -1028,7 +1028,7 @@ Combat
 Menu & Dialogue
 
 ## CONTROLS_SWAP_NOTICE
-(!) swapped key with: {0}
+(!) swapped keys with: {0}
 
 ## CONTROLS_RESTORE_CONFIRM_TITLE
 Restore the controls to factory defaults?
@@ -1040,7 +1040,7 @@ Yes, restore
 Cancel
 
 ## CONTROLS_DISCARD_CONFIRM_TITLE
-Discard unapplied changes?
+Discard the changes you haven't applied?
 
 ## CONTROLS_DISCARD_CONFIRM_YES
 Yes, discard

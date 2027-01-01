@@ -4,7 +4,7 @@
 >
 > **Vale para** todo texto que o jogador lê: os catálogos desta pasta (`pt_br.md`, `en_intl.md`) e o texto que ainda mora em `docs/` e vai virar chave. Este arquivo não é catálogo: nenhuma linha dele vira texto do jogo.
 >
-> **Ao lado deste guia:** chave, plural, fallback, nome interno, limite de caixa e caracteres em `docs/tech/contrato-i18n.md`; a voz de cada personagem em `docs/narrative/vozes-party.md`; trocadilho em `docs/narrative/guia-dialogos.md` §11; fala entre aspas e sem travessão em `docs/narrative/guia-dialogos.md` §8.
+> **Ao lado deste guia:** chave, plural, fallback, nome interno, limite de caixa e caracteres em `docs/tech/contrato-i18n.md`; a voz de cada personagem em `docs/narrative/vozes-party.md`; o jeito informal das falas nos dois idiomas em `GODS_LAWS.md` GW-45 e `docs/narrative/guia-dialogos.md` §13.8; trocadilho em `docs/narrative/guia-dialogos.md` §11; fala entre aspas e sem travessão em `docs/narrative/guia-dialogos.md` §8.
 
 ---
 
@@ -64,18 +64,37 @@
 
 ---
 
-## 3. Inglês (`en_intl`, grafia americana)
+## 3. Inglês (`en_intl`, americano informal)
+
+**Lei (GW-45, emenda do líder de 01/01/2027; texto aprovado e exemplos em `docs/narrative/guia-dialogos.md` §13.8):**
+
+- **Todo texto em inglês é americano informal, do jeito que se fala:** contrações (don't, gonna, it's), "you guys", palavra do dia a dia e grafia americana. Nunca britânico nem formal.
+- **A tradução recria o jeito da fala**, e não copia palavra por palavra.
+- **Ficam sérios, mas americanos:** os Mestres, a liturgia do Bento, os livros, as cartas antigas e os papéis da empresa. Os textos muito antigos podem soar solenes.
+- **Os menus ficam simples e claros.**
+- **O sotaque americano de cada lugar continua valendo** (`docs/narrative/guia-dialogos.md` §13.5).
+
+Trocas que aparecem muito na revisão:
+
+| Evite | Use |
+|---|---|
+| cannot, will not | can't, won't |
+| Save failed. | Couldn't save. |
+| Take a proper look. (britânico) | Take a good look. |
+| Keep straight on. (britânico) | Keep going straight. |
+| Put it on charge. (britânico) | Put it on the charger. |
+| And if I write it wrong? (cópia do português) | What if I write it wrong? |
 
 **Decidido pelo líder em 23/12/2026:**
 
-- **Grafia americana no texto de sistema e na narração:** color, gray, center, realize.
-- **Sotaque é traço de personagem**, anotado na ficha ou no guia de voz dele, como o `thee/thy/thou` do Bento em `vozes-party.md`. Fora da fala de personagem, nenhum sotaque.
+- **Grafia americana em todo texto:** color, gray, center, realize.
+- **Sotaque é traço de personagem**, anotado na ficha ou no guia de voz dele, como o `thee/thy/thou` do Bento nos momentos solenes (`vozes-party.md`), ou vem do lugar onde o morador vive. Fora da fala de personagem, nenhum sotaque.
 - **Data sempre com o mês escrito**, nunca só números: Dec 23, 2026.
 
 **Aprovadas com o guia (23/12/2026):**
 
 - Formatos, medidos no CLDR 48 em 23/12/2026: número 1,234.5; porcentagem 40%; hora 7:12 PM; tempo de jogo 12 hr 5 min; lista com vírgula antes do "and" (Gus, Cauã, and Jaci).
-- Contração em fala: "I'm", "don't", nunca "I am" solto, como `vozes-party.md` §5 já fixa para o Cauã.
+- Contração em fala: "I'm", "don't", nunca "I am" solto, como `vozes-party.md` §5 já fixa para o Cauã. Pela GW-45, vale também para a narração e para a frase de tela; nos textos sérios, a forma inteira pode ficar.
 - Maiúscula só no começo e em nome próprio, também em botão e título ("Start game"), como o catálogo já faz.
 - Tratamento com ponto, como no inglês americano: Mr., Ms.
 - Possessivo do Gus: Gus's.
@@ -158,4 +177,4 @@ Na tela-base de 1920x1080, o tamanho base da letra é o dobro do tamanho natural
 
 ---
 
-**Última revisão:** 2026-12-26: a nota do Diário no glossário, o ebook do Gus aberto numa tela LCD como um livro desenhado (§4), pela decisão do líder de 26/12/2026 sobre o Diário. Revisão anterior: 2026-12-23: guia, glossário e tabela de nomes da primeira missão aprovados pelo líder como estão, e tamanho base da letra no dobro do natural na tela-base de 1920x1080 (§6), pelas decisões do líder de 23/12/2026.
+**Última revisão:** 2027-01-01: o inglês do jogo é americano informal (§3), pela emenda da GW-45 confirmada pelo líder em 01/01/2027. Revisão anterior: 2026-12-26: a nota do Diário no glossário, o ebook do Gus aberto numa tela LCD como um livro desenhado (§4), pela decisão do líder de 26/12/2026 sobre o Diário. Revisão anterior: 2026-12-23: guia, glossário e tabela de nomes da primeira missão aprovados pelo líder como estão, e tamanho base da letra no dobro do natural na tela-base de 1920x1080 (§6), pelas decisões do líder de 23/12/2026.

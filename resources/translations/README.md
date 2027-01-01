@@ -90,7 +90,7 @@ Expandir seções conforme arcos: `§8 Items`, `§9 Quests`, `§10 In-world docs
 
 ### Tradução en_intl, antes do lançamento (corte `C-09` alterado em 25/08/2026)
 
-1. Sweep completo de `en_intl.md`, preencher valores pelas regras do [`guia-de-estilo.md`](guia-de-estilo.md).
+1. Sweep completo de `en_intl.md`, preencher valores em inglês americano informal (`GODS_LAWS.md` GW-45), pelas regras do [`guia-de-estilo.md`](guia-de-estilo.md) §3.
 2. Validar paridade: toda chave em pt_br MUST existir em en_intl com valor não-vazio.
 3. Audit cultural: gírias regionais, expressões idiomáticas, ajustes Brasil → Internacional.
 4. Test in-game: trocar locale via debug menu, ver overflow de texto em UI.
@@ -164,6 +164,6 @@ No jogo, valor vazio cai para o português, e chave que não existe em catálogo
 
 - `docs/tech/contrato-i18n.md` (a regra: locale, fallback, chave, placeholder, limite de caixa e caracteres)
 - [`guia-de-estilo.md`](guia-de-estilo.md) (como o texto se escreve em cada idioma, com o glossário e a tabela de nomes)
-- `GODS_LAWS.md` GW-39 (texto do jogador só por chave, nunca literal no código)
+- `GODS_LAWS.md` GW-39 (texto do jogador só por chave, nunca literal no código) e GW-45 (fala brasileira informal e inglês americano informal)
 - `CONTRACT.md` §6 (acessibilidade D1, subtitles + closed captions)
 - Memo: `project_i18n_canonico` (decisão dev pt-br + en-intl na própria 1.0, corte `C-09` alterado pelo líder em 25/08/2026)
