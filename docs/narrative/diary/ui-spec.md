@@ -184,7 +184,7 @@ Decisões do líder de 30/12/2026 (`docs/decisoes-do-lider.md`): a página mostr
 | 3 | a cadeira vazia na sala do Faraday | a luz mostra a mesa, sem ninguém | Ato 1 | Ato 2 | MI-75 |
 | 4 | os números que mudam sozinhos nos aparelhos | a oscilação no Diagnóstico de Hardware; a página nunca sugere que alguém causa isso | CJX.02 | CJ3.01 | MI-18 |
 | 5 | a última página do caderno do Kernbrot | área cifrada, `docs/_secret/misterios.md` | Ato 2 | CJ3.07 | MI-82 |
-| 6 | a visita à casa dos Vance | nada quebrado e três suspeitos | CJX.04 | CJX.08 | MI-19; falta marcar quando as duas cenas acontecem |
+| 6 | a visita à casa dos Vance | nada quebrado e três suspeitos | CJX.04 | CJX.08 | MI-19; momento da visita decidido em 02/01/2027, 03:57 (detalhe na área cifrada); falta marcar quando a revelação acontece, no Ato 3 |
 
 **À espera de um pedaço (7).** Cada uma entra quando o que falta for escrito.
 

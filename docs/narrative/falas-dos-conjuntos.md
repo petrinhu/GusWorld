@@ -4,7 +4,7 @@
 > **Tipo:** referência. Fala aprovada, para consulta e para a implementação.
 > **Dono:** o líder, que aprova; a redação é do agente de documentação.
 > **Última revisão:** 2027-01-02.
-> **Versão:** 3. Conjuntos 1 a 6 aprovados em 01/01/2027. O conjunto 5 e o conjunto 6 foram copiados por script das versões aprovadas. As únicas mudanças são as que o líder aprovou: a versão A da fala do Gus nas conversas e o gesto da conversa nº 11. Versão 3: o inglês de cada fala está ao lado do português, na linha `*EN:*`, aprovado em 01/01/2027, 22:13 a 22:17.
+> **Versão:** 3. Conjuntos 1 a 6 aprovados em 01/01/2027. O conjunto 5 e o conjunto 6 foram copiados por script das versões aprovadas. As únicas mudanças são as que o líder aprovou: a versão A da fala do Gus nas conversas e o gesto da conversa nº 11. Nesta versão, o inglês de cada fala está ao lado do português, na linha `*EN:*`, aprovado em 01/01/2027, 22:13 a 22:17.
 > **Numeração:** conjuntos 1 a 4 em 1 a 50. Moradores em `M1` a `M85` (o prefixo `M` separa a numeração do conjunto 5 da dos conjuntos 1 a 4). Conversas pelo número do texto, `nº 1` a `nº 21`, com as reservas `R` (`3R`, `4R` etc.); as falas do texto são `1.1`, `1.2` e assim por diante.
 > **Formato:** como no bloco Falas de `docs/narrative/roteiros-das-cenas-curtas.md`. Gesto entre parênteses (GW-44). Condição em itálico, numa linha antes da fala. Linha entre parênteses, sem nome, é direção de cena. Fala do Gus: só a versão que o líder aprovou (GW-37).
 > **Veja também:** `docs/design/mecanicas/pessoas-que-lembram.md` (a regra das pessoas que lembram, com os fatos e os três jeitos de cada uma) e a tabela "As 21 conversas do grupo" de `docs/narrative/vozes-party.md` (os assuntos e quando cada conversa toca).

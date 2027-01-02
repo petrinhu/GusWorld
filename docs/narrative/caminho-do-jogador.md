@@ -134,7 +134,7 @@ Brunus
 - **Entrada:** a tarde escolhida em CJ1.06a.
 - **Acontece:** o Dante arruma um rádio, e o Gus passa as peças na ordem certa, que o jogador descobre sozinho. Quase sem fala. O Gus vai com o Dante na saída da escola, e a cena começa e termina na oficina. O enigma está na área cifrada.
 - **Próximos:** volta ao nó em curso.
-- **Ref:** roteiro 17 de `docs/narrative/roteiros-das-cenas-curtas.md`; exceção de enigmas da Periferia, com 4 (`docs/design/orcamento-de-conteudo.md`, seção 8).
+- **Ref:** roteiro 17 de `docs/narrative/roteiros-das-cenas-curtas.md`; exceção de enigmas da Periferia, com 4 (`docs/design/orcamento-de-conteudo.md`, §9, item 20).
 
 #### CJ1.06c A Provinha (Ato 1)
 
@@ -283,7 +283,7 @@ Brunus
 
 #### CJX.04 Visita à casa dos Vance
 
-- **Entrada:** uma noite no Ato 2; momento sem dado.
+- **Entrada:** uma noite no Ato 2; momento decidido em 02/01/2027, 03:57 (detalhe na área cifrada).
 - **Acontece:** a casa recebe uma visita sem dano. Detalhe na área cifrada.
 - **Próximos:** volta ao nó em curso.
 - **Ref:** `docs/narrative/arco-principal.md` § "Fios que atravessam o Ato 2".
@@ -383,6 +383,7 @@ Brunus
 - **Entrada:** CJ2.99.
 - **Acontece:** na entrada das Catedrais de Silício o Dante se oferece para o hack, e a mão modular dele opera em padrão Sterling; o Patch-Zero confirma no Diário, em tempo real. No mini-boss, o Gus desinstala o rootkit em três turnos enquanto a party cobre, e ao fim vem o ponto #5. Depois da revelação, dois lugares já vistos mudam de sentido, sem ninguém comentar: a antena do quintal dos Penkin era a escuta que vigiava o Gus, e o trecho da Área faraday em que todo aparelho se apaga era o único lugar em que ninguém o escutava (decisões do líder de 30/12/2026).
 - **Variáveis:** V-DANTE (insumos: Knowledge alta; V-HILARIO).
+- **Estado (02/01/2027, 04:24):** cena e lugar decididos; detalhe na área cifrada.
 - **Próximos:** CJ3.02a, CJ3.02b ou CJ3.02c; em todos, CJX.07 e, depois, CJ3.03.
 - **Ref:** `docs/narrative/arco-principal.md` § "Cena de reveal" e § "Etapa 1: Catedrais de Silício, mini-boss Dante"; `docs/narrative/characters/dante-grid.md` § "Branching point #5: destino do Dante".
 
@@ -467,6 +468,7 @@ Brunus
 
 - **Entrada:** V-DANTE = redenção com sucesso; logo depois de CJ3.07 e antes da última preparação, CJ3.10 (entrada de 25/12/2026 01:01).
 - **Acontece:** na Caverna, na Selve Sombria, o Dante entrega ao Gus a chave da cela; o tiro do Vorto era para o Gus, e o Dante se põe na frente. Morte em cena e sem discurso: no chão, ele diz as cinco falas, frases curtas com silêncios longos, e o cordão de 89 nós passa ao Gus uma vez só, junto da última, e a caverna desaba com o corpo. A Edilma sai com o Gus, e o jogador descobre a terceira camada do Dante, a ameaça à mãe. O trecho de raízes grossas a nordeste do pântano, por onde o jogador já passou, era o teto da cela (decisão do líder de 30/12/2026).
+- **Estado (02/01/2027, 04:24):** cena decidida; detalhe na área cifrada.
 - **Próximos:** CJ3.09.
 - **Ref:** `docs/narrative/arco-principal.md` § "Caverna dos Perdidos (sem número: na redenção bem-sucedida, antes da luta do Sterling; nos outros caminhos, depois do clímax)"; `docs/narrative/characters/dante-grid.md` § "Terceira camada (só na Caverna)"; `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 25/12/2026 07:05 e 08:01.
 

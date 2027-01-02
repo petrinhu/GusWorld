@@ -7088,7 +7088,7 @@ Entre aspas, as respostas, verbatim, com a hora. As respostas da área cifrada a
 - **22:17, demais traduções para o inglês, parte aberta (conjuntos de M62 em diante e conversas):** "Estou aprovando dele as traduções recomendadas. Pode aprovar todas as outras." Aplicado em `docs/narrative/falas-dos-conjuntos.md`.
 - **22:17, respostas da área cifrada** (uma resposta sobre o inglês da parte cifrada). Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`.
 - **22:21, oficina do Dante, chegada:** "Vai com o Dante (Recomendado)". Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md`, 17, e em `docs/narrative/caminho-do-jogador.md`, CJ1.06b.
-- **22:21, oficina do Dante, limite de enigmas:** "Exceção: fica com 4 (Recomendado)". Aplicado em `docs/design/orcamento-de-conteudo.md`, seção 8, e em `docs/narrative/environments/06-periferia.md`.
+- **22:21, oficina do Dante, limite de enigmas:** "Exceção: fica com 4 (Recomendado)". Aplicado em `docs/design/orcamento-de-conteudo.md`, §9, item 20, e em `docs/narrative/environments/06-periferia.md`.
 - **22:21, respostas da área cifrada** (duas respostas).
 - **22:24, falas da oficina do Dante:** "Aprovo assim (Recomendado)". Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md`, 17.
 - **22:24, respostas da área cifrada** (três respostas). Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, e e f.
@@ -7097,7 +7097,15 @@ Entre aspas, as respostas, verbatim, com a hora. As respostas da área cifrada a
 - **22:26, respostas da área cifrada** (duas respostas). Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, f.
 - **22:27, respostas da área cifrada** (três respostas). Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, g.
 - **22:27, regra do adulto na cozinha:** "Aviso na página (Recomendado)", com o aviso "Fogão, forno e faca: só com um adulto." no alto de cada receita com fogo ou faca. Aplicado em `docs/design/mecanicas/comidas-ingredientes-craft.md`, §5.5.1g, e em `docs/narrative/diary/entries-docs-descobriveis.md`, DD-019.
-- **22:32, reescrita do histórico do ramo onda-8 autorizada.** Resposta da área cifrada. Não executada nesta rodada de documentos; o ramo principal não é tocado.
+- **22:32, reescrita do histórico do ramo onda-8 autorizada.** Resposta da área cifrada. Executada em 02/01/2027, conferida num clone novo. O ramo principal não é tocado.
 - **03:57, recado do Brunus, texto:** "Versão A (Recomendado)", com a margem e o vaso. Aplicado em `docs/design/gus-abertura.md`, §4, e em `docs/narrative/caminho-do-jogador.md`, CJ1.04.
 - **03:57, recado do Brunus, gesto depois de ler:** "Sem fala (Recomendado)". Aplicado nos mesmos dois arquivos.
 - **03:57, respostas da área cifrada** (duas respostas). Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, h.
+
+## 2027-01-02 03:57 a 04:24, visita à casa, carta, trégua e doutor (respostas cifradas)
+
+- **03:57, visita à casa (CJX.04): cena, sinal e suspeitos:** resposta da área cifrada. Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, h; em `docs/narrative/misterios.md`, MI-19; e em `docs/narrative/diary/ui-spec.md`, linha 6.
+- **04:24, carta Gaiola de Faraday (cena, volta e efeito):** resposta da área cifrada. Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, i; em `docs/narrative/misterios.md`, MI-104; e em `docs/design/mecanicas/save-por-local.md`, §6, item 3.
+- **04:24, trégua do Patch-Zero (lugar):** resposta da área cifrada. Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, j, e em `TODO.md`, D115.
+- **04:24, doutor do aparelho (fala, porta e gesto):** resposta da área cifrada. Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, k; e em `docs/narrative/misterios.md`, MI-59.
+- **04:24, correções de datas e de referências:** a visita à casa (seção h) passa a 02/01/2027, 03:57; a exceção de enigmas da Periferia passa a ser citada em `docs/design/orcamento-de-conteudo.md`, §9, item 20, em `docs/narrative/caminho-do-jogador.md` e neste arquivo. Sem nova decisão do líder.
