@@ -333,6 +333,9 @@ Marcas da skill /humanizar que valem para diálogo. Os números são os da skill
 - **Pendente:** resolvido. A pesquisa dos sotaques e o sorteio estão feitos e aceitos; o que falta é o texto ajustado das falas, que volta para aprovação.
 - **Pronome no sotaque caipira (resposta do líder, 28/12/2026, "Usar \"mecê\" (Recomendado)"):** nas falas dos moradores de sotaque caipira (Catedrais Neo-Sylvania e Pelicano Branco), "mecê" troca "você", por exemplo "Mecê vai entrar ali?". Vale também para as falas de chegada já aprovadas desses dois lugares, que voltam para aprovação com "mecê" no lugar de "você". O Gus e os companheiros não usam "mecê".
 
+- **Nomes e cumprimentos em inglês (aprovados em 01/01/2027, 22:13, "Aprovo tudo (Recomendado)"):** Cúpula = "Dome"; Setor Mirage = "Mirage Sector"; "Boa raiz" (M62) = "Good root."; "Frequência boa" (M54) = "Good frequency."; "A engrenagem te guie" (M74) = "May the gear guide you."
+- **Mercado da Sucata Honesta:** o português segue mineiro. No inglês, o Mercado tem sotaque de Nova York (aprovado em 01/01/2027, 22:13). É exceção à linha dos Ferrovelhos da tabela, que é Maine.
+
 ### 13.6 Gesto escrito, como em roteiro de teatro (regra do líder, 2026-12-30)
 
 - **Verbatim do líder (30/12/2026, 21:00):** "como nao posso fazer tantas animacoes para os sprites, muita coisa fica como escrita de roteiro teatral com os gestos incluidos."

@@ -299,6 +299,8 @@ falam. Onde não é evidente, o papel fica **EM ABERTO**, não distribuído por 
   lata** (Pizza de atum e patê de atum com cenoura, é a proteína que dá identidade aos dois pratos,
   não algo polvilhado por cima) e **Camarões sem casca** (Espaguete com camarão: é a proteína do
   prato, que dá o nome a ele; papel dado pela receita ditada em 2026-12-30).
+
+**Patê de atum com cenoura, receita (líder, 01/01/2027, 21:46, verbatim: "5 colheres (Recomendado)"):** 5 colheres de cenoura ralada. O atum é escorrido, e a cenoura é ralada pelo Gus, com a mãe testando (falas de `docs/narrative/falas-dos-conjuntos.md`, conjunto 3, falas 34 a 36).
 - **Temperar** (não cria prato, melhora um que já existe): **Orégano** e **Páprica**. Nenhuma das
   vinte e duas comidas cita a páprica pelo nome, e o orégano aparece ligado à Pizza de atum e, pela receita ditada, ao Espaguete com camarão; a evidência
   aqui não é nome de prato, é a natureza do próprio ingrediente: as duas são especiarias clássicas,

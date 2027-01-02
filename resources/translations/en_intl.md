@@ -102,7 +102,7 @@ Turns off screen shake, motion blur, and parallax. Easier on players who are sen
 Subtitles
 
 ## A11Y_CLOSED_CAPTIONS
-Closed captions (audio description)
+[CC]
 
 ## A11Y_SUBTITLE_SIZE
 Subtitle size
@@ -316,7 +316,7 @@ Hardcore
 Something darker waits beyond Hard. Beat it to unlock.
 
 ## SAVE_DIFFICULTY_HARDCORE_DESC_UNLOCKED
-Only for the bravest, the ones who risk it all on one life. There's NO SAVE here. Play at your own risk.
+Only for the bravest, the ones who risk it all on one life. THERE'S NO GOING BACK. Play at your own risk.
 
 ## SAVE_DIFFICULTY_HARDCORE_BADGE_LOCKED
 [LOCKED]

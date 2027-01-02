@@ -95,7 +95,7 @@ Wireframe ASCII (paisagem, 16:9):
 +-- DIÁRIO DO GUS ----------------------------------- pag 14/47 --+
 | (=) [Manuscrito*3] [Docs 1] [Fichas]  [Mapas]                  |
 +-----------------+----------------------------------------------+
-| MANUSCRITO      | "Dia 14 do mês do Compilador.                |
+| MANUSCRITO      | "Dia 14 de setembro.                         |
 | ---             |                                              |
 | > Cena Beat Ki  |  Hoje vi a fonte da Praça Central girar      |
 |   [NEW]         |  exato no padrão recorrente. 1, 1, 2, 3, 5   |
@@ -328,7 +328,7 @@ Dentro da página visível (área de detalhe direita), o conteúdo da entry **re
 
 A cursiva da layer 1 aparece em:
 
-- **Cabeçalho da entry** ("Dia 14 do mês do Compilador.")
+- **Cabeçalho da entry** ("Dia 14 de setembro.")
 - **Margens** (anotações curtas, máx 5 palavras: "lembrar disso", "Bento talvez sabe")
 - **Sticky notes anexos** (texto curto, todo em cursiva)
 - **Esboços** (descrições visuais no estilo de garatuja técnica)

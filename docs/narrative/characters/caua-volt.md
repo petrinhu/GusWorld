@@ -68,6 +68,8 @@ Disputa interna dos runners juvenis dos Dutos: facção do Cauã (defesa) vs fac
 
 **A escolha do jogador (decisão do líder de 30/12/2026):** quando a facção radical parte para o ataque, só dá tempo de uma coisa: ir atrás dela para avisar ou tirar os menores do túnel. O fim é o mesmo, e o Calixto morre do mesmo jeito. Muda um detalhe depois: quem foi avisado se despede do Cauã antes de ir embora, ou os menores deixam um desenho no mapa da parede do quartel. Não há escolha certa, e o jogo não diz que uma delas era. A cena está por escrever.
 
+**Depois do ataque (respondido em 01/01/2027, 22:02):** Inês e Tao continuam nos túneis, com o Cauã.
+
 **Reflexão filosófica:** Cauã duvida: "minha velocidade salva ou condena? eu deveria ter ficado?" Gus contra-argumenta com analogia C-Arcane: "rotina principal não pode rodar em todos os processadores ao mesmo tempo. você escalou. delegou. confiou na thread errada, mas a thread também tinha agência."
 
 **Resolução:** ação concreta (reconstruir a comunidade) + insight (delegar com método, não com fé cega). Destrava: **upgrade exo-botas hidráulicas** (mobilidade vertical aprimorada, pulo duplo permanente em combate).

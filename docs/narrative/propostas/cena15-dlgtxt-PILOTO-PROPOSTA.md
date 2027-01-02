@@ -572,7 +572,7 @@ on_enter: cena15.m3_done=true
 | `DIALOGUE_CENA15_M2_N23_PROMESSA` | Isso não é mentira, garoto. É promessa. | That is not a lie, kid. It is a promise. |
 | `DIALOGUE_CENA15_M2_N24_SENTA` | Cauã senta no degrau, dois abaixo dele. Não pede licença. Bento não reclama. | Cauã sits on the step, two below him. He doesn't ask permission. Bento doesn't complain. |
 | `DIALOGUE_CENA15_M2_N25_PROMESSADEQUE` | Promessa de quê? | A promise of what? |
-| `DIALOGUE_CENA15_M2_N26_VERDADE` | De que um dia a palavra vai ser verdade na tua boca. | That one day the word will be true in your mouth. |
+| `DIALOGUE_CENA15_M2_N26_VERDADE` | De que um dia a palavra vai ser verdade na sua boca. | That one day the word will be true in your mouth. |
 | `DIALOGUE_CENA15_M2_N27_NAODECIDO` | Não sou eu que decido quando. | That is not mine to decide. |
 | `DIALOGUE_CENA15_M2_N28_LEVANTA` | Cauã fica com isso um tempo. Depois levanta e vai embora. No meio da nave, para. | Cauã sits with that for a while. Then he gets up and leaves. Halfway down the nave, he stops. |
 | `DIALOGUE_CENA15_M2_N29_BENTO` | Bento. | Bento. |

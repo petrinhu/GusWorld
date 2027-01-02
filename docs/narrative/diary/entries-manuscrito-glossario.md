@@ -35,7 +35,7 @@ Distribuição por ato + arco companion. ID formato `MG-###` sequencial. Cada en
 
 | ID | Trigger (cena/beat) | Título da página | Resumo conteúdo | Knowledge | Cross-ref |
 |---|---|---|---|---|---|
-| **MG-001** | Cena abertura, apartamento Vance (Núcleo Metropolitano) | "Dia 1 do mês do Compilador" | Manhã de quarta. Gus descreve o café-de-neurônio da Gargi como tem três temperaturas dentro da mesma xícara. Descreve a fonte da Praça do Compilador da janela: padrão recorrente nas gotas que caem do bico, 1-1-2-3-5. Anota a observação como hipótese. Termina dizendo que a Gargi perguntou se ele dormiu bem; ele disse sim. Não disse que sonhou com a Selve. | +1 Lore-Era3, +1 Lore-Voice | [[characters/gus|gus]] §Voice, [[environments/01-cidade-cyber-gotica|01-cidade]] |
+| **MG-001** | Cena abertura, apartamento Vance (Núcleo Metropolitano) | "Dia 21 de fevereiro" | Manhã de quarta. Gus descreve o café-de-neurônio da Gargi como tem três temperaturas dentro da mesma xícara. Descreve a fonte da Praça do Compilador da janela: padrão recorrente nas gotas que caem do bico, 1-1-2-3-5. Anota a observação como hipótese. Termina dizendo que a Gargi perguntou se ele dormiu bem; ele disse sim. Não disse que sonhou com a Selve. | +1 Lore-Era3, +1 Lore-Voice | [[characters/gus|gus]] §Voice, [[environments/01-cidade-cyber-gotica|01-cidade]] |
 | **MG-002** | Primeira aula de revisão C-Arcane no semestre (escola pública) | "Tokens são gentilezas." | Frase de abertura: "Token bem nomeado é gentileza com quem vai ler depois." Anota que a professora chamou atenção dele de novo. Pondera se a pausa de 1 segundo antes dele falar é problema ou solução. Decide: é solução pra quem ouve. Não é problema dele. | +1 Lore-Voice | [[characters/gus|gus]] §Memória 7 anos |
 | **MG-003** | Primeira incursão Orla Recursiva (tutorial Selve) | "A floresta conta. Eu escuto." | Descreve galho-luz pulsando em 4 batidas seguidas, depois 7 batidas. Aprende que fungo-de-tronco-vermelho prevê queda de folha. Anota "isto era da minha avó também, mas em palavras de horta". Menciona a Gargi ter pedido pra ele voltar antes do escuro. Voltou. | +2 Lore-Selve, +1 Lore-Voice | [[in-world-docs]] doc 7 (paralelo Soraia), [[characters/gus|gus]] §Memória 8 anos (avó Belinor) |
 | **MG-004** | Festival de Compilação (1º setembro, fim do Ato 2) | "Bolo-de-bit tinha 32 partes. Comemos 8." | Observa que o palco grande é Sterling, o palco pequeno é Pilha Sobrecarregada. Pergunta a Gargi por quê. Ela responde "porque a gente é menor mas a gente é maior, filho." Gus anota: "frase ambígua, tipo `null`". Faz desenho ruim do holograma corporativo do palco grande, sem rosto, no canto da página, com seta apontando pra fora. | +1 Lore-Era3 (Sterling), +1 Lore-Tradições | [[tradicoes-cultura]] §1, [[foreshadowing]] F031 indireto |
@@ -115,10 +115,10 @@ Distribuição por ato + arco companion. ID formato `MG-###` sequencial. Cada en
 
 As entries abaixo aparecem **inteiras** no Diário do Gus quando triggeradas. Player relê quando quiser. Visual: caderno escolar desenhado, com letra cursiva 11 anos e texto limpo embaixo para acessibilidade (Pillar 4; `accessibility-specialist` mandate); a capa de papelão e a espiral ficam em aberto, aguardando o líder (§Princípio de voz; [[ui-spec]] §1.1).
 
-### MG-001: "Dia 1 do mês do Compilador"
+### MG-001: "Dia 21 de fevereiro"
 
 ```
-Dia 1 do mês do Compilador.
+Dia 21 de fevereiro.
 
 A mãe fez café-de-neurônio. Tinha três temperaturas dentro da
 mesma xícara. Borda fria. Centro quase escaldando. Fundo morno.
@@ -398,7 +398,7 @@ Cada termo tem **três níveis de definição**, destravados conforme Knowledge 
 | **Noite Calada** | "festa silenciosa" | "8 agosto; Underground do Silêncio celebra resistência analógica em silêncio coletivo" | "fundada -50; sem palavras; gestos rituais; Mara Bento conduz o ritual, com a Linda ao lado depois do arco dela; Padrinho Tiago, coordenador da célula de GusWorld City, guarda o fundo da sala. [[tradicoes-cultura]] §Noite Calada." | 8 agosto ato 2 |
 | **Tomo da Pilha Sobrecarregada** | "livro coletivo da comunidade" | "documentação técnica coletiva mantida por séculos; soluções de problema gravadas por usuários sucessivos" | "nasceu -100 Era 2; documentação aberta institucionalizada; canon `comic-reliefs/cena-07-tomo-da-pilha-sobrecarregada.md` referencia; sebo na Praça do Compilador mantém versão atualizada. [[lore-bible]] §3 Era 2; [[foreshadowing]] F068." | 1ª visita Praça do Compilador |
 | **Janelarum** | "sistema do computador Sterling" | "sistema operacional comercial Sterling Corp; trava periodicamente; vende serviços de manutenção" | "estratégia clássica Sterling: frágil deliberadamente para criar dependência de serviço; cena 11 `comic-reliefs/cena-11-janelarum-travou-de-novo.md` documenta; Apex-Data caiu de modo similar. [[lore-bible]] §3 Era 3; [[foreshadowing]] F031." | 1º terminal público |
-| **Compilador (o Compilador)** | "termo cerimonial" | "mês do calendário com nome simbólico; mês de início do ciclo letivo; refere-se à figura simbólica do compilador C-Arcane original" | "cunho cultural Era 2; nome formal calendário herdado intacto; Festa da Compilação fecha o mês. [[tradicoes-cultura]] §Calendário." | MG-001 |
+| **Compilador (o Compilador)** | "termo cerimonial" | "mês do calendário com nome simbólico, que é setembro; mês de início do ciclo letivo; refere-se à figura simbólica do compilador C-Arcane original" | "cunho cultural Era 2; nome formal calendário herdado intacto; Festa da Compilação fecha o mês. [[tradicoes-cultura]] §Calendário." | MG-001 |
 
 ### Lugares (settings canônicos)
 

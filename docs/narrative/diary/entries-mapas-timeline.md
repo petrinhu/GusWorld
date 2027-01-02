@@ -543,7 +543,7 @@ Datas in-world (calendário Era 2, 12 meses 30-31 dias; ano 0 = presente do jogo
 
 ### Ano 0: Eventos durante o jogo (8 beats Kishōtenketsu canônicos)
 
-Cada beat de [[arco-principal]] = 1 entry timeline obrigatório. Auto-fill conforme beat dispara. Datas relativas in-world ("Dia 1 do mês do Compilador", "Dia 47", etc.).
+Cada beat de [[arco-principal]] = 1 entry timeline obrigatório. Auto-fill conforme beat dispara. Datas relativas in-world ("Dia 21 de fevereiro", "Dia 47", etc.).
 
 | # | Dia in-world | Beat | Conteúdo | Cross-ref |
 |---|---|---|---|---|

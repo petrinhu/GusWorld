@@ -6234,10 +6234,10 @@ O líder respondeu a perguntas por `AskUserQuestion`, em 30/12/2026. Entre aspas
 
 **O que isto muda em decisões anteriores:**
 
-- **CJ-AB22 de `docs/narrative/caminho-do-jogador.md`:** o custo dos drones fica respondido, e a Knowledge continua sem cair nunca. O preço de aceitar a provocação do Patch-Zero não foi perguntado e segue aberto.
+- **CJ-AB22 de `docs/narrative/caminho-do-jogador.md`:** o custo dos drones fica respondido, e a Knowledge continua sem cair nunca. O preço de aceitar a provocação do Patch-Zero foi respondido em 01/01/2027, 22:03: metade da bateria do Tavus-Drive, na hora, e recarrega no descanso.
 - **Dívida do hospital:** a compra paga em token-rádio continua aberta a quem deve, como na entrada das 11:50; o que fecha é virar crédito em token na Gargi.
 
-**Segue em aberto, com o líder:** o momento e as falas da cena em que se ouve o nome Orvela (CJ-AB31); o ponto do Ato 1 em que cai a visita ao tio Yakov (CJ-AB32); o preço da provocação do Patch-Zero (CJ-AB22); e quanto da bateria os drones drenam.
+**Segue em aberto, com o líder:** o momento e as falas da cena do nome da força antiga (CJ-AB31); o ponto do Ato 1 em que cai a visita ao tio Yakov (CJ-AB32); e quanto da bateria os drones drenam.
 
 **Falta aplicar:** as cinco partes do dia e as 21 conversas do grupo, que por ora estão só nesta entrada.
 
@@ -7012,3 +7012,70 @@ Entre aspas, a resposta do líder, verbatim, com a hora. Nenhuma resposta desta 
 - **21:30, receitas com a mãe, as oito (falas 19 a 42, com a fala do Gus que o líder aprovou em cada uma; quem corta a maçã é o Gus, com a mãe segurando a tábua):** "Aprovo as duas (Recomendado)", nas quatro perguntas. Falta o número de colheres de cenoura do patê.
 - **21:35, trocadilho "pipe" (falas 43 a 50):** "Aprovo todas (Recomendado)".
 - **21:35, respostas da área cifrada** (três respostas sobre a parte cifrada do conteúdo; o texto fica na área cifrada).
+
+## 2027-01-01, 21:36 a 21:46, moradores, conversas, páginas do Diário e do caderno, e acertos
+
+Entre aspas, as respostas, verbatim, com a hora. As respostas da área cifrada aparecem só como tais; o texto fica na área cifrada.
+
+- **21:36, moradores, falas 1 a 41 do rascunho (M1 a M41):** "Aprovo os três (Recomendado)" (M1 a M12: Doralice, Vanda, Seu Bertoldo, com a pista do xadrez); "Aprovo os três (Recomendado)" (M13 a M24: Hosvaldo, Vespa, Inês); "Aprovo os dois (Recomendado)" (M25 a M32: Florín, Filomena); "Aprovo os dois (Recomendado)" (M33 a M41: Hilário e Mateus; depois da traição do Dante, a fala chateada do Hilário, M34, deixa de tocar e ele volta ao normal). Aplicado em `docs/narrative/falas-dos-conjuntos.md`, conjunto 5.
+- **21:38, moradores, falas 42 a 85 do rascunho (M42 a M85):** "Aprovo os três (Recomendado)" (M42 a M53: Inácia, Penha, Donato, com o Mercado em mineiro leve); "Aprovo os dois (Recomendado)" (M54 a M61: Joaquim, Mara); "Aprovo os três (Recomendado)" (M62 a M73: Tatauín, Vlado, Beatriz; quem vem de fora fala como na terra de onde veio); "Aprovo os três (Recomendado)" (M74 a M85: Hugo, Mariana, Vivendel). As 85 falas estão aprovadas.
+- **21:39, conversas do grupo, nº 1, nº 2, nº 3 e 3R, nº 20:** "Aprovo como está (Recomendado)" (nº 1, com a versão A nas duas falas do Gus); "Aprovo como está (Recomendado)" (nº 2, com a versão A nas duas); "Aprovo as duas (Recomendado)" (nº 3 e 3R); "Aprovo como está (Recomendado)" (nº 20, com a versão A nas duas). Aplicado em `docs/narrative/falas-dos-conjuntos.md`, conjunto 6.
+- **21:40, conversas do grupo, nº 4, 4R, nº 5, 5R, nº 6 e nº 7:** "Aprovo as duas (Recomendado)" (nº 4 e 4R); "Aprovo as duas (Recomendado)" (nº 5 e 5R, a 5R só toca quando o humor do grupo já voltou depois da traição); "Aprovo (Recomendado)" (nº 6, a Iara se apresentava sempre com aplauso gravado); "Aprovo as duas (Recomendado)" (nº 7 e 7R).
+- **21:41, conversas do grupo, nº 8, nº 9, nº 10, 10R e nº 14:** "Aprovo (Recomendado)" (nº 8); "Aprovo (Recomendado)" (nº 9); "Aprovo as duas (Recomendado)" (nº 10 e 10R, o baú fica à vista do ponto de save); "Aprovo (Recomendado)" (nº 14).
+- **21:42, conversas do grupo, nº 15, 15R, nº 16, nº 17, nº 18 e 18R:** "Aprovo as duas (Recomendado)" (nº 15 e 15R); "Aprovo (Recomendado)" (nº 16, a chave do cordão é lembrança do Bento, diferente da chave da missão do Newton); "Aprovo (Recomendado)" (nº 17); "Aprovo as duas (Recomendado)" (nº 18 e 18R, treze e depois vinte e um é pista da mentira do Dante, e ninguém comenta).
+- **21:43, conversas do grupo, nº 19, 19R, nº 12, nº 11 e nº 13:** "Aprovo as duas (Recomendado)" (nº 19 e 19R, o remédio ficou pronto às dez e o grupo saiu às dez e pouco); "Aprovo (Recomendado)" (nº 12); "Bate na porta (Recomendado)" (nº 11: o último gesto passa a ser "Ele bate na porta com os dedos.", sem "soa oco" e sem parede); "Aprovo (Recomendado)" (nº 13).
+- **21:44, conversas do grupo, nº 21, com a fala do Gus "E quem seca?":** ""E quem seca?" (Recomendado)". As 29 conversas do grupo estão aprovadas.
+- **21:44, respostas da área cifrada** (três respostas).
+- **21:45, respostas da área cifrada** (uma resposta sobre a parte cifrada do conteúdo; o texto fica na área cifrada).
+- **21:45, página b, perguntas do Diário (roteiro):** "As nove (Recomendado)", com cada pergunta voltando ao líder para a frase final. Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md` (b).
+- **21:45, página c, última página do caderno do Kernbrot (roteiro):** "Desenho e uma frase (Recomendado)". Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md` (c).
+- **21:45, respostas da área cifrada** (uma resposta).
+- **21:46, pergunta do olho da Jaci:** a pergunta entra na página de perguntas do Diário do Gus, a partir do que ela conta; a resposta fica na área cifrada.
+- **21:46, respostas da área cifrada** (uma resposta).
+- **21:46, patê de atum com cenoura, colheres de cenoura:** "5 colheres (Recomendado)". Aplicado em `docs/design/mecanicas/comidas-ingredientes-craft.md` e em `docs/narrative/falas-dos-conjuntos.md`, conjunto 3.
+- **21:46, save fora da dungeon, na primeira parte jogável (pendência 4 de `primeira-fatia-jogavel.md`):** "Sim, em qualquer rua (Recomendado)". Aplicado em `docs/design/mecanicas/save-por-local.md` §1.1 e em `primeira-fatia-jogavel.md`.
+
+## 2027-01-01, 21:48 a 21:58, inglês, diário, data e cenas
+
+- **21:48, inglês reescrito, Cauã e Jaci** (`vozes-party.md` 95, 144, 162, 272, 286, 290 e 324; ver `gusworld-ingles-outros.md`): "Aprovo todas (Recomendado)". Aplicado nas sete linhas; a 203 não entrou nesta aprovação.
+- **21:48, inglês reescrito, Bento fora da liturgia** (457, 484, 493, 506, 515, 528, 562 e 1089): "Aprovo todas (Recomendado)". Aplicado nas oito linhas.
+- **21:48, inglês reescrito, Iara, Linda e Dante** (666, 716, 725, 733, 742, 893, 935, 950, 1155 e 1164): "Aprovo todas (Recomendado)". Aplicado nas dez linhas.
+- **21:48, inglês reescrito, quatro arcontes** (`arcontes.md` §9.1: Iao, Sabaoth, Astaphaeus e Horaeus), e "tua boca" vira "sua boca" na fala do Bento em pt-br (`cena15-dlgtxt-PILOTO-PROPOSTA.md`): "Aprovo todas (Recomendado)". Aplicado.
+- **21:48, respostas da área cifrada** (três respostas).
+- **21:50, MI-27, o nome que a criança acerta na Vigília (roteiro 14):** "São pessoas diferentes (Recomendado)". Aplicado em `misterios.md`.
+- **21:50, texto do Hardcore** (`SAVE_DIFFICULTY_HARDCORE_DESC_UNLOCKED`): "Trocar (Recomendado)". PT: "Apenas para os mais valorosos, que arriscam tudo numa vida só. AQUI NÃO DÁ PRA VOLTAR ATRÁS. Jogue por sua conta e risco." EN: "Only for the bravest, the ones who risk it all on one life. THERE'S NO GOING BACK. Play at your own risk." Aplicado em `resources/translations/pt_br.md` e `en_intl.md`, só nesse valor.
+- **21:50, frases do "Salvar" riscado em inglês:** "Aprovo as três (Recomendado)" ("Too much static here. You can't save.", "Finish the fight first.", "Not here. Look for a save point."). Aplicado em `save-por-local.md` §3.
+- **21:50, tempo de jogo por dia (CTO D10):** "Uma conta por jogador (Recomendado)". Aplicado em `save-por-local.md` §1.4 e em `trava-dos-pais.md` §8 e §13; a pergunta aberta saiu.
+- **21:52, respostas da área cifrada** (uma resposta sobre a parte cifrada do conteúdo; o texto fica na área cifrada).
+- **21:52, perguntas do Diário, versão A:** "A nas três (Recomendado)" três vezes (1, 2 e 3; 4, 5 e 6; 7, 10 e 13, que saem como 7, 8 e 9). Consequência da 3: a mesa tem velas quando o Gus escreve. Aplicado em `roteiros-das-cenas-curtas.md`, b.
+- **21:52, última página do caderno do Kernbrot, frase 1:** aprovada a frase 1 completa, "Não medi mais. Fiquei olhando até escurecer." (resposta verbatim: "Fiquei olhando" (Recomendado)). Medidas: respostas da área cifrada.
+- **21:52, respostas da área cifrada** (duas respostas).
+- **21:52, respostas da área cifrada** (uma resposta).
+- **21:54, respostas da área cifrada** (três respostas).
+- **21:56, respostas da área cifrada** (uma resposta).
+- **21:56, respostas da área cifrada** (duas respostas).
+- **21:58, data na tela de jogo:** "Sempre, pequena (Recomendado)", em `docs/design/mecanicas/mini-mapa.md` §1.2. Parte da mesma pergunta: respostas da área cifrada.
+- **21:58, data no Diário:** "Os dois": o Gus escreve o mês comum, e a primeira página passa a "Dia 21 de fevereiro."; as festas da cidade usam o nome antigo do mês, e "mês do Compilador" é setembro. Aplicado em `docs/narrative/diary/`. Datas que não convertem (linhas 550 e 590 de `entries-mapas-timeline.md` e linha 467 de `ui-spec.md`) continuam em aberto.
+- **21:58, o pão dividido** (gesto sem fala, num descanso do Ato 2, depois que o Dante entra no grupo): "Aprovo assim (Recomendado)". Aplicado em `roteiros-das-cenas-curtas.md`, 16; o motivo fica na área cifrada.
+- **16:30, respostas da área cifrada** (três respostas sobre a parte cifrada do conteúdo; o texto fica na área cifrada). Aplicado em `docs/narrative/caminho-do-jogador.md`, CJ-AB29, em parte.
+- **16:56, respostas da área cifrada** (duas respostas sobre a parte cifrada do conteúdo; o texto fica na área cifrada). Aplicado em `docs/narrative/caminho-do-jogador.md`, CJ-AB29, em parte.
+- **22:01, respostas da área cifrada** (uma resposta sobre a página do Dante em inglês; o texto fica na área cifrada). Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, a.
+- **22:01, perguntas do Diário em inglês, versão A (nove):** "Aprovo as nove (Recomendado)". Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md`, b, ao lado do português.
+- **22:01, última página do Kernbrot em inglês (frase 1):** "A, sério (Recomendado)". Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md`, c, ao lado do português.
+- **22:01, nome da opção de legendas dos sons (`A11Y_CLOSED_CAPTIONS`), digitado:** "[CC] nos dois". O valor passa a ser "[CC]" em português e em inglês. Aplicado em `resources/translations/pt_br.md` e `resources/translations/en_intl.md`.
+- **22:02, respostas da área cifrada** (uma resposta sobre a parte cifrada do conteúdo; o texto fica na área cifrada). Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, d, e em `docs/_secret/misterios.md`.
+- **22:02, nomes antigos dos meses:** "Esses três nomes (Recomendado)" (março, mês do Tomo; junho, mês das Sementes; agosto, mês Calado; setembro, mês do Compilador; os outros oito meses não têm nome antigo). Aplicado em `docs/narrative/tradicoes-cultura.md`. A resposta diz "três" e lista quatro nomes; foram aplicados os quatro, à espera de confirmação do líder.
+- **22:02, Doralice, reaparição:** "Volta, no monte dela (Recomendado)" (no pátio de sucata dos Distritos, pelo resto do jogo). Aplicado em `docs/design/gus-abertura.md` §13.4 e em `docs/narrative/falas-dos-conjuntos.md`.
+- **22:02, Inês e Tao depois do ataque:** "Continuam (Recomendado)" (nos túneis, com o Cauã). Aplicado em `docs/narrative/characters/caua-volt.md` e em `docs/narrative/falas-dos-conjuntos.md`.
+- **22:03, aviso antes da subida sem volta (CJ-AB28):** "Esse texto (Recomendado)". PT: "Depois daqui, não dá pra voltar até acabar. Se ainda falta alguma coisa na cidade, a hora é agora." [Subir] [Ainda não]. EN: "Past this point, you can't go back till it's over. If there's anything left to do in the city, now's the time." [Go up] [Not yet]. Aplicado em `docs/narrative/caminho-do-jogador.md`, CJ3.10.
+- **22:03, preço de aceitar a provocação do Patch-Zero (V-PZ2, CJ-AB22):** "Metade da bateria (Recomendado)" (o Tavus-Drive perde metade da carga na hora e recarrega no descanso; a Knowledge continua sem cair, canon de 25/12/2026, 15:36). Aplicado em `docs/narrative/caminho-do-jogador.md` e `docs/narrative/characters/patch-zero.md`.
+- **22:03, Mateus, conserto (M40):** "Só esse assunto (Recomendado)" (o Gus sempre fala da mensagem no cabo; não faltam versões). Aplicado em `docs/narrative/falas-dos-conjuntos.md`, em "Em aberto".
+- **22:03, tarde na oficina do Dante, Ato 1 (CJ-AB30):** "Um conserto calado (Recomendado)" (o Dante arruma um rádio, o Gus passa as peças na ordem certa, que o jogador descobre sozinho; quase sem fala; pede um quebra-cabeça). Aplicado em `docs/narrative/caminho-do-jogador.md`, CJ-AB30. O quebra-cabeça e as falas seguem sem aprovação e sem texto escrito; a solução não vai para arquivo aberto.
+- **22:13, inglês dos conjuntos, nomes e Mercado:** "Aprovo tudo (Recomendado)" ("Dome" para a Cúpula; "Mirage Sector"; "Good root.", "Good frequency." e "May the gear guide you."; Mercado com sotaque de Nova York). Aplicado em `docs/narrative/guia-dialogos.md` §13.5.
+- **22:13, inglês dos conjuntos, Gus, 14 falas (5, 6, 8, 10, 12, 14, 20, 22, 26, 29, 31, 35, 38 e 40):** "Aprovo as 14 (Recomendado)". Aprovado; ainda não aplicado, porque as falas em inglês entram depois, todas juntas.
+- **22:13, inglês dos conjuntos, ecos e bancada, outros personagens:** "Aprovo as doze (Recomendado)". Aprovado; ainda não aplicado (mesmo motivo).
+- **22:13, inglês dos conjuntos, receitas e "pipe":** "Aprovo as 24 (Recomendado)". Aprovado; ainda não aplicado (mesmo motivo). Falas 1 a 50 completas.
+- **22:15, inglês dos conjuntos, Gus nas conversas (sete falas: 1.2, 1.4, 2.3, 2.6, 20.3, 20.5 e 21.7):** "Aprovo as sete (Recomendado)". Aprovado; ainda não aplicado (mesmo motivo).
+- **22:15, inglês dos conjuntos, moradores M1 a M12 (Doralice, Vanda, Seu Bertoldo):** "Aprovo as doze (Recomendado)". Aprovado; ainda não aplicado (mesmo motivo).
+- **22:15, inglês dos conjuntos, moradores M13 a M24 (Hosvaldo, Vespa, Inês):** "Aprovo as doze (Recomendado)". Aprovado; ainda não aplicado (mesmo motivo).
+- **22:15, inglês dos conjuntos, moradores M25 a M32 (Florín, Filomena):** "Aprovo as oito (Recomendado)". Aprovado; ainda não aplicado (mesmo motivo).

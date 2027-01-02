@@ -3,7 +3,7 @@
 > **Arquivo aberto.** Cada roteiro é uma batida de cena: quem está, o que cada um quer, o que atrapalha, e como a cena termina. As falas estão no bloco Falas de cada cena.
 > **Dono:** o líder, que aprova; a redação é do agente de documentação.
 > **Última revisão:** 2027-01-01.
-> **Versão:** 4. Quinze roteiros abertos. Os roteiros 1 a 4 têm falas aprovadas em 01/01/2027 (entre 18:26 e 18:48); os roteiros 5 a 15 têm falas aprovadas em 01/01/2027, entre 19:48 e 19:59.
+> **Versão:** 5. Dezesseis roteiros abertos, e as páginas a, b e c (Diário, perguntas e caderno), aprovadas em 01/01/2027, 21:45, com os textos em 21:52; o roteiro 16 (o pão dividido), em 21:58. Os roteiros 1 a 4 têm falas aprovadas em 01/01/2027 (entre 18:26 e 18:48); os roteiros 5 a 15 têm falas aprovadas em 01/01/2027, entre 19:48 e 19:59.
 > **Falas:** dos roteiros 1 a 4, aprovadas pelo líder em 01/01/2027, no bloco Falas de cada cena. Dos roteiros 5 a 15, aprovadas pelo líder em 01/01/2027, entre 19:48 e 19:59, no mesmo bloco. Quando há gesto que o sprite não anima, ele entra entre parênteses, como no teatro (GW-44).
 
 ---
@@ -967,3 +967,124 @@ Jaci (para o Gus, sem olhar): "Mais pra baixo um pouquinho, a luz. Isso."
 Jaci (com a mão na terra, baixinho): "Boa raiz."
 
 (As mães dos bebês se sentam ao lado dos canteiros, para passar a noite. A mata fica quieta e brilha mais.)
+
+---
+
+## a. Uma entrada do Diário
+
+Conteúdo escondido (detalhe na área cifrada).
+
+---
+
+## b. As frases do Diário
+
+**Já decidido** (`D162`; ui-spec §2.1.2): a página mostra a pergunta e o que o jogador já viu, sem lugar, dica nem contagem. "As seis já, as sete depois (Recomendado)" (30/12/2026). São textos na voz do Gus, e por isso a palavra final é sempre do líder.
+
+**Sobre o "sete":** a lista tem 6 frases prontas para escrever e 7 que esperavam um pedaço de história. Abaixo estão as 13.
+
+**Molde de cada uma:** uma pergunta de uma linha e, embaixo, uma linha com o que ele já viu. Nenhum palpite.
+
+**As seis que já podem ser escritas**
+
+| Nº | Intenção da pergunta | Intenção da linha de baixo | O que não pode dizer |
+|---|---|---|---|
+| 1 | por que o Cauã muda quando vê destroço | ele ficou quieto, e ele nunca fica quieto | o nome do irmão |
+| 2 | por que um aparelho só fala e o outro só cala | os dois estão inteiros | que precisam de uma peça |
+| 3 | quem devia sentar naquela cadeira | a mesa está posta | o nome no envelope |
+| 4 | por que os números mudam sem ele mexer | ele já trocou o que dava para trocar | que alguém faz isso |
+| 5 | o que é aquele desenho no fim do caderno | ele copiou a página inteira | detalhe na área cifrada |
+| 6 | quem entrou em casa e não levou nada | tudo estava no lugar, menos a sensação | qual dos três suspeitos |
+
+**As sete que esperavam**
+
+| Nº | O que falta hoje | Proposta | Situação |
+|---|---|---|---|
+| 7, o sumiço do Brunus | o motivo | a pergunta não precisa do motivo para existir. Entra no sumiço (CJ1.02) e sai quando o Brunus conta (CJ3.06) | dá para escrever já |
+| 8, o vilarejo que não lembra de ter se mudado | a cena em que a pergunta nasce | nasce no arco da Jaci, se um morador diz que o rio ficava do outro lado. A resposta já existe: a floresta cresceu | falta aprovar o nascimento |
+| 9, o médico do olho da Jaci | a cena em que a pergunta nasce | nasce quando a Jaci diz que nunca soube o nome de quem operou | entra só quando ela contar; a resposta fica na área cifrada |
+| 10, o ruído que escreve no Diário | a cena em que ele ganha nome | a página pode perguntar sem dar nome. Entra na primeira entrada estranha (CJX.01) | dá para escrever já; a saída espera a cena do nome |
+| 11, as placas arrancadas da trilha | o lugar do reencontro | nasce no primeiro poste vazio que o jogador examina | falta o lugar onde elas reaparecem |
+| 12, as três pessoas que sumiram | o texto do livro 22 | nasce ao abrir o livro, no Ato 2 | espera o texto do livro |
+| 13, o que o Davi escondeu | a Inácia falar antes | o Diário já mostra um armário com pó de anos e fechadura nova na casa dela (MG-007). A pergunta nasce do armário, sem ela dizer nada | dá para escrever já, se você aceitar |
+
+- **Textos:** 13. Com as propostas, 9 já podem ser escritos: as seis prontas, a 7, a 10 e a 13.
+- **Aprovadas em 01/01/2027, 21:45 ("As nove (Recomendado)"):** as perguntas 1 a 7, 10 e 13. Sem aprovação: 8, 11 e 12. A 9 entra quando a Jaci contar (21:46).
+
+**Textos aprovados em 01/01/2027, 21:52** (versão A, "A nas três", três vezes). Na página, as perguntas 7, 10 e 13 da lista saem como 7, 8 e 9:
+
+- **1.** Por que o Cauã muda quando vê destroço?  
+  *EN:* Why does Cauã get different when he sees wreckage?  
+  He was quiet till we got away from it. Cauã even talks with his mouth full.
+- **2.** Por que um aparelho só fala e o outro só cala?  
+  *EN:* Why does one machine only talk and the other one only stays quiet?  
+  The one that talks can't hear me. The other one doesn't make a sound. They're both in one piece.
+- **3.** Quem devia sentar naquela cadeira?  
+  *EN:* Who was supposed to sit in that chair?  
+  The table's all set up, candles and everything. Nobody's there.
+- **4.** Por que os números mudam sem eu mexer?  
+  *EN:* Why do the numbers change when I'm not touching anything?  
+  I measured again and got something else. I already swapped out everything I could.
+- **5.** O que é aquele desenho no fim do caderno?  
+  *EN:* What's that drawing at the end of the notebook?  
+  I copied the whole page. I looked at it sideways and upside down, and I still don't know.
+- **6.** Quem entrou aqui em casa e não levou nada?  
+  *EN:* Who came into our place and didn't take anything?  
+  Everything was where it goes. I checked, went to bed, got up, and checked again.
+- **7.** Por que o Brunus foi embora com tanta pressa?  
+  *EN:* Why did Brunus leave in such a hurry?  
+  Nothing was broken. He left me a note, and the note doesn't explain it.
+- **8.** Quem escreveu no meu caderno?  
+  *EN:* Who wrote in my notebook?  
+  There's a line in here that isn't mine. The pen was in my pocket.
+- **9.** Pra que fechadura nova num armário que ninguém abre?  
+  *EN:* Why put a new lock on a cabinet nobody opens?  
+  There's thick dust on top. The lock's shiny.
+
+- **Consequência da pergunta 3:** a mesa tem velas quando o Gus escreve.
+
+---
+
+## c. A última página
+
+**Como li o pedido:** é a última página do caderno do Kernbrot (MI-82), porque é a única "última página" aprovada que ainda não tem texto. A entrada final do Diário e a página 156 já têm. A página final do folhetim do relojoeiro nunca aparece, por decisão sua.
+
+**Já decidido:** está na margem do rio Verdor, no Ato 2, ao abrir o caderno. Mostra o coração da floresta. Só faz sentido no ritual (CJ3.07), no Ato 3. Ninguém comenta.
+
+**Aprovado em 01/01/2027, 21:45** ("Desenho e uma frase (Recomendado)"): a página traz um desenho e uma frase.
+
+**Frase do canto (frase 1), aprovada em 01/01/2027, 21:52:**
+
+> Não medi mais. Fiquei olhando até escurecer.
+>
+> *Em inglês (aprovada em 01/01/2027, 22:01):* I took no more measurements. I stood looking until dark.
+
+**Roteiro:**
+
+- **Onde e quando:** margem do Verdor, Ato 2, depois da prova dos três marcos.
+- **Quem está:** o grupo e o caderno.
+- **Kernbrot quer** terminar de medir. **Esconde**, na própria letra, que sabe que não vai terminar.
+- **O que atrapalha:** cada vez que ele mede mais de perto, a margem fica maior.
+- **Batida 1:** as primeiras medidas têm letra firme e régua.
+- **Batida 2:** as medidas ficam menores, e a letra também.
+- **Batida 3, a última página:** um desenho ocupa quase tudo. É a margem do rio fechando em volta de um centro. Sem título.
+- **Batida 4:** uma frase curta, no canto. Intenção: ele parou de medir porque ficou olhando. Não diz onde é, nem o que é.
+- **O jogador:** lê e fecha. O Diário guarda a página sem anotação.
+- **Fica sem dizer:** de que lugar é o desenho. Nenhuma data de quando foi escrito.
+- **Como termina:** o resto do caderno está em branco.
+- **Opcional?** Faz parte da missão. Ler até o fim é escolha.
+- **Fala do Gus:** nenhuma.
+- **Texto:** 1 frase, no tom antigo e sério.
+
+---
+
+---
+
+## 16. O pão dividido (gesto, Ato 2)
+
+**Aprovado em 01/01/2027, 21:58** ("Aprovo assim (Recomendado)").
+
+- **Onde e quando:** um descanso do Ato 2, só depois que o Dante entra no grupo.
+- **Quem está:** o Gus e o Dante.
+- **Fala:** nenhuma.
+- **Gesto:** (O Gus parte o pão. Olha as duas metades e dá a maior ao Dante. O Dante olha o pão, depois o Gus. Come devagar.) Ninguém comenta.
+- **Fica sem dizer:** o motivo do gesto.

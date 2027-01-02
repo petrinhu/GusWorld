@@ -103,6 +103,12 @@ A caneta e o cursor do teclado também andam pelas setas (decisão do líder de 
 
 **Dependência do GlintFx (LEI ZERO, GW-05):** o desenho livre, o texto digitado com cursor, os desenhos prontos posicionados e a borracha dependem de funções do framework, e a borracha é feita pelo GlintFx (decisão do líder de 25/12/2026). O pedido está no barramento, em `inbox/glintfx`, na conversa `mapa-anotacoes`; nada disso se contorna no jogo enquanto a função não existir.
 
+## 1.2. Data do jogo, junto do mini-mapa (decisão do líder de 01/01/2027, 21:58)
+
+- **O que aparece:** uma linha pequena no canto, junto do mini-mapa, com a data do jogo no formato `21 / 02 / 0`.
+- **Quando aparece:** sempre, enquanto o Gus anda pelo mapa.
+- **Quando some:** nas lutas e nas conversas.
+
 ## 2. Revelação + fog (com causa diegética)
 
 - **Fog of war (revela ao andar):** área não-visitada = escondida; revela conforme a party caminha, gravada pelo Módulo de Rastro. A exceção é a cidade inicial, que o mapa já traz inteira (decisão do líder de 25/12/2026; §0).

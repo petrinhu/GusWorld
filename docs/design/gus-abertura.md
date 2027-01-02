@@ -311,7 +311,8 @@ O aparato dos Dutos é a **máquina de passagens**, não a fonte da interferênc
 - **Função:** humaniza o custo do mistério (não é vilã — é gente comum ganhando a vida, coerente com a axiologia canônica) e eleva o peso (uma família depende dela); é o espelho que revela a **empatia** do Gus (11 anos, analítico mas gentil — não humilha a coitada, resolve o problema). Subverte a expectativa de "catador = homem velho".
 - **Custo:** BARATO — 1 NPC + diálogo. Sem arco de vilão, sem sistema de confronto.
 - **Registro:** cadastrada em `CHARS.md` (NPCs).
-- **[A BRAINSTORMAR]:** se aparece uma vez ou reaparece mais tarde; sobrenome (se algum dia precisar).
+- **Reaparição (respondido em 01/01/2027, 22:02):** volta ao próprio monte, no pátio de sucata dos Distritos, pelo resto do jogo.
+- **[A BRAINSTORMAR]:** sobrenome (se algum dia precisar).
 
 ### 13.5. O puzzle-clímax: roteamento de energia (Gus + Cauã)
 

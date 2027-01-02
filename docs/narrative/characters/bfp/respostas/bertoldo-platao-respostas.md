@@ -200,7 +200,7 @@ RESPOSTAS
 
 FACETAS
 N1 | 11 | Ele diz ao menino que "Perigo tem em toda esquina" e manda seguir reto (falas:563), o que para ele é constatação e não medo (item 61); a despedida sobre a gente que não voltou (falas:569) ele chama de experiência, não de temor (item 31 em 3); itens 1 e 91 sem base.
-N2 | 11 | Fecha a conversa seca com um "Vai." sem impaciência, e a árvore lê o ramo como respeito ao silêncio (falas:566; árvore:49), item 66; itens 6, 36 e 96 sem base.
+N2 | 11 | Fecha a conversa seca com um "Vá." sem impaciência, e a árvore lê o ramo como respeito ao silêncio (falas:566; árvore:49), item 66; itens 6, 36 e 96 sem base.
 N3 | 11 | Não se vê triste: a reticência de "Essa cidade... nunca soube dormir direito" (falas:545) é, para ele, comentário sobre a cidade e não sobre si (item 11); itens 41, 71 e 101 sem base.
 N4 | 11 | Puxa conversa com um menino desconhecido logo cedo (falas:545), item 76; itens 16, 46 e 106 sem base, porque o canon não diz como ele recebe o deboche do bairro (ficha:26).
 N5 | 11 | A sós, ele se tem por contido: "Também não sou de conversa fiada" (falas:566), item 111 (o item fala de vontades, e aqui a vontade em jogo é a de falar); para ele, o que fala no banco não é conversa fiada; itens 21, 51 e 81 sem base.
@@ -371,7 +371,7 @@ RESPOSTAS
 
 FACETAS
 N1 | 12 | O observador ouve na despedida a espera do pior ("Essa praça já viu gente demais sair, e não voltar do jeito que foi", falas:569), item 31 em 4; o perigo em toda esquina vem sem alarme (falas:563), item 61; itens 1 e 91 sem base.
-N2 | 11 | Como na rodada 1: o "Vai." é curto e a árvore o lê como respeito ao silêncio (falas:566; árvore:49), item 66; itens 6, 36 e 96 sem base.
+N2 | 11 | Como na rodada 1: o "Vá." é curto e a árvore o lê como respeito ao silêncio (falas:566; árvore:49), item 66; itens 6, 36 e 96 sem base.
 N3 | 12 | A reticência de "Essa cidade... nunca soube dormir direito" (falas:545) e a erudição cansada (env01:82) mostram um peso que ele não põe em si, item 11 em 3; itens 41, 71 e 101 sem base.
 N4 | 11 | Puxa conversa com o desconhecido (falas:545), item 76; itens 16, 46 e 106 sem base.
 N5 | 13 | O bairro o apelidou porque ele fala demais e filosofa, e cansa quem escuta (ficha:26; decisões:155): ele não segura a vontade de falar, item 111 em 2 (o item fala de vontades, e aqui a vontade em jogo é a de falar), ao contrário do que diz de si (falas:566); itens 21, 51 e 81 sem base.

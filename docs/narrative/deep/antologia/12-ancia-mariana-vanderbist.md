@@ -84,7 +84,7 @@ Ela olha. Espera. A Jaci sabe esperar. Aprendeu com a Tatauín, que aprendeu com
 
 Eu pego, da prateleira de cima, a ampola que eu separei em menos um. É a treze da sequência das treze sementes-relíquia que eu levantei naquele ano. A treze foi a mais brilhante na ocasião do levante. A treze é a que eu guardei pra agora. Cera vermelha no lacre. Pequeno glifo de quadrícula três por três com pontos, gravado no lacre com a ponta de uma agulha. A Jaci não vai conseguir ler a quadrícula hoje. Eu vou ensinar daqui a uns anos. Mas ela vai guardar a ampola, e quando eu não estiver mais aqui o lacre vai estar.
 
-"Essa é sua. Não é pra plantar agora. É pra plantar quando você souber o canteiro. Pode demorar anos. Pode demorar uma geração inteira. Anota no caderno-semente: ampola treze, levante de menos um, sementes-relíquia Vanderbist, entregue manhã do quinquagésimo quinto dia do ciclo ano zero. Boa raiz."
+"Essa é sua. Não é pra plantar agora. É pra plantar quando você souber o canteiro. Pode demorar anos. Pode demorar uma geração inteira. Anote no caderno-semente: ampola treze, levante de menos um, sementes-relíquia Vanderbist, entregue manhã do quinquagésimo quinto dia do ciclo ano zero. Boa raiz."
 
 A Jaci pega a ampola. Olha. Não chora. Anota no caderno-semente em duas linhas só.
 

@@ -79,7 +79,7 @@ Cada seção lê um domínio pelas frases que têm fonte no canon e diz o que fi
 
 O Neuroticismo mede a facilidade de sentir preocupação, raiva, tristeza e desconforto diante dos outros, de cair em excesso e de não dar conta sob pressão. As seis facetas do Bertoldo ficam no médio, entre 11 e 13, e 17 das 24 frases não têm base. Cada faceta se apoia numa frase só, menos a Ansiedade, que se apoia em duas.
 
-O que o canon mostra é um homem que fala de perigo sem alarme. No ramo pragmático, ele diz ao menino "Perigo tem em toda esquina. Segue reto que o resto se mostra.", e para ele isso é constatação, e não medo: "Tenho medo de muitas coisas" e "Entro em pânico com facilidade" recebem 2 nas duas leituras. No ramo seco, fecha a conversa com um "Vai." curto e sem impaciência, que a árvore de diálogo lê como respeito ao silêncio de quem só acena, e "Perco a paciência" recebe 2 nas duas. Quando o menino para, é ele quem abre a conversa, logo cedo e com um desconhecido ("Cedo pra rua, moço."), e "Só me sinto à vontade com amigos" recebe 2 nas duas.
+O que o canon mostra é um homem que fala de perigo sem alarme. No ramo pragmático, ele diz ao menino "Perigo tem em toda esquina. Siga reto que o resto se mostra.", e para ele isso é constatação, e não medo: "Tenho medo de muitas coisas" e "Entro em pânico com facilidade" recebem 2 nas duas leituras. No ramo seco, fecha a conversa com um "Vá." curto e sem impaciência, que a árvore de diálogo lê como respeito ao silêncio de quem só acena, e "Perco a paciência" recebe 2 nas duas. Quando o menino para, é ele quem abre a conversa, logo cedo e com um desconhecido ("Cedo pra rua, moço."), e "Só me sinto à vontade com amigos" recebe 2 nas duas.
 
 O peso que aparece vai para a cidade, e não para ele. A saudação traz uma reticência, "Essa cidade... nunca soube dormir direito.", e a despedida, uma memória: "Essa praça já viu gente demais sair, e não voltar do jeito que foi." Ele chama a primeira de comentário sobre a cidade e a segunda de experiência. Quem o observa ouve, na primeira, um peso que ele não põe em si e, na segunda, a espera do pior dita a um menino que vai entrar no bairro. Por isso "Muitas vezes me sinto para baixo" vai de 2 para 3 e "Temo o pior", de 3 para 4. A Imoderação, a terceira faceta que se move, volta na seção sobre as diferenças.
 
@@ -89,7 +89,7 @@ O resto do domínio fica sem base: o canon não diz como ele recebe o deboche do
 
 A Extroversão mede a energia voltada para fora: facilidade de fazer amizade, gosto por grupos, comando, ritmo intenso, procura de emoção forte e alegria. O Bertoldo fica no médio nas duas leituras, um pouco abaixo do neutro. É o domínio com mais frases apoiadas no canon, 13 das 24, e a única faceta que sai do meio é a Assertividade.
 
-A Assertividade (9 e 9) é baixa. Ele é o aliado passivo que dá informação a quem para para conversar (ambiente da cidade), mostra a direção sem conduzir ("Segue reto que o resto se mostra.") e não toma a frente: "Assumo o comando" e "Procuro liderar os outros" recebem 2 nas duas leituras, e "Espero que os outros tomem a frente", 4. O arquivo de respostas evita a nota extrema, porque "aliado passivo" é também o rótulo da função dele no jogo, e porque ele aponta ao menino o que olhar e por onde seguir.
+A Assertividade (9 e 9) é baixa. Ele é o aliado passivo que dá informação a quem para para conversar (ambiente da cidade), mostra a direção sem conduzir ("Siga reto que o resto se mostra.") e não toma a frente: "Assumo o comando" e "Procuro liderar os outros" recebem 2 nas duas leituras, e "Espero que os outros tomem a frente", 4. O arquivo de respostas evita a nota extrema, porque "aliado passivo" é também o rótulo da função dele no jogo, e porque ele aponta ao menino o que olhar e por onde seguir.
 
 A Cordialidade (14 e 14) é a de quem fica à vontade com gente. Ele cumprimenta o menino com naturalidade, e "Eu me sinto à vontade perto das pessoas" recebe 4; passa as manhãs no banco da praça que o desenho de níveis chama de coração social do bairro, e "Evito contato com os outros" recebe 2. O tom seco e o subtexto que a árvore de diálogo pede deixam "Mantenho os outros à distância" no meio. O Nível de atividade (10 e 10) é o de quem passa duas horas sentado no mesmo banco toda manhã: "Estou sempre em movimento" recebe 2, e "Gosto de levar a vida com calma", 4. A Alegria (11 e 12) é contida: ele se vê como o velho de erudição cansada, e "Irradio alegria" recebe 2; o gosto pelo jogo de não contar volta na seção sobre as diferenças.
 
@@ -163,7 +163,7 @@ O perfil mede o Bertoldo do primeiro encontro, e o canon dele quase termina ali:
 
 ### Na fala
 
-O registro é o que a árvore de diálogo fixa: velho técnico de praça, seco e afetuoso, que fala em meia-frase, trata o Gus como adulto pequeno, respeitando a inteligência dele, sem infantilizá-lo, e sabe mais do que diz. As seis falas mostram o desenho: frases curtas, poucas por fala, o tratamento "moço", uma reticência na saudação e, nos ramos e na despedida, uma ordem curta que aponta e não conduz ("Olhe direito, moço.", "Segue reto que o resto se mostra.", "Vai.", "Vai andando.").
+O registro é o que a árvore de diálogo fixa: velho técnico de praça, seco e afetuoso, que fala em meia-frase, trata o Gus como adulto pequeno, respeitando a inteligência dele, sem infantilizá-lo, e sabe mais do que diz. As seis falas mostram o desenho: frases curtas, poucas por fala, o tratamento "moço", uma reticência na saudação e, nos ramos e na despedida, uma ordem curta que aponta e não conduz ("Olhe direito, moço.", "Siga reto que o resto se mostra.", "Vá.", "Vá andando.").
 
 O orçamento também vem da árvore: a visita de estreia tem de cinco a seis linhas curtas no total, sem bloco de história do mundo na boca dele. A história mora no ponto do cenário que o jogador decifra, e não na fala: "Se a fala precisar explicar o mundo, está errada" (árvore de diálogo, orçamento de tempo). É regra de desenho, e não traço, mas casa com o perfil.
 
@@ -187,9 +187,9 @@ Cada passo da conversa tem um traço do perfil que o conduz. O jogador ouve a sa
 - **A saudação.** O menino para, e é ele quem abre a conversa: "Cedo pra rua, moço. Essa cidade... nunca soube dormir direito." É a Cordialidade de quem fica à vontade com gente, sem desconforto diante de um desconhecido (Embaraço), e o peso posto na cidade, e não em si (Depressão).
 - **O gancho.** "Aquilo ali, ninguém mais para pra olhar. Você parou. Isso já diz alguma coisa sobre você." Ele aponta o que ninguém olha e lê o menino pelo gesto de parar, sem dizer o que é nem como decifrar (Interesses artísticos no alto; Emotividade).
 - **O ramo curioso.** "Se eu contasse, estragava a graça. Olhe direito, moço." Devolve enigma, e não resposta: não mente, mas retém, e pede que o menino olhe antes de concluir (Senso de dever e Cautela); quem observa vê ali o gosto do jogo (Alegria, no comportamento).
-- **O ramo pragmático.** "Perigo tem em toda esquina. Segue reto que o resto se mostra." Perigo como constatação, sem alarme, e a direção sem condução (Ansiedade e Vulnerabilidade; Assertividade baixa).
-- **O ramo seco.** "Também não sou de conversa fiada. Vai." Respeita o silêncio de quem só acena e fecha curto, sem impaciência (Altruísmo e Raiva), e diz de si a frase do ponto cego (Imoderação).
-- **A despedida.** "Vai andando. Essa praça já viu gente demais sair, e não voltar do jeito que foi." Memória para ele, aviso para quem ouve (Ansiedade, no comportamento), e lamento pela gente que não voltou (Compaixão).
+- **O ramo pragmático.** "Perigo tem em toda esquina. Siga reto que o resto se mostra." Perigo como constatação, sem alarme, e a direção sem condução (Ansiedade e Vulnerabilidade; Assertividade baixa).
+- **O ramo seco.** "Também não sou de conversa fiada. Vá." Respeita o silêncio de quem só acena e fecha curto, sem impaciência (Altruísmo e Raiva), e diz de si a frase do ponto cego (Imoderação).
+- **A despedida.** "Vá andando. Essa praça já viu gente demais sair, e não voltar do jeito que foi." Memória para ele, aviso para quem ouve (Ansiedade, no comportamento), e lamento pela gente que não voltou (Compaixão).
 
 ### Em combate e sob pressão
 
@@ -197,7 +197,7 @@ O canon não põe o Bertoldo em combate nem em cena de pressão: ele é personag
 
 ### Diretrizes para quem escreve as falas dele
 
-1. **Aponta, não conduz.** Ele mostra para onde olhar e por onde seguir, e para aí. A ordem dele é indicação, como em "Segue reto", "Olhe direito" e "Vai": nada de tomar a frente nem de ensinar (Assertividade baixa nas duas leituras; árvore de diálogo).
+1. **Aponta, não conduz.** Ele mostra para onde olhar e por onde seguir, e para aí. A ordem dele é indicação, como em "Siga reto", "Olhe direito" e "Vá": nada de tomar a frente nem de ensinar (Assertividade baixa nas duas leituras; árvore de diálogo).
 2. **Frase curta diante do menino.** Na estreia, meia-frase e poucas linhas, sem bloco de história do mundo. A fama de falador é do bairro, e ele não a reconhece: não o faça admitir que fala demais nem o escreva em monólogo no primeiro encontro (Imoderação e Intelecto, as distâncias do ponto cego; conflito 3).
 3. **O valor está no que ninguém olha.** Ele aponta o que os outros não veem e dá à placa da Era 2 um valor que os mais novos não alcançam. A nostalgia é dele, e o sentimento fica por baixo da frase seca (Interesses artísticos no alto; Emotividade no médio).
 4. **Sabe mais do que diz, e não mente.** Ele cala o que estragaria a graça e devolve enigma em vez de resposta. Não preencha o que ele cala com o Timeu nem com o Demiurgo: no primeiro encontro ele ainda não tem esse saber (Senso de dever; conflito 2).

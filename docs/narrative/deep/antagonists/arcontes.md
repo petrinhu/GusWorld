@@ -416,17 +416,17 @@ Aprovação do líder, 30/12/2026, 21:10: "valem as seis frases e os seis sons".
 - Nenhuma frase explica o truque da luta nem aponta caminho (GW-38), e nenhuma depende de trocadilho que só exista em português.
 - Iao, Sabaoth e Adonai usam nomes que, segundo Orígenes, saíram da Bíblia hebraica. Nenhum deles fala como se fosse Deus: são os ladrões de nomes de que o Seu Bertoldo avisa no começo do jogo.
 - Cenário e gestos são desenho deste documento; a forma visual é do líder (GW-02).
-- **Inglês: PROPOSTA.** O líder viu só o português. A coluna em inglês, palavra por palavra do rascunho, vai à aprovação dele junto do catálogo (GW-39); as legendas dos sons em inglês estão por traduzir.
+- **Inglês:** aprovado em 01/01/2027, 21:48, para Iao, Sabaoth, Astaphaeus e Horaeus. Adonai e Ailoaeus seguem como proposta, à espera da aprovação dele junto do catálogo (GW-39); as legendas dos sons em inglês estão por traduzir.
 - **Gestos entre parênteses (GW-44):** as frases entram como o líder aprovou, sem gesto escrito. Se a cena pedir um gesto entre parênteses, é texto novo e passa pelo líder (GW-37).
 
-| Arconte | Frase (português, aprovada) | Inglês (proposta, não vista pelo líder) | Legenda do som |
+| Arconte | Frase (português, aprovada) | Inglês (Iao, Sabaoth, Astaphaeus e Horaeus aprovados em 01/01/2027, 21:48; Adonai e Ailoaeus, proposta) | Legenda do som |
 |---|---|---|---|
-| Iao, Periferia | "De noite quem brilha sou eu. Deu pra ver vocês lá da esquina." | "At night, I'm the one who shines. I could see you from the corner." | [zumbido de luz, sem lâmpada nenhuma por perto] |
-| Sabaoth, Montadora | "A lei daqui é minha. Alguém leu? ...Imaginei." | "The law here is mine. Did anyone read it? ...Thought so." | [carimbo batendo forte no papel] |
+| Iao, Periferia | "De noite quem brilha sou eu. Deu pra ver vocês lá da esquina." | "At night, I'm the one who shines. I could see you guys all the way from the corner." | [zumbido de luz, sem lâmpada nenhuma por perto] |
+| Sabaoth, Montadora | "A lei daqui é minha. Alguém leu? ...Imaginei." | "The law around here is mine. Anybody read it? ...Didn't think so." | [carimbo batendo forte no papel] |
 | Adonai, Dutos | "Adonai quer dizer senhor. Gostei do nome e fiquei com ele." | "Adonai means lord. I liked the name, so I kept it." | [chama de fogão acendendo, só que grande demais] |
-| Astaphaeus, Orla Recursiva | "A água começou comigo. Pode devolver a que entrou na sua bota." | "Water started with me. Give back the part that got in your boot." | [passos molhados, sem ninguém à vista] |
+| Astaphaeus, Orla Recursiva | "A água começou comigo. Pode devolver a que entrou na sua bota." | "Water started with me. You can give back what got in your boot." | [passos molhados, sem ninguém à vista] |
 | Ailoaeus, Setor Mirage | "Minha mãe me esconde tudo. Nem me contou que vinham dois de você." | "My mother never tells me anything. She didn't say there'd be two of you." | [caixinha de música desafinada, tocando canção de ninar] |
-| Horaeus, Zona do Silêncio | "Não ouviram? Eu disse que pulei um muro de fogo!" | "Didn't you hear me? I said I jumped a wall of fire!" | [fogo estalando, e de repente nada] |
+| Horaeus, Zona do Silêncio | "Não ouviram? Eu disse que pulei um muro de fogo!" | "You guys didn't hear me? I said I jumped over a wall of fire!" | [fogo estalando, e de repente nada] |
 
 **Roteiro da cena de cada um (quem quer o quê, GW-43):**
 

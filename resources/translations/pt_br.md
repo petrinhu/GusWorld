@@ -100,7 +100,7 @@ Desativa screen shake, motion blur e parallax. Reduz desconforto em jogadores se
 Legendas
 
 ## A11Y_CLOSED_CAPTIONS
-Closed captions (descrição de áudio)
+[CC]
 
 ## A11Y_SUBTITLE_SIZE
 Tamanho da legenda
@@ -343,7 +343,7 @@ Hardcore
 Algo mais sombrio aguarda além do Difícil. Vença-o pra desbloquear.
 
 ## SAVE_DIFFICULTY_HARDCORE_DESC_UNLOCKED
-Apenas para os mais valorosos, que arriscam tudo numa vida só. NÃO TEM SAVE AQUI. Jogue por sua conta e risco.
+Apenas para os mais valorosos, que arriscam tudo numa vida só. AQUI NÃO DÁ PRA VOLTAR ATRÁS. Jogue por sua conta e risco.
 
 ## SAVE_DIFFICULTY_HARDCORE_BADGE_LOCKED
 [BLOQUEADO]
@@ -560,13 +560,13 @@ O desenho ali não fecha. Tem um padrão, eu sei que tem.
 Se eu contasse, estragava a graça. Olhe direito, moço.
 
 ## DIALOGUE_NPC_INTRO_N2B_PRAGMATICO
-Perigo tem em toda esquina. Segue reto que o resto se mostra.
+Perigo tem em toda esquina. Siga reto que o resto se mostra.
 
 ## DIALOGUE_NPC_INTRO_N2C_SECO
-Também não sou de conversa fiada. Vai.
+Também não sou de conversa fiada. Vá.
 
 ## DIALOGUE_NPC_INTRO_N3_RECONVERGE
-Vai andando. Essa praça já viu gente demais sair, e não voltar do jeito que foi.
+Vá andando. Essa praça já viu gente demais sair, e não voltar do jeito que foi.
 
 ---
 

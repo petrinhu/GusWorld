@@ -14,6 +14,17 @@
 
 GusWorld usa calendário solar de **12 meses, 30-31 dias**, herdado intacto da Era 2. Estações, que mudam nos equinócios e solstícios: primavera (do equinócio de setembro ao solstício de dezembro), verão (do solstício de dezembro ao equinócio de março), outono (do equinócio de 21 de março ao solstício de 22 de junho), inverno (do solstício de junho ao equinócio de setembro). Hemisfério sul (importa pra clima das festividades).
 
+### Nomes antigos dos meses
+
+O Gus escreve o mês comum, e as festas da cidade usam o nome antigo do mês (decisão do líder de 01/01/2027, 21:58, "Os dois"). Quatro meses têm nome antigo:
+
+- **Março:** mês do Tomo.
+- **Junho:** mês das Sementes.
+- **Agosto:** mês Calado.
+- **Setembro:** mês do Compilador.
+
+Os outros oito meses não têm nome antigo.
+
 ### Festividades canônicas (5 maiores)
 
 | Festividade | Data | Origem | Quem celebra | Tom |

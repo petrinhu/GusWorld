@@ -165,7 +165,7 @@ Não é cutscene linear. É **escolha interativa**. Patch-Zero oferece propostas
 
 - **Primeiro momento do arco Jaci:** a proposta é à Jaci, não ao Gus: "eu paro o surto se você me deixar passar pelo vilarejo." Ela recusa horrorizada (`arco-principal.md`, Arco Jaci).
 - **Segundo momento do arco Jaci, a provocação ao Gus** (decisão do líder de 25/12/2026): "você é igual a ele, gus. ambos otimizam. apenas em direções opostas."
-- Aceitar (afirmar similaridade): custa outra coisa, ainda a definir; a Knowledge nunca cai (decisão do líder de 25/12/2026).
+- Aceitar (afirmar similaridade): custa metade da bateria do Tavus-Drive, na hora, e recarrega no descanso (resposta do líder de 01/01/2027, 22:03); a Knowledge nunca cai (decisão do líder de 25/12/2026).
 - Recusar (defender diferença): combate; bônus filosófico no diálogo final com Sterling.
 - Silenciar (não responder): Patch-Zero anota; ressurge entry sussurrante no Diário depois.
 
