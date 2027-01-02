@@ -121,9 +121,28 @@ Segue o padrão de "documento descobrível" já usado em `docs/narrative/in-worl
 | Função de plot | Confirma o sumiço como deliberado/consciente (não acidente, não sequestro banal), sem entregar quem ou o quê |
 | Função emocional | Ecoa a voz do Brunus já estabelecida (o jogador que já leu falas dele, se houver, reconhece o tom; quem não leu, sente a economia de palavras como característica, não como falha de escrita) |
 
+### Texto do recado (versão A, aprovada em 02/01/2027, 03:57)
+
+O recado é um papel que embrulha o vidro com o nome "Gus", escrito por dentro. Só o Gus o lê.
+
+```text
+Gus,
+seu reagente tá no vidro. Deixe parado até amanhã, e só abra com a sua mãe do lado.
+Vou passar um tempo longe. Explicar ia pedir três folhas, e eu só tenho esta.
+Se alguém falar da força antiga perto de você, não pergunte nada. Escute, e depois vá pra casa.
+A planta da janela bebe dia sim, dia não. Hoje eu já dei.
+Brunus
+```
+
+**Se o jogador examinar a margem do papel:** "Na margem tem uma conta, feita com a folha virada. Ele fez três vezes. Deu diferente nas três."
+
+**Se o jogador examinar o vaso da janela:** "A terra ainda está molhada."
+
+**Depois de ler (aprovado, sem fala):** (O Gus lê, vira a folha e lê de novo. Encosta o dedo na terra do vaso. Dobra o papel e põe no bolso.)
+
 ### [A BRAINSTORMAR]
 
-Conteúdo exato do recado (texto final é redação, cabe ao `narrative-writer` em handoff futuro). Suporte físico exato. Se há puzzle leve pra encontrar o recado ou se ele está à vista.
+Se há puzzle leve pra encontrar o recado ou se ele está à vista.
 
 ---
 

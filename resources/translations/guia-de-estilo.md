@@ -89,7 +89,7 @@ Trocas que aparecem muito na revisão:
 
 - **Grafia americana em todo texto:** color, gray, center, realize.
 - **Sotaque é traço de personagem**, anotado na ficha ou no guia de voz dele, como o `thee/thy/thou` do Bento nos momentos solenes (`vozes-party.md`), ou vem do lugar onde o morador vive. Fora da fala de personagem, nenhum sotaque.
-- **Data sempre com o mês escrito**, nunca só números: Dec 23, 2026.
+- **Data sempre com o mês escrito**, nunca só números: Dec 23, 2026. Exceção registrada na área cifrada.
 
 **Aprovadas com o guia (23/12/2026):**
 

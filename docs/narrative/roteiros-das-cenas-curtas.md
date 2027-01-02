@@ -2,8 +2,8 @@
 
 > **Arquivo aberto.** Cada roteiro é uma batida de cena: quem está, o que cada um quer, o que atrapalha, e como a cena termina. As falas estão no bloco Falas de cada cena.
 > **Dono:** o líder, que aprova; a redação é do agente de documentação.
-> **Última revisão:** 2027-01-01.
-> **Versão:** 5. Dezesseis roteiros abertos, e as páginas a, b e c (Diário, perguntas e caderno), aprovadas em 01/01/2027, 21:45, com os textos em 21:52; o roteiro 16 (o pão dividido), em 21:58. Os roteiros 1 a 4 têm falas aprovadas em 01/01/2027 (entre 18:26 e 18:48); os roteiros 5 a 15 têm falas aprovadas em 01/01/2027, entre 19:48 e 19:59.
+> **Última revisão:** 2027-01-02.
+> **Versão:** 6. Dezoito roteiros abertos, com a oficina do Dante (17) e a prova da escola do Ato 1 (18), aprovados em 01/01/2027, 22:21 a 22:26. Os detalhes cifrados estão em `docs/_secret/roteiros-das-cenas-curtas.md`. Os roteiros 1 a 16 e as páginas a, b e c (Diário, perguntas e caderno), aprovadas em 01/01/2027, 21:45, com os textos em 21:52; o roteiro 16 (o pão dividido), em 21:58. Os roteiros 1 a 4 têm falas aprovadas em 01/01/2027 (entre 18:26 e 18:48); os roteiros 5 a 15 têm falas aprovadas em 01/01/2027, entre 19:48 e 19:59.
 > **Falas:** dos roteiros 1 a 4, aprovadas pelo líder em 01/01/2027, no bloco Falas de cada cena. Dos roteiros 5 a 15, aprovadas pelo líder em 01/01/2027, entre 19:48 e 19:59, no mesmo bloco. Quando há gesto que o sprite não anima, ele entra entre parênteses, como no teatro (GW-44).
 
 ---
@@ -1088,3 +1088,85 @@ Conteúdo escondido (detalhe na área cifrada).
 - **Fala:** nenhuma.
 - **Gesto:** (O Gus parte o pão. Olha as duas metades e dá a maior ao Dante. O Dante olha o pão, depois o Gus. Come devagar.) Ninguém comenta.
 - **Fica sem dizer:** o motivo do gesto.
+
+## 17. A oficina do Dante (Ato 1)
+
+**Status:** chegada, limite de enigmas e falas aprovados em 01/01/2027, entre 22:21 e 22:24 ("Vai com o Dante", "Exceção: fica com 4", "Aprovo assim"). O enigma está na área cifrada.
+**Trava do enigma (GW-38):** qualquer solução em que o jogo aponte a resposta contradiz esta decisão. O enigma e a solução estão na área cifrada (`docs/_secret/roteiros-das-cenas-curtas.md`, seção e).
+
+- **Onde e quando:** oficina do Dante, uma das três tardes do Ato 1 (CJ1.06a e CJ1.06b). O Gus vai com o Dante na saída da escola. A cena começa e termina na oficina, e a Periferia segue fechada.
+- **Quem está:** o Dante e o Gus.
+- **Dante quer** terminar o rádio e ver se o colega presta atenção. **Esconde** que está medindo o outro.
+- **Gus quer** ver um rádio por dentro.
+- **Atrapalha:** o Dante não explica nada.
+- **Muda:** no começo o Gus está em pé na porta. No fim ele tem um banco.
+- **Batidas:**
+  1. O Gus para na porta. O Dante não levanta a cabeça. Intenção: distância.
+  2. O Dante empurra um banco com o pé e volta ao rádio. Intenção: deixa ficar, sem convidar.
+  3. Ele tira peças do rádio, uma por vez, e põe no pano. Detalhe na área cifrada.
+  4. Ele estende a mão aberta, sem olhar. Começa o enigma.
+  5. O rádio toca. Ele abaixa o volume. Deu certo, sem festa.
+  6. O Gus vai embora. O banco fica onde estava. Tem lugar para voltar.
+- **Enigma:** o quebra-cabeça do rádio. Peças, marcas, ordem e solução: detalhe na área cifrada.
+- **Fica sem dizer:** o motivo do Dante para medir o colega.
+- **Exceção de enigmas:** a Periferia fica com 4 enigmas, e não 3, por esta cena (decisão de 01/01/2027, 22:21). Registrada em `docs/design/orcamento-de-conteudo.md` (seção 8) e em `docs/narrative/environments/06-periferia.md`.
+
+### Falas
+
+Aprovadas em 01/01/2027, 22:24 ("Aprovo assim"). Gesto entre parênteses (GW-44).
+
+(A porta está aberta. O Dante está curvado sobre um rádio, com os óculos de solda na testa.)
+
+Gus (na porta): "Dá pra ver daqui?"
+
+Dante (empurra um banco com o pé, sem levantar a cabeça): "Sente aí."
+
+(Ele tira três peças do rádio e põe no pano.)
+
+Dante (estende a mão aberta, sem olhar): "Vá passando."
+
+*No primeiro erro.* (Ele devolve as peças ao pano e estende a mão.)
+
+*No segundo erro, uma vez só.* Dante: "De novo."
+
+*Se ele sair antes de terminar.* Dante: "Deixe aí. Não tem pressa."
+
+(O rádio toca. Ele abaixa o volume até quase sumir.)
+
+Dante: "Pegou."
+
+Gus: "Posso ficar com a trincada?"
+
+Dante (olha a antena, depois o Gus): "Pode. Não serve mais."
+
+(O Gus sai. O Dante não puxa o banco de volta.)
+
+## 18. A prova da escola (Ato 1)
+
+**Status:** falas da prova e regra de errar aprovadas em 01/01/2027, 22:26 ("Aprovo assim", "Outra prova, outro dia"). O enunciado e a resposta estão na área cifrada.
+**Trava do enigma (GW-38):** qualquer solução em que o jogo aponte a resposta contradiz esta decisão. O enunciado, a resposta e a prova do Ato 3 estão na área cifrada (`docs/_secret/roteiros-das-cenas-curtas.md`, seção f).
+
+- **Onde e quando:** escola da sala 213, no Ato 1, em dia de aula (CJ1.06c). É a prova do Ato 1.
+- **Quem está:** a professora, o Gus e a turma.
+- **Regra de errar:** errar não tranca nada. Quem erra faz a prova gêmea, com outra resposta, em outro dia.
+- **Enunciado e resposta:** detalhe na área cifrada.
+
+### Falas
+
+Aprovadas em 01/01/2027, 22:26 ("Aprovo assim"). Gesto entre parênteses (GW-44).
+
+Professora (distribui as folhas): "Gente, guardem tudo, vai. Só caneta na mesa."
+
+(O jogador faz a prova. O Gus põe a folha na mesa dela. Os outros ainda escrevem.)
+
+Professora (olha o relógio, depois ele): "Já, Vance?"
+
+Gus: "Posso ler até bater o sinal?"
+
+Professora: "Pode. Mas leia quietinho, tá?"
+
+*Se errou.* Professora (põe a folha na carteira): "Quinta tem outra. Se quiser, faça."
+
+*Se acertou.* (Ela põe a folha na carteira e segue para a próxima.)
+
+Quem erra, na prova gêmea: "Outra prova, outro dia" (regra, aprovada em 01/01/2027, 22:26). A prova gêmea tem outro enunciado, e não aparece neste arquivo.

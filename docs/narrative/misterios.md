@@ -86,10 +86,10 @@ Cada mistério do jogo, com o lugar onde nasce e o lugar onde se responde, para 
 | ID | Mistério | Onde nasce | Pistas no caminho | Onde se responde | Escolha do jogador | Estado |
 |---|---|---|---|---|---|---|
 | MI-15 | A primeira entrada que o Patch-Zero põe no Diário | CJX.01 | as entradas seguintes | quando o Patch-Zero ganha nome; esse momento não tem nó no texto lido | V-ORDEM | falta momento |
-| MI-16 | A entrada do Diário que é do Dante | CJX.03 | nenhuma | o texto está escrito, versão A (01/01/2027, 21:52), em `roteiros-das-cenas-curtas.md` (a); falta a versão em inglês | não | texto aprovado (PT); inglês pendente |
+| MI-16 | A entrada do Diário que é do Dante | CJX.03 | nenhuma | texto completo, detalhe na área cifrada | não | fechado |
 | MI-17 | A letra copiada | CJX.03 | o alarme do Dante (CJX.02) | na revelação da traição (CJ3.01) | não | fechado |
 | MI-18 | Quem é o traidor | CJX.02 | a letra copiada (CJX.03) | CJ3.01 | não | fechado |
-| MI-19 | Quem visitou a casa dos Vance sem causar dano | CJX.04, numa noite do Ato 2, sem data, com três suspeitos (F131; `arco-principal.md:223`) | os três suspeitos: o Brunus e outros dois, que ganham nome numa proposta (22:07) | foi o Brunus (22:07), e a resposta chega no Ato 3 (CJX.08), sem data; envolve o Gus | não | falta momento |
+| MI-19 | Quem visitou a casa dos Vance sem causar dano | CJX.04, numa noite do Ato 2, sem data (F131; `arco-principal.md:223`) | detalhe na área cifrada | detalhe na área cifrada; envolve o Gus | não | falta momento |
 | MI-20 | O que é "deprecar" | um documento do caminho normal faz o jogador reler a palavra (CJX.08) | a lista completa no nível Ouro | CJX.08, momento sem data | V-KNOW | falta momento |
 | MI-21 | As três leituras da morte do pai do Dante: a oficial, o engano de remédio e a suspeita da empresa | arco do Dante (CJ2.DAN; F144) | três peças, a terceira só no Ouro | ficam em parte abertas de propósito; as três peças não têm lugar | V-DANTE, V-KNOW | falta momento |
 

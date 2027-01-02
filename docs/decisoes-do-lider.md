@@ -7072,10 +7072,32 @@ Entre aspas, as respostas, verbatim, com a hora. As respostas da área cifrada a
 - **22:03, Mateus, conserto (M40):** "Só esse assunto (Recomendado)" (o Gus sempre fala da mensagem no cabo; não faltam versões). Aplicado em `docs/narrative/falas-dos-conjuntos.md`, em "Em aberto".
 - **22:03, tarde na oficina do Dante, Ato 1 (CJ-AB30):** "Um conserto calado (Recomendado)" (o Dante arruma um rádio, o Gus passa as peças na ordem certa, que o jogador descobre sozinho; quase sem fala; pede um quebra-cabeça). Aplicado em `docs/narrative/caminho-do-jogador.md`, CJ-AB30. O quebra-cabeça e as falas seguem sem aprovação e sem texto escrito; a solução não vai para arquivo aberto.
 - **22:13, inglês dos conjuntos, nomes e Mercado:** "Aprovo tudo (Recomendado)" ("Dome" para a Cúpula; "Mirage Sector"; "Good root.", "Good frequency." e "May the gear guide you."; Mercado com sotaque de Nova York). Aplicado em `docs/narrative/guia-dialogos.md` §13.5.
-- **22:13, inglês dos conjuntos, Gus, 14 falas (5, 6, 8, 10, 12, 14, 20, 22, 26, 29, 31, 35, 38 e 40):** "Aprovo as 14 (Recomendado)". Aprovado; ainda não aplicado, porque as falas em inglês entram depois, todas juntas.
-- **22:13, inglês dos conjuntos, ecos e bancada, outros personagens:** "Aprovo as doze (Recomendado)". Aprovado; ainda não aplicado (mesmo motivo).
-- **22:13, inglês dos conjuntos, receitas e "pipe":** "Aprovo as 24 (Recomendado)". Aprovado; ainda não aplicado (mesmo motivo). Falas 1 a 50 completas.
-- **22:15, inglês dos conjuntos, Gus nas conversas (sete falas: 1.2, 1.4, 2.3, 2.6, 20.3, 20.5 e 21.7):** "Aprovo as sete (Recomendado)". Aprovado; ainda não aplicado (mesmo motivo).
-- **22:15, inglês dos conjuntos, moradores M1 a M12 (Doralice, Vanda, Seu Bertoldo):** "Aprovo as doze (Recomendado)". Aprovado; ainda não aplicado (mesmo motivo).
-- **22:15, inglês dos conjuntos, moradores M13 a M24 (Hosvaldo, Vespa, Inês):** "Aprovo as doze (Recomendado)". Aprovado; ainda não aplicado (mesmo motivo).
-- **22:15, inglês dos conjuntos, moradores M25 a M32 (Florín, Filomena):** "Aprovo as oito (Recomendado)". Aprovado; ainda não aplicado (mesmo motivo).
+- **22:13, inglês dos conjuntos, Gus, 14 falas (5, 6, 8, 10, 12, 14, 20, 22, 26, 29, 31, 35, 38 e 40):** "Aprovo as 14 (Recomendado)". Aplicado em `docs/narrative/falas-dos-conjuntos.md`, ao lado de cada fala.
+- **22:13, inglês dos conjuntos, ecos e bancada, outros personagens:** "Aprovo as doze (Recomendado)". Aplicado em `docs/narrative/falas-dos-conjuntos.md`, ao lado de cada fala.
+- **22:13, inglês dos conjuntos, receitas e "pipe":** "Aprovo as 24 (Recomendado)". Aplicado em `docs/narrative/falas-dos-conjuntos.md`, ao lado de cada fala. Falas 1 a 50 completas.
+- **22:15, inglês dos conjuntos, Gus nas conversas (sete falas: 1.2, 1.4, 2.3, 2.6, 20.3, 20.5 e 21.7):** "Aprovo as sete (Recomendado)". Aplicado em `docs/narrative/falas-dos-conjuntos.md`, ao lado de cada fala.
+- **22:15, inglês dos conjuntos, moradores M1 a M12 (Doralice, Vanda, Seu Bertoldo):** "Aprovo as doze (Recomendado)". Aplicado em `docs/narrative/falas-dos-conjuntos.md`, ao lado de cada fala.
+- **22:15, inglês dos conjuntos, moradores M13 a M24 (Hosvaldo, Vespa, Inês):** "Aprovo as doze (Recomendado)". Aplicado em `docs/narrative/falas-dos-conjuntos.md`, ao lado de cada fala.
+- **22:15, inglês dos conjuntos, moradores M25 a M32 (Florín, Filomena):** "Aprovo as oito (Recomendado)". Aplicado em `docs/narrative/falas-dos-conjuntos.md`, ao lado de cada fala.
+
+## 2027-01-01 22:17 a 2027-01-02 03:57, inglês, oficina, escola, recado e respostas cifradas
+
+- **22:17, inglês dos conjuntos, M33 a M41 (Hilário, Mateus):** "Aprovo as nove (Recomendado)". Aplicado em `docs/narrative/falas-dos-conjuntos.md`, ao lado de cada fala.
+- **22:17, inglês dos conjuntos, M42 a M53 (Inácia, Penha, Donato):** "Aprovo as doze (Recomendado)". Aplicado em `docs/narrative/falas-dos-conjuntos.md`, ao lado de cada fala.
+- **22:17, inglês dos conjuntos, M54 a M61 (Joaquim, Mara):** "Aprovo, com \"honey\" (Recomendado)". A Mara diz "honey" no lugar de "baby" em M58 e M61. Aplicado em `docs/narrative/falas-dos-conjuntos.md`.
+- **22:17, demais traduções para o inglês, parte aberta (conjuntos de M62 em diante e conversas):** "Estou aprovando dele as traduções recomendadas. Pode aprovar todas as outras." Aplicado em `docs/narrative/falas-dos-conjuntos.md`.
+- **22:17, respostas da área cifrada** (uma resposta sobre o inglês da parte cifrada). Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`.
+- **22:21, oficina do Dante, chegada:** "Vai com o Dante (Recomendado)". Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md`, 17, e em `docs/narrative/caminho-do-jogador.md`, CJ1.06b.
+- **22:21, oficina do Dante, limite de enigmas:** "Exceção: fica com 4 (Recomendado)". Aplicado em `docs/design/orcamento-de-conteudo.md`, seção 8, e em `docs/narrative/environments/06-periferia.md`.
+- **22:21, respostas da área cifrada** (duas respostas).
+- **22:24, falas da oficina do Dante:** "Aprovo assim (Recomendado)". Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md`, 17.
+- **22:24, respostas da área cifrada** (três respostas). Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, e e f.
+- **22:26, escola, quem erra:** "Outra prova, outro dia (Recomendado)". Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md`, 18.
+- **22:26, falas da prova do Ato 1:** "Aprovo assim (Recomendado)". Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md`, 18.
+- **22:26, respostas da área cifrada** (duas respostas). Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, f.
+- **22:27, respostas da área cifrada** (três respostas). Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, g.
+- **22:27, regra do adulto na cozinha:** "Aviso na página (Recomendado)", com o aviso "Fogão, forno e faca: só com um adulto." no alto de cada receita com fogo ou faca. Aplicado em `docs/design/mecanicas/comidas-ingredientes-craft.md`, §5.5.1g, e em `docs/narrative/diary/entries-docs-descobriveis.md`, DD-019.
+- **22:32, reescrita do histórico do ramo onda-8 autorizada.** Resposta da área cifrada. Não executada nesta rodada de documentos; o ramo principal não é tocado.
+- **03:57, recado do Brunus, texto:** "Versão A (Recomendado)", com a margem e o vaso. Aplicado em `docs/design/gus-abertura.md`, §4, e em `docs/narrative/caminho-do-jogador.md`, CJ1.04.
+- **03:57, recado do Brunus, gesto depois de ler:** "Sem fala (Recomendado)". Aplicado nos mesmos dois arquivos.
+- **03:57, respostas da área cifrada** (duas respostas). Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, h.

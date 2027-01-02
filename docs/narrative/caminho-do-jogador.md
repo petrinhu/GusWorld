@@ -84,6 +84,21 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 - **Próximos:** CJ1.05.
 - **Ref:** `docs/design/gus-abertura.md` § "5. Beat 4: O gancho velado".
 
+- **Recado do Brunus (versão A, aprovada em 02/01/2027, 03:57):** o texto está em `docs/design/gus-abertura.md` §4, com a margem, o vaso e o gesto do Gus depois de ler (sem fala).
+
+```text
+Gus,
+seu reagente tá no vidro. Deixe parado até amanhã, e só abra com a sua mãe do lado.
+Vou passar um tempo longe. Explicar ia pedir três folhas, e eu só tenho esta.
+Se alguém falar da força antiga perto de você, não pergunte nada. Escute, e depois vá pra casa.
+A planta da janela bebe dia sim, dia não. Hoje eu já dei.
+Brunus
+```
+
+- **Se examinar a margem:** "Na margem tem uma conta, feita com a folha virada. Ele fez três vezes. Deu diferente nas três."
+- **Se examinar o vaso:** "A terra ainda está molhada."
+- **Depois de ler:** (O Gus lê, vira a folha e lê de novo. Encosta o dedo na terra do vaso. Dobra o papel e põe no bolso.)
+
 #### CJ1.05 Fecho da abertura
 
 - **Entrada:** CJ1.04.
@@ -106,6 +121,27 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 - **Roteiro:** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 8.
 - **Próximos:** CJ1.07.
 - **Ref:** `docs/design/gus-abertura.md` § "13.3. Espinha da missão (8 passos)" (passos 1 a 5) e §13.4; `docs/narrative/dialogos/chiado-e-fala-do-faraday.md` §1.
+
+#### CJ1.06a A escola (Ato 1)
+
+- **Entrada:** depois de CJ1.05, em dia de aula, até CJ2.00.
+- **Acontece:** aula curta. Na saída, o jogador escolhe uma das três tardes: a oficina do Dante (CJ1.06b), o xadrez na praça ou a missão do bairro.
+- **Próximos:** a tarde escolhida, e depois CJ2.00.
+- **Ref:** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiros 17 e 18; CJ-AB30.
+
+#### CJ1.06b A tarde na oficina (Ato 1)
+
+- **Entrada:** a tarde escolhida em CJ1.06a.
+- **Acontece:** o Dante arruma um rádio, e o Gus passa as peças na ordem certa, que o jogador descobre sozinho. Quase sem fala. O Gus vai com o Dante na saída da escola, e a cena começa e termina na oficina. O enigma está na área cifrada.
+- **Próximos:** volta ao nó em curso.
+- **Ref:** roteiro 17 de `docs/narrative/roteiros-das-cenas-curtas.md`; exceção de enigmas da Periferia, com 4 (`docs/design/orcamento-de-conteudo.md`, seção 8).
+
+#### CJ1.06c A Provinha (Ato 1)
+
+- **Entrada:** depois da primeira tarde.
+- **Acontece:** a prova do Ato 1. O enunciado e a resposta estão na área cifrada. Errar não tranca nada: a prova gêmea vem noutro dia.
+- **Próximos:** volta ao nó em curso.
+- **Ref:** roteiro 18 de `docs/narrative/roteiros-das-cenas-curtas.md`.
 
 #### CJ1.07 Dutos Infernais: a fonte
 
@@ -146,6 +182,13 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 - **Roteiro (reencontro com o Faraday):** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 12.
 - **Próximos:** CJ2.HUB.
 - **Ref:** `docs/design/mecanicas/radio-padre-landell.md` § "3. Gate: obrigatório, abre o Ato 2" e § "7. O primeiro contato"; entradas de 25/12/2026 17:53 e 19:27.
+
+#### CJ2.00b A escola fechada (Ato 2)
+
+- **Entrada:** depois de CJ2.00a.
+- **Acontece:** o prédio vazio e escuro, só visita. Sem fala e sem enigma. Detalhe na área cifrada.
+- **Próximos:** volta ao nó em curso.
+- **Ref:** `docs/_secret/roteiros-das-cenas-curtas.md`, seção f.
 
 #### CJ2.HUB Ordem livre dos seis slots
 
@@ -241,7 +284,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 #### CJX.04 Visita à casa dos Vance
 
 - **Entrada:** uma noite no Ato 2; momento sem dado.
-- **Acontece:** a casa recebe uma visita sem dano, e o jogo dá três suspeitos; a resposta chega no Ato 3 (CJX.08).
+- **Acontece:** a casa recebe uma visita sem dano. Detalhe na área cifrada.
 - **Próximos:** volta ao nó em curso.
 - **Ref:** `docs/narrative/arco-principal.md` § "Fios que atravessam o Ato 2".
 
@@ -395,6 +438,13 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 - **Variáveis:** V-ALMAGRE.
 - **Próximos:** CJ3.06.
 - **Ref:** `docs/narrative/deep/characters/dante-grid.md` § "6. Arco narrativo crítico"; entradas de 25/12/2026 01:01 e 05:56.
+
+#### CJ3.05a A volta às aulas (Ato 3)
+
+- **Entrada:** depois de CJ3.01a, ou de CJ3.05 se o Gus contou ao Almagre; antes de CJ3.06.
+- **Acontece:** as aulas voltam. A prova e a cena da volta estão na área cifrada.
+- **Próximos:** CJ3.06.
+- **Ref:** `docs/_secret/roteiros-das-cenas-curtas.md`, seção f.
 
 #### CJ3.06 Masmorra final
 
@@ -653,8 +703,8 @@ Nada aqui é decisão; cada item espera o líder ou o documento de referência.
 - **CJ-AB27 (respondido em 26/12/2026, 08:55).** A regra de quando o dia do calendário avança: o dia avança com a história, e a duração do ato é o limite (decisão do líder de 26/12/2026, 08:55); o calendário espera a trava de cada ato (entrada de 25/12/2026 17:53). As cenas por data (CJX.10 a CJX.12) seguem essa regra.
 - **CJ-AB28 (respondido em 01/01/2027, 22:03).** O texto do aviso antes da subida sem volta (CJ3.10; entrada de 25/12/2026 17:58) está no próprio CJ3.10.
 - **CJ-AB29 (respondido em parte, em 01/01/2027, 16:30 e 16:56; detalhe na área cifrada).** O lugar e o método da carta 21 estão respondidos. O caminho até a carta não está nas respostas, e segue em aberto, com o líder (`docs/design/roster-analogos/21-helion-tusk.md` § "O clímax: a chegada até a Carta 21").
-- **CJ-AB30.** A escola da sala 213: o Dante ainda estuda, com escola de manhã e oficina à tarde, e a escola é lugar do jogo, com rotina própria (entradas de 25/12/2026 18:08 e 19:15). Ela fica nos Distritos Inferiores, entre a casa do Gus e a do Dante. No Ato 1 há aula, e nas tardes o jogador escolhe uma entre três: a oficina com o Dante, o xadrez na praça ou a missão do bairro. No Ato 2 ela fecha por falta de energia no bairro, em férias fora de hora, e o prédio vazio e escuro se visita. No Ato 3 as aulas voltam. Duas provas viram enigma, uma no Ato 1 e outra na volta às aulas do Ato 3 (decisões do líder de 30/12/2026); o jogo não aponta a resposta delas (GW-38). Os nós da escola e os dois enigmas não estão escritos. No Ato 1 o Dante aparece como colega de escola do Gus, sem arco (decisão do líder de 26/12/2026, entrada das 09:06). A tarde na oficina dele é visita de colega, com distância e sem amizade anterior; a parceria nasce no arco dele, no Ato 2 (CJ2.DAN). **Decisão da tarde na oficina (respondida em 01/01/2027, 22:03, "Um conserto calado (Recomendado)"):** o Dante arruma um rádio, e o Gus passa as peças na ordem certa, que o jogador descobre sozinho. Quase sem fala. O jogo pede um quebra-cabeça. O quebra-cabeça e as falas da oficina ainda não estão aprovados nem escritos aqui, e a solução não vai para este arquivo. Em aberto, aguarda o líder.
-- **CJ-AB31.** O momento da fala em que o jogador ouve o nome da força antiga, Orvela, e que é cortada antes do motivo (decisão do líder de 30/12/2026; `docs/narrative/misterios.md`, MI-06): o momento já está decidido (detalhe na área cifrada); o lugar e o nó seguem em aberto, e as falas não estão escritas. O detalhe é área cifrada. Em aberto, aguarda o líder.
+- **CJ-AB30 (fechado em 01/01/2027, 22:21 a 22:26).** A escola da sala 213: o Dante ainda estuda, com escola de manhã e oficina à tarde, e a escola é lugar do jogo, com rotina própria (entradas de 25/12/2026 18:08 e 19:15). Ela fica nos Distritos Inferiores, entre a casa do Gus e a do Dante. No Ato 1 há aula, e nas tardes o jogador escolhe uma entre três: a oficina com o Dante, o xadrez na praça ou a missão do bairro. No Ato 2 ela fecha por falta de energia no bairro, em férias fora de hora, e o prédio vazio e escuro se visita. No Ato 3 as aulas voltam. Duas provas viram enigma, uma no Ato 1 e outra na volta às aulas do Ato 3 (decisões do líder de 30/12/2026); o jogo não aponta a resposta delas (GW-38). Os nós estão escritos: CJ1.06a, CJ1.06b, CJ1.06c, CJ2.00b e CJ3.05a. Os dois enigmas das provas estão na área cifrada. No Ato 1 o Dante aparece como colega de escola do Gus, sem arco (decisão do líder de 26/12/2026, entrada das 09:06). A tarde na oficina dele é visita de colega, com distância e sem amizade anterior; a parceria nasce no arco dele, no Ato 2 (CJ2.DAN). **Decisão da tarde na oficina (respondida em 01/01/2027, 22:03, "Um conserto calado (Recomendado)"):** o Dante arruma um rádio, e o Gus passa as peças na ordem certa, que o jogador descobre sozinho. Quase sem fala. O jogo pede um quebra-cabeça. O quebra-cabeça e as falas da oficina ainda não estão aprovados nem escritos aqui, e a solução não vai para este arquivo. Em aberto, aguarda o líder.
+- **CJ-AB31.** O momento da fala em que o jogador ouve o nome da força antiga, Orvela, e que é cortada antes do motivo (decisão do líder de 30/12/2026; `docs/narrative/misterios.md`, MI-06): momento e falas decididos, detalhe na área cifrada.
 - **CJ-AB32 (respondido em 01/01/2027; detalhe na área cifrada).** O ponto do Ato 1 em que cai a visita ao tio Yakov, e se ela é obrigatória (CJ1.05a).
 - **CJ-AB33 (respondido em 01/01/2027, 18:03).** A cena em que o Gus instala o adaptador Pythia, um programa do Tavus-Drive, num momento com o Cauã (decisão do líder de 30/12/2026). O ato é o começo do Ato 2, e a cena está no roteiro 6 de `docs/narrative/roteiros-das-cenas-curtas.md`, com ponteiro em CJ2.00a.
 - **CJ-AB34 (respondido em 01/01/2027, 18:04).** O ponto da volta ao reduto do Dante (CJ3.01a): depois da noite do Gus (CJ3.03), na manhã seguinte, e antes da cena do Almagre (CJ3.04). A cena está no roteiro 7 de `docs/narrative/roteiros-das-cenas-curtas.md`.

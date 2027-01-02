@@ -163,6 +163,8 @@ o número (magnitude, se dispensa 1 ou os 2 efeitos de uma vez) dentro deste tet
 
 #### 5.5.1g As nove comidas novas: onde cada efeito encosta e o que falta
 
+> **Fogão, forno e faca: só com um adulto.** Aviso no alto de cada receita com fogo ou faca, que são as oito receitas da mãe (linhas 13 a 20): Cuscuz de milho, Batata assada com ervas, Sopa de três raízes doces, Refresco de hortelã com limão, Mingau doce, Patê de atum com cenoura, Salada de frutas e Salada de maçã com passas. Regra aprovada pelo líder em 01/01/2027, 22:27, com o texto do aviso "Fogão, forno e faca: só com um adulto." na página da receita.
+
 O líder escolheu as nove uma a uma e aprovou os efeitos em 30/12/2026: "Valem as quatro
 (Recomendado)" para as do vilarejo (linhas 13 a 16), "Valem as quatro (Recomendado)" para as da
 merenda (linhas 17 a 20) e "O barulho atrai os guardas (Recomendado)" para a pipoca. A receita de
@@ -299,6 +301,8 @@ falam. Onde não é evidente, o papel fica **EM ABERTO**, não distribuído por 
   lata** (Pizza de atum e patê de atum com cenoura, é a proteína que dá identidade aos dois pratos,
   não algo polvilhado por cima) e **Camarões sem casca** (Espaguete com camarão: é a proteína do
   prato, que dá o nome a ele; papel dado pela receita ditada em 2026-12-30).
+
+> **Fogão, forno e faca: só com um adulto.**
 
 **Patê de atum com cenoura, receita (líder, 01/01/2027, 21:46, verbatim: "5 colheres (Recomendado)"):** 5 colheres de cenoura ralada. O atum é escorrido, e a cenoura é ralada pelo Gus, com a mãe testando (falas de `docs/narrative/falas-dos-conjuntos.md`, conjunto 3, falas 34 a 36).
 - **Temperar** (não cria prato, melhora um que já existe): **Orégano** e **Páprica**. Nenhuma das

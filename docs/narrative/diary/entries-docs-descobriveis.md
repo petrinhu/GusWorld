@@ -180,6 +180,8 @@ Tom autoral por origem:
 
 ### DD-019: Caderneta de saudações de Gargi Vance (lista de receitas + bilhetes do Pyotor)
 
+> **Fogão, forno e faca: só com um adulto.** Aviso no alto de cada receita da caderneta que usa fogo ou faca (regra de 01/01/2027, 22:27).
+
 **STATUS:** APROVADA (2026-05-16): viralizada como DD-019 canônico em [[in-world-docs]] §Documento 19. Plant agora GRAVADO.
 
 - **Tipo:** caderneta de cozinha barata, capa de oleado florido, ~50 páginas; receitas escritas à mão. Entre páginas, 4 bilhetes dobrados do Pyotor (cartas raras canônicas do pai itinerante).
