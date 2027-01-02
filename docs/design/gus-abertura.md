@@ -104,7 +104,7 @@ Resolver por lógica, não por pânico (Pillar 4 intacto mesmo em cena de tensã
 
 ### Conteúdo estrutural
 
-- **Espaço:** botica-laboratório do Brunus (cf. `brunus-vetorial.md` § "Ofício e axiologia": "tem uma botica-laboratório como base"). **Nota de continuidade:** este local ainda não está canonizado em `PLACES.md`; ao aprovar este esqueleto, adicionar entrada correspondente.
+- **Espaço:** botica-laboratório do Brunus (cf. `brunus-vetorial.md` § "Ofício e axiologia": "tem uma botica-laboratório como base"). **Nota de continuidade:** o local está cadastrado em `PLACES.md` como "Botica do Brunus", no Núcleo (aprovado em 02/01/2027, 04:27).
 - **Gameplay sugerido:** reutilizar o verbo scan (`gdd.md` §6.1) recém-ensinado no beat 1, agora aplicado a um cenário real com stakes. Diegeticamente elegante: o jogador já sabe scanear, e o jogo pede que ele use a ferramenta pra achar o recado escondido ou parcialmente oculto, em vez de simplesmente andar até um objeto brilhante.
 - **O que a investigação revela:** sinais de partida apressada mas não de violência explícita (evitar dark gratuito sem propósito, cf. anti-pattern do canon), e o **recado pessoal** deixado pelo Brunus para o Gus especificamente (não um bilhete genérico; endereçado).
 - **Reforço de caracterização:** a cena pode reaproveitar o objeto plantado no beat 1 (o frasco/reagente/bilhete antigo do Brunus visto no quarto do Gus) como o gatilho que faz o Gus pensar em ir à botica primeiro, antes de qualquer outra hipótese. Amarra os três primeiros beats num fio de causa e efeito único, sem exposição.
@@ -134,9 +134,24 @@ A planta da janela bebe dia sim, dia não. Hoje eu já dei.
 Brunus
 ```
 
+*EN:*
+
+```text
+Gus,
+Your reagent's in the jar. Let it sit till tomorrow, and only open it with your mom right there.
+I'm going to be away for a while. Explaining would take three sheets, and this is the only one I've got.
+If anybody brings up the old force around you, don't ask about it. Listen, and then go home.
+The plant in the window drinks every other day. I already watered it today.
+Brunus
+```
+
 **Se o jogador examinar a margem do papel:** "Na margem tem uma conta, feita com a folha virada. Ele fez três vezes. Deu diferente nas três."
 
+*EN:* "There's some math in the margin, done with the sheet turned sideways. He did it three times. It came out different all three."
+
 **Se o jogador examinar o vaso da janela:** "A terra ainda está molhada."
+
+*EN:* "The soil's still wet."
 
 **Depois de ler (aprovado, sem fala):** (O Gus lê, vira a folha e lê de novo. Encosta o dedo na terra do vaso. Dobra o papel e põe no bolso.)
 
@@ -274,7 +289,7 @@ O documento `arco-principal.md` (canônico, Revisão 1) já contém um rascunho 
 5. **RESOLVIDO (01/09/2026):** mecanismo de descoberta do sumiço = opção **C** (decisão do líder, ver §3).
 6. Se há ou não beat de despedida com a Gargi no beat 5, e seu conteúdo exato.
 7. Suporte físico do recado (papel vs outro meio) e se há puzzle leve para encontrá-lo.
-8. Local canônico da botica-laboratório do Brunus em `PLACES.md` (ainda não cadastrado).
+8. Local canônico da botica-laboratório do Brunus em `PLACES.md`: cadastrado em 02/01/2027, 04:27, como "Botica do Brunus", no Núcleo.
 9. Ponto exato de payoff das entradas ABERTURA-1 e ABERTURA-3 do foreshadowing tracker (§5) em `arco-principal.md`; o da ABERTURA-2 está decidido (§5; decisões do líder de 23/12/2026).
 10. Sincronização formal de `arco-principal.md` §Ato 1 Setup com este esqueleto (§10).
 
@@ -326,7 +341,7 @@ O aparato dos Dutos é a **máquina de passagens**, não a fonte da interferênc
 ### 13.4. A catadora: **Doralice** (NPC novo, trágico-simpático)
 
 - **Nome:** **Doralice** (sobrenome opcional, não fixado; NPC humilde, de nome único; nomear depois se necessário).
-- **Perfil:** uma **avó catadora** dos Ferrovelhos que cata sucata pra **sustentar os netos**; o papel dela no mistério é área cifrada, `docs/_secret/investigacao-da-abertura-solucao.md`.
+- **Perfil:** **Avó catadora dos Distritos Inferiores**, com o monte dela no Pátio de Sucata. Cata peça nos Ferrovelhos pra **sustentar os netos**; o papel dela no mistério é área cifrada, `docs/_secret/investigacao-da-abertura-solucao.md`.
 - **Função:** humaniza o custo do mistério (não é vilã — é gente comum ganhando a vida, coerente com a axiologia canônica) e eleva o peso (uma família depende dela); é o espelho que revela a **empatia** do Gus (11 anos, analítico mas gentil — não humilha a coitada, resolve o problema). Subverte a expectativa de "catador = homem velho".
 - **Custo:** BARATO — 1 NPC + diálogo. Sem arco de vilão, sem sistema de confronto.
 - **Registro:** cadastrada em `CHARS.md` (NPCs).

@@ -7109,3 +7109,23 @@ Entre aspas, as respostas, verbatim, com a hora. As respostas da área cifrada a
 - **04:24, trégua do Patch-Zero (lugar):** resposta da área cifrada. Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, j, e em `TODO.md`, D115.
 - **04:24, doutor do aparelho (fala, porta e gesto):** resposta da área cifrada. Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, k; e em `docs/narrative/misterios.md`, MI-59.
 - **04:24, correções de datas e de referências:** a visita à casa (seção h) passa a 02/01/2027, 03:57; a exceção de enigmas da Periferia passa a ser citada em `docs/design/orcamento-de-conteudo.md`, §9, item 20, em `docs/narrative/caminho-do-jogador.md` e neste arquivo. Sem nova decisão do líder.
+
+## 2027-01-02 04:26 a 04:47, porta do dragão, inglês, placas e respostas cifradas da revisão
+
+- **04:26, CJ-AB26, porta do Dragon Victory:** "Os cinco juntos (Recomendado)". Aplicado em `docs/narrative/caminho-do-jogador.md`, CJ3.12 (texto da porta quando o dragão aparece) e V-GRUPO. Fechado: fora do Dragon Victory, seguram a porta a Gargi, a Inácia e o Yakov, e o Pyotor aparece à parte (decisão de 30/12/2026); no Dragon Victory, quando o dragão aparece, o Pyotor e o Brunus chegam à porta e são cinco.
+- **04:26, CJ-CO14, a linha e a porta:** "Sim, na porta com eles (Recomendado)". Aplicado em `docs/narrative/caminho-do-jogador.md`, V-GRUPO e CJ3.14.
+- **04:26, CJ-CO13, aparelho com mais de uma peça, na emboscada:** "A fala do Dante (Recomendado)". Aplicado em `docs/narrative/caminho-do-jogador.md`, CJ2.DAN.
+- **04:26, recado do Gus no livro 2, em inglês:** "\"I thought it was intestering.\" (Recomendado)". A grafia "intestering" e a "intesserante" são de propósito. Aplicado em `docs/narrative/biblioteca-cintilante.md`, §4.1 e §10.
+- **04:27, inglês das falas do Gus (parte aberta) e "força antiga":** "Aprovo as sete (Recomendado)" ("força antiga" = "the old force" no jogo todo). A parte aberta foi aplicada em `docs/narrative/roteiros-das-cenas-curtas.md`, 17 e 18; o restante, na área cifrada.
+- **04:27, recado do Brunus em inglês (com margem e vaso):** "Aprovo assim (Recomendado)". Aplicado em `docs/design/gus-abertura.md`, §4.
+- **04:27, PLACES.md:** "\"Botica do Brunus\", no Núcleo (Recomendado)". Aplicado em `PLACES.md` (linha nova, no Núcleo), em `docs/design/gus-abertura.md` (notas de continuidade e item 8 da §11).
+- **04:27, nota sobre "inacessível":** aplicada em `docs/narrative/deep/eras/era-1-pre-codigo/capitulo-06-acustica-luz-reativa-pedras-que-cantam.md`, §6.5, só para a passagem.
+- **04:28, inglês das cenas, parte aberta (oficina, prova do Ato 1 e aviso das receitas):** "Aprovo tudo (Recomendado)". Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md`, 17 e 18 (com o quadro da escola); em `docs/design/mecanicas/comidas-ingredientes-craft.md`, e em `docs/narrative/diary/entries-docs-descobriveis.md`, DD-019. Na mesma resposta, a porta final e o aparelho (abertos) foram aplicados em `caminho-do-jogador.md`, CJ3.12 e CJ2.DAN. A parte cifrada, respostas da área cifrada.
+- **04:29, CJ-CO17, Biblioteca e Catedral-Mãe:** "A passagem desabou (Recomendado)". Aplicado em `docs/narrative/caminho-do-jogador.md` (CJ-CO17), em `PLACES.md` (linha da Biblioteca), em `capitulo-06` §6.5 e em `biblioteca-cintilante.md` §10.
+- **04:43, dia da prova (aberto):** "Só no quadro da escola (Recomendado)" (terça e quinta). Aplicado em `docs/narrative/roteiros-das-cenas-curtas.md`, 18 (quadro da escola).
+- **04:41, histórico do ramo, frase de 30/12:** "Deixar como está (Recomendado)". Nenhum texto muda.
+- **04:43, luz volta, textos da rua (aberto):** "Aprovo assim (Recomendado)" para os dois papéis do portão e o vizinho. Aplicado em `docs/narrative/caminho-do-jogador.md`, CJ2.00b e CJ3.05a.
+- **04:43, ficha da Doralice (aberto):** "Trocar por esse texto (Recomendado)" (só o trecho "avó catadora", o resto da célula fica). Aplicado em `CHARS.md` (linha da Doralice) e em `docs/design/gus-abertura.md`, §13.4.
+- **04:46, menores do túnel (aberto):** "Acrescentar a frase (Recomendado)". Aplicado em `docs/narrative/characters/caua-volt.md`.
+- **04:47, inglês das pontas soltas (parte aberta):** "Aprovo tudo (Recomendado)" (quatro perguntas). Fixa "Orthodontic Matrix" como nome em inglês da Matriz Ortodôntica. Aplicado em `resources/translations/guia-de-estilo.md` (glossário).
+- **03:57 a 04:47, respostas da área cifrada** (detalhe só na área cifrada): resposta da área cifrada. Aplicado em `docs/_secret/roteiros-das-cenas-curtas.md`, seções e, f, g, h, i, j, k, 12 e l a t; em `docs/_secret/livros.md`; em `docs/_secret/misterios.md`; em `docs/_secret/proposta-nome-forca-antiga.md` e em `docs/_secret/lore-sem-momento.md`.

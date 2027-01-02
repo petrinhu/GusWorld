@@ -121,6 +121,8 @@ Trocas que aparecem muito na revisão:
 | efeitos sonoros | sound effects | sem "SFX" |
 | reboot, offline | reboot, offline | ficam na fala do mundo (grito de luta, registro de luta), porque ali são palavra do tema, e não menu |
 | XP, AP | XP, AP | siglas do gênero, iguais nos dois idiomas |
+| força antiga | the old force | nome da força do enredo; fixado em 02/01/2027, 04:27 ("the old force" no jogo todo) |
+| Matriz Ortodôntica | Orthodontic Matrix | nome próprio da Matriz; fixado em 02/01/2027, 04:47 |
 | Hardcore | Hardcore | nome do modo, igual nos dois idiomas |
 | Don't deploy on Friday! | Don't deploy on Friday! | nome de conquista, sem tradução nos dois idiomas (decidido em 23/12/2026) |
 

@@ -181,6 +181,7 @@ Tom autoral por origem:
 ### DD-019: Caderneta de saudações de Gargi Vance (lista de receitas + bilhetes do Pyotor)
 
 > **Fogão, forno e faca: só com um adulto.** Aviso no alto de cada receita da caderneta que usa fogo ou faca (regra de 01/01/2027, 22:27).
+> *EN:* Stove, oven, and knives: only with a grown-up.
 
 **STATUS:** APROVADA (2026-05-16): viralizada como DD-019 canônico em [[in-world-docs]] §Documento 19. Plant agora GRAVADO.
 

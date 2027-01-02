@@ -85,7 +85,7 @@ Os detalhes estão decididos, e os textos não estão escritos (`TODO.md`, item 
 | Nº | O que fica decidido | A palavra do líder |
 |---|---|---|
 | 1 | O quadro sai assinado só "A Zeladoria". Quem cuida da sala é Zulmira, a Zeladoria (nome aprovado em 30/12/2026, 22:11); a ficha completa e o restante ficam fora deste arquivo. | "Assina só "A Zeladoria" (Recomendado)" |
-| 2 | Nomes, datas e recados curtos de quem veio ler, com páginas novas a cada ato. Moradores que o jogador conhece assinam e brigam pelo folhetim do livro 9. O jogador lê e também pode assinar, sem digitar nada: entra o nome do Gus, a data e um recado só, com o texto exato do líder. **A palavra trocada é de propósito, e nenhuma revisão a corrige.** | "1+2. Ele coloca somente um recado. "Estive aqui hoje. Achei intesserante" [com a palavra alterada de propósito, Gus gosta de fazer isso de vez em quando]." |
+| 2 | Nomes, datas e recados curtos de quem veio ler, com páginas novas a cada ato. Moradores que o jogador conhece assinam e brigam pelo folhetim do livro 9. O jogador lê e também pode assinar, sem digitar nada: entra o nome do Gus, a data e um recado só, com o texto exato do líder. **A palavra trocada é de propósito, e nenhuma revisão a corrige.** | "1+2. Ele coloca somente um recado. "Estive aqui hoje. Achei intesserante" [com a palavra alterada de propósito, Gus gosta de fazer isso de vez em quando]." *EN:* "I was here today. I thought it was intestering." (aprovado em 02/01/2027, 04:26) |
 | 3 | Festas do ano, conselhos de plantio e ditados. A contagem dos anos da cidade acaba neste ano, e a folha depois do último mês está em branco, com palpites de gente comum rabiscados à margem. Todos os palpites estão errados, e nenhum encosta na resposta verdadeira. O livro não explica nada. | "Folha em branco com anotações de leitores" |
 | 4 | Três fábulas de uma página: a raposa que atravessou o cinza e voltou de outra cor; o pelicano que deixa uma pena e não volta; e a aldeia que dormiu numa margem do rio e acordou na outra. Na primeira leitura são só fábulas, e a da aldeia ganha sentido mais tarde. | "Os três contos (Recomendado)" |
 | 5 | Os quatro pratos do vilarejo, cada um com um recado curto: quem ensinou, para quem cozinhava e em que dia se come. Os recados passam antes pelo líder. Leva o aviso de que as receitas são de verdade. Chega por doação, depois da primeira visita ao vilarejo. Ler não ensina o prato ao Gus: isso só acontece no caderno da mãe dele. | "opcao um, com disclaimer que as receitas sao reais para o jogador fazer em casa se qusier experimentar" |
@@ -309,8 +309,8 @@ Na edição de 1815 o conto se chama *Der Jud' im Dorn* (vol. 2, nº 24, p. 133)
 7. **Respondido (30/12/2026):** quem reabriu a Biblioteca, e por quê, aparece no livro 31 (MI-89 de `misterios.md`).
 8. **Respondido (30/12/2026):** o autor do livro 22 é o Mestre Hugo Tirol, e o título do livro 27 é "Tratado da Abóbada e da Voz".
 9. **Respondido (30/12/2026):** a pessoa da "Zeladoria" (livro 1) é Zulmira, com o nome aprovado. O restante fica fora deste arquivo.
-10. **O recado do livro 2 em inglês:** como fica a palavra trocada de propósito (GW-39).
-11. **A data antiga do livro 8**, que é do líder.
+10. **Respondido (02/01/2027, 04:26):** o recado do livro 2 em inglês é "I was here today. I thought it was intestering.", com a grafia de propósito.
+11. **Respondido (02/01/2027, 04:29):** a data do livro 8 está na área cifrada.
 
 ---
 

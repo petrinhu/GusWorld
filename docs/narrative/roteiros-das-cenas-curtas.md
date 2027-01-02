@@ -1119,27 +1119,51 @@ Aprovadas em 01/01/2027, 22:24 ("Aprovo assim"). Gesto entre parênteses (GW-44)
 
 Gus (na porta): "Dá pra ver daqui?"
 
+*EN:* "Can I watch from here?"
+
 Dante (empurra um banco com o pé, sem levantar a cabeça): "Sente aí."
+
+*EN:* (pushes a stool over with his foot, without looking up): "Have a seat."
 
 (Ele tira três peças do rádio e põe no pano.)
 
+*EN:* (He takes three parts out of the radio and sets them on the cloth.)
+
 Dante (estende a mão aberta, sem olhar): "Vá passando."
+
+*EN:* (holds out an open hand, without looking): "Hand 'em over."
 
 *No primeiro erro.* (Ele devolve as peças ao pano e estende a mão.)
 
+*EN:* (He puts the parts back on the cloth and holds out his hand.)
+
 *No segundo erro, uma vez só.* Dante: "De novo."
+
+*EN:* "Again."
 
 *Se ele sair antes de terminar.* Dante: "Deixe aí. Não tem pressa."
 
+*EN:* "Leave it there. No rush."
+
 (O rádio toca. Ele abaixa o volume até quase sumir.)
+
+*EN:* (The radio plays. He turns it down till it's almost gone.)
 
 Dante: "Pegou."
 
+*EN:* "There it goes."
+
 Gus: "Posso ficar com a trincada?"
+
+*EN:* "Can I keep the cracked one?"
 
 Dante (olha a antena, depois o Gus): "Pode. Não serve mais."
 
+*EN:* (looks at the antenna, then at Gus): "Sure. It's no good anymore."
+
 (O Gus sai. O Dante não puxa o banco de volta.)
+
+*EN:* (Gus leaves. Dante doesn't pull the stool back.)
 
 ## 18. A prova da escola (Ato 1)
 
@@ -1157,16 +1181,43 @@ Aprovadas em 01/01/2027, 22:26 ("Aprovo assim"). Gesto entre parênteses (GW-44)
 
 Professora (distribui as folhas): "Gente, guardem tudo, vai. Só caneta na mesa."
 
+*EN:* (hands out the tests): "Okay, guys, put everything away. Just a pen on your desk."
+
 (O jogador faz a prova. O Gus põe a folha na mesa dela. Os outros ainda escrevem.)
+
+*EN:* (The player takes the test. Gus puts his paper on her desk. The others are still writing.)
 
 Professora (olha o relógio, depois ele): "Já, Vance?"
 
+*EN:* (looks at the clock, then at him): "Done already, Vance?"
+
 Gus: "Posso ler até bater o sinal?"
+
+*EN:* "Can I read till the bell rings?"
 
 Professora: "Pode. Mas leia quietinho, tá?"
 
+*EN:* "Sure. But keep it quiet, okay?"
+
 *Se errou.* Professora (põe a folha na carteira): "Quinta tem outra. Se quiser, faça."
+
+*EN:* (puts the paper on his desk): "There's another one Thursday. Take it if you want."
 
 *Se acertou.* (Ela põe a folha na carteira e segue para a próxima.)
 
+*EN:* (She puts the paper on his desk and moves on to the next one.)
+
 Quem erra, na prova gêmea: "Outra prova, outro dia" (regra, aprovada em 01/01/2027, 22:26). A prova gêmea tem outro enunciado, e não aparece neste arquivo.
+
+
+### Quadro da escola, no dia da prova
+
+Regra aprovada (02/01/2027, 04:43): o dia da semana só aparece no quadro da escola, em dia de prova. A tela do jogo mostra a data em números, sem dia da semana.
+
+Quadro, na primeira prova: "Terça. Prova. Só caneta."
+
+*EN:* "Tuesday. Test. Pens only."
+
+Quadro, na outra prova: "Quinta. Prova de novo. Só caneta."
+
+*EN:* "Thursday. Test again. Pens only."
