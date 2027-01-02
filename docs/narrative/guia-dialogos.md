@@ -352,6 +352,7 @@ Gus (olhando por cima dos ombros de Cauã): "É, deve ser isso."
 - **Verbatim do líder (30/12/2026, 22:06):** "Na cena do Cauã com o Bento e em algumas falas de rua (Recomendado)", com a aprovação "falas uma a uma".
 - **Regra:** a gíria dos Dutos, em que "pipe" e "dutos" querem dizer o mesmo cano e a palavra "pipe" também nomeia um mecanismo de programação, fica só em duas situações: na cena do Cauã com o Bento e em algumas falas de rua.
 - **Aprovação:** cada fala que usa a gíria vai ao líder uma a uma, com o beat sheet da cena (13.3). Nenhuma fala de gíria entra em lote.
+- **Onde estão as falas:** as falas 43 a 50 foram aprovadas em 01/01/2027, 21:35, e estão em `docs/narrative/falas-dos-conjuntos.md`, conjunto 4. Essa aprovação veio de uma vez só, o que este bloco não prevê; ver o registro do líder.
 - **Fora dessas situações:** nenhuma fala usa a gíria. Nome de lugar ("Dutos Infernais") continua igual; o que se restringe é a gíria nas falas.
 
 ---

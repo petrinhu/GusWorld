@@ -461,7 +461,7 @@ depende de como a caderneta distribui as receitas, não de quando a interação 
 
 ### 5.5.6 A caderneta na mecânica: cada receita nova é uma página escrita à mão pela mãe (decisão do líder, 2026-08-25)
 
-**Como a receita chega ao caderno (decisão do líder, 30/12/2026): "O Gus conta à mãe, ela testa e escreve a página (Recomendado)".** Ler o livro da Biblioteca não ensina o prato. As conversas em que o Gus conta a receita e a mãe testa têm roteiro aprovado em 01/01/2027 (20:34); as falas estão por escrever e passam pelo líder (GW-43, GW-44).
+**Como a receita chega ao caderno (decisão do líder, 30/12/2026): "O Gus conta à mãe, ela testa e escreve a página (Recomendado)".** Ler o livro da Biblioteca não ensina o prato. As conversas em que o Gus conta a receita e a mãe testa têm roteiro aprovado em 01/01/2027 (20:34); as falas estão aprovadas em 01/01/2027, 21:30 (`docs/narrative/falas-dos-conjuntos.md`, conjunto 3, falas 19 a 42).
 
 **A decisão:** aprender a cozinhar um prato É ler mais uma página escrita à mão por Gargi Vance.
 O craft de comida não é uma bancada abstrata que "desbloqueia receita": é, mecanicamente, a

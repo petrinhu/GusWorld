@@ -212,6 +212,8 @@ Você quer aprender gambiarra.
 BENTO
 Eu quero saber o que segura o bloco onde meus aliados dormem.
 
+> **Trocadilho "pipe" (falas 43 a 46):** entra aqui, antes de o Cauã pegar o rolo de fita. Falas aprovadas em 01/01/2027, 21:35, em `docs/narrative/falas-dos-conjuntos.md`, conjunto 4.1.
+
 [CAUÃ pega o rolo de fita. Hesita. Estende a ponta do cabo
  pro BENTO.]
 

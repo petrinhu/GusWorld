@@ -6999,3 +6999,16 @@ Entre aspas, a resposta do líder, verbatim, com a hora. Nenhuma resposta desta 
 - **20:34, roteiro das conversas na bancada, com o reforço que era conserto do Dante (§2 do rascunho):** "As três assim (Recomendado)". Falas ainda por escrever.
 - **20:34, roteiro das receitas com a mãe (§3 do rascunho):** "As oito nesse molde (Recomendado)". Falas ainda por escrever.
 - **20:34, roteiro do trocadilho com "pipe" (§4 do rascunho):** "Na cena e com os três (Recomendado)". Falas ainda por escrever.
+
+## 2027-01-01, 20:46 a 21:35, falas dos conjuntos, moradores e conversas do grupo
+
+- **20:46, respostas da área cifrada** (duas respostas sobre a parte cifrada do conteúdo; o texto fica na área cifrada).
+- **20:46, moradores que lembram (roteiro §5A, molde):** "Quatro falas por pessoa (Recomendado)". Falas ainda por escrever.
+- **20:46, conversas do grupo, os quatro jeitos (roteiro §7):** "Sim, em todas (Recomendado)". Falas ainda por escrever.
+- **20:50, falas dos pequenos ecos, Sterling (com a hora da partida) e Beatriz (caipira leve) (falas 1 a 4 do conjunto 1):** "Aprovo (Recomendado)". Registro no arquivo `docs/narrative/falas-dos-conjuntos.md`.
+- **20:50, Gus, dúvida da janela no Diário (fala 5):** "A frase que para no meio (Recomendado)".
+- **20:50, bancada 1 com o Cauã (falas 6 a 10):** "Aprovo assim (Recomendado)".
+- **20:50, bancadas 2 e 3 com a mãe (falas 11 a 18):** "Aprovo as duas (Recomendado)".
+- **21:30, receitas com a mãe, as oito (falas 19 a 42, com a fala do Gus que o líder aprovou em cada uma; quem corta a maçã é o Gus, com a mãe segurando a tábua):** "Aprovo as duas (Recomendado)", nas quatro perguntas. Falta o número de colheres de cenoura do patê.
+- **21:35, trocadilho "pipe" (falas 43 a 50):** "Aprovo todas (Recomendado)".
+- **21:35, respostas da área cifrada** (três respostas sobre a parte cifrada do conteúdo; o texto fica na área cifrada).
