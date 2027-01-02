@@ -109,7 +109,7 @@ Diferença canon entre Pythia de Jaci e Pythia de Cauã (cross-ref `docs/narrati
 >
 > *Eu contei os nós duas vezes antes de ela atar no meu pulso. Oitenta e nove. Bati certo. A trança da palha tá mais firme do que parece, faz som de raiz seca quando dobra. Vó disse que é pra durar até a próxima passar pra próxima, e que o som da raiz seca é proposital. Não perguntei por quê. Acho que entendi.*
 >
-> *Gus viu a vó atando o cordão no meu pulso e não perguntou nada. Olhou, registrou, voltou pro caderno dele. Eu gostei. Gente que registra antes de perguntar é gente que vai aprender. Vó também gostou. Ela me disse depois, baixo, que se um dia eu duvidar do cordão é só contar os nós de novo. Oitenta e nove, ela disse. Sempre vai dar oitenta e nove. Aí você lembra que é teu.*
+> *Gus viu a vó atando o cordão no meu pulso e não perguntou nada. Olhou, registrou, voltou pro caderno dele. Eu gostei. Gente que registra antes de perguntar é gente que vai aprender. Vó também gostou. Ela me disse depois, baixo, que se um dia eu duvidar do cordão é só contar os nós de novo. Oitenta e nove, ela disse. Sempre vai dar oitenta e nove. Aí você lembra que é seu.*
 >
 > *A raposa-fractal voltou ontem na trilha do acaceiro grande. Pelagem ainda truncada. Tatauín contou. Eu não escrevi nada na hora porque tava sintetizando o antídoto novo, mas agora escrevo pra ficar no caderno. Padrão segue interferido. Patch-Zero (o nome é do Gus, e eu uso aqui no meu caderno porque o nome ajuda) tá selado, e o selo fica a três canais de distância do vilarejo, e mesmo assim a raposa voltou truncada. Vó diz que três canais é margem que serve, mas que margem que serve só serve até deixar de servir.*
 >

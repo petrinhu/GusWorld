@@ -101,7 +101,7 @@ O jogo não usa texto de tutorial para explicar quando o save está disponível 
 | Gaiola ligada | continua falhando | o chiado fica abafado | a tela fica firme, com um aro fechado em volta | "Salvar" normal, com o gasto de bateria ao lado |
 | Fonte destruída | fica firme de vez | o chiado some | firme, sem aro | "Salvar" normal |
 
-A luz falha devagar, e o jogador pode desligar essa falha nas opções (decisão do líder de 01/01/2027, 20:11, verbatim: "Pode (Recomendado)", ). Sem a falha de luz, o chiado e a tela do Tavus-Drive continuam avisando. A luz nunca pisca mais de três vezes por segundo e, com "reduzir clarões e movimento", só escurece de leve. A opção de desligar a falha de luz ainda não tem lugar em `docs/design/pillars.md`.
+A luz falha devagar, e o jogador pode desligar essa falha nas opções (decisão do líder de 01/01/2027, 20:11, verbatim: "Pode (Recomendado)"). Sem a falha de luz, o chiado e a tela do Tavus-Drive continuam avisando. A luz nunca pisca mais de três vezes por segundo e, com "reduzir clarões e movimento", só escurece de leve. A opção de desligar a falha de luz ainda não tem lugar em `docs/design/pillars.md`.
 
 A onda é o par na tela do chiado (`docs/design/pillars.md`, Pilar 4) e diz só o que o som já diz: mostra o estado do lugar e não aponta a resposta de enigma (GW-38).
 

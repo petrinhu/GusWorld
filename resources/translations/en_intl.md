@@ -501,11 +501,13 @@ Continue
 ## DIALOGUE_CHOICE_PROMPT
 Choose:
 
-# decisão pendente do líder: fala original do Gus (GW-37); não traduzir nem alterar sem autorização nova do líder. Valor vazio cai para pt_br (contrato-i18n §3.2)
+# aprovada pelo líder em 01/01/2027, 20:20 (GW-37; texto americano, GW-45)
 ## DIALOGUE_GUS_INTRO_001
+My tactical glasses picked up an anomaly. Sterling's up to something.
 
-# decisão pendente do líder: fala original do Gus (GW-37); não traduzir nem alterar sem autorização nova do líder. Valor vazio cai para pt_br (contrato-i18n §3.2)
+# aprovada pelo líder em 01/01/2027, 20:20 (GW-37; texto americano, GW-45)
 ## DIALOGUE_GUS_INTRO_002
+Eleven's not too young to figure out that grown-ups lie.
 
 ### NPC Bertoldo (M7-DIALOGO, npc_intro): falas aprovadas pelo líder em 23/12/2026 (proposta do CPO, D19a), com o tom ajustado em 01/01/2027 pela GW-45
 
@@ -517,14 +519,17 @@ You're out early, young man. This city... never did learn to sleep right.
 ## DIALOGUE_NPC_INTRO_N1_HOOK
 That thing over there, nobody stops to look at it anymore. You stopped. That already says something about you.
 
-# voz do Gus (GW-37): fica vazia até o líder decidir; enquanto isso, valor vazio cai para pt_br
+# voz do Gus (GW-37): aprovada pelo líder em 01/01/2027, 20:20 (texto americano, GW-45)
 ## DIALOGUE_NPC_INTRO_N1_HOOK_CHOICE_CURIOSO
+That drawing doesn't add up. There's a pattern, I know there is.
 
-# voz do Gus (GW-37): fica vazia até o líder decidir; enquanto isso, valor vazio cai para pt_br
+# voz do Gus (GW-37): aprovada pelo líder em 01/01/2027, 20:20 (texto americano, GW-45)
 ## DIALOGUE_NPC_INTRO_N1_HOOK_CHOICE_PRAGMATICO
+Is it dangerous? Which way do I go?
 
-# voz do Gus (GW-37): fica vazia até o líder decidir; enquanto isso, valor vazio cai para pt_br
+# voz do Gus (GW-37): aprovada pelo líder em 01/01/2027, 20:20 (texto americano, GW-45)
 ## DIALOGUE_NPC_INTRO_N1_HOOK_CHOICE_SECO
+(I just nod and keep walking.)
 
 # provisória como no pt_br; se o pt_br mudar, refazer o inglês junto
 ## DIALOGUE_NPC_INTRO_N2A_CURIOSO
@@ -699,7 +704,7 @@ Bento doesn't add anything, and the pause goes past the point where adding somet
 But you say the word every day.
 
 ## DIALOGUE_CENA15_M2_N23_PROMESSA
-That is not a lie, lad. It is a promise.
+That is not a lie, kid. It is a promise.
 
 ## DIALOGUE_CENA15_M2_N24_SENTA
 Cauã sits on the step, two below him. He doesn't ask permission. Bento doesn't complain.
@@ -720,7 +725,7 @@ Cauã sits with that for a while. Then he gets up and leaves. Halfway down the n
 Bento.
 
 ## DIALOGUE_CENA15_M2_N30_GAROTO
-Lad.
+Kid.
 
 ## DIALOGUE_CENA15_M2_N31_OBRIGADO
 Thank you.

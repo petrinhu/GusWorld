@@ -102,7 +102,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 #### CJ1.06 Distritos Inferiores: os aparatos
 
 - **Entrada:** CJ1.05; o Gus desce pela escada do Edifício Vance, com a volta sempre aberta.
-- **Acontece:** os aparatos dos vizinhos agem como possuídos; aonde o scan e a triangulação levam é área cifrada, `docs/_secret/investigacao-da-abertura-solucao.md`. No caminho da primeira dungeon, um morador conta na rua a lenda do rádio que pega voz de fantasma, de que o Gus se lembra depois da fala do Faraday (decisão do líder de 30/12/2026). Ele se chama Zaqueu Candeia e lembra do que o Gus faz com a lenda dele (decisão do líder de 30/12/2026; `docs/design/mecanicas/pessoas-que-lembram.md` §5); a fala dele não está escrita.
+- **Acontece:** os aparatos dos vizinhos agem como possuídos; aonde o scan e a triangulação levam é área cifrada, `docs/_secret/investigacao-da-abertura-solucao.md`. No caminho da primeira dungeon, um morador conta na rua a lenda do rádio que pega voz de fantasma, de que o Gus se lembra depois da fala do Faraday (decisão do líder de 30/12/2026). Ele se chama Zaqueu Candeia e lembra do que o Gus faz com a lenda dele (decisão do líder de 30/12/2026; `docs/design/mecanicas/pessoas-que-lembram.md` §5); a fala dele está aprovada em 01/01/2027 (roteiro 8).
 - **Roteiro:** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 8.
 - **Próximos:** CJ1.07.
 - **Ref:** `docs/design/gus-abertura.md` § "13.3. Espinha da missão (8 passos)" (passos 1 a 5) e §13.4; `docs/narrative/dialogos/chiado-e-fala-do-faraday.md` §1.
@@ -289,7 +289,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 #### CJX.10 Dia do Tomo (13 de março)
 
 - **Entrada:** quando o calendário do jogo chega a 13 de março (entradas de 25/12/2026 07:05 e 15:52).
-- **Acontece:** cena por data, na versão curta ou completa conforme o companheiro já tenha entrado; nenhum texto diz qual companheiro decide a versão do Dia do Tomo (o único que liga a festa a companheiros diz que o Cauã e a Linda costumam ir juntos, depois do arco da Linda), e o texto das duas versões está a escrever (CJ-AB25). A atividade jogável do dia fica: o Gus pode levar um problema técnico à praça e, conforme o problema e a resposta da Pilha, ganha um token raro (entrada de 25/12/2026 06:39).
+- **Acontece:** cena por data, na versão curta ou completa conforme o companheiro já tenha entrado; quem decide a versão é a Linda (resposta do líder de 01/01/2027, 18:24). O roteiro e as falas das duas versões estão aprovados em 01/01/2027 (roteiro 13). A atividade jogável do dia fica: o Gus pode levar um problema técnico à praça e, conforme o problema e a resposta da Pilha, ganha um token raro (entrada de 25/12/2026 06:39).
 - **Roteiro:** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 13.
 - **Próximos:** volta ao nó em curso.
 - **Ref:** `docs/narrative/tradicoes-cultura.md` § "2. Dia do Tomo (13 março)"; `docs/narrative/timeline.md` § "Calendário in-world".
@@ -297,7 +297,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 #### CJX.11 Vigília Neo-Sylvania (21 de março)
 
 - **Entrada:** quando o calendário do jogo chega a 21 de março, o equinócio de outono (entrada de 25/12/2026 15:52).
-- **Acontece:** cena por data, completa se o Bento já entrou na party e curta se ainda não; o texto das duas versões está a escrever (CJ-AB25).
+- **Acontece:** cena por data, completa se o Bento já entrou na party e curta se ainda não; o roteiro e as falas das duas versões estão aprovados em 01/01/2027 (roteiro 14).
 - **Roteiro:** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 14.
 - **Próximos:** volta ao nó em curso.
 - **Ref:** `docs/narrative/tradicoes-cultura.md` § "3. Vigília Neo-Sylvania (21 março, equinócio outono)"; `docs/narrative/timeline.md` § "Calendário in-world".
@@ -305,7 +305,7 @@ Todos os ramos reconvergem (foldback). Ficam visíveis até os finais: V-DANTE, 
 #### CJX.12 Dia das Sementes (22 de junho)
 
 - **Entrada:** quando o calendário do jogo chega a 22 de junho, o solstício de inverno (entrada de 25/12/2026 15:52).
-- **Acontece:** cena por data, completa se a Jaci já entrou na party e curta se ainda não; o texto das duas versões está a escrever (CJ-AB25).
+- **Acontece:** cena por data, completa se a Jaci já entrou na party e curta se ainda não; o roteiro e as falas das duas versões estão aprovados em 01/01/2027 (roteiro 15).
 - **Roteiro:** `docs/narrative/roteiros-das-cenas-curtas.md`, roteiro 15.
 - **Próximos:** volta ao nó em curso.
 - **Ref:** `docs/narrative/tradicoes-cultura.md` § "4. Dia das Sementes (22 junho, solstício inverno)"; `docs/narrative/timeline.md` § "Calendário in-world".
@@ -648,7 +648,7 @@ Nada aqui é decisão; cada item espera o líder ou o documento de referência.
 - **CJ-AB22.** O preço de aceitar a provocação do Patch-Zero (V-PZ2), no lugar da perda de Knowledge. A Knowledge nunca cai (entrada de 25/12/2026 15:36), e o preço novo está a definir (`docs/narrative/arco-principal.md` § "O que está em aberto", item 3).
 - **CJ-AB23.** O texto do eco pequeno, sem ramo novo, de V-IARA, V-PZ1 e V-JANELA (entrada de 25/12/2026 15:50): onde cada eco aparece e o que diz (mesma lista, item 4).
 - **CJ-AB24 (fechado em 01/01/2027, 17:35).** O destino do Vitório Cardoso: foi embora para outra cidade, sem nome na cena (resposta de 16:30). O momento em que um morador conta a partida é a cena 2 de `docs/narrative/roteiros-das-cenas-curtas.md`, aprovada em 17:35; as falas faltam (GW-43).
-- **CJ-AB25.** O texto das versões curta e completa das cenas por data (CJX.10 a CJX.12), e qual companheiro decide a versão do Dia do Tomo.
+- **CJ-AB25 (respondido em 01/01/2027).** Os roteiros 13 a 15 e as falas das versões curta e completa estão aprovados; a Linda decide a versão completa do Dia do Tomo (resposta do líder de 01/01/2027, 18:24).
 - **CJ-AB26 (fechado em 01/01/2027, 17:27).** Os adultos que seguram a porta, além do Yakov, são a Gargi e a Inácia (resposta de 17:27, à pergunta feita para todos os caminhos). Sem o Pyotor, como decidido em 30/12/2026. Conflito a confirmar: o arco diz "fora do Dragon Victory" (`docs/narrative/arco-principal.md`, Etapa 5); a resposta não diz se o Dragon Victory muda a lista.
 - **CJ-AB27 (respondido em 26/12/2026, 08:55).** A regra de quando o dia do calendário avança: o dia avança com a história, e a duração do ato é o limite (decisão do líder de 26/12/2026, 08:55); o calendário espera a trava de cada ato (entrada de 25/12/2026 17:53). As cenas por data (CJX.10 a CJX.12) seguem essa regra.
 - **CJ-AB28.** O texto do aviso antes da subida sem volta (CJ3.10; entrada de 25/12/2026 17:58). Em aberto, aguarda o líder.

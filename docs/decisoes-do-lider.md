@@ -6972,3 +6972,30 @@ Falas das cenas antigas, em aberto (roteiros 5 a 15, no arquivo aberto), com as 
 - **19:59, respostas da área cifrada.**
 - **20:01, respostas da área cifrada.**
 - **20:02, respostas da área cifrada.**
+
+## 2027-01-01, 20:09 a 20:34, apartes do Gus, Zaqueu, mapa, save e Hardcore, Emissor, inglês, "kid" e roteiros de conjuntos
+
+Entre aspas, a resposta do líder, verbatim, com a hora. Nenhuma resposta desta faixa é cifrada. As falas aprovadas aparecem nos arquivos de fala; aqui só a resposta. Os roteiros dos quatro conjuntos ainda não têm arquivo no repositório: o texto está no rascunho de roteiros de conjuntos, fora do repositório. As respostas desta faixa estão nas linhas 489 a 510 do rascunho de respostas.
+
+- **20:09, aparte do Gus ao Bento (`docs/design/mecanicas/cartas-comuns-statlines.md`, linha 491):** "Troca assim (Recomendado)". O texto aprovado já estava no arquivo.
+- **20:09, aparte do Gus ao Cauã (`docs/design/mecanicas/cartas-comuns-statlines.md`, linha 524):** "Troca assim (Recomendado)". O texto aprovado já estava no arquivo.
+- **20:09, maçã do Gus (`docs/narrative/deep/antologia/06-dante-grid.md`, linha 191):** ""Leve, divida com sua mãe." (Recomendado)". Aplicado.
+- **20:09, Zaqueu Candeia em `CHARS.md`:** "Pode pôr (Recomendado)". Aplicado na linha do Zaqueu, junto da Dona Marinalva.
+- **20:10, preço da peça do baú da dungeon extra no Hardcore:** "De 5 a 13 créditos (Recomendado)".
+- **20:10, Emissor do Tesla fora das lutas, custo por disparo:** "Metade da bateria e espera o descanso (Recomendado)". Só dispara de novo depois de um ponto de descanso; os números ficam para o teste.
+- **20:10, frases do "Salvar" riscado:** "Uma para cada, sem entregar o segredo (Recomendado)" ("Muito chiado aqui. Não dá pra salvar." / "Termine a luta primeiro." / "Aqui não dá. Procure um ponto de salvar.").
+- **20:10, Hardcore, fechar depois da luta vencida na dungeon com chiado:** "Na porta da dungeon (Recomendado)" (ratifica a D7 do CTO).
+- **20:11, oito cores das anotações do mapa (D1 do CTO):** "Pode (Recomendado)".
+- **20:11, texto no mapa, uma linha de até 34 letras, tamanho normal ou dobro com "letra grande", sem emoji e sem mudar com o zoom (D2 do CTO):** "Pode (Recomendado)".
+- **20:11, mapas grandes dentro da dungeon (D5 do CTO):** "Pode (Recomendado)".
+- **20:11, aviso do chiado por som, luz e tela do Tavus-Drive (D9 do CTO):** "Pode (Recomendado)". A luz falha devagar, e o jogador pode desligar a falha nas opções.
+- **20:13, inglês do jogo (digitado):** "a traducao em inglês deve ser o informal americano".
+- **20:13, emenda da GW-45, inglês:** "Confirmo, com esse texto (Recomendado)". O texto mostrado está em `GODS_LAWS.md` §GW-45.
+- **20:20, Gus em inglês, falas G1 a G8:** "Aprovo as sete (Recomendado)".
+- **20:20, Gus em inglês, falas G9 a G15:** "Aprovo as sete (Recomendado)". Duas saíram diferentes do rascunho: G9, "Your chronometer. Did you know it's a state machine? Every gear's a state, every tooth's a transition."; fim da G13, "You guys exist now.". Os gestos ficam.
+- **20:20, Gus em inglês, cinco chaves vazias (G-a a G-e) e as duas falas de exemplo ("Guys, I just need one way. Any way." e "Uh-oh, we got the floor dirty."):** "Aprovo as sete (Recomendado)".
+- **20:20, como o Bento chama o Gus em inglês, no lugar de "lad":** ""Kid" (Recomendado)".
+- **20:34, roteiro dos pequenos ecos (§1 do rascunho):** "Os três assim (Recomendado)". Falas ainda por escrever.
+- **20:34, roteiro das conversas na bancada, com o reforço que era conserto do Dante (§2 do rascunho):** "As três assim (Recomendado)". Falas ainda por escrever.
+- **20:34, roteiro das receitas com a mãe (§3 do rascunho):** "As oito nesse molde (Recomendado)". Falas ainda por escrever.
+- **20:34, roteiro do trocadilho com "pipe" (§4 do rascunho):** "Na cena e com os três (Recomendado)". Falas ainda por escrever.

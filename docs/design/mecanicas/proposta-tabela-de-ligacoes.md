@@ -61,7 +61,7 @@ Os três tipos são decisão do líder de 23/12/2026, com a regra em `docs/desig
 | Selve Sombria | área aberta perigosa | floresta com fauna hostil |
 | Catedrais Neo-Sylvania | área aberta perigosa | as trilhas da mata entre as catedrais; as catedrais em uso são lugar seguro |
 | Selve Profunda | área aberta perigosa | o fim da viagem; o vilarejo do Pelicano Branco é lugar seguro |
-| Área faraday | em aberto, aguarda o líder | é a entrada da primeira dungeon, ligada aos Dutos (decisão do líder de 26/12/2026, 14:20) |
+| Área faraday | tipo sem decisão: a área é própria (decisão do líder de 26/12/2026, 14:20, em `docs/decisoes-do-lider.md`) | é a entrada da primeira dungeon, ligada aos Dutos (decisão do líder de 26/12/2026, 14:20) |
 
 | Interior ou lugar | Tipo |
 |---|---|

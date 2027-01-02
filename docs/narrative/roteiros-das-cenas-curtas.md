@@ -275,7 +275,7 @@ Texto, no chão: "O chão parece espelho. O grupo aparece nele de cabeça para b
 
 Texto, na marca de lama: "Lama da drenagem. Veio no sapato de alguém."
 
-Gus: "Ih, a gente sujou o chão."
+Gus: "Ih, a gente sujou o chão." (en) "Uh-oh, we got the floor dirty."
 
 (O Sterling está parado no meio da sala, diante do aquário.)
 
@@ -729,7 +729,7 @@ Marinalva (já com o camarão na mão): "Ô, meu filho, chegue! Eu já contei do
 - **Faraday quer** saber se a carta está sendo bem usada. **Esconde** que se alegra com a visita; só as perguntas mostram.
 - **Gus quer** responder, enfim. Da outra vez ele só ouvia.
 - **Batida 1:** o Gus aperta o botão do rádio e fala. O chiado para. Há um silêncio do outro lado. **Fala do Gus:** ver o bloco Falas.
-- **Batida 2:** o Faraday aparece, pela primeira e única vez (ajeita uma vela da mesa). Intenção: confirmar que agora ouve. Ele não faz festa.
+- **Batida 2:** o Faraday aparece, pela primeira e única vez (faz o gesto de ajeitar uma vela, e ela continua torta). Intenção: confirmar que agora ouve. Ele não faz festa.
 - **Batida 3:** ele pede para ver a carta. Confere a carta na mão do Gus, sem pegar nem encostar, como aparelho que voltou à oficina (olha a borda, procura desgaste). Pergunta onde falhou. Intenção: aprender com o uso.
 - **Batida 4:** ele conta em palavras simples o que fez na vida, pelo método, sem se elogiar. Diz o custo de toda proteção. É a lição que as outras cartas dão na entrega.
 - **Batida 5:** ele não devolve a carta com a mão. Faz só o gesto de fechar a mão; o Gus sente um formigamento, e a mão fecha sozinha. Intenção: dizer que está bem cuidada.
@@ -832,7 +832,7 @@ Outro técnico: "Trava, sim! Comigo travou!"
 
 (Os dois viram de costas para o Gus, com a folha no meio.)
 
-Gus: "Gente, eu só preciso de um jeito. Qualquer um."
+Gus: "Gente, eu só preciso de um jeito. Qualquer um." (en) "Guys, I just need one way. Any way."
 
 Técnica (sobe num banco): "Gente, gente! Quem trouxe a pergunta mais boba do ano?"
 

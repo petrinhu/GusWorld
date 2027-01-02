@@ -509,12 +509,12 @@ ficam para o `economy-designer`, item de INBOX em `TODO.md`.
 
 ### Troca e recarga
 - **Cidade:** grátis — abrir inventário, pôr carregada no lugar da usada.
-- **Estação de recarga:** te dá uma bateria **NOVA carregada** e cobra pela tua velha; o preço (**1,2x–2x** o de uma recarga) varia com a **degradação** da que você entrega.
+- **Estação de recarga:** te dá uma bateria **NOVA carregada** e cobra pela sua velha; o preço (**1,2x–2x** o de uma recarga) varia com a **degradação** da que você entrega.
 - **Trade-off:** recarregar você mesmo custa *tempo de espera*; comprar já-carregada custa mais crédito.
 - **In-battle (arena):** trocar (se tiver carregada) custa **1 turno + AP** (número → `economy-designer`).
 
 ### Descarte
-- Bateria descarregada **ocupa espaço** no inventário e **não pode ser jogada fora** — **crime ambiental**, tratado com **sátira leve do excesso regulatório** (registro LucasArts; a megacidade te obriga a carregar teu próprio lixo tóxico). Só vender ou trocar. **Regra dura, não branda:** a interface não oferece a opção de descartar — não é uma escolha errada com punição, o jogo simplesmente não deixa (`cartas-spec-logica.md` §3.2: a bateria "não pode ser jogada fora", sem ramo de exceção).
+- Bateria descarregada **ocupa espaço** no inventário e **não pode ser jogada fora** — **crime ambiental**, tratado com **sátira leve do excesso regulatório** (registro LucasArts; a megacidade te obriga a carregar seu próprio lixo tóxico). Só vender ou trocar. **Regra dura, não branda:** a interface não oferece a opção de descartar — não é uma escolha errada com punição, o jogo simplesmente não deixa (`cartas-spec-logica.md` §3.2: a bateria "não pode ser jogada fora", sem ramo de exceção).
 - **Slot dedicado a baterias usadas** (acréscimo do líder, 31/08/2026, verbatim: *"Bateria usada vai pra o slot de baterias usadas da mochila do jogador, ou do bolso. Para levar pro lixo de baterias ou recarregar. Nunca deve ser jogada fora."*): a bateria `DEPLETED` que sai da carta (troca em cidade, estação ou emergência in-battle — `cartas-spec-logica.md` §3.2-3.4) tem um **compartimento próprio** na mochila/bolso, não uma vaga qualquer do inventário geral. Não é mecânica nova — é o mesmo `BatteryItem{charge:0}` que o canon já descreve, agora com endereço fixo: dali ela vai pro **lixo de baterias** (ferro-velho, reciclagem) ou pra **recarga** (estação, carregador). **Leitura, porque é o ponto:** o jogo usa pilha CR2032 real, e lítio é resíduo perigoso que não vai no lixo comum — a regra ensina descarte correto pela mecânica, sem discurso, mesma pedagogia por sistema da equivalência mana-bateria (onboarding orgânico, corte `C-16`). **Não decidido, marcado:** se o slot tem capacidade limitada, e o que acontece se ele encher.
 
 ### Itens de energia (novos)
@@ -744,7 +744,7 @@ Três análogos do roster ensinam o sistema, cada um na sua especialidade real (
 Todo vírus é **oculto** — o jogador não sabe que pegou até se manifestar (ou até o Turing detectar). Tipos (podem coexistir, raridades/perigos diferentes):
 
 - **Sabotador de combate (logic bomb):** a carta falha ou vira contra você no pior momento — o golpe do Dante generalizado. Dispara numa condição (turno crítico, chefe, HP baixo).
-- **Backdoor / spyware:** a carta REPORTA ao inimigo; o Sterling "vê" tua mão/deck/posição e te antecipa. Explica diegéticamente como o vilão sempre sabe teus movimentos.
+- **Backdoor / spyware:** a carta REPORTA ao inimigo; o Sterling "vê" sua mão/deck/posição e te antecipa. Explica diegéticamente como o vilão sempre sabe seus movimentos.
 - **Worm de deck:** espalha pras outras cartas do deck em cadeia E **deixa a carta LENTA mesmo se ela for compilada/ROM** (nem a original escapa da lentidão — degrada performance por baixo). Cria pressão de contenção (isolar antes que contamine tudo).
 - **Falso-benigno (isca Bastiat):** parece dar um BUFF ("carta turbinada!"), mas cobra um custo oculto retardado (dreno de bateria, HP, crédito ou debuff). O ensino do Bastiat puro.
 - **Adware Sterling:** propaganda **indesejada e não solicitada** das indústrias Sterling. Fluxo ao acionar o feitiço: (1) a propaganda toma a tela (ex.: *"Os dispositivos Sterling são melhores pois têm mais qualidade. Conte conosco!"*); (2) espera alguns segundos; (3) o **X de fechar** aparece no topo direito, pequeno e quase invisível; (4) o personagem fecha; (5) só então o efeito da carta ocorre. Adware clássico — e sátira do corporativo-compadrio Sterling.
@@ -798,7 +798,7 @@ Ordem de vulnerabilidade: **especial/super (0) < comum < pirata especial/pirata 
 
 ### Carta `urandom` (pirata × original) — ideia do Gus Dragon
 Carta-caos baseada no `/dev/random` do Linux:
-- **Efeito:** ao usar, sorteia o efeito de **qualquer carta do teu deck (incluindo especiais)**, podendo ser bom ou ruim, no **caster ou no inimigo** — totalmente imprevisível.
+- **Efeito:** ao usar, sorteia o efeito de **qualquer carta do seu deck (incluindo especiais)**, podendo ser bom ou ruim, no **caster ou no inimigo** — totalmente imprevisível.
 - **Ponderação inversa:** quanto mais forte o efeito, **menor a probabilidade** de sair (a maioria é fraca; os fortes são jackpots raros; puxar o efeito de uma especial é o jackpot mais raro de todos).
 - **Duas versões (pirata × original):**
   - **Pirata** — achada no **mercado negro** (caótica, instável, muito azar — mais chance de cair no próprio caster / efeito ruim). A instabilidade é temática (fonte duvidosa, "nem sei o que faz"). Casa com o sistema de pirataria (§1–3).

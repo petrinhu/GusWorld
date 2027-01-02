@@ -569,14 +569,14 @@ on_enter: cena15.m3_done=true
 | `DIALOGUE_CENA15_M2_N20_ECO` | O eco devolve o não meio segundo depois. Cauã escuta duas vezes. | The echo gives the no back half a second later. Cauã hears it twice. |
 | `DIALOGUE_CENA15_M2_N21_SILENCIO` | Bento não acrescenta nada, e a pausa passa do ponto em que seria confortável acrescentar. | Bento doesn't add anything, and the pause goes past the point where adding something would still be comfortable. |
 | `DIALOGUE_CENA15_M2_N22_PALAVRA` | Mas você diz a palavra todo dia. | But you say the word every day. |
-| `DIALOGUE_CENA15_M2_N23_PROMESSA` | Isso não é mentira, garoto. É promessa. | That is not a lie, lad. It is a promise. |
+| `DIALOGUE_CENA15_M2_N23_PROMESSA` | Isso não é mentira, garoto. É promessa. | That is not a lie, kid. It is a promise. |
 | `DIALOGUE_CENA15_M2_N24_SENTA` | Cauã senta no degrau, dois abaixo dele. Não pede licença. Bento não reclama. | Cauã sits on the step, two below him. He doesn't ask permission. Bento doesn't complain. |
 | `DIALOGUE_CENA15_M2_N25_PROMESSADEQUE` | Promessa de quê? | A promise of what? |
 | `DIALOGUE_CENA15_M2_N26_VERDADE` | De que um dia a palavra vai ser verdade na tua boca. | That one day the word will be true in your mouth. |
 | `DIALOGUE_CENA15_M2_N27_NAODECIDO` | Não sou eu que decido quando. | That is not mine to decide. |
 | `DIALOGUE_CENA15_M2_N28_LEVANTA` | Cauã fica com isso um tempo. Depois levanta e vai embora. No meio da nave, para. | Cauã sits with that for a while. Then he gets up and leaves. Halfway down the nave, he stops. |
 | `DIALOGUE_CENA15_M2_N29_BENTO` | Bento. | Bento. |
-| `DIALOGUE_CENA15_M2_N30_GAROTO` | Garoto. | Lad. |
+| `DIALOGUE_CENA15_M2_N30_GAROTO` | Garoto. | Kid. |
 | `DIALOGUE_CENA15_M2_N31_OBRIGADO` | Obrigado. | Thank you. |
 | `DIALOGUE_CENA15_M2_N32_FECHO` | Bento não responde. Espera o eco devolver a palavra e só então volta a limpar a engrenagem. | Bento doesn't answer. He waits for the echo to give the word back, and only then goes back to cleaning the gear. |
 

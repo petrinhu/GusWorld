@@ -11,7 +11,7 @@
 
 ## 1. A cena
 
-**Antes da dungeon** (decisão do líder de 30/12/2026, verbatim: "Um morador do bairro (Recomendado)"): nos Distritos Inferiores, no caminho da primeira dungeon, um morador conta numa conversa de rua a lenda do rádio que pega voz de fantasma. É dela que a fala do Gus do passo 7 se lembra (GW-41). Ele se chama Zaqueu Candeia e lembra do que o Gus faz com a lenda dele (decisões do líder de 30/12/2026, "Zaqueu Candeia (Recomendado)" e "A lenda dele (Recomendado)"; `docs/design/mecanicas/pessoas-que-lembram.md` §5). A fala dele não está escrita (seção 6, item 4).
+**Antes da dungeon** (decisão do líder de 30/12/2026, verbatim: "Um morador do bairro (Recomendado)"): nos Distritos Inferiores, no caminho da primeira dungeon, um morador conta numa conversa de rua a lenda do rádio que pega voz de fantasma. É dela que a fala do Gus do passo 7 se lembra (GW-41). Ele se chama Zaqueu Candeia e lembra do que o Gus faz com a lenda dele (decisões do líder de 30/12/2026, "Zaqueu Candeia (Recomendado)" e "A lenda dele (Recomendado)"; `docs/design/mecanicas/pessoas-que-lembram.md` §5). A fala dele está aprovada em 01/01/2027 (seção 6, item 4; roteiro 8 de `docs/narrative/roteiros-das-cenas-curtas.md`).
 
 1. **A música.** Na descida, o Gus ouve música no app de rádio do Tavus-Drive, pela antena do lado esquerdo da cabeça. O jogador ouve a mesma música, e a tela do Tavus-Drive, no antebraço, mostra o app ligado.
 2. **O chiado.** No primeiro passo depois da porta, a música engasga, volta por um instante e vira só chiado. A tela do Tavus-Drive pisca. Se o jogador já tem o Módulo de Rastro, o mini-mapa se enche de ruído e apaga.
@@ -83,7 +83,7 @@ A palavra que o chiado come em cada caixa, em português (decisão do líder de 
 1. **A fala inteira: fechado em 30/12/2026.** As nove palavras que o chiado come estão na seção 5.
 2. **O que falta para conversar (caixa 9).** A equipe propõe o rádio do padre Landell, no Ato 2, com o botão de walkie-talkie, que deixa o Gus falar (`radio-padre-landell.md`; `misterios.md`, MI-103).
 3. **O canon do rádio na entrega: fechado em 30/12/2026.** Os outros Mestres só entregam a carta com o rádio do padre Landell já sintonizado no artefato. A carta Gaiola de Faraday é a única exceção: o artefato a solta sozinho (seção 1).
-4. **A história dos rádios que pegam voz de fantasma: fechado em 30/12/2026.** Quem conta é o Zaqueu Candeia, morador dos Distritos Inferiores, na rua, antes da primeira dungeon (seção 1). Falta escrever a fala dele, com o roteiro da cena aprovado antes (GW-43).
+4. **A história dos rádios que pegam voz de fantasma: fechado em 30/12/2026.** Quem conta é o Zaqueu Candeia, morador dos Distritos Inferiores, na rua, antes da primeira dungeon (seção 1). Roteiro e falas aprovados em 01/01/2027 (roteiro 8 de `docs/narrative/roteiros-das-cenas-curtas.md`; GW-43).
 5. **A vela: fechado em 30/12/2026.** A que o jogador acende na primeira dungeon vem da mesa do Faraday, na câmara (seção 1).
 6. **O que o Cauã percebe: fechado em 30/12/2026.** Ele estranha o Gus parado e espera, calado (seção 1, passo 6).
 7. **A ordem no fim da dungeon: fechado em 30/12/2026.** Primeiro a fala do Faraday, depois a do Gus do passo 7, depois os golpes na fonte (seção 1). Onde a câmara fica no caminho é pergunta da folha do lugar (`folha-dutos-infernais.md`, "A decidir", item 6).

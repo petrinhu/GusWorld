@@ -199,8 +199,7 @@ verdade das oito primeiras está em `docs/narrative/biblioteca-cintilante.md` §
    novos ou se estas comidas se fazem sem eles.
 3. **Como as oito receitas dos livros chegam à caderneta.** Ler o livro não ensina o prato ao Gus:
    isso só acontece na caderneta da mãe, como diz o §5.5.6 (decisão do líder de 30/12/2026, sobre o
-   livro 5 da Biblioteca). Falta dizer como e quando a página entra. Proposta do agente: ele leva a
-   receita para casa, e a Gargi a copia; assim, toda receita continua com a letra dela.
+   livro 5 da Biblioteca). Resposta: ver §5.5.6, onde a decisão de 30/12/2026 ("O Gus conta à mãe, ela testa e escreve a página") define o caminho, e a lacuna 5 (01/01/2027, 16:53) define o ritmo: uma receita por visita, depois dos três retornos.
 4. **A pipoca dentro do quebra-cabeça da patrulha** (`puzzle-gambito.md`). Proposta do agente: ali
    ela não funciona, porque mudaria o caminho do guarda, que é o próprio enigma.
 
@@ -224,8 +223,7 @@ ingredientes e por isso merece ser forte.
 do líder, 30/12/2026, 22:30: "Dona Marinalva (Recomendado)"): cerca de 60 anos, dona de barraca de
 peixe na Orla Recursiva; chama todos de "meu filho", descasca camarão sem olhar, e conta a história de
 pescaria com o peixe maior a cada vez. Ensina porque o Gus foi o único que ouviu a história até o fim.
-A entrada dela em `CHARS.md` está aprovada. A cena e as falas seguem **por propor** (GW-43): as falas
-passam pelo líder antes de existir (`TODO.md`, item `D176`).
+A entrada dela em `CHARS.md` está aprovada. A cena e as falas foram aprovadas em 01/01/2027 (roteiro 11 de `docs/narrative/roteiros-das-cenas-curtas.md`; GW-43).
 
 Na resposta de 30/12/2026, o líder também disse, verbatim: "O morador ensina, e o Gus anota no caderno da mãe (Recomendado)". A caderneta da mãe continua sendo o lugar de todas as receitas (§5.5.6).
 
@@ -463,7 +461,7 @@ depende de como a caderneta distribui as receitas, não de quando a interação 
 
 ### 5.5.6 A caderneta na mecânica: cada receita nova é uma página escrita à mão pela mãe (decisão do líder, 2026-08-25)
 
-**Como a receita chega ao caderno (decisão do líder, 30/12/2026): "O Gus conta à mãe, ela testa e escreve a página (Recomendado)".** Ler o livro da Biblioteca não ensina o prato. As conversas em que o Gus conta a receita e a mãe testa estão por escrever e passam pelo líder (GW-43, GW-44).
+**Como a receita chega ao caderno (decisão do líder, 30/12/2026): "O Gus conta à mãe, ela testa e escreve a página (Recomendado)".** Ler o livro da Biblioteca não ensina o prato. As conversas em que o Gus conta a receita e a mãe testa têm roteiro aprovado em 01/01/2027 (20:34); as falas estão por escrever e passam pelo líder (GW-43, GW-44).
 
 **A decisão:** aprender a cozinhar um prato É ler mais uma página escrita à mão por Gargi Vance.
 O craft de comida não é uma bancada abstrata que "desbloqueia receita": é, mecanicamente, a

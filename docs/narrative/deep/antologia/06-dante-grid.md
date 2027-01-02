@@ -188,7 +188,7 @@ Pensei no Padim Tércio.
 
 Pensei no Vorto.
 
-Pensei nos cinco pedaços da maçã que eu comi hoje e nos três pedaços que sobraram no guardanapo, que o Gus disse "leva, divide com tua mãe." Eu não levei. Esqueci na lixeira do pátio. Sinto culpa por isso agora, sentado aqui com o esquadro do bisavô na mão. É uma culpa pequena, mas pequena também ocupa lugar.
+Pensei nos cinco pedaços da maçã que eu comi hoje e nos três pedaços que sobraram no guardanapo, que o Gus disse "Leve, divida com sua mãe." Eu não levei. Esqueci na lixeira do pátio. Sinto culpa por isso agora, sentado aqui com o esquadro do bisavô na mão. É uma culpa pequena, mas pequena também ocupa lugar.
 
 Pensei: e se eu falasse com o Gus amanhã. Não tudo. Só o suficiente. Só o suficiente pra ele não ser pego de surpresa quando for pego de surpresa. Pensei e descartei. Falar não tudo é falar e não falar ao mesmo tempo. Não funciona. O Gus ia ler nas entrelinhas. O Gus lê em tudo. O Gus partiu uma maçã em treze pedaços hoje e contou os dentes da engrenagem que eu nem cheguei a mencionar pra ele. O Gus não precisa que eu fale meio. Ou eu falo tudo, ou não falo.
 
